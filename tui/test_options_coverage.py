@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent / "source/server"
-OURS = [ROOT / "GameServer/bots/bracket", ROOT / "GameServer/bots/governor"]
+OURS = [ROOT / "GameServer/bots/bracket", ROOT / "GameServer/bots/governor", ROOT / "GameServer/bots/clientground"]
 TESTING_ONLY = {"bracket_bots_debug_presence_region"}  # pretends a player is in a battleground; not for the screen
 
 defined = {}

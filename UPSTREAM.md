@@ -41,7 +41,7 @@ Test a build against a local copy with `DAOC_DATA_ARCHIVE=<file or URL> ./build.
 ## Our edits to upstream files (all marked `daoc-divided-linux:` in the code)
 
 Find them with `grep -rn "daoc-divided-linux:" source`. Everything else we added is in new files and cannot conflict:
-`Admin.Host`, `Admin.Protocol`, `DaocAdmin`, `bots/bracket`, `bots/governor`, `tui/`, `deploy/`, `build.sh`, `tools/*.sh`.
+`Admin.Host`, `Admin.Protocol`, `DaocAdmin`, `bots/bracket`, `bots/governor`, `bots/clientground`, `tui/`, `deploy/`, `build.sh`, `tools/*.sh`.
 
 | Upstream file | Our hook |
 |---|---|
@@ -52,6 +52,7 @@ Find them with `grep -rn "daoc-divided-linux:" source`. Everything else we added
 | `ConsoleStart.cs`, `CoreServer.csproj`, `DOLLinux.sln` | admin host and Linux build |
 | `AutonomousBotGoalPolicy.cs` | exposes `FilePath` and adds `Apply()` for the admin goals editor |
 | `AutonomousBotSchedule.cs` | "no players, no bots" (`BotPresence`) |
+| `PacketLib168.cs` (`SendBotPlayerPosition`) | bots are drawn on the client's ground: the Z in the player position packet goes through `BotClientGround.ZForClient` (one line; setting `bot_client_ground_offset`). **After a sync, check whether upstream fixed bot hover/jumping on slopes; if not, re-apply that one line** (`grep -rn "daoc-divided-linux:" source`). Measurements: `docs/BOT-CLIENT-GROUND.md` |
 
 ## The client patch (our own port, not an upstream file)
 

@@ -37,6 +37,8 @@ namespace DOL.GS.Admin
             "bracket_bots_fill_mode",
             "bracket_bots_keep_even",
             "bracket_bots_grace_seconds",
+            // daoc-divided-linux: bots drawn on the client's ground
+            "bot_client_ground_offset",
             // daoc-divided-linux: "no players, no bots" and the bot load governor
             "bots_only_with_players",
             "bots_only_with_players_grace_seconds",
