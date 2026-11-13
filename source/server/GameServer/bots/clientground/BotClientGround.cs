@@ -1,7 +1,6 @@
-using System.Collections.Concurrent;
-using System.Reflection;
+using System;
+using System.IO;
 using DOL.GS.ServerProperties;
-using DOL.Logging;
 
 namespace DOL.GS
 {
@@ -21,22 +20,31 @@ namespace DOL.GS
         [ServerProperty("bots", "bot_client_ground_offset", "How many units lower than the server's navmesh floor a bot is drawn for 1.130 clients, so it stands on the client's ground instead of hovering and jumping. 0 = off (the bot's real Z is sent).", 4)]
         public static int OFFSET;
 
-        [ServerProperty("bots", "bot_client_ground_trace", "Testing only: log every change of the Z, moving state and speed sent to a client for a bot (BOT_GROUND_TRACE lines in the server log).", false)]
-        public static bool TRACE;
+        // Testing only: while the file logs/bot-ground-trace.on exists, every position packet sent for a bot is appended to
+        // logs/bot-ground-trace.csv with the numbers behind it (a file switch: no setting, no restart, no log level to get wrong).
+        private const string SwitchFile = "logs/bot-ground-trace.on", OutFile = "logs/bot-ground-trace.csv";
+        private static long _checkedAt;
+        private static bool _on;
+        private static readonly object FileLock = new();
 
-        private static readonly Logger log = LoggerManager.Create(MethodBase.GetCurrentMethod().DeclaringType);
-        private static readonly ConcurrentDictionary<int, (float Sent, float Server, bool Moving, float Speed)> LastSent = new();
-
-        /// <summary>Testing only: logs a bot's position packet when its Z, moving state or speed differs from the last one sent.</summary>
-        public static void Trace(GameBot bot, float serverZ, float botZ, float sentZ, bool moving, float speed)
+        public static void Trace(GameBot bot, float packetZ, float sentZ, bool moving, float speed, ushort session)
         {
-            if (!TRACE)
+            long now = Environment.TickCount64;
+            if (now - _checkedAt > 1000)
+            {
+                _checkedAt = now;
+                _on = File.Exists(SwitchFile);
+            }
+            if (!_on)
                 return;
-            var now = (sentZ, serverZ, moving, speed);
-            if (LastSent.TryGetValue(bot.ObjectID, out var last) && last == now)
-                return;
-            LastSent[bot.ObjectID] = now;
-            log.Info($"BOT_GROUND_TRACE {bot.Name} sentZ={sentZ:F1} packetZ={serverZ:F1} botZ={botZ:F1} moving={moving} speed={speed:F0} tick={GameLoop.GameLoopTime}");
+            var m = bot.movementComponent;
+            string line = string.Join(",", DateTime.UtcNow.ToString("HH:mm:ss.fff"), session, bot.Name, bot.GetType().Name,
+                packetZ.ToString("F1"), sentZ.ToString("F1"), bot.Z, bot.X, bot.Y,
+                moving ? 1 : 0, speed.ToString("F0"), bot.IsMoving ? 1 : 0, m.IsAtDestination ? 1 : 0,
+                m.Destination.Z.ToString("F1"), bot.FollowTarget?.Name ?? "", bot.Brain?.GetType().Name ?? "", bot.IsAttacking ? 1 : 0,
+                bot.InCombat ? 1 : 0, bot.IsStealthed ? 1 : 0);
+            lock (FileLock)
+                File.AppendAllText(OutFile, line + Environment.NewLine);
         }
 
         public const int MaximumOffset = 16;

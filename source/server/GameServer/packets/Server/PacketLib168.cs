@@ -957,7 +957,7 @@ namespace DOL.GS.PacketHandler
 				pak.WriteFloatLowEndian(position.Y);
 				pak.WriteFloatLowEndian(BotClientGround.ZForClient(position.Z)); // daoc-divided-linux: the client's ground is below the navmesh floor (BotClientGround)
 				pak.WriteFloatLowEndian(moving ? (float) bot.movementComponent.HorizontalVelocityForClient : 0f);
-				BotClientGround.Trace(bot, position.Z, bot.Z, BotClientGround.ZForClient(position.Z), moving, moving ? (float) bot.movementComponent.HorizontalVelocityForClient : 0f); // daoc-divided-linux: testing only
+				BotClientGround.Trace(bot, position.Z, BotClientGround.ZForClient(position.Z), moving, moving ? (float) bot.movementComponent.HorizontalVelocityForClient : 0f, session); // daoc-divided-linux: testing only
 				pak.WriteFloatLowEndian(0f); // Fall speed.
 				pak.WriteShort(session);
 				pak.WriteShort((ushort) bot.ObjectID);
