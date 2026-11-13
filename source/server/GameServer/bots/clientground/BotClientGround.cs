@@ -1,4 +1,7 @@
+using System.Collections.Concurrent;
+using System.Reflection;
 using DOL.GS.ServerProperties;
+using DOL.Logging;
 
 namespace DOL.GS
 {
@@ -17,6 +20,24 @@ namespace DOL.GS
     {
         [ServerProperty("bots", "bot_client_ground_offset", "How many units lower than the server's navmesh floor a bot is drawn for 1.130 clients, so it stands on the client's ground instead of hovering and jumping. 0 = off (the bot's real Z is sent).", 4)]
         public static int OFFSET;
+
+        [ServerProperty("bots", "bot_client_ground_trace", "Testing only: log every change of the Z, moving state and speed sent to a client for a bot (BOT_GROUND_TRACE lines in the server log).", false)]
+        public static bool TRACE;
+
+        private static readonly Logger log = LoggerManager.Create(MethodBase.GetCurrentMethod().DeclaringType);
+        private static readonly ConcurrentDictionary<int, (float Sent, float Server, bool Moving, float Speed)> LastSent = new();
+
+        /// <summary>Testing only: logs a bot's position packet when its Z, moving state or speed differs from the last one sent.</summary>
+        public static void Trace(GameBot bot, float serverZ, float botZ, float sentZ, bool moving, float speed)
+        {
+            if (!TRACE)
+                return;
+            var now = (sentZ, serverZ, moving, speed);
+            if (LastSent.TryGetValue(bot.ObjectID, out var last) && last == now)
+                return;
+            LastSent[bot.ObjectID] = now;
+            log.Info($"BOT_GROUND_TRACE {bot.Name} sentZ={sentZ:F1} packetZ={serverZ:F1} botZ={botZ:F1} moving={moving} speed={speed:F0} tick={GameLoop.GameLoopTime}");
+        }
 
         public const int MaximumOffset = 16;
 
