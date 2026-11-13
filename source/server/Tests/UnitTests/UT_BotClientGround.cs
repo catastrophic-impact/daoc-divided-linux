@@ -15,5 +15,20 @@ namespace DOL.UnitTests.Gameserver
 
         [Test]
         public void HugeOffset_IsCapped() => Assert.That(BotClientGround.ZForClient(1000f, 500), Is.EqualTo(1000f - BotClientGround.MaximumOffset));
+
+        [Test]
+        public void StandingBot_UsesItsRealPosition_NotTheExtrapolatedEstimate()
+        {
+            // 2026-11-13, on a hill: real Z 2201, the estimate 2229 (destination 25 units lower, extrapolated 2.1x), no horizontal speed.
+            var packet = BotClientGround.PositionForPacket((573224f, 527398f, 2229.3f), (573224f, 527398f, 2201f), 0f);
+            Assert.That(packet.Z, Is.EqualTo(2201f));
+        }
+
+        [Test]
+        public void MovingBot_KeepsTheEstimate()
+        {
+            var packet = BotClientGround.PositionForPacket((100f, 200f, 300f), (90f, 190f, 290f), 190f);
+            Assert.That(packet, Is.EqualTo((100f, 200f, 300f)));
+        }
     }
 }

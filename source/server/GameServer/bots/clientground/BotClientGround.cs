@@ -58,5 +58,16 @@ namespace DOL.GS
         }
 
         public static float ZForClient(float serverZ) => ZForClient(serverZ, OFFSET);
+
+        /// <summary>
+        /// The position a bot's player packet carries. A moving bot's packet position is the server's "slightly ahead" estimate
+        /// (NpcMovementComponent.PrepareValuesForClient), extrapolated in 3D from the destination. A bot with a destination at
+        /// almost the same X/Y but another height (a follower whose leader stands lower or higher on a hill) has no horizontal
+        /// speed, yet the estimate throws its Z far past the real one, and the bot alternates between standing and "moving"
+        /// every tick: the client sees it jump (measured 2026-11-13: 2201 and 2229, 28 units apart, on a hill; flat ground
+        /// has no height difference to extrapolate). A bot that reports no horizontal speed is standing: use its real position.
+        /// </summary>
+        public static (float X, float Y, float Z) PositionForPacket((float X, float Y, float Z) estimate, (float X, float Y, float Z) real, float horizontalSpeed)
+            => horizontalSpeed > 0.5f ? estimate : real;
     }
 }

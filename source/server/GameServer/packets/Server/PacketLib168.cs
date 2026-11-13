@@ -952,7 +952,11 @@ namespace DOL.GS.PacketHandler
 
 			void Write(PacketOut pak)
 			{
-				var position = bot.movementComponent.PositionForClient;
+				var estimated = bot.movementComponent.PositionForClient;
+				float horizontalSpeed = moving ? (float) bot.movementComponent.HorizontalVelocityForClient : 0f;
+				// daoc-divided-linux: a bot with no horizontal speed is drawn where it really is (BotClientGround.PositionForPacket)
+				var (px, py, pz) = BotClientGround.PositionForPacket((estimated.X, estimated.Y, estimated.Z), (bot.RealX, bot.RealY, bot.RealZ), horizontalSpeed);
+				var position = new System.Numerics.Vector3(px, py, pz);
 				pak.WriteFloatLowEndian(position.X);
 				pak.WriteFloatLowEndian(position.Y);
 				pak.WriteFloatLowEndian(BotClientGround.ZForClient(position.Z)); // daoc-divided-linux: the client's ground is below the navmesh floor (BotClientGround)
