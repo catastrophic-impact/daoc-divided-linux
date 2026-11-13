@@ -30,5 +30,14 @@ namespace DOL.UnitTests.Gameserver
             var packet = BotClientGround.PositionForPacket((100f, 200f, 300f), (90f, 190f, 290f), 190f);
             Assert.That(packet, Is.EqualTo((100f, 200f, 300f)));
         }
+
+        [Test]
+        public void FormationSlot_TakesTheFloorUnderIt_NotTheLeadersHeight()
+            => Assert.That(FormationGround.Choose(2216.4f, 2176), Is.EqualTo(2216));
+
+        [TestCase(null, 2176)]
+        [TestCase(5000f, 2176)] // another floor far away: not this slot's ground
+        public void FormationSlot_FallsBackToTheLeadersHeight(float? floor, int expected)
+            => Assert.That(FormationGround.Choose(floor, 2176), Is.EqualTo(expected));
     }
 }

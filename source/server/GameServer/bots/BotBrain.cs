@@ -1313,7 +1313,8 @@ namespace DOL.AI.Brain
             var destination = new Point3D(
                 leader.X + (int)Math.Round(Math.Cos(radians) * formation.Distance),
                 leader.Y + (int)Math.Round(Math.Sin(radians) * formation.Distance),
-                leader.Z);
+                leader.Z); // daoc-divided-linux: the slot's Z is the floor under it, not the leader's height (FormationGround)
+            destination = new Point3D(destination.X, destination.Y, FormationGround.SlotZ(leader.CurrentZone, destination.X, destination.Y, leader.Z));
             if (companionTravel && !ambientWander && leader.CurrentZone != null)
             {
                 Vector3 floor = CompanionFollowPolicy.FormationDestination(BotBody, new(destination.X, destination.Y, destination.Z));

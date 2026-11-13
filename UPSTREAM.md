@@ -52,7 +52,8 @@ Find them with `grep -rn "daoc-divided-linux:" source`. Everything else we added
 | `ConsoleStart.cs`, `CoreServer.csproj`, `DOLLinux.sln` | admin host and Linux build |
 | `AutonomousBotGoalPolicy.cs` | exposes `FilePath` and adds `Apply()` for the admin goals editor |
 | `AutonomousBotSchedule.cs` | "no players, no bots" (`BotPresence`) |
-| `PacketLib168.cs` (`SendBotPlayerPosition`) | bots are drawn on the client's ground: the Z in the player position packet goes through `BotClientGround.ZForClient` (one line; setting `bot_client_ground_offset`). **After a sync, check whether upstream fixed bot hover/jumping on slopes; if not, re-apply that one line** (`grep -rn "daoc-divided-linux:" source`). Measurements: `docs/BOT-CLIENT-GROUND.md` |
+| `BotBrain.cs` (formation destination) | the slot's Z is the floor under it (`FormationGround.SlotZ`), not the leader's height: companions on a hill never counted as arrived and jittered. One line after `leader.Z);`; re-apply after a sync unless upstream fixed it |
+| `PacketLib168.cs` (`SendBotPlayerPosition`) | bots are drawn on the client's ground: the Z goes through `BotClientGround.ZForClient` (setting `bot_client_ground_offset`), a bot with no horizontal speed is sent at its real position (`PositionForPacket`: upstream's 3D "slightly ahead" estimate threw Z 28 units off on hills), and `Trace` (file switch `logs/bot-ground-trace.on`, testing only). **After a sync, check whether upstream fixed bot hover/jumping on slopes; if not, re-apply that one line** (`grep -rn "daoc-divided-linux:" source`). Measurements: `docs/BOT-CLIENT-GROUND.md` |
 
 ## The client patch (our own port, not an upstream file)
 
