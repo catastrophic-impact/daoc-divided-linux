@@ -29,6 +29,10 @@ enum dtPolyFlags : unsigned short
 
 DLLEXPORT bool LoadNavMesh(char const* file, dtNavMesh** const mesh);
 DLLEXPORT bool FreeNavMesh(dtNavMesh* meshPtr);
+// Tile streaming: opens the mesh with only an index of its tiles; queries load the tiles they need, SweepNavMeshTiles frees idle ones.
+DLLEXPORT bool LoadNavMeshStreaming(char const* file, dtNavMesh** const mesh);
+DLLEXPORT int SweepNavMeshTiles(dtNavMesh* mesh, int maxIdleSeconds);
+DLLEXPORT bool GetNavStreamStats(dtNavMesh* mesh, long long* out);
 
 DLLEXPORT bool CreateNavMeshQuery(dtNavMesh* mesh, dtNavMeshQuery** const query);
 DLLEXPORT bool FreeNavMeshQuery(dtNavMeshQuery* query);

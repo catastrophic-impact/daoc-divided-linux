@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Linq;
@@ -11,18 +12,76 @@ namespace DOL.GS
     public static class BotReleaseBindPoints
     {
         private sealed record Bind(Point3D Point, eRealm Realm);
-        private static readonly ConcurrentDictionary<ushort, Bind[]> Regions = new();
+        private static readonly ConcurrentDictionary<ushort, Lazy<Bind[]>> Regions = new();
+
+        private static bool TryGetBinds(ushort region, out Bind[] points)
+        {
+            if (Regions.TryGetValue(region, out Lazy<Bind[]> binds))
+            {
+                points = binds.Value;
+                return true;
+            }
+
+            points = null;
+            return false;
+        }
 
         public static void Replace(ushort region, IEnumerable<DbBindPoint> points) =>
-            Regions[region] = points.Select(p => new Bind(new Point3D(p.X, p.Y, p.Z), Owner(region, (eRealm)p.Realm))).ToArray();
+            Regions[region] = new Lazy<Bind[]>(points.Select(p => new Bind(new Point3D(p.X, p.Y, p.Z), Owner(region, (eRealm)p.Realm))).ToArray());
 
         public static void Replace(Region region, IEnumerable<DbBindPoint> points, IPathfindingMgr nav)
         {
             // Once at startup, not every death. Reject mesh islands/prop tops
             // instead of repeatedly releasing bots onto the same bad bind.
-            Regions[region.ID] = points.Select(p => new Bind(Resolve(nav, region.GetZone(p.X, p.Y),
-                    new(p.X, p.Y, p.Z)), Owner(region.ID, (eRealm)p.Realm)))
-                .Where(p => p.Point != null).ToArray();
+            DbBindPoint[] list = points.ToArray();
+
+            if (!LocalPathfindingMgr.LazyLoading)
+            {
+                Regions[region.ID] = new Lazy<Bind[]>(list.Select(p => new Bind(Resolve(nav, region.GetZone(p.X, p.Y),
+                        new(p.X, p.Y, p.Z)), Owner(region.ID, (eRealm)p.Realm)))
+                    .Where(p => p.Point != null).ToArray());
+                return;
+            }
+
+            // navmesh_lazy_load: resolving every bind here would read the mesh of every zone that has one, all at once.
+            // Do it in the background, one zone at a time, and free a mesh again when this was the only thing that loaded it.
+            var resolved = new Lazy<Bind[]>(() => ResolveLazily(region, list, nav), System.Threading.LazyThreadSafetyMode.ExecutionAndPublication);
+            Regions[region.ID] = resolved;
+            System.Threading.Tasks.Task.Run(() =>
+            {
+                try
+                {
+                    _ = resolved.Value;
+                }
+                catch (Exception e)
+                {
+                    Log.Error($"Resolving bind points for region {region.ID} failed", e);
+                }
+            });
+        }
+
+        private static readonly DOL.Logging.Logger Log = DOL.Logging.LoggerManager.Create(System.Reflection.MethodBase.GetCurrentMethod().DeclaringType);
+
+        private static Bind[] ResolveLazily(Region region, DbBindPoint[] points, IPathfindingMgr nav)
+        {
+            Point3D[] resolved = new Point3D[points.Length];
+
+            foreach (var group in points.Select((p, i) => (p, i, zone: region.GetZone(p.X, p.Y))).GroupBy(x => x.zone))
+            {
+                Zone zone = group.Key;
+                bool wasLoaded = LocalPathfindingMgr.IsLoaded(zone);
+
+                foreach (var item in group)
+                    resolved[item.i] = Resolve(nav, zone, new(item.p.X, item.p.Y, item.p.Z));
+
+                if (!wasLoaded)
+                    LocalPathfindingMgr.ReleaseIfIdle(zone);
+            }
+
+            return points.Select((p, i) => (p, point: resolved[i]))
+                .Where(x => x.point != null)
+                .Select(x => new Bind(x.point, Owner(region.ID, (eRealm)x.p.Realm)))
+                .ToArray();
         }
 
         // Frontier access is not permission to bind at the host realm's border
@@ -32,14 +91,14 @@ namespace DOL.GS
             ? declaredRealm : AutonomousWorldBotController.ProtectedRealm(region, ushort.MaxValue);
 
         public static bool IsEnemyBindPosition(ushort region, int x, int y, int z, eRealm realm) =>
-            realm != eRealm.None && Regions.TryGetValue(region, out Bind[] points) &&
+            realm != eRealm.None && TryGetBinds(region, out Bind[] points) &&
             points.Any(bind => bind.Realm != eRealm.None && bind.Realm != realm &&
                 System.Math.Abs((long)z - bind.Point.Z) <= 128 &&
                 System.Math.Pow((double)x - bind.Point.X, 2) + System.Math.Pow((double)y - bind.Point.Y, 2) <= 96 * 96);
 
         /// <summary>True within <paramref name="clearance"/> of any bindstone of the region (its collision is not in the navmesh).</summary>
         public static bool IsNearBindstone(ushort region, float x, float y, float z, float clearance) =>
-            Regions.TryGetValue(region, out Bind[] points) &&
+            TryGetBinds(region, out Bind[] points) &&
             points.Any(bind => System.Math.Abs(z - bind.Point.Z) <= 200 &&
                 (x - bind.Point.X) * (x - bind.Point.X) + (y - bind.Point.Y) * (y - bind.Point.Y) <= clearance * clearance);
 
@@ -84,7 +143,7 @@ namespace DOL.GS
         public static Point3D? NearestAwayFrom(ushort region, int x, int y, eRealm realm,
             IReadOnlyList<(int X, int Y)> avoid, float clearance)
         {
-            if (avoid == null || avoid.Count == 0 || !Regions.TryGetValue(region, out Bind[] points))
+            if (avoid == null || avoid.Count == 0 || !TryGetBinds(region, out Bind[] points))
                 return Nearest(region, x, y, realm);
             Point3D? nearest = null;
             double best = double.MaxValue;
@@ -115,7 +174,7 @@ namespace DOL.GS
 
         public static Point3D? Nearest(ushort region, int x, int y, eRealm realm = eRealm.None)
         {
-            if (!Regions.TryGetValue(region, out Bind[] points)) return null;
+            if (!TryGetBinds(region, out Bind[] points)) return null;
             Point3D? nearest = null;
             double best = double.MaxValue;
             foreach (Bind bind in points)

@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Buffers;
+using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.IO;
 using System.Numerics;
@@ -52,8 +53,52 @@ namespace DOL.GS
 
         private static readonly Logger log = LoggerManager.Create(MethodBase.GetCurrentMethod().DeclaringType);
 
-        private static readonly Dictionary<ushort, IntPtr> _navmeshPtrs = new();
-        private static readonly Lock _navmeshPtrsLock = new();
+        /// <summary>
+        /// One loaded zone mesh. Leases count the queries and door updates using the native pointer: the mesh is freed
+        /// only when none is left, so an idle sweep can never pull it out from under a running query.
+        /// </summary>
+        private sealed class ZoneMesh
+        {
+            public readonly Zone Zone;
+            public readonly nint Ptr;
+            public int Leases;        // guarded by lock (this)
+            public bool Retired;      // guarded by lock (this)
+            public long LastUsedMs;   // Environment.TickCount64 at the last lease taken or returned
+
+            public ZoneMesh(Zone zone, nint ptr)
+            {
+                Zone = zone;
+                Ptr = ptr;
+                LastUsedMs = Environment.TickCount64;
+            }
+        }
+
+        private const int DOOR_POLY_LIMIT = 12;
+        private const int SweepIntervalMs = 60_000;
+
+        private static readonly ConcurrentDictionary<ushort, ZoneMesh> _meshes = new();
+
+        // navmesh_lazy_load: zones that have a .nav file (loaded on their first query), a per-zone load gate, doors
+        // waiting for their zone's mesh (guarded by _doorPolyRefsLock) and the idle sweep timer.
+        private static bool _lazyLoad;
+        private static readonly ConcurrentDictionary<ushort, byte> _lazyAvailable = new();
+        private static readonly ConcurrentDictionary<ushort, object> _loadGates = new();
+        private static readonly Dictionary<ushort, List<GameDoorBase>> _pendingDoors = new();
+        private static Timer _sweeper;
+        private static int _traceCount; // TEMP
+
+        /// <summary>navmesh_lazy_load is on: meshes are read on demand and freed when idle.</summary>
+        public static bool LazyLoading => _lazyLoad;
+
+        /// <summary>True while the zone's mesh is in memory.</summary>
+        public static bool IsLoaded(Zone zone) => zone != null && _meshes.ContainsKey(zone.ID);
+
+        /// <summary>With navmesh_lazy_load: frees a zone's mesh now unless a query is using it (for a one-shot task that had to read it).</summary>
+        public static void ReleaseIfIdle(Zone zone)
+        {
+            if (_lazyLoad && zone != null && _meshes.TryGetValue(zone.ID, out ZoneMesh mesh))
+                Retire(mesh);
+        }
 
         private static readonly Dictionary<GameDoorBase, ulong[]> _doorPolyRefs = new();
         private static readonly Lock _doorPolyRefsLock = new();
@@ -117,17 +162,20 @@ namespace DOL.GS
         private readonly ref struct QueryLease
         {
             private readonly ZoneQueries _pool;
+            private readonly ZoneMesh _mesh;
             public readonly NavMeshQuery Query;
 
-            public QueryLease(ZoneQueries pool, NavMeshQuery query)
+            public QueryLease(ZoneQueries pool, NavMeshQuery query, ZoneMesh mesh)
             {
                 _pool = pool;
                 Query = query;
+                _mesh = mesh;
             }
 
             public void Dispose()
             {
                 if (Query != null) _pool.Return(Query);
+                if (_mesh != null) Release(_mesh);
             }
         }
 
@@ -153,6 +201,21 @@ namespace DOL.GS
         [UnmanagedCallConv(CallConvs = [typeof(System.Runtime.CompilerServices.CallConvCdecl)])]
         [return: MarshalAs(UnmanagedType.Bool)]
         private static partial bool FreeNavMesh(IntPtr meshPtr);
+
+        // Tile streaming: the mesh holds an index of its tiles; queries read the tiles they need, the sweep frees idle ones.
+        [LibraryImport("lib/Detour", StringMarshalling = StringMarshalling.Custom, StringMarshallingCustomType = typeof(System.Runtime.InteropServices.Marshalling.AnsiStringMarshaller))]
+        [UnmanagedCallConv(CallConvs = [typeof(System.Runtime.CompilerServices.CallConvCdecl)])]
+        [return: MarshalAs(UnmanagedType.Bool)]
+        private static partial bool LoadNavMeshStreaming(string file, ref IntPtr meshPtr);
+
+        [LibraryImport("lib/Detour")]
+        [UnmanagedCallConv(CallConvs = [typeof(System.Runtime.CompilerServices.CallConvCdecl)])]
+        private static partial int SweepNavMeshTiles(IntPtr meshPtr, int maxIdleSeconds);
+
+        [LibraryImport("lib/Detour")]
+        [UnmanagedCallConv(CallConvs = [typeof(System.Runtime.CompilerServices.CallConvCdecl)])]
+        [return: MarshalAs(UnmanagedType.Bool)]
+        private static partial bool GetNavStreamStats(IntPtr meshPtr, Span<long> stats);
 
         [LibraryImport("lib/Detour")]
         [UnmanagedCallConv(CallConvs = [typeof(System.Runtime.CompilerServices.CallConvCdecl)])]
@@ -272,37 +335,76 @@ namespace DOL.GS
                 return false;
             }
 
+            if (NavmeshProperties.NAVMESH_LAZY_LOAD)
+            {
+                _lazyLoad = true;
+
+                foreach (Zone zone in WorldMgr.Zones.Values)
+                {
+                    if (FindNavFile(zone.ID) == null)
+                        continue;
+
+                    _lazyAvailable[zone.ID] = 0;
+                    zone.IsPathfindingEnabled = true; // The mesh itself is read on the first query.
+                }
+
+                _sweeper = new Timer(static _ => SweepIdle(), null, SweepIntervalMs, SweepIntervalMs);
+
+                if (log.IsInfoEnabled)
+                    log.Info($"Navmeshes load on demand: {_lazyAvailable.Count} zones have a file; an idle mesh is freed after {Math.Max(1, NavmeshProperties.NAVMESH_IDLE_UNLOAD_MINUTES)} minutes.");
+
+                return true;
+            }
+
             Parallel.ForEach(WorldMgr.Zones.Values, LoadNavMesh);
+
+            if (NavmeshProperties.NAVMESH_TILE_STREAMING)
+            {
+                _sweeper = new Timer(static _ => SweepIdle(), null, SweepIntervalMs, SweepIntervalMs);
+
+                if (log.IsInfoEnabled)
+                    log.Info($"Navmesh tile streaming is on: {_meshes.Count} zones indexed; an unused tile is freed after {Math.Max(30, NavmeshProperties.NAVMESH_TILE_IDLE_SECONDS)} seconds.");
+            }
+
             return true;
         }
 
-        public static void LoadNavMesh(Zone zone)
+        private static string FindNavFile(ushort id)
         {
-            ushort id = zone.ID;
             string path = Path.GetFullPath(Path.Join("navmesh", $"zone{id:D3}.nav"));
 
-            if (!File.Exists(path))
+            if (File.Exists(path))
+                return path;
+
+            // Fall back to old "pathing" folder for backwards compatibility.
+            path = Path.GetFullPath(Path.Join("pathing", $"zone{id:D3}.nav"));
+            return File.Exists(path) ? path : null;
+        }
+
+        /// <summary>Reads one zone's .nav file into native memory. Null when the file is missing or unusable.</summary>
+        private static ZoneMesh ReadMesh(Zone zone)
+        {
+            ushort id = zone.ID;
+            string path = FindNavFile(id);
+
+            if (path == null)
             {
-                // Fall back to old "pathing" folder for backwards compatibility.
-                path = Path.GetFullPath(Path.Join("pathing", $"zone{id:D3}.nav"));
+                if (log.IsDebugEnabled)
+                    log.Debug($"Loading NavMesh failed for zone {id}! (No zone{id:D3}.nav in navmesh or pathing)");
 
-                if (!File.Exists(path))
-                {
-                    if (log.IsDebugEnabled)
-                        log.Debug($"Loading NavMesh failed for zone {id}! (File not found: {path})");
-
-                    return;
-                }
+                return null;
             }
 
             nint meshPtr = IntPtr.Zero;
 
-            if (!LoadNavMesh(path, ref meshPtr))
+            bool loaded = NavmeshProperties.NAVMESH_TILE_STREAMING ? LoadNavMeshStreaming(path, ref meshPtr) : LoadNavMesh(path, ref meshPtr);
+
+            if (!loaded)
             {
                 if (log.IsErrorEnabled)
                     log.Error($"Loading NavMesh failed for zone {id}!");
 
-                return;
+                return null;
             }
 
             if (meshPtr == IntPtr.Zero)
@@ -310,54 +412,297 @@ namespace DOL.GS
                 if (log.IsErrorEnabled)
                     log.Error($"Loading NavMesh failed for zone {id}! (Pointer was zero!)");
 
-                return;
+                return null;
             }
+
+            return new ZoneMesh(zone, meshPtr);
+        }
+
+        public static void LoadNavMesh(Zone zone)
+        {
+            ZoneMesh mesh = ReadMesh(zone);
+
+            if (mesh == null)
+                return;
 
             if (log.IsInfoEnabled)
-                log.Info($"Loading NavMesh successful for zone {id}");
+                log.Info($"Loading NavMesh successful for zone {zone.ID}");
 
-            lock (_navmeshPtrsLock)
-            {
-                _navmeshPtrs[zone.ID] = meshPtr;
-            }
-
+            _meshes[zone.ID] = mesh;
             zone.IsPathfindingEnabled = true;
             NavigationGeometryRevision.Changed(zone);
         }
 
+        /// <summary>navmesh_lazy_load: reads a zone's mesh on the first query that needs it (one thread loads, the others wait).</summary>
+        private static bool LoadLazily(Zone zone)
+        {
+            object gate = _loadGates.GetOrAdd(zone.ID, static _ => new object());
+
+            lock (gate)
+            {
+                if (_meshes.ContainsKey(zone.ID))
+                    return true;
+
+                long started = Environment.TickCount64;
+                ZoneMesh mesh = ReadMesh(zone);
+
+                if (mesh == null)
+                {
+                    // Unreadable: stop asking on every query.
+                    _lazyAvailable.TryRemove(zone.ID, out _);
+                    zone.IsPathfindingEnabled = false;
+                    return false;
+                }
+
+                _meshes[zone.ID] = mesh;
+                if ((_meshes.Count == 14 || _meshes.Count == 30 || _meshes.Count == 60) && log.IsInfoEnabled) log.Info("TEMP-NAVTRACE zone " + zone.ID + "\n" + Environment.StackTrace); // TEMP
+                ApplyPendingDoors(zone);
+                NavigationGeometryRevision.Changed(zone);
+
+                if (log.IsInfoEnabled)
+                    log.Info($"Loaded NavMesh for zone {zone.ID} on demand in {Environment.TickCount64 - started} ms ({_meshes.Count} zones loaded)");
+
+                return true;
+            }
+        }
+
+        /// <summary>Takes a lease on a zone's mesh, loading it first when navmesh_lazy_load is on. Pair with Release.</summary>
+        private static bool TryAcquire(Zone zone, out ZoneMesh mesh)
+        {
+            mesh = null;
+
+            if (zone == null)
+                return false;
+
+            for (int attempt = 0; attempt < 3; attempt++)
+            {
+                if (!_meshes.TryGetValue(zone.ID, out mesh))
+                {
+                    if (!_lazyLoad || !_lazyAvailable.ContainsKey(zone.ID) || !LoadLazily(zone))
+                        return false;
+
+                    continue;
+                }
+
+                lock (mesh)
+                {
+                    if (!mesh.Retired)
+                    {
+                        mesh.Leases++;
+                        mesh.LastUsedMs = Environment.TickCount64;
+                        return true;
+                    }
+                }
+            }
+
+            mesh = null;
+            return false;
+        }
+
+        private static void Release(ZoneMesh mesh)
+        {
+            lock (mesh)
+            {
+                mesh.Leases--;
+                mesh.LastUsedMs = Environment.TickCount64;
+            }
+        }
+
+        /// <summary>A lazily loaded zone's doors register here until the mesh exists, then get their polygons and flags.</summary>
+        private static void ApplyPendingDoors(Zone zone)
+        {
+            lock (_doorPolyRefsLock)
+            {
+                if (!_pendingDoors.Remove(zone.ID, out List<GameDoorBase> doors))
+                    return;
+
+                foreach (GameDoorBase door in doors)
+                {
+                    ulong[] polyRefs = GetNearestPolys(zone, new(door.X, door.Y, door.Z), _doorMask, DOOR_POLY_LIMIT);
+
+                    if (polyRefs.Length == 0)
+                    {
+                        if (log.IsWarnEnabled)
+                            log.Warn($"Door {door.DoorId} ({door.Name}) found no navmesh polygons in zone {zone.ID} when its mesh loaded.");
+
+                        continue;
+                    }
+
+                    _doorPolyRefs[door] = polyRefs;
+                    UpdateDoorFlags(zone, door);
+                }
+            }
+        }
+
+        /// <summary>Frees a zone's mesh when no query holds it (or at once with force). False if it is still in use.</summary>
+        private static bool Retire(ZoneMesh mesh, bool force = false)
+        {
+            ushort id = mesh.Zone.ID;
+
+            lock (mesh)
+            {
+                if (mesh.Retired || (mesh.Leases != 0 && !force))
+                    return false;
+
+                // Inside the lock: no query can start on this mesh, and the pool of queries built on it is gone before
+                // any new mesh for the zone can be read.
+                mesh.Retired = true;
+                _meshes.TryRemove(new KeyValuePair<ushort, ZoneMesh>(id, mesh));
+
+                if (_queryPools.TryRemove(id, out ZoneQueries queries))
+                    queries.Retire();
+            }
+
+            if (_lazyLoad)
+            {
+                // The runtime door flags lived in the freed mesh: park the doors until the next load re-applies them.
+                lock (_doorPolyRefsLock)
+                {
+                    List<GameDoorBase> zoneDoors = null;
+
+                    foreach (GameDoorBase door in _doorPolyRefs.Keys)
+                    {
+                        if (door.CurrentZone != mesh.Zone)
+                            continue;
+
+                        (zoneDoors ??= new()).Add(door);
+                    }
+
+                    if (zoneDoors != null)
+                    {
+                        foreach (GameDoorBase door in zoneDoors)
+                            _doorPolyRefs.Remove(door);
+
+                        if (!_pendingDoors.TryGetValue(id, out List<GameDoorBase> pending))
+                            _pendingDoors[id] = pending = new();
+
+                        pending.AddRange(zoneDoors);
+                    }
+                }
+            }
+
+            NavigationGeometryRevision.Changed(mesh.Zone);
+            FreeNavMesh(mesh.Ptr);
+            return true;
+        }
+
+        private static void SweepIdle()
+        {
+            try
+            {
+                long idleMs = Math.Max(1, NavmeshProperties.NAVMESH_IDLE_UNLOAD_MINUTES) * 60_000L;
+                long now = Environment.TickCount64;
+                int freed = 0;
+
+                foreach (ZoneMesh mesh in _meshes.Values)
+                {
+                    if (_lazyLoad && now - Volatile.Read(ref mesh.LastUsedMs) >= idleMs && Retire(mesh))
+                        freed++;
+                }
+
+                if (NavmeshProperties.NAVMESH_TILE_STREAMING)
+                    SweepIdleTiles();
+
+                if (freed > 0 && log.IsInfoEnabled)
+                    log.Info($"Freed {freed} idle NavMeshes ({_meshes.Count} zones still loaded)");
+            }
+            catch (Exception e)
+            {
+                if (log.IsErrorEnabled)
+                    log.Error("Navmesh idle sweep failed", e);
+            }
+        }
+
+        /// <summary>Tile streaming: frees tiles nobody has queried for navmesh_tile_idle_seconds, zone by zone.</summary>
+        private static void SweepIdleTiles()
+        {
+            int maxIdle = Math.Max(30, NavmeshProperties.NAVMESH_TILE_IDLE_SECONDS);
+            int freedTiles = 0;
+            long tilesLoaded = 0, bytesLoaded = 0;
+            Span<long> stats = stackalloc long[5];
+
+            foreach (ZoneMesh mesh in _meshes.Values)
+            {
+                // A lease that leaves LastUsedMs alone: this sweep must not keep an idle zone's mesh alive.
+                lock (mesh)
+                {
+                    if (mesh.Retired)
+                        continue;
+
+                    mesh.Leases++;
+                }
+
+                try
+                {
+                    freedTiles += SweepNavMeshTiles(mesh.Ptr, maxIdle);
+
+                    if (GetNavStreamStats(mesh.Ptr, stats))
+                    {
+                        tilesLoaded += stats[1];
+                        bytesLoaded += stats[2];
+                    }
+                }
+                finally
+                {
+                    lock (mesh)
+                        mesh.Leases--;
+                }
+            }
+
+            if (log.IsInfoEnabled)
+                log.Info($"Navmesh tiles: {tilesLoaded} in memory ({bytesLoaded / 1048576} MB), {freedTiles} idle ones freed.");
+        }
+
         public static void UnloadNavMesh(Zone zone)
         {
-            if (!_navmeshPtrs.TryGetValue(zone.ID, out nint ptr))
+            if (!_meshes.TryGetValue(zone.ID, out ZoneMesh mesh))
                 return;
 
             zone.IsPathfindingEnabled = false;
-            NavigationGeometryRevision.Changed(zone);
-            if (_queryPools.TryRemove(zone.ID, out ZoneQueries queries))
-                queries.Retire();
-            FreeNavMesh(ptr);
-            _navmeshPtrs.Remove(zone.ID);
+            Retire(mesh, force: true);
         }
 
         public override void Stop()
         {
+            _sweeper?.Dispose();
+            _sweeper = null;
+
             foreach (ushort zoneId in _queryPools.Keys)
                 if (_queryPools.TryRemove(zoneId, out ZoneQueries queries))
                     queries.Retire();
 
-            foreach (nint ptr in _navmeshPtrs.Values)
-                FreeNavMesh(ptr);
+            foreach (ZoneMesh mesh in _meshes.Values)
+                FreeNavMesh(mesh.Ptr);
 
-            _navmeshPtrs.Clear();
+            _meshes.Clear();
         }
 
         public override bool RegisterDoor(GameDoorBase door)
         {
-            const int MAX_DOOR_POLYS = 12;
+            const int MAX_DOOR_POLYS = DOOR_POLY_LIMIT;
 
             Zone zone = door.CurrentZone;
 
             if (zone == null)
                 return false;
+
+            if (_lazyLoad && _lazyAvailable.ContainsKey(zone.ID))
+            {
+                // Do not read a whole zone's mesh just to register one door: wait for the zone's first query.
+                lock (_doorPolyRefsLock)
+                {
+                    if (!_meshes.ContainsKey(zone.ID))
+                    {
+                        if (!_pendingDoors.TryGetValue(zone.ID, out List<GameDoorBase> pending))
+                            _pendingDoors[zone.ID] = pending = new();
+
+                        if (!pending.Contains(door))
+                            pending.Add(door);
+
+                        return true;
+                    }
+                }
+            }
 
             ulong[] polyRefs = GetNearestPolys(zone, new(door.X, door.Y, door.Z), _doorMask, MAX_DOOR_POLYS);
 
@@ -387,10 +732,23 @@ namespace DOL.GS
             lock (_doorPolyRefsLock)
             {
                 if (!_doorPolyRefs.TryGetValue(door, out polyRef))
-                    return false;
+                    return _pendingDoors.TryGetValue(zone.ID, out List<GameDoorBase> pending) && pending.Contains(door); // Applied when its mesh loads.
             }
 
-            bool updated = TryGetMeshPtr(zone, out nint meshPtr) && UpdateDoorFlags(meshPtr, polyRef, door);
+            if (!TryAcquire(zone, out ZoneMesh mesh))
+                return false;
+
+            bool updated;
+
+            try
+            {
+                updated = UpdateDoorFlags(mesh.Ptr, polyRef, door);
+            }
+            finally
+            {
+                Release(mesh);
+            }
+
             if (updated) NavigationGeometryRevision.Changed(zone);
             return updated;
         }
@@ -405,19 +763,21 @@ namespace DOL.GS
             return (status & EDtStatus.DT_SUCCESS) != 0;
         }
 
-        private static bool TryGetMeshPtr(Zone zone, out nint ptr)
-        {
-            ptr = default;
-            if (zone == null) return false;
-            return _navmeshPtrs.TryGetValue(zone.ID, out ptr);
-        }
-
         private static QueryLease RentQuery(Zone zone)
         {
-            if (!TryGetMeshPtr(zone, out nint ptr))
+            if (!TryAcquire(zone, out ZoneMesh mesh))
                 return default;
-            ZoneQueries pool = _queryPools.GetOrAdd(zone.ID, static _ => new());
-            return new(pool, pool.Rent(ptr));
+
+            try
+            {
+                ZoneQueries pool = _queryPools.GetOrAdd(zone.ID, static _ => new());
+                return new(pool, pool.Rent(mesh.Ptr), mesh);
+            }
+            catch
+            {
+                Release(mesh);
+                throw;
+            }
         }
 
         public override PathfindingResult GetPathStraight(Zone zone, Vector3 start, Vector3 end, EDtPolyFlags[] filters, Span<WrappedPathfindingNode> destination)
@@ -741,7 +1101,7 @@ namespace DOL.GS
 
         public override bool HasNavmesh(Zone zone)
         {
-            return zone != null && _navmeshPtrs.ContainsKey(zone.ID);
+            return zone != null && (_meshes.ContainsKey(zone.ID) || (_lazyLoad && _lazyAvailable.ContainsKey(zone.ID)));
         }
 
         public override bool IsAvailable => true;

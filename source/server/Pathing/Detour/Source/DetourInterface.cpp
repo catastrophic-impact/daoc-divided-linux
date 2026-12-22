@@ -1,4 +1,5 @@
 #include "DetourInterface.hpp"
+#include "NavStream.hpp"
 #include <cfloat>
 #include <cstdint>
 #include <cstdio>
@@ -19,6 +20,19 @@ struct RAII
 	RAII(std::function<void()> cleaner) : cleaner(cleaner) {}
 	~RAII() { this->cleaner(); }
 };
+
+
+// Tile streaming (see NavStream.hpp): each query first makes sure the tiles around its points are loaded and holds the
+// mesh's shared lock until it returns. Meshes that are not streaming are not affected.
+static inline void BoxOf(const float* a, const float* b, float* mn, float* mx)
+{
+	for (int i = 0; i < 3; i++) { mn[i] = a[i] < b[i] ? a[i] : b[i]; mx[i] = a[i] < b[i] ? b[i] : a[i]; }
+}
+static inline void BoxAround(const float* c, const float* ext, float* mn, float* mx)
+{
+	for (int i = 0; i < 3; i++) { mn[i] = c[i] - ext[i]; mx[i] = c[i] + ext[i]; }
+}
+#define NAV_STREAM_GUARD(query, mn, mx, pad) NavStreamGuard _navGuard((query)->getAttachedNavMesh(), (mn), (mx), (pad))
 
 // missing from Detour?
 struct dtNavMeshSetHeader
@@ -85,7 +99,10 @@ DLLEXPORT bool LoadNavMesh(char const *file, dtNavMesh **const mesh)
 DLLEXPORT bool FreeNavMesh(dtNavMesh *meshPtr)
 {
 	if (meshPtr)
+	{
+		NavStreamForget(meshPtr);
 		dtFreeNavMesh(meshPtr);
+	}
 	return true;
 }
 
@@ -109,7 +126,7 @@ DLLEXPORT bool FreeNavMeshQuery(dtNavMeshQuery *queryPtr)
 	return true;
 }
 
-DLLEXPORT dtStatus PathStraight(dtNavMeshQuery *query, float start[], float end[], float polyPickExt[], dtPolyFlags queryFilter[], dtStraightPathOptions pathOptions, int *pointCount, float *pointBuffer, dtPolyFlags *pointFlags)
+static dtStatus PathStraightImpl(dtNavMeshQuery *query, float start[], float end[], float polyPickExt[], dtPolyFlags queryFilter[], dtStraightPathOptions pathOptions, int *pointCount, float *pointBuffer, dtPolyFlags *pointFlags)
 {
 	*pointCount = 0;
 
@@ -169,8 +186,31 @@ DLLEXPORT dtStatus PathStraight(dtNavMeshQuery *query, float start[], float end[
 	return status;
 }
 
+
+// A streamed mesh holds only the tiles around the query: try a narrow box first, then wider ones while the path is
+// missing or partial (a route that bends around a wall can leave the narrow box). Whole meshes answer on the first try.
+DLLEXPORT dtStatus PathStraight(dtNavMeshQuery *query, float start[], float end[], float polyPickExt[], dtPolyFlags queryFilter[], dtStraightPathOptions pathOptions, int *pointCount, float *pointBuffer, dtPolyFlags *pointFlags)
+{
+	float mn[3], mx[3];
+	BoxOf(start, end, mn, mx);
+	if (!NavStreamFor(query->getAttachedNavMesh()))
+		return PathStraightImpl(query, start, end, polyPickExt, queryFilter, pathOptions, pointCount, pointBuffer, pointFlags);
+
+	static const int pads[] = {2, 8, 32};
+	dtStatus status = DT_FAILURE;
+	for (int pad : pads)
+	{
+		NAV_STREAM_GUARD(query, mn, mx, pad);
+		status = PathStraightImpl(query, start, end, polyPickExt, queryFilter, pathOptions, pointCount, pointBuffer, pointFlags);
+		if (dtStatusSucceed(status) && (status & DT_PARTIAL_RESULT) == 0)
+			break;
+	}
+	return status;
+}
+
 DLLEXPORT dtStatus MoveAlongSurface(dtNavMeshQuery* query, float start[], float end[], float polyPickExt[], dtPolyFlags queryFilter[], float* outputVector)
 {
+	float mn[3], mx[3]; BoxOf(start, end, mn, mx); NAV_STREAM_GUARD(query, mn, mx, 1);
 	dtQueryFilter filter;
 	filter.setIncludeFlags(queryFilter[0]);
 	filter.setExcludeFlags(queryFilter[1]);
@@ -188,6 +228,7 @@ DLLEXPORT dtStatus MoveAlongSurface(dtNavMeshQuery* query, float start[], float 
 // Opt-in bot ground planning. Preserve the original 2D API for all other callers.
 DLLEXPORT dtStatus MoveAlongSurfaceGrounded(dtNavMeshQuery* query, float start[], float end[], float polyPickExt[], dtPolyFlags queryFilter[], float* outputVector)
 {
+	float mn[3], mx[3]; BoxOf(start, end, mn, mx); NAV_STREAM_GUARD(query, mn, mx, 1);
 	dtQueryFilter filter;
 	filter.setIncludeFlags(queryFilter[0]);
 	filter.setExcludeFlags(queryFilter[1]);
@@ -232,6 +273,7 @@ float frand()
 
 DLLEXPORT dtStatus FindRandomPointAroundCircle(dtNavMeshQuery *query, float center[], float radius, float polyPickExt[], dtPolyFlags queryFilter[], float *outputVector)
 {
+	float rext[3] = {radius, radius, radius}; float mn[3], mx[3]; BoxAround(center, rext, mn, mx); NAV_STREAM_GUARD(query, mn, mx, 1);
 	dtQueryFilter filter;
 	filter.setIncludeFlags(queryFilter[0]);
 	filter.setExcludeFlags(queryFilter[1]);
@@ -247,6 +289,7 @@ DLLEXPORT dtStatus FindRandomPointAroundCircle(dtNavMeshQuery *query, float cent
 
 DLLEXPORT dtStatus FindClosestPoint(dtNavMeshQuery *query, float center[], float polyPickExt[], dtPolyFlags queryFilter[], float *outputVector)
 {
+	float mn[3], mx[3]; BoxAround(center, polyPickExt, mn, mx); NAV_STREAM_GUARD(query, mn, mx, 1);
 	dtQueryFilter filter;
 	filter.setIncludeFlags(queryFilter[0]);
 	filter.setExcludeFlags(queryFilter[1]);
@@ -259,6 +302,7 @@ DLLEXPORT dtStatus FindClosestPoint(dtNavMeshQuery *query, float center[], float
 
 DLLEXPORT dtStatus FindClosestPointInBox(dtNavMeshQuery *query, float boxCenter[], float boxExtents[], float referencePos[], dtPolyFlags queryFilter[], float *outputVector)
 {
+	float mn[3], mx[3]; BoxAround(boxCenter, boxExtents, mn, mx); NAV_STREAM_GUARD(query, mn, mx, 1);
 	const int MAX_POLYS = 32; // This limit can easily be reached, but this function shouldn't be used for large boxes.
 
 	dtQueryFilter filter;
@@ -330,6 +374,7 @@ DLLEXPORT dtStatus FindClosestPointInBox(dtNavMeshQuery *query, float boxCenter[
 
 DLLEXPORT dtStatus HasLineOfSight(dtNavMeshQuery* query, float start[], float end[], float polyPickExt[], dtPolyFlags queryFilter[], bool *hasLos, float *outputVector)
 {
+	float mn[3], mx[3]; BoxOf(start, end, mn, mx); NAV_STREAM_GUARD(query, mn, mx, 1);
 	dtQueryFilter filter;
 	filter.setIncludeFlags(queryFilter[0]);
 	filter.setExcludeFlags(queryFilter[1]);
@@ -356,6 +401,7 @@ DLLEXPORT dtStatus HasLineOfSight(dtNavMeshQuery* query, float start[], float en
 
 DLLEXPORT dtStatus UpdateFlags(dtNavMesh* navMesh, dtPolyRef polyRefs[], int polyCount, unsigned short flagsToRemove, unsigned short flagsToAdd)
 {
+	NavStreamPin(navMesh, polyRefs, polyCount); // door state lives in the loaded tile: keep it there
 	if (polyCount <= 0)
 		return DT_SUCCESS;
 
@@ -393,6 +439,7 @@ DLLEXPORT dtStatus UpdateFlags(dtNavMesh* navMesh, dtPolyRef polyRefs[], int pol
 
 DLLEXPORT dtStatus GetPolyAt(dtNavMeshQuery *query, float center[], float polyPickExt[], dtPolyFlags queryFilter[], dtPolyRef polyRef[], float *point)
 {
+	float mn[3], mx[3]; BoxAround(center, polyPickExt, mn, mx); NAV_STREAM_GUARD(query, mn, mx, 1);
 	dtQueryFilter filter;
 	filter.setIncludeFlags(queryFilter[0]);
 	filter.setExcludeFlags(queryFilter[1]);
@@ -401,6 +448,7 @@ DLLEXPORT dtStatus GetPolyAt(dtNavMeshQuery *query, float center[], float polyPi
 
 DLLEXPORT dtStatus GetPolysInBox(dtNavMeshQuery *query, float center[], float polyPickExt[], dtPolyFlags queryFilter[], dtPolyRef polyRefs[], int *polyCount, int maxPolys)
 {
+	float mn[3], mx[3]; BoxAround(center, polyPickExt, mn, mx); NAV_STREAM_GUARD(query, mn, mx, 1);
 	dtQueryFilter filter;
 	filter.setIncludeFlags(queryFilter[0]);
 	filter.setExcludeFlags(queryFilter[1]);

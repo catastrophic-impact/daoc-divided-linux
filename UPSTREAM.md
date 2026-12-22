@@ -50,6 +50,7 @@ Find them with `grep -rn "daoc-divided-linux:" source`. Everything else we added
 | `AutonomousPopulationController.cs` | load governor holds logins; bracket bots are not ramped in; `QueueLogin` |
 | `LoginRequestHandler.cs` | `NewAccountPrivLevelProvider` (admin roles from `config/admins.json`) |
 | `LoginRequestHandler.cs` (2nd edit) | login takeover: a new login for an account ends its old session at once (`GameClient.LinkDeathQuit()`) instead of denying with "already logged in" / "in logout procedure" for up to 60 s.|
+| `LocalPathfindingMgr.cs`, `BotReleaseBindPoints.cs`, `DetourInterface.cpp/.hpp` | navmesh tile streaming (off by default; `navmesh_tile_streaming`): `LocalPathfindingMgr.ReadMesh` picks the streaming loader, every native query export takes a `NavStreamGuard` first, `BotReleaseBindPoints` resolves binds lazily. New files: `NavStream.cpp/.hpp`, `NavmeshProperties.cs`. Large edits in `LocalPathfindingMgr.cs`: after a sync re-apply from branch `feature/navmesh-streaming` (3-way diff) and keep the CRLF/LF mix of `DetourInterface.cpp` |
 | `ConsoleStart.cs`, `CoreServer.csproj`, `DOLLinux.sln` | admin host and Linux build |
 | `AutonomousBotGoalPolicy.cs` | exposes `FilePath` and adds `Apply()` for the admin goals editor |
 | `AutonomousBotSchedule.cs` | "no players, no bots" (`BotPresence`) |
