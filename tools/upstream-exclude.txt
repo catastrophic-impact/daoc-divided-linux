@@ -30,3 +30,8 @@ START WORLD EDITOR.cmd
 DEVELOPMENT - START HERE.md
 # upstream's CI (we dropped it)
 .github
+
+# rule 11: never a code of conduct (and rule 10: no workflows, see .github above)
+CODE_OF_CONDUCT.md
+CODE-OF-CONDUCT.md
+docs/CODE_OF_CONDUCT.md

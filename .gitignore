@@ -54,3 +54,7 @@ playtest-reports/
 /tools/wayback-fetch/out/
 # Thread jobs generated on the PC from fetched listings (third-party thread titles).
 /tools/wayback-fetch/jobs/a*-threads.json
+
+# local-only notes and AI rules (never committed)
+CLAUDE.md
+/devnotes/
