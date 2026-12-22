@@ -52,5 +52,23 @@ namespace DOL.UnitTests
                 new[] { new Song(1, 0, 0, 5000), new Song(2, 0, 2000, 0) }), Is.Zero);
             Assert.That(BotSongTwistPolicy.Choose(1, 0, new[] { new Song(1, 0, 0, 0) }), Is.EqualTo(1));
         }
+
+        // DR-607: a combat flag dropping for a moment between targets must not bring the songs back mid-fight.
+        [Test]
+        public void FightPostureOutlastsAShortGapInCombat()
+        {
+            const long seen = 100_000;
+            Assert.That(BotSongTwistPolicy.HoldsFightPosture(true, seen, seen), Is.True);
+            Assert.That(BotSongTwistPolicy.HoldsFightPosture(false, seen + 500, seen), Is.True);
+            Assert.That(BotSongTwistPolicy.HoldsFightPosture(false, seen + BotSongTwistPolicy.FightPostureHoldMilliseconds - 1, seen), Is.True);
+        }
+
+        [Test]
+        public void SongsComeBackOnceTheFightIsReallyOver()
+        {
+            const long seen = 100_000;
+            Assert.That(BotSongTwistPolicy.HoldsFightPosture(false, seen + BotSongTwistPolicy.FightPostureHoldMilliseconds, seen), Is.False);
+            Assert.That(BotSongTwistPolicy.HoldsFightPosture(false, seen, 0), Is.False, "never fought");
+        }
     }
 }

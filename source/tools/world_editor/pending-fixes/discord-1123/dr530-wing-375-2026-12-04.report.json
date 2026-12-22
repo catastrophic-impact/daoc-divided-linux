@@ -1,0 +1,179 @@
+{
+ "zone": "Lost Passages",
+ "floor_points": 854,
+ "spots": 183,
+ "spawns": 17,
+ "bosses": [
+  "Arch Summoner Sayl"
+ ],
+ "unplaced": [
+  "Disturbed Possessor",
+  "Disturbed Artificer",
+  "Disturbed Blade Dancer",
+  "Disturbed Gladiator",
+  "Disturbed Prodigy",
+  "Ferocious Hero",
+  "Ferocious Master Marksman",
+  "Ferocious Mind Weaver",
+  "Ferocious Paragon",
+  "Obstinate Consul",
+  "Obstinate Mystagogue"
+ ],
+ "deepest_walk": 20474,
+ "spawn_list": [
+  {
+   "name": "Ferocious Armigerant",
+   "at": [
+    36864,
+    38592,
+    18292
+   ],
+   "walk": 311
+  },
+  {
+   "name": "Ferocious Armigerant",
+   "at": [
+    37248,
+    39552,
+    18268
+   ],
+   "walk": 1349
+  },
+  {
+   "name": "Ferocious Armigerant",
+   "at": [
+    33590,
+    39056,
+    17701
+   ],
+   "walk": 3862
+  },
+  {
+   "name": "Ferocious Armigerant",
+   "at": [
+    31104,
+    38784,
+    17410
+   ],
+   "walk": 6293
+  },
+  {
+   "name": "Obstinate Duelist",
+   "at": [
+    30736,
+    37155,
+    17519
+   ],
+   "walk": 7631
+  },
+  {
+   "name": "Obstinate Duelist",
+   "at": [
+    29760,
+    37440,
+    17382
+   ],
+   "walk": 8637
+  },
+  {
+   "name": "Obstinate Duelist",
+   "at": [
+    29760,
+    40896,
+    17124
+   ],
+   "walk": 9277
+  },
+  {
+   "name": "Obstinate Duelist",
+   "at": [
+    28768,
+    36538,
+    17426
+   ],
+   "walk": 10232
+  },
+  {
+   "name": "Obstinate Master Archer",
+   "at": [
+    32256,
+    33792,
+    18301
+   ],
+   "walk": 10925
+  },
+  {
+   "name": "Obstinate Master Archer",
+   "at": [
+    31011,
+    33082,
+    18268
+   ],
+   "walk": 11533
+  },
+  {
+   "name": "Obstinate Master Archer",
+   "at": [
+    30140,
+    43690,
+    16540
+   ],
+   "walk": 12347
+  },
+  {
+   "name": "Obstinate Master Archer",
+   "at": [
+    25213,
+    37014,
+    16509
+   ],
+   "walk": 13360
+  },
+  {
+   "name": "Obstinate Valorant",
+   "at": [
+    31335,
+    44862,
+    16542
+   ],
+   "walk": 14129
+  },
+  {
+   "name": "Obstinate Valorant",
+   "at": [
+    30409,
+    45978,
+    16546
+   ],
+   "walk": 14692
+  },
+  {
+   "name": "Obstinate Valorant",
+   "at": [
+    24257,
+    38677,
+    16574
+   ],
+   "walk": 15247
+  },
+  {
+   "name": "Obstinate Valorant",
+   "at": [
+    29270,
+    47248,
+    16521
+   ],
+   "walk": 16411
+  },
+  {
+   "name": "Arch Summoner Sayl",
+   "named": true,
+   "at": [
+    29376,
+    51840,
+    15586
+   ],
+   "walk": 20474
+  }
+ ]
+}

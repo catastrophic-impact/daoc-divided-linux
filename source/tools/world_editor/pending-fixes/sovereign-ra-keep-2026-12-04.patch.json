@@ -1,0 +1,62 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-05T12:35:02.386995+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Ability",
+   "key": 414,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "AbilityID": 414,
+    "KeyName": "Modern_SovereignMasteryOfMagery",
+    "Name": "Mastery of Magery",
+    "InternalID": 3055,
+    "Description": "Additional effectiveness of magical damage: 2/3/4/6/8/10/12/14/16%.",
+    "IconID": 0,
+    "Implementation": "DOL.GS.RealmAbilities.ModernSovereignMasteryOfMagery",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 415,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "AbilityID": 415,
+    "KeyName": "Modern_SovereignStaticTempest",
+    "Name": "Static Tempest",
+    "InternalID": 3056,
+    "Description": "Targeted storm, 360 radius, lasting 15/20/25/30/35 seconds. Every 5 seconds enemies inside are stunned for 3 seconds (unresistable).",
+    "IconID": 3031,
+    "Implementation": "DOL.GS.RealmAbilities.ModernSovereignStaticTempest",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "40cabdd1-7432-49c9-82ef-00909068b14e",
+   "op": "update",
+   "before": {
+    "AbilityKey": "AtlasOF_MasteryOfMagery"
+   },
+   "after": {
+    "AbilityKey": "Modern_SovereignMasteryOfMagery"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "b95b2882-4bb5-4a60-9df4-71c8481c32cd",
+   "op": "update",
+   "before": {
+    "AbilityKey": "AtlasOF_StaticTempest"
+   },
+   "after": {
+    "AbilityKey": "Modern_SovereignStaticTempest"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

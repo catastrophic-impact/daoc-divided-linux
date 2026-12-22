@@ -234,6 +234,14 @@ namespace DOL.GS
                    $"TeleportCount={teleportCount}";
         }
 
+        public static short SwimMaxSpeed(short landMaxSpeed, int waterSpeedPercent)
+        {
+            if (waterSpeedPercent <= 0)
+                return landMaxSpeed;
+
+            return (short) Math.Min(short.MaxValue, landMaxSpeed * (100 + waterSpeedPercent) / 100);
+        }
+
         private short GetCachedPlayerMaxSpeed()
         {
             long now = GameLoop.GameLoopTime;
@@ -241,6 +249,12 @@ namespace DOL.GS
             if (_cachedMaxSpeedTime != now)
             {
                 _cachedMaxSpeed = _player.Steed?.MaxSpeed ?? _player.MaxSpeed;
+
+                // DR-520: the client adds the water speed bonus (water breathing spells, Mastery of Water) while swimming,
+                // so the land max speed alone made a buffed swimmer look like a speed hack and pulled them back.
+                if (_player.Steed == null && _player.IsSwimming)
+                    _cachedMaxSpeed = SwimMaxSpeed(_cachedMaxSpeed, _player.GetModified(eProperty.WaterSpeed));
+
                 _cachedMaxSpeedTime = now;
             }
 

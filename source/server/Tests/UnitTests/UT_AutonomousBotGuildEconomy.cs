@@ -3,6 +3,8 @@ using System.Linq;
 using System.Reflection;
 using System.Runtime.CompilerServices;
 using DOL.Database;
+using DOL.Events;
+using DOL.GS.PacketHandler;
 using DOL.GS.ServerProperties;
 using NUnit.Framework;
 using Economy = DOL.GS.AutonomousBotGuildEconomy;
@@ -97,42 +99,57 @@ namespace DOL.GS.Tests
                 Assert.That(Economy.BuffFor(BotGuildCharter.Social, false, false, false), Is.EqualTo(Guild.eBonusType.None));
             });
         }
-        // ---- Living Server 1.1.2: gamebots in a player's guild, realm rank merit (owner 2026-11-03, a r/daoc report) ----
 
-        [TestCase(1, 0)] [TestCase(9, 0)]
-        [TestCase(10, 0)] [TestCase(20, 0)] [TestCase(40, 0)]   // RR2-RR5 L0 earn nothing, as GuildEvents.RealmRankUp
-        [TestCase(11, 9)] [TestCase(19, 9)]                      // RR2L1-L9: (3 x 1)^2
-        [TestCase(21, 36)] [TestCase(45, 144)]
-        [TestCase(50, 225)] [TestCase(51, 225)]                  // RR6L0 is the first round rank that counts
-        [TestCase(61, 324)] [TestCase(100, 900)]
-        public void MeritForRealmLevel_MatchesGuildEventsRealmRankUp(int realmLevel, int expected)
+        [TestCase(0, 0)]
+        [TestCase(9, 0)]
+        [TestCase(10, 3)]
+        [TestCase(11, 0)]
+        [TestCase(20, 12)]
+        [TestCase(40, 48)]
+        [TestCase(41, 0)]
+        [TestCase(50, 75)]
+        [TestCase(60, 108)]
+        [TestCase(61, 0)]
+        [TestCase(100, 300)]
+        public void MeritForRealmLevel_OnlyNewRanksEarnMerit(int realmLevel, int expected)
         {
             Assert.That(Economy.MeritForRealmLevel(realmLevel), Is.EqualTo(expected));
-            Assert.That(Economy.MeritForRealmLevel(realmLevel), Is.EqualTo(GuildEventsRealmRankUp(realmLevel)));
         }
 
-        // GuildEvents.RealmRankUp as written, for one realm level reached.
-        private static int GuildEventsRealmRankUp(int realmLevel)
+        private sealed class Member : GamePlayer
         {
-            if (realmLevel % 10 == 0)
-                return realmLevel > 45 ? (int)System.Math.Pow(3 * (realmLevel / 10 + 1 - 1), 2) : 0;
-            if (realmLevel > 60 || realmLevel > 10)
-                return (int)System.Math.Pow(3 * ((int)System.Math.Floor(realmLevel * 0.1) + 1 - 1), 2);
-            return 0;
+            private Member() : base(null, null) { }
+            public override int RealmLevel { get; set; }
+            public override bool IsEligibleToGiveMeritPoints { get; set; }
+            public override IPacketLib Out => new BotDummyPacketLib();
         }
 
         [Test]
-        public void MeritForRealmLevel_EveryRealmLevelMatchesGuildEvents()
+        public void PlayerEarnsMeritOnlyOnEligibleRankChanges()
         {
-            for (int realmLevel = 0; realmLevel <= 130; realmLevel++)
-                Assert.That(Economy.MeritForRealmLevel(realmLevel), Is.EqualTo(GuildEventsRealmRankUp(realmLevel)), $"realm level {realmLevel}");
+            var player = (Member)RuntimeHelpers.GetUninitializedObject(typeof(Member));
+            player.ObjectState = GameObject.eObjectState.Inactive;
+            player.Guild = TestGuild("ranks", false, 0);
+            player.IsEligibleToGiveMeritPoints = true;
+            player.RealmLevel = 40;
+            GuildEventHandler.RealmRankUp(GamePlayerEvent.RRLevelUp, player, null);
+            Assert.That(player.Guild.MeritPoints, Is.EqualTo(48));
+
+            player.RealmLevel = 41;
+            GuildEventHandler.RealmRankUp(GamePlayerEvent.RLLevelUp, player, null);
+            Assert.That(player.Guild.MeritPoints, Is.EqualTo(48));
+
+            player.IsEligibleToGiveMeritPoints = false;
+            player.RealmLevel = 50;
+            GuildEventHandler.RealmRankUp(GamePlayerEvent.RRLevelUp, player, null);
+            Assert.That(player.Guild.MeritPoints, Is.EqualTo(48));
         }
 
         [Test]
-        public void MeritForRealmLevels_OneAwardPerRealmLevelGained()
+        public void MeritForRealmLevels_OneAwardPerRankCrossed()
         {
-            Assert.That(Economy.MeritForRealmLevels(10, 12), Is.EqualTo(9 + 9));
-            Assert.That(Economy.MeritForRealmLevels(49, 51), Is.EqualTo(225 + 225));
+            Assert.That(Economy.MeritForRealmLevels(10, 12), Is.Zero);
+            Assert.That(Economy.MeritForRealmLevels(39, 51), Is.EqualTo(48 + 75));
             Assert.That(Economy.MeritForRealmLevels(0, 9), Is.Zero);
             Assert.That(Economy.MeritForRealmLevels(30, 30), Is.Zero);
             Assert.That(Economy.MeritForRealmLevels(31, 30), Is.Zero);
@@ -201,10 +218,10 @@ namespace DOL.GS.Tests
         {
             Guild guild = TestGuild("player", true, 10);
             Assert.That(Economy.AwardMerit(guild, Economy.MeritForLevels(49, 50) + Economy.MeritForRealmLevels(49, 50)), Is.True);
-            Assert.That(guild.MeritPoints, Is.EqualTo(250 + 225));
+            Assert.That(guild.MeritPoints, Is.EqualTo(250 + 75));
             Assert.That(Economy.AwardMerit(guild, 0), Is.False);
             Assert.That(Economy.AwardMerit(null, 10), Is.False);
-            Assert.That(guild.MeritPoints, Is.EqualTo(475));
+            Assert.That(guild.MeritPoints, Is.EqualTo(325));
         }
 
         [Test]

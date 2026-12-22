@@ -1,0 +1,119 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-04T22:32:00.886808+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Spell",
+   "key": "11237",
+   "op": "update",
+   "before": {
+    "Power": -10
+   },
+   "after": {
+    "Power": -20
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "11239",
+   "op": "update",
+   "before": {
+    "Power": -10
+   },
+   "after": {
+    "Power": -20
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "11240",
+   "op": "update",
+   "before": {
+    "Power": -10
+   },
+   "after": {
+    "Power": -20
+   }
+  },
+  {
+   "table": "SpellXCustomValues",
+   "key": 871204001,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 77479,
+    "KeyName": "PulseLifetime",
+    "Value": "1200",
+    "CustomParamID": 871204001,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "SpellXCustomValues",
+   "key": 871204002,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 77480,
+    "KeyName": "PulseLifetime",
+    "Value": "1200",
+    "CustomParamID": 871204002,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "SpellXCustomValues",
+   "key": 871204003,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 77481,
+    "KeyName": "PulseLifetime",
+    "Value": "1200",
+    "CustomParamID": 871204003,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "SpellXCustomValues",
+   "key": 871204004,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 77482,
+    "KeyName": "PulseLifetime",
+    "Value": "1200",
+    "CustomParamID": 871204004,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "SpellXCustomValues",
+   "key": 871204005,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 77483,
+    "KeyName": "PulseLifetime",
+    "Value": "1200",
+    "CustomParamID": 871204005,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "SpellXCustomValues",
+   "key": 871204006,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 77484,
+    "KeyName": "PulseLifetime",
+    "Value": "1200",
+    "CustomParamID": 871204006,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

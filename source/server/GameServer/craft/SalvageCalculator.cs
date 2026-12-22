@@ -166,7 +166,6 @@ namespace DOL.GS.SalvageCalc
             Yield.Count = 0;
 
             int ObjectType = Item.Object_Type;
-            string Description = Item.Description;
             int ItemType = Item.Item_Type;
             int Extension = (int)Item.SalvageExtension;
 
@@ -2304,14 +2303,8 @@ namespace DOL.GS.SalvageCalc
 
                 Yield.Count = (int) (Yield.Count * Properties.SALVAGE_YIELD_MULTIPLIER);
 
-                #region AtlasROGs
-                
-                if (Description.Contains("Atlas ROG"))
-                {
+                if (Salvage.HasFixedAtlasYield(Item))
                     Yield.Count = 2;
-                }
-                
-                #endregion
             return Yield;
         }
 

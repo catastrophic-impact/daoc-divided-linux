@@ -7,6 +7,7 @@ using System.Reflection;
 using System.Runtime.CompilerServices;
 using System.Text.Json;
 using DOL.Database;
+using DOL.Database.Handlers;
 using DOL.GS;
 using DOL.GS.Database;
 using DOL.GS.PlayerClass;
@@ -37,7 +38,17 @@ namespace DOL.UnitTests
         }
         private sealed class Server : GameServer
         {
-            protected override IObjectDatabase DataBaseImpl => Empty;
+            protected override IObjectDatabase DataBaseImpl => m_database ?? Empty;
+
+            public void FinishSaves(IObjectDatabase database, Action saveWorld, bool hasWorldTimer)
+            {
+                m_database = database;
+                if (hasWorldTimer)
+                    m_timer = new System.Threading.Timer(_ => { });
+                else
+                    saveWorld(); // Simulate writes already pending before the timer was installed.
+                FinishDatabaseSaves(hasWorldTimer ? saveWorld : null);
+            }
             protected override GS.ServerRules.IServerRules ServerRulesImpl => new GS.ServerRules.NormalServerRules();
         }
         private GameServer _previous;
@@ -257,6 +268,17 @@ namespace DOL.UnitTests
             Assert.That(credited, Is.SameAs(accountCompanion ? bot : owner));
         }
 
+        [Test]
+        public void SpawnHelperOfALevel255PlayerIsShownAtMost50()
+        {
+            // DR-517: the 1.130 client is never sent a player-shaped level above 50 (players already clamp).
+            var owner = (Owner)RuntimeHelpers.GetUninitializedObject(typeof(Owner)); owner.Level = 255;
+            var bot = new GameBot(owner, (byte)eCharacterClass.Healer, "LevelCapTester", (byte)eRace.Norseman,
+                temporaryGroupHelper: true, botLevel: 255);
+            _constructed.Add(bot);
+            Assert.That(bot.GetDisplayLevel(owner), Is.LessThanOrEqualTo(50));
+        }
+
         [TestCase(false, 7, 7)] [TestCase(false, 0, 20)] [TestCase(true, 7, 20)]
         public void RealOwnerBoundConstructorUsesSavedLevelBeforeStatsSpecsAndEquipment(bool temporary, byte requested, byte expected)
         {
@@ -299,6 +321,53 @@ namespace DOL.UnitTests
             var reloaded = new GameBot(saved); _constructed.Add(reloaded);
             Assert.That(reloaded.Level, Is.EqualTo(10)); Assert.That(Stats(reloaded), Is.EqualTo(Stats(first)));
             Assert.That(reloaded.MaxMana, Is.EqualTo(75)); Assert.That(reloaded.Mana, Is.EqualTo(9));
+        }
+
+        [TestCase(true)]
+        [TestCase(false)]
+        public void ShutdownPersistsLastBotLevelsAcrossMultipleBatches(bool hasWorldTimer)
+        {
+            string path = TemporarySqlite.NewDatabasePath("bot-shutdown");
+            try
+            {
+                var database = OpenBotDatabase();
+                // The normal writer takes at most 16 bots at once.
+                for (int i = 0; i < 19; i++)
+                {
+                    var record = new OfflineWorldBotRecord { Name = "Bot" + i, Realm = (int)eRealm.Albion,
+                        ClassId = (int)eCharacterClass.Wizard, RaceId = (int)eRace.Briton, Level = 6 };
+                    var bot = new GameBot(record);
+                    _constructed.Add(bot);
+                    Assert.That(database.AddObject(record), Is.True);
+                    bot.DatabaseID = record.BotId;
+                    bot.Level = 10;
+                }
+
+                void QueueSweep()
+                {
+                    foreach (var bot in _constructed)
+                        AutonomousBotStatusPersistence.Queue(bot);
+                }
+
+                ((Server)GameServer.Instance).FinishSaves(database, QueueSweep, hasWorldTimer);
+
+                var rows = OpenBotDatabase().SelectAllObjects<OfflineWorldBotRecord>().ToArray();
+                Assert.That(rows, Has.Length.EqualTo(19));
+                Assert.That(rows.Select(row => row.Level), Is.All.EqualTo(10));
+            }
+            finally
+            {
+                foreach (var bot in _constructed)
+                    AutonomousBotStatusPersistence.Forget(bot.DatabaseID);
+                TemporarySqlite.DeleteDatabase(path);
+            }
+
+            SqliteObjectDatabase OpenBotDatabase()
+            {
+                var database = new SqliteObjectDatabase($"Data Source={path};Version=3;Pooling=False;");
+                database.RegisterDataObject(typeof(OfflineWorldBotRecord));
+                return database;
+            }
         }
 
         [Test]

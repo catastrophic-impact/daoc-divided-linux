@@ -1,0 +1,46 @@
+{
+ "live spells used by items": 868,
+ "by status": {
+  "not built": 100,
+  "created": 262,
+  "exists, matches": 408,
+  "fixed": 47,
+  "exists, differs (reported)": 19,
+  "exists, no live rule to check": 47
+ },
+ "not built, non-artifact": 38,
+ "not built, artifact only": 57,
+ "created": 252,
+ "fixed": 47,
+ "art fixed": 1,
+ "invalid art, no fix": 3,
+ "differs, not changed": 27,
+ "dangling item references": 1,
+ "estimated": {
+  "805880": "elemental = NpcTemplate 12837 from 805887 (live names no template)",
+  "805881": "elemental = NpcTemplate 12837 from 805887 (live names no template)",
+  "805882": "elemental = NpcTemplate 12837 from 805887 (live names no template)",
+  "806987": "elemental = NpcTemplate 12837 from 805887 (live names no template)",
+  "806988": "elemental = NpcTemplate 12837 from 805887 (live names no template)",
+  "806989": "elemental = NpcTemplate 12837 from 805887 (live names no template)",
+  "809602": "elemental = NpcTemplate 12837 from 805887 (live names no template)",
+  "809615": "elemental = NpcTemplate 12837 from 805887 (live names no template)",
+  "809654": "elemental = NpcTemplate 12837 from 805887 (live names no template)",
+  "809734": "elemental = NpcTemplate 12837 from 805887 (live names no template)",
+  "810555": "elemental = NpcTemplate 12837 from 805887 (live names no template)",
+  "810556": "elemental = NpcTemplate 12837 from 805887 (live names no template)",
+  "810557": "elemental = NpcTemplate 12837 from 805887 (live names no template)",
+  "810558": "elemental = NpcTemplate 12837 from 805887 (live names no template)",
+  "812933": "numbers copied from 811075 (same live function, no numbers on live sources)",
+  "812934": "numbers copied from 811075 (same live function, no numbers on live sources)",
+  "812935": "numbers copied from 811075 (same live function, no numbers on live sources)",
+  "814985": "elemental = NpcTemplate 12837 from 805887 (live names no template)",
+  "814986": "elemental = NpcTemplate 12837 from 805887 (live names no template)"
+ },
+ "edits": 617,
+ "by table": {
+  "Spell": 319,
+  "LineXSpell": 281,
+  "SpellXCustomValues": 17
+ }
+}

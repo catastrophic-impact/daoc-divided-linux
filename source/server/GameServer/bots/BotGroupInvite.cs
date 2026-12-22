@@ -70,8 +70,15 @@ public static class BotGroupInvite
         {
             if (player != null)
                 ChatUtil.SendSystemMessage(player, ServerRules.HybridCoopRules.Enabled
-                    ? "You can't group with another realm in the frontier."
+                    ? "You can't group with another realm in a realm war area."
                     : "Only a bot of your realm will accept the invitation.");
+            return false;
+        }
+
+        // Play with friends (1.2): another player's companion follows only its owner (BotHumanBinding).
+        if (bot.Owner != null && bot.Owner != player)
+        {
+            ChatUtil.SendSystemMessage(player, $"{bot.Name} is {bot.Owner.Name}'s companion and follows only them.");
             return false;
         }
 

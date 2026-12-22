@@ -30,8 +30,12 @@ namespace DOL.GS.Spells
 
             _procSpell.Level = spell.Level; // Inherit the buff's level.
 
-            // Scale the proc here, since it cannot be scaled on NPC initialization.
-            if (caster is GameNPC npc)
+            // BotPoisonSupply already chooses the coating rank by level and Envenom spec.
+            // Scaling its child again can reduce low-level poison ticks to zero.
+            bool rankedBotPoison = caster is GameBot && spell.SpellType == eSpellType.PoisonCoating;
+
+            // Other NPC procs cannot be scaled on NPC initialization.
+            if (caster is GameNPC npc && !rankedBotPoison)
                 _procSpell = npc.GetScaledSpell(_procSpell);
         }
 

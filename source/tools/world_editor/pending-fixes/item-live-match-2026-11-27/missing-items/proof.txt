@@ -1,0 +1,48 @@
+== before (scratch copy)
+ItemTemplate 52677 b29542978757408d3c00
+Spell 9342 9ae79a193fdd138e77e2
+LineXSpell 7151 e1fb4127de135f461688
+SpellXCustomValues 326 6b27065ebd3758924b5e
+LootTemplate 41623 cae61c244b42969597c9
+MobXLootTemplate 9192 f8dd361664cb899281c9
+LootOTD 772 d93dc99dd9e6a443adef
+== real test world (read-only)
+ItemTemplate 52677 b29542978757408d3c00
+Spell 9342 9ae79a193fdd138e77e2
+LineXSpell 7151 e1fb4127de135f461688
+SpellXCustomValues 326 6b27065ebd3758924b5e
+LootTemplate 41623 cae61c244b42969597c9
+MobXLootTemplate 9192 f8dd361664cb899281c9
+LootOTD 772 d93dc99dd9e6a443adef
+== apply on the copy
+
+Applied 75 row edits. Restart the game server to load them.
+Undo with: undo 20261128-082541-0c144492
+== after apply
+ItemTemplate 52701 6d7e3b606394ebd5329d
+Spell 9342 9ae79a193fdd138e77e2
+LineXSpell 7151 e1fb4127de135f461688
+SpellXCustomValues 326 6b27065ebd3758924b5e
+LootTemplate 41632 29d57f8c2e77a7e3d369
+MobXLootTemplate 9234 a3bea98e241bd56ce9f6
+LootOTD 772 d93dc99dd9e6a443adef
+new items: 24
+new item spell ids without a Spell row: []
+all items, 800000+ spell ids without a Spell row: 0
+LootTemplate rows naming a missing item (new tables): 0 of 9
+LootTemplate rows naming a missing item (whole table): 0
+new MobX rows whose table has no LootTemplate row: 0 of 41
+new MobX rows whose monster is not spawned: 0
+duplicate Id_nb (case-insensitive): 0
+new rows Model 0: 0
+== undo 20261128-082541-0c144492 on the copy
+Applied 75 row edits. Restart the game server to load them.
+That undo is itself undoable: undo 20261128-082545-bdc340a3
+== after undo
+ItemTemplate 52677 b29542978757408d3c00
+Spell 9342 9ae79a193fdd138e77e2
+LineXSpell 7151 e1fb4127de135f461688
+SpellXCustomValues 326 6b27065ebd3758924b5e
+LootTemplate 41623 cae61c244b42969597c9
+MobXLootTemplate 9192 f8dd361664cb899281c9
+LootOTD 772 d93dc99dd9e6a443adef

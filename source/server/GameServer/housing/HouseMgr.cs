@@ -754,7 +754,8 @@ namespace DOL.GS.Housing
 						long consignmentAmount = 0;
 
 						var consignmentMerchant = house.ConsignmentMerchant;
-						if (consignmentMerchant != null)
+						// Money that can't be saved back (no money row) can't pay rent (OpenDAoC-Core e540603f9, #562).
+						if (consignmentMerchant != null && consignmentMerchant.HasMoneyRecord())
 						{
 							consignmentAmount = consignmentMerchant.TotalMoney;
 						}

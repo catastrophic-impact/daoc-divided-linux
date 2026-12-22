@@ -91,6 +91,8 @@ namespace DOL.GS
         internal string ActivityBeforeFight = string.Empty;
         internal long ActivityBeforeFightTick;
         private byte _lastAutonomousTrainedLevel = 1;
+        // Living Server 1.2: this gamebot has had its starter gear (AutonomousStarterGear), saved as "|starter-gear|1".
+        private bool _starterGearGiven;
         public bool HasPendingAutonomousTraining => IsAutonomousWorldBot && _lastAutonomousTrainedLevel < Level;
         /// <summary>Levels behind on training at which a bot goes to its trainer whatever its task.</summary>
         public const int OverdueTrainingLevels = 5;
@@ -1113,6 +1115,52 @@ namespace DOL.GS
             _deathRecoveryTimer.Start(3000);
         }
 
+        /// <summary>
+        /// DR-420: a companion left out of the world by a failed move (removed, never added back) or a corpse whose release
+        /// timer stopped was skipped by every later transfer of its player, so it stayed "On the way to you" until it was
+        /// summoned again. Called for such a companion when its player transfers. True when it was put back beside them.
+        /// </summary>
+        public bool RepairAfterOwnerTransfer(GamePlayer owner, Vector3 destination)
+        {
+            TemporaryGroupStableTravel.TransferRepair repair = TemporaryGroupStableTravel.TransferRepairFor(IsTemporaryGroupHelper,
+                ObjectState, IsAlive, _deathRecoveryTimer?.IsAlive == true);
+            if (repair == TemporaryGroupStableTravel.TransferRepair.None || owner == null)
+                return false;
+
+            if (repair == TemporaryGroupStableTravel.TransferRepair.RestartReleaseTimer)
+            {
+                log.Warn($"COMPANION_TRANSFER_REPAIR bot={Name} owner={owner.Name} action=restart_release_timer region={CurrentRegionID} at=({X},{Y},{Z})");
+                StartDeathRecoveryTimer();
+                return false;
+            }
+
+            ushort fromRegion = CurrentRegionID;
+            X = (int)Math.Round(destination.X);
+            Y = (int)Math.Round(destination.Y);
+            Z = (int)Math.Round(destination.Z);
+            Heading = owner.Heading;
+            CurrentRegionID = owner.CurrentRegionID;
+            if (!AddToWorld())
+            {
+                log.Warn($"COMPANION_TRANSFER_REPAIR bot={Name} owner={owner.Name} action=add_failed from={fromRegion} to={owner.CurrentRegionID}");
+                return false;
+            }
+
+            log.Warn($"COMPANION_TRANSFER_REPAIR bot={Name} owner={owner.Name} action=back_in_world alive={IsAlive} from={fromRegion} to={owner.CurrentRegionID}");
+            if (!IsAlive)
+            {
+                StartDeathRecoveryTimer();
+                return true;
+            }
+
+            EnterPlayerLedGroup(owner);
+            Follow(owner, BotManager.FOLLOW_DISTANCE, BotManager.MAX_FOLLOW_DISTANCE);
+            if (Brain is BotBrain brain)
+                brain.FSM.SetCurrentState(eFSMStateType.FOLLOW);
+            Brain?.Start();
+            return true;
+        }
+
         private long _nextDeathRecoveryErrorTick;
 
         private int HandleDeathRecovery(ECSGameTimer timer)
@@ -1364,11 +1412,10 @@ namespace DOL.GS
         private void AnnounceRvrDeath(GameObject killer)
         {
             GameLiving owner = AutonomousBotRealmPointRewards.ResolveRootRewardOwner(killer as GameLiving);
-            if (owner == null || owner.Realm == eRealm.None || owner.Realm == Realm || CurrentRegion == null)
+            Region region = CurrentRegion;
+            if (owner == null || owner.Realm == eRealm.None || owner.Realm == Realm || region == null)
                 return;
-            string location = CurrentAreas.Count > 0 && CurrentAreas[0] is AbstractArea { } area and not Area.BindArea
-                ? area.Description
-                : CurrentZone?.Description ?? string.Empty;
+            string location = AutonomousDeathDiagnostics.RvrDeathLocation(region, _deathLocation);
             eChatType type = owner.Realm switch
             {
                 eRealm.Albion => eChatType.CT_KilledByAlb,
@@ -1377,7 +1424,7 @@ namespace DOL.GS
                 _ => eChatType.CT_PlayerDied,
             };
             bool killerIsPlayerLike = owner is GamePlayer || owner is GameBot { IsAutonomousWorldBot: true };
-            foreach (GamePlayer player in ClientService.Instance.GetPlayersOfRegion(CurrentRegion))
+            foreach (GamePlayer player in ClientService.Instance.GetPlayersOfRegion(region))
             {
                 if (player.Realm != Realm && !(killerIsPlayerLike && player.Realm == owner.Realm) &&
                     !(ServerProperties.Properties.DEATH_MESSAGES_ALL_REALMS && (killerIsPlayerLike || owner is Keeps.GameKeepGuard)))
@@ -1432,6 +1479,8 @@ namespace DOL.GS
         }
 
         private long _nextCompanionRecallTick;
+        private int _companionStallBest;
+        private long _companionStallSince;
 
         public bool TryReturnTemporaryCompanionToLeader(bool afterRevival = false)
         {
@@ -1439,23 +1488,47 @@ namespace DOL.GS
             if (!IsTemporaryGroupHelper || !IsAlive || Owner?.IsAlive != true ||
                 Owner.ObjectState != eObjectState.Active || Owner.CurrentZone == null)
                 return false;
+            // Deliberate separation is not a failed follow. Keep release and revival recovery independent.
+            if (!afterRevival && !IsReturningAfterRelease && PartyCamp.Holds(this))
+            {
+                _companionStallSince = 0;
+                return false;
+            }
             if ((afterRevival || IsReturningAfterRelease) && !TemporaryCompanionRecovery.CanReleaseToOwner(this))
                 return false;
             if (!afterRevival && GameLoop.GameLoopTime < _nextCompanionRecallTick)
                 return false;
             _nextCompanionRecallTick = GameLoop.GameLoopTime + TemporaryCompanionRecovery.CheckIntervalMilliseconds;
             bool sameGroup = Group != null && Group == Owner.Group && Group.IsInTheGroup(this) && Group.IsInTheGroup(Owner);
-            if (!TemporaryCompanionRecovery.ShouldRecall(true, IsAlive, ObjectState == eObjectState.Active,
+            bool sameRegion = CurrentRegionID == Owner.CurrentRegionID;
+            int distance = sameRegion ? GetDistanceTo(Owner) : int.MaxValue;
+
+            // DR-474: a following companion stuck short of the player (a failed path paused it) is recalled too.
+            bool stallEligible = !afterRevival && !IsReturningAfterRelease && sameRegion && sameGroup &&
+                PlayerGroupLeader == Owner && !IsOnStableMasterRoute && !Owner.IsOnHorse && !InCombat && !IsAttacking &&
+                Brain is BotBrain { } followBrain && followBrain.FSM.GetCurrentState()?.StateType == eFSMStateType.FOLLOW &&
+                !CompanionRaidSiege.Holds(this) && !TemporaryCompanionRecovery.HasCombatNearOwner(Owner);
+            bool stalled = TemporaryCompanionRecovery.StallStep(stallEligible, distance, GameLoop.GameLoopTime,
+                ref _companionStallBest, ref _companionStallSince);
+
+            if (!stalled && !TemporaryCompanionRecovery.ShouldRecall(true, IsAlive, ObjectState == eObjectState.Active,
                 sameGroup, PlayerGroupLeader == Owner, IsOnStableMasterRoute, Owner.IsOnHorse,
-                CurrentRegionID == Owner.CurrentRegionID, GetDistanceTo(Owner), afterRevival || IsReturningAfterRelease))
+                sameRegion, distance, afterRevival || IsReturningAfterRelease))
                 return false;
 
             // A combat knockback/dragon throw must not recall and reset an entire raid.
             // Genuine portal transfers use the separate transfer coordinator.
             if (DragonCombatGeometry.IsRecoveringFromThrow(Owner) ||
-                CurrentRegionID == Owner.CurrentRegionID && TemporaryCompanionRecovery.HasPartyCombat(this) &&
+                !stalled && sameRegion && TemporaryCompanionRecovery.HasPartyCombat(this) &&
                 !TemporaryCompanionRecovery.FrontierChaseLeash(this))
                 return false;
+            if (stalled)
+            {
+                _companionStallSince = 0;
+                if (log.IsInfoEnabled)
+                    log.Info($"COMPANION_STALL_RECALL bot={Name} owner={Owner.Name} region={CurrentRegionID} zone={CurrentZone?.ID} " +
+                        $"distance={distance} at=({X},{Y},{Z}) owner_at=({Owner.X},{Owner.Y},{Owner.Z})");
+            }
             // A raid squad on a keep siege holds its post until the event ends (goal 11: no leash during sieges).
             if (CurrentRegionID == Owner.CurrentRegionID && CompanionRaidSiege.Holds(this))
                 return false;
@@ -1897,6 +1970,15 @@ namespace DOL.GS
             return Math.Max(1, weaponSkill * GetModified(eProperty.WeaponSkill) * 0.01);
         }
 
+        /// <summary>
+        /// Shown like a player: the 1.130 client is sent at most level 50 (GamePlayer does the same). A /spawn helper of a
+        /// level 255 player was sent as a level 255 player model (DR-517).
+        /// </summary>
+        public override byte GetDisplayLevel(GamePlayer player)
+        {
+            return Math.Min((byte)50, Level);
+        }
+
         public override int WeaponSpecLevel(eObjectType objectType, int slotPosition)
         {
             if (DOL.GS.Spells.DeathKnight.Is(this))
@@ -2023,7 +2105,14 @@ namespace DOL.GS
         {
             if (IsAccountCompanion && amount > 0)
             {
-                GainAccountCompanionRealmPoints(amount);
+                // DR-287: a companion is a real character, so the realm point rate applies as for its player
+                // (GamePlayer.GainRealmPoints). Gamebots keep the plain amount.
+                if (modify)
+                    amount = CompanionRealmPointAmount(amount, ServerProperties.Properties.RP_RATE,
+                        ServerProperties.Properties.ENABLE_ZONE_BONUSES ? CurrentZone?.BonusRealmpoints ?? 0 : 0,
+                        GetModified(eProperty.RealmPoints));
+                if (amount > 0)
+                    GainAccountCompanionRealmPoints(amount);
                 return;
             }
             if (!IsAutonomousWorldBot || amount <= 0)
@@ -2039,6 +2128,24 @@ namespace DOL.GS
                 AutonomousBotGuildEconomy.OnBotRealmLevelsGained(this, previousRealmLevel);
                 AutonomousLivingServer.OnBotRealmLevel(this, previousRealmLevel);
             }
+        }
+
+        /// <summary>Realm points at the server's rp_rate; -1 means no rate, as for a player.</summary>
+        public static long CompanionRealmPointAmount(long amount, double rate) =>
+            rate == -1 ? amount : (long)(amount * rate);
+
+        /// <summary>
+        /// DR-641: the rest of the player rule (GamePlayer.GainRealmPoints): the zone's realm point bonus on the rated
+        /// amount, itself paid at the realm point rate, and the item realm point bonus. Pure.
+        /// </summary>
+        public static long CompanionRealmPointAmount(long amount, double rate, int zoneBonusPercent, long itemBonusPercent)
+        {
+            long rated = CompanionRealmPointAmount(amount, rate);
+            long zone = rated * zoneBonusPercent / 100;
+            long zoneGain = zone > 0 ? (long)(zone * rate) : 0;
+            if (itemBonusPercent > 0)
+                rated += rated * itemBonusPercent / 100;
+            return rated + zoneGain;
         }
 
         public override void GainRealmPoints(long amount) => GainRealmPoints(amount, true);
@@ -2918,14 +3025,22 @@ namespace DOL.GS
                 log.Warn($"AUTONOMOUS_BUILD_RESPEC bot=\"{record.Name}\" id={record.BotId} class=\"{ClassName}\" level={Level} " +
                          $"weapon={BotSpec.WeaponOneType} unspentBefore={record.UnspentSpecPoints} reason=\"saved plan trains lines the class no longer has\"");
             }
-            if (!IsEpicSpecialForce && NeedsTrainingOnArrival(record.SerializedAbilities, record.SerializedSpecs, Level))
+            // Created above level 1 (the launcher's "+ Lv.25"/"+ Lv.50" rosters, Living Server 1.2's "+ Lv.20"): spend every
+            // point now, like the Special Forces. Later level-ups still go to a trainer. Ours (NeedsTrainingOnArrival) and
+            // Living Server 1.2's ArrivesTrained (a never-saved bot above level 1) both count.
+            bool arrivedTrained = !IsEpicSpecialForce &&
+                (NeedsTrainingOnArrival(record.SerializedAbilities, record.SerializedSpecs, Level) ||
+                 ArrivesTrained(Level, _lastAutonomousTrainedLevel, string.IsNullOrWhiteSpace(record.LastSavedUtc)));
+            if (arrivedTrained)
             {
-                // Created above level 1 (the launcher's level-50 roster): spend every point now, like the
-                // Special Forces. Later level-ups still go to a trainer.
                 m_leftOverSpecPoints = 0;
                 SpendSpecPoints(Level, 0);
                 _lastAutonomousTrainedLevel = Level;
                 MarkAutonomousStateDirty();
+                if (AutonomousDiagnosticsProperties.Training)
+                    log.Info($"AUTONOMOUS_TRAINING bot=\"{Name}\" id={DatabaseID} class=\"{ClassName}\" level={Level} " +
+                             $"trainer=\"(arrived trained)\" trainedFrom=1 trainedThrough={Level} " +
+                             $"specializations=\"{string.Join(",", GetSpecList().Where(spec => spec.Trainable && spec.Level > 1).Select(spec => $"{spec.KeyName}:1->{spec.Level}"))}\" unspent={m_leftOverSpecPoints}");
             }
             RefreshSpecDependantSkills(false);
             SetBotSpells();
@@ -2933,7 +3048,7 @@ namespace DOL.GS
             SortSpells();
 
             if (IsEpicSpecialForce)
-                EquipBot(50); // the endgame kit, in an inventory that is never saved
+                EquipBot(Level); // the endgame kit (level 50; a player event bot at its own level), in an inventory that is never saved
             else
             {
                 Inventory = new BotInventory(InternalID);
@@ -2944,12 +3059,15 @@ namespace DOL.GS
                 // daoc-divided-linux: battleground bracket bots get their gear kit once. It goes first, so the starter steps below
                 // see the filled weapon slots and skip (the other way round the kit's weapons hit occupied slots and were lost).
                 bool starterWeaponAdded = EquipBracketKit();
+                // Before the starter weapon, so a bot that gets starter gear holds a merchant weapon in an empty weapon slot
+                // and the server makes its own starter weapon only where none fitted.
+                bool starterGearGiven = TryGiveStarterGear(record, arrivedTrained);
                 starterWeaponAdded |= EnsureAutonomousStarterWeapon();
                 starterWeaponAdded |= BotRangedCombat.EnsureStarter(this);
                 starterWeaponAdded |= BotStarterInstruments.Ensure(this);
                 RefreshItemBonuses();
-                if (starterWeaponAdded || !buildLocked)
-                    AutonomousBotStatusPersistence.Queue(this, starterWeaponAdded);
+                if (starterWeaponAdded || !buildLocked || arrivedTrained || starterGearGiven)
+                    AutonomousBotStatusPersistence.Queue(this, starterWeaponAdded || arrivedTrained || starterGearGiven);
             }
             Experience = Math.Max(0, record.Experience);
             AutonomousRealmPoints = Math.Max(0, record.RealmPoints);
@@ -2967,6 +3085,50 @@ namespace DOL.GS
             var brain = new DOL.AI.Brain.BotBrain { IsHealer = IsHealerClass() };
             SetOwnBrain(brain);
             InitControlledBrainArray(1);
+        }
+
+        /// <summary>
+        /// Living Server 1.2 (owner 2026-11-15, "Arrive with starter gear"): a gamebot that arrives already trained above
+        /// level 1, or a "+ Lv.20" bot saved before this rule that still wears no armour, gets the best plain merchant item
+        /// of its realm for its level in each empty armour slot and its build's empty weapon and shield slots, free, once
+        /// (AutonomousStarterGear.Qualifies). Level-1 starters, gamebots that wear armour, Epic Special Forces (never
+        /// saved, the constructor's other branch), /spawn companions and players never get here.
+        /// </summary>
+        private bool TryGiveStarterGear(OfflineWorldBotRecord record, bool arrivedTrained)
+        {
+            _starterGearGiven = AutonomousStarterGear.HasMarker(record.SerializedAbilities);
+            if (IsEpicSpecialForce || IsTemporaryGroupHelper || Inventory == null ||
+                !AutonomousStarterGear.Qualifies(Level, arrivedTrained, _starterGearGiven,
+                    AutonomousStarterGear.ArmorPiecesWorn(Inventory.GetItem), Realm, record.BindRegionId))
+                return false;
+
+            AutonomousStarterGear.Result result;
+            try
+            {
+                bool savage = CharacterClass?.ID == (int)eCharacterClass.Savage;
+                eInventorySlot primarySlot = PrimaryWeaponUsesTwoHands ? eInventorySlot.TwoHandWeapon : eInventorySlot.RightHandWeapon;
+                bool shieldBuild = !RequiresMeleeOffhand && BestShieldLevel > 0;
+                var wants = AutonomousStarterGear.PlanSlots(slot => Inventory.GetItem(slot) != null, primarySlot,
+                    PreferredPrimaryWeaponType, RequiresMeleeOffhand ? PreferredOffhandWeaponType : 0, shieldBuild, savage);
+                result = AutonomousStarterGear.Give(this, wants);
+            }
+            catch (Exception exception)
+            {
+                log.Error($"AUTONOMOUS_STARTER_GEAR bot=\"{Name}\" id={DatabaseID} failed; it keeps what it has and tries again next login", exception);
+                return false;
+            }
+
+            string path = arrivedTrained ? "arrived-trained" : "earlier-launcher-bot";
+            log.Info($"AUTONOMOUS_STARTER_GEAR bot=\"{Name}\" id={DatabaseID} level={Level} class=\"{ClassName}\" " +
+                     $"realm={GlobalConstants.RealmToName(Realm)} path={path} pieces={result.Pieces.Count} " +
+                     $"items=\"{AutonomousStarterGear.Describe(result.Pieces)}\"" +
+                     (result.Given ? " coin=unchanged" : $" reason=\"{result.Reason}\" retry=next-login"));
+            if (!result.Given)
+                return false;
+            _starterGearGiven = true;
+            MarkAutonomousStateDirty();
+            AutonomousBotEconomy.MarkInventoryChanged(this);
+            return true;
         }
 
         private bool IsHealerClass()
@@ -3007,6 +3169,10 @@ namespace DOL.GS
         public bool EnterPlayerLedGroup(GamePlayer leader)
         {
             if (!ServerRules.HybridCoopRules.CanGroup(leader, this))
+                return false;
+            // Play with friends (1.2): a companion follows its owner and nobody else (BotHumanBinding). Another human's
+            // /pull, pilot or leadership change never takes it.
+            if (Owner != null && leader != Owner)
                 return false;
 
             WatchLeaderRegionChanges(leader);
@@ -3131,6 +3297,8 @@ namespace DOL.GS
                 return false;
             if (BuffRecastBlocked(spell, TargetObject as GameLiving)) return false;
             if (BotBrain.IsMaintainableClassBuff(spell) && BotBuffRules.LeavesNoEffect(spell.IsConcentration, spell.IsPulsing, spell.Duration)) return false;
+            // Darkness Falls (1.2): no pet or turret near a fighting prince who eats it (autonomous gamebots only).
+            if (EpicEncounterTactics.SummonFeedsPrince(this, spell)) return false;
             // A cast reveals the caster: a companion hidden with its player casts only heals until a fight starts.
             if (spell?.IsHealing != true && CompanionStealth.SuppressesCasting(this)) return false;
             if (AutonomousGroupFormationFollow.DeferBuff(this, spell)) return false;
@@ -3223,7 +3391,9 @@ namespace DOL.GS
         /// </summary>
         private string BuffRecastFacts(Spell spell, GameLiving target)
         {
-            GameLiving holder = target ?? this;
+            // A pet buff is cast with the caster as the target object: show what the pet holds (DR-011).
+            GameLiving holder = spell.Target is eSpellTarget.PET or eSpellTarget.CONTROLLED
+                ? ControlledBrain?.Body ?? target ?? this : target ?? this;
             eEffect kind = EffectHelper.GetEffectFromSpell(spell);
             string held = string.Join(",", holder.effectListComponent?.GetSpellEffects(kind)
                 .Select(effect => $"{effect.SpellHandler?.Spell?.ID}:{effect.SpellHandler?.Spell?.Value}:{(effect.IsActive ? "on" : "off")}") ?? []);
@@ -3251,13 +3421,25 @@ namespace DOL.GS
         /// <summary>A cast of this bot ran to the end (SpellHandler.FinishSpellCast), whatever the effect then did.</summary>
         internal void NoteSpellFinished(Spell spell, GameLiving target)
         {
+            RecordFightCast(spell);
             if (spell != null && !spell.IsHarmful)
             {
                 _lastFinishedBuff = (spell.ID, GameLoop.GameLoopTime, target?.Name ?? string.Empty);
                 if (spell.Target == eSpellTarget.GROUP)
                     _groupBuffFinishedTicks[spell.ID] = GameLoop.GameLoopTime;
+                else if (spell.Target is eSpellTarget.PET or eSpellTarget.CONTROLLED && target != null)
+                    (_petBuffFinished ??= new()).Note(spell.ID, target, GameLoop.GameLoopTime);
             }
         }
+
+        private BotPetBuffFinishes _petBuffFinished;
+
+        /// <summary>
+        /// This pet buff was cast to the end on this very pet within the last <paramref name="milliseconds"/> (DR-011: Druid
+        /// pet procs were recast on the pet right after finishing). A new pet (a resummon) is another object and is not held.
+        /// </summary>
+        internal bool PetBuffFinishedWithin(Spell spell, GameLiving pet, long milliseconds) =>
+            spell != null && _petBuffFinished?.Within(spell.ID, pet, GameLoop.GameLoopTime, milliseconds) == true;
 
         private readonly Dictionary<int, long> _groupBuffFinishedTicks = new();
 
@@ -3335,7 +3517,11 @@ namespace DOL.GS
             }
 
             Spell shot = BotArcheryShots.Choose(ArcheryShots, GetDistanceTo(target), Group != null, EndurancePercent,
-                spell => spell.CalculateEffectiveRange(this), spell => GetSkillDisabledDuration(spell) <= 0);
+                spell => spell.CalculateEffectiveRange(this),
+                // DR-546: not a shot whose damage type a dungeon rule forbids on the target (a Hunter's cold Benthic Shot
+                // healed Icelord Kvasir 1,640 times in one raid, 2026-11-25); with none left the classic bow shoots.
+                spell => GetSkillDisabledDuration(spell) <= 0 &&
+                         !(target is GameNPC forbidding && EpicEncounterTactics.ForbidsDamage(forbidding, spell.DamageType)));
             if (shot == null)
                 return false;
 
@@ -3361,6 +3547,11 @@ namespace DOL.GS
                 return false;
 
             RandomNumberDeck = new PlayerDeck();
+            // DR-534: every remove/add (MoveTo teleports such as Tuatha's Faerie Step, recalls, zoning, release) gives the
+            // bot a new ObjectID. The group window names members by ObjectID, so the players' windows kept the old one:
+            // clicking the bot there targeted whatever took the slot (a mob, an Animist mushroom) and the bot showed blue
+            // as if ungrouped. Resend the window with the new id.
+            Group?.UpdateGroupWindow();
             // An intentional MoveTo keeps both registrations alive across the
             // brief remove/add cycle. Re-registering here reset watchdog clocks
             // and dirtied the persistent record on every region transition.
@@ -3845,6 +4036,12 @@ namespace DOL.GS
             return string.IsNullOrWhiteSpace(serializedSpecs) ? (byte)1 : currentLevel;
         }
 
+        /// <summary>A bot that leveled up trains on its way. One that never trained arrives trained in its lifetime build
+        /// when the launcher made it above level 1: at level 50 ("+ Lv.50"), or at any level above 1 when it has never been
+        /// saved ("+ Lv.20" makes levels 20-24; a saved bot above 1 got there by playing, and keeps visiting its trainer). Pure.</summary>
+        public static bool ArrivesTrained(int level, int trainedLevel, bool neverSaved = false) =>
+            trainedLevel <= 1 && (level >= 50 || neverSaved && level > 1);
+
         /// <summary>"trained-level|N|realm-points|M": realm ability points already spent at a trainer (0 when absent).</summary>
         public static int ParseTrainedRealmPoints(string serialized)
         {
@@ -3976,7 +4173,8 @@ namespace DOL.GS
             record.IsAlive = IsAlive;
             record.IsOnline = ObjectState == eObjectState.Active;
             record.SerializedSpecs = string.Join(';', GetSpecList().Where(spec => spec.Trainable).Select(spec => $"{spec.KeyName}|{spec.Level}"));
-            record.SerializedAbilities = $"trained-level|{_lastAutonomousTrainedLevel}|realm-points|{AutonomousBotRealmAbilities.TrainedPoints(this)}";
+            record.SerializedAbilities = $"trained-level|{_lastAutonomousTrainedLevel}|realm-points|{AutonomousBotRealmAbilities.TrainedPoints(this)}" +
+                                         AutonomousStarterGear.MarkerSuffix(_starterGearGiven);
             record.UnspentSpecPoints = m_leftOverSpecPoints;
             record.LastSavedUtc = DateTime.UtcNow.ToString("O");
             record.LastUpdateUtc = record.LastSavedUtc;
@@ -4140,7 +4338,7 @@ namespace DOL.GS
             if (level == previousLevel)
                 index = level;
 
-            for (byte i = index; i <= Level; i++)
+            for (int i = index; i <= Level; i++) // DR-517: a byte counter wraps at Level 255 and never ends
             {
                 spentPoints = true;
                 spendLeftOverPoints = false;
@@ -5088,6 +5286,10 @@ namespace DOL.GS
             if (Inventory == null || CharacterClass == null || BotSpec == null)
                 return false;
 
+            // DR-516: an account companion keeps the weapons its player equipped (DR-391), Savages included; the
+            // gamebot Savage rules below put a companion's left-hand hand-to-hand weapon in its backpack.
+            if (IsAccountCompanion)
+                return ReadyCompanionWeapon();
             if (CharacterClass.ID == (int)eCharacterClass.Savage)
                 return EnsureSavageWeaponReady();
 
@@ -5139,6 +5341,137 @@ namespace DOL.GS
             }
 
             return changed;
+        }
+
+        /// <summary>
+        /// An account companion wields the weapon its player equipped, in the hand it was put in: the active set if it is
+        /// usable, else the one-hand set, else the two-hand set. Nothing is made, moved or put away (DR-391).
+        /// </summary>
+        private bool ReadyCompanionWeapon()
+        {
+            bool standard = BotWeaponStats.FitsConfiguredSlot(this, Inventory.GetItem(eInventorySlot.RightHandWeapon), eInventorySlot.RightHandWeapon);
+            bool twoHanded = BotWeaponStats.FitsConfiguredSlot(this, Inventory.GetItem(eInventorySlot.TwoHandWeapon), eInventorySlot.TwoHandWeapon);
+            eActiveWeaponSlot? wanted = CompanionWeaponSet(ActiveWeaponSlot, standard, twoHanded,
+                standard && twoHanded ? CompanionPrefersTwoHand() : null);
+            if (wanted == null)
+                LogCompanionWithoutWeapon();
+            // DR-489: a companion loads with its slot already Standard but nothing in hand, so a matching slot alone
+            // is not enough: switch whenever the item in hand is not the one in that slot.
+            if (!CompanionWeaponSwitchNeeded(ActiveWeaponSlot, wanted, wanted != null && ActiveSlotMatchesInventory(wanted.Value)))
+                return false;
+            SwitchWeapon(wanted.Value);
+            return true;
+        }
+
+        /// <summary>
+        /// Puts an account companion's equipped set in its hands when it loads. The inventory load fills the slots but
+        /// draws nothing, so until its first weapon switch a companion showed no weapon, shield or staff and had no
+        /// attack range (Discord 2026-11-20/21, still on DR-dev-0.1l). With no weapon it can swing it still shows what it
+        /// holds: a seer's shield, a caster's staff.
+        /// </summary>
+        private void DrawCompanionEquipmentOnLoad()
+        {
+            if (ReadyCompanionWeapon())
+                return;
+            eActiveWeaponSlot? shown = CompanionShownSet(
+                Inventory.GetItem(eInventorySlot.RightHandWeapon) != null || Inventory.GetItem(eInventorySlot.LeftHandWeapon) != null,
+                Inventory.GetItem(eInventorySlot.TwoHandWeapon) != null);
+            if (shown != null)
+                SwitchWeapon(shown.Value);
+        }
+
+        /// <summary>Which set a companion with no swingable weapon still shows (null: its hands are empty). Pure.</summary>
+        public static eActiveWeaponSlot? CompanionShownSet(bool oneHandSetHeld, bool twoHandHeld) =>
+            oneHandSetHeld ? eActiveWeaponSlot.Standard : twoHandHeld ? eActiveWeaponSlot.TwoHanded : null;
+
+        /// <summary>Whether an account companion must run SwitchWeapon to hold its wanted set. Pure.</summary>
+        public static bool CompanionWeaponSwitchNeeded(eActiveWeaponSlot active, eActiveWeaponSlot? wanted, bool inHandMatchesSlot) =>
+            wanted != null && (wanted != active || !inHandMatchesSlot);
+
+        /// <summary>
+        /// Which weapon set an account companion uses (null: none it can swing). With both sets usable and
+        /// <paramref name="preferTwoHand"/> given, the better-trained one wins (DR-525); otherwise the active set if usable,
+        /// else the one-hand set, else the two-hand set. Pure.
+        /// </summary>
+        public static eActiveWeaponSlot? CompanionWeaponSet(eActiveWeaponSlot active, bool standardUsable, bool twoHandedUsable,
+            bool? preferTwoHand = null) =>
+            standardUsable && twoHandedUsable && preferTwoHand != null
+                ? preferTwoHand.Value ? eActiveWeaponSlot.TwoHanded : eActiveWeaponSlot.Standard
+                : active == eActiveWeaponSlot.Standard && standardUsable || active == eActiveWeaponSlot.TwoHanded && twoHandedUsable
+                ? active
+                : standardUsable ? eActiveWeaponSlot.Standard
+                : twoHandedUsable ? eActiveWeaponSlot.TwoHanded
+                : null;
+
+        /// <summary>
+        /// DR-525 (Discord 2026-11-22, Ailidh): a companion trained in two-handed weapons fought with the one-hander it also
+        /// held, because its build plan or the slot it loaded in decided, not what the character trained. It now uses
+        /// the set whose weapon line it has trained higher; a tie keeps the plan's choice.
+        /// </summary>
+        public static bool CompanionPrefersTwoHand(int oneHandSkill, int twoHandSkill, bool planIs2H) =>
+            twoHandSkill > oneHandSkill || twoHandSkill == oneHandSkill && planIs2H;
+
+        /// <summary>
+        /// Discord 2026-11-28 (BornToReignGamingYT): with both lines trained the same (an alt with every line trained), the
+        /// build plan decided, so a sword-and-shield Hero swung the Large Weapon it also carried and a Large Weapons Champion
+        /// its one-hander. On a tie the set the character itself last held decides (its saved weapon slot); the plan only
+        /// when that was its bow or nothing.
+        /// </summary>
+        public static bool CompanionPrefersTwoHand(int oneHandSkill, int twoHandSkill, bool planIs2H, eActiveWeaponSlot? lastHeld) =>
+            twoHandSkill != oneHandSkill ? twoHandSkill > oneHandSkill
+            : lastHeld == eActiveWeaponSlot.TwoHanded ? true
+            : lastHeld == eActiveWeaponSlot.Standard ? false
+            : planIs2H;
+
+        /// <summary>The weapon set a character had in hand when it was last played (the low bits of its saved slot). Pure.</summary>
+        public static eActiveWeaponSlot SavedWeaponSet(byte savedActiveWeaponSlot) => (eActiveWeaponSlot)(savedActiveWeaponSlot & 0x0F);
+
+        // DR-580: a one-hander kept in the two-hand slot is a spare; with both sets usable the one-hand set (and its
+        // left hand) wins.
+        internal bool CompanionPrefersTwoHand() =>
+            Inventory?.GetItem(eInventorySlot.TwoHandWeapon) is { } twoHandItem && twoHandItem.Item_Type == Slot.TWOHAND &&
+            CompanionPrefersTwoHand(
+            WeaponLineLevel(Inventory?.GetItem(eInventorySlot.RightHandWeapon)),
+            WeaponLineLevel(Inventory?.GetItem(eInventorySlot.TwoHandWeapon)),
+            BotSpec?.Is2H == true,
+            CompanionCharacter == null ? null : SavedWeaponSet(CompanionCharacter.ActiveWeaponSlot));
+
+        private int WeaponLineLevel(DbInventoryItem item)
+        {
+            if (item == null)
+                return 0;
+            string line = SkillBase.ObjectTypeToSpec((eObjectType)item.Object_Type);
+            return string.IsNullOrEmpty(line) ? 0 : GetBaseSpecLevel(line);
+        }
+
+        private long _nextNoWeaponLogTick;
+
+        /// <summary>
+        /// DR-525: a companion holding a weapon it will not swing says which check refused it, at most once a minute, so
+        /// the next report carries the reason (empty one-hand slot plus a two-hander: "won't attack").
+        /// </summary>
+        private void LogCompanionWithoutWeapon()
+        {
+            if (!log.IsWarnEnabled || GameLoop.GameLoopTime < _nextNoWeaponLogTick || Inventory == null)
+                return;
+            // A caster or healer with empty hands is normal: only a held weapon that is refused is worth a line.
+            if (Inventory.GetItem(eInventorySlot.RightHandWeapon) == null && Inventory.GetItem(eInventorySlot.TwoHandWeapon) == null)
+                return;
+            _nextNoWeaponLogTick = GameLoop.GameLoopTime + 60_000;
+            string Describe(eInventorySlot slot)
+            {
+                DbInventoryItem item = Inventory.GetItem(slot);
+                if (item == null)
+                    return "empty";
+                return $"\"{item.Name}\" type={item.Object_Type} itemType={item.Item_Type} hand={item.Hand} " +
+                       $"lvlReq={item.LevelRequirement} cond={item.Condition} dps={item.Template?.DPS_AF} " +
+                       $"trained={BotWeaponStats.HasConfiguredWeaponProficiency(this, item.Template)} " +
+                       $"stats={BotWeaponStats.HasFunctionalMeleeStats(item)} canUse={BotWeaponStats.CanUseMelee(this, item)} " +
+                       $"fits={BotWeaponStats.FitsConfiguredSlot(this, item, slot)}";
+            }
+            log.Warn($"ACCOUNT_COMPANION_NO_WEAPON companion=\"{Name}\" class={CharacterClass?.Name} level={Level} " +
+                     $"plan={BotSpec?.SpecType} right={Describe(eInventorySlot.RightHandWeapon)} " +
+                     $"twoHand={Describe(eInventorySlot.TwoHandWeapon)}");
         }
 
         private bool TryEquipBestSavageWeapon(eInventorySlot target)
@@ -5351,9 +5684,12 @@ namespace DOL.GS
             }
         }
 
+        // DR-516: an account companion Savage swings the left-hand hand-to-hand weapon its player equipped, whatever
+        // build plan it was given.
         public override DbInventoryItem ActiveLeftWeapon =>
             CharacterClass?.ID == (int)eCharacterClass.Savage &&
-            (BotSpec?.WeaponOneType != eObjectType.HandToHand ||
+            (BotSpec?.WeaponOneType != eObjectType.HandToHand &&
+             !(IsAccountCompanion && base.ActiveLeftWeapon?.Object_Type == (int)eObjectType.HandToHand) ||
              !BotWeaponStats.FitsConfiguredSlot(this, base.ActiveLeftWeapon, eInventorySlot.LeftHandWeapon))
                 ? null : base.ActiveLeftWeapon;
 
@@ -5381,10 +5717,18 @@ namespace DOL.GS
                 return;
             }
 
+            eActiveWeaponSlot before = ActiveWeaponSlot;
             base.SwitchWeapon(slot);
+            // GameNPC.SwitchWeapon tells the clients only when the slot number changed. A bot that loaded with slot
+            // Standard and empty hands then drew its one-hand set stayed empty-handed on every screen (DR-489).
+            if (before == ActiveWeaponSlot)
+                BroadcastLivingEquipmentUpdate();
             if (Inventory != null)
                 RefreshItemBonuses();
         }
+
+        /// <summary>Whether this set is the active one and its items are the ones in hand.</summary>
+        internal bool HoldsWeaponSet(eActiveWeaponSlot slot) => slot == ActiveWeaponSlot && ActiveSlotMatchesInventory(slot);
 
         private bool ActiveSlotMatchesInventory(eActiveWeaponSlot slot)
         {
@@ -5510,16 +5854,11 @@ namespace DOL.GS
 
         #region Effectiveness
 
-        public override double Effectiveness
-        {
-            get => 1.0;
-            set { }
-        }
-
+        // GameNPC keeps the value: only effectiveness debuffs (Swarm of Insects, DR-636) change it on a bot.
         double IGamePlayer.Effectiveness
         {
             get => Effectiveness;
-            set { }
+            set => Effectiveness = value;
         }
 
         #endregion

@@ -170,6 +170,7 @@ namespace DOL.GS
             try
             {
                 companion = new GameBot(owner, character, LoadRecord(character.ObjectId));
+                CompanionOrders.Restore(owner, companion);
             }
             catch (Exception exception)
             {

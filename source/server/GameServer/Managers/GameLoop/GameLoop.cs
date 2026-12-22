@@ -36,7 +36,7 @@ namespace DOL.GS
                 Name = THREAD_NAME,
                 IsBackground = true
             };
-            _tickPacer = new(TickDuration);
+            _tickPacer = new(TickDuration, Properties.GAME_LOOP_MAX_TICK_ADVANCE);
             _tickPacer.Start();
             _gameLoopThread.Start();
             return true;

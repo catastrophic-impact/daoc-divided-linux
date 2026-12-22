@@ -1,0 +1,109 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-04T22:21:28.948712+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74074",
+   "op": "update",
+   "before": {
+    "ClientEffect": 1009
+   },
+   "after": {
+    "ClientEffect": 1351
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74077",
+   "op": "update",
+   "before": {
+    "ClientEffect": 1009
+   },
+   "after": {
+    "ClientEffect": 1354
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74078",
+   "op": "update",
+   "before": {
+    "ClientEffect": 1009
+   },
+   "after": {
+    "ClientEffect": 1355
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75027",
+   "op": "update",
+   "before": {
+    "ClientEffect": 3381
+   },
+   "after": {
+    "ClientEffect": 1696
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75051",
+   "op": "update",
+   "before": {
+    "ClientEffect": 1355
+   },
+   "after": {
+    "ClientEffect": 1403
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77517",
+   "op": "update",
+   "before": {
+    "ClientEffect": 1001
+   },
+   "after": {
+    "ClientEffect": 15219
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77753",
+   "op": "update",
+   "before": {
+    "Icon": 2501,
+    "ClientEffect": 2501
+   },
+   "after": {
+    "Icon": 7067,
+    "ClientEffect": 7067
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6812,
+   "op": "update",
+   "before": {
+    "Icon": 275
+   },
+   "after": {
+    "Icon": 450
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6819,
+   "op": "update",
+   "before": {
+    "Icon": 275
+   },
+   "after": {
+    "Icon": 450
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

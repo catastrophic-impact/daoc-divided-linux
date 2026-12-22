@@ -428,11 +428,13 @@ namespace DOL.GS
 
             // Map existing indices.
             // - Specs, Abilities, Styles: Map by unique ID.
-            // - Spells: Map by SpellLine ID using a Queue to preserve slot order.
+            // - Spells and songs: Map by spell line and spell family (DR-606, DR-660), so an upgrade keeps the slot of the version
+            //   it replaces and a newly learned spell goes to the end. Handing a line's slots out in list order instead
+            //   moved every later song one slot along whenever a new one sorted before it, and the client's hotbar,
+            //   which points at slots, showed another song's icon and cast it (a Minstrel's, every level).
 
             Dictionary<SkillKey, int> idMap = new(count);
-            Dictionary<int, Queue<int>> spellSlots = new();
-            Dictionary<int, Queue<int>> songSlots = new();
+            Dictionary<(int Line, string Family, bool Song), List<int>> spellSlots = new();
 
             for (int i = 0; i < count; i++)
             {
@@ -443,17 +445,7 @@ namespace DOL.GS
                 if (skill is Spell spell)
                 {
                     if (parent is SpellLine spellLine)
-                    {
-                        var targetDict = spell.NeedInstrument ? songSlots : spellSlots;
-
-                        if (!targetDict.TryGetValue(spellLine.ID, out Queue<int> queue))
-                        {
-                            queue = new();
-                            targetDict[spellLine.ID] = queue;
-                        }
-
-                        queue.Enqueue(i);
-                    }
+                        AddSlot(spellSlots, SpellSlotKey(spellLine.ID, spell), i);
                 }
                 else
                 {
@@ -509,45 +501,21 @@ namespace DOL.GS
                     }
                 }
 
-                // Hybrid spells (no songs).
-                foreach (var (spec, spellLines) in hybridSpellLists)
+                // Hybrid spells (no songs), then songs.
+                foreach (bool songs in new[] { false, true })
                 {
-                    foreach (var pair in spellLines)
+                    foreach (var (spec, spellLines) in hybridSpellLists)
                     {
-                        spellSlots.TryGetValue(pair.Key.ID, out Queue<int> availableIndices);
-
-                        foreach (Skill skill in pair.Value)
+                        foreach (var pair in spellLines)
                         {
-                            if (skill is Spell spell && !spell.NeedInstrument)
+                            foreach (Skill skill in pair.Value)
                             {
-                                if (availableIndices != null && availableIndices.Count > 0)
-                                {
-                                    int index = availableIndices.Dequeue();
-                                    UpdateAt(usableSkills, visited, index, spell, pair.Key);
-                                }
-                                else
-                                    newOthers.Add(new(spell, pair.Key));
-                            }
-                        }
-                    }
-                }
+                                if (skill is not Spell spell || spell.NeedInstrument != songs)
+                                    continue;
 
-                // Songs.
-                foreach (var (spec, spellLines) in hybridSpellLists)
-                {
-                    foreach (var pair in spellLines)
-                    {
-                        songSlots.TryGetValue(pair.Key.ID, out Queue<int> availableIndices);
-
-                        foreach (Skill skill in pair.Value)
-                        {
-                            if (skill is Spell spell && spell.NeedInstrument)
-                            {
-                                if (availableIndices != null && availableIndices.Count > 0)
-                                {
-                                    int index = availableIndices.Dequeue();
+                                int index = TakeSlot(spellSlots, visited, SpellSlotKey(pair.Key.ID, spell));
+                                if (index >= 0)
                                     UpdateAt(usableSkills, visited, index, spell, pair.Key);
-                                }
                                 else
                                     newOthers.Add(new(spell, pair.Key));
                             }
@@ -612,6 +580,44 @@ namespace DOL.GS
                 if (!ReferenceEquals(existing.Item1, primary) || !ReferenceEquals(existing.Item2, secondary))
                     list[index] = new(primary, secondary);
             }
+        }
+
+        /// <summary>
+        /// The slot key of a spell in a hybrid line: its line and spell family, so every version of one spell or song
+        /// shares a slot (DR-606). The family is the spell group, or for a spell without one the same type / target /
+        /// area / instant / sub-spell family <see cref="LiveSpellHybridSpecialization"/> uses to pick the best rank
+        /// (DR-660: keyed by its own ID instead, every Healer Augmentation and Pacification upgrade dropped its old slot,
+        /// moved every later hotbar button one along and went to the end). Songs and spells are kept apart.
+        /// </summary>
+        public static (int Line, string Family, bool Song) SpellSlotKey(int lineId, Spell spell) =>
+            SpellSlotKey(lineId, spell.Group, spell.SpellType, spell.Target, spell.IsAoE, spell.IsInstantCast, spell.HasSubSpell, spell.NeedInstrument);
+
+        public static (int Line, string Family, bool Song) SpellSlotKey(int lineId, int group, eSpellType type, eSpellTarget target,
+            bool aoe, bool instant, bool subSpell, bool song) =>
+            (lineId, group != 0 ? $"g{group}" : $"t{(int)type}/{(int)target}/{aoe}/{instant}/{subSpell}", song);
+
+        /// <summary>Remembers a slot for a key; a family shown in two ranks (Augmentation) holds two slots, in list order.</summary>
+        public static void AddSlot(Dictionary<(int Line, string Family, bool Song), List<int>> slots, (int Line, string Family, bool Song) key, int index)
+        {
+            if (!slots.TryGetValue(key, out List<int> indices))
+                slots[key] = indices = new List<int>(1);
+
+            indices.Add(index);
+        }
+
+        /// <summary>The first slot that held this key and no other skill took this pass; -1 means "add it at the end".</summary>
+        public static int TakeSlot(Dictionary<(int Line, string Family, bool Song), List<int>> slots, bool[] visited, (int Line, string Family, bool Song) key)
+        {
+            if (slots.TryGetValue(key, out List<int> indices))
+            {
+                foreach (int index in indices)
+                {
+                    if (!visited[index])
+                        return index;
+                }
+            }
+
+            return -1;
         }
 
         private readonly struct SkillKey : IEquatable<SkillKey>

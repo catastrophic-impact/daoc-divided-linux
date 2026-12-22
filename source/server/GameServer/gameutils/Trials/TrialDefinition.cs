@@ -25,6 +25,8 @@ namespace DOL.GS.Trials
         Pyramid,
         Volcanus,
         Aerus,
+        /// <summary>Region 91, one copy shared by all realms (Master Level 10).</summary>
+        Celestius,
     }
 
     [Flags]
@@ -69,6 +71,11 @@ namespace DOL.GS.Trials
         /// <summary>Lets several specs be found together with <see cref="TrialRun.Mobs(string)"/>.</summary>
         public string Tag;
         public Action<TrialRun, TrialMob> OnDeath;
+        /// <summary>
+        /// Adjusts each hit that gets past <see cref="Hurts"/>: returns the damage to take, 0 or less to ignore it.
+        /// Runs on the attacker's thread, so it must not spawn, remove or touch the run's Get/Set state.
+        /// </summary>
+        public Func<TrialMob, GameObject, eDamageType, int, int> OnHit;
     }
 
     /// <summary>Area damage on a timer, from each living monster with the given tag or, without one, the anchor.</summary>
@@ -135,6 +142,11 @@ namespace DOL.GS.Trials
         public int LeashRange = 8000;
         /// <summary>Runs as a run ends, won or lost, before monsters leave. The flag is true on success.</summary>
         public Action<TrialRun, bool> OnEnd;
+        /// <summary>
+        /// Which of the players in range on success earn the step; null credits them all (ML2, ML7). For live rules such as
+        /// "the dead get nothing" or "only the one who opened the chest".
+        /// </summary>
+        public Func<TrialRun, GamePlayer, bool> Earns;
         public List<TrialPhase> Phases = new();
         public string Key => $"{ML}.{Step}";
     }

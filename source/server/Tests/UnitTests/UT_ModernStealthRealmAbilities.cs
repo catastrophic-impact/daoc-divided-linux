@@ -70,7 +70,7 @@ namespace DOL.UnitTests
         {
             var vanish = new ModernVanish(Def("vanish"), 1);
             Assert.That(vanish.MaxLevel, Is.EqualTo(5));
-            Assert.That(vanish.GetReUseDelay(5), Is.EqualTo(900));
+            Assert.That(Enumerable.Range(1, 5).Select(vanish.GetReUseDelay), Is.EqualTo(new[] { 900, 900, 600, 600, 600 }), "daoc.gg");
             Assert.That(Enumerable.Range(1, 5).Select(ModernVanish.Duration), Is.EqualTo(new[] { 3, 3, 4, 5, 6 }));
             Assert.That(ModernVanish.Speed(1), Is.EqualTo(1.0));
             Assert.That(ModernVanish.Speed(2), Is.EqualTo(MaxSpeedCalculator.SPEED1));
@@ -85,7 +85,7 @@ namespace DOL.UnitTests
         {
             var actor = New();
             new ModernVanish(Def("vanish"), 5).Execute(actor); actor.effectListComponent.BeginTick();
-            Assert.That(actor.Disabled, Is.EqualTo(900000));
+            Assert.That(actor.Disabled, Is.EqualTo(600000), "daoc.gg rank 5 reuse 10 minutes");
             var effect = actor.effectListComponent.GetAbilityEffects(eEffect.Vanish).OfType<ModernVanishEffect>().Single();
             Assert.That(effect.Duration, Is.EqualTo(6000));
             Assert.That(actor.BuffBonusMultCategory1.Get((int)eProperty.MaxSpeed), Is.EqualTo(MaxSpeedCalculator.SPEED5));

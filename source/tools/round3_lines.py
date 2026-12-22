@@ -113,7 +113,7 @@ RESERVED_TOOLTIPS = (23200, 23999)
 RESULT_KEY = 'round3'
 STOCK_LINKS = []
 BODY, COLD, ENERGY, HEAT, MATTER, SPIRIT = 10, 11, 12, 13, 14, 15
-DD = 0.0992
+DD = 0.1  # daoc.gg gives direct damage in tenths (was 0.0992, the median of truncated stock rows: 0.8% low; DR-031 follow-up)
 
 # New list lines: (key, spec, class hint, base line), beside the line they are named after.
 LINES = [('Spirit Enhancement (Live)', 'Summoning', 0, 0), ('Spirit Suppression (Live)', 'Suppression', 27, 0),

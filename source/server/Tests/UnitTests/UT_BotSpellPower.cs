@@ -806,6 +806,35 @@ namespace DOL.UnitTests
         private static Spell S(int power, double cast, int level = 1, string type = "DirectDamage", string target = "Enemy") =>
             new(new DbSpell { SpellID = 99981, Name = "Power test", Type = type, Target = target,
                 Power = power, CastTime = cast, Damage = 10, Range = 1500 }, level);
+        [Test]
+        public void HigherStrengthBuffRankReplacesTheLowerOneForTheSameTarget()
+        {
+            // DR-548: Might of the Viking (41, value 42, group 0) and Greater Might of the Viking (50, value 50).
+            Spell might = new(new DbSpell { SpellID = 3168, Name = "Might of the Viking", Type = "StrengthBuff",
+                Target = "Realm", Value = 42, EffectGroup = 4 }, 41);
+            Spell greater = new(new DbSpell { SpellID = 75333, Name = "Greater Might of the Viking", Type = "StrengthBuff",
+                Target = "Realm", Value = 50, EffectGroup = 4, SpellGroup = 75097 }, 50);
+            Spell dex = new(new DbSpell { SpellID = 99883, Name = "Dex", Type = "DexterityBuff",
+                Target = "Realm", Value = 60, EffectGroup = 2 }, 50);
+            Assert.That(BotBrain.IsBetterRankOf((greater, null), (might, null)), Is.True);
+            Assert.That(BotBrain.IsBetterRankOf((might, null), (greater, null)), Is.False);
+            Assert.That(BotBrain.IsBetterRankOf((greater, null), (greater, null)), Is.False);
+            Assert.That(BotBrain.IsBetterRankOf((dex, null), (might, null)), Is.False);
+            Assert.That(BotBrain.IsBetterRankOf((greater, Actor<Player>()), (might, null)), Is.False);
+        }
+
+        [Test]
+        public void SpiritmasterPlanIsAStaffBuildWithNoHandFreeForAShield()
+        {
+            // DR-547: the companion Spiritmaster wore a dropped hammer and shield and fought with them.
+            foreach (eSpecType spec in new[] { eSpecType.DarkSpirit, eSpecType.SuppSpirit, eSpecType.SummSpirit })
+            {
+                var plan = new SpiritmasterBotSpec(spec);
+                Assert.That(plan.Is2H, Is.True);
+                Assert.That(GameBot.CompanionPrefersTwoHand(0, 0, plan.Is2H), Is.True);
+            }
+        }
+
         private static void Field(Type type, object owner, string name, object value) => type.GetField(name, Hidden).SetValue(owner, value);
         private static void SetRecovery(GameBot bot, bool value) => Field(typeof(GameBot), bot, "_recoveryRestLocked", value);
     }

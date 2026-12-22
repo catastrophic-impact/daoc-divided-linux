@@ -1,0 +1,5584 @@
+[
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ba2cbcca-a179-5772-b611-0f9d3453be69",
+   "MobName": "Belyria",
+   "ItemTemplateID": "lv59",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "32dc339a-9192-5965-b0d7-4412b216d1cd",
+   "MobName": "Apprentice Dunan",
+   "ItemTemplateID": "lv157",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "10665a3d-8cd7-5858-98b1-16f2d58dae32",
+   "MobName": "Maggie McClellan",
+   "ItemTemplateID": "lv1394",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "96d2e0aa-d813-59e7-9fe7-12dc77a7c00b",
+   "MobName": "Loremaster Alain",
+   "ItemTemplateID": "cq_ebony_collar_of_the_dead",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d38d408c-7a1e-5e92-8003-00d06cdfeb02",
+   "MobName": "Lefur",
+   "ItemTemplateID": "lv2078",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "1b9a0ec8-af10-5762-927d-df6736ead0d5",
+   "MobName": "Frimeth",
+   "ItemTemplateID": "lv2147",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "03f64558-f050-52eb-b7b1-64d564a37e81",
+   "MobName": "Agnor Crusher",
+   "ItemTemplateID": "cq_ring_av_den_dode",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f721f5b4-dd99-57c1-a197-1540ec1ce889",
+   "MobName": "Pireda",
+   "ItemTemplateID": "lv2312",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "42cc97d0-8944-5937-96cb-bb98d2bf4c37",
+   "MobName": "Ruk",
+   "ItemTemplateID": "lv2312",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "2cfb79b7-43f5-500b-8930-14f6be80dd1e",
+   "MobName": "Belyria",
+   "ItemTemplateID": "lv2330",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "2ba9edac-dd5c-53b6-85b5-03ecbe5b9f42",
+   "MobName": "Bec",
+   "ItemTemplateID": "lv2711",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "65c65a91-bccc-5bc2-a3d4-c84c5e2dc63d",
+   "MobName": "Korgan",
+   "ItemTemplateID": "lv2711",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "5ff971ee-3e65-5f30-b37d-20ebaeb4e113",
+   "MobName": "Arnora",
+   "ItemTemplateID": "lv2711",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d5281094-a083-5de5-92cb-5dbb05eb04cf",
+   "MobName": "Raine",
+   "ItemTemplateID": "lv3209",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c0906d1d-4459-502c-b81a-42e1d7d2e5aa",
+   "MobName": "Raine",
+   "ItemTemplateID": "lv3210",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "cdae0445-cea1-55ff-82d8-5f0590bfb59a",
+   "MobName": "Raine",
+   "ItemTemplateID": "lv3211",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "cc557b46-3359-5953-a164-788fe112cd88",
+   "MobName": "Raine",
+   "ItemTemplateID": "lv3212",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "98b44539-dda8-5c01-b59b-8e1683e59b9d",
+   "MobName": "Sentinel Eimile",
+   "ItemTemplateID": "lv3226",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "2810f125-8dc8-5329-883f-66cde96b15c1",
+   "MobName": "Sentinel Eimile",
+   "ItemTemplateID": "lv3228",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c09721b2-eb12-5e65-9fac-97270d06b662",
+   "MobName": "Sentinel Eimile",
+   "ItemTemplateID": "lv3229",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "5ed4044b-82e1-54c9-9470-4072d10fb4f7",
+   "MobName": "Tiaga",
+   "ItemTemplateID": "lv4796",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "da8cde69-f626-5f84-97c8-f94abf4dd2ed",
+   "MobName": "Vanah",
+   "ItemTemplateID": "lv5559",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "7736168d-ad89-5ffc-823b-7f5b5745cc90",
+   "MobName": "Lalida",
+   "ItemTemplateID": "lv5559",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "95eb8770-0434-5dfb-bc72-e9d19ae4c721",
+   "MobName": "Kerinn",
+   "ItemTemplateID": "lv5559",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "92db58a1-4536-5baf-945e-221ed684088e",
+   "MobName": "Marden",
+   "ItemTemplateID": "lv6175",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b4400852-de29-51c8-afee-6b536a89689f",
+   "MobName": "Marden",
+   "ItemTemplateID": "lv6176",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "85893da1-7830-58a2-9925-5f52009b1c1c",
+   "MobName": "Marden",
+   "ItemTemplateID": "lv6177",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ac32f72e-1d5e-5921-a40a-eb96b2510dfb",
+   "MobName": "Marden",
+   "ItemTemplateID": "lv6178",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ab6e653a-e561-5f29-bbd9-b773b013fc85",
+   "MobName": "Marden",
+   "ItemTemplateID": "lv6179",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ffa1cc3c-7f90-571a-bd42-33492d32157a",
+   "MobName": "Marden",
+   "ItemTemplateID": "lv6180",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "359a6e98-ef87-598e-9128-b6d2a06b6055",
+   "MobName": "Marden",
+   "ItemTemplateID": "lv6181",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "6053f1c5-114f-52b4-9f6c-16af5f44ae49",
+   "MobName": "Hag Madailein",
+   "ItemTemplateID": "lv7911",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "28948f61-91e1-5822-9531-68dda70351f7",
+   "MobName": "Hag Madailein",
+   "ItemTemplateID": "lv7912",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "e35ac6f7-1836-5932-9ea4-3230b90a93c2",
+   "MobName": "Hag Madailein",
+   "ItemTemplateID": "lv7914",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "5a3b3b2e-5528-54b5-b457-d9a73fa7cdef",
+   "MobName": "Adam Glaze",
+   "ItemTemplateID": "lv9432",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f8f165fd-8734-509a-8019-95699321bfd0",
+   "MobName": "Amynda",
+   "ItemTemplateID": "cq_embellished_rat_tooth_belt",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "3ffbc81c-b904-5355-861b-4285779e79d0",
+   "MobName": "King Constantine",
+   "ItemTemplateID": "lv16020",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c1293ae1-5234-5c55-97c1-e95e0eba5ad9",
+   "MobName": "King Lug Lamfhota",
+   "ItemTemplateID": "lv16020",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "68141a7f-f8db-54a3-89d0-1759d861d4e6",
+   "MobName": "King Constantine",
+   "ItemTemplateID": "lv16021",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "7785216d-9837-5e39-88f1-0d38397bf13d",
+   "MobName": "King Lug Lamfhota",
+   "ItemTemplateID": "lv16021",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b168e60b-4d71-511c-b81f-aa54ee0246c5",
+   "MobName": "Sandu",
+   "ItemTemplateID": "lv16590",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b59b4f1c-d3b5-5618-9f68-27cc32a1f576",
+   "MobName": "Sandu",
+   "ItemTemplateID": "lv16593",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "28e45c20-752b-5e09-ad63-4cdce8000c9a",
+   "MobName": "Sandu",
+   "ItemTemplateID": "lv16597",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "1d28a9a0-7f70-5035-aa89-09aa0d7ea1e2",
+   "MobName": "Scurceol Hyrde",
+   "ItemTemplateID": "lv17304",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f047b27f-1780-502a-bd24-a81f5f552b04",
+   "MobName": "Sisko",
+   "ItemTemplateID": "lv17314",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "50f50a66-8ba9-50ca-9e3f-69cbaf64267b",
+   "MobName": "Sisko",
+   "ItemTemplateID": "lv17315",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "4c7fbef1-ab2d-5f9b-881d-c9cf36363c8c",
+   "MobName": "Sisko",
+   "ItemTemplateID": "lv17316",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "4c5475fc-6a55-52af-9dc1-723e65d9ec8e",
+   "MobName": "Sisko",
+   "ItemTemplateID": "lv17317",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "113532cf-d983-5b88-8172-dd1740d89d39",
+   "MobName": "Lilerbad",
+   "ItemTemplateID": "lv17330",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "9eaac8b3-9cd1-59c0-a360-eeb60114ea20",
+   "MobName": "Drav",
+   "ItemTemplateID": "lv24215",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "bf3bf989-604e-5081-982d-36faa4cade8a",
+   "MobName": "Drav",
+   "ItemTemplateID": "lv24217",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "bd6a9bf7-03cc-5ac7-8ef0-bf0636adf8c5",
+   "MobName": "Lobais",
+   "ItemTemplateID": "lv24224",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c769e219-aa14-57cb-bf73-6b45e0855566",
+   "MobName": "Kauko",
+   "ItemTemplateID": "lv24227",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "11e24a13-185a-5af6-902a-e077a9301267",
+   "MobName": "Hardin",
+   "ItemTemplateID": "lv24229",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f4161bae-7b97-59b7-ad57-6596380b1192",
+   "MobName": "Canutus",
+   "ItemTemplateID": "lv24230",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "80e8e6ca-3a05-5f7c-9655-5314a3cb331d",
+   "MobName": "Alaeth",
+   "ItemTemplateID": "lv27203",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "1920f95e-dd0e-55d7-99a0-1c516600e36e",
+   "MobName": "Alaeth",
+   "ItemTemplateID": "lv27204",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f5f506ec-bb3e-5276-a142-5f1b718ae4cf",
+   "MobName": "Alaeth",
+   "ItemTemplateID": "lv27205",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "12a868af-9afb-58ef-91db-181b2922c1b1",
+   "MobName": "Garriden",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f563e84b-43c2-503c-acac-7613d1779bb7",
+   "MobName": "Dellanocha",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b1ee1619-d96f-53e8-b11d-ea01c33625a3",
+   "MobName": "Andii",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "511e5374-dcc5-572c-8c8a-c1d2d1a48e67",
+   "MobName": "Jerendalind",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "701f3b17-c618-5276-88f2-8fd3b39b4b0b",
+   "MobName": "Caoilin",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b31326b4-b919-5f91-a826-f2d605e8efe3",
+   "MobName": "Stephen Cathal",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "5b9fcadf-a71e-52b6-b7e0-2d6ef95e9834",
+   "MobName": "Tralind",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b855e0a3-b6ac-56d1-829a-94374857379c",
+   "MobName": "Adosien",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "180916ae-3c7d-5b5a-b520-dcbf5524ac2e",
+   "MobName": "Qalimma",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "566789a9-7d67-5bdc-aade-0c72c949a0ac",
+   "MobName": "Chareweth",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "719d5899-7be3-54f0-a975-1af709a59bc4",
+   "MobName": "Pywien",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "1c227b74-a7e4-5652-85ee-a96be960374b",
+   "MobName": "Dalla",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "278b8c4c-a432-5bcd-aa0b-3ade24947e51",
+   "MobName": "Adardori",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d31304c8-d8ad-58fd-a9ab-faceddd9a5b9",
+   "MobName": "Ethranda",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "56f1ef3b-e400-5185-b6e3-155560388e7b",
+   "MobName": "Niradda",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c9cc7970-3024-5be5-b3aa-4d835d2ef958",
+   "MobName": "Gorawen",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "a668face-8f3e-5b68-b1a1-ea6a33b9920e",
+   "MobName": "Nellen",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "03c1e0e6-c88e-517e-8e5b-d5632e37ac94",
+   "MobName": "Vigit",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "e99febb8-d282-53a0-ab1d-0f65d8b2ba52",
+   "MobName": "Acendan",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "61537291-eb6f-5459-9018-d4943ee6f3c1",
+   "MobName": "Carimyr",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "a352d9c5-69c9-5224-bfea-6f604dc13d7f",
+   "MobName": "Lucida",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ddb37328-9b16-5c1d-b283-f7495e7f6a5e",
+   "MobName": "Dorraent",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "71a3fdeb-db2e-5e83-83ac-27eb78b14090",
+   "MobName": "Idotan",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "20e8d146-49dc-5059-aa50-859c4d553d63",
+   "MobName": "Kaivere",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b8ef7609-7abe-5e1b-8b1a-b69a4bcce052",
+   "MobName": "Evlinnaith",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f1d70590-52ec-564b-a440-08904d6bfa2b",
+   "MobName": "Zegol",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "da413283-df97-50c5-abb4-433dd7fe31e9",
+   "MobName": "Geriwen",
+   "ItemTemplateID": "lv30386",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "aea5d2cc-dbd5-5aa7-9f9a-a936ae3f0144",
+   "MobName": "Garriden",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "0d500b46-dbd1-52ff-a073-49dc0f2b01f2",
+   "MobName": "Dellanocha",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "1ff46bda-cbb4-5765-8600-9ba1cf236beb",
+   "MobName": "Andii",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "bb7df46d-6b93-5794-a51d-d7f726869b3d",
+   "MobName": "Jerendalind",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b2a2aa70-cf44-5280-a393-41d23a172bb3",
+   "MobName": "Caoilin",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "2d931b11-2847-545d-b391-5e614a11296d",
+   "MobName": "Stephen Cathal",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c0aae2e4-c947-5a89-8f98-82ad72fef624",
+   "MobName": "Tralind",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "5a92a6d5-0547-568f-9798-94fdbbe17b88",
+   "MobName": "Adosien",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f67c0396-355b-5558-8cf5-65a719fefc88",
+   "MobName": "Qalimma",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "10d32e1d-998b-544d-ba75-bc0108df2d9e",
+   "MobName": "Chareweth",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "bc53959d-7979-5993-affb-b33622ce5e44",
+   "MobName": "Pywien",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "2e3e7583-7da2-5058-a61e-025225412e85",
+   "MobName": "Dalla",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c4e966e3-7453-5625-be21-5ab5b666ccc0",
+   "MobName": "Adardori",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "9d91532f-1780-5875-b37c-7f54f83ae7f8",
+   "MobName": "Ethranda",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "4deff6eb-c8f5-53fd-b6c7-e6e229e7aabd",
+   "MobName": "Niradda",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b8c2b805-67cb-5682-a2cb-decbb41616ee",
+   "MobName": "Gorawen",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "49c9a688-7073-52b0-b5f8-a9544dfd2175",
+   "MobName": "Nellen",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b007287e-98e3-584c-8703-d98eb40294e4",
+   "MobName": "Vigit",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "469a629f-d87b-5a24-8a8b-22fe8acf8c28",
+   "MobName": "Acendan",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "9516b379-04c4-5394-9d0d-28186a10ea7a",
+   "MobName": "Carimyr",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f43369b5-8f93-5307-bdb3-7a24718b7aa6",
+   "MobName": "Lucida",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "07fec7c1-c2d0-58c1-ae68-c4da2d86a4b5",
+   "MobName": "Dorraent",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "373c6d86-4609-5c12-ad2f-2f682ef390b9",
+   "MobName": "Idotan",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "13e2d353-d9c1-5aba-b996-ea5a26ddb731",
+   "MobName": "Kaivere",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "18b97e8b-afc0-56ea-9ae9-00dba92dd3a8",
+   "MobName": "Evlinnaith",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "910dea19-906d-5ee5-babc-f7aabf822b9c",
+   "MobName": "Zegol",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "bc10cccf-a75e-5370-b78c-24ab9dacf788",
+   "MobName": "Geriwen",
+   "ItemTemplateID": "lv30387",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "e5c46364-7fa6-5ad0-8960-3b827480d7ee",
+   "MobName": "Garriden",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d9182326-7c18-5c09-8bf2-5cc8bf2c2d85",
+   "MobName": "Dellanocha",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "6bc7da9f-a6c5-52ce-aaf4-518d3e67e227",
+   "MobName": "Andii",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "471ebf62-8a7d-5dd2-b72f-2ee393ac2830",
+   "MobName": "Jerendalind",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "deebcec3-4a9d-557d-94d4-b677adc6d336",
+   "MobName": "Caoilin",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "dd20d602-8635-5825-8bac-3820cb6df110",
+   "MobName": "Stephen Cathal",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "8ecd7388-7c0b-59c8-9652-594fa6cb9960",
+   "MobName": "Tralind",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d4d40fb5-e309-573d-8db9-9f3e1669509d",
+   "MobName": "Adosien",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "657a015a-f481-5edc-bff3-d86895cb429a",
+   "MobName": "Qalimma",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "e3abeb8e-1b01-5dd8-96fb-fd9a8aa29ff8",
+   "MobName": "Chareweth",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "e4bf9484-1a2a-5484-ac97-08ec0d6aa7e0",
+   "MobName": "Pywien",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "e3a3e8bd-ba18-53df-8555-0dc2a10df80b",
+   "MobName": "Dalla",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f8f82884-8757-5f26-8e9c-ec39530a932c",
+   "MobName": "Adardori",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "549aa9b4-e254-56b4-b496-932b0171840a",
+   "MobName": "Ethranda",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "a4eae93c-ffce-55e3-ad0b-9ea18cae968c",
+   "MobName": "Niradda",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d6f4b878-503b-5f2d-a5b4-d8e0dbe9186e",
+   "MobName": "Gorawen",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "adf7e4cc-35f7-56a6-afc7-794e0c082c2d",
+   "MobName": "Nellen",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "6975af85-41b4-5fd4-868b-60259d8b4925",
+   "MobName": "Vigit",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "be73178a-af43-5a5a-87e5-959274739520",
+   "MobName": "Acendan",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d210b1ff-ff6f-514b-a39c-a7f6074408d4",
+   "MobName": "Carimyr",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "be195afd-dbbb-5e03-8a2d-6a05d19dc6af",
+   "MobName": "Lucida",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "71f95cc2-116d-5afe-9a0f-2a4695d63134",
+   "MobName": "Dorraent",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "1070cc27-b8d2-5958-bb56-3acdcef74818",
+   "MobName": "Idotan",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "423baa1a-b0cd-5fb3-99a6-f91f23490aa6",
+   "MobName": "Kaivere",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "2eabc465-db70-5356-b5bf-07d3d8c840f2",
+   "MobName": "Evlinnaith",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "4ff09f18-72aa-5c43-921e-b8c963aee97b",
+   "MobName": "Zegol",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "8ba90ae3-8ba2-5afe-9bad-3c6633fcc10b",
+   "MobName": "Geriwen",
+   "ItemTemplateID": "lv30388",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c5c30f22-1884-5de9-980d-94cf1559bf5c",
+   "MobName": "Garriden",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d42b49a8-d138-546b-bfd6-139a0ef282b8",
+   "MobName": "Dellanocha",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "df7b0581-430e-5b73-8b26-f0e51a963315",
+   "MobName": "Andii",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ede9b141-15a4-5839-ae0c-c3369f4820e5",
+   "MobName": "Jerendalind",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "5811a190-df24-570b-a5e3-8d6b7f353407",
+   "MobName": "Caoilin",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "4fd8dd07-a158-5abd-adfb-e2cbe73cd2bd",
+   "MobName": "Stephen Cathal",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "cf27ded6-a070-50c5-acb8-25d91e7806de",
+   "MobName": "Tralind",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "813a98a4-3d48-5c5a-ba88-ffbbcbff12d0",
+   "MobName": "Adosien",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "36a08597-ee95-5bb4-ad7c-f5f0e3690815",
+   "MobName": "Qalimma",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "8d23b16d-a292-51ea-9713-58f0a9df78b2",
+   "MobName": "Chareweth",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "58c172e8-bb31-507c-9ae7-1d9adcd70f10",
+   "MobName": "Pywien",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "04b064c9-0b60-54ff-b2f1-b12b8c510b5c",
+   "MobName": "Dalla",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "21a7600a-021a-51c7-917a-cfa9d87ba4a8",
+   "MobName": "Adardori",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c3e63767-7124-56fa-9e12-3bbcce703533",
+   "MobName": "Ethranda",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "a83b059b-e4c2-5bc9-ad04-410dcc9810f8",
+   "MobName": "Niradda",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "3ca988ef-1815-5055-997f-01b6335178ac",
+   "MobName": "Gorawen",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "8a1a735d-2cba-53cd-9e02-0273e79da606",
+   "MobName": "Nellen",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "a129a408-dbd2-5304-800f-cf894d85ee05",
+   "MobName": "Vigit",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "553e9a59-023d-5145-939a-4080fbe3033d",
+   "MobName": "Acendan",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "7ca020c4-8f26-54f4-beae-92908f88e398",
+   "MobName": "Carimyr",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "8c46c07d-c74a-59ea-86e4-74206ff4a7f6",
+   "MobName": "Lucida",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ccf66c84-16d2-548b-8396-8173885b6ee8",
+   "MobName": "Dorraent",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "1b218cab-c6ef-5084-8e24-8338918ef5f9",
+   "MobName": "Idotan",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "4575a9b1-8541-5e66-a8c7-b2244a015d36",
+   "MobName": "Kaivere",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ad5b8242-c89e-5d1a-a03a-a2387a21d45f",
+   "MobName": "Evlinnaith",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "7279adbe-77de-52ef-90b7-0b1661ea0672",
+   "MobName": "Zegol",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "8184f7ac-af4f-5b1f-a644-ad20af6a2f39",
+   "MobName": "Geriwen",
+   "ItemTemplateID": "lv30389",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "955ce64e-9383-54b5-839e-19194988dfa6",
+   "MobName": "Garriden",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "7a39f63d-b296-534c-a6b8-f3314b9f8ba4",
+   "MobName": "Dellanocha",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "2719bc5c-2716-53fb-9f6f-c0389c12fc91",
+   "MobName": "Andii",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "aa1d85c1-707d-5525-baa2-2869862f5f6d",
+   "MobName": "Jerendalind",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "bc0873c0-446b-5826-a702-0f08b2e82bb3",
+   "MobName": "Caoilin",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "5f5eff81-05a6-5609-8bd4-0fd0560aacb2",
+   "MobName": "Stephen Cathal",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b68b1dde-5c63-56a4-9220-1fa515fc5004",
+   "MobName": "Tralind",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f7a295e0-031f-5dd6-a6d0-287dfdeee755",
+   "MobName": "Adosien",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "24792187-f0cf-577c-b36f-2f4b592a02ff",
+   "MobName": "Qalimma",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "6785094e-891e-50d8-be8a-073467fb128b",
+   "MobName": "Chareweth",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "af424e86-9174-52cc-a995-69db5446e327",
+   "MobName": "Pywien",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b2bc27db-5aae-5c27-be29-5af596e05754",
+   "MobName": "Dalla",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d008773d-7cbc-59c7-9ae7-4068275777f5",
+   "MobName": "Adardori",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "26409ef9-e63a-5a2f-bb80-39129a067355",
+   "MobName": "Ethranda",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f092dc0f-b19f-5080-940a-43019be8ec85",
+   "MobName": "Niradda",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "835d8362-82ca-5ad5-b3c5-dbad54672867",
+   "MobName": "Gorawen",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "1e1784e3-ac58-5b8c-95ce-29ee641a63fe",
+   "MobName": "Nellen",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "954499ab-9347-5593-845a-0c72494c27c5",
+   "MobName": "Vigit",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "960ab21c-b134-5111-8ea6-78160ce127fb",
+   "MobName": "Acendan",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "0184b643-bb75-5882-abfd-43bfa4255898",
+   "MobName": "Carimyr",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "9c545ed6-9bd4-59c8-ac67-7688a429a079",
+   "MobName": "Lucida",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "58026187-571e-52df-b004-be8f0541c607",
+   "MobName": "Dorraent",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d0505122-3777-5348-afa5-0fa7284f68ae",
+   "MobName": "Idotan",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "8a42a008-944b-5d4d-8a19-10ea884897be",
+   "MobName": "Kaivere",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d4327e97-06b7-581d-8fb7-95c9d43fed44",
+   "MobName": "Evlinnaith",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d58b199c-f729-556a-92c3-17f1e7aefe91",
+   "MobName": "Zegol",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "6ee1b30a-0d9d-52bb-95cf-307b6ecc6a85",
+   "MobName": "Geriwen",
+   "ItemTemplateID": "lv30390",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "3f8820ba-53d9-5cb3-bc46-3d60196cc297",
+   "MobName": "Raiaya",
+   "ItemTemplateID": "lv33070",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "beff4856-3200-5993-83ba-7da0bccc4e92",
+   "MobName": "Verica",
+   "ItemTemplateID": "lv38740",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ee24bb92-45e5-5344-a643-ab91a89383b4",
+   "MobName": "Verica",
+   "ItemTemplateID": "lv38745",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c7a9b396-6b0d-52f0-8ed5-f2d309369166",
+   "MobName": "Verica",
+   "ItemTemplateID": "lv38747",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "a86a75fc-a5b6-51dd-a315-e982cc64faca",
+   "MobName": "Verica",
+   "ItemTemplateID": "lv38749",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d95280ca-8034-5e5b-af72-f5c80a1e51a6",
+   "MobName": "Verica",
+   "ItemTemplateID": "lv38750",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b4ef7392-371b-5e9b-aa75-ce991a27d393",
+   "MobName": "Oktava",
+   "ItemTemplateID": "lv38763",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "4be53b25-222c-51b9-8a7a-b83c008411e3",
+   "MobName": "Oktava",
+   "ItemTemplateID": "lv38764",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "bced28a4-578e-51d7-849b-c2a3c4163191",
+   "MobName": "Oktava",
+   "ItemTemplateID": "lv38765",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "9ebea022-6d9c-56ad-8bf4-3af294a92a58",
+   "MobName": "Oktava",
+   "ItemTemplateID": "lv38766",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "6e8c451d-7391-5fee-a5e0-68ad4cca32e1",
+   "MobName": "Oktava",
+   "ItemTemplateID": "lv38767",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "1c108e31-ae7c-5925-a83c-db76ec39864e",
+   "MobName": "Athiela",
+   "ItemTemplateID": "lv38783",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "bd07d4d1-44b9-54e3-af0f-08b2253dbd3a",
+   "MobName": "Athiela",
+   "ItemTemplateID": "lv38784",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "cbe4fac7-c731-5911-bfbc-9fdb343835b9",
+   "MobName": "Athiela",
+   "ItemTemplateID": "lv38785",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "4e2da1bb-5426-5b95-ba77-9d832031466d",
+   "MobName": "Athiela",
+   "ItemTemplateID": "lv38786",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "8524550c-92cf-5e7d-a404-9ab52482535a",
+   "MobName": "Athiela",
+   "ItemTemplateID": "lv38787",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b19e5e14-7868-58c1-ac31-c8019abeecea",
+   "MobName": "Baakli",
+   "ItemTemplateID": "lv41700",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "39e3cd69-c45b-5807-b5ce-8c223a28c19d",
+   "MobName": "Baakli",
+   "ItemTemplateID": "lv41701",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "4c09b2aa-4266-5a86-93f3-d90f51cffca4",
+   "MobName": "Baakli",
+   "ItemTemplateID": "lv41702",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "8150dcc9-5087-5083-a6c4-ab497e5f9b6a",
+   "MobName": "Baakli",
+   "ItemTemplateID": "lv41703",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c43556ad-99a0-543a-9913-19c10b181aee",
+   "MobName": "Baakli",
+   "ItemTemplateID": "lv41704",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "1293e4df-9b43-507c-976d-b42cf9806756",
+   "MobName": "Baakli",
+   "ItemTemplateID": "lv41705",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "563e2a0a-449d-5de2-8fa3-5fb0331c0a48",
+   "MobName": "Laisren",
+   "ItemTemplateID": "lv41717",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "e5684557-f339-5950-9d5c-d57d74d0f437",
+   "MobName": "Laisren",
+   "ItemTemplateID": "lv41718",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "00d98681-6916-5efb-8394-72e302515edb",
+   "MobName": "Laisren",
+   "ItemTemplateID": "lv41719",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "48c5d89f-9163-5877-a4b0-1cb1c33f12e5",
+   "MobName": "Laisren",
+   "ItemTemplateID": "lv41720",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "dececb2f-252a-5ada-8db8-be98a44ecef8",
+   "MobName": "Laisren",
+   "ItemTemplateID": "lv41721",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "9694bb53-d978-54c5-b741-6d29103feaa6",
+   "MobName": "Issoja",
+   "ItemTemplateID": "lv42621",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "84f1d9c1-1913-5be9-9395-0597bcd930fd",
+   "MobName": "Issoja",
+   "ItemTemplateID": "lv42622",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "43df4da7-a24b-5c13-bf77-32641bdeb54f",
+   "MobName": "Astira",
+   "ItemTemplateID": "lv42623",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "9174d5fe-86b4-514e-a2f7-692c1d1fd762",
+   "MobName": "Astira",
+   "ItemTemplateID": "lv42624",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "bc0c21b1-70bc-5e7e-84b9-04af312b9d4a",
+   "MobName": "Symir",
+   "ItemTemplateID": "lv42633",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "cde8b3af-bd17-5b1a-9706-9aaed6e65277",
+   "MobName": "Symir",
+   "ItemTemplateID": "lv42634",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "bc4e0589-30e7-5334-8069-c67cdc5ec8ce",
+   "MobName": "Ena",
+   "ItemTemplateID": "lv46701",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "733c2f97-77c0-584a-bad3-07612a558a00",
+   "MobName": "Anwar",
+   "ItemTemplateID": "lv46709",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "56733f77-5f0d-5947-9e77-2c41de342b03",
+   "MobName": "Aodh",
+   "ItemTemplateID": "lv46717",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f8b5f1c2-d52c-52d9-af38-27634b0e1d8d",
+   "MobName": "Mavelle",
+   "ItemTemplateID": "lv46725",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "9700ed4e-0fa3-5b32-ae6c-e668de5c6ea9",
+   "MobName": "Blathnaid",
+   "ItemTemplateID": "lv46733",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "2591d61a-975d-5e80-b5fd-3024772040a9",
+   "MobName": "Lasairiona",
+   "ItemTemplateID": "lv46741",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "36325b26-8cbd-5df0-8989-e7eb1671702c",
+   "MobName": "Luighseach",
+   "ItemTemplateID": "lv46749",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ab78acb2-9219-5648-a2af-427b8da6810e",
+   "MobName": "Riofach",
+   "ItemTemplateID": "lv46757",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "7ce118cd-1a30-5912-bcb3-147cd1287756",
+   "MobName": "Selia",
+   "ItemTemplateID": "lv46765",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "61aef987-f82f-54d6-bcfd-62f815a6f811",
+   "MobName": "Labhras",
+   "ItemTemplateID": "lv46773",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "efb7fd16-7edd-5234-89ec-a6b499d6f871",
+   "MobName": "Daray",
+   "ItemTemplateID": "lv46781",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "19a87fe3-8c32-511f-8697-c8e19e750443",
+   "MobName": "Fuinhel",
+   "ItemTemplateID": "lv46789",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "3a5c3a99-7c2a-50b6-8637-fc90b74533b6",
+   "MobName": "Fuinshata",
+   "ItemTemplateID": "lv46797",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "bdc1be41-d56a-55e2-8ab1-474bd486a280",
+   "MobName": "Megh",
+   "ItemTemplateID": "lv46805",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "aa8a5af6-b9ed-511b-93c5-b504e04b88ec",
+   "MobName": "Rheoran",
+   "ItemTemplateID": "lv46813",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "fb0cada2-6da1-5240-817d-1aa1c2829259",
+   "MobName": "Myron Troilus",
+   "ItemTemplateID": "lv46935",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "acdaacd4-caa7-5019-ab81-a1fd16a6fce0",
+   "MobName": "Myron Troilus",
+   "ItemTemplateID": "lv46951",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "90e406d1-1ffa-5432-8d1d-4f6a70ba5ace",
+   "MobName": "Sir Amren",
+   "ItemTemplateID": "lv46959",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "37917c81-e86e-5325-b81e-a81b7a15289f",
+   "MobName": "Sir Amren",
+   "ItemTemplateID": "lv46991",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c9b5bad2-5bd0-5916-98a3-fe26f028bb00",
+   "MobName": "Myron Troilus",
+   "ItemTemplateID": "lv46999",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "6a7fe176-2c9a-5687-8cce-ef76a71e5f32",
+   "MobName": "Sir Amren",
+   "ItemTemplateID": "lv47007",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "e6256175-692a-563b-9070-f1f1370a8b9e",
+   "MobName": "Sir Amren",
+   "ItemTemplateID": "lv47047",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "939f0a43-3c24-5212-a361-f82152879bd9",
+   "MobName": "Guard Shendregar",
+   "ItemTemplateID": "lv47203",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "74eff12d-0375-5f75-a97d-abfa232c0037",
+   "MobName": "Guard Shendregar",
+   "ItemTemplateID": "lv47204",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "46314be2-03d9-5b8f-b8e5-db6a79d97c2c",
+   "MobName": "Guard Shendregar",
+   "ItemTemplateID": "lv47205",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "7c23abb7-02ff-5548-a6ad-45f00efbc08a",
+   "MobName": "Guard Shendregar",
+   "ItemTemplateID": "lv47206",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "fa3134ac-51b5-5c74-b6a9-1ea21a3f44ad",
+   "MobName": "Guard Shendregar",
+   "ItemTemplateID": "lv47207",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "57f2e83e-a4c7-5685-9a95-437055dbd9a8",
+   "MobName": "Lieutenant Alia",
+   "ItemTemplateID": "lv47212",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "dac6eba8-81d6-5399-ba36-2c0cd486fbfd",
+   "MobName": "Lieutenant Alia",
+   "ItemTemplateID": "lv47213",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c392380e-f328-5dec-94d7-0c1ab6a94b4a",
+   "MobName": "Keliel",
+   "ItemTemplateID": "lv47229",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "74c52a7f-4547-5a33-a5c5-f703050123cf",
+   "MobName": "Keliel",
+   "ItemTemplateID": "lv47230",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "5ae0cfe6-2c55-5717-93ab-c272e024df40",
+   "MobName": "Famine",
+   "ItemTemplateID": "lv47508",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ea654f5f-632f-5dd9-ab56-871e9be61ed8",
+   "MobName": "Ciar",
+   "ItemTemplateID": "lv47511",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c78145fb-4b65-5c5b-b2a5-93fcf85ccdb0",
+   "MobName": "Lucan",
+   "ItemTemplateID": "lv47511",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "a08e27cf-8c35-5aae-9853-af0e945417ce",
+   "MobName": "Blademaster",
+   "ItemTemplateID": "lv47585",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "108791d2-f1f7-5fec-b73a-71f5f1edb9ab",
+   "MobName": "Raiaya",
+   "ItemTemplateID": "lv47633",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "4ee94a8f-20d6-577d-a949-756ba58adb1a",
+   "MobName": "Raiaya",
+   "ItemTemplateID": "lv47634",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "0ad45942-ca1c-5ca9-88a3-68aebd14ea0e",
+   "MobName": "Captain Rhodri",
+   "ItemTemplateID": "lv48160",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d54b93bd-9b52-5282-977e-71ce7c0545f1",
+   "MobName": "Adrayec",
+   "ItemTemplateID": "lv48593",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ff2d8f0d-0e69-5e35-90ce-455fbbb4e7c9",
+   "MobName": "Dwarven Guard Eske",
+   "ItemTemplateID": "lv48977",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "3a93fdfe-9f4e-50a2-84d0-c4fe2a7e0c8c",
+   "MobName": "King Constantine",
+   "ItemTemplateID": "lv55910",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "75837ea6-4fa4-547c-a658-da850b0e1746",
+   "MobName": "King Lug Lamfhota",
+   "ItemTemplateID": "lv55910",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "8bc91e5b-7920-5a73-8b58-9fc61cff76d0",
+   "MobName": "Consul Daegit",
+   "ItemTemplateID": "lv57879",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "8ef71a61-3670-5b8d-b9f3-d3f17d6b5269",
+   "MobName": "Sir Amren",
+   "ItemTemplateID": "lv57879",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "dc62024f-a23f-5b91-a81f-29b026245213",
+   "MobName": "Consul Vyn",
+   "ItemTemplateID": "lv57879",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "0c56e9d1-1825-57ec-83a6-5919337f09e7",
+   "MobName": "Consul Caromyr",
+   "ItemTemplateID": "lv57879",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d31a3440-1910-56a9-a470-5dc3347abb84",
+   "MobName": "Consul Teorraent",
+   "ItemTemplateID": "lv57879",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "2bb9ae27-02f5-55bf-8441-b09b5115a45d",
+   "MobName": "Consul Gyryn",
+   "ItemTemplateID": "lv57879",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "1dd35c88-8934-5972-b690-e9a917c82d6d",
+   "MobName": "Consul Addreoc",
+   "ItemTemplateID": "lv57879",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "27f4f1da-85e0-55fd-a1ea-38e0d4d39794",
+   "MobName": "Consul Lorraent",
+   "ItemTemplateID": "lv57879",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "a7325334-2463-55c8-b613-63c4dbd8d888",
+   "MobName": "Consul Maedyg",
+   "ItemTemplateID": "lv57879",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c01e4c1e-db1c-503d-b0e6-47805c050a4d",
+   "MobName": "Raiaya",
+   "ItemTemplateID": "lv59594",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "dc604175-f3e3-546d-a230-3cafdc3c5aff",
+   "MobName": "Raiaya",
+   "ItemTemplateID": "lv59595",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "89360d83-5256-55a1-9594-34f5e5df2e6c",
+   "MobName": "Eowyln Astos",
+   "ItemTemplateID": "fiery_crystal_pendant",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "afe1b915-dcb1-5079-9f3c-7d8bb783c8b7",
+   "MobName": "Elvar Ironhand",
+   "ItemTemplateID": "fiery_crystal_pendant",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "2ff21f73-a05b-5a3f-b4ca-c483d4343d25",
+   "MobName": "Eowyln Astos",
+   "ItemTemplateID": "cq_alb_fiery_crystal_pendant",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "2f3ca44e-a172-5e54-832b-28fc2c55fcbc",
+   "MobName": "Elvar Ironhand",
+   "ItemTemplateID": "cq_alb_fiery_crystal_pendant",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c912c2c1-4d4e-5070-ad45-ebc3e1c2f93d",
+   "MobName": "Maggie McClellan",
+   "ItemTemplateID": "cq_alb_bracelet_of_denied_bloodshed",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "29dfbc19-f932-54b7-82d6-0f50b3614e58",
+   "MobName": "Maggie McClellan",
+   "ItemTemplateID": "cq_alb_bracelet_of_wound_knitting",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "a485538d-e80d-588a-a872-353f943f5538",
+   "MobName": "Maggie McClellan",
+   "ItemTemplateID": "cq_alb_bracelet_of_preservation",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "5cfb6632-8ce7-551f-a138-f0f43c94e0b2",
+   "MobName": "Sentinel Eimile",
+   "ItemTemplateID": "cq_hib_straw_s_gem",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "6b50147f-5486-53d6-abf0-fbdddb438e61",
+   "MobName": "Maggie McClellan",
+   "ItemTemplateID": "cq_alb_heart_of_the_determined",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c9667015-bbf8-5b09-bf94-245194bb6060",
+   "MobName": "Maggie McClellan",
+   "ItemTemplateID": "cq_alb_heart_of_the_intellect",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "9ad622d4-5f59-5e4b-ad2c-80bac23006bb",
+   "MobName": "Maggie McClellan",
+   "ItemTemplateID": "cq_alb_heart_of_the_zealot",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "abe179b5-407f-5abd-9a72-bf5b0a6e9776",
+   "MobName": "Maggie McClellan",
+   "ItemTemplateID": "cq_alb_heart_of_the_sly",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "375f04ee-ee46-5d9b-80f9-2738db4f2426",
+   "MobName": "Grindan Halig",
+   "ItemTemplateID": "cq_alb_cloak_of_renitency",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "dfa52b17-d166-5917-b4ca-8c7abde1100c",
+   "MobName": "Grindan Halig",
+   "ItemTemplateID": "Cloack of the Resolute",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "1ae7dbde-5ec3-578d-8f14-c8e196f8db46",
+   "MobName": "Grindan Halig",
+   "ItemTemplateID": "Cloak of the Resolute",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "bac37c63-a246-5e61-973a-d30feabe5e33",
+   "MobName": "Grindan Halig",
+   "ItemTemplateID": "cq_alb_cloak_of_the_resolute",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "4ba3bff0-7bca-544b-bff6-01a079ea1028",
+   "MobName": "Grindan Halig",
+   "ItemTemplateID": "cq_alb_cloak_of_the_vital",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "9e756a8e-7302-5c77-95e1-81aa1ab7d3fd",
+   "MobName": "Grindan Halig",
+   "ItemTemplateID": "cq_alb_cloak_of_the_latent",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ec13d4cc-9cee-5acb-b92c-d6b139eead54",
+   "MobName": "Cleary",
+   "ItemTemplateID": "cq_hib_otherworldly_ring",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "a5a079ea-67ed-5b0f-af5b-6b0159812913",
+   "MobName": "Resa",
+   "ItemTemplateID": "cq_hib_ring_of_enchantments",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "0af33a8b-7fc3-5086-883b-6c2ba75b8975",
+   "MobName": "Kiara",
+   "ItemTemplateID": "cq_hib_ring_of_enchantments",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "e4fa49d2-078d-5a1f-85f0-fda6b9b46122",
+   "MobName": "Resa",
+   "ItemTemplateID": "cq_hib_bracer_of_station",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "1f474d5e-cad5-50b5-8f49-627c6e876a7c",
+   "MobName": "Kiara",
+   "ItemTemplateID": "cq_hib_bracer_of_station",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "5712f5d6-7f9d-56f2-bf4b-6e646909c0d4",
+   "MobName": "Resa",
+   "ItemTemplateID": "cq_hib_ring_of_song",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "fa3c5ca5-338a-547d-b434-3a2fc2de2d38",
+   "MobName": "Kiara",
+   "ItemTemplateID": "cq_hib_ring_of_song",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "9c2dcbcf-dfb2-5f1e-82a8-79549a7933ed",
+   "MobName": "Raiaya",
+   "ItemTemplateID": "cq_hib_song_of_the_bard",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "176d9986-909f-5ea7-9024-83508c8007fd",
+   "MobName": "Raiaya",
+   "ItemTemplateID": "cq_hib_song_of_the_regrower",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "7f3f324b-c822-5905-bcca-10fa489a98ee",
+   "MobName": "Raiaya",
+   "ItemTemplateID": "cq_hib_song_of_strength",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "450a50bc-060b-5f37-8161-494e35961a5d",
+   "MobName": "Raiaya",
+   "ItemTemplateID": "cq_hib_song_of_the_blades",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "44634100-90ee-506b-87d6-ea3758635bd2",
+   "MobName": "Raiaya",
+   "ItemTemplateID": "cq_hib_song_of_the_sun",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ef125a3d-f2a7-5f3d-97dd-ea4d9895a458",
+   "MobName": "Raiaya",
+   "ItemTemplateID": "cq_hib_song_of_the_moon",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "9d15aedf-1e61-536e-8767-19310990ecab",
+   "MobName": "Raiaya",
+   "ItemTemplateID": "cq_hib_song_of_stealth",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "79d5520c-8e35-5223-a7a0-01b5c38edfdf",
+   "MobName": "Raiaya",
+   "ItemTemplateID": "cq_hib_song_of_the_scythe",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ee17529e-d709-5adf-845d-8fbcee06026a",
+   "MobName": "Raiaya",
+   "ItemTemplateID": "cq_hib_song_of_the_vines",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "3dd8b086-a742-5ffb-be0d-2b909d61a477",
+   "MobName": "Sandu",
+   "ItemTemplateID": "cq_hib_holly_ring",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "1c54ff4b-4f27-5a4d-89cf-7896843c0bc0",
+   "MobName": "Sandu",
+   "ItemTemplateID": "cq_hib_willow_wood_ring",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d50d2ac6-a47f-5de5-ae32-c37ce0b3d283",
+   "MobName": "Sandu",
+   "ItemTemplateID": "cq_hib_hawthorn_wood_ring",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "1a076a9c-8b43-5f5f-96cc-9285b37f2ab5",
+   "MobName": "Sandu",
+   "ItemTemplateID": "cq_hib_hazel_wood_ring",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "3e1f69d2-5522-50af-8624-f31149555ea8",
+   "MobName": "Sandu",
+   "ItemTemplateID": "cq_hib_rowen_wood_ring",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "a1f02993-dc0a-5153-a919-d421e24ef42a",
+   "MobName": "Sandu",
+   "ItemTemplateID": "cq_hib_silver_fir_wood_ring",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "8422db8b-bee3-5f6b-9d6d-ff07004a0f39",
+   "MobName": "Sandu",
+   "ItemTemplateID": "cq_hib_heather_ring",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d414f842-ef42-571a-bd89-8f04a37f3e10",
+   "MobName": "Sandu",
+   "ItemTemplateID": "cq_hib_aspen_wood_ring",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b4cb7471-15be-5ec6-8121-5b891a911d4d",
+   "MobName": "Arden",
+   "ItemTemplateID": "cq_alb_shadow_clasp",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f0d6dbfc-3299-5220-84e0-89cb54b26173",
+   "MobName": "Arden",
+   "ItemTemplateID": "cq_alb_ogre_bracer",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "079cb552-058e-5264-aa3b-4b77c7e8d0a6",
+   "MobName": "Arden",
+   "ItemTemplateID": "cq_alb_ogre_s_prayer_stone",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b2febebb-d2ed-5fb6-823e-1ac2e491766e",
+   "MobName": "Arden",
+   "ItemTemplateID": "cq_alb_ogre_s_pious_belt",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "fc8f0c89-27b4-5e19-8fcb-6d4e68d7df84",
+   "MobName": "Arden",
+   "ItemTemplateID": "cq_alb_ogre_s_magical_belt",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "a3de2a90-93fc-5e5a-b2cf-7f7e3af66945",
+   "MobName": "Druid Tobryn",
+   "ItemTemplateID": "cq_hib_waterspun_belt_of_fortitude",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "519fe4ed-6e25-5bad-8a0a-b9fa8be6d750",
+   "MobName": "Druid Tobryn",
+   "ItemTemplateID": "cq_hib_waterspun_belt_of_intellect",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b437bfe0-32e7-50ba-bf30-20c3092f529e",
+   "MobName": "Druid Tobryn",
+   "ItemTemplateID": "cq_hib_waterspun_belt_of_the_thicket",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c6bde098-a1fc-5625-9984-792238502abb",
+   "MobName": "Druid Tobryn",
+   "ItemTemplateID": "cq_hib_waterspun_belt_of_the_hidden",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "132a3744-1468-5d5b-8719-4eedef28c0dd",
+   "MobName": "Druid Tobryn",
+   "ItemTemplateID": "cq_hib_waterspun_belt",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "2f8028f8-e6a5-590e-8724-e65a2bae58d8",
+   "MobName": "Kylirean",
+   "ItemTemplateID": "choker_of_the_bear",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "41b96865-21db-59b4-b112-e28c42c81265",
+   "MobName": "Aleaniver",
+   "ItemTemplateID": "cq_mid_boneclaw_ring_of_morra",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "4ff1a6ed-d0c5-5cf6-8083-359c1dd085f5",
+   "MobName": "Aleaniver",
+   "ItemTemplateID": "cq_mid_tail_of_morra",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "41c01c47-f161-5052-8be9-b525bf414ca0",
+   "MobName": "Aleaniver",
+   "ItemTemplateID": "cq_mid_skullbone_brooch_of_morra",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "db76318f-6cf5-58e9-9dbb-f5db48724989",
+   "MobName": "Aleaniver",
+   "ItemTemplateID": "cq_mid_paw_of_morra",
+   "MinLevel": 0
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "7bb44b18-9ec5-5fda-bf56-4783da8c7f99",
+   "MobName": "advisor timanthes",
+   "LootTemplateName": "lv accessories advisor timanthes",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "5d2676bb-e1ab-519f-b2ff-405ff2409b90",
+   "TemplateName": "lv accessories advisor timanthes",
+   "ItemTemplateID": "lv38211",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "63a9aaf7-e68a-5de9-9ca7-98c00e68c388",
+   "MobName": "anubite vusirnui",
+   "LootTemplateName": "lv accessories anubite vusirnui",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "6040ff15-5d72-5fc8-824a-06a53075cfd8",
+   "TemplateName": "lv accessories anubite vusirnui",
+   "ItemTemplateID": "lv30257",
+   "Chance": 11,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "814b8474-8c3d-5900-8865-714537faf705",
+   "TemplateName": "lv accessories anubite vusirnui",
+   "ItemTemplateID": "lv30290",
+   "Chance": 11,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "ec0c3128-fcf5-5f22-8c0b-6b31adef85c0",
+   "MobName": "aoife",
+   "LootTemplateName": "lv accessories aoife",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "d73ac6d1-9ff5-591b-9cb1-54d0edc7f987",
+   "TemplateName": "lv accessories aoife",
+   "ItemTemplateID": "lv47543",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "bf7c9695-b0ee-501b-be4a-0cd724399175",
+   "MobName": "arachite grymherre",
+   "LootTemplateName": "lv accessories arachite grymherre",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "c1f61556-3aec-5e78-91ca-29c4a5b0ed8e",
+   "TemplateName": "lv accessories arachite grymherre",
+   "ItemTemplateID": "lv41381",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "f039dc83-eb6c-523c-8549-270453ec24a7",
+   "MobName": "black lioness",
+   "LootTemplateName": "lv accessories black lioness",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "9a237d65-0ac7-5da0-b665-753d57ffe879",
+   "TemplateName": "lv accessories black lioness",
+   "ItemTemplateID": "lv20730",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "23cd738f-8023-5577-8711-e17642195679",
+   "MobName": "black wraith",
+   "LootTemplateName": "lv accessories black wraith",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "a4ef81db-ea9f-5532-b098-0c8453cd1e60",
+   "TemplateName": "lv accessories black wraith",
+   "ItemTemplateID": "lv47561",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "f3820588-7ed0-5af8-ba61-aeb419e6a1c0",
+   "MobName": "bottom feeder",
+   "LootTemplateName": "lv accessories bottom feeder",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "f26a8bd6-6c9e-559c-baed-1924b29474af",
+   "TemplateName": "lv accessories bottom feeder",
+   "ItemTemplateID": "Bolstering_Adroit_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "28a7967e-79cb-569c-ac0c-8192a775129d",
+   "TemplateName": "lv accessories bottom feeder",
+   "ItemTemplateID": "Bolstering_Insightful_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "865db767-2539-542c-ac44-c98c33593ee8",
+   "TemplateName": "lv accessories bottom feeder",
+   "ItemTemplateID": "Bolstering_Mighty_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e9925afc-5ab8-5dca-9032-ff9febf6fa1e",
+   "TemplateName": "lv accessories bottom feeder",
+   "ItemTemplateID": "Bolstering_Speedy_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "f39505f6-b28e-59f0-9981-381ef09db436",
+   "TemplateName": "lv accessories bottom feeder",
+   "ItemTemplateID": "Bolstering_Tempered_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "a763b982-4eef-5fbc-8a82-051d359aafff",
+   "TemplateName": "lv accessories bottom feeder",
+   "ItemTemplateID": "Lesser_Barricading_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "a76c91a1-dbd8-5f74-ba50-4bc6f4f2431f",
+   "TemplateName": "lv accessories bottom feeder",
+   "ItemTemplateID": "Lesser_Beleaguered_Mitigation_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "b0d4f633-cbaa-5e71-9d94-b6e6224e664c",
+   "TemplateName": "lv accessories bottom feeder",
+   "ItemTemplateID": "Lesser_Focal_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "740ca7d7-1345-5c58-b9af-239f7ef58f2c",
+   "TemplateName": "lv accessories bottom feeder",
+   "ItemTemplateID": "Lesser_Guerdon_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "30763e49-18da-5a1a-b56e-06cb8fd51e50",
+   "TemplateName": "lv accessories bottom feeder",
+   "ItemTemplateID": "Protectors_Bluntbender_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "45bc25f3-a4d1-54dc-a148-cb464199380f",
+   "TemplateName": "lv accessories bottom feeder",
+   "ItemTemplateID": "Protectors_Energybender_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "04084712-b432-5ea2-9d08-18fa53962994",
+   "TemplateName": "lv accessories bottom feeder",
+   "ItemTemplateID": "Protectors_Thrustbender_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "3150166c-385d-576e-90db-26274ea05760",
+   "MobName": "breaker roane companion",
+   "LootTemplateName": "lv accessories breaker roane companion",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "c1b04f80-f87a-59eb-a8f3-ccea29ade559",
+   "TemplateName": "lv accessories breaker roane companion",
+   "ItemTemplateID": "lv8350",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "b41bb527-bd29-54eb-9fea-0ef2553633c5",
+   "MobName": "cadaverous blackguard",
+   "LootTemplateName": "lv accessories cadaverous blackguard",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "463ae9cd-fb1a-542c-b275-e2ac9eea10a5",
+   "TemplateName": "lv accessories cadaverous blackguard",
+   "ItemTemplateID": "lv21385",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "c3dd9622-6948-5fc3-8759-8123e83feec3",
+   "MobName": "chaosian",
+   "LootTemplateName": "lv accessories chaosian",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "3e2db4cb-76b7-52d5-9d81-9b46a2e92c4a",
+   "TemplateName": "lv accessories chaosian",
+   "ItemTemplateID": "Lesser_Focal_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "90ad846f-354d-590e-9f3f-1bf88bb36e85",
+   "TemplateName": "lv accessories chaosian",
+   "ItemTemplateID": "Lesser_Irrepressible_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "100f06aa-a56b-5dcb-8bae-e36df4b29b5e",
+   "TemplateName": "lv accessories chaosian",
+   "ItemTemplateID": "Lesser_Onslaught_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "2bc022a2-994a-50e0-9b12-0d64392cb77d",
+   "MobName": "chief chrysostom",
+   "LootTemplateName": "lv accessories chief chrysostom",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "228b2342-ed09-519c-9818-72395839455e",
+   "TemplateName": "lv accessories chief chrysostom",
+   "ItemTemplateID": "lv32400",
+   "Chance": 11,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "633a0326-5445-592e-9500-481cfa1c6878",
+   "TemplateName": "lv accessories chief chrysostom",
+   "ItemTemplateID": "lv32463",
+   "Chance": 11,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "19fa76ad-566c-5750-9530-7f5a8a855121",
+   "TemplateName": "chief gaeth",
+   "ItemTemplateID": "lv52632",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "22ec8640-cdbc-5a7a-80c9-2d0deaecb030",
+   "TemplateName": "chief gaeth",
+   "ItemTemplateID": "lv52633",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "50ea196c-83ab-598a-afed-c513e0e84eff",
+   "TemplateName": "chief gaeth",
+   "ItemTemplateID": "lv52634",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "17cd9e51-84ec-51b0-8afd-38a7bbab2a83",
+   "TemplateName": "chief gaeth",
+   "ItemTemplateID": "lv52635",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "1de4f82d-4fcc-5dd1-8c5a-c2328ef75dcc",
+   "MobName": "chthonian crawler",
+   "LootTemplateName": "lv accessories chthonian crawler",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "128ba570-bbfc-5329-838f-93e4c48520ff",
+   "TemplateName": "lv accessories chthonian crawler",
+   "ItemTemplateID": "Lesser_Focal_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "f15e359a-2eaf-5236-a43f-3ac2040a967f",
+   "TemplateName": "lv accessories chthonian crawler",
+   "ItemTemplateID": "Lesser_Irrepressible_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "cfbbe4fb-a4c3-52aa-b615-ae3039184310",
+   "TemplateName": "lv accessories chthonian crawler",
+   "ItemTemplateID": "Lesser_Onslaught_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "e05c4220-a367-555e-aea1-caaef3ed0dee",
+   "MobName": "corpse eater",
+   "LootTemplateName": "lv accessories corpse eater",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "f3d11afb-9e62-5128-bc49-b935862d07cc",
+   "TemplateName": "lv accessories corpse eater",
+   "ItemTemplateID": "lv20712",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "2d4b7db4-4e07-5bda-b682-a0208a13fd27",
+   "MobName": "decaying norseman",
+   "LootTemplateName": "lv accessories decaying norseman",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "2b2d135e-e28a-5573-86cc-68e340dc82b6",
+   "TemplateName": "lv accessories decaying norseman",
+   "ItemTemplateID": "lv20712",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "d3d27f84-aac5-5153-83ee-28577ce3e804",
+   "MobName": "decaying troll",
+   "LootTemplateName": "lv accessories decaying troll",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "f7290fcd-36f8-5837-a510-0ffdbd94751e",
+   "TemplateName": "lv accessories decaying troll",
+   "ItemTemplateID": "lv20712",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "c0dfa8a3-7bd3-526c-94e5-147926aa6cc2",
+   "MobName": "dramacus",
+   "LootTemplateName": "lv accessories dramacus",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "2b1f86af-fb6b-5639-be2a-ae5d5d4e2f0a",
+   "TemplateName": "lv accessories dramacus",
+   "ItemTemplateID": "lv47575",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "1d4deb91-b6e4-538d-b83d-43b5b574b8a1",
+   "MobName": "drevaul",
+   "LootTemplateName": "lv accessories drevaul",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "709d5f7d-86f3-512e-8d07-3f86a04a20dc",
+   "TemplateName": "lv accessories drevaul",
+   "ItemTemplateID": "lv41046",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "939b3af8-a0b6-5345-95d1-4856ce8356f7",
+   "MobName": "dryad",
+   "LootTemplateName": "lv accessories dryad",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "f0ea2ccf-f92c-5012-8245-043d9f22a90e",
+   "TemplateName": "lv accessories dryad",
+   "ItemTemplateID": "lv20726",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "23882f1c-9396-5163-a33d-adfd1ff5de1d",
+   "MobName": "echo of hapy",
+   "LootTemplateName": "lv accessories echo of hapy",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "7f11df4c-6f0e-573c-8360-8c5eb27b68a0",
+   "TemplateName": "lv accessories echo of hapy",
+   "ItemTemplateID": "lv30248",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "ca025a87-0846-51c3-a33b-e1f6941cbeaf",
+   "TemplateName": "erich",
+   "ItemTemplateID": "lv835",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "6ae58d51-d5ef-5716-884a-b84b33a83673",
+   "MobName": "eriu ambusher",
+   "LootTemplateName": "lv accessories eriu ambusher",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "ad9c7e9b-9209-55b7-8cd1-302f040e64d9",
+   "TemplateName": "lv accessories eriu ambusher",
+   "ItemTemplateID": "lv8181",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "f2556ad6-d437-5d07-9d34-b1b4600a392a",
+   "MobName": "eriu fiscere",
+   "LootTemplateName": "lv accessories eriu fiscere",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "356acb1e-5e01-5b1d-b456-be1a50aa0f27",
+   "TemplateName": "lv accessories eriu fiscere",
+   "ItemTemplateID": "lv40228",
+   "Chance": 11,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "486eb91e-01b4-593e-bdce-b73a6503f7f3",
+   "TemplateName": "lv accessories eriu fiscere",
+   "ItemTemplateID": "lv40235",
+   "Chance": 11,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "46f5de67-8207-5544-8872-b34a674dbd90",
+   "MobName": "eriu henter",
+   "LootTemplateName": "lv accessories eriu henter",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "f6ff02b9-8351-59e0-ae33-a38f25941b57",
+   "TemplateName": "lv accessories eriu henter",
+   "ItemTemplateID": "lv40235",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "849a3b24-32fc-52b2-81ac-7fbded5b3413",
+   "MobName": "eriu kedger",
+   "LootTemplateName": "lv accessories eriu kedger",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "fa35f3f6-ec54-546d-a784-33dde9f76500",
+   "TemplateName": "lv accessories eriu kedger",
+   "ItemTemplateID": "lv40235",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "2b73f9a4-1edd-5979-bcb6-702d196c6a68",
+   "MobName": "eriu waylayer",
+   "LootTemplateName": "lv accessories eriu waylayer",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "18762389-a7f2-5c1c-b4a4-c4a5153bd07a",
+   "TemplateName": "lv accessories eriu waylayer",
+   "ItemTemplateID": "lv40228",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "55aaa378-156a-58c0-ace7-fde6a987b5df",
+   "MobName": "essence shredder",
+   "LootTemplateName": "lv accessories essence shredder",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "ca5b10ba-65a9-5294-84f0-c3e429ac56d5",
+   "TemplateName": "lv accessories essence shredder",
+   "ItemTemplateID": "Lesser_Focal_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "1ab9957f-2e3e-56fe-83ec-bc4347d82c86",
+   "TemplateName": "lv accessories essence shredder",
+   "ItemTemplateID": "Lesser_Irrepressible_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "55d1fd45-3339-5b16-8d48-13fbf462c060",
+   "TemplateName": "lv accessories essence shredder",
+   "ItemTemplateID": "Lesser_Onslaught_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "8f593900-520d-5c2d-bc77-66d4bed2b18f",
+   "MobName": "far liath",
+   "LootTemplateName": "lv accessories far liath",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "26ac7322-2b2a-5127-ade5-3a55eb3b4fe7",
+   "TemplateName": "lv accessories far liath",
+   "ItemTemplateID": "lv40238",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "3d79c011-859b-5d4f-9571-946c5e53464c",
+   "MobName": "goblin lookout",
+   "LootTemplateName": "lv accessories goblin lookout",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "00de679e-1f84-5b30-be85-4c02492d6c18",
+   "TemplateName": "lv accessories goblin lookout",
+   "ItemTemplateID": "Augmented_Adroit_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "dc16b1a1-da01-5f9c-aa86-29c9bc13ecca",
+   "TemplateName": "lv accessories goblin lookout",
+   "ItemTemplateID": "Augmented_Insightful_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "c9db5b93-6402-543d-83e0-f26e8d5b395a",
+   "TemplateName": "lv accessories goblin lookout",
+   "ItemTemplateID": "Augmented_Mighty_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "554e88c1-f055-5717-b184-810522d285cf",
+   "TemplateName": "lv accessories goblin lookout",
+   "ItemTemplateID": "Augmented_Speedy_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "f3f17605-52d4-5ee4-9e94-bba008572caa",
+   "TemplateName": "lv accessories goblin lookout",
+   "ItemTemplateID": "Augmented_Tempered_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "919c8ed7-accd-52ab-9092-7d8474e082f8",
+   "TemplateName": "lv accessories goblin lookout",
+   "ItemTemplateID": "Lesser_Alightment_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "b974d704-69e9-59e1-a5ca-c4c903f3dba1",
+   "TemplateName": "lv accessories goblin lookout",
+   "ItemTemplateID": "Lesser_Discumbering_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "649f74a4-ea7d-5a5b-9e55-f7eabd5d7c94",
+   "TemplateName": "lv accessories goblin lookout",
+   "ItemTemplateID": "Lesser_Opulence_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "1ca1a17c-e653-5940-a47d-260beeb644ac",
+   "TemplateName": "lv accessories goblin lookout",
+   "ItemTemplateID": "Reinforcing_Bluntbender_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "a50931b1-023b-5a30-921d-eeb3cf00c634",
+   "TemplateName": "lv accessories goblin lookout",
+   "ItemTemplateID": "Reinforcing_Energybender_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "d32d02fb-6c94-5153-a68f-b0cd03032291",
+   "TemplateName": "lv accessories goblin lookout",
+   "ItemTemplateID": "Reinforcing_Thrustbender_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "e4a18692-9c3b-5926-8248-221e8beafc48",
+   "MobName": "goblin scout",
+   "LootTemplateName": "lv accessories goblin scout",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "ac8dd157-7f31-51aa-b10f-43691e282924",
+   "TemplateName": "lv accessories goblin scout",
+   "ItemTemplateID": "Augmented_Adroit_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "f861b235-6792-5520-b12a-fef1114be37c",
+   "TemplateName": "lv accessories goblin scout",
+   "ItemTemplateID": "Augmented_Insightful_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "b1d33c4e-bcf3-5995-be31-b3d6040e44f6",
+   "TemplateName": "lv accessories goblin scout",
+   "ItemTemplateID": "Augmented_Mighty_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "2e97a4ac-2a96-5256-bf3e-f2fbf7845987",
+   "TemplateName": "lv accessories goblin scout",
+   "ItemTemplateID": "Augmented_Speedy_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "3ae7ca84-ec11-553c-8492-d98af446f2b6",
+   "TemplateName": "lv accessories goblin scout",
+   "ItemTemplateID": "Augmented_Tempered_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "016f5b77-ce7a-50d8-ae0e-e4703e919a60",
+   "TemplateName": "lv accessories goblin scout",
+   "ItemTemplateID": "Lesser_Alightment_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "6cde9ec8-fc86-58c6-83b3-bf605f2eef19",
+   "TemplateName": "lv accessories goblin scout",
+   "ItemTemplateID": "Lesser_Discumbering_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "40b7c1ec-5595-5a2e-af24-f7a40f2221b6",
+   "TemplateName": "lv accessories goblin scout",
+   "ItemTemplateID": "Lesser_Opulence_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "86754df1-aa28-5a00-9ec4-b5621519fc22",
+   "TemplateName": "lv accessories goblin scout",
+   "ItemTemplateID": "Reinforcing_Bluntbender_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "2821d6c3-8585-5115-bb8d-a63b02e5cfce",
+   "TemplateName": "lv accessories goblin scout",
+   "ItemTemplateID": "Reinforcing_Energybender_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "a0e724ab-2de4-5b16-95d5-72eb2d51120a",
+   "TemplateName": "lv accessories goblin scout",
+   "ItemTemplateID": "Reinforcing_Thrustbender_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "f9ef7a6b-3a3a-56a5-93da-b1d415225110",
+   "MobName": "goblin shaman",
+   "LootTemplateName": "lv accessories goblin shaman",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "b668563d-6bb5-5751-a5aa-509c9959dbc4",
+   "TemplateName": "lv accessories goblin shaman",
+   "ItemTemplateID": "Augmented_Adroit_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "fd3ad371-968d-5232-b37f-334f6b741b3c",
+   "TemplateName": "lv accessories goblin shaman",
+   "ItemTemplateID": "Augmented_Insightful_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "c59533be-3022-5ffa-9a10-b73d95ba0444",
+   "TemplateName": "lv accessories goblin shaman",
+   "ItemTemplateID": "Augmented_Mighty_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "899d76f4-0d4c-5295-9b9e-32b680631f3f",
+   "TemplateName": "lv accessories goblin shaman",
+   "ItemTemplateID": "Augmented_Speedy_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "60821f81-dfa2-5c80-93f4-4f38d547b469",
+   "TemplateName": "lv accessories goblin shaman",
+   "ItemTemplateID": "Augmented_Tempered_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "70498813-50b6-5dd0-a17a-5f971eff5520",
+   "TemplateName": "lv accessories goblin shaman",
+   "ItemTemplateID": "Lesser_Alightment_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e70ee2c8-14e6-5d56-90fb-3bf83fd69f0a",
+   "TemplateName": "lv accessories goblin shaman",
+   "ItemTemplateID": "Lesser_Discumbering_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "603711ab-d053-597e-a4af-73689a544ed0",
+   "TemplateName": "lv accessories goblin shaman",
+   "ItemTemplateID": "Lesser_Opulence_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "a23f4ab4-4c4d-5964-a3d7-fde214cb1cff",
+   "TemplateName": "lv accessories goblin shaman",
+   "ItemTemplateID": "Reinforcing_Bluntbender_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e8793a96-9f91-552d-a4ed-c20a7cad041d",
+   "TemplateName": "lv accessories goblin shaman",
+   "ItemTemplateID": "Reinforcing_Energybender_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "78beb2eb-6fd4-5666-9f75-4a590947edc8",
+   "TemplateName": "lv accessories goblin shaman",
+   "ItemTemplateID": "Reinforcing_Thrustbender_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "c811847a-831a-5034-be6b-8c5f7c3844ab",
+   "MobName": "goblin warrior",
+   "LootTemplateName": "lv accessories goblin warrior",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "c6d6f125-fffc-5bbc-bd61-22db9c2ec7f3",
+   "TemplateName": "lv accessories goblin warrior",
+   "ItemTemplateID": "Augmented_Adroit_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "a89f119f-c35d-5d15-bbd0-ba0b6ac44802",
+   "TemplateName": "lv accessories goblin warrior",
+   "ItemTemplateID": "Augmented_Insightful_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "832e1fad-dde2-53a8-96fc-6f675a5dee70",
+   "TemplateName": "lv accessories goblin warrior",
+   "ItemTemplateID": "Augmented_Mighty_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "9310b4c7-c40f-5338-8adc-1053c89d5a70",
+   "TemplateName": "lv accessories goblin warrior",
+   "ItemTemplateID": "Augmented_Speedy_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "b7943680-b4e5-5456-be1c-1744489c1e2a",
+   "TemplateName": "lv accessories goblin warrior",
+   "ItemTemplateID": "Augmented_Tempered_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "f4006615-7c64-5fc7-9c56-5b5f8bdb5f69",
+   "TemplateName": "lv accessories goblin warrior",
+   "ItemTemplateID": "Lesser_Alightment_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e2b7eb3e-a2fa-5986-a5a2-26d8bdf81b46",
+   "TemplateName": "lv accessories goblin warrior",
+   "ItemTemplateID": "Lesser_Discumbering_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "694a684f-9f9b-5521-a8bc-807ed1a45370",
+   "TemplateName": "lv accessories goblin warrior",
+   "ItemTemplateID": "Lesser_Opulence_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "ef48323b-a9be-5305-8307-620797fb1cb4",
+   "TemplateName": "lv accessories goblin warrior",
+   "ItemTemplateID": "Reinforcing_Bluntbender_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "2fe1ceeb-12fc-5b30-a847-e58ab31ae667",
+   "TemplateName": "lv accessories goblin warrior",
+   "ItemTemplateID": "Reinforcing_Energybender_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "a7c2d0d5-cf77-56f3-826a-fb8065d59137",
+   "TemplateName": "lv accessories goblin warrior",
+   "ItemTemplateID": "Reinforcing_Thrustbender_Mythirian",
+   "Chance": 2,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "496d49c3-a57f-5c2b-8a65-6a9475176e9f",
+   "MobName": "greater zephyr",
+   "LootTemplateName": "lv accessories greater zephyr",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "a6d6a50c-dc99-5e40-840f-ccee578a22ec",
+   "TemplateName": "lv accessories greater zephyr",
+   "ItemTemplateID": "lv47543",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "c68e96f0-08ba-59f0-b3d4-0091ebe6e00c",
+   "TemplateName": "guardian",
+   "ItemTemplateID": "lv7425",
+   "Chance": 11,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "bf66a8c0-27b1-552b-9e57-d83ade598e5d",
+   "TemplateName": "guardian",
+   "ItemTemplateID": "lv7426",
+   "Chance": 11,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "8b4a1767-225f-59d8-8a36-2f640c1f0902",
+   "MobName": "gurite ambusher",
+   "LootTemplateName": "lv accessories gurite ambusher",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "098dc5a2-c359-5133-8877-2ab5d91f2a5a",
+   "TemplateName": "lv accessories gurite ambusher",
+   "ItemTemplateID": "lv40228",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "dbf65ac8-7701-51eb-a634-2b71baa4979c",
+   "MobName": "gurite assailer",
+   "LootTemplateName": "lv accessories gurite assailer",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "1b423a6b-98bf-510b-9fb5-1fed79b7d4bb",
+   "TemplateName": "lv accessories gurite assailer",
+   "ItemTemplateID": "lv40228",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "3cae5104-48d6-5d27-9f1e-34b1df0fcb80",
+   "MobName": "gurite tempriar",
+   "LootTemplateName": "lv accessories gurite tempriar",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "1208b3a1-aa1c-5a5f-801a-fbd894c711d6",
+   "TemplateName": "lv accessories gurite tempriar",
+   "ItemTemplateID": "lv40228",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "adcb03ab-b9f2-51e9-aa56-99e0c2e75e88",
+   "MobName": "gurite waylayer",
+   "LootTemplateName": "lv accessories gurite waylayer",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "f37743f2-fdbd-5d35-ab35-e5fc2f0f48d7",
+   "TemplateName": "lv accessories gurite waylayer",
+   "ItemTemplateID": "lv40228",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "58c31dcb-de40-5baf-a467-2770866612cf",
+   "TemplateName": "hannah",
+   "ItemTemplateID": "Bolstering_Adroit_Mythirian",
+   "Chance": 6,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "958b2b7a-023b-5b1a-9ebf-c6068b92f0b9",
+   "TemplateName": "hannah",
+   "ItemTemplateID": "Bolstering_Insightful_Mythirian",
+   "Chance": 6,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "1541ebef-1910-58fe-81db-ec473c78d99c",
+   "TemplateName": "hannah",
+   "ItemTemplateID": "Bolstering_Mighty_Mythirian",
+   "Chance": 6,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "96018879-eb2a-5b7a-b5b8-5efd8c24df0a",
+   "TemplateName": "hannah",
+   "ItemTemplateID": "Bolstering_Speedy_Mythirian",
+   "Chance": 6,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "18cc0d25-a319-5d29-86e2-03da87b60ded",
+   "TemplateName": "hannah",
+   "ItemTemplateID": "Bolstering_Tempered_Mythirian",
+   "Chance": 6,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "ef2e6cb2-6999-5277-8c63-6c4a06723e3c",
+   "TemplateName": "hannah",
+   "ItemTemplateID": "Lesser_Barricading_Mythirian",
+   "Chance": 6,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "5ac07a78-e139-51cb-b3ca-e4a81e2e80fb",
+   "TemplateName": "hannah",
+   "ItemTemplateID": "Lesser_Beleaguered_Mitigation_Mythirian",
+   "Chance": 6,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "1e6c8a83-6430-5c77-9d62-ea647435758d",
+   "TemplateName": "hannah",
+   "ItemTemplateID": "Lesser_Focal_Mythirian",
+   "Chance": 6,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "df3a67dc-1c9c-54bc-b6eb-c6a8edc74017",
+   "TemplateName": "hannah",
+   "ItemTemplateID": "Lesser_Guerdon_Mythirian",
+   "Chance": 6,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "52af905a-e8da-521b-914f-4b005c8d2d51",
+   "TemplateName": "hannah",
+   "ItemTemplateID": "Protectors_Bluntbender_Mythirian",
+   "Chance": 6,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "5517bfb4-b630-5a2c-9698-4631dc7204d9",
+   "TemplateName": "hannah",
+   "ItemTemplateID": "Protectors_Energybender_Mythirian",
+   "Chance": 6,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "a7cfe28f-6b9d-5e54-b61e-4a8f821a3aa1",
+   "TemplateName": "hannah",
+   "ItemTemplateID": "Protectors_Thrustbender_Mythirian",
+   "Chance": 6,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "6f97d548-6e40-50e7-929d-bd77cce06997",
+   "MobName": "hill cat",
+   "LootTemplateName": "lv accessories hill cat",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "40f9f4d2-3f76-567e-a65a-2171f7957adc",
+   "TemplateName": "lv accessories hill cat",
+   "ItemTemplateID": "lv20715",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "64f17210-5482-535e-ae5c-a9f9c5569c84",
+   "MobName": "hobgoblin prowler",
+   "LootTemplateName": "lv accessories hobgoblin prowler",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "0edd3b6d-04cf-5f7d-943a-e99dcfc34cf3",
+   "TemplateName": "lv accessories hobgoblin prowler",
+   "ItemTemplateID": "lv20720",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "ad277959-97b7-560f-9b31-9974c9cae7dd",
+   "MobName": "huldu hunter",
+   "LootTemplateName": "lv accessories huldu hunter",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "a84cdb45-f534-5d19-a908-72de50fcd5bb",
+   "TemplateName": "lv accessories huldu hunter",
+   "ItemTemplateID": "lv20722",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "71556aec-4180-579b-8abc-ad15426464f0",
+   "MobName": "huldu lurker",
+   "LootTemplateName": "lv accessories huldu lurker",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "bb276979-914a-57ae-b781-7fd3e0c8ccc3",
+   "TemplateName": "lv accessories huldu lurker",
+   "ItemTemplateID": "lv20722",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "11dea5dd-30da-59fa-b04a-36c4053a0e84",
+   "MobName": "huldu outcast",
+   "LootTemplateName": "lv accessories huldu outcast",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "7b202f4c-9f48-530c-8eb2-832aeee76fbd",
+   "TemplateName": "lv accessories huldu outcast",
+   "ItemTemplateID": "lv20722",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "01217d1c-a996-5ef0-b8ec-f7138a931df8",
+   "MobName": "huldu stalker",
+   "LootTemplateName": "lv accessories huldu stalker",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "7b7e57b8-a400-5ff3-8799-1fb074463a21",
+   "TemplateName": "lv accessories huldu stalker",
+   "ItemTemplateID": "lv20722",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "7b80389b-aa79-554b-83ce-2939dc90167a",
+   "TemplateName": "hunter",
+   "ItemTemplateID": "lv17880",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "909878c8-30d9-51b5-9001-145f48dcf155",
+   "MobName": "ibn",
+   "LootTemplateName": "lv accessories ibn",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "3ec7eef7-cac8-5e7e-9a76-6ee27ac99a01",
+   "TemplateName": "lv accessories ibn",
+   "ItemTemplateID": "lv38060",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "5847363c-9fb2-5b89-a46e-508ebd5109d9",
+   "MobName": "icestrider interceptor",
+   "LootTemplateName": "lv accessories icestrider interceptor",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "0082b897-8176-5337-ab46-a160ad177919",
+   "TemplateName": "lv accessories icestrider interceptor",
+   "ItemTemplateID": "lv4884",
+   "Chance": 11,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "460f957c-3357-55cf-a8c3-eb507a9e310c",
+   "TemplateName": "lv accessories icestrider interceptor",
+   "ItemTemplateID": "lv4886",
+   "Chance": 11,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "bff2b86b-1939-50dc-954c-6342cbe8be1e",
+   "MobName": "kaen kedger",
+   "LootTemplateName": "lv accessories kaen kedger",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "6a7b439e-8ef4-5971-8938-55e997091d5e",
+   "TemplateName": "lv accessories kaen kedger",
+   "ItemTemplateID": "lv40235",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "29e86da5-8254-5291-88fe-39f01fa0c41f",
+   "MobName": "leviathan",
+   "LootTemplateName": "lv accessories leviathan",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "a986e4b0-26b3-56e8-a337-a7ecb081b984",
+   "TemplateName": "lv accessories leviathan",
+   "ItemTemplateID": "lv42660",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "acdfe0bf-a221-594c-8dc4-7c5a1c62de86",
+   "MobName": "lugradan",
+   "LootTemplateName": "lv accessories lugradan",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "d2411b2a-15b9-596b-a459-8c43b4b1cee5",
+   "TemplateName": "lv accessories lugradan",
+   "ItemTemplateID": "lv40235",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "4fed708d-2169-58f7-814a-fa6a6491733c",
+   "MobName": "mahr",
+   "LootTemplateName": "lv accessories mahr",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "26c67255-5890-525c-934a-d1d2bc6c0759",
+   "TemplateName": "lv accessories mahr",
+   "ItemTemplateID": "Lesser_Focal_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "7f89c5cf-868a-5b2a-96a4-68c0ff170ddf",
+   "TemplateName": "lv accessories mahr",
+   "ItemTemplateID": "Lesser_Irrepressible_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "3680d090-57cc-5082-a7ba-cf1ade93db9a",
+   "TemplateName": "lv accessories mahr",
+   "ItemTemplateID": "Lesser_Onslaught_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "10846617-90ff-525b-8893-c3b531187cc2",
+   "MobName": "marble statue",
+   "LootTemplateName": "lv accessories marble statue",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "3264f1ed-f00b-5285-b775-0bf6725bfe9a",
+   "TemplateName": "lv accessories marble statue",
+   "ItemTemplateID": "lv38606",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "134290f0-bce3-5859-8759-5a84f02185a1",
+   "MobName": "merman",
+   "LootTemplateName": "lv accessories merman",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e60cc817-c9d6-5c16-89d0-2956437af7e6",
+   "TemplateName": "lv accessories merman",
+   "ItemTemplateID": "lv47547",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "03656d61-dc6a-53eb-b14d-9063ce61bbf5",
+   "MobName": "mindless minion",
+   "LootTemplateName": "lv accessories mindless minion",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "9fb6a524-348b-5a86-a21a-d7175dcf9260",
+   "TemplateName": "lv accessories mindless minion",
+   "ItemTemplateID": "lv20728",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "4a570b44-6cec-52cc-8563-a881aa9280df",
+   "MobName": "mud frog",
+   "LootTemplateName": "lv accessories mud frog",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "9f891ee8-2471-5702-b9a0-51f36cdb7bff",
+   "TemplateName": "lv accessories mud frog",
+   "ItemTemplateID": "lv4519",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "3c3897b5-6c2c-5c15-8567-e1d4986aa468",
+   "MobName": "naburite drinker",
+   "LootTemplateName": "lv accessories naburite drinker",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "4fbc711b-fe54-5666-aff5-94171c854817",
+   "TemplateName": "lv accessories naburite drinker",
+   "ItemTemplateID": "Lesser_Focal_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "d264f4e4-1d7e-5c16-868a-b3882d1d765b",
+   "TemplateName": "lv accessories naburite drinker",
+   "ItemTemplateID": "Lesser_Irrepressible_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "276bfafc-f3b3-5274-86b4-5185efc919bd",
+   "TemplateName": "lv accessories naburite drinker",
+   "ItemTemplateID": "Lesser_Onslaught_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "87ce6edb-1485-53d4-b5dd-dd428ea2eb77",
+   "MobName": "nasco",
+   "LootTemplateName": "lv accessories nasco",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "051d3219-05d8-5cf6-afde-a12f49fe06c8",
+   "TemplateName": "lv accessories nasco",
+   "ItemTemplateID": "lv40228",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "5ec85ec6-198e-541b-84e5-9bc8a88c204f",
+   "MobName": "nightmare",
+   "LootTemplateName": "lv accessories nightmare",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "43c15bba-8349-5005-a12f-426ed06515a5",
+   "TemplateName": "lv accessories nightmare",
+   "ItemTemplateID": "Lesser_Focal_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "5e67c7f7-c7d7-5dfb-9c5d-90da6cab0531",
+   "TemplateName": "lv accessories nightmare",
+   "ItemTemplateID": "Lesser_Irrepressible_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "356389de-2b77-585e-8bd8-1d3df20f394b",
+   "TemplateName": "lv accessories nightmare",
+   "ItemTemplateID": "Lesser_Onslaught_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "12e4996f-2159-57c2-b37c-394652275614",
+   "TemplateName": "nogoribando",
+   "ItemTemplateID": "lv47661",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "ace43f86-156f-518b-b098-b7edd201f0c3",
+   "MobName": "oswalt",
+   "LootTemplateName": "lv accessories oswalt",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "6eafae80-7751-5df6-9a4f-16799fef5ca7",
+   "TemplateName": "lv accessories oswalt",
+   "ItemTemplateID": "lv43116",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "77573546-97de-5a67-a32c-108edf3a91c1",
+   "MobName": "pixie",
+   "LootTemplateName": "lv accessories pixie",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "da1514d5-e06a-503d-b2e8-5f8f5c21d05b",
+   "TemplateName": "lv accessories pixie",
+   "ItemTemplateID": "lv20726",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "07301e8d-12df-553a-b67b-d5428ddca52b",
+   "TemplateName": "ridder",
+   "ItemTemplateID": "lv14760",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "db18e574-fa80-57be-8390-d883b0fa1ccd",
+   "MobName": "river spriteling",
+   "LootTemplateName": "lv accessories river spriteling",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "9c9da580-fff3-5733-8104-501a9e381457",
+   "TemplateName": "lv accessories river spriteling",
+   "ItemTemplateID": "lv20725",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "5d82be35-798d-5fc2-ae97-f78c970525c3",
+   "MobName": "rrionne",
+   "LootTemplateName": "lv accessories rrionne",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "37d28f58-4170-5ebf-9eac-ea0481b4a20f",
+   "TemplateName": "lv accessories rrionne",
+   "ItemTemplateID": "lv36094",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "ca5850a7-1083-5c58-b5bc-dbba6249a136",
+   "MobName": "runihura",
+   "LootTemplateName": "lv accessories runihura",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "7e45b993-bed9-5e32-98af-c3cff082e37a",
+   "TemplateName": "lv accessories runihura",
+   "ItemTemplateID": "lv38618",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "05ff1110-13e9-54ad-9822-e948a66e22c3",
+   "MobName": "scar-nose",
+   "LootTemplateName": "lv accessories scar-nose",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "8424a9c8-3c8d-5376-9672-232d55914c82",
+   "TemplateName": "lv accessories scar-nose",
+   "ItemTemplateID": "lv7422",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "f4edfc37-40b3-5262-9829-0fcadb155205",
+   "MobName": "sheevra archer",
+   "LootTemplateName": "lv accessories sheevra archer",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "baf89edf-69c6-5b43-8e22-2860147d2907",
+   "TemplateName": "lv accessories sheevra archer",
+   "ItemTemplateID": "lv40228",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "173d0b95-6da1-5a98-b614-5997a0c1f012",
+   "MobName": "sheevra miner",
+   "LootTemplateName": "lv accessories sheevra miner",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "a5d647c3-9538-5c99-8bd5-8a5aa0d2fe24",
+   "TemplateName": "lv accessories sheevra miner",
+   "ItemTemplateID": "lv40235",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "af9cf63d-b2ee-53e3-8f90-1d736c7cb1b3",
+   "MobName": "sheevra swordsman",
+   "LootTemplateName": "lv accessories sheevra swordsman",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "2f3c4e2e-444d-5f23-bd7d-a71bd55b8674",
+   "TemplateName": "lv accessories sheevra swordsman",
+   "ItemTemplateID": "lv40235",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "e83260bd-2b86-530c-a413-df56ed4fa869",
+   "MobName": "siabra lookout",
+   "LootTemplateName": "lv accessories siabra lookout",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e85e9f92-a67b-58a0-a071-ce266133003b",
+   "TemplateName": "lv accessories siabra lookout",
+   "ItemTemplateID": "lv47561",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "edf7a8fc-6847-56db-8b79-a9b86f494b6c",
+   "MobName": "silvermine badger",
+   "LootTemplateName": "lv accessories silvermine badger",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "ca664e06-e24c-5209-b61e-221c17196508",
+   "TemplateName": "lv accessories silvermine badger",
+   "ItemTemplateID": "lv7422",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "dc92f091-78c2-58b0-bee1-a67848881db4",
+   "MobName": "skeletal sacristan",
+   "LootTemplateName": "lv accessories skeletal sacristan",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "abc040ab-aef9-514d-ba48-405accc6c3e1",
+   "TemplateName": "lv accessories skeletal sacristan",
+   "ItemTemplateID": "lv21385",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "00ca3b7e-a7db-5d0c-9365-5ce09cdcdb2a",
+   "MobName": "slate statue",
+   "LootTemplateName": "lv accessories slate statue",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "800218fb-b9f6-5264-9ebe-81a140d8d2da",
+   "TemplateName": "lv accessories slate statue",
+   "ItemTemplateID": "lv38606",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "8710e862-93f5-5b75-879e-e008da25d802",
+   "MobName": "spectral orchard nipper",
+   "LootTemplateName": "lv accessories spectral orchard nipper",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "ea8b0850-3ac0-520f-b42e-8cc64a5ec2a7",
+   "TemplateName": "lv accessories spectral orchard nipper",
+   "ItemTemplateID": "lv53332",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "7de9ea3a-1786-50b4-af16-e440206e5c7e",
+   "TemplateName": "lv accessories spectral orchard nipper",
+   "ItemTemplateID": "lv53333",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "c8f3d798-d1b8-5d4e-83c9-92aa3d149ea5",
+   "MobName": "srandamar",
+   "LootTemplateName": "lv accessories srandamar",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "95593a0b-b0a3-5c6e-b127-973744ce9865",
+   "TemplateName": "lv accessories srandamar",
+   "ItemTemplateID": "lv40235",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "b4041e10-27e9-518e-82ec-4d60df6711cc",
+   "MobName": "stone statue",
+   "LootTemplateName": "lv accessories stone statue",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "bfe9f37a-4c8b-5c7b-b767-b853c069e7f7",
+   "TemplateName": "lv accessories stone statue",
+   "ItemTemplateID": "lv38606",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "49ad9364-5bea-5b88-9203-b86d438fc6a4",
+   "MobName": "succubus",
+   "LootTemplateName": "lv accessories succubus",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "0e3b86b4-22d0-5bd8-b18f-6790a0a2194f",
+   "TemplateName": "lv accessories succubus",
+   "ItemTemplateID": "Lesser_Focal_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e9ab0529-9c1b-58e9-82d3-99262346006a",
+   "TemplateName": "lv accessories succubus",
+   "ItemTemplateID": "Lesser_Irrepressible_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "8ab1d15a-70dd-5f1b-aaea-743c7c6a818e",
+   "TemplateName": "lv accessories succubus",
+   "ItemTemplateID": "Lesser_Onslaught_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "b2b2d5c7-dc46-5aea-ac55-4b5e15679535",
+   "MobName": "svartalf arbetare",
+   "LootTemplateName": "lv accessories svartalf arbetare",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "74fbbb44-387f-5e87-9aca-3491656ec5e6",
+   "TemplateName": "lv accessories svartalf arbetare",
+   "ItemTemplateID": "lv41369",
+   "Chance": 11,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "76706ec6-3e24-568a-9982-e1fab15b139c",
+   "TemplateName": "lv accessories svartalf arbetare",
+   "ItemTemplateID": "lv41371",
+   "Chance": 11,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "54704ff9-bd8f-57db-a46d-6e8a6728f227",
+   "MobName": "tangua",
+   "LootTemplateName": "lv accessories tangua",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "7668beaa-884b-5271-b69c-159433ea7da4",
+   "TemplateName": "lv accessories tangua",
+   "ItemTemplateID": "lv8181",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "2267f364-a8a9-5ac6-b673-54b363d764f3",
+   "MobName": "thorg",
+   "LootTemplateName": "lv accessories thorg",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "67bc4a83-6388-5cc6-a5bf-96dc4f91a9b2",
+   "TemplateName": "lv accessories thorg",
+   "ItemTemplateID": "lv47613",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "9c773356-9641-5206-bc1e-3dd49ab694f6",
+   "MobName": "troglodyte",
+   "LootTemplateName": "lv accessories troglodyte",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "917879e9-8819-5cf8-8f21-ae4dc4d79edb",
+   "TemplateName": "lv accessories troglodyte",
+   "ItemTemplateID": "lv47613",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "90f2eff1-2dd6-5c88-9e36-7775ae787b14",
+   "MobName": "tutankhsekhmet",
+   "LootTemplateName": "lv accessories tutankhsekhmet",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "a68babce-237a-5490-979d-955f6b67248e",
+   "TemplateName": "lv accessories tutankhsekhmet",
+   "ItemTemplateID": "lv30801",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "98dc81d7-9971-5988-afad-4190033fccd5",
+   "TemplateName": "lv accessories tutankhsekhmet",
+   "ItemTemplateID": "lv30858",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "d37f25af-5aff-5160-b557-c6ac30102ef0",
+   "TemplateName": "lv accessories tutankhsekhmet",
+   "ItemTemplateID": "lv30859",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "589a6657-9109-5ac6-9db1-d748b3a2d6b0",
+   "MobName": "typhon",
+   "LootTemplateName": "lv accessories typhon",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "74a3e5aa-3c3d-585e-91b6-cf34da278b18",
+   "TemplateName": "lv accessories typhon",
+   "ItemTemplateID": "lv36623",
+   "Chance": 11,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "afa26e31-53ae-5582-832d-f27fbd6d63c0",
+   "TemplateName": "lv accessories typhon",
+   "ItemTemplateID": "lv36643",
+   "Chance": 11,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "df69f372-13b5-594d-a18d-60fb73900433",
+   "MobName": "umbrood warrior",
+   "LootTemplateName": "lv accessories umbrood warrior",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "40410599-48da-5714-8757-a49985cd29af",
+   "TemplateName": "lv accessories umbrood warrior",
+   "ItemTemplateID": "Lesser_Focal_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "38fdc8f8-2381-5e59-b7f3-9fbd3224590c",
+   "TemplateName": "lv accessories umbrood warrior",
+   "ItemTemplateID": "Lesser_Irrepressible_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "5abd14b6-e234-591d-8b50-5e090ac2e87c",
+   "TemplateName": "lv accessories umbrood warrior",
+   "ItemTemplateID": "Lesser_Onslaught_Mythirian",
+   "Chance": 7,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "9a2cb7b2-def2-5e53-9923-3e0e77ef946b",
+   "MobName": "undead troll warrior",
+   "LootTemplateName": "lv accessories undead troll warrior",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "8acbd675-bc74-53d1-9b3b-763314d16bb0",
+   "TemplateName": "lv accessories undead troll warrior",
+   "ItemTemplateID": "lv41385",
+   "Chance": 11,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "6d59210e-186d-5e8c-94a6-68e9e20450d4",
+   "TemplateName": "lv accessories undead troll warrior",
+   "ItemTemplateID": "lv41387",
+   "Chance": 11,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "f80a31d1-8d63-53be-96e1-b1b733c10b38",
+   "MobName": "vasrem",
+   "LootTemplateName": "lv accessories vasrem",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "522bb40b-cb15-5d32-bc4c-f38dff999122",
+   "TemplateName": "lv accessories vasrem",
+   "ItemTemplateID": "lv18423",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "c60efd2d-95b3-527b-9112-391cf0981b8c",
+   "MobName": "whirlwind",
+   "LootTemplateName": "lv accessories whirlwind",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "b23dd1b0-de4d-5503-8eaf-16ad2adb8060",
+   "TemplateName": "lv accessories whirlwind",
+   "ItemTemplateID": "lv20714",
+   "Chance": 15,
+   "Count": 1
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "ad8a1c7a-e8b2-5d4d-b4e1-9a378faed316",
+   "MobName": "ylyssan",
+   "LootTemplateName": "lv accessories ylyssan",
+   "DropCount": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "2089a3e6-269f-56ee-98ef-a2df77ece919",
+   "TemplateName": "lv accessories ylyssan",
+   "ItemTemplateID": "lv31628",
+   "Chance": 11,
+   "Count": 1
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "9339dfc9-383d-51fe-b7c6-f5b33030fb13",
+   "TemplateName": "lv accessories ylyssan",
+   "ItemTemplateID": "lv31829",
+   "Chance": 11,
+   "Count": 1
+  }
+ }
+]

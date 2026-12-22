@@ -27,15 +27,17 @@ namespace DOL.GS
         public AttackerTracker AttackerTracker { get; private set; }
 
         /// <summary>
-        /// Out of a fight, forgets the start-of-attack target and the last weapon action when their target has left the world
-        /// (see <see cref="GameLiving.ForgetDeparted"/>). A fight in progress keeps them: its own code clears them.
+        /// The departed-reference sweep runs between service stages. Drop the previous fight's
+        /// references here, where a worker cannot be publishing a new attack request. The
+        /// timer for a shot in flight holds its own WeaponAction.Execute delegate.
         /// </summary>
         public void ForgetDeparted()
         {
             if (AttackState) return;
-            if (GameLiving.HasDeparted(_startAttackTarget))
+            bool idle = !ServiceObjectId.IsSet && !ServiceObjectId.IsPendingAddition;
+            if (idle || GameLiving.HasDeparted(_startAttackTarget))
                 _startAttackTarget = null;
-            if (GameLiving.HasDeparted(weaponAction?.Target))
+            if (idle || GameLiving.HasDeparted(weaponAction?.Target))
                 weaponAction = null;
             attackAction?.ForgetDeparted();
         }
@@ -43,7 +45,6 @@ namespace DOL.GS
         private BlockRoundHandler _blockRoundHandler;
         private GameObject _startAttackTarget;
         private bool _startAttackRequested;
-        private GameLiving[] _broadcastExcludes = new GameLiving[3];
 
         public AttackComponent(GameLiving owner)
         {
@@ -962,7 +963,8 @@ namespace DOL.GS
                             DbInventoryItem attackWeapon = owner.ActiveWeapon;
                             DbInventoryItem leftWeapon = owner.ActiveLeftWeapon;
 
-                            bool IsShieldSwipe = style.ID == 600;
+                            // Old DOL rows use client id 600; the 2026-11-01 live style rebuild uses 7006 (DR-309).
+                            bool IsShieldSwipe = style.ID is 600 or 7006 || string.Equals(style.Name, "Shield Swipe", StringComparison.OrdinalIgnoreCase);
                             int numTargetsCanHit;
 
                             // Tribal Assault: Hits 1 extra target.
@@ -2151,11 +2153,6 @@ namespace DOL.GS
 
         private void BroadcastObserverMessage(AttackData ad)
         {
-            Array.Clear(_broadcastExcludes);
-            AddParticipantToExcludes(ad.Attacker, _broadcastExcludes, 0);
-            AddParticipantToExcludes(ad.Target, _broadcastExcludes, 1);
-            AddParticipantToExcludes(ad.OriginalTarget, _broadcastExcludes, 2);
-
             string message = ad.AttackResult switch
             {
                 eAttackResult.Parried  => $"{ad.Attacker.GetName(0, true)} attacks {ad.Target.GetName(0, false)} and is parried!",
@@ -2167,27 +2164,20 @@ namespace DOL.GS
                 _ => string.Empty,
             };
 
+            // SystemToArea consumes a ReadOnlySpan synchronously. Keep participants local
+            // to this call, including when a send fails or another hit is resolved concurrently.
             if (!string.IsNullOrEmpty(message))
-                Message.SystemToArea(ad.Attacker, message, eChatType.CT_OthersCombat, _broadcastExcludes);
+                Message.SystemToArea(ad.Attacker, message, eChatType.CT_OthersCombat,
+                    ObserverExclusion(ad.Attacker), ObserverExclusion(ad.Target), ObserverExclusion(ad.OriginalTarget));
 
             ad.BroadcastMessage = message;
 
-            static void AddParticipantToExcludes(GameLiving entity, GameLiving[] excludes, int index)
+            static GamePlayer ObserverExclusion(GameLiving entity) => entity switch
             {
-                if (entity == null)
-                    return;
-
-                if (entity is GamePlayer)
-                    excludes[index] = entity;
-
-                if (entity is GameNPC npc && npc.Brain is IControlledBrain brain)
-                {
-                    GamePlayer owner = brain.GetPlayerOwner();
-
-                    if (owner != null)
-                        excludes[index] = owner;
-                }
-            }
+                GamePlayer player => player,
+                GameNPC { Brain: IControlledBrain brain } => brain.GetPlayerOwner(),
+                _ => null,
+            };
 
             static string BuildBlockedBroadcastMessage(AttackData ad)
             {

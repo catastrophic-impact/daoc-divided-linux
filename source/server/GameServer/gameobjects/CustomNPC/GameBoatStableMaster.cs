@@ -98,6 +98,13 @@ namespace DOL.GS
 			{
 				GamePlayer player = (GamePlayer)source;
 
+				// DR-289: a relic carrier walks home, boats included.
+				if (item.Item_Type == 40 && GameRelic.IsPlayerCarryingRelic(player))
+				{
+					player.Out.SendMessage("You can't ride while carrying a relic.", eChatType.CT_System, eChatLoc.CL_SystemWindow);
+					return false;
+				}
+
                 if (item.Name.ToLower().StartsWith(LanguageMgr.GetTranslation(ServerProperties.Properties.DB_LANGUAGE, "GameStableMaster.ReceiveItem.TicketTo")) && item.Item_Type == 40)
 				{
 					foreach (GameNPC npc in GetNPCsInRadius(1500))

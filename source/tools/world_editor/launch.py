@@ -22,17 +22,30 @@ def launch():
         'stormforged':(WORKSPACE/'Stormforged/runtime/data/opendaoc.sqlite3.db', WORKSPACE/'Stormforged/runtime/client-opendaoc/app'),
         'modern':(modern/'data/opendaoc.sqlite3.db', modern/'client-modern/app'),
     }
+    available = [key for key, (db, client) in profiles.items()
+                 if db.is_file() and (client / 'zones/zones.mpk').is_file()]
+    if not available:
+        raise ValueError('No complete install found. Check the world database and client zones/zones.mpk.')
+    if not args.profile and len(available) == 1:
+        args.profile = available[0]
     if not args.profile:
         print('\n  DAoC WORLD WORKSHOP\n  3D placement editor and client world synchronization\n')
-        print('  1. Classic\n  2. Stormforged\n  3. Modern client test\n')
+        choices = {str(i): key for i, key in enumerate(profiles, 1) if key in available}
+        default = '3' if 'modern' in available else next(iter(choices))
+        for number, key in choices.items():
+            print(f'  {number}. {"Modern client test" if key == "modern" else key.title()}')
         print('  The editor starts no game/server. Edits stay pending until saved.\n')
-        choice=input('  Select world [1]: ').strip() or '1'
-        if choice not in ('1','2','3'):
-            raise SystemExit('Choose 1, 2, or 3.')
-        args.profile={'1':'classic','2':'stormforged','3':'modern'}[choice]
+        choice = input(f'  Select world [{default}]: ').strip() or default
+        if choice not in choices:
+            raise SystemExit('Choose an available profile.')
+        args.profile = choices[choice]
+    if args.profile not in available:
+        raise ValueError(f'{args.profile.title()} is incomplete. Available: {", ".join(available)}.')
     db,client=profiles[args.profile]
+    print(f'Opening {args.profile} — {db}')
     targets=[]
-    for _,candidate in profiles.values():
+    for key in available:
+        _, candidate = profiles[key]
         if candidate!=client and candidate.is_dir() and candidate not in targets:
             targets.append(candidate)
     # The same saved-state folder the launcher's WORLD EDITOR button uses (<game>/runtime/world-workshop-data).

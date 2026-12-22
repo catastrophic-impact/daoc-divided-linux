@@ -97,7 +97,8 @@ namespace DOL.UnitTests
             Assert.That(actor.Resource, Is.Null);
             Assert.That(actor.Disabled, Is.Zero);
         }
-        [TestCase(1, 5, 900)][TestCase(2, 2, 900)][TestCase(3, 0, 900)][TestCase(4, 0, 600)][TestCase(5, 0, 300)]
+        // Live 1.113 changed the 1.108 table: rank 2 lost its delay, ranks 3/4 went to 10/7.5 minutes.
+        [TestCase(1, 5, 900)][TestCase(2, 0, 900)][TestCase(3, 0, 600)][TestCase(4, 0, 450)][TestCase(5, 0, 300)]
         public void PurgeRanksHaveSeparateActivationDelaysAndReuse(int rank, int delay, int reuse)
         {
             var purge = new ModernPurge(Definition, rank);

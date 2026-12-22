@@ -1,0 +1,168 @@
+{
+ "zone": "The Warrens",
+ "floor_points": 588,
+ "spots": 96,
+ "spawns": 17,
+ "bosses": [
+  "Spraggonote"
+ ],
+ "unplaced": [],
+ "deepest_walk": 18577,
+ "spawn_list": [
+  {
+   "name": "Earth Sprite",
+   "at": [
+    32840,
+    36124,
+    16309
+   ],
+   "walk": 463
+  },
+  {
+   "name": "Earth Sprite",
+   "at": [
+    32448,
+    34752,
+    16515
+   ],
+   "walk": 2172
+  },
+  {
+   "name": "Earth Sprite",
+   "at": [
+    32067,
+    33268,
+    16345
+   ],
+   "walk": 3777
+  },
+  {
+   "name": "Earth Sprite",
+   "at": [
+    31488,
+    32256,
+    16173
+   ],
+   "walk": 5105
+  },
+  {
+   "name": "Spraggonix",
+   "at": [
+    32448,
+    32256,
+    15988
+   ],
+   "walk": 6018
+  },
+  {
+   "name": "Spraggonix",
+   "at": [
+    33156,
+    31726,
+    16080
+   ],
+   "walk": 6783
+  },
+  {
+   "name": "Spraggonix",
+   "at": [
+    30645,
+    30561,
+    16269
+   ],
+   "walk": 9473
+  },
+  {
+   "name": "Spraggonix",
+   "at": [
+    29568,
+    32064,
+    15965
+   ],
+   "walk": 11409
+  },
+  {
+   "name": "Mad Spraggon",
+   "at": [
+    30531,
+    33010,
+    16027
+   ],
+   "walk": 12528
+  },
+  {
+   "name": "Mad Spraggon",
+   "at": [
+    29184,
+    33792,
+    15777
+   ],
+   "walk": 13629
+  },
+  {
+   "name": "Mad Spraggon",
+   "at": [
+    29568,
+    34752,
+    15740
+   ],
+   "walk": 14579
+  },
+  {
+   "name": "Mad Spraggon",
+   "at": [
+    30144,
+    35328,
+    15713
+   ],
+   "walk": 15403
+  },
+  {
+   "name": "Maddening Spirit",
+   "at": [
+    29976,
+    36095,
+    15773
+   ],
+   "walk": 16153
+  },
+  {
+   "name": "Maddening Spirit",
+   "at": [
+    30037,
+    36864,
+    15747
+   ],
+   "walk": 16919
+  },
+  {
+   "name": "Maddening Spirit",
+   "at": [
+    29952,
+    37440,
+    15747
+   ],
+   "walk": 17503
+  },
+  {
+   "name": "Maddening Spirit",
+   "at": [
+    28800,
+    37248,
+    15491
+   ],
+   "walk": 17943
+  },
+  {
+   "name": "Spraggonote",
+   "boss": true,
+   "level": 24,
+   "at": [
+    28042,
+    35762,
+    15769
+   ],
+   "walk": 18577
+  }
+ ]
+}

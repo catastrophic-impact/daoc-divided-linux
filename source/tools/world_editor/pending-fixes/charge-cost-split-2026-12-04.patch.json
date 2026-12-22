@@ -1,0 +1,68 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-05T12:34:59.309475+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Ability",
+   "key": 413,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "AbilityID": 413,
+    "KeyName": "Modern_ReducedCharge",
+    "Name": "Charge",
+    "InternalID": 3054,
+    "Description": "10 seconds of unbreakable speed 3 with immunity to stun, mesmerize, snare and root. Training cost 3/3/3/5/6 (live 1.128c, Reaver and Vampiir).",
+    "IconID": 3034,
+    "Implementation": "DOL.GS.RealmAbilities.ModernCharge",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 98,
+   "op": "update",
+   "before": {
+    "Description": "Target does not consume endurance while sprinting for the duration."
+   },
+   "after": {
+    "Description": "10 seconds of unbreakable speed 3 with immunity to stun, mesmerize, snare and root. Damage still lands."
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "ClassPass-19-Charge",
+   "op": "update",
+   "before": {
+    "AbilityKey": "Charge"
+   },
+   "after": {
+    "AbilityKey": "Modern_ReducedCharge"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "modern-shared-58-Charge",
+   "op": "update",
+   "before": {
+    "AbilityKey": "Charge"
+   },
+   "after": {
+    "AbilityKey": "Modern_ReducedCharge"
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 380,
+   "op": "update",
+   "before": {
+    "Description": "15 seconds of Charge, usable without selecting an enemy player."
+   },
+   "after": {
+    "Description": "10 seconds of Charge, usable without selecting an enemy player."
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

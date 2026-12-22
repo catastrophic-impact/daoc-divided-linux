@@ -1,0 +1,398 @@
+{
+ "zone": "In the Deep",
+ "floor_points": 634,
+ "spots": 112,
+ "spawns": 42,
+ "bosses": [
+  "Fengrol the Devourer",
+  "Marak's Nightmare"
+ ],
+ "unplaced": [
+  "Fanatical Tribal Chieftain",
+  "Fanatical Hand of Bragi"
+ ],
+ "deepest_walk": 24457,
+ "spawn_list": [
+  {
+   "name": "Savage Hound",
+   "at": [
+    51387,
+    35328,
+    16088
+   ],
+   "walk": 308
+  },
+  {
+   "name": "Savage Hound",
+   "at": [
+    51387,
+    34660,
+    16192
+   ],
+   "walk": 927
+  },
+  {
+   "name": "Savage Hound",
+   "at": [
+    51092,
+    34334,
+    16390
+   ],
+   "walk": 1254
+  },
+  {
+   "name": "Savage Hound",
+   "at": [
+    50496,
+    33984,
+    16210
+   ],
+   "walk": 1712
+  },
+  {
+   "name": "Quickstride Gargoyle",
+   "at": [
+    49728,
+    34944,
+    16055
+   ],
+   "walk": 2246
+  },
+  {
+   "name": "Quickstride Gargoyle",
+   "at": [
+    49536,
+    35328,
+    16070
+   ],
+   "walk": 2666
+  },
+  {
+   "name": "Quickstride Gargoyle",
+   "at": [
+    49626,
+    35746,
+    16086
+   ],
+   "walk": 3058
+  },
+  {
+   "name": "Quickstride Gargoyle",
+   "at": [
+    48203,
+    34241,
+    16129
+   ],
+   "walk": 3543
+  },
+  {
+   "name": "Stoneskin Gargoyle",
+   "at": [
+    47424,
+    34176,
+    16011
+   ],
+   "walk": 4325
+  },
+  {
+   "name": "Stoneskin Gargoyle",
+   "at": [
+    47232,
+    33792,
+    16077
+   ],
+   "walk": 4719
+  },
+  {
+   "name": "Stoneskin Gargoyle",
+   "at": [
+    46656,
+    33984,
+    15988
+   ],
+   "walk": 5113
+  },
+  {
+   "name": "Stoneskin Gargoyle",
+   "at": [
+    46272,
+    33216,
+    16018
+   ],
+   "walk": 5943
+  },
+  {
+   "name": "Fanatical Hand of Loki",
+   "at": [
+    46650,
+    32437,
+    16164
+   ],
+   "walk": 6718
+  },
+  {
+   "name": "Fanatical Hand of Loki",
+   "at": [
+    45501,
+    32677,
+    16086
+   ],
+   "walk": 6965
+  },
+  {
+   "name": "Fanatical Hand of Loki",
+   "at": [
+    45096,
+    32816,
+    16086
+   ],
+   "walk": 7292
+  },
+  {
+   "name": "Fanatical Hand of Loki",
+   "at": [
+    44544,
+    32832,
+    16015
+   ],
+   "walk": 7849
+  },
+  {
+   "name": "Fanatical Hand of Skadi",
+   "at": [
+    44160,
+    32640,
+    16011
+   ],
+   "walk": 8247
+  },
+  {
+   "name": "Fanatical Hand of Skadi",
+   "at": [
+    43968,
+    33024,
+    16000
+   ],
+   "walk": 8482
+  },
+  {
+   "name": "Fanatical Hand of Skadi",
+   "at": [
+    47424,
+    31488,
+    16181
+   ],
+   "walk": 8868
+  },
+  {
+   "name": "Fanatical Hand of Skadi",
+   "at": [
+    47897,
+    31165,
+    16054
+   ],
+   "walk": 9268
+  },
+  {
+   "name": "Festering Hound",
+   "at": [
+    47424,
+    30336,
+    16067
+   ],
+   "walk": 9594
+  },
+  {
+   "name": "Festering Hound",
+   "at": [
+    47808,
+    30144,
+    16014
+   ],
+   "walk": 9803
+  },
+  {
+   "name": "Festering Hound",
+   "at": [
+    48000,
+    29760,
+    16049
+   ],
+   "walk": 10231
+  },
+  {
+   "name": "Festering Hound",
+   "at": [
+    43584,
+    35136,
+    16007
+   ],
+   "walk": 10688
+  },
+  {
+   "name": "Fanatical Fist of Kelgor",
+   "at": [
+    43776,
+    35520,
+    15988
+   ],
+   "walk": 10991
+  },
+  {
+   "name": "Fanatical Fist of Kelgor",
+   "at": [
+    44078,
+    35819,
+    16092
+   ],
+   "walk": 11276
+  },
+  {
+   "name": "Fanatical Fist of Kelgor",
+   "at": [
+    43200,
+    36096,
+    16011
+   ],
+   "walk": 11750
+  },
+  {
+   "name": "Fanatical Fist of Kelgor",
+   "at": [
+    42432,
+    36096,
+    16037
+   ],
+   "walk": 12411
+  },
+  {
+   "name": "Fanatical Hand of Odin",
+   "at": [
+    41664,
+    35520,
+    16010
+   ],
+   "walk": 13533
+  },
+  {
+   "name": "Fanatical Hand of Odin",
+   "at": [
+    41472,
+    35136,
+    16051
+   ],
+   "walk": 13930
+  },
+  {
+   "name": "Fanatical Hand of Odin",
+   "at": [
+    41472,
+    33792,
+    15941
+   ],
+   "walk": 15281
+  },
+  {
+   "name": "Fanatical Hand of Odin",
+   "at": [
+    41249,
+    33054,
+    15584
+   ],
+   "walk": 16313
+  },
+  {
+   "name": "Fanatical Hand of Tyr",
+   "at": [
+    41585,
+    31883,
+    15440
+   ],
+   "walk": 17480
+  },
+  {
+   "name": "Fanatical Hand of Tyr",
+   "at": [
+    41303,
+    31553,
+    15161
+   ],
+   "walk": 17801
+  },
+  {
+   "name": "Fanatical Hand of Tyr",
+   "at": [
+    41243,
+    31099,
+    14675
+   ],
+   "walk": 18468
+  },
+  {
+   "name": "Fanatical Hand of Tyr",
+   "at": [
+    42048,
+    30336,
+    14407
+   ],
+   "walk": 19414
+  },
+  {
+   "name": "Fanatical Hand of Ymir",
+   "at": [
+    44160,
+    30528,
+    14423
+   ],
+   "walk": 21534
+  },
+  {
+   "name": "Fanatical Hand of Ymir",
+   "at": [
+    44544,
+    29952,
+    14386
+   ],
+   "walk": 22007
+  },
+  {
+   "name": "Fanatical Hand of Ymir",
+   "at": [
+    45163,
+    29895,
+    14681
+   ],
+   "walk": 22673
+  },
+  {
+   "name": "Fanatical Hand of Ymir",
+   "at": [
+    44928,
+    28608,
+    14526
+   ],
+   "walk": 23377
+  },
+  {
+   "name": "Marak's Nightmare",
+   "named": true,
+   "at": [
+    44193,
+    28209,
+    14588
+   ],
+   "walk": 24457
+  },
+  {
+   "name": "Fengrol the Devourer",
+   "boss": true,
+   "level": 62,
+   "at": [
+    44321,
+    27806,
+    14512
+   ],
+   "walk": 24335
+  }
+ ]
+}

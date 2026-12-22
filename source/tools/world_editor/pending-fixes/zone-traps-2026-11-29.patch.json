@@ -1,0 +1,364 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-29T16:24:40.964279+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ZonePoint",
+   "key": "dr592-430-1",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "Id": 430,
+    "TargetX": 40776,
+    "TargetY": 48665,
+    "TargetZ": 16301,
+    "TargetRegion": 66,
+    "TargetHeading": 2065,
+    "SourceX": 25763,
+    "SourceY": 21147,
+    "SourceZ": 15635,
+    "SourceRegion": 196,
+    "Realm": 1,
+    "ClassType": "",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ZonePoint_ID": "dr592-430-1"
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "dr593-646-3",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "Id": 646,
+    "TargetX": 54808,
+    "TargetY": 48639,
+    "TargetZ": 4262,
+    "TargetRegion": 335,
+    "TargetHeading": 329,
+    "SourceX": 0,
+    "SourceY": 0,
+    "SourceZ": 0,
+    "SourceRegion": 0,
+    "Realm": 3,
+    "ClassType": "",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ZonePoint_ID": "dr593-646-3"
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "dr593-641-3",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "Id": 641,
+    "TargetX": 445694,
+    "TargetY": 489144,
+    "TargetZ": 6496,
+    "TargetRegion": 200,
+    "TargetHeading": 796,
+    "SourceX": 0,
+    "SourceY": 0,
+    "SourceZ": 0,
+    "SourceRegion": 0,
+    "Realm": 3,
+    "ClassType": "",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ZonePoint_ID": "dr593-641-3"
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "dr593-647-3",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "Id": 647,
+    "TargetX": 312747,
+    "TargetY": 423672,
+    "TargetZ": 5636,
+    "TargetRegion": 200,
+    "TargetHeading": 3788,
+    "SourceX": 0,
+    "SourceY": 0,
+    "SourceZ": 0,
+    "SourceRegion": 0,
+    "Realm": 3,
+    "ClassType": "",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ZonePoint_ID": "dr593-647-3"
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "dr593-668-3",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "Id": 668,
+    "TargetX": 15791,
+    "TargetY": 56578,
+    "TargetZ": 16053,
+    "TargetRegion": 352,
+    "TargetHeading": 1092,
+    "SourceX": 0,
+    "SourceY": 0,
+    "SourceZ": 0,
+    "SourceRegion": 0,
+    "Realm": 3,
+    "ClassType": "",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ZonePoint_ID": "dr593-668-3"
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "Cata H rift=>refuge A",
+   "op": "delete",
+   "before": {
+    "Id": 445,
+    "TargetX": 35587,
+    "TargetY": 36623,
+    "TargetZ": 15822,
+    "TargetRegion": 446,
+    "TargetHeading": 764,
+    "SourceX": 49825,
+    "SourceY": 30491,
+    "SourceZ": 11741,
+    "SourceRegion": 92,
+    "Realm": 1,
+    "ClassType": "",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ZonePoint_ID": "Cata H rift=>refuge A"
+   },
+   "after": {}
+  },
+  {
+   "table": "ZonePoint",
+   "key": "Cata H rift=>refuge H",
+   "op": "delete",
+   "before": {
+    "Id": 445,
+    "TargetX": 35587,
+    "TargetY": 36623,
+    "TargetZ": 15822,
+    "TargetRegion": 446,
+    "TargetHeading": 764,
+    "SourceX": 49634,
+    "SourceY": 30670,
+    "SourceZ": 11820,
+    "SourceRegion": 92,
+    "Realm": 3,
+    "ClassType": "",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ZonePoint_ID": "Cata H rift=>refuge H"
+   },
+   "after": {}
+  },
+  {
+   "table": "ZonePoint",
+   "key": "Cata H rift=>refuge M",
+   "op": "delete",
+   "before": {
+    "Id": 445,
+    "TargetX": 35587,
+    "TargetY": 36623,
+    "TargetZ": 15822,
+    "TargetRegion": 446,
+    "TargetHeading": 764,
+    "SourceX": 0,
+    "SourceY": 0,
+    "SourceZ": 0,
+    "SourceRegion": 0,
+    "Realm": 2,
+    "ClassType": "",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ZonePoint_ID": "Cata H rift=>refuge M"
+   },
+   "after": {}
+  },
+  {
+   "table": "ZonePoint",
+   "key": "Cata H rift=>broken H",
+   "op": "delete",
+   "before": {
+    "Id": 449,
+    "TargetX": 35698,
+    "TargetY": 31254,
+    "TargetZ": 15822,
+    "TargetRegion": 447,
+    "TargetHeading": 990,
+    "SourceX": 31306,
+    "SourceY": 39910,
+    "SourceZ": 15729,
+    "SourceRegion": 92,
+    "Realm": 3,
+    "ClassType": "",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ZonePoint_ID": "Cata H rift=>broken H"
+   },
+   "after": {}
+  },
+  {
+   "table": "ZonePoint",
+   "key": "Cata H rift=>broken A",
+   "op": "delete",
+   "before": {
+    "Id": 449,
+    "TargetX": 35698,
+    "TargetY": 31254,
+    "TargetZ": 15822,
+    "TargetRegion": 447,
+    "TargetHeading": 990,
+    "SourceX": 0,
+    "SourceY": 0,
+    "SourceZ": 0,
+    "SourceRegion": 0,
+    "Realm": 1,
+    "ClassType": "",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ZonePoint_ID": "Cata H rift=>broken A"
+   },
+   "after": {}
+  },
+  {
+   "table": "ZonePoint",
+   "key": "Cata H rift=>broken M",
+   "op": "delete",
+   "before": {
+    "Id": 449,
+    "TargetX": 35698,
+    "TargetY": 31254,
+    "TargetZ": 15822,
+    "TargetRegion": 447,
+    "TargetHeading": 990,
+    "SourceX": 0,
+    "SourceY": 0,
+    "SourceZ": 0,
+    "SourceRegion": 0,
+    "Realm": 2,
+    "ClassType": "",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ZonePoint_ID": "Cata H rift=>broken M"
+   },
+   "after": {}
+  },
+  {
+   "table": "ZonePoint",
+   "key": "eod-catexit-713-3",
+   "op": "update",
+   "before": {
+    "TargetX": 541103,
+    "TargetY": 549702,
+    "TargetZ": 8640,
+    "TargetRegion": 234,
+    "TargetHeading": 3375
+   },
+   "after": {
+    "TargetX": 354836,
+    "TargetY": 486152,
+    "TargetZ": 5967,
+    "TargetRegion": 200,
+    "TargetHeading": 1696
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "eod-catexit-716-3",
+   "op": "update",
+   "before": {
+    "TargetX": 579933,
+    "TargetY": 554508,
+    "TargetZ": 5056,
+    "TargetRegion": 235,
+    "TargetHeading": 792
+   },
+   "after": {
+    "TargetX": 347206,
+    "TargetY": 472737,
+    "TargetZ": 5923,
+    "TargetRegion": 200,
+    "TargetHeading": 2048
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "eod-catexit-714-1",
+   "op": "update",
+   "before": {
+    "TargetX": 572981,
+    "TargetY": 549547,
+    "TargetZ": 8640,
+    "TargetRegion": 234,
+    "TargetHeading": 719
+   },
+   "after": {
+    "TargetX": 562771,
+    "TargetY": 514546,
+    "TargetZ": 2746,
+    "TargetRegion": 1,
+    "TargetHeading": 2048
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "eod-catexit-717-1",
+   "op": "update",
+   "before": {
+    "TargetX": 536506,
+    "TargetY": 536513,
+    "TargetZ": 5056,
+    "TargetRegion": 235,
+    "TargetHeading": 3435
+   },
+   "after": {
+    "TargetX": 524359,
+    "TargetY": 479941,
+    "TargetZ": 4828,
+    "TargetRegion": 1,
+    "TargetHeading": 2048
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "eod-catexit-715-2",
+   "op": "update",
+   "before": {
+    "TargetX": 557077,
+    "TargetY": 574602,
+    "TargetZ": 8640,
+    "TargetRegion": 234,
+    "TargetHeading": 2052
+   },
+   "after": {
+    "TargetX": 808199,
+    "TargetY": 722232,
+    "TargetZ": 4860,
+    "TargetRegion": 100,
+    "TargetHeading": 433
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "eod-catexit-718-2",
+   "op": "update",
+   "before": {
+    "TargetX": 544462,
+    "TargetY": 575749,
+    "TargetZ": 5056,
+    "TargetRegion": 235,
+    "TargetHeading": 2421
+   },
+   "after": {
+    "TargetX": 764300,
+    "TargetY": 742771,
+    "TargetZ": 4859,
+    "TargetRegion": 100,
+    "TargetHeading": 1096
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

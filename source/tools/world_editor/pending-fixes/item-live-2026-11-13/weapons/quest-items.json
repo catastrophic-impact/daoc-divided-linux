@@ -1,0 +1,6601 @@
+{
+ "about": "weapons whose live source is a quest reward",
+ "count": 541,
+ "items": [
+  {
+   "Id_nb": "lv64575",
+   "name": "Arawn's Warrior Mace",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64575,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Reaver) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv61193",
+   "name": "Arch Mace of the Adept",
+   "realm": "Albion",
+   "level": 28,
+   "live_id": 61193,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Heretic Guild Gift",
+    "Cleric Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64581",
+   "name": "Arch Mace of the Stout",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64581,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Cleric) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv61178",
+   "name": "Arch Mace of the Tyro",
+   "realm": "Albion",
+   "level": 23,
+   "live_id": 61178,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Heretic Guild Gift",
+    "Cleric Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64583",
+   "name": "Brother's Arch Mace",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64583,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Friar) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64011",
+   "name": "Conquering Friar Stone Render",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64011,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Friar Dragonslayer Weapon (1)",
+    "Friar Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64023",
+   "name": "Conquering Mercenary Stone Render",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64023,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mercenary Dragonslayer Weapon (1)",
+    "Mercenary Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64042",
+   "name": "Conquering Paladin Stone Render",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64042,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Paladin Dragonslayer Weapon (1)",
+    "Paladin Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64030",
+   "name": "Conquering Reaver Stone Render",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64030,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Reaver Dragonslayer Weapon (1)",
+    "Reaver Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64554",
+   "name": "Defender's Mace",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64554,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Armsman) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv61181",
+   "name": "Hammer of the Adept",
+   "realm": "Albion",
+   "level": 28,
+   "live_id": 61181,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift",
+    "Paladin Guild Gift",
+    "Mercenary Guild Gift",
+    "Reaver Guild Gift",
+    "Heretic Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61166",
+   "name": "Hammer of the Tyro",
+   "realm": "Albion",
+   "level": 23,
+   "live_id": 61166,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift",
+    "Paladin Guild Gift",
+    "Mercenary Guild Gift",
+    "Reaver Guild Gift",
+    "Heretic Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv63785",
+   "name": "Lynx-bane Mace",
+   "realm": "Albion",
+   "level": 6,
+   "live_id": 63785,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Hunt the Hunters"
+   ]
+  },
+  {
+   "Id_nb": "lv63794",
+   "name": "Lynx-bane Pious Mace",
+   "realm": "Albion",
+   "level": 6,
+   "live_id": 63794,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Oats Bodkins"
+   ]
+  },
+  {
+   "Id_nb": "lv64562",
+   "name": "Mace of the Chivalrous",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64562,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Paladin) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64527",
+   "name": "Mace of the Fallen",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64527,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Heretic) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv61163",
+   "name": "Neophyte's Arch Mace",
+   "realm": "Albion",
+   "level": 18,
+   "live_id": 61163,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Heretic Guild Gift",
+    "Cleric Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61151",
+   "name": "Neophyte's Hammer",
+   "realm": "Albion",
+   "level": 18,
+   "live_id": 61151,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift",
+    "Paladin Guild Gift",
+    "Mercenary Guild Gift",
+    "Reaver Guild Gift",
+    "Heretic Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61148",
+   "name": "Novice's Arch Mace",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 61148,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Heretic Guild Gift",
+    "Cleric Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61136",
+   "name": "Novice's Hammer",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 61136,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift",
+    "Paladin Guild Gift",
+    "Mercenary Guild Gift",
+    "Reaver Guild Gift",
+    "Heretic Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64024",
+   "name": "Prevailing Mercenary Stone Render",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64024,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mercenary Dragonslayer Weapon (1)",
+    "Mercenary Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64568",
+   "name": "Ruffian's Mace",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64568,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Mercenary) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64572",
+   "name": "Ruffian's War Mace",
+   "realm": "Albion",
+   "level": 15,
+   "live_id": 64572,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Mercenary) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv63536",
+   "name": "Shell Tinted Hammer",
+   "realm": "Albion",
+   "level": 11,
+   "live_id": 63536,
+   "sell_value_copper": 120,
+   "live_quests": [
+    "Snap Claw",
+    "The Blacksmith (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64296",
+   "name": "standard hammer",
+   "realm": "Albion",
+   "level": 2,
+   "live_id": 64296,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Armsman",
+    "[Journey] Greetings Mercenary",
+    "[Journey] Greetings Reaver",
+    "[Journey] Greetings Paladin"
+   ]
+  },
+  {
+   "Id_nb": "lv64405",
+   "name": "standard hammer",
+   "realm": "Albion",
+   "level": 5,
+   "live_id": 64405,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Cleric",
+    "[Journey] Greetings Heretic"
+   ]
+  },
+  {
+   "Id_nb": "lv64005",
+   "name": "Conquering Mauler Stone Render",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64005,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mauler Dragonslayer Weapon (Albion) (1)",
+    "Mauler Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64532",
+   "name": "Fist Wrap of the Brawl",
+   "realm": "Albion",
+   "level": 15,
+   "live_id": 64532,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Mauler) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64531",
+   "name": "Hand Wrap of the Brawl",
+   "realm": "Albion",
+   "level": 15,
+   "live_id": 64531,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Mauler) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64048",
+   "name": "Prevailing Mauler Stone Render",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64048,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mauler Dragonslayer Weapon (Albion) (1)",
+    "Mauler Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64410",
+   "name": "standard fist wraps",
+   "realm": "Albion",
+   "level": 2,
+   "live_id": 64410,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Mauler"
+   ]
+  },
+  {
+   "Id_nb": "lv64580",
+   "name": "Arawn's Warrior Chain",
+   "realm": "Albion",
+   "level": 15,
+   "live_id": 64580,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Reaver) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64579",
+   "name": "Arawn's Warrior Whip",
+   "realm": "Albion",
+   "level": 15,
+   "live_id": 64579,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Reaver) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64528",
+   "name": "Chain of the Fallen",
+   "realm": "Albion",
+   "level": 15,
+   "live_id": 64528,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Heretic) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv63790",
+   "name": "Lynx-bane Morning Star",
+   "realm": "Albion",
+   "level": 6,
+   "live_id": 63790,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Hunt the Hunters"
+   ]
+  },
+  {
+   "Id_nb": "lv61182",
+   "name": "Morning Star of the Adept",
+   "realm": "Albion",
+   "level": 28,
+   "live_id": 61182,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Reaver Guild Gift",
+    "Heretic Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61167",
+   "name": "Morning Star of the Tyro",
+   "realm": "Albion",
+   "level": 23,
+   "live_id": 61167,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Reaver Guild Gift",
+    "Heretic Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61152",
+   "name": "Neophyte's Morning Star",
+   "realm": "Albion",
+   "level": 18,
+   "live_id": 61152,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Reaver Guild Gift",
+    "Heretic Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61137",
+   "name": "Novice's Morning Star",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 61137,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Reaver Guild Gift",
+    "Heretic Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64031",
+   "name": "Triumphant Reaver Stone Breaker",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64031,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Reaver Dragonslayer Weapon (1)",
+    "Reaver Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64032",
+   "name": "Triumphant Reaver Stone Render",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64032,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Reaver Dragonslayer Weapon (1)",
+    "Reaver Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64529",
+   "name": "Whip of the Fallen",
+   "realm": "Albion",
+   "level": 15,
+   "live_id": 64529,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Heretic) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64404",
+   "name": "standard chain",
+   "realm": "Albion",
+   "level": 2,
+   "live_id": 64404,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Reaver",
+    "[Journey] Greetings Heretic"
+   ]
+  },
+  {
+   "Id_nb": "lv64403",
+   "name": "standard flail",
+   "realm": "Albion",
+   "level": 2,
+   "live_id": 64403,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Reaver",
+    "[Journey] Greetings Heretic"
+   ]
+  },
+  {
+   "Id_nb": "lv64595",
+   "name": "Drum of the Songsmith",
+   "realm": "Albion",
+   "level": 50,
+   "live_id": 64595,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Minstrel) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64593",
+   "name": "Flute of the Songsmith",
+   "realm": "Albion",
+   "level": 50,
+   "live_id": 64593,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Minstrel) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64594",
+   "name": "Lute of the Songsmith",
+   "realm": "Albion",
+   "level": 50,
+   "live_id": 64594,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Minstrel) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64597",
+   "name": "Huntsmen's Longbow",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64597,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Scout) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv61277",
+   "name": "Longbow of the Adept",
+   "realm": "Albion",
+   "level": 28,
+   "live_id": 61277,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Scout Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61276",
+   "name": "Longbow of the Tyro",
+   "realm": "Albion",
+   "level": 23,
+   "live_id": 61276,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Scout Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61275",
+   "name": "Neophyte's Longbow",
+   "realm": "Albion",
+   "level": 18,
+   "live_id": 61275,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Scout Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61274",
+   "name": "Novice's Longbow",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 61274,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Scout Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv63524",
+   "name": "Shell Tinted Longbow",
+   "realm": "Albion",
+   "level": 11,
+   "live_id": 63524,
+   "sell_value_copper": 120,
+   "live_quests": [
+    "Snap Claw",
+    "The Blacksmith (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64012",
+   "name": "Triumphant Scout Stone Shaper",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64012,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Scout Dragonslayer Weapon (1)",
+    "Scout Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64407",
+   "name": "standard longbow",
+   "realm": "Albion",
+   "level": 2,
+   "live_id": 64407,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Scout"
+   ]
+  },
+  {
+   "Id_nb": "lv64533",
+   "name": "Rod of the Brawl",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64533,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Mauler) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64004",
+   "name": "Triumphant Mauler Stone Render",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64004,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mauler Dragonslayer Weapon (Albion) (1)",
+    "Mauler Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64409",
+   "name": "standard mauler staff",
+   "realm": "Albion",
+   "level": 2,
+   "live_id": 64409,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Mauler"
+   ]
+  },
+  {
+   "Id_nb": "lv64559",
+   "name": "Defender's Halberd",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64559,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Armsman) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64560",
+   "name": "Defender's Pike",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64560,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Armsman) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64561",
+   "name": "Defender's Spiked Hammer",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64561,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Armsman) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv61187",
+   "name": "Halberd of the Adept",
+   "realm": "Albion",
+   "level": 28,
+   "live_id": 61187,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61172",
+   "name": "Halberd of the Tyro",
+   "realm": "Albion",
+   "level": 23,
+   "live_id": 61172,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv63788",
+   "name": "Lynx-bane Halberd",
+   "realm": "Albion",
+   "level": 6,
+   "live_id": 63788,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Hunt the Hunters"
+   ]
+  },
+  {
+   "Id_nb": "lv63787",
+   "name": "Lynx-bane Pike",
+   "realm": "Albion",
+   "level": 6,
+   "live_id": 63787,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Hunt the Hunters"
+   ]
+  },
+  {
+   "Id_nb": "lv63789",
+   "name": "Lynx-bane Spiked Hammer",
+   "realm": "Albion",
+   "level": 6,
+   "live_id": 63789,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Hunt the Hunters"
+   ]
+  },
+  {
+   "Id_nb": "lv61157",
+   "name": "Neophyte's Halberd",
+   "realm": "Albion",
+   "level": 18,
+   "live_id": 61157,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61156",
+   "name": "Neophyte's Pike",
+   "realm": "Albion",
+   "level": 18,
+   "live_id": 61156,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61158",
+   "name": "Neophyte's Spiked Hammer",
+   "realm": "Albion",
+   "level": 18,
+   "live_id": 61158,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61142",
+   "name": "Novice's Halberd",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 61142,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61141",
+   "name": "Novice's Pike",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 61141,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61143",
+   "name": "Novice's Spiked Hammer",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 61143,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61186",
+   "name": "Pike of the Adept",
+   "realm": "Albion",
+   "level": 28,
+   "live_id": 61186,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61171",
+   "name": "Pike of the Tyro",
+   "realm": "Albion",
+   "level": 23,
+   "live_id": 61171,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61188",
+   "name": "Spiked Hammer of the Adept",
+   "realm": "Albion",
+   "level": 28,
+   "live_id": 61188,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61173",
+   "name": "Spiked Hammer of the Tyro",
+   "realm": "Albion",
+   "level": 23,
+   "live_id": 61173,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64036",
+   "name": "Triumphant Armsman Stone Breaker",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64036,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Dragonslayer Weapon (1)",
+    "Armsman Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64038",
+   "name": "Triumphant Armsman Stone Render",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64038,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Dragonslayer Weapon (1)",
+    "Armsman Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64037",
+   "name": "Triumphant Armsman Stone Splitter",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64037,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Dragonslayer Weapon (1)",
+    "Armsman Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64298",
+   "name": "standard halberd",
+   "realm": "Albion",
+   "level": 2,
+   "live_id": 64298,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Armsman"
+   ]
+  },
+  {
+   "Id_nb": "lv64299",
+   "name": "standard lucerne hammer",
+   "realm": "Albion",
+   "level": 2,
+   "live_id": 64299,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Armsman"
+   ]
+  },
+  {
+   "Id_nb": "lv64297",
+   "name": "standard pike",
+   "realm": "Albion",
+   "level": 2,
+   "live_id": 64297,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Armsman"
+   ]
+  },
+  {
+   "Id_nb": "lv64576",
+   "name": "Arawn's Warrior Longsword",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64576,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Reaver) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64033",
+   "name": "Conquering Armsman Stone Breaker",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64033,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Dragonslayer Weapon (1)",
+    "Armsman Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64006",
+   "name": "Conquering Infiltrator Stone Breaker",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64006,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Infiltrator Dragonslayer Weapon (1)",
+    "Infiltrator Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64019",
+   "name": "Conquering Mercenary Stone Breaker",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64019,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mercenary Dragonslayer Weapon (1)",
+    "Mercenary Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64043",
+   "name": "Conquering Paladin Stone Breaker",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64043,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Paladin Dragonslayer Weapon (1)",
+    "Paladin Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64028",
+   "name": "Conquering Reaver Stone Breaker",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64028,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Reaver Dragonslayer Weapon (1)",
+    "Reaver Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64588",
+   "name": "Dagger of Shadows",
+   "realm": "Albion",
+   "level": 15,
+   "live_id": 64588,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Infiltrator) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64555",
+   "name": "Defender's Longsword",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64555,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Armsman) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64599",
+   "name": "Huntsmen's Longsword",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64599,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Scout) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv61180",
+   "name": "Longsword of the Adept",
+   "realm": "Albion",
+   "level": 28,
+   "live_id": 61180,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift",
+    "Paladin Guild Gift",
+    "Mercenary Guild Gift",
+    "Infiltrator Guild Gift",
+    "Minstrel Guild Gift",
+    "Scout Guild Gift",
+    "Reaver Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64563",
+   "name": "Longsword of the Chivalrous",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64563,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Paladin) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv61165",
+   "name": "Longsword of the Tyro",
+   "realm": "Albion",
+   "level": 23,
+   "live_id": 61165,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift",
+    "Paladin Guild Gift",
+    "Mercenary Guild Gift",
+    "Infiltrator Guild Gift",
+    "Minstrel Guild Gift",
+    "Scout Guild Gift",
+    "Reaver Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv63784",
+   "name": "Lynx-bane Longsword",
+   "realm": "Albion",
+   "level": 6,
+   "live_id": 63784,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Hunt the Hunters"
+   ]
+  },
+  {
+   "Id_nb": "lv61150",
+   "name": "Neophyte's Longsword",
+   "realm": "Albion",
+   "level": 18,
+   "live_id": 61150,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift",
+    "Paladin Guild Gift",
+    "Mercenary Guild Gift",
+    "Infiltrator Guild Gift",
+    "Minstrel Guild Gift",
+    "Scout Guild Gift",
+    "Reaver Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61135",
+   "name": "Novice's Longsword",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 61135,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift",
+    "Paladin Guild Gift",
+    "Mercenary Guild Gift",
+    "Infiltrator Guild Gift",
+    "Minstrel Guild Gift",
+    "Scout Guild Gift",
+    "Reaver Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64020",
+   "name": "Prevailing Mercenary Stone Breaker",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64020,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mercenary Dragonslayer Weapon (1)",
+    "Mercenary Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64573",
+   "name": "Ruffian's Dagger",
+   "realm": "Albion",
+   "level": 15,
+   "live_id": 64573,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Mercenary) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64569",
+   "name": "Ruffian's Longsword",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64569,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Mercenary) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64586",
+   "name": "Shadow's Fall Longsword",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64586,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Infiltrator) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv63531",
+   "name": "Shell Tinted Sword",
+   "realm": "Albion",
+   "level": 11,
+   "live_id": 63531,
+   "sell_value_copper": 120,
+   "live_quests": [
+    "Snap Claw",
+    "The Blacksmith (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64591",
+   "name": "Sword of Song",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64591,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Minstrel) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64295",
+   "name": "standard sword",
+   "realm": "Albion",
+   "level": 2,
+   "live_id": 64295,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Armsman",
+    "[Journey] Greetings Mercenary",
+    "[Journey] Greetings Reaver",
+    "[Journey] Greetings Infiltrator",
+    "[Journey] Greetings Minstrel",
+    "[Journey] Greetings Scout",
+    "[Journey] Greetings Paladin"
+   ]
+  },
+  {
+   "Id_nb": "lv64585",
+   "name": "Brother's Quarterstaff",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64585,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Friar) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64171",
+   "name": "Enchanted Stone Shaper",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64171,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Dragonslayer Caster Staff (Albion) (1)",
+    "Dragonslayer Caster Staff (Albion) (1)",
+    "Dragonslayer Caster Staff Trade-in (1)",
+    "Dragonslayer Caster Staff Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv63793",
+   "name": "Lynx-bane Mystical Staff",
+   "realm": "Albion",
+   "level": 6,
+   "live_id": 63793,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Hunt the Hunters"
+   ]
+  },
+  {
+   "Id_nb": "lv63795",
+   "name": "Lynx-bane Shod Staff",
+   "realm": "Albion",
+   "level": 6,
+   "live_id": 63795,
+   "sell_value_copper": 50,
+   "live_quests": [
+    "Oats Bodkins"
+   ]
+  },
+  {
+   "Id_nb": "lv61161",
+   "name": "Neophyte's Quarterstaff",
+   "realm": "Albion",
+   "level": 18,
+   "live_id": 61161,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Friar Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61162",
+   "name": "Neophyte's Stave",
+   "realm": "Albion",
+   "level": 18,
+   "live_id": 61162,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Cabalist Guild Gift",
+    "Necromancer Guild Gift",
+    "Sorcerer Guild Gift",
+    "Theurgist Guild Gift",
+    "Wizard Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61146",
+   "name": "Novice's Quarterstaff",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 61146,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Friar Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61147",
+   "name": "Novice's Stave",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 61147,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Cabalist Guild Gift",
+    "Necromancer Guild Gift",
+    "Sorcerer Guild Gift",
+    "Theurgist Guild Gift",
+    "Wizard Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64001",
+   "name": "Penetrating Stone Shaper",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64001,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Dragonslayer Caster Staff (Albion) (1)",
+    "Dragonslayer Caster Staff Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv61191",
+   "name": "Quarterstaff of the Adept",
+   "realm": "Albion",
+   "level": 28,
+   "live_id": 61191,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Friar Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61176",
+   "name": "Quarterstaff of the Tyro",
+   "realm": "Albion",
+   "level": 23,
+   "live_id": 61176,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Friar Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64526",
+   "name": "Staff of Arcane Power",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64526,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Caster) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv61192",
+   "name": "Stave of the Adept",
+   "realm": "Albion",
+   "level": 28,
+   "live_id": 61192,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Cabalist Guild Gift",
+    "Necromancer Guild Gift",
+    "Sorcerer Guild Gift",
+    "Theurgist Guild Gift",
+    "Wizard Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61177",
+   "name": "Stave of the Tyro",
+   "realm": "Albion",
+   "level": 23,
+   "live_id": 61177,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Cabalist Guild Gift",
+    "Necromancer Guild Gift",
+    "Sorcerer Guild Gift",
+    "Theurgist Guild Gift",
+    "Wizard Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64172",
+   "name": "Surging Stone Shaper",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64172,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Dragonslayer Caster Staff (Albion) (1)",
+    "Dragonslayer Caster Staff (Albion) (1)",
+    "Dragonslayer Caster Staff Trade-in (1)",
+    "Dragonslayer Caster Staff Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64002",
+   "name": "Tenacious Stone Shaper",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64002,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Dragonslayer Caster Staff (Albion) (1)",
+    "Dragonslayer Caster Staff (Albion) (1)",
+    "Dragonslayer Caster Staff Trade-in (1)",
+    "Dragonslayer Caster Staff Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64003",
+   "name": "Withering Stone Shaper",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64003,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Dragonslayer Caster Staff (Albion) (1)",
+    "Dragonslayer Caster Staff (Albion) (1)",
+    "Dragonslayer Caster Staff Trade-in (1)",
+    "Dragonslayer Caster Staff Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64406",
+   "name": "standard quarterstaff",
+   "realm": "Albion",
+   "level": 2,
+   "live_id": 64406,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Friar"
+   ]
+  },
+  {
+   "Id_nb": "lv64408",
+   "name": "standard staff",
+   "realm": "Albion",
+   "level": 2,
+   "live_id": 64408,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Cabalist",
+    "[Journey] Greetings Sorcerer",
+    "[Journey] Greetings Theurgist",
+    "[Journey] Greetings Wizard",
+    "[Journey] Greetings Necromancer"
+   ]
+  },
+  {
+   "Id_nb": "lv64577",
+   "name": "Arawn's Warrior Rapier",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64577,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Reaver) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64035",
+   "name": "Conquering Armsman Stone Splitter",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64035,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Dragonslayer Weapon (1)",
+    "Armsman Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64008",
+   "name": "Conquering Infiltrator Stone Splitter",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64008,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Infiltrator Dragonslayer Weapon (1)",
+    "Infiltrator Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64021",
+   "name": "Conquering Mercenary Stone Splitter",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64021,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mercenary Dragonslayer Weapon (1)",
+    "Mercenary Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64016",
+   "name": "Conquering Minstrel Stone Splitter",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64016,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Minstrel Dragonslayer Weapon (1)",
+    "Minstrel Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64044",
+   "name": "Conquering Paladin Stone Splitter",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64044,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Paladin Dragonslayer Weapon (1)",
+    "Paladin Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64029",
+   "name": "Conquering Reaver Stone Splitter",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64029,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Reaver Dragonslayer Weapon (1)",
+    "Reaver Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64014",
+   "name": "Conquering Scout Stone Splitter",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64014,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Scout Dragonslayer Weapon (1)",
+    "Scout Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64556",
+   "name": "Defender's Gladius",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64556,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Armsman) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64525",
+   "name": "Huntsmen's Rapier",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64525,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Scout) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv63786",
+   "name": "Lynx-bane Rapier",
+   "realm": "Albion",
+   "level": 6,
+   "live_id": 63786,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Hunt the Hunters"
+   ]
+  },
+  {
+   "Id_nb": "lv61149",
+   "name": "Neophyte's Rapier",
+   "realm": "Albion",
+   "level": 18,
+   "live_id": 61149,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Paladin Guild Gift",
+    "Mercenary Guild Gift",
+    "Infiltrator Guild Gift",
+    "Minstrel Guild Gift",
+    "Scout Guild Gift",
+    "Reaver Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61134",
+   "name": "Novice's Rapier",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 61134,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Paladin Guild Gift",
+    "Mercenary Guild Gift",
+    "Infiltrator Guild Gift",
+    "Minstrel Guild Gift",
+    "Scout Guild Gift",
+    "Reaver Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64009",
+   "name": "Prevailing Infiltrator Stone Splitter",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64009,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Infiltrator Dragonslayer Weapon (1)",
+    "Infiltrator Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64022",
+   "name": "Prevailing Mercenary Stone Splitter",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64022,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mercenary Dragonslayer Weapon (1)",
+    "Mercenary Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64592",
+   "name": "Rapier of Song",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64592,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Minstrel) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv61179",
+   "name": "Rapier of the Adept",
+   "realm": "Albion",
+   "level": 28,
+   "live_id": 61179,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Paladin Guild Gift",
+    "Mercenary Guild Gift",
+    "Infiltrator Guild Gift",
+    "Minstrel Guild Gift",
+    "Scout Guild Gift",
+    "Reaver Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64564",
+   "name": "Rapier of the Chivalrous",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64564,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Paladin) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv61164",
+   "name": "Rapier of the Tyro",
+   "realm": "Albion",
+   "level": 23,
+   "live_id": 61164,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Paladin Guild Gift",
+    "Mercenary Guild Gift",
+    "Infiltrator Guild Gift",
+    "Minstrel Guild Gift",
+    "Scout Guild Gift",
+    "Reaver Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64570",
+   "name": "Ruffian's Rapier",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64570,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Mercenary) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64574",
+   "name": "Ruffian's Stiletto",
+   "realm": "Albion",
+   "level": 15,
+   "live_id": 64574,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Mercenary) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64587",
+   "name": "Shadow's Fall Rapier",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64587,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Infiltrator) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv63530",
+   "name": "Shell Tinted Dirk",
+   "realm": "Albion",
+   "level": 11,
+   "live_id": 63530,
+   "sell_value_copper": 120,
+   "live_quests": [
+    "Snap Claw",
+    "The Blacksmith (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64589",
+   "name": "Stiletto of Shadows",
+   "realm": "Albion",
+   "level": 15,
+   "live_id": 64589,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Infiltrator) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64294",
+   "name": "standard dagger",
+   "realm": "Albion",
+   "level": 2,
+   "live_id": 64294,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Armsman",
+    "[Journey] Greetings Mercenary",
+    "[Journey] Greetings Reaver",
+    "[Journey] Greetings Infiltrator",
+    "[Journey] Greetings Minstrel",
+    "[Journey] Greetings Scout",
+    "[Journey] Greetings Paladin"
+   ]
+  },
+  {
+   "Id_nb": "lv61184",
+   "name": "Claymore of the Adept",
+   "realm": "Albion",
+   "level": 28,
+   "live_id": 61184,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift",
+    "Paladin Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64566",
+   "name": "Claymore of the Chivalrous",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64566,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Paladin) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv61169",
+   "name": "Claymore of the Tyro",
+   "realm": "Albion",
+   "level": 23,
+   "live_id": 61169,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift",
+    "Paladin Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64557",
+   "name": "Defender's Claymore",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64557,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Armsman) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64558",
+   "name": "Defender's Great Hammer",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64558,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Armsman) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv61185",
+   "name": "Great Hammer of the Adept",
+   "realm": "Albion",
+   "level": 28,
+   "live_id": 61185,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift",
+    "Paladin Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64565",
+   "name": "Great Hammer of the Chivalrous",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 64565,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Paladin) (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv61170",
+   "name": "Great Hammer of the Tyro",
+   "realm": "Albion",
+   "level": 23,
+   "live_id": 61170,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift",
+    "Paladin Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61154",
+   "name": "Neophyte's Claymore",
+   "realm": "Albion",
+   "level": 18,
+   "live_id": 61154,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift",
+    "Paladin Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61155",
+   "name": "Neophyte's Great Hammer",
+   "realm": "Albion",
+   "level": 18,
+   "live_id": 61155,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift",
+    "Paladin Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61153",
+   "name": "Neophyte's War Pick",
+   "realm": "Albion",
+   "level": 18,
+   "live_id": 61153,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift",
+    "Paladin Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61139",
+   "name": "Novice's Claymore",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 61139,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift",
+    "Paladin Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61140",
+   "name": "Novice's Great Hammer",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 61140,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift",
+    "Paladin Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61138",
+   "name": "Novice's War Pick",
+   "realm": "Albion",
+   "level": 13,
+   "live_id": 61138,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift",
+    "Paladin Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64039",
+   "name": "Victorious Armsman Stone Breaker",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64039,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Dragonslayer Weapon (1)",
+    "Armsman Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64041",
+   "name": "Victorious Armsman Stone Render",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64041,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Additional Armsman Weapons (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64040",
+   "name": "Victorious Armsman Stone Splitter",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64040,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Dragonslayer Weapon (1)",
+    "Armsman Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64045",
+   "name": "Victorious Paladin Stone Breaker",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64045,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Paladin Dragonslayer Weapon (1)",
+    "Paladin Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64047",
+   "name": "Victorious Paladin Stone Render",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64047,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Paladin Dragonslayer Weapon (1)",
+    "Paladin Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv64046",
+   "name": "Victorious Paladin Stone Splitter",
+   "realm": "Albion",
+   "level": 51,
+   "live_id": 64046,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Paladin Dragonslayer Weapon (1)",
+    "Paladin Dragonslayer Weapon Trade-in (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv61183",
+   "name": "War Pick of the Adept",
+   "realm": "Albion",
+   "level": 28,
+   "live_id": 61183,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift",
+    "Paladin Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61168",
+   "name": "War Pick of the Tyro",
+   "realm": "Albion",
+   "level": 23,
+   "live_id": 61168,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Armsman Guild Gift",
+    "Paladin Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64401",
+   "name": "standard great hammer",
+   "realm": "Albion",
+   "level": 2,
+   "live_id": 64401,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Paladin"
+   ]
+  },
+  {
+   "Id_nb": "lv64400",
+   "name": "standard great sword",
+   "realm": "Albion",
+   "level": 2,
+   "live_id": 64400,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Paladin"
+   ]
+  },
+  {
+   "Id_nb": "lv64402",
+   "name": "standard mattock",
+   "realm": "Albion",
+   "level": 2,
+   "live_id": 64402,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Paladin"
+   ]
+  },
+  {
+   "Id_nb": "lv61189",
+   "name": "Fist Wrap of the Adept",
+   "realm": "All",
+   "level": 28,
+   "live_id": 61189,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mauler Guild Gift",
+    "Mauler Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61174",
+   "name": "Fist Wrap of the Tyro",
+   "realm": "All",
+   "level": 23,
+   "live_id": 61174,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mauler Guild Gift",
+    "Mauler Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv63791",
+   "name": "Lynx-bane Fist Wrap",
+   "realm": "All",
+   "level": 6,
+   "live_id": 63791,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Oats Bodkins"
+   ]
+  },
+  {
+   "Id_nb": "lv61159",
+   "name": "Neophyte's Fist Wrap",
+   "realm": "All",
+   "level": 18,
+   "live_id": 61159,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mauler Guild Gift",
+    "Mauler Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61144",
+   "name": "Novice's Fist Wrap",
+   "realm": "All",
+   "level": 13,
+   "live_id": 61144,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mauler Guild Gift",
+    "Mauler Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv63538",
+   "name": "Shell Tinted Fist Wrap",
+   "realm": "All",
+   "level": 11,
+   "live_id": 63538,
+   "sell_value_copper": 120,
+   "live_quests": [
+    "The Blacksmith (2)",
+    "Snap Claw",
+    "Rock Claw",
+    "The Blacksmith (1)"
+   ]
+  },
+  {
+   "Id_nb": "lv63521",
+   "name": "Soggy-bane Fist Wrap",
+   "realm": "All",
+   "level": 6,
+   "live_id": 63521,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Nice Horsey Horsey"
+   ]
+  },
+  {
+   "Id_nb": "lv63508",
+   "name": "Spider-bane Fist Wrap",
+   "realm": "All",
+   "level": 6,
+   "live_id": 63508,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Take My Voucher... Please!"
+   ]
+  },
+  {
+   "Id_nb": "lv61232",
+   "name": "Greave of the Adept",
+   "realm": "All",
+   "level": 28,
+   "live_id": 61232,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Savage Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61222",
+   "name": "Greave of the Tyro",
+   "realm": "All",
+   "level": 23,
+   "live_id": 61222,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Savage Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61212",
+   "name": "Neophyte's Greave",
+   "realm": "All",
+   "level": 18,
+   "live_id": 61212,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Savage Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64416",
+   "name": "standard bladed moon claw",
+   "realm": "All",
+   "level": 2,
+   "live_id": 64416,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Savage Specializations"
+   ]
+  },
+  {
+   "Id_nb": "lv63792",
+   "name": "Lynx-bane Mauler Staff",
+   "realm": "All",
+   "level": 6,
+   "live_id": 63792,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Oats Bodkins"
+   ]
+  },
+  {
+   "Id_nb": "lv61190",
+   "name": "Mauler Staff of the Adept",
+   "realm": "All",
+   "level": 28,
+   "live_id": 61190,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mauler Guild Gift",
+    "Mauler Guild Gift",
+    "Mauler Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61175",
+   "name": "Mauler Staff of the Tyro",
+   "realm": "All",
+   "level": 23,
+   "live_id": 61175,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mauler Guild Gift",
+    "Mauler Guild Gift",
+    "Mauler Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61160",
+   "name": "Neophyte's Mauler Staff",
+   "realm": "All",
+   "level": 18,
+   "live_id": 61160,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mauler Guild Gift",
+    "Mauler Guild Gift",
+    "Mauler Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61145",
+   "name": "Novice's Mauler Staff",
+   "realm": "All",
+   "level": 13,
+   "live_id": 61145,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mauler Guild Gift",
+    "Mauler Guild Gift",
+    "Mauler Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv63520",
+   "name": "Soggy-bane Mauler Staff",
+   "realm": "All",
+   "level": 6,
+   "live_id": 63520,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Nice Horsey Horsey"
+   ]
+  },
+  {
+   "Id_nb": "lv63509",
+   "name": "Spider-bane Mauler Staff",
+   "realm": "All",
+   "level": 6,
+   "live_id": 63509,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Take My Voucher... Please!"
+   ]
+  },
+  {
+   "Id_nb": "lv64866",
+   "name": "Adventurer's Longsword",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64866,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Champion) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv63737",
+   "name": "Arch Longsword of the Adept",
+   "realm": "Hibernia",
+   "level": 28,
+   "live_id": 63737,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Druid Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64852",
+   "name": "Arch Longsword of the Forest Warrior",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64852,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Warden) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64843",
+   "name": "Arch Longsword of the Poet",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64843,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Bard) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64850",
+   "name": "Arch Longsword of the Restorer",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64850,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Druid) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv63736",
+   "name": "Arch Longsword of the Tyro",
+   "realm": "Hibernia",
+   "level": 23,
+   "live_id": 63736,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Druid Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64855",
+   "name": "Battledancer's Longsword",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64855,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Blademaster) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64064",
+   "name": "Conquering Bard Spell Breaker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64064,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Bard Dragonslayer Weapon (3)",
+    "Bard Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64072",
+   "name": "Conquering Blademaster Spell Breaker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64072,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Blademaster Dragonslayer Weapon (3)",
+    "Blademaster Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64081",
+   "name": "Conquering Champion Spell Breaker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64081,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Champion Dragonslayer Weapon (3)",
+    "Champion Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64076",
+   "name": "Conquering Druid Spell Breaker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64076,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Druid Dragonslayer Weapon (3)",
+    "Druid Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64086",
+   "name": "Conquering Hero Spell Breaker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64086,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Dragonslayer Weapon (3)",
+    "Hero Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64060",
+   "name": "Conquering Nightshade Spell Breaker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64060,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Nightshade Dragonslayer Weapon (3)",
+    "Nightshade Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64067",
+   "name": "Conquering Ranger Spell Breaker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64067,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Ranger Dragonslayer Weapon (3)",
+    "Ranger Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64078",
+   "name": "Conquering Warden Spell Breaker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64078,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warden Dragonslayer Weapon (3)",
+    "Warden Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv61264",
+   "name": "Longsword of the Adept",
+   "realm": "Hibernia",
+   "level": 28,
+   "live_id": 61264,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift",
+    "Champion Guild Gift",
+    "Blademaster Guild Gift",
+    "Warden Guild Gift",
+    "Ranger Guild Gift",
+    "Nightshade Guild Gift",
+    "Bard Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64859",
+   "name": "Longsword of the Protector",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64859,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Hero) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64876",
+   "name": "Longsword of the Tracker",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64876,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Ranger) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv61254",
+   "name": "Longsword of the Tyro",
+   "realm": "Hibernia",
+   "level": 23,
+   "live_id": 61254,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift",
+    "Champion Guild Gift",
+    "Blademaster Guild Gift",
+    "Warden Guild Gift",
+    "Ranger Guild Gift",
+    "Nightshade Guild Gift",
+    "Bard Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv63735",
+   "name": "Neophyte's Arch Longsword",
+   "realm": "Hibernia",
+   "level": 18,
+   "live_id": 63735,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Druid Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61244",
+   "name": "Neophyte's Longsword",
+   "realm": "Hibernia",
+   "level": 18,
+   "live_id": 61244,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift",
+    "Champion Guild Gift",
+    "Blademaster Guild Gift",
+    "Warden Guild Gift",
+    "Ranger Guild Gift",
+    "Nightshade Guild Gift",
+    "Bard Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv63734",
+   "name": "Novice's Arch Longsword",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 63734,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Druid Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61234",
+   "name": "Novice's Longsword",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 61234,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift",
+    "Champion Guild Gift",
+    "Blademaster Guild Gift",
+    "Warden Guild Gift",
+    "Ranger Guild Gift",
+    "Nightshade Guild Gift",
+    "Bard Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64073",
+   "name": "Prevailing Blademaster Spell Breaker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64073,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Blademaster Dragonslayer Weapon (3)",
+    "Blademaster Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64061",
+   "name": "Prevailing Nightshade Spell Breaker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64061,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Nightshade Dragonslayer Weapon (3)",
+    "Nightshade Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64068",
+   "name": "Prevailing Ranger Spell Breaker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64068,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Ranger Dragonslayer Weapon (3)",
+    "Ranger Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv63532",
+   "name": "Shell Tinted Sword",
+   "realm": "Hibernia",
+   "level": 11,
+   "live_id": 63532,
+   "sell_value_copper": 120,
+   "live_quests": [
+    "Leg Cracker",
+    "The Blacksmith (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv63513",
+   "name": "Soggy-bane Longsword",
+   "realm": "Hibernia",
+   "level": 8,
+   "live_id": 63513,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Pest Control"
+   ]
+  },
+  {
+   "Id_nb": "lv64873",
+   "name": "Spectre's Blade",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64873,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Nightshade) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64700",
+   "name": "standard sword",
+   "realm": "Hibernia",
+   "level": 2,
+   "live_id": 64700,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Bard!",
+    "[Journey] Greetings Druid!",
+    "[Journey] Greetings Warden!",
+    "[Journey] Greetings Blademaster!",
+    "[Journey] Greetings Hero!",
+    "[Journey] Greetings Champion!",
+    "[Journey] Greetings Nightshade!",
+    "[Journey] Greetings Ranger!"
+   ]
+  },
+  {
+   "Id_nb": "lv64867",
+   "name": "Adventurer's Mace",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64867,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Champion) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv61272",
+   "name": "Arch Hammer of the Adept",
+   "realm": "Hibernia",
+   "level": 28,
+   "live_id": 61272,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Druid Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64853",
+   "name": "Arch Hammer of the Forest Warrior",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64853,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Warden) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64844",
+   "name": "Arch Hammer of the Poet",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64844,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Bard) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64849",
+   "name": "Arch Hammer of the Restorer",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64849,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Druid) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv61262",
+   "name": "Arch Hammer of the Tyro",
+   "realm": "Hibernia",
+   "level": 23,
+   "live_id": 61262,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Druid Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64856",
+   "name": "Battledancer's Mace",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64856,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Blademaster) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64063",
+   "name": "Conquering Bard Spell Smasher",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64063,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Bard Dragonslayer Weapon (3)",
+    "Bard Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64074",
+   "name": "Conquering Blademaster Spell Smasher",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64074,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Blademaster Dragonslayer Weapon (3)",
+    "Blademaster Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64082",
+   "name": "Conquering Champion Spell Smasher",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64082,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Champion Dragonslayer Weapon (3)",
+    "Champion Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64077",
+   "name": "Conquering Druid Spell Smasher",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64077,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Druid Dragonslayer Weapon (3)",
+    "Druid Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64087",
+   "name": "Conquering Hero Spell Smasher",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64087,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Dragonslayer Weapon (3)",
+    "Hero Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64079",
+   "name": "Conquering Warden Spell Smasher",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64079,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warden Dragonslayer Weapon (3)",
+    "Warden Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv61266",
+   "name": "Mace of the Adept",
+   "realm": "Hibernia",
+   "level": 28,
+   "live_id": 61266,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift",
+    "Champion Guild Gift",
+    "Blademaster Guild Gift",
+    "Warden Guild Gift",
+    "Bard Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64860",
+   "name": "Mace of the Protector",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64860,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Hero) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv61256",
+   "name": "Mace of the Tyro",
+   "realm": "Hibernia",
+   "level": 23,
+   "live_id": 61256,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift",
+    "Champion Guild Gift",
+    "Blademaster Guild Gift",
+    "Warden Guild Gift",
+    "Bard Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61252",
+   "name": "Neophyte's Arch Hammer",
+   "realm": "Hibernia",
+   "level": 18,
+   "live_id": 61252,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Druid Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61246",
+   "name": "Neophyte's Mace",
+   "realm": "Hibernia",
+   "level": 18,
+   "live_id": 61246,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift",
+    "Champion Guild Gift",
+    "Blademaster Guild Gift",
+    "Warden Guild Gift",
+    "Bard Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61242",
+   "name": "Novice's Arch Hammer",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 61242,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Druid Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61236",
+   "name": "Novice's Mace",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 61236,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift",
+    "Champion Guild Gift",
+    "Blademaster Guild Gift",
+    "Warden Guild Gift",
+    "Bard Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64075",
+   "name": "Prevailing Blademaster Spell Smasher",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64075,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Blademaster Dragonslayer Weapon (3)",
+    "Blademaster Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv63537",
+   "name": "Shell Tinted Hammer",
+   "realm": "Hibernia",
+   "level": 11,
+   "live_id": 63537,
+   "sell_value_copper": 120,
+   "live_quests": [
+    "Leg Cracker",
+    "The Blacksmith (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv63515",
+   "name": "Soggy-bane Mace",
+   "realm": "Hibernia",
+   "level": 6,
+   "live_id": 63515,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Pest Control"
+   ]
+  },
+  {
+   "Id_nb": "lv63522",
+   "name": "Soggy-bane Pious Mace",
+   "realm": "Hibernia",
+   "level": 6,
+   "live_id": 63522,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Nice Horsey Horsey"
+   ]
+  },
+  {
+   "Id_nb": "lv64701",
+   "name": "standard hammer",
+   "realm": "Hibernia",
+   "level": 2,
+   "live_id": 64701,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Bard!",
+    "[Journey] Greetings Druid!",
+    "[Journey] Greetings Warden!",
+    "[Journey] Greetings Blademaster!",
+    "[Journey] Greetings Hero!",
+    "[Journey] Greetings Champion!"
+   ]
+  },
+  {
+   "Id_nb": "lv64705",
+   "name": "standard oaken hammer",
+   "realm": "Hibernia",
+   "level": 2,
+   "live_id": 64705,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Bard!",
+    "[Journey] Greetings Druid!",
+    "[Journey] Greetings Warden!"
+   ]
+  },
+  {
+   "Id_nb": "lv61270",
+   "name": "Hooked Spear of the Adept",
+   "realm": "Hibernia",
+   "level": 28,
+   "live_id": 61270,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64861",
+   "name": "Hooked Spear of the Protector",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64861,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Hero) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv61260",
+   "name": "Hooked Spear of the Tyro",
+   "realm": "Hibernia",
+   "level": 23,
+   "live_id": 61260,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61250",
+   "name": "Neophyte's Hooked Spear",
+   "realm": "Hibernia",
+   "level": 18,
+   "live_id": 61250,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61240",
+   "name": "Novice's Hooked Spear",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 61240,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv63518",
+   "name": "Soggy-bane Hooked Spear",
+   "realm": "Hibernia",
+   "level": 6,
+   "live_id": 63518,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Pest Control"
+   ]
+  },
+  {
+   "Id_nb": "lv64090",
+   "name": "Triumphant Hero Spell Wrecker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64090,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Dragonslayer Weapon (3)",
+    "Hero Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64703",
+   "name": "standard hooked spear",
+   "realm": "Hibernia",
+   "level": 2,
+   "live_id": 64703,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Hero!"
+   ]
+  },
+  {
+   "Id_nb": "lv64055",
+   "name": "Conquering Mauler Spell Smasher",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64055,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mauler Dragonslayer Weapon (Hibernia) (3)",
+    "Mauler Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64883",
+   "name": "Fist Wrap of the Brawl",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64883,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Mauler) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64882",
+   "name": "Hand Wrap of the Brawl",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64882,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Mauler) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64056",
+   "name": "Prevailing Mauler Spell Smasher",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64056,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mauler Dragonslayer Weapon (Hibernia) (3)",
+    "Mauler Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv63539",
+   "name": "Shell Tinted Fist Wrap",
+   "realm": "Hibernia",
+   "level": 11,
+   "live_id": 63539,
+   "sell_value_copper": 120,
+   "live_quests": [
+    "Leg Cracker",
+    "The Blacksmith (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64709",
+   "name": "standard fist wraps",
+   "realm": "Hibernia",
+   "level": 2,
+   "live_id": 64709,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Mauler!"
+   ]
+  },
+  {
+   "Id_nb": "lv64848",
+   "name": "Poet's Drum",
+   "realm": "Hibernia",
+   "level": 50,
+   "live_id": 64848,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Bard) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64846",
+   "name": "Poet's Flute",
+   "realm": "Hibernia",
+   "level": 50,
+   "live_id": 64846,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Bard) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64847",
+   "name": "Poet's Lute",
+   "realm": "Hibernia",
+   "level": 50,
+   "live_id": 64847,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Bard) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64062",
+   "name": "Triumphant Bard Spell Bender",
+   "realm": "Hibernia",
+   "level": 50,
+   "live_id": 64062,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Bard Dragonslayer Weapon (3)",
+    "Bard Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv61269",
+   "name": "Great Mace of the Adept",
+   "realm": "Hibernia",
+   "level": 28,
+   "live_id": 61269,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift",
+    "Champion Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64868",
+   "name": "Great Mace of the Adventurer",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64868,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Champion) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv61259",
+   "name": "Great Mace of the Tyro",
+   "realm": "Hibernia",
+   "level": 23,
+   "live_id": 61259,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift",
+    "Champion Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61268",
+   "name": "Great Sword of the Adept",
+   "realm": "Hibernia",
+   "level": 28,
+   "live_id": 61268,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift",
+    "Champion Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64869",
+   "name": "Great Sword of the Adventurer",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64869,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Champion) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv61258",
+   "name": "Great Sword of the Tyro",
+   "realm": "Hibernia",
+   "level": 23,
+   "live_id": 61258,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift",
+    "Champion Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61249",
+   "name": "Neophyte's Great Mace",
+   "realm": "Hibernia",
+   "level": 18,
+   "live_id": 61249,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift",
+    "Champion Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61248",
+   "name": "Neophyte's Great Sword",
+   "realm": "Hibernia",
+   "level": 18,
+   "live_id": 61248,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift",
+    "Champion Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61239",
+   "name": "Novice's Great Mace",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 61239,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift",
+    "Champion Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61238",
+   "name": "Novice's Great Sword",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 61238,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift",
+    "Champion Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64862",
+   "name": "Protector's Great Mace",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64862,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Hero) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64863",
+   "name": "Protector's Great Sword",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64863,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Hero) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv63517",
+   "name": "Soggy-bane Great Mace",
+   "realm": "Hibernia",
+   "level": 6,
+   "live_id": 63517,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Pest Control"
+   ]
+  },
+  {
+   "Id_nb": "lv63516",
+   "name": "Soggy-bane Great Sword",
+   "realm": "Hibernia",
+   "level": 6,
+   "live_id": 63516,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Pest Control"
+   ]
+  },
+  {
+   "Id_nb": "lv64084",
+   "name": "Victorious Champion Spell Breaker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64084,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Champion Dragonslayer Weapon (3)",
+    "Champion Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64083",
+   "name": "Victorious Champion Spell Smasher",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64083,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Champion Dragonslayer Weapon (3)",
+    "Champion Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64089",
+   "name": "Victorious Hero Spell Breaker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64089,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Dragonslayer Weapon (3)",
+    "Hero Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64088",
+   "name": "Victorious Hero Spell Smasher",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64088,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Dragonslayer Weapon (3)",
+    "Hero Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64704",
+   "name": "standard great sword",
+   "realm": "Hibernia",
+   "level": 2,
+   "live_id": 64704,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Hero!",
+    "[Journey] Greetings Champion!"
+   ]
+  },
+  {
+   "Id_nb": "lv64884",
+   "name": "Staff of the Brawl",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64884,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Mauler) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64054",
+   "name": "Triumphant Mauler Spell Smasher",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64054,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mauler Dragonslayer Weapon (Hibernia) (3)",
+    "Mauler Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64710",
+   "name": "standard mauler staff",
+   "realm": "Hibernia",
+   "level": 2,
+   "live_id": 64710,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Mauler!"
+   ]
+  },
+  {
+   "Id_nb": "lv64870",
+   "name": "Adventurer's Rapier",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64870,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Champion) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64857",
+   "name": "Battledancer's Rapier",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64857,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Blademaster) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64070",
+   "name": "Conquering Blademaster Spell Wrecker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64070,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Blademaster Dragonslayer Weapon (3)",
+    "Blademaster Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64080",
+   "name": "Conquering Champion Spell Wrecker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64080,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Champion Dragonslayer Weapon (3)",
+    "Champion Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64085",
+   "name": "Conquering Hero Spell Wrecker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64085,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Dragonslayer Weapon (3)",
+    "Hero Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64058",
+   "name": "Conquering Nightshade Spell Wrecker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64058,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Nightshade Dragonslayer Weapon (3)",
+    "Nightshade Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64065",
+   "name": "Conquering Ranger Spell Wrecker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64065,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Ranger Dragonslayer Weapon (3)",
+    "Ranger Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64057",
+   "name": "Conquering Vampiir Spell Wrecker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64057,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Vampiir Dragonslayer Weapon",
+    "Vampiir Dragonslayer Weapon (3)",
+    "Vampiir Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv61245",
+   "name": "Neophyte's Rapier",
+   "realm": "Hibernia",
+   "level": 18,
+   "live_id": 61245,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift",
+    "Champion Guild Gift",
+    "Blademaster Guild Gift",
+    "Ranger Guild Gift",
+    "Nightshade Guild Gift",
+    "Vampiir Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61235",
+   "name": "Novice's Rapier",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 61235,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift",
+    "Champion Guild Gift",
+    "Blademaster Guild Gift",
+    "Ranger Guild Gift",
+    "Nightshade Guild Gift",
+    "Vampiir Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64071",
+   "name": "Prevailing Blademaster Spell Wrecker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64071,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Blademaster Dragonslayer Weapon (3)",
+    "Blademaster Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64059",
+   "name": "Prevailing Nightshade Spell Wrecker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64059,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Nightshade Dragonslayer Weapon (3)",
+    "Nightshade Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64066",
+   "name": "Prevailing Ranger Spell Wrecker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64066,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Ranger Dragonslayer Weapon (3)",
+    "Ranger Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64881",
+   "name": "Rapier of Night's Chosen",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64881,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Vampiir) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv61265",
+   "name": "Rapier of the Adept",
+   "realm": "Hibernia",
+   "level": 28,
+   "live_id": 61265,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift",
+    "Champion Guild Gift",
+    "Blademaster Guild Gift",
+    "Ranger Guild Gift",
+    "Nightshade Guild Gift",
+    "Vampiir Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64864",
+   "name": "Rapier of the Protector",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64864,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Hero) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64878",
+   "name": "Rapier of the Tracker",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64878,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Ranger) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv61255",
+   "name": "Rapier of the Tyro",
+   "realm": "Hibernia",
+   "level": 23,
+   "live_id": 61255,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hero Guild Gift",
+    "Champion Guild Gift",
+    "Blademaster Guild Gift",
+    "Ranger Guild Gift",
+    "Nightshade Guild Gift",
+    "Vampiir Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv63529",
+   "name": "Shell Tinted Dirk",
+   "realm": "Hibernia",
+   "level": 11,
+   "live_id": 63529,
+   "sell_value_copper": 120,
+   "live_quests": [
+    "Leg Cracker",
+    "The Blacksmith (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv63514",
+   "name": "Soggy-bane Rapier",
+   "realm": "Hibernia",
+   "level": 6,
+   "live_id": 63514,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Pest Control"
+   ]
+  },
+  {
+   "Id_nb": "lv64874",
+   "name": "Spectre's Rapier",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64874,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Nightshade) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64702",
+   "name": "standard dagger",
+   "realm": "Hibernia",
+   "level": 2,
+   "live_id": 64702,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Blademaster!",
+    "[Journey] Greetings Hero!",
+    "[Journey] Greetings Champion!",
+    "[Journey] Greetings Nightshade!",
+    "[Journey] Greetings Ranger!",
+    "[Journey] Greetings Vampiir!"
+   ]
+  },
+  {
+   "Id_nb": "lv61283",
+   "name": "Neophyte's Recurve Bow",
+   "realm": "Hibernia",
+   "level": 18,
+   "live_id": 61283,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Ranger Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61282",
+   "name": "Novice's Recurve Bow",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 61282,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Ranger Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61285",
+   "name": "Recurve Bow of the Adept",
+   "realm": "Hibernia",
+   "level": 28,
+   "live_id": 61285,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Ranger Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61284",
+   "name": "Recurve Bow of the Tyro",
+   "realm": "Hibernia",
+   "level": 23,
+   "live_id": 61284,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Ranger Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv63526",
+   "name": "Shell Tinted Recurve Bow",
+   "realm": "Hibernia",
+   "level": 11,
+   "live_id": 63526,
+   "sell_value_copper": 120,
+   "live_quests": [
+    "Leg Cracker",
+    "The Blacksmith (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64877",
+   "name": "Tracker's Bow",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64877,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Ranger) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64069",
+   "name": "Triumphant Ranger Spell Bender",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64069,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Ranger Dragonslayer Weapon (3)",
+    "Ranger Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64707",
+   "name": "standard recurve bow",
+   "realm": "Hibernia",
+   "level": 2,
+   "live_id": 64707,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Ranger!"
+   ]
+  },
+  {
+   "Id_nb": "lv64880",
+   "name": "Avenger's Scythe",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64880,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Valewalker) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv61251",
+   "name": "Neophyte's Scythe",
+   "realm": "Hibernia",
+   "level": 18,
+   "live_id": 61251,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Valewalker Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61241",
+   "name": "Novice's Scythe",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 61241,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Valewalker Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61271",
+   "name": "Scythe of the Adept",
+   "realm": "Hibernia",
+   "level": 28,
+   "live_id": 61271,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Valewalker Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61261",
+   "name": "Scythe of the Tyro",
+   "realm": "Hibernia",
+   "level": 23,
+   "live_id": 61261,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Valewalker Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv63523",
+   "name": "Soggy-bane Scythe",
+   "realm": "Hibernia",
+   "level": 6,
+   "live_id": 63523,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Nice Horsey Horsey"
+   ]
+  },
+  {
+   "Id_nb": "lv64159",
+   "name": "Triumphant Valewalker Spell Breaker",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64159,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Valewalker Dragonslayer Weapon (3)",
+    "Valewalker Dragonslayer Weapon Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64708",
+   "name": "standard martial scythe",
+   "realm": "Hibernia",
+   "level": 2,
+   "live_id": 64708,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Greetings Valewalker"
+   ]
+  },
+  {
+   "Id_nb": "lv64173",
+   "name": "Enchanted Spell Bender",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64173,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Dragonslayer Caster Staff (Hibernia) (3)",
+    "Dragonslayer Caster Staff (Hibernia) (3)",
+    "Dragonslayer Caster Staff Trade-in (3)",
+    "Dragonslayer Caster Staff Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv61253",
+   "name": "Neophyte's Stave",
+   "realm": "Hibernia",
+   "level": 18,
+   "live_id": 61253,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Animist Guild Gift",
+    "Bainshee Guild Gift",
+    "Eldritch Guild Gift",
+    "Enchanter Guild Gift",
+    "Mentalist Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61243",
+   "name": "Novice's Stave",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 61243,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Animist Guild Gift",
+    "Bainshee Guild Gift",
+    "Eldritch Guild Gift",
+    "Enchanter Guild Gift",
+    "Mentalist Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64051",
+   "name": "Penetrating Spell Bender",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64051,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Dragonslayer Caster Staff (Hibernia) (3)",
+    "Dragonslayer Caster Staff Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv63519",
+   "name": "Soggy-bane Mystical Staff",
+   "realm": "Hibernia",
+   "level": 6,
+   "live_id": 63519,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Pest Control"
+   ]
+  },
+  {
+   "Id_nb": "lv61273",
+   "name": "Stave of the Adept",
+   "realm": "Hibernia",
+   "level": 28,
+   "live_id": 61273,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Animist Guild Gift",
+    "Bainshee Guild Gift",
+    "Eldritch Guild Gift",
+    "Enchanter Guild Gift",
+    "Mentalist Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61263",
+   "name": "Stave of the Tyro",
+   "realm": "Hibernia",
+   "level": 23,
+   "live_id": 61263,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Animist Guild Gift",
+    "Bainshee Guild Gift",
+    "Eldritch Guild Gift",
+    "Enchanter Guild Gift",
+    "Mentalist Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64174",
+   "name": "Surging Spell Bender",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64174,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Dragonslayer Caster Staff (Hibernia) (3)",
+    "Dragonslayer Caster Staff (Hibernia) (3)",
+    "Dragonslayer Caster Staff Trade-in (3)",
+    "Dragonslayer Caster Staff Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64052",
+   "name": "Tenacious Spell Bender",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64052,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Dragonslayer Caster Staff (Hibernia) (3)",
+    "Dragonslayer Caster Staff (Hibernia) (3)",
+    "Dragonslayer Caster Staff Trade-in (3)",
+    "Dragonslayer Caster Staff Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64872",
+   "name": "Walking Stick of the Arcane",
+   "realm": "Hibernia",
+   "level": 13,
+   "live_id": 64872,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Caster) (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64053",
+   "name": "Withering Spell Bender",
+   "realm": "Hibernia",
+   "level": 51,
+   "live_id": 64053,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Dragonslayer Caster Staff (Hibernia) (3)",
+    "Dragonslayer Caster Staff (Hibernia) (3)",
+    "Dragonslayer Caster Staff Trade-in (3)",
+    "Dragonslayer Caster Staff Trade-in (3)"
+   ]
+  },
+  {
+   "Id_nb": "lv64830",
+   "name": "Axe of Night",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64830,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Shadowblade) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv61224",
+   "name": "Axe of the Adept",
+   "realm": "Midgard",
+   "level": 28,
+   "live_id": 61224,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Skald Guild Gift",
+    "Shadowblade Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64548",
+   "name": "Axe of the Revered",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64548,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Thane) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64805",
+   "name": "Axe of the Stoic",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64805,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Warrior) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv61214",
+   "name": "Axe of the Tyro",
+   "realm": "Midgard",
+   "level": 23,
+   "live_id": 61214,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Skald Guild Gift",
+    "Shadowblade Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64534",
+   "name": "Axe of the Wild",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64534,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Berserker) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64812",
+   "name": "Brute's Axe",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64812,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Savage) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64815",
+   "name": "Brute's Great Axe",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64815,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Savage) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64118",
+   "name": "Conquering Berserker Night Cleaver",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64118,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Berserker Dragonslayer Weapon (2)",
+    "Berserker Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64122",
+   "name": "Conquering Savage Night Cleaver",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64122,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Savage Dragonslayer Weapon (2)",
+    "Savage Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64108",
+   "name": "Conquering Shadowblade Night Cleaver",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64108,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Shadowblade Dragonslayer Weapon (2)",
+    "Shadowblade Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64138",
+   "name": "Conquering Skald Night Cleaver",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64138,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Skald Dragonslayer Weapon (2)",
+    "Skald Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64142",
+   "name": "Conquering Thane Night Cleaver",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64142,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Thane Dragonslayer Weapon (2)",
+    "Thane Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64152",
+   "name": "Conquering Warrior Night Cleaver",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64152,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Dragonslayer Weapon (2)",
+    "Warrior Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64832",
+   "name": "Great Axe of Nightfall",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64832,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Shadowblade) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv61227",
+   "name": "Great Axe of the Adept",
+   "realm": "Midgard",
+   "level": 28,
+   "live_id": 61227,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Skald Guild Gift",
+    "Shadowblade Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64801",
+   "name": "Great Axe of the Revered",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64801,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Thane) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64808",
+   "name": "Great Axe of the Stoic",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64808,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Warrior) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv61217",
+   "name": "Great Axe of the Tyro",
+   "realm": "Midgard",
+   "level": 23,
+   "live_id": 61217,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Skald Guild Gift",
+    "Shadowblade Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64536",
+   "name": "Great Axe of the Wild",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64536,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Berserker) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv61204",
+   "name": "Neophyte's Axe",
+   "realm": "Midgard",
+   "level": 18,
+   "live_id": 61204,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Skald Guild Gift",
+    "Shadowblade Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61207",
+   "name": "Neophyte's Great Axe",
+   "realm": "Midgard",
+   "level": 18,
+   "live_id": 61207,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Skald Guild Gift",
+    "Shadowblade Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61194",
+   "name": "Novice's Axe",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 61194,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Skald Guild Gift",
+    "Shadowblade Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61197",
+   "name": "Novice's Great Axe",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 61197,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Skald Guild Gift",
+    "Shadowblade Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64115",
+   "name": "Prevailing Berserker Night Cleaver",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64115,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Berserker Dragonslayer Weapon (2)",
+    "Berserker Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64105",
+   "name": "Prevailing Shadowblade Night Cleaver",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64105,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Shadowblade Dragonslayer Weapon (2)",
+    "Shadowblade Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv60218",
+   "name": "Recruit's Axe",
+   "realm": "Midgard",
+   "level": 4,
+   "live_id": 60218,
+   "sell_value_copper": 30,
+   "live_quests": [
+    "The Hobgoblin Job (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv63534",
+   "name": "Shell Tinted Axe",
+   "realm": "Midgard",
+   "level": 11,
+   "live_id": 63534,
+   "sell_value_copper": 120,
+   "live_quests": [
+    "The Blacksmith (2)",
+    "Rock Claw"
+   ]
+  },
+  {
+   "Id_nb": "lv64541",
+   "name": "Songkeeper's Axe",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64541,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Skald) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64544",
+   "name": "Songkeeper's Great Axe",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64544,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Skald) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv63501",
+   "name": "Spider-bane Axe",
+   "realm": "Midgard",
+   "level": 6,
+   "live_id": 63501,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Hey Thrall, Watch This!"
+   ]
+  },
+  {
+   "Id_nb": "lv63505",
+   "name": "Spider-bane Great Axe",
+   "realm": "Midgard",
+   "level": 6,
+   "live_id": 63505,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Hey Thrall, Watch This!"
+   ]
+  },
+  {
+   "Id_nb": "lv64119",
+   "name": "Victorious Berserker Night Cleaver",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64119,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Berserker Dragonslayer Weapon (2)",
+    "Berserker Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64123",
+   "name": "Victorious Savage Night Cleaver",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64123,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Savage Dragonslayer Weapon (2)",
+    "Savage Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64109",
+   "name": "Victorious Shadowblade Night Cleaver",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64109,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Shadowblade Dragonslayer Weapon (2)",
+    "Shadowblade Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64139",
+   "name": "Victorious Skald Night Cleaver",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64139,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Skald Dragonslayer Weapon (2)",
+    "Skald Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64143",
+   "name": "Victorious Thane Night Cleaver",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64143,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Thane Dragonslayer Weapon (2)",
+    "Thane Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64153",
+   "name": "Victorious Warrior Night Cleaver",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64153,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Dragonslayer Weapon (2)",
+    "Warrior Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64414",
+   "name": "standard bearded axe",
+   "realm": "Midgard",
+   "level": 2,
+   "live_id": 64414,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Warrior Specializations",
+    "[Journey] Berserker Specializations",
+    "[Journey] Skald Specializations",
+    "[Journey] Thane Specializations",
+    "[Journey] Savage Specializations",
+    "[Journey] Shadowblade Specializations"
+   ]
+  },
+  {
+   "Id_nb": "lv7526",
+   "name": "standard great axe",
+   "realm": "Midgard",
+   "level": 2,
+   "live_id": 7526,
+   "sell_value_copper": 850,
+   "live_quests": [
+    "[Journey] Warrior Specializations",
+    "[Journey] Berserker Specializations",
+    "[Journey] Skald Specializations",
+    "[Journey] Thane Specializations",
+    "[Journey] Savage Specializations",
+    "[Journey] Shadowblade Specializations"
+   ]
+  },
+  {
+   "Id_nb": "lv61281",
+   "name": "Composite Bow of the Adept",
+   "realm": "Midgard",
+   "level": 28,
+   "live_id": 61281,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hunter Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61280",
+   "name": "Composite Bow of the Tyro",
+   "realm": "Midgard",
+   "level": 23,
+   "live_id": 61280,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hunter Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64826",
+   "name": "Harbinger's Bow",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64826,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Hunter) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv61279",
+   "name": "Neophyte's Composite Bow",
+   "realm": "Midgard",
+   "level": 18,
+   "live_id": 61279,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hunter Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61278",
+   "name": "Novice's Composite Bow",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 61278,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hunter Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv63525",
+   "name": "Shell Tinted Composite Bow",
+   "realm": "Midgard",
+   "level": 11,
+   "live_id": 63525,
+   "sell_value_copper": 120,
+   "live_quests": [
+    "The Blacksmith (2)",
+    "Rock Claw"
+   ]
+  },
+  {
+   "Id_nb": "lv64112",
+   "name": "Triumphant Hunter Night Shadow",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64112,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hunter Dragonslayer Weapon (2)",
+    "Hunter Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64418",
+   "name": "standard composite bow",
+   "realm": "Midgard",
+   "level": 2,
+   "live_id": 64418,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Hunter Specializations"
+   ]
+  },
+  {
+   "Id_nb": "lv64091",
+   "name": "Conquering Mauler Night Smasher",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64091,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mauler Dragonslayer Weapon (Midgard) (2)",
+    "Mauler Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64841",
+   "name": "Fist Wrap of the Brawl",
+   "realm": "Midgard",
+   "level": 15,
+   "live_id": 64841,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Mauler) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64840",
+   "name": "Hand Wrap of the Brawl",
+   "realm": "Midgard",
+   "level": 15,
+   "live_id": 64840,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Mauler) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64092",
+   "name": "Prevailing Mauler Night Smasher",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64092,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mauler Dragonslayer Weapon (Midgard) (2)",
+    "Mauler Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64421",
+   "name": "standard fist wraps",
+   "realm": "Midgard",
+   "level": 2,
+   "live_id": 64421,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Mauler Specializations"
+   ]
+  },
+  {
+   "Id_nb": "lv61231",
+   "name": "Arch Hammer of the Adept",
+   "realm": "Midgard",
+   "level": 28,
+   "live_id": 61231,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Shaman Guild Gift",
+    "Healer Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64820",
+   "name": "Arch Hammer of the Merciful",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64820,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Healer) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv61221",
+   "name": "Arch Hammer of the Tyro",
+   "realm": "Midgard",
+   "level": 23,
+   "live_id": 61221,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Shaman Guild Gift",
+    "Healer Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64816",
+   "name": "Brute's Great Hammer",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64816,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Savage) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64813",
+   "name": "Brute's Hammer",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64813,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Savage) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64120",
+   "name": "Conquering Berserker Night Smasher",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64120,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Berserker Dragonslayer Weapon (2)",
+    "Berserker Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64132",
+   "name": "Conquering Healer Night Smasher",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64132,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Healer Dragonslayer Weapon (2)",
+    "Healer Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64126",
+   "name": "Conquering Savage Night Smasher",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64126,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Savage Dragonslayer Weapon (2)",
+    "Savage Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64134",
+   "name": "Conquering Shaman Night Smasher",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64134,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Shaman Dragonslayer Weapon (2)",
+    "Shaman Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64140",
+   "name": "Conquering Skald Night Smasher",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64140,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Skald Dragonslayer Weapon (2)",
+    "Skald Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64146",
+   "name": "Conquering Thane Night Smasher",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64146,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Thane Dragonslayer Weapon (2)",
+    "Thane Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64156",
+   "name": "Conquering Warrior Night Smasher",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64156,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Dragonslayer Weapon (2)",
+    "Warrior Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv63732",
+   "name": "Great Arch Hammer of the Adept",
+   "realm": "Midgard",
+   "level": 28,
+   "live_id": 63732,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Shaman Guild Gift",
+    "Healer Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv63731",
+   "name": "Great Arch Hammer of the Tyro",
+   "realm": "Midgard",
+   "level": 23,
+   "live_id": 63731,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Shaman Guild Gift",
+    "Healer Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61229",
+   "name": "Great Hammer of the Adept",
+   "realm": "Midgard",
+   "level": 28,
+   "live_id": 61229,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Skald Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64821",
+   "name": "Great Hammer of the Merciful",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64821,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Healer) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64802",
+   "name": "Great Hammer of the Revered",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64802,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Thane) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64809",
+   "name": "Great Hammer of the Stoic",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64809,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Warrior) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv61219",
+   "name": "Great Hammer of the Tyro",
+   "realm": "Midgard",
+   "level": 23,
+   "live_id": 61219,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Skald Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64538",
+   "name": "Great Hammer of the Wild",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64538,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Berserker) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv61226",
+   "name": "Hammer of the Adept",
+   "realm": "Midgard",
+   "level": 28,
+   "live_id": 61226,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Skald Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64549",
+   "name": "Hammer of the Revered",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64549,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Thane) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64806",
+   "name": "Hammer of the Stoic",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64806,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Warrior) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv61216",
+   "name": "Hammer of the Tyro",
+   "realm": "Midgard",
+   "level": 23,
+   "live_id": 61216,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Skald Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64535",
+   "name": "Hammer of the Wild",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64535,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Berserker) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv61211",
+   "name": "Neophyte's Arch Hammer",
+   "realm": "Midgard",
+   "level": 18,
+   "live_id": 61211,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Shaman Guild Gift",
+    "Healer Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv63730",
+   "name": "Neophyte's Great Arch Hammer",
+   "realm": "Midgard",
+   "level": 18,
+   "live_id": 63730,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Shaman Guild Gift",
+    "Healer Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61209",
+   "name": "Neophyte's Great Hammer",
+   "realm": "Midgard",
+   "level": 18,
+   "live_id": 61209,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Skald Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61206",
+   "name": "Neophyte's Hammer",
+   "realm": "Midgard",
+   "level": 18,
+   "live_id": 61206,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Skald Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61201",
+   "name": "Novice's Arch Hammer",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 61201,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Shaman Guild Gift",
+    "Healer Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv63729",
+   "name": "Novice's Great Arch Hammer",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 63729,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Shaman Guild Gift",
+    "Healer Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61199",
+   "name": "Novice's Great Hammer",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 61199,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Skald Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61196",
+   "name": "Novice's Hammer",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 61196,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Skald Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv39408",
+   "name": "Recruit's Hammer",
+   "realm": "Midgard",
+   "level": 4,
+   "live_id": 39408,
+   "sell_value_copper": 30,
+   "live_quests": [
+    "The Hobgoblin Job (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv63535",
+   "name": "Shell Tinted Hammer",
+   "realm": "Midgard",
+   "level": 11,
+   "live_id": 63535,
+   "sell_value_copper": 120,
+   "live_quests": [
+    "The Blacksmith (2)",
+    "Rock Claw"
+   ]
+  },
+  {
+   "Id_nb": "lv64545",
+   "name": "Songkeeper's Great Hammer",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64545,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Skald) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64542",
+   "name": "Songkeeper's Hammer",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64542,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Skald) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv63503",
+   "name": "Spider-bane Great Hammer",
+   "realm": "Midgard",
+   "level": 6,
+   "live_id": 63503,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Hey Thrall, Watch This!"
+   ]
+  },
+  {
+   "Id_nb": "lv63502",
+   "name": "Spider-bane Hammer",
+   "realm": "Midgard",
+   "level": 6,
+   "live_id": 63502,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Hey Thrall, Watch This!"
+   ]
+  },
+  {
+   "Id_nb": "lv63510",
+   "name": "Spider-bane Pious Hammer",
+   "realm": "Midgard",
+   "level": 6,
+   "live_id": 63510,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Take My Voucher... Please!"
+   ]
+  },
+  {
+   "Id_nb": "lv64823",
+   "name": "Tribal Arch Hammer",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64823,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Shaman) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64824",
+   "name": "Tribal Great Hammer",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64824,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Shaman) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64121",
+   "name": "Victorious Berserker Night Smasher",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64121,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Berserker Dragonslayer Weapon (2)",
+    "Berserker Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64133",
+   "name": "Victorious Healer Night Smasher",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64133,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Healer Dragonslayer Weapon (2)",
+    "Healer Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64127",
+   "name": "Victorious Savage Night Smasher",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64127,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Savage Dragonslayer Weapon (2)",
+    "Savage Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64135",
+   "name": "Victorious Shaman Night Smasher",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64135,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Shaman Dragonslayer Weapon (2)",
+    "Shaman Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64141",
+   "name": "Victorious Skald Night Smasher",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64141,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Skald Dragonslayer Weapon (2)",
+    "Skald Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64147",
+   "name": "Victorious Thane Night Smasher",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64147,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Thane Dragonslayer Weapon (2)",
+    "Thane Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64157",
+   "name": "Victorious Warrior Night Smasher",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64157,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Dragonslayer Weapon (2)",
+    "Warrior Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64415",
+   "name": "standard great hammer",
+   "realm": "Midgard",
+   "level": 2,
+   "live_id": 64415,
+   "sell_value_copper": 850,
+   "live_quests": [
+    "[Journey] Warrior Specializations",
+    "[Journey] Berserker Specializations",
+    "[Journey] Skald Specializations",
+    "[Journey] Thane Specializations",
+    "[Journey] Savage Specializations",
+    "[Journey] Healer Specializations",
+    "[Journey] Shaman Specializations"
+   ]
+  },
+  {
+   "Id_nb": "lv64413",
+   "name": "standard hammer",
+   "realm": "Midgard",
+   "level": 2,
+   "live_id": 64413,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Warrior Specializations",
+    "[Journey] Berserker Specializations",
+    "[Journey] Skald Specializations",
+    "[Journey] Thane Specializations",
+    "[Journey] Savage Specializations",
+    "[Journey] Healer Specializations",
+    "[Journey] Shaman Specializations"
+   ]
+  },
+  {
+   "Id_nb": "lv64818",
+   "name": "Brute's Greave",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64818,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Savage) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv61202",
+   "name": "Novice's Greave",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 61202,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Savage Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64129",
+   "name": "Prevailing Savage Night Impaler",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64129,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Savage Dragonslayer Weapon (2)",
+    "Savage Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64131",
+   "name": "Prevailing Savage Night Slayer",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64131,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Additional Savage Weapons (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv63540",
+   "name": "Shell Tinted Greave",
+   "realm": "Midgard",
+   "level": 11,
+   "live_id": 63540,
+   "sell_value_copper": 120,
+   "live_quests": [
+    "The Blacksmith (2)",
+    "Rock Claw"
+   ]
+  },
+  {
+   "Id_nb": "lv63506",
+   "name": "Spider-bane Greave",
+   "realm": "Midgard",
+   "level": 6,
+   "live_id": 63506,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Hey Thrall, Watch This!"
+   ]
+  },
+  {
+   "Id_nb": "lv64128",
+   "name": "Triumphant Savage Night Impaler",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64128,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Savage Dragonslayer Weapon (2)",
+    "Savage Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64130",
+   "name": "Triumphant Savage Night Slayer",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64130,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Additional Savage Weapons (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64842",
+   "name": "Brawler's Staff",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64842,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Mauler) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64104",
+   "name": "Triumphant Mauler Night Smasher",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64104,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Mauler Dragonslayer Weapon (Midgard) (2)",
+    "Mauler Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64420",
+   "name": "standard mauler staff",
+   "realm": "Midgard",
+   "level": 2,
+   "live_id": 64420,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Mauler Specializations"
+   ]
+  },
+  {
+   "Id_nb": "lv64837",
+   "name": "Battlemaiden's Spear",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64837,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Valkyrie) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64827",
+   "name": "Harbinger's Spear",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64827,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Hunter) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv61210",
+   "name": "Neophyte's Spear",
+   "realm": "Midgard",
+   "level": 18,
+   "live_id": 61210,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Valkyrie Guild Gift",
+    "Hunter Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61200",
+   "name": "Novice's Spear",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 61200,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Valkyrie Guild Gift",
+    "Hunter Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61230",
+   "name": "Spear of the Adept",
+   "realm": "Midgard",
+   "level": 28,
+   "live_id": 61230,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Valkyrie Guild Gift",
+    "Hunter Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61220",
+   "name": "Spear of the Tyro",
+   "realm": "Midgard",
+   "level": 23,
+   "live_id": 61220,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Valkyrie Guild Gift",
+    "Hunter Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv63507",
+   "name": "Spider-bane Spear",
+   "realm": "Midgard",
+   "level": 6,
+   "live_id": 63507,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Hey Thrall, Watch This!"
+   ]
+  },
+  {
+   "Id_nb": "lv64113",
+   "name": "Triumphant Hunter Night Impaler",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64113,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hunter Dragonslayer Weapon (2)",
+    "Hunter Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64114",
+   "name": "Triumphant Hunter Night Slayer",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64114,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hunter Dragonslayer Weapon (2)",
+    "Hunter Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64151",
+   "name": "Triumphant Valkyrie Night Impaler",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64151,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Valkyrie Dragonslayer Weapon (2)",
+    "Valkyrie Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64150",
+   "name": "Triumphant Valkyrie Night Slayer",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64150,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Valkyrie Dragonslayer Weapon (2)",
+    "Valkyrie Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64417",
+   "name": "standard long spear",
+   "realm": "Midgard",
+   "level": 2,
+   "live_id": 64417,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Hunter Specializations",
+    "[Journey] Valkyrie Specializations"
+   ]
+  },
+  {
+   "Id_nb": "lv64175",
+   "name": "Enchanted Night Shadow",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64175,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Dragonslayer Caster Staff (Midgard) (2)",
+    "Dragonslayer Caster Staff (Midgard) (2)",
+    "Dragonslayer Caster Staff Trade-in (2)",
+    "Dragonslayer Caster Staff Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv61213",
+   "name": "Neophyte's Stave",
+   "realm": "Midgard",
+   "level": 18,
+   "live_id": 61213,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Bonedancer Guild Gift",
+    "Spiritmaster Guild Gift",
+    "Runemaster Guild Gift",
+    "Warlock Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61203",
+   "name": "Novice's Stave",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 61203,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Bonedancer Guild Gift",
+    "Spiritmaster Guild Gift",
+    "Runemaster Guild Gift",
+    "Warlock Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64101",
+   "name": "Penetrating Night Shadow",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64101,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Dragonslayer Caster Staff (Midgard) (2)",
+    "Dragonslayer Caster Staff Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv39407",
+   "name": "Recruit's Wooden Staff",
+   "realm": "Midgard",
+   "level": 4,
+   "live_id": 39407,
+   "sell_value_copper": 30,
+   "live_quests": [
+    "The Hobgoblin Job (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64835",
+   "name": "Rod of Arcane Power",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64835,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Caster) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv63511",
+   "name": "Spider-bane Mystical Staff",
+   "realm": "Midgard",
+   "level": 6,
+   "live_id": 63511,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Take My Voucher... Please!"
+   ]
+  },
+  {
+   "Id_nb": "lv61233",
+   "name": "Stave of the Adept",
+   "realm": "Midgard",
+   "level": 28,
+   "live_id": 61233,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Bonedancer Guild Gift",
+    "Spiritmaster Guild Gift",
+    "Runemaster Guild Gift",
+    "Warlock Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61223",
+   "name": "Stave of the Tyro",
+   "realm": "Midgard",
+   "level": 23,
+   "live_id": 61223,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Bonedancer Guild Gift",
+    "Spiritmaster Guild Gift",
+    "Runemaster Guild Gift",
+    "Warlock Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64176",
+   "name": "Surging Night Shadow",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64176,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Dragonslayer Caster Staff (Midgard) (2)",
+    "Dragonslayer Caster Staff (Midgard) (2)",
+    "Dragonslayer Caster Staff Trade-in (2)",
+    "Dragonslayer Caster Staff Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64102",
+   "name": "Tenacious Night Shadow",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64102,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Dragonslayer Caster Staff (Midgard) (2)",
+    "Dragonslayer Caster Staff (Midgard) (2)",
+    "Dragonslayer Caster Staff Trade-in (2)",
+    "Dragonslayer Caster Staff Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64103",
+   "name": "Withering Night Shadow",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64103,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Dragonslayer Caster Staff (Midgard) (2)",
+    "Dragonslayer Caster Staff (Midgard) (2)",
+    "Dragonslayer Caster Staff Trade-in (2)",
+    "Dragonslayer Caster Staff Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64419",
+   "name": "standard staff",
+   "realm": "Midgard",
+   "level": 2,
+   "live_id": 64419,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Runemaster Specializations",
+    "[Journey] Spiritmaster Specializations",
+    "[Journey] Bonedancer Specializations",
+    "[Journey] Warlock Specializations"
+   ]
+  },
+  {
+   "Id_nb": "lv64839",
+   "name": "Battlemaiden's Great Sword",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64839,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Valkyrie) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64838",
+   "name": "Battlemaiden's Sword",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64838,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Valkyrie) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64817",
+   "name": "Brute's Great Sword",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64817,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Savage) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64814",
+   "name": "Brute's Sword",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64814,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Savage) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64116",
+   "name": "Conquering Berserker Night Slayer",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64116,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Berserker Dragonslayer Weapon (2)",
+    "Berserker Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64110",
+   "name": "Conquering Hunter Night Slayer",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64110,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hunter Dragonslayer Weapon (2)",
+    "Hunter Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64124",
+   "name": "Conquering Savage Night Slayer",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64124,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Savage Dragonslayer Weapon (2)",
+    "Savage Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64106",
+   "name": "Conquering Shadowblade Night Slayer",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64106,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Shadowblade Dragonslayer Weapon (2)",
+    "Shadowblade Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64136",
+   "name": "Conquering Skald Night Slayer",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64136,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Skald Dragonslayer Weapon (2)",
+    "Skald Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64144",
+   "name": "Conquering Thane Night Slayer",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64144,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Thane Dragonslayer Weapon (2)",
+    "Thane Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64148",
+   "name": "Conquering Valkyrie Night Slayer",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64148,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Valkyrie Dragonslayer Weapon (2)",
+    "Valkyrie Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64154",
+   "name": "Conquering Warrior Night Slayer",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64154,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Dragonslayer Weapon (2)",
+    "Warrior Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64833",
+   "name": "Great Sword of Nightfall",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64833,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Shadowblade) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv61228",
+   "name": "Great Sword of the Adept",
+   "realm": "Midgard",
+   "level": 28,
+   "live_id": 61228,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Valkyrie Guild Gift",
+    "Skald Guild Gift",
+    "Hunter Guild Gift",
+    "Shadowblade Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64803",
+   "name": "Great Sword of the Revered",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64803,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Thane) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64810",
+   "name": "Great Sword of the Stoic",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64810,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Warrior) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv61218",
+   "name": "Great Sword of the Tyro",
+   "realm": "Midgard",
+   "level": 23,
+   "live_id": 61218,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Valkyrie Guild Gift",
+    "Skald Guild Gift",
+    "Hunter Guild Gift",
+    "Shadowblade Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64539",
+   "name": "Great Sword of the Wild",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64539,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Berserker) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64829",
+   "name": "Harbinger's Great Sword",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64829,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Hunter) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64828",
+   "name": "Harbinger's Sword",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64828,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Hunter) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv61208",
+   "name": "Neophyte's Great Sword",
+   "realm": "Midgard",
+   "level": 18,
+   "live_id": 61208,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Valkyrie Guild Gift",
+    "Skald Guild Gift",
+    "Hunter Guild Gift",
+    "Shadowblade Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61205",
+   "name": "Neophyte's Sword",
+   "realm": "Midgard",
+   "level": 18,
+   "live_id": 61205,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Valkyrie Guild Gift",
+    "Skald Guild Gift",
+    "Hunter Guild Gift",
+    "Shadowblade Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61198",
+   "name": "Novice's Great Sword",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 61198,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Valkyrie Guild Gift",
+    "Skald Guild Gift",
+    "Hunter Guild Gift",
+    "Shadowblade Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv61195",
+   "name": "Novice's Sword",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 61195,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Valkyrie Guild Gift",
+    "Skald Guild Gift",
+    "Hunter Guild Gift",
+    "Shadowblade Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv63533",
+   "name": "Shell Tinted Sword",
+   "realm": "Midgard",
+   "level": 11,
+   "live_id": 63533,
+   "sell_value_copper": 120,
+   "live_quests": [
+    "The Blacksmith (2)",
+    "Rock Claw"
+   ]
+  },
+  {
+   "Id_nb": "lv64546",
+   "name": "Songkeeper's Great Sword",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64546,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Skald) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64543",
+   "name": "Songkeeper's Sword",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64543,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Skald) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv63504",
+   "name": "Spider-bane Great Sword",
+   "realm": "Midgard",
+   "level": 6,
+   "live_id": 63504,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Hey Thrall, Watch This!"
+   ]
+  },
+  {
+   "Id_nb": "lv63500",
+   "name": "Spider-bane Sword",
+   "realm": "Midgard",
+   "level": 6,
+   "live_id": 63500,
+   "sell_value_copper": 105,
+   "live_quests": [
+    "Hey Thrall, Watch This!"
+   ]
+  },
+  {
+   "Id_nb": "lv64831",
+   "name": "Sword of Night",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64831,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Shadowblade) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv61225",
+   "name": "Sword of the Adept",
+   "realm": "Midgard",
+   "level": 28,
+   "live_id": 61225,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Valkyrie Guild Gift",
+    "Skald Guild Gift",
+    "Hunter Guild Gift",
+    "Shadowblade Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64800",
+   "name": "Sword of the Revered",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64800,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Thane) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64807",
+   "name": "Sword of the Stoic",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64807,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Warrior) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv61215",
+   "name": "Sword of the Tyro",
+   "realm": "Midgard",
+   "level": 23,
+   "live_id": 61215,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Guild Gift",
+    "Berserker Guild Gift",
+    "Thane Guild Gift",
+    "Savage Guild Gift",
+    "Valkyrie Guild Gift",
+    "Skald Guild Gift",
+    "Hunter Guild Gift",
+    "Shadowblade Guild Gift"
+   ]
+  },
+  {
+   "Id_nb": "lv64537",
+   "name": "Sword of the Wild",
+   "realm": "Midgard",
+   "level": 13,
+   "live_id": 64537,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Supply & Demand (Berserker) (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64117",
+   "name": "Victorious Berserker Night Slayer",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64117,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Berserker Dragonslayer Weapon (2)",
+    "Berserker Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64111",
+   "name": "Victorious Hunter Night Slayer",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64111,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Hunter Dragonslayer Weapon (2)",
+    "Hunter Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64125",
+   "name": "Victorious Savage Night Slayer",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64125,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Savage Dragonslayer Weapon (2)",
+    "Savage Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64107",
+   "name": "Victorious Shadowblade Night Slayer",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64107,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Shadowblade Dragonslayer Weapon (2)",
+    "Shadowblade Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64137",
+   "name": "Victorious Skald Night Slayer",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64137,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Skald Dragonslayer Weapon (2)",
+    "Skald Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64145",
+   "name": "Victorious Thane Night Slayer",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64145,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Thane Dragonslayer Weapon (2)",
+    "Thane Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64149",
+   "name": "Victorious Valkyrie Night Slayer",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64149,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Valkyrie Dragonslayer Weapon (2)",
+    "Valkyrie Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv64155",
+   "name": "Victorious Warrior Night Slayer",
+   "realm": "Midgard",
+   "level": 51,
+   "live_id": 64155,
+   "sell_value_copper": null,
+   "live_quests": [
+    "Warrior Dragonslayer Weapon (2)",
+    "Warrior Dragonslayer Weapon Trade-in (2)"
+   ]
+  },
+  {
+   "Id_nb": "lv7525",
+   "name": "standard great sword",
+   "realm": "Midgard",
+   "level": 2,
+   "live_id": 7525,
+   "sell_value_copper": 850,
+   "live_quests": [
+    "[Journey] Warrior Specializations",
+    "[Journey] Berserker Specializations",
+    "[Journey] Skald Specializations",
+    "[Journey] Thane Specializations",
+    "[Journey] Savage Specializations",
+    "[Journey] Hunter Specializations",
+    "[Journey] Shadowblade Specializations",
+    "[Journey] Valkyrie Specializations"
+   ]
+  },
+  {
+   "Id_nb": "lv64412",
+   "name": "standard sword",
+   "realm": "Midgard",
+   "level": 2,
+   "live_id": 64412,
+   "sell_value_copper": 280,
+   "live_quests": [
+    "[Journey] Warrior Specializations",
+    "[Journey] Berserker Specializations",
+    "[Journey] Skald Specializations",
+    "[Journey] Thane Specializations",
+    "[Journey] Savage Specializations",
+    "[Journey] Shadowblade Specializations",
+    "[Journey] Valkyrie Specializations"
+   ]
+  },
+  {
+   "Id_nb": "Conquering_Armsman_Stone_Render",
+   "our_ids": [
+    "Conquering_Armsman_Stone_Render"
+   ],
+   "name": "Conquering Armsman Stone Render",
+   "realm": "Albion",
+   "live_quests": [
+    "Armsman Dragonslayer Weapon (1)",
+    "Armsman Dragonslayer Weapon Trade-in (1)"
+   ],
+   "existing_row": true
+  },
+  {
+   "Id_nb": "Conquering_Cleric_Stone_Render",
+   "our_ids": [
+    "Conquering_Cleric_Stone_Render"
+   ],
+   "name": "Conquering Cleric Stone Render",
+   "realm": "Albion",
+   "live_quests": [
+    "Cleric Dragonslayer Weapon (1)",
+    "Cleric Dragonslayer Weapon Trade-in (1)"
+   ],
+   "existing_row": true
+  },
+  {
+   "Id_nb": "Conquering_Heretic_Stone_Render",
+   "our_ids": [
+    "Conquering_Heretic_Stone_Render"
+   ],
+   "name": "Conquering Heretic Stone Render",
+   "realm": "Albion",
+   "live_quests": [
+    "Heretic Dragonslayer Weapon (1)",
+    "Heretic Dragonslayer Weapon Trade-in (1)"
+   ],
+   "existing_row": true
+  },
+  {
+   "Id_nb": "Conquering_Minstrel_Stone_Breaker",
+   "our_ids": [
+    "Conquering_Minstrel_Stone_Breaker"
+   ],
+   "name": "Conquering Minstrel Stone Breaker",
+   "realm": "Albion",
+   "live_quests": [
+    "Minstrel Dragonslayer Weapon (1)",
+    "Minstrel Dragonslayer Weapon Trade-in (1)"
+   ],
+   "existing_row": true
+  },
+  {
+   "Id_nb": "Conquering_Scout_Dextera_Breaker",
+   "our_ids": [
+    "Conquering_Scout_Dextera_Breaker"
+   ],
+   "name": "Conquering Scout Stone Breaker",
+   "realm": "Albion",
+   "live_quests": [
+    "Scout Dragonslayer Weapon (1)",
+    "Scout Dragonslayer Weapon Trade-in (1)"
+   ],
+   "existing_row": true
+  },
+  {
+   "Id_nb": "Prevailing_Infiltrator_Stone_Breaker",
+   "our_ids": [
+    "Prevailing_Infiltrator_Stone_Breaker"
+   ],
+   "name": "Prevailing Infiltrator Stone Breaker",
+   "realm": "Albion",
+   "live_quests": [
+    "Infiltrator Dragonslayer Weapon (1)",
+    "Infiltrator Dragonslayer Weapon Trade-in (1)"
+   ],
+   "existing_row": true
+  },
+  {
+   "Id_nb": "k109_recruits_dirk",
+   "our_ids": [
+    "k109_recruits_dirk",
+    "recruits_dirk"
+   ],
+   "name": "Recruit's Dirk",
+   "realm": "Albion",
+   "live_quests": [
+    "Recruiting Nothing but Trouble (1)"
+   ],
+   "existing_row": true
+  },
+  {
+   "Id_nb": "k109_recruits_mace",
+   "our_ids": [
+    "k109_recruits_mace"
+   ],
+   "name": "Recruit's Mace",
+   "realm": "Albion",
+   "live_quests": [
+    "Recruiting Nothing but Trouble (1)"
+   ],
+   "existing_row": true
+  },
+  {
+   "Id_nb": "k109_recruits_short_sword",
+   "our_ids": [
+    "k109_recruits_short_sword",
+    "recruits_short_sword"
+   ],
+   "name": "Recruit's Short Sword",
+   "realm": "Albion",
+   "live_quests": [
+    "Recruiting Nothing but Trouble (1)"
+   ],
+   "existing_row": true
+  },
+  {
+   "Id_nb": "k109_recruits_staff",
+   "our_ids": [
+    "k109_recruits_staff",
+    "recruits_staff"
+   ],
+   "name": "Recruit's Staff",
+   "realm": "Albion",
+   "live_quests": [
+    "Recruiting Nothing but Trouble (1)"
+   ],
+   "existing_row": true
+  },
+  {
+   "Id_nb": "Triumphant_Friar_Stone_Render",
+   "our_ids": [
+    "Triumphant_Friar_Stone_Render"
+   ],
+   "name": "Triumphant Friar Stone Render",
+   "realm": "Albion",
+   "live_quests": [
+    "Friar Dragonslayer Weapon (1)",
+    "Friar Dragonslayer Weapon Trade-in (1)"
+   ],
+   "existing_row": true
+  },
+  {
+   "Id_nb": "Triumphant_Heretic_Stone_Breaker",
+   "our_ids": [
+    "Triumphant_Heretic_Stone_Breaker"
+   ],
+   "name": "Triumphant Heretic Stone Breaker",
+   "realm": "Albion",
+   "live_quests": [
+    "Heretic Dragonslayer Weapon (1)",
+    "Heretic Dragonslayer Weapon Trade-in (1)"
+   ],
+   "existing_row": true
+  },
+  {
+   "Id_nb": "Triumphant_Heretic_Stone_Render",
+   "our_ids": [
+    "Triumphant_Heretic_Stone_Render"
+   ],
+   "name": "Triumphant Heretic Stone Render",
+   "realm": "Albion",
+   "live_quests": [
+    "Heretic Dragonslayer Weapon (1)",
+    "Heretic Dragonslayer Weapon Trade-in (1)"
+   ],
+   "existing_row": true
+  },
+  {
+   "Id_nb": "Triumphant_Minstrel_Stone_Shaper",
+   "our_ids": [
+    "Triumphant_Minstrel_Stone_Shaper"
+   ],
+   "name": "Triumphant Minstrel Stone Shaper",
+   "realm": "Albion",
+   "live_quests": [
+    "Minstrel Dragonslayer Weapon (1)",
+    "Minstrel Dragonslayer Weapon Trade-in (1)"
+   ],
+   "existing_row": true
+  },
+  {
+   "Id_nb": "recruits_club",
+   "our_ids": [
+    "recruits_club"
+   ],
+   "name": "Recruit's Club",
+   "realm": "Hibernia",
+   "live_quests": [
+    "Magical Backlash (3)"
+   ],
+   "existing_row": true
+  },
+  {
+   "Id_nb": "k109_recruits_dirk",
+   "our_ids": [
+    "k109_recruits_dirk",
+    "recruits_dirk"
+   ],
+   "name": "Recruit's Dirk",
+   "realm": "Hibernia",
+   "live_quests": [
+    "Magical Backlash (3)"
+   ],
+   "existing_row": true
+  },
+  {
+   "Id_nb": "k109_recruits_short_sword",
+   "our_ids": [
+    "k109_recruits_short_sword",
+    "recruits_short_sword"
+   ],
+   "name": "Recruit's Short Sword",
+   "realm": "Hibernia",
+   "live_quests": [
+    "Magical Backlash (3)"
+   ],
+   "existing_row": true
+  },
+  {
+   "Id_nb": "k109_recruits_staff",
+   "our_ids": [
+    "k109_recruits_staff",
+    "recruits_staff"
+   ],
+   "name": "Recruit's Staff",
+   "realm": "Hibernia",
+   "live_quests": [
+    "Magical Backlash (3)"
+   ],
+   "existing_row": true
+  },
+  {
+   "Id_nb": "k109_recruits_short_sword",
+   "our_ids": [
+    "k109_recruits_short_sword",
+    "recruits_short_sword"
+   ],
+   "name": "Recruit's Short Sword",
+   "realm": "Midgard",
+   "live_quests": [
+    "The Hobgoblin Job (2)"
+   ],
+   "existing_row": true
+  }
+ ]
+}

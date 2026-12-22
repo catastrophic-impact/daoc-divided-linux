@@ -16,18 +16,23 @@ the same table/column checks, a refusal while the game or server runs, a full da
 
 A world is --profile classic|stormforged|modern (this workspace) or --game <Offline DAoC folder>, or --db with --client.
 
-An edits file (for `plan`) is a JSON list of:
+An edits file (for `plan` / `check`) is a JSON list of edits, or {"about", "issue", "vars", "edits": [...]}:
     {"table": "Mob", "key": "<Mob_ID>", "set": {"X": 1234}}             change one row
     {"table": "Mob", "where": {"Name": "Foo"}, "set": {"Level": 50}}    change every matching row
     {"table": "ItemTemplate", "copy": "<Id_nb>", "key": "<new Id_nb>", "set": {...}}   duplicate a row
     {"table": "MerchantItem", "insert": {...}}                          add a row (missing columns get their defaults)
     {"table": "Mob", "delete": "<Mob_ID>"}                              remove a row
-`plan` turns them into a patch with each row's current values, validates it and prints what would change.
+    {"recipe": "drop", "mob": "...", "items": {...}}                    a shortcut for a common job (see `help`)
+plus where operators, set expressions, names for numbers, upsert, "as" references and "each": `help` has it all
+(EDITS-GUIDE.md beside this file has examples). `plan` turns them into a patch with each row's current values,
+validates it and prints what would change; `check` does the same without writing the patch.
 """
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
+import re
 import sqlite3
 import sys
 import uuid
@@ -38,11 +43,13 @@ if __package__:
     from .editor import Editor, connect, WORKSPACE, REPO, DATA_REPO
     from .app import runtime_of
     from . import audit
+    from . import edits as edits_v2, recipes
 else:
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
     from world_editor.editor import Editor, connect, WORKSPACE, REPO, DATA_REPO
     from world_editor.app import runtime_of
     from world_editor import audit
+    from world_editor import edits as edits_v2, recipes
 
 PROFILES = {
     'classic': WORKSPACE / 'Classic',
@@ -58,7 +65,8 @@ def open_editor(args):
         db, client = args.db, args.client
         state = args.state or db.resolve().parent.parent / 'world-workshop-data'
     else:
-        game = args.game or PROFILES[args.profile or 'classic']
+        default = next((key for key in ('modern', 'classic', 'stormforged') if runtime_of(PROFILES[key])), 'modern')
+        game = args.game or PROFILES[args.profile or default]
         found = runtime_of(game)
         if not found:
             raise SystemExit(f'{game} is not an Offline DAoC game folder')
@@ -142,104 +150,145 @@ def cmd_items(ed, args):
                  args.min_level or '', args.max_level or '', args.slot or '', args.issue or ''))
 
 
-def build_changes(ed, edits):
-    """Edits file entries -> editor row changes, with every touched row's current values as 'before'."""
-    changes = []
+def names():
+    return edits_v2.Names(REPO, Path(__file__).resolve().parent / 'enums.json')
+
+
+def build_changes(ed, edits, file_id='edits'):
+    """Edits file entries (version 1 list or version 2 document) -> editor row changes with 'before' values."""
+    doc = edits if isinstance(edits, dict) and 'edits' in edits else {'edits': edits if isinstance(edits, list) else [edits]}
+    doc.setdefault('name', file_id)
     with closing(connect(ed.db)) as con:
-        present = ed.present_tables(con)
-        for n, e in enumerate(edits, 1):
-            table = e.get('table')
-            if table not in ed.schema:
-                raise ValueError(f'Edit {n}: {table} is not an editable table')
-            info, key = ed.schema[table], ed.schema[table]['key']
-            sets = {c: typed(info, c, v) for c, v in (e.get('set') or {}).items()}
-            if 'delete' in e:
-                rows = select(ed, con, table, {key: e['delete']}) if table in present else []
-                if not rows:
-                    raise ValueError(f'Edit {n}: no {table} {e["delete"]}')
-                changes.append({'table': table, 'key': rows[0][key], 'op': 'delete', 'before': rows[0], 'after': {}})
-            elif 'insert' in e or 'copy' in e:
-                if 'copy' in e:
-                    rows = select(ed, con, table, {key: e['copy']}) if table in present else []
-                    if not rows:
-                        raise ValueError(f'Edit {n}: no {table} {e["copy"]} to copy')
-                    row = rows[0]
-                else:
-                    row = {c: None for c in info['columns']}
-                    if table in present:
-                        for r in con.execute(f'PRAGMA table_info("{table}")'):
-                            if r[4] is not None:
-                                row[r[1]] = con.execute(f'SELECT {r[4]}').fetchone()[0]
-                    row.update({c: typed(info, c, v) for c, v in e['insert'].items()})
-                row.update(sets)
-                new = e.get('key', row.get(key))
-                if new in (None, ''):
-                    new = ed.new_key(table)['key']
-                row[key] = typed(info, key, new)
-                # The unique <Table>_ID column of a copied row must not repeat its source's.
-                own = f'{table}_ID'
-                if own in row and own != key and ('copy' in e or not row[own]):
-                    row[own] = str(uuid.uuid4())
-                if 'LastTimeRowUpdated' in row and not row['LastTimeRowUpdated']:
-                    row['LastTimeRowUpdated'] = '2000-01-01 00:00:00'
-                changes.append({'table': table, 'key': row[key], 'op': 'insert', 'before': {}, 'after': row})
-            else:
-                if not sets:
-                    raise ValueError(f'Edit {n}: nothing to set')
-                where = {key: e['key']} if 'key' in e else e.get('where')
-                if not where:
-                    raise ValueError(f'Edit {n}: give "key" or "where"')
-                rows = select(ed, con, table, where) if table in present else []
-                if not rows:
-                    raise ValueError(f'Edit {n}: no {table} row matches {where}')
-                for row in rows:
-                    changed = {c: v for c, v in sets.items() if row.get(c) != v}
-                    if changed:
-                        changes.append({'table': table, 'key': row[key], 'op': 'update',
-                                        'before': {c: row[c] for c in changed}, 'after': changed})
-    # Several edits of one row become one change; the same column set to two values is a mistake in the edits.
-    merged = {}
-    for c in changes:
-        ident = (c['table'], str(c['key']))
-        if ident not in merged:
-            merged[ident] = c
-            continue
-        first = merged[ident]
-        if c['op'] != 'update' or first['op'] != 'update' or \
-                any(first['after'].get(k, v) != v for k, v in c['after'].items()):
-            raise ValueError(f'{c["table"]} {c["key"]} is edited twice with different values')
-        first['before'].update(c['before'])
-        first['after'].update(c['after'])
-    return list(merged.values())
+        changes, notes = edits_v2.plan(ed, con, doc, names(), recipes)
+    return changes, notes
 
 
 def describe(changes):
-    lines = []
-    for c in changes:
-        if c['op'] == 'update':
-            diff = ', '.join(f'{k}: {c["before"][k]!r} -> {v!r}' for k, v in c['after'].items())
-            lines.append(f'update {c["table"]} {c["key"]}: {diff}')
-        else:
-            row = c['after'] or c['before']
-            label = row.get('Name') or row.get('Id_nb') or ''
-            lines.append(f'{c["op"]} {c["table"]} {c["key"]} {label}'.rstrip())
-    return lines
+    return edits_v2.describe(changes, names())
+
+
+def plan_file(ed, path):
+    """(doc, changes, notes) for an edits file."""
+    doc = edits_v2.load(path)
+    changes, notes = build_changes(ed, doc)
+    return doc, changes, notes
+
+
+def cmd_check(ed, args):
+    doc, changes, notes = plan_file(ed, args.edits)
+    lines = describe(changes)
+    for line in lines[:args.show]:
+        print(line)
+    if len(lines) > args.show:
+        print(f'... {len(lines) - args.show} more')
+    for n in notes:
+        print(f'note: {n}')
+    if not changes:
+        print('Nothing would change: every row already has those values (already applied?).')
+    else:
+        print(f'\n{len(changes)} row edits ({edits_v2.summary(changes)}); nothing written')
 
 
 def cmd_plan(ed, args):
-    edits = json.loads(Path(args.edits).read_text(encoding='utf-8-sig'))
-    changes = build_changes(ed, edits if isinstance(edits, list) else [edits])
+    edits_path = Path(args.edits)
+    edits_hash = hashlib.sha256(edits_path.read_bytes()).hexdigest().upper()
+    doc, changes, notes = plan_file(ed, args.edits)
+    if edits_hash != hashlib.sha256(edits_path.read_bytes()).hexdigest().upper():
+        raise ValueError('The edits file changed while planning. Review and plan again.')
     if not changes:
         raise SystemExit('Nothing would change: every row already has those values.')
-    patch = ed.patch(changes, ed.world_fingerprint(fresh=True))
-    target = Path(args.out or Path(args.edits).with_suffix('.patch.json'))
-    target.write_text(json.dumps(patch, indent=1, ensure_ascii=False), encoding='utf-8')
-    print('\n'.join(describe(changes)))
-    print(f'\n{len(changes)} row edits for {ed.db}\nPatch: {target}  (nothing applied yet)')
+    fingerprint = ed.world_fingerprint(fresh=True)
+    parts = edits_v2.split(changes)
+    base = Path(args.out) if args.out else (
+        edits_path.with_name(edits_path.name[:-len('.edits.json')] + '.patch.json')
+        if edits_path.name.endswith('.edits.json') else edits_path.with_suffix('.patch.json'))
+    stem = base.name.removesuffix('.patch.json') if base.name.endswith('.patch.json') else base.stem
+    targets = [base] if len(parts) == 1 else [
+        base.with_name(f'{stem}.part{i}.patch.json') for i in range(1, len(parts) + 1)]
+    manifest = base.with_name(stem + '.plan.json')
+    if edits_path.resolve() in {p.resolve() for p in [*targets, manifest]}:
+        raise ValueError('A plan cannot overwrite its edits file.')
+    plan = {'version': 1, 'edits': edits_path.name, 'editsSha256': edits_hash, 'clientWorld': fingerprint,
+            'changesSha256': hashlib.sha256(json.dumps(changes, sort_keys=True).encode()).hexdigest().upper(),
+            'patches': []}
+    for i, (part, target) in enumerate(zip(parts, targets), 1):
+        patch = ed.patch(part, fingerprint)
+        patch['source'] = {'edits': edits_path.name, 'about': doc.get('about', ''), 'issue': doc.get('issue', ''),
+                           **({'part': f'{i}/{len(parts)}'} if len(parts) > 1 else {})}
+        raw = json.dumps(patch, indent=1, ensure_ascii=False).encode('utf-8')
+        target.write_bytes(raw)
+        plan['patches'].append({'file': target.name, 'sha256': hashlib.sha256(raw).hexdigest().upper()})
+    staged = manifest.with_suffix(f'.{uuid.uuid4().hex}.tmp')
+    staged.write_text(json.dumps(plan, indent=2, ensure_ascii=False), encoding='utf-8')
+    staged.replace(manifest)
+    lines = describe(changes)
+    for line in lines if args.full or len(lines) <= 400 else lines[:200] + [f'... {len(lines) - 200} more (--full)']:
+        print(line)
+    for n in notes:
+        print(f'note: {n}')
+    print(f'\n{len(changes)} row edits ({edits_v2.summary(changes)}) for {ed.db}')
+    for target in targets:
+        print(f'Patch: {target}')
+    print(f'Plan: {manifest}')
+    print('(nothing applied yet' + (f'; apply the {len(targets)} parts in order' if len(targets) > 1 else '') + ')')
+
+
+def cmd_help(ed, args):
+    topic = args.topic
+    if not topic:
+        print(edits_v2.__doc__)
+        print('Recipes (cli.py help <recipe>):')
+        print(recipes.help_text())
+    elif topic == 'recipes':
+        print(recipes.help_text())
+    elif topic in recipes.RECIPES:
+        print(recipes.help_text(topic))
+    else:
+        raise SystemExit(f'help: {topic} is not a recipe (try `help recipes`, or `schema {topic}` for a table)')
+
+
+def cmd_schema(ed, args):
+    table = args.table
+    if table not in ed.schema:
+        import difflib
+        close = difflib.get_close_matches(table, list(ed.schema), n=4)
+        raise SystemExit(f'{table} is not an editable table' + (f'; did you mean {", ".join(close)}?' if close else ''))
+    info, nm = ed.schema[table], names()
+    with closing(connect(ed.db)) as con:
+        present = table in ed.present_tables(con)
+        defaults = {r[1]: r[4] for r in con.execute(f'PRAGMA table_info("{table}")')} if present else {}
+        count = con.execute(f'SELECT count(*) FROM "{table}"').fetchone()[0] if present else 0
+        print(f'{table}: {count} rows, key {info["key"]} ({info["keyKind"]}), group {info["group"]}')
+        for column, rule in info['columns'].items():
+            kind = rule[0] + (f'({rule[1]}..{rule[2]})' if rule[0] == 'int' else f'({rule[1]})' if rule[0] == 'text' and rule[1] < 1_000_000 else '')
+            extra = []
+            if nm.kind(table, column):
+                extra.append('takes names')
+            if defaults.get(column) not in (None, "''"):
+                extra.append(f'default {defaults[column]}')
+            if present and args.samples:
+                vals = [r[0] for r in con.execute(f'SELECT "{column}", count(*) n FROM "{table}" GROUP BY 1 ORDER BY n DESC LIMIT 4')]
+                extra.append('common: ' + ', '.join(repr(v)[:30] for v in vals))
+            print(f'  {column:<24} {kind:<22} {"; ".join(extra)}')
 
 
 def cmd_apply(ed, args):
-    patch = json.loads(Path(args.patch).read_text(encoding='utf-8'))
+    path = Path(args.patch)
+    raw = path.read_bytes()
+    digest = hashlib.sha256(raw).hexdigest().upper()
+    if args.sha256 and digest != args.sha256.upper():
+        raise ValueError('The patch changed after review. Nothing applied.')
+    # The plain CLI can be used without DevKit. Honor the sibling plan there too,
+    # including stale numbered files left behind when a plan shrank to one patch.
+    stem = path.name.removesuffix('.patch.json') if path.name.endswith('.patch.json') else path.stem
+    manifest = path.with_name(stem + '.plan.json')
+    if not manifest.exists():
+        manifest = path.with_name(re.sub(r'\.part\d+$', '', stem) + '.plan.json')
+    if manifest.exists():
+        plan = json.loads(manifest.read_text(encoding='utf-8'))
+        if not any(p['file'] == path.name and p['sha256'] == digest for p in plan.get('patches', [])):
+            raise ValueError('Patch is missing from the latest plan or changed since review. Nothing applied.')
+    patch = json.loads(raw.decode('utf-8'))
     ed.check_patch(patch)
     print('\n'.join(describe(patch['changes'])))
     result = ed.apply(patch)
@@ -311,8 +360,18 @@ def main(argv=None):
     p = sub.add_parser('plan', help='turn an edits file into a checked patch (applies nothing)')
     p.add_argument('edits')
     p.add_argument('--out')
+    p.add_argument('--full', action='store_true', help='print every row edit, however many')
+    p = sub.add_parser('check', help='plan an edits file and show what it would do, writing nothing')
+    p.add_argument('edits')
+    p.add_argument('--show', type=int, default=60, help='row edits to print (default 60)')
+    p = sub.add_parser('help', help='the edits file format and recipes (help <recipe>)')
+    p.add_argument('topic', nargs='?')
+    p = sub.add_parser('schema', help="a table's columns, types, defaults and which take names")
+    p.add_argument('table')
+    p.add_argument('--samples', action='store_true', help='also the commonest values of each column')
     p = sub.add_parser('apply', help='apply a patch with a backup (game and server must be closed)')
     p.add_argument('patch')
+    p.add_argument('--sha256', help='require the digest recorded in the reviewed plan')
     p = sub.add_parser('audit', help='check NPCs, routes and arrival points against the navmeshes (read-only)')
     p.add_argument('--region', action='append')
     p.add_argument('--zone', action='append')
@@ -327,7 +386,7 @@ def main(argv=None):
     try:
         ed = open_editor(args)
         globals()['cmd_' + args.command](ed, args)
-    except (ValueError, OSError, sqlite3.Error) as exc:
+    except (ValueError, OSError, sqlite3.Error) as exc:   # edits.EditError is a ValueError
         raise SystemExit(f'error: {exc}')
 
 

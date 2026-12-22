@@ -868,6 +868,9 @@ namespace DOL.GS
 		public bool IsAtDestination => movementComponent.IsAtDestination;
 		public bool CanRoam => movementComponent.CanRoam;
 		public bool CanMoveOnPath => movementComponent.CanMoveOnPath;
+		/// <summary>Offline DAoC: patrol a path built in code (MovementMgr.CreatePath) round and round; see NpcMovementComponent.ScriptedPath.</summary>
+		public void SetScriptedPath(DOL.GS.Movement.PathPoint first) => movementComponent.SetScriptedPath(first);
+		public DOL.GS.Movement.PathPoint ScriptedPath => movementComponent.ScriptedPath;
 
 		public void WalkTo(Point3D target, short speed)
 		{
@@ -2925,8 +2928,20 @@ namespace DOL.GS
 
 		public override double GetWeaponSkill(DbInventoryItem weapon)
 		{
-			double weaponSkill = Math.Max(1, (int) Level) * 2.5 * (1 + 0.01 * (GetWeaponStat(weapon) + 30) / 2);
+			double weaponSkill = Math.Max(1, (int) Level) * 2.5 * (1 + 0.01 * (GetWeaponStat(weapon) + 30) / 2) * Effectiveness;
 			return Math.Max(1, weaponSkill * GetModified(eProperty.WeaponSkill) * 0.01);
+		}
+
+		private double _effectiveness = 1.0;
+
+		/// <summary>
+		/// Melee (through weapon skill) and spell damage multiplier, like a player's. Only effectiveness debuffs such as
+		/// Swarm of Insects (VampiirEffectivenessDeBuff) change it on NPCs; it was fixed at 1 before, so they did nothing (DR-636).
+		/// </summary>
+		public override double Effectiveness
+		{
+			get => _effectiveness;
+			set => _effectiveness = value;
 		}
 
 		/// <summary>
@@ -3282,6 +3297,10 @@ namespace DOL.GS
 		/// <returns>the new interval</returns>
 		protected virtual int RespawnTimerCallback(ECSGameTimer respawnTimer)
 		{
+			// Fork: an epic monster waits while a realm raid is in its dungeon, and looks again every minute (RealmRaidRouteGate).
+			if (AutonomousRealmRaid.HoldsEpicRespawn(this))
+				return RealmRaidRouteGate.RespawnRecheckMilliseconds;
+
 			lock (_respawnTimerLock)
 			{
 				if (m_respawnTimer != null)

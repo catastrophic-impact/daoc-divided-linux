@@ -71,6 +71,15 @@ namespace DOL.GS
         public static bool BreaksOffToDefend(int defenders, int defenderCap, int attackers, int marchedAttackers, int forceSize) =>
             defenders * 2 < defenderCap && attackers - forceSize >= (Math.Max(attackers, marchedAttackers) + 1) / 2;
 
+        /// <summary>A second defense can draw a whole warband only while the first retains at least half its strength.</summary>
+        public static bool DefenderBreaksOffToDefend(int homeDefenders, int homeCap, int sourceDefenders, int sourceCap, int forceSize) =>
+            forceSize > 0 && homeDefenders + forceSize <= homeCap &&
+            BreaksOffToDefend(homeDefenders, homeCap, sourceDefenders, sourceCap, forceSize);
+
+        public static double DefenseFill(int defenders, int cap) => defenders / (double)Math.Max(1, cap);
+
+        public static bool DefenseSendsHelp(int mountedRelics) => mountedRelics == 0;
+
         /// <summary>
         /// Whether a bot siege calls its keep's realm when the attacking army marches (scouts see it leave its border keep), not
         /// when it reaches the walls (1.1.3, AutonomousRvrEventLayer.CallDefendersAtMarch). A player's attack keeps its own

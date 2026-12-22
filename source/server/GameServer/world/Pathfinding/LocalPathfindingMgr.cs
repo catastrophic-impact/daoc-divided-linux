@@ -395,6 +395,17 @@ namespace DOL.GS
                 return null;
             }
 
+            // DR-376: the native loader never checks its reads or addTile, so a short or damaged file loads as tiles
+            // of zeros that crash Detour only when a path reaches them. Refuse such a file here.
+            string invalid = NavMeshFileCheck.Problem(path);
+            if (invalid != null)
+            {
+                if (log.IsErrorEnabled)
+                    log.Error($"Loading NavMesh refused for zone {id}: {path} is damaged ({invalid}). The zone runs without a navmesh.");
+
+                return null;
+            }
+
             nint meshPtr = IntPtr.Zero;
 
             bool loaded = NavmeshProperties.NAVMESH_TILE_STREAMING ? LoadNavMeshStreaming(path, ref meshPtr) : LoadNavMesh(path, ref meshPtr);

@@ -1,0 +1,788 @@
+{
+ "A_left_free_no_twin": [
+  "aberillan_market",
+  "arothi_market",
+  "aylesbury_market",
+  "battlegrounds_necklace",
+  "brisworthy_market",
+  "broughshane_market",
+  "caerwent_entrance",
+  "caerwent_market",
+  "carlingford_market",
+  "chiltern_market",
+  "city_necklace",
+  "dalton_market",
+  "dunshire_market",
+  "emain_necklace",
+  "erikstaad_entrance",
+  "erikstaad_market",
+  "frisia_market",
+  "guild_house_necklace",
+  "hadrian_necklace",
+  "hearth_bind_necklace",
+  "holmestrand_market",
+  "housing_entrance_necklace",
+  "kaupang_market",
+  "kilcullen_market",
+  "meath_entrance",
+  "meath_market",
+  "moycullen_market",
+  "nittedal_market",
+  "old_sarum_market",
+  "personal_house_necklace",
+  "rilan_market",
+  "saeranthal_market",
+  "sherborne_market",
+  "stavgaard_market",
+  "stoneleigh_market",
+  "summon_beetle",
+  "summon_lag",
+  "torrylin_market",
+  "tullamore_market",
+  "vindsaul_necklace",
+  "wyndham_market"
+ ],
+ "A_twin_price": [
+  {
+   "item": "ice_ball2",
+   "name": "ice ball",
+   "set": {
+    "Price": 5000
+   },
+   "from": [
+    "ice_ball"
+   ]
+  },
+  {
+   "item": "ice_ball3",
+   "name": "ice ball",
+   "set": {
+    "Price": 5000
+   },
+   "from": [
+    "ice_ball"
+   ]
+  },
+  {
+   "item": "potion_of_aquatic_respiration2",
+   "name": "Potion of Aquatic Respiration",
+   "set": {
+    "Price": 27000,
+    "Charges": 20,
+    "MaxCharges": 20
+   },
+   "from": [
+    "potion_of_aquatic_respiration",
+    "potion_of_aquatic_respiration3"
+   ]
+  },
+  {
+   "item": "stone_shot2",
+   "name": "stone shot",
+   "set": {
+    "Price": 5000
+   },
+   "from": [
+    "stone_shot"
+   ]
+  },
+  {
+   "item": "stone_shot3",
+   "name": "stone shot",
+   "set": {
+    "Price": 5000
+   },
+   "from": [
+    "stone_shot"
+   ]
+  },
+  {
+   "item": "Summoners_Silken_Shawl1",
+   "name": "Summoner's Silken Shawl",
+   "set": {
+    "Price": 250000
+   },
+   "from": [
+    "Summoner's_Silken_Shawl"
+   ]
+  },
+  {
+   "item": "Summoners_Silken_Shawl2",
+   "name": "Summoner's Silken Shawl",
+   "set": {
+    "Price": 250000
+   },
+   "from": [
+    "Summoner's_Silken_Shawl"
+   ]
+  },
+  {
+   "item": "woodsmans_cap",
+   "name": "woodsman's cap",
+   "set": {
+    "Price": 1000
+   },
+   "from": [
+    "woodsman's_cap"
+   ]
+  },
+  {
+   "item": "woodsmans_hat",
+   "name": "woodsman's hat",
+   "set": {
+    "Price": 1000
+   },
+   "from": [
+    "woodsman's_hat2"
+   ]
+  }
+ ],
+ "B_shop_copies": [
+  {
+   "list": "Pictslayer_Alb",
+   "from": "bounty_pictslayer_pike_alb",
+   "to": "bounty_pictslayer_pike_alb_shop",
+   "price": 20000000
+  },
+  {
+   "list": "Pictslayer_Alb",
+   "from": "bounty_pictslayer_flail_alb",
+   "to": "bounty_pictslayer_flail_alb_shop",
+   "price": 20000000
+  },
+  {
+   "list": "Pictslayer_Hib",
+   "from": "bounty_pictslayer_defender_hib",
+   "to": "bounty_pictslayer_defender_hib_shop",
+   "price": 20000000
+  },
+  {
+   "list": "Pictslayer_Alb",
+   "from": "bounty_pictslayer_blade_alb",
+   "to": "bounty_pictslayer_blade_alb_shop",
+   "price": 20000000
+  },
+  {
+   "list": "Pictslayer_Alb",
+   "from": "bounty_pictslayer_quarterstaff_alb",
+   "to": "bounty_pictslayer_quarterstaff_alb_shop",
+   "price": 20000000
+  },
+  {
+   "list": "Pictslayer_Alb",
+   "from": "bounty_pictslayer_defender_all",
+   "to": "bounty_pictslayer_defender_all_shop",
+   "price": 20000000
+  },
+  {
+   "list": "Pictslayer_Hib",
+   "from": "bounty_pictslayer_scythe_hib",
+   "to": "bounty_pictslayer_scythe_hib_shop",
+   "price": 20000000
+  },
+  {
+   "list": "Pictslayer_Hib",
+   "from": "bounty_pictslayer_recurve_bow_hib",
+   "to": "bounty_pictslayer_recurve_bow_hib_shop",
+   "price": 20000000
+  }
+ ],
+ "C_placeholder": [
+  {
+   "item": "amber_tacuil_vest3",
+   "name": "amber tacuil vest",
+   "level": 25,
+   "was": 30,
+   "price": 216000,
+   "how": "twin amber_tacuil_vest,amber_tacuil_vest2",
+   "lists": [
+    "77793017"
+   ]
+  },
+  {
+   "item": "Arcanium_Astral_Divine_Light1",
+   "name": "Arcanium Astral Divine Light",
+   "level": 51,
+   "was": 30,
+   "price": 1000000,
+   "how": "median of 25 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_ml_mid"
+   ]
+  },
+  {
+   "item": "Arcanium_Astral_Hauberk_of_the_Favored1",
+   "name": "Arcanium Astral Hauberk of the Favored",
+   "level": 51,
+   "was": 30,
+   "price": 780000,
+   "how": "twin Arcanium_Astral_Hauberk_of_the_Favored",
+   "lists": [
+    "lv_store_ml_mid"
+   ]
+  },
+  {
+   "item": "Arcanium_Astral_Leggings_of_the_Leech1",
+   "name": "Arcanium Astral Leggings of the Leech",
+   "level": 51,
+   "was": 30,
+   "price": 780000,
+   "how": "twin Arcanium_Astral_Leggings_of_the_Leech",
+   "lists": [
+    "lv_store_ml_mid"
+   ]
+  },
+  {
+   "item": "Arcanium_Astral_Plaguebringer1",
+   "name": "Arcanium Astral Plaguebringer",
+   "level": 51,
+   "was": 30,
+   "price": 1000000,
+   "how": "median of 14 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_ml_mid"
+   ]
+  },
+  {
+   "item": "cobalt_two-handed_sword3",
+   "name": "cobalt two-handed sword",
+   "level": 21,
+   "was": 30,
+   "price": 158400,
+   "how": "twin cobalt_two-handed_sword,cobalt_two-handed_sword4",
+   "lists": [
+    "77793002",
+    "HibFullWeaponMerchant",
+    "HibWeaponMerchant4",
+    "HibWeaponMerchant5"
+   ]
+  },
+  {
+   "item": "Duskwood_Astral_Bow_of_Dismay1",
+   "name": "Duskwood Astral Bow of Dismay",
+   "level": 51,
+   "was": 30,
+   "price": 537719,
+   "how": "median of 16 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_ml_mid"
+   ]
+  },
+  {
+   "item": "Duskwood_Astral_Bow_of_Dismay2",
+   "name": "Duskwood Astral Bow of Dismay",
+   "level": 51,
+   "was": 30,
+   "price": 537719,
+   "how": "median of 16 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_ml_hib"
+   ]
+  },
+  {
+   "item": "Duskwood_Astral_Staff_of_Swarms1",
+   "name": "Duskwood Astral Staff of Swarms",
+   "level": 51,
+   "was": 30,
+   "price": 780000,
+   "how": "twin Duskwood_Astral_Staff_of_Swarms",
+   "lists": [
+    "lv_store_ml_mid"
+   ]
+  },
+  {
+   "item": "Duskwood_Astral_Staff_of_Swarms2",
+   "name": "Duskwood Astral Staff of Swarms",
+   "level": 51,
+   "was": 30,
+   "price": 780000,
+   "how": "twin Duskwood_Astral_Staff_of_Swarms",
+   "lists": [
+    "lv_store_ml_alb"
+   ]
+  },
+  {
+   "item": "fossil_tacuil_vest3",
+   "name": "fossil tacuil vest",
+   "level": 20,
+   "was": 30,
+   "price": 108000,
+   "how": "twin fossil_tacuil_vest",
+   "lists": [
+    "77793017"
+   ]
+  },
+  {
+   "item": "heartwood_Bainshee_Staff_of_Shrieking",
+   "name": "heartwood Bainshee Staff of Shrieking",
+   "level": 21,
+   "was": 30,
+   "price": 144000,
+   "how": "median of 60 coin-merchant items, same type, level +-2",
+   "lists": [
+    "77793006"
+   ]
+  },
+  {
+   "item": "heartwood_Bainshee_Staff_of_the_Spectre",
+   "name": "heartwood Bainshee Staff of the Spectre",
+   "level": 21,
+   "was": 30,
+   "price": 144000,
+   "how": "median of 60 coin-merchant items, same type, level +-2",
+   "lists": [
+    "77793006"
+   ]
+  },
+  {
+   "item": "heartwood_Bainshee_Staff_of_Wailing",
+   "name": "heartwood Bainshee Staff of Wailing",
+   "level": 21,
+   "was": 30,
+   "price": 144000,
+   "how": "median of 60 coin-merchant items, same type, level +-2",
+   "lists": [
+    "77793006"
+   ]
+  },
+  {
+   "item": "lv17025",
+   "name": "Fintain Recruit's Harp",
+   "level": 50,
+   "was": 100,
+   "price": 134303,
+   "how": "median of 14 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_hub0_hib"
+   ]
+  },
+  {
+   "item": "lv18484",
+   "name": "Illustrious Fist Wrap",
+   "level": 51,
+   "was": 100,
+   "price": 1013945,
+   "how": "median of 10 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_epic_alb_2",
+    "lv_store_epic_hib",
+    "lv_store_epic_mid"
+   ]
+  },
+  {
+   "item": "lv18686",
+   "name": "Illustrious Harp",
+   "level": 50,
+   "was": 100,
+   "price": 193168,
+   "how": "twin lv18687",
+   "lists": [
+    "lv_store_epic_hib_2"
+   ]
+  },
+  {
+   "item": "lv18979",
+   "name": "Recruit's Harp",
+   "level": 50,
+   "was": 100,
+   "price": 134303,
+   "how": "median of 14 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_hub0_alb"
+   ]
+  },
+  {
+   "item": "lv50201",
+   "name": "Ulfwych Guardian's Dagger",
+   "level": 24,
+   "was": 21,
+   "price": 93600,
+   "how": "median of 3 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_hub3_alb"
+   ]
+  },
+  {
+   "item": "lv50324",
+   "name": "Ulfwych Guardian's Harp",
+   "level": 20,
+   "was": 100,
+   "price": 57600,
+   "how": "median of 6 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_hub3_alb"
+   ]
+  },
+  {
+   "item": "lv50539",
+   "name": "Ardagh Guardian's Harp",
+   "level": 20,
+   "was": 100,
+   "price": 57600,
+   "how": "median of 6 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_hub3_hib"
+   ]
+  },
+  {
+   "item": "lv50734",
+   "name": "Station Champion's Dagger",
+   "level": 29,
+   "was": 21,
+   "price": 133920,
+   "how": "median of 3 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_hub4_alb"
+   ]
+  },
+  {
+   "item": "lv50745",
+   "name": "Station Champion's Harp",
+   "level": 25,
+   "was": 100,
+   "price": 115200,
+   "how": "median of 6 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_hub4_alb"
+   ]
+  },
+  {
+   "item": "lv50819",
+   "name": "Howth Champion's Great Sword",
+   "level": 29,
+   "was": 20,
+   "price": 403200,
+   "how": "median of 14 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_hub4_hib"
+   ]
+  },
+  {
+   "item": "lv50823",
+   "name": "Howth Champion's Harp",
+   "level": 25,
+   "was": 100,
+   "price": 115200,
+   "how": "median of 6 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_hub4_hib"
+   ]
+  },
+  {
+   "item": "lv51118",
+   "name": "Connla Sentinel's Harp",
+   "level": 30,
+   "was": 100,
+   "price": 172800,
+   "how": "median of 7 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_hub5_hib",
+    "lv_store_hub6_hib"
+   ]
+  },
+  {
+   "item": "lv52082",
+   "name": "Exemplar's Great Hammer",
+   "level": 51,
+   "was": 19,
+   "price": 1000000,
+   "how": "median of 24 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_epic_mid"
+   ]
+  },
+  {
+   "item": "lv52195",
+   "name": "Exemplar's Great Hammer",
+   "level": 51,
+   "was": 16,
+   "price": 1000000,
+   "how": "median of 24 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_epic_hib"
+   ]
+  },
+  {
+   "item": "lv52199",
+   "name": "Exemplar's Fist Wrap",
+   "level": 51,
+   "was": 100,
+   "price": 1013945,
+   "how": "median of 10 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_epic_hib"
+   ]
+  },
+  {
+   "item": "lv52219",
+   "name": "Exemplar's Fist Wrap",
+   "level": 51,
+   "was": 100,
+   "price": 1013945,
+   "how": "median of 10 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_epic_alb",
+    "lv_store_epic_hib_2",
+    "lv_store_epic_mid"
+   ]
+  },
+  {
+   "item": "lv52269",
+   "name": "Snowdonia Paragon's Whip",
+   "level": 49,
+   "was": 15,
+   "price": 1000000,
+   "how": "median of 31 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_hub8_alb"
+   ]
+  },
+  {
+   "item": "lv52305",
+   "name": "Vindsaul Paragon's Great Hammer",
+   "level": 49,
+   "was": 19,
+   "price": 1000000,
+   "how": "median of 24 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_hub8_mid"
+   ]
+  },
+  {
+   "item": "lv52346",
+   "name": "Cain Paragon's Great Hammer",
+   "level": 49,
+   "was": 16,
+   "price": 180112,
+   "how": "median of 35 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_hub8_hib"
+   ]
+  },
+  {
+   "item": "lv56786",
+   "name": "Dragonbane Stave",
+   "level": 51,
+   "was": 350,
+   "price": 2500,
+   "how": "twin lv56758,lv56771",
+   "lists": [
+    "lv_store_faction_hib"
+   ]
+  },
+  {
+   "item": "lv62859",
+   "name": "Cotswold Defender's Harp",
+   "level": 50,
+   "was": 100,
+   "price": 134303,
+   "how": "median of 14 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_hub1_alb"
+   ]
+  },
+  {
+   "item": "lv63350",
+   "name": "Mag Mell Defender's Harp",
+   "level": 50,
+   "was": 100,
+   "price": 134303,
+   "how": "median of 14 coin-merchant items, same type, level +-2",
+   "lists": [
+    "lv_store_hub1_hib"
+   ]
+  },
+  {
+   "item": "md_fire_scored_sleeves_alb",
+   "name": "Fire-Scored Sleeves",
+   "level": 51,
+   "was": 30,
+   "price": 152880,
+   "how": "twin md_fire_scored_sleeves_mid",
+   "lists": [
+    "lv_store_ml_alb"
+   ]
+  },
+  {
+   "item": "md_sabatons_of_the_shard_alb",
+   "name": "Sabatons of the Shard",
+   "level": 51,
+   "was": 30,
+   "price": 265302,
+   "how": "twin md_sabatons_of_the_shard_mid",
+   "lists": [
+    "lv_store_ml_alb"
+   ]
+  },
+  {
+   "item": "md_saliva_flecked_sabatons_alb",
+   "name": "Saliva-Flecked Sabatons",
+   "level": 51,
+   "was": 30,
+   "price": 265302,
+   "how": "twin md_saliva_flecked_sabatons_mid",
+   "lists": [
+    "lv_store_ml_alb"
+   ]
+  },
+  {
+   "item": "runewood_Bainshee_Staff_of_Magic",
+   "name": "runewood Bainshee Staff of Magic",
+   "level": 26,
+   "was": 30,
+   "price": 288000,
+   "how": "median of 58 coin-merchant items, same type, level +-2",
+   "lists": [
+    "77793006"
+   ]
+  },
+  {
+   "item": "runewood_Bainshee_Staff_of_Shrieking",
+   "name": "runewood Bainshee Staff of Shrieking",
+   "level": 26,
+   "was": 30,
+   "price": 288000,
+   "how": "median of 58 coin-merchant items, same type, level +-2",
+   "lists": [
+    "77793006"
+   ]
+  },
+  {
+   "item": "runewood_Bainshee_Staff_of_the_Spectre",
+   "name": "runewood Bainshee Staff of the Spectre",
+   "level": 26,
+   "was": 30,
+   "price": 288000,
+   "how": "median of 58 coin-merchant items, same type, level +-2",
+   "lists": [
+    "77793006"
+   ]
+  },
+  {
+   "item": "runewood_Bainshee_Staff_of_Wailing",
+   "name": "runewood Bainshee Staff of Wailing",
+   "level": 26,
+   "was": 30,
+   "price": 288000,
+   "how": "median of 58 coin-merchant items, same type, level +-2",
+   "lists": [
+    "77793006"
+   ]
+  },
+  {
+   "item": "Silksteel_Astral_Pants_of_Stellar_Warding1",
+   "name": "Silksteel Astral Pants of Stellar Warding",
+   "level": 51,
+   "was": 30,
+   "price": 780000,
+   "how": "twin Silksteel_Astral_Pants_of_Stellar_Warding",
+   "lists": [
+    "lv_store_ml_hib"
+   ]
+  },
+  {
+   "item": "Silksteel_Astral_Robe_of_Virulence1",
+   "name": "Silksteel Astral Robe of Virulence",
+   "level": 51,
+   "was": 30,
+   "price": 780000,
+   "how": "twin Silksteel_Astral_Robe_of_Virulence",
+   "lists": [
+    "lv_store_ml_hib"
+   ]
+  },
+  {
+   "item": "Tempered_Astral_Torporific_Leggings1",
+   "name": "Tempered Astral Torporific Leggings",
+   "level": 51,
+   "was": 30,
+   "price": 780000,
+   "how": "twin Tempered_Astral_Torporific_Leggings",
+   "lists": [
+    "lv_store_ml_mid"
+   ]
+  },
+  {
+   "item": "Tempered_Astral_Torporific_Leggings2",
+   "name": "Tempered Astral Torporific Leggings",
+   "level": 51,
+   "was": 30,
+   "price": 780000,
+   "how": "twin Tempered_Astral_Torporific_Leggings",
+   "lists": [
+    "lv_store_ml_hib"
+   ]
+  }
+ ],
+ "C_left_no_reference": [
+  "lv50540",
+  "lv50551",
+  "lv51069",
+  "lv51315",
+  "lv51701"
+ ],
+ "D_bp_price": [
+  {
+   "item": "Searing_Fiend_Necklace",
+   "name": "Searing Fiend Necklace",
+   "was": 75438
+  },
+  {
+   "item": "Searing_Fiend_Belt3",
+   "name": "Searing Fiend Belt",
+   "was": 75438
+  },
+  {
+   "item": "Searing_Fiend_Gem3",
+   "name": "Searing Fiend Gem",
+   "was": 75438
+  },
+  {
+   "item": "bounty_jerkin_of_demonic_dreams_all",
+   "name": "Jerkin of Demonic Dreams",
+   "was": 0
+  },
+  {
+   "item": "bounty_hauberk_of_demonic_intent_all",
+   "name": "Hauberk of Demonic Intent",
+   "was": 0
+  },
+  {
+   "item": "bounty_hauberk_of_demonic_dreams_all",
+   "name": "Hauberk of Demonic Dreams",
+   "was": 0
+  },
+  {
+   "item": "Searing_Fiend_Belt2",
+   "name": "Searing Fiend Belt",
+   "was": 75438
+  },
+  {
+   "item": "Searing_Fiend_Necklace2",
+   "name": "Searing Fiend Necklace",
+   "was": 75438
+  },
+  {
+   "item": "Searing_Fiend_Gem2",
+   "name": "Searing Fiend Gem",
+   "was": 75438
+  }
+ ],
+ "D_hib_scale": [
+  {
+   "row": "41073374-9677-5db7-b2af-43f4e02035b8",
+   "from": "bounty_hauberk_of_demonic_means_all",
+   "to": "bounty_hauberk_of_demonic_means_all2"
+  },
+  {
+   "row": "132388d1-4ea9-554a-9cf6-57489d406b1f",
+   "from": "bounty_hauberk_of_demonic_intent_all",
+   "to": "bounty_hauberk_of_demonic_intent_all2"
+  },
+  {
+   "row": "262efc8f-1fae-54fb-b666-0d2881d17dd5",
+   "from": "bounty_hauberk_of_demonic_dreams_all",
+   "to": "bounty_hauberk_of_demonic_dreams_all2"
+  }
+ ]
+}

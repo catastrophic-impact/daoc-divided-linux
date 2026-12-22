@@ -2758,14 +2758,15 @@ namespace DOL.GS
         /// </summary>
         protected readonly int[] m_statBonusPercent = new int[8];
 
+        // Older saves can contain negative balances. Treat them as zero so the next stone grants a credit.
         /// <summary>
         /// Gets/Sets amount of full skill respecs
         /// (delegate to PlayerCharacter)
         /// </summary>
         public virtual int RespecAmountAllSkill
         {
-            get { return DBCharacter != null ? DBCharacter.RespecAmountAllSkill : 0; }
-            set { if (DBCharacter != null) DBCharacter.RespecAmountAllSkill = value; }
+            get { return Math.Max(0, DBCharacter?.RespecAmountAllSkill ?? 0); }
+            set { if (DBCharacter != null) DBCharacter.RespecAmountAllSkill = Math.Max(0, value); }
         }
 
         /// <summary>
@@ -2774,8 +2775,8 @@ namespace DOL.GS
         /// </summary>
         public virtual int RespecAmountSingleSkill
         {
-            get { return DBCharacter != null ? DBCharacter.RespecAmountSingleSkill : 0; }
-            set { if (DBCharacter != null) DBCharacter.RespecAmountSingleSkill = value; }
+            get { return Math.Max(0, DBCharacter?.RespecAmountSingleSkill ?? 0); }
+            set { if (DBCharacter != null) DBCharacter.RespecAmountSingleSkill = Math.Max(0, value); }
         }
 
         /// <summary>
@@ -2784,8 +2785,8 @@ namespace DOL.GS
         /// </summary>
         public virtual int RespecAmountRealmSkill
         {
-            get { return DBCharacter != null ? DBCharacter.RespecAmountRealmSkill : 0; }
-            set { if (DBCharacter != null) DBCharacter.RespecAmountRealmSkill = value; }
+            get { return Math.Max(0, DBCharacter?.RespecAmountRealmSkill ?? 0); }
+            set { if (DBCharacter != null) DBCharacter.RespecAmountRealmSkill = Math.Max(0, value); }
         }
 
         /// <summary>
@@ -2794,8 +2795,8 @@ namespace DOL.GS
         /// </summary>
         public virtual int RespecAmountDOL
         {
-            get { return DBCharacter != null ? DBCharacter.RespecAmountDOL : 0; }
-            set { if (DBCharacter != null) DBCharacter.RespecAmountDOL = value; }
+            get { return Math.Max(0, DBCharacter?.RespecAmountDOL ?? 0); }
+            set { if (DBCharacter != null) DBCharacter.RespecAmountDOL = Math.Max(0, value); }
         }
 
         /// <summary>
@@ -3037,55 +3038,70 @@ namespace DOL.GS
             CharacterClass.OnLevelUp(this, originalLevel);
         }
 
+        // The grace period is measured in played time at this level, including the current session.
+        internal bool HasFreeRespec => Properties.FREE_RESPEC || TimeSpan.FromSeconds(PlayedTimeSinceLevel).TotalHours <= 24;
+        internal bool HasFreeFullRespec => HasFreeRespec || (Level == 5 && !IsLevelRespecUsed);
+
         public virtual bool RespecAll()
         {
-            if(RespecAllLines())
-            {
-                // Wipe skills and styles.
-                RespecAmountAllSkill--; // Decriment players respecs available.
-                if (Level == 5)
-                    IsLevelRespecUsed = true;
+            bool charge = !HasFreeFullRespec;
+            if (charge && RespecAmountAllSkill < 1)
+                return RespecDOL(); // /respec all also accepts a DOL full respec.
 
-                return true;
-            }
+            if (!RespecAllLines())
+                return false;
 
-            return false;
+            if (charge)
+                RespecAmountAllSkill--;
+            if (Level == 5)
+                IsLevelRespecUsed = true;
+            return true;
         }
 
         public virtual bool RespecDOL()
         {
-            if(RespecAllLines()) // Wipe skills and styles.
-            {
-                RespecAmountDOL--; // Decriment players respecs available.
-                return true;
-            }
+            bool charge = !HasFreeRespec;
+            if (charge && RespecAmountDOL < 1)
+                return false;
 
-            return false;
+            if (!RespecAllLines())
+                return false;
+
+            if (charge)
+                RespecAmountDOL--;
+            return true;
         }
 
         public virtual int RespecSingle(Specialization specLine)
         {
-            int specPoints = RespecSingleLine(specLine); // Wipe skills and styles.
-            if (!ServerProperties.Properties.FREE_RESPEC)
-                RespecAmountSingleSkill--; // Decriment players respecs available.
+            bool charge = !HasFreeRespec;
+            if (specLine == null || specLine.Level < 2 || (charge && RespecAmountSingleSkill < 1))
+                return 0;
+
+            int specPoints = RespecSingleLine(specLine);
+            if (specPoints <= 0)
+                return 0;
+
+            if (charge)
+                RespecAmountSingleSkill--;
             if (Level == 20 || Level == 40)
-            {
                 IsLevelRespecUsed = true;
-            }
             return specPoints;
         }
 
         public virtual bool RespecRealm(bool useRespecPoint = true)
         {
-            bool any = m_realmAbilities.Count > 0;
+            bool charge = useRespecPoint && !HasFreeRespec;
+            if ((charge && RespecAmountRealmSkill < 1) || m_realmAbilities.Count == 0)
+                return false;
 
             foreach (Ability ab in m_realmAbilities)
                 RemoveAbility(ab.KeyName);
 
             m_realmAbilities.Clear();
-            if (!ServerProperties.Properties.FREE_RESPEC && useRespecPoint)
+            if (charge)
                 RespecAmountRealmSkill--;
-            return any;
+            return true;
         }
 
         protected virtual bool RespecAllLines()
@@ -3096,8 +3112,8 @@ namespace DOL.GS
             {
                 if (cspec.Level < 2)
                     continue;
-                RespecSingleLine(cspec);
-                ok = true;
+                if (RespecSingleLine(cspec) > 0)
+                    ok = true;
             }
             return ok;
         }
@@ -3112,6 +3128,9 @@ namespace DOL.GS
             int specPoints = (specLine.Level * (specLine.Level + 1) - 2) / 2;
             // Graveen - autotrain 1.87
             specPoints -= GetAutoTrainPoints(specLine, 0);
+            // A partly autotrained line can be below its free cap. A zero refund must leave it alone.
+            if (specPoints <= 0)
+                return 0;
 
             //setting directly the autotrain points in the spec
             if (GetAutoTrainPoints(specLine, 4) == 1 && Level >= 8)
@@ -3740,7 +3759,9 @@ namespace DOL.GS
             RealmPoints = Math.Min(MAX_REALM_POINTS, RealmPoints + amount);
             m_statistics.AddToTotalRealmPointsEarned((uint) amount);
 
-            if (m_guild != null && Client.Account.PrivLevel == 1)
+            // DR-662: every account counts. The launcher's Make Me GM puts the player's own account at GM, and the old
+            // player-only check left that player's guild at 0 realm points (account companions already add theirs, DR-493).
+            if (m_guild != null)
                 m_guild.RealmPoints += amount;
 
             if (sendMessage == true && amount > 0)
@@ -4510,12 +4531,23 @@ namespace DOL.GS
 
                 baseXp = (long) (baseXp * LevelRangeXpRates.PlayerRate(Level, CurrentRegion.IsRvR || CurrentZone.IsRvR));
 
+                // DR-196: rest experience pays the kill's base experience again (at the server's experience rate, before
+                // zone, group, buff or item bonuses), up to the pool.
+                long restBonus = arguments.XPSource is eXPSource.NPC or eXPSource.Player
+                    ? RestExperience.TakeKillBonus(this, baseXp) : 0;
+
                 long xpBonus = GetModified(eProperty.XpPoints);
 
                 if (xpBonus != 0)
                     baseXp += baseXp * xpBonus / 100;
 
                 expTotal += baseXp;
+
+                if (restBonus > 0)
+                {
+                    expTotal += restBonus;
+                    Out.SendMessage($"You gain an additional {restBonus:N0} experience points from rest experience.", eChatType.CT_Important, eChatLoc.CL_SystemWindow);
+                }
             }
 
             // Get Champion Experience too
@@ -8044,6 +8076,15 @@ namespace DOL.GS
         public override bool MoveTo(ushort regionID, int x, int y, int z, ushort heading)
         {
             bool changingRegion = regionID != CurrentRegionID;
+            // DR-289: a relic carrier walks home; no port takes them, whichever path asked for it.
+            if (GameRelic.BlocksCarrierMove(GameRelic.IsPlayerCarryingRelic(this), IsAlive, changingRegion,
+                    Math.Abs(X - x) + Math.Abs(Y - y)))
+            {
+                if (log.IsInfoEnabled)
+                    log.Info($"RELIC_PORT_REFUSED player={Name} from={CurrentRegionID}:{X},{Y} to={regionID}:{x},{y}");
+                Out.SendMessage(GameRelic.CarrierPortRefusal, eChatType.CT_System, eChatLoc.CL_SystemWindow);
+                return false;
+            }
             // Where a living player left from: gamebots in the player's group standing there go along (a release is no trip).
             TemporaryGroupStableTravel.MarkTransferOrigin(this);
             // If we are jumping somewhere away from our house not using house.Exit, we need to make the server know we have left the house.
@@ -10699,7 +10740,7 @@ namespace DOL.GS
                         continue;
 
                     if (quest.Step < 0)
-                        AddFinishedQuest(quest);
+                        AddFinishedQuest(quest, false);
                     else
                         QuestList.TryAdd(quest, (byte) activeQuestCount++);
 
@@ -10847,6 +10888,8 @@ namespace DOL.GS
                 styleComponent.OnPlayerSaveIntoDatabase();
                 GameServer.Database.SaveObject(DBCharacter);
                 Inventory.SaveIntoDatabase(InternalID);
+                LootBadLuckStore.Save(this); // random item bad luck kept across logins (loot-rules SaveBadLuck)
+                RestExperience.Save(this); // DR-196 rest experience pool
 
                 DbCoreCharacter cachedCharacter = null;
 
@@ -11523,12 +11566,22 @@ namespace DOL.GS
         /// Add a quest to the players finished list
         /// </summary>
         /// <param name="quest"></param>
+        /// <summary>Marks a quest finished just now: also pays the quest's Mithril.</summary>
         public void AddFinishedQuest(AbstractQuest quest)
+        {
+            AddFinishedQuest(quest, true);
+        }
+
+        /// <param name="justFinished">False when loading finished quests from the database or a GM marks one done (no Mithril).</param>
+        public void AddFinishedQuest(AbstractQuest quest, bool justFinished)
         {
             lock (_questListFinishedLock)
             {
                 _questListFinished.Add(quest);
             }
+
+            if (justFinished && quest != null)
+                MithrilBalance.Add(this, MithrilBalance.ForQuest(quest.Level), quest.Name);
         }
 
         public void RemoveFinishedQuest(AbstractQuest quest)
@@ -11750,7 +11803,11 @@ namespace DOL.GS
         /// <param name="skill">Crafting skill to increase</param>
         /// <param name="count">How much increase or decrase</param>
         /// <returns>true if the skill is valid and -1 if not</returns>
-        public virtual bool GainCraftingSkill(eCraftingSkill skill, int count)
+        public virtual bool GainCraftingSkill(eCraftingSkill skill, int count) => GainCraftingSkill(skill, count, announce: true);
+
+        /// <param name="announce">false for a bought skill (Mithril Legendary token): no title-tier event (guild merit)
+        /// and no realm news line, only the chat line.</param>
+        public virtual bool GainCraftingSkill(eCraftingSkill skill, int count, bool announce)
         {
             if (skill == eCraftingSkill.NoCrafting) return false;
 
@@ -11763,11 +11820,11 @@ namespace DOL.GS
                     CraftingProgressMgr.TrackChange(this, m_craftingSkills);
                     Out.SendMessage(LanguageMgr.GetTranslation(Client.Account.Language, "GamePlayer.GainCraftingSkill.GainSkill", craftingSkill.Name, m_craftingSkills[skill]), eChatType.CT_Important, eChatLoc.CL_SystemWindow);
                     int currentSkillLevel = GetCraftingSkillValue(skill);
-                    if (HasPlayerReachedNewCraftingTitle(currentSkillLevel))
+                    if (announce && HasPlayerReachedNewCraftingTitle(currentSkillLevel))
                     {
                         GameEventMgr.Notify(GamePlayerEvent.NextCraftingTierReached, this,new NextCraftingTierReachedEventArgs(skill,currentSkillLevel) );
                     }
-                    if (GameServer.ServerRules.CanGenerateNews(this) && currentSkillLevel >= 1000 && currentSkillLevel - count < 1000)
+                    if (announce && GameServer.ServerRules.CanGenerateNews(this) && currentSkillLevel >= 1000 && currentSkillLevel - count < 1000)
                     {
                         string message = string.Format(LanguageMgr.GetTranslation(Client.Account.Language, "GamePlayer.GainCraftingSkill.ReachedSkill", Name, craftingSkill.Name));
                         NewsMgr.CreateNews(message, Realm, eNewsType.PvE, true);
@@ -11893,7 +11950,9 @@ namespace DOL.GS
 
             lock (_craftingLock)
             {
-                if (m_craftingSkills.ContainsKey(skill))
+                // Adds a trade the character lacks. This used to test ContainsKey the wrong way round: a known trade threw on
+                // Dictionary.Add and an unknown one was never added (Legendary Grandmaster tokens failed both ways).
+                if (!m_craftingSkills.ContainsKey(skill))
                 {
                     AbstractCraftingSkill craftingSkill = CraftingMgr.getSkillbyEnum(skill);
                     if (craftingSkill != null)
@@ -12021,7 +12080,14 @@ namespace DOL.GS
         /// <summary>
         /// Jumps the player out of the house he is in
         /// </summary>
-        public void LeaveHouse()
+        public void LeaveHouse() => LeaveHouse(true);
+
+        /// <summary>
+        /// Takes the player out of the house they are in. Pass false when the caller moves the player straight
+        /// on (porters, portals, /jump): they then go to the destination in one move instead of being dropped
+        /// outside the house first (DR-452).
+        /// </summary>
+        public void LeaveHouse(bool moveOutdoors)
         {
             if (CurrentHouse == null || (!InHouse))
             {
@@ -12033,7 +12099,7 @@ namespace DOL.GS
             InHouse = false;
             CurrentHouse = null;
 
-            house.Exit(this, false);
+            house.Exit(this, false, moveOutdoors);
         }
 
 

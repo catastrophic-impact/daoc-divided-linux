@@ -40,12 +40,29 @@ namespace DOL.GS
             // player instead; taking over is /lead (docs/BOT-LED-GROUPS.md, B2).
             if (BotLedGroups.HostedPlayerOf(group) == player)
                 return BotLedGroups.BotLeadsMessage(group.LivingLeader?.Name);
+            PlayerGroupOrders.Cancel(player, "pull");
             GroupState state = States.GetOrCreateValue(group);
-            Cancel(state.Pending, false);
+            // Play with friends (1.2): another human's tank-gated pull still waiting is theirs; this /pull doesn't cancel
+            // it, and engages this player's own bots at once instead.
+            Order pending = Volatile.Read(ref state.Pending);
+            bool anotherHumansPull = pending != null && Volatile.Read(ref pending.Finished) == 0 && pending.Leader != player &&
+                                     pending.Leader.Group == group && group.IsInTheGroup(pending.Leader);
+            if (!anotherHumansPull) Cancel(pending, false);
+            // Only the bots this player commands: their own companions, and the gamebots when they lead the group (or are
+            // its only human). Never another human's companions (BotHumanBinding, co-op audit rule 4).
             GameBot[] helpers = group.GetMembersInTheGroup().OfType<GameBot>()
                 .Where(bot => Available(bot, player) && bot.IsWithinRadius(target, BotBrain.GROUP_DEFENSE_ASSIST_RADIUS) &&
-                    bot.Brain is BotBrain).ToArray();
+                    bot.Brain is BotBrain && BotHumanBinding.Commands(player, bot, group)).ToArray();
+            if (helpers.Length == 0 && BotHumanBinding.HasOtherHuman(group, player))
+            {
+                player.ControlledBrain?.Attack(target);
+                return group.Leader is GamePlayer leader && leader != player
+                    ? $"Only your own companions answer your /pull; the gamebots follow {leader.Name}, the group leader."
+                    : "You have no companions near enough to pull with.";
+            }
             foreach (GameBot bot in helpers) bot.EnterPlayerLedGroup(player);
+            // Only a deliberate pull lets a camped party leave its perimeter. Ordinary leader attacks do not.
+            PartyCamp.OrderPull(player, target);
             if (CompanionPvpEngagement.Enemy(player, target) && helpers.Any(bot => CompanionPvpEngagement.Leader(bot) == player))
             {
                 // RvR is not a PvE tank-contact pull. A resting companion or an
@@ -68,7 +85,7 @@ namespace DOL.GS
             GameBot tank = helpers.Where(BotPartyRoles.IsTank)
                 .Where(bot => !bot.IsCrowdControlled)
                 .OrderBy(bot => bot.GetDistanceTo(target)).ThenBy(bot => bot.ObjectID).FirstOrDefault();
-            if (tank == null || helpers.Any(bot => bot.InCombat || bot.IsAttacking) || FindLeaderTarget(player) != null)
+            if (anotherHumansPull || tank == null || helpers.Any(bot => bot.InCombat || bot.IsAttacking) || FindLeaderTarget(player) != null)
             {
                 Engage(player, target, true);
                 return "Pull ordered: attackers engage; healers and buffers support the party.";
@@ -87,9 +104,17 @@ namespace DOL.GS
             return $"{tank.Name} leads the pull. Attackers wait for tank contact; healers and buffers support.";
         }
 
+        // A companion order may interrupt its owner's tank gate, never a co-op partner's.
+        public static void CancelPendingFor(GamePlayer player)
+        {
+            if (player?.Group is not Group group || !States.TryGetValue(group, out GroupState state)) return;
+            Order pending = Volatile.Read(ref state.Pending);
+            if (pending?.Leader == player) Cancel(pending, false);
+        }
+
         public static bool IsWaiting(GameBot bot)
         {
-            if (bot?.Group == null || !States.TryGetValue(bot.Group, out GroupState state)) return false;
+            if (bot?.Group is not Group group || !States.TryGetValue(group, out GroupState state)) return false;
             Order order = Volatile.Read(ref state.Pending);
             if (order == null || Volatile.Read(ref order.Finished) != 0) return false;
             if (order.Leader.Group != order.Group || !order.Group.IsInTheGroup(order.Leader) ||
@@ -106,7 +131,8 @@ namespace DOL.GS
                 LeaderEngaged(order.Leader, humanTarget);
                 return false;
             }
-            return bot != order.Tank;
+            // Only the bots the pull's leader commands wait for its tank; another human's companions keep to their own.
+            return bot != order.Tank && BotHumanBinding.Commands(order.Leader, bot, order.Group);
         }
 
         /// <param name="fromPet">
@@ -117,12 +143,18 @@ namespace DOL.GS
         public static void LeaderEngaged(GamePlayer player, GameLiving target, bool fromPet = false)
         {
             CompanionEngagementMode.RememberPull(player, target);
-            if (player?.Group == null || !player.Group.IsInTheGroup(player) || !ValidEnemy(player, target)) return;
+            if (player?.Group is not Group group || !group.IsInTheGroup(player) || !ValidEnemy(player, target)) return;
             CompanionPvpEngagement.Order(player, target);
-            if (States.TryGetValue(player.Group, out GroupState state))
+            if (States.TryGetValue(group, out GroupState state))
             {
                 Order order = Volatile.Read(ref state.Pending);
-                if (order != null && Volatile.Read(ref order.Finished) == 0 && order.Leader != player) return;
+                // Another human's attack never breaks this pull's tank gate; it engages only the bots that human leads
+                // (their own companions: Engage picks the bots following them). With one human there is no other.
+                if (order != null && Volatile.Read(ref order.Finished) == 0 && order.Leader != player)
+                {
+                    Engage(player, target, false, fromPet);
+                    return;
+                }
                 if (order != null && Interlocked.CompareExchange(ref order.Finished, 1, 0) == 0 && order.Target != target)
                     (order.Tank.Brain as BotBrain)?.CancelOrderedPull(order.Target);
             }
@@ -132,6 +164,9 @@ namespace DOL.GS
         public static void OnAttack(GameLiving actor, AttackData attack)
         {
             if (attack?.Target is not GameLiving target || attack.Attacker != actor || !attack.CausesCombat) return;
+            // DR-454: a landed or resisted control spell also raises OnAttackEnemy. As at cast start,
+            // it must not send companions onto the held target or cancel a pull on a different enemy.
+            if (attack.AttackType == AttackData.eAttackType.Spell && IsCrowdControl(attack.SpellHandler?.Spell)) return;
             if (actor is GamePlayer player) { LeaderEngaged(player, target); return; }
             // Do not resolve a companion's pet through GetPlayerOwner: that would
             // mistake a bot's pet for a human-initiated override of the tank gate.
@@ -152,13 +187,12 @@ namespace DOL.GS
 
         public static void OnGroupThreat(GameLiving member)
         {
-            if (member?.Group != null && States.TryGetValue(member.Group, out GroupState state))
+            if (member?.Group is Group group && States.TryGetValue(group, out GroupState state))
             {
                 // Incoming danger overrides ordered-pull waiting, not group/range
                 // restrictions. The existing defensive broadcast chooses the foe.
                 Order order = Volatile.Read(ref state.Pending);
-                if (order != null && Interlocked.CompareExchange(ref order.Finished, 1, 0) == 0)
-                    (order.Tank.Brain as BotBrain)?.CancelOrderedPull(order.Target);
+                Cancel(order, false);
             }
         }
 
@@ -188,8 +222,8 @@ namespace DOL.GS
 
         private static void Engage(GamePlayer player, GameLiving target, bool orderHumanPet, bool onlyIdle = false)
         {
-            if (player?.Group == null || !ValidEnemy(player, target)) return;
-            foreach (GameLiving member in player.Group.GetMembersInTheGroup())
+            if (player?.Group is not Group group || !ValidEnemy(player, target)) return;
+            foreach (GameLiving member in group.GetMembersInTheGroup())
             {
                 if (member is GameBot bot && bot.PlayerGroupLeader == player && Available(bot, player) &&
                     bot.IsWithinRadius(target, BotBrain.GROUP_DEFENSE_ASSIST_RADIUS) && bot.Brain is BotBrain brain &&
@@ -247,7 +281,7 @@ namespace DOL.GS
         {
             if (victim is GameNPC { Brain: IControlledBrain controlled } && controlled.GetLivingOwner() is GameLiving owner)
                 victim = owner;
-            return victim == player || player.Group.IsInTheGroup(victim);
+            return victim == player || player.Group?.IsInTheGroup(victim) == true;
         }
 
         /// <summary>A spell that holds a monster rather than hurts it: mesmerize, stun, root.</summary>
@@ -263,6 +297,7 @@ namespace DOL.GS
         private static void Cancel(Order order, bool inform)
         {
             if (order == null || Interlocked.CompareExchange(ref order.Finished, 1, 0) != 0) return;
+            PartyCamp.OrderPull(order.Leader, null);
             (order.Tank.Brain as BotBrain)?.CancelOrderedPull(order.Target);
             if (inform && order.Leader.Group == order.Group)
                 order.Leader.Out.SendMessage("Pull cancelled: the tank could not make contact. Reposition and use /pull again.",

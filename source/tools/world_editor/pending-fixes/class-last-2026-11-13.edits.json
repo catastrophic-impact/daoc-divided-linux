@@ -1,0 +1,42 @@
+[
+ {
+  "table": "Spell",
+  "key": "20120",
+  "set": {
+   "Type": "CrushSlashThrustDebuff",
+   "Value": 15,
+   "Duration": 20,
+   "Description": "The target takes 15% more damage from all melee attacks (crush, slash and thrust resistance lowered) for 20 seconds."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-vampiir-test-v1-69124",
+  "set": {
+   "Type": "StealthDetectionAura",
+   "Value": 19,
+   "Radius": 250,
+   "Description": "Increases your stealth detection by 19% for 60 seconds (250 radius)."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-vampiir-test-v1-69125",
+  "set": {
+   "Type": "StealthDetectionAura",
+   "Value": 29,
+   "Radius": 325,
+   "Description": "Increases your stealth detection by 29% for 60 seconds (325 radius)."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-vampiir-test-v1-69126",
+  "set": {
+   "Type": "StealthDetectionAura",
+   "Value": 50,
+   "Radius": 450,
+   "Description": "Increases your stealth detection by 50% for 60 seconds (450 radius)."
+  }
+ }
+]

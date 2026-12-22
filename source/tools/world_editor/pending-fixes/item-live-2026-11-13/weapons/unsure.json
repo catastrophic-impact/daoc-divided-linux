@@ -1,0 +1,7982 @@
+{
+ "count": 439,
+ "items": [
+  {
+   "Id_nb": "StingingGauche",
+   "name": "Stinging Gauche",
+   "live_id": 1419,
+   "why": "live DPS 5.1 vs ours 0.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 0.5,
+     "live": 5.1
+    }
+   }
+  },
+  {
+   "Id_nb": "cq_mid_spirit_staff_spiritmaster",
+   "name": "Spirit Staff",
+   "live_id": 2043,
+   "why": "live DPS 5.1 vs ours 0.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 0.0,
+     "live": 5.1
+    },
+    "bonuses": {
+     "ours": {
+      "98": 10,
+      "196": null,
+      "9": 2,
+      "137": null,
+      "120": null,
+      "121": null,
+      "60": 10,
+      "61": 10
+     },
+     "live": {
+      "98": null,
+      "196": 5,
+      "9": null,
+      "137": 13,
+      "120": 10,
+      "121": 10,
+      "60": null,
+      "61": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Ogre_King's_Decider",
+   "name": "Ogre King's Decider",
+   "live_id": 3171,
+   "why": "live DPS 6.0 vs ours 0.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 0.0,
+     "live": 6.0
+    }
+   }
+  },
+  {
+   "Id_nb": "Runed_Wanderers_Staff",
+   "name": "Runed Wanderer's Staff",
+   "live_id": 20716,
+   "why": "live DPS 4.5 vs ours 3.8: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 3.8,
+     "live": 4.5
+    },
+    "bonuses": {
+     "ours": {
+      "120": 5,
+      "121": 5,
+      "122": 5
+     },
+     "live": {
+      "120": 11,
+      "121": 11,
+      "122": 11
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Wanderers_Spirit_Staff",
+   "name": "Wanderer's Spirit Staff",
+   "live_id": 20709,
+   "why": "live DPS 9.6 vs ours 3.6: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 3.6,
+     "live": 9.6
+    },
+    "bonuses": {
+     "ours": {
+      "137": 5,
+      "120": 5,
+      "121": 5
+     },
+     "live": {
+      "137": 25,
+      "120": 25,
+      "121": 25
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Squires_Practice_Spear",
+   "name": "Squire's Practice Spear",
+   "live_id": 4568,
+   "why": "live DPS 12.9 vs ours 1.2: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 1.2,
+     "live": 12.9
+    }
+   }
+  },
+  {
+   "Id_nb": "Longsword_of_the_Indomitable",
+   "name": "Longsword of the Indomitable",
+   "live_id": 5049,
+   "why": "live DPS 11.7 vs ours 8.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 8.0,
+     "live": 11.7
+    },
+    "speed": {
+     "ours": 3.7,
+     "live": 3.5
+    },
+    "bonuses": {
+     "ours": {
+      "1": 10,
+      "52": 2,
+      "164": null,
+      "4": null,
+      "40": 2
+     },
+     "live": {
+      "1": 13,
+      "52": null,
+      "164": 1,
+      "4": 10,
+      "40": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Spear_of_the_Indomitable",
+   "name": "Spear of the Indomitable",
+   "live_id": 5052,
+   "why": "live DPS 11.7 vs ours 8.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 8.0,
+     "live": 11.7
+    },
+    "speed": {
+     "ours": 4.4,
+     "live": 4.2
+    },
+    "damage_type": {
+     "ours": 3,
+     "live": "2 Slash"
+    },
+    "bonuses": {
+     "ours": {
+      "1": null,
+      "2": 10,
+      "3": 6,
+      "164": null,
+      "4": null,
+      "56": 2
+     },
+     "live": {
+      "1": 13,
+      "2": null,
+      "3": null,
+      "164": 1,
+      "4": 10,
+      "56": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Rune_Staff_of_the_Indomitable",
+   "name": "Rune Staff of the Indomitable",
+   "live_id": 5053,
+   "why": "live DPS 11.7 vs ours 8.1: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 8.1,
+     "live": 11.7
+    },
+    "speed": {
+     "ours": 4.0,
+     "live": 5.0
+    },
+    "bonuses": {
+     "ours": {
+      "163": null,
+      "165": null,
+      "198": null,
+      "10": 44,
+      "120": 20,
+      "121": 20,
+      "122": 20,
+      "156": null
+     },
+     "live": {
+      "163": 1,
+      "165": 50,
+      "198": 2,
+      "10": null,
+      "120": null,
+      "121": null,
+      "122": null,
+      "156": 18
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "Vendo_Berzerker_Axe",
+   "name": "Vendo Berzerker Axe",
+   "live_id": 5055,
+   "why": "live DPS 11.7 vs ours 9.8: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 9.8,
+     "live": 11.7
+    },
+    "speed": {
+     "ours": 3.5,
+     "live": 3.2
+    },
+    "bonuses": {
+     "ours": {
+      "1": 7,
+      "2": null,
+      "4": 6,
+      "164": null,
+      "54": 3
+     },
+     "live": {
+      "1": null,
+      "2": 13,
+      "4": 10,
+      "164": 1,
+      "54": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Great_Bone_Heart-finder",
+   "name": "Great Bone Heart-finder",
+   "live_id": 5060,
+   "why": "live DPS 11.7 vs ours 9.8: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 9.8,
+     "live": 11.7
+    },
+    "speed": {
+     "ours": 4.8,
+     "live": 4.2
+    },
+    "bonuses": {
+     "ours": {
+      "2": 7,
+      "115": 3,
+      "4": 6,
+      "198": null,
+      "168": null
+     },
+     "live": {
+      "2": 18,
+      "115": null,
+      "4": null,
+      "198": 2,
+      "168": 3
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Bright_Brittle-bone_War_Axe",
+   "name": "Brittle-bone War Axe",
+   "live_id": 5439,
+   "why": "live DPS 6.9 vs ours 5.4: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 5.4,
+     "live": 6.9
+    },
+    "bonuses": {
+     "ours": {
+      "1": null,
+      "4": 1,
+      "164": null,
+      "54": 1,
+      "201": null
+     },
+     "live": {
+      "1": 10,
+      "4": 10,
+      "164": 2,
+      "54": null,
+      "201": 2
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Bright_Brittle-bone_Bow",
+   "name": "Brittle-bone Bow",
+   "live_id": 5442,
+   "why": "live DPS 6.9 vs ours 5.4: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 5.4,
+     "live": 6.9
+    },
+    "bonuses": {
+     "ours": {
+      "1": 3,
+      "2": 9,
+      "115": 1,
+      "198": null,
+      "168": null,
+      "202": null
+     },
+     "live": {
+      "1": null,
+      "2": 15,
+      "115": null,
+      "198": 2,
+      "168": 2,
+      "202": 2
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Rigid_Runed_Spine",
+   "name": "Rigid Runed Spine",
+   "live_id": 5477,
+   "why": "live DPS 6.9 vs ours 5.4: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 5.4,
+     "live": 6.9
+    },
+    "bonuses": {
+     "ours": {
+      "2": null,
+      "163": null,
+      "165": null,
+      "6": 10,
+      "209": null,
+      "120": 11,
+      "121": 11,
+      "122": 11,
+      "156": null
+     },
+     "live": {
+      "2": 10,
+      "163": 2,
+      "165": 50,
+      "6": null,
+      "209": 2,
+      "120": null,
+      "121": null,
+      "122": null,
+      "156": 10
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Hammer_of_Atonement",
+   "name": "Hammer of Atonement",
+   "live_id": 5637,
+   "why": "live DPS 5.1 vs ours 6.8: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 6.8,
+     "live": 5.1
+    }
+   }
+  },
+  {
+   "Id_nb": "Driftwood_Staff",
+   "name": "Driftwood Staff",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "Svart-alfar_Forged_Sword",
+   "name": "Svart-alfar Forged Sword",
+   "live_id": 5662,
+   "why": "live DPS 9.0 vs ours 12.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 12.0,
+     "live": 9.0
+    },
+    "speed": {
+     "ours": 2.3,
+     "live": 3.0
+    }
+   }
+  },
+  {
+   "Id_nb": "Hearthwood_Branch",
+   "name": "Hearthwood Branch",
+   "live_id": 5666,
+   "why": "live DPS 9.0 vs ours 6.4: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 6.4,
+     "live": 9.0
+    },
+    "bonuses": {
+     "ours": {
+      "137": 20,
+      "120": 20,
+      "121": 20,
+      "122": 20
+     },
+     "live": {
+      "137": 29,
+      "120": 29,
+      "121": 29,
+      "122": 29
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "EbonyStaff",
+   "name": "Ebony Staff",
+   "live_id": 6026,
+   "why": "live DPS 5.1 vs ours 0.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 0.5,
+     "live": 5.1
+    },
+    "bonuses": {
+     "ours": {
+      "196": null,
+      "165": null,
+      "198": null,
+      "9": 1,
+      "205": null,
+      "211": null
+     },
+     "live": {
+      "196": 2,
+      "165": 15,
+      "198": 2,
+      "9": null,
+      "205": 2,
+      "211": 2
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "FinelyCraftedCrossbow",
+   "name": "Finely Crafted Crossbow",
+   "live_id": 6027,
+   "why": "live DPS 6.0 vs ours 0.6: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 0.6,
+     "live": 6.0
+    },
+    "speed": {
+     "ours": 0.4,
+     "live": 4.0
+    },
+    "hand": {
+     "ours": 0,
+     "live": "two-handed (1)"
+    }
+   }
+  },
+  {
+   "Id_nb": "BattlewornGladius",
+   "name": "Battleworn Gladius",
+   "live_id": 6030,
+   "why": "live DPS 5.1 vs ours 0.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 0.5,
+     "live": 5.1
+    }
+   }
+  },
+  {
+   "Id_nb": "GoldenInlaidSword",
+   "name": "Golden Inlaid Sword",
+   "live_id": 6034,
+   "why": "live DPS 6.0 vs ours 0.6: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 0.6,
+     "live": 6.0
+    },
+    "bonuses": {
+     "ours": {
+      "1": 3,
+      "3": null
+     },
+     "live": {
+      "1": null,
+      "3": 2
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Skullcracker",
+   "name": "Skullcracker",
+   "live_id": 6040,
+   "why": "live DPS 6.0 vs ours 0.6: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 0.6,
+     "live": 6.0
+    },
+    "speed": {
+     "ours": 3.9,
+     "live": 5.0
+    },
+    "damage_type": {
+     "ours": 2,
+     "live": "1 Crush"
+    },
+    "bonuses": {
+     "ours": {
+      "1": 3
+     },
+     "live": {
+      "1": 4
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "PittedStaffOfWinter",
+   "name": "Staff of Winter",
+   "live_id": 6059,
+   "why": "live DPS 13.8 vs ours 10.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 10.5,
+     "live": 13.8
+    }
+   }
+  },
+  {
+   "Id_nb": "pittedstaffoftheblazinginferno",
+   "name": "Staff of the Blazing Inferno",
+   "live_id": 6063,
+   "why": "live DPS 13.8 vs ours 10.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 10.5,
+     "live": 13.8
+    }
+   }
+  },
+  {
+   "Id_nb": "cq_hib_shadowblade",
+   "name": "Shadowblade",
+   "live_id": 6522,
+   "why": "live DPS 5.4 vs ours 4.8: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 4.8,
+     "live": 5.4
+    },
+    "speed": {
+     "ours": 3.0,
+     "live": 2.3
+    },
+    "damage_type": {
+     "ours": 2,
+     "live": "3 Thrust"
+    },
+    "object_type": {
+     "ours": "19 Blades",
+     "live": "21 Piercing"
+    },
+    "bonuses": {
+     "ours": {
+      "81": null,
+      "2": 4,
+      "4": 2,
+      "196": null,
+      "72": 2,
+      "10": 5
+     },
+     "live": {
+      "81": 1,
+      "2": null,
+      "4": 3,
+      "196": 1,
+      "72": null,
+      "10": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Trident_of_Night",
+   "name": "Trident of Night",
+   "live_id": 7092,
+   "why": "live DPS 16.2 vs ours 1.6: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 1.6,
+     "live": 16.2
+    },
+    "speed": {
+     "ours": 4.3,
+     "live": 3.4
+    }
+   }
+  },
+  {
+   "Id_nb": "toa_kraken_s_lost_tooth_hib",
+   "name": "Kraken's Lost Tooth",
+   "live_id": 7522,
+   "why": "live DPS 8.7 vs ours 16.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 16.5,
+     "live": 8.7
+    }
+   }
+  },
+  {
+   "Id_nb": "Waylayer_Shillelagh",
+   "name": "Waylayer Shillelagh",
+   "live_id": 8281,
+   "why": "live DPS 9.0 vs ours 6.8: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 6.8,
+     "live": 9.0
+    }
+   }
+  },
+  {
+   "Id_nb": "Waylayer_Hammer",
+   "name": "Waylayer Hammer",
+   "live_id": 8283,
+   "why": "live DPS 9.0 vs ours 6.7: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 6.7,
+     "live": 9.0
+    }
+   }
+  },
+  {
+   "Id_nb": "Pilfered_Traveler's_Mace",
+   "name": "Pilfered Traveler's Mace",
+   "live_id": 8641,
+   "why": "live DPS 4.2 vs ours 3.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 3.5,
+     "live": 4.2
+    }
+   }
+  },
+  {
+   "Id_nb": "Blackthorn_Club",
+   "name": "Blackthorn Club",
+   "live_id": 8763,
+   "why": "live DPS 3.9 vs ours 2.6: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 2.6,
+     "live": 3.9
+    },
+    "speed": {
+     "ours": 3.5,
+     "live": 3.8
+    }
+   }
+  },
+  {
+   "Id_nb": "Adorned_Recurve_Bow",
+   "name": "Adorned Recurve Bow",
+   "live_id": 9808,
+   "why": "live DPS 6.9 vs ours 4.7: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 4.7,
+     "live": 6.9
+    },
+    "bonuses": {
+     "ours": {
+      "2": 6,
+      "4": 6,
+      "201": null,
+      "202": null
+     },
+     "live": {
+      "2": 10,
+      "4": null,
+      "201": 2,
+      "202": 2
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Finely_Crafted_Spear",
+   "name": "Finely Crafted Spear",
+   "live_id": 9840,
+   "why": "live DPS 6.9 vs ours 6.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 6.0,
+     "live": 6.9
+    },
+    "bonuses": {
+     "ours": {
+      "1": null,
+      "82": 2,
+      "2": 4,
+      "164": null,
+      "4": null,
+      "201": null,
+      "10": 4
+     },
+     "live": {
+      "1": 10,
+      "82": null,
+      "2": null,
+      "164": 2,
+      "4": 10,
+      "201": 2,
+      "10": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "arcanite_big_shillelagh3",
+   "name": "arcanite big shillelagh",
+   "live_id": 9965,
+   "why": "live DPS 9.3 vs ours 15.3: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 15.3,
+     "live": 9.3
+    },
+    "speed": {
+     "ours": 4.7,
+     "live": 4.5
+    }
+   }
+  },
+  {
+   "Id_nb": "oaken_recurve_bow3",
+   "name": "oaken recurve bow",
+   "live_id": 10840,
+   "why": "live DPS 5.1 vs ours 5.7: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 5.7,
+     "live": 5.1
+    }
+   }
+  },
+  {
+   "Id_nb": "Mithrian_Longsword",
+   "name": "Mithrian Longsword",
+   "live_id": 11256,
+   "why": "live DPS 6.9 vs ours 5.3: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 5.3,
+     "live": 6.9
+    }
+   }
+  },
+  {
+   "Id_nb": "Staff_of_Forgotten_Ways",
+   "name": "Staff of Forgotten Ways",
+   "live_id": 11263,
+   "why": "live DPS 6.9 vs ours 5.4: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 5.4,
+     "live": 6.9
+    },
+    "bonuses": {
+     "ours": {
+      "2": 7,
+      "4": 7,
+      "164": null,
+      "202": null
+     },
+     "live": {
+      "2": 10,
+      "4": 10,
+      "164": 2,
+      "202": 2
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Mithrian_Otherworldly_Staff",
+   "name": "Mithrian Otherworldly Staff",
+   "live_id": 11278,
+   "why": "live DPS 6.0 vs ours 5.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 5.0,
+     "live": 6.0
+    },
+    "bonuses": {
+     "ours": {
+      "2": null,
+      "163": null,
+      "37": 11,
+      "38": 11,
+      "165": null,
+      "47": 11,
+      "209": null,
+      "21": 11,
+      "156": null
+     },
+     "live": {
+      "2": 10,
+      "163": 2,
+      "37": null,
+      "38": null,
+      "165": 50,
+      "47": null,
+      "209": 2,
+      "21": null,
+      "156": 10
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Carved_Keltoi_Bow",
+   "name": "Carved Keltoi Bow",
+   "live_id": 11344,
+   "why": "live DPS 9.3 vs ours 8.4: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 8.4,
+     "live": 9.3
+    },
+    "speed": {
+     "ours": 5.2,
+     "live": 4.2
+    },
+    "bonuses": {
+     "ours": {
+      "2": 9,
+      "115": 2,
+      "4": 10,
+      "168": null,
+      "254": null
+     },
+     "live": {
+      "2": 13,
+      "115": null,
+      "4": null,
+      "168": 3,
+      "254": 2
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Keen_Dark_Gladius",
+   "name": "Keen Dark Gladius",
+   "live_id": 11348,
+   "why": "live DPS 9.3 vs ours 8.3: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 8.3,
+     "live": 9.3
+    },
+    "speed": {
+     "ours": 3.6,
+     "live": 3.2
+    },
+    "bonuses": {
+     "ours": {
+      "50": 2,
+      "2": null,
+      "4": 10,
+      "164": null,
+      "40": 2
+     },
+     "live": {
+      "50": null,
+      "2": 10,
+      "4": 6,
+      "164": 1,
+      "40": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Dark_Spine-breaker",
+   "name": "Dark Spine-breaker",
+   "live_id": 11352,
+   "why": "live DPS 9.3 vs ours 7.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 7.5,
+     "live": 9.3
+    },
+    "speed": {
+     "ours": 4.8,
+     "live": 4.5
+    },
+    "bonuses": {
+     "ours": {
+      "1": 7,
+      "20": 2,
+      "164": null,
+      "25": 2,
+      "10": 12
+     },
+     "live": {
+      "1": 13,
+      "20": null,
+      "164": 1,
+      "25": null,
+      "10": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Keltoi_Defender",
+   "name": "Keltoi Defender",
+   "live_id": 11354,
+   "why": "live DPS 9.3 vs ours 7.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 7.5,
+     "live": 9.3
+    },
+    "speed": {
+     "ours": 2.8,
+     "live": 3.0
+    },
+    "bonuses": {
+     "ours": {
+      "50": 2,
+      "19": 3,
+      "2": 4,
+      "167": null,
+      "40": 2
+     },
+     "live": {
+      "50": null,
+      "19": null,
+      "2": 10,
+      "167": 3,
+      "40": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Keltoi_Honed_Halberd",
+   "name": "Keltoi Honed Halberd",
+   "live_id": 11355,
+   "why": "live DPS 9.3 vs ours 7.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 7.5,
+     "live": 9.3
+    },
+    "speed": {
+     "ours": 5.9,
+     "live": 4.2
+    },
+    "bonuses": {
+     "ours": {
+      "1": 9,
+      "164": null,
+      "4": null,
+      "40": 2,
+      "41": 2
+     },
+     "live": {
+      "1": 10,
+      "164": 1,
+      "4": 6,
+      "40": null,
+      "41": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Lustrous_Crude_Spear",
+   "name": "Crude Spear",
+   "live_id": 11726,
+   "why": "live DPS 13.8 vs ours 10.8: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 10.8,
+     "live": 13.8
+    }
+   }
+  },
+  {
+   "Id_nb": "Lustrous_Heavy_Bastard_Sword",
+   "name": "Heavy Bastard Sword",
+   "live_id": 11728,
+   "why": "live DPS 13.8 vs ours 10.7: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 10.7,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "1": 15,
+      "201": null
+     },
+     "live": {
+      "1": 21,
+      "201": 3
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Lustrous_Heavy_Great_Sword",
+   "name": "Heavy Great Sword",
+   "live_id": 11730,
+   "why": "live DPS 13.8 vs ours 10.8: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 10.8,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "1": 15,
+      "2": null,
+      "4": 16,
+      "201": null
+     },
+     "live": {
+      "1": 21,
+      "2": 16,
+      "4": null,
+      "201": 3
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Brilliant_Sludge_Covered_Mace",
+   "name": "Sludge Covered Mace",
+   "live_id": 11761,
+   "why": "live DPS 13.8 vs ours 12.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 12.0,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "7": 18,
+      "207": null
+     },
+     "live": {
+      "7": 21,
+      "207": 4
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Ceremonial_Black_Dirk",
+   "name": "Ceremonial Black Dirk",
+   "live_id": 11765,
+   "why": "live DPS 13.8 vs ours 12.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 12.5,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "2": 3,
+      "4": 9,
+      "204": null,
+      "15": null
+     },
+     "live": {
+      "2": 18,
+      "4": 19,
+      "204": 4,
+      "15": 4
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Giant_Swath-cutter",
+   "name": "Giant Swath-cutter",
+   "live_id": 11768,
+   "why": "live DPS 13.8 vs ours 12.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 12.0,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "1": 9,
+      "201": null
+     },
+     "live": {
+      "1": 18,
+      "201": 4
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Thrall's_Short_Recurve_Bow",
+   "name": "Thrall's Short Recurve Bow",
+   "live_id": 11769,
+   "why": "live DPS 13.8 vs ours 11.1: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 11.1,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "202": null,
+      "2": 19,
+      "4": 19
+     },
+     "live": {
+      "202": 4,
+      "2": 27,
+      "4": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Luminous_Caller_Shard",
+   "name": "Caller Shard",
+   "live_id": 12070,
+   "why": "live DPS 16.5 vs ours 14.6: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 14.6,
+     "live": 16.5
+    },
+    "bonuses": {
+     "ours": {
+      "164": null,
+      "201": null,
+      "44": 3
+     },
+     "live": {
+      "164": 3,
+      "201": 3,
+      "44": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Shimmering_Rift_Finder",
+   "name": "Rift Finder",
+   "live_id": 12092,
+   "why": "live DPS 16.5 vs ours 14.7: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 14.7,
+     "live": 16.5
+    },
+    "bonuses": {
+     "ours": {
+      "2": 12,
+      "4": 12,
+      "164": null,
+      "202": null,
+      "50": 3
+     },
+     "live": {
+      "2": 18,
+      "4": null,
+      "164": 3,
+      "202": 3,
+      "50": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Luminous_Jagged_Granite_Staff",
+   "name": "Jagged Granite Staff",
+   "live_id": 12115,
+   "why": "live DPS 16.5 vs ours 13.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 13.5,
+     "live": 16.5
+    },
+    "bonuses": {
+     "ours": {
+      "48": 3,
+      "2": 16,
+      "164": null,
+      "6": 15,
+      "202": null,
+      "156": null
+     },
+     "live": {
+      "48": null,
+      "2": 18,
+      "164": 3,
+      "6": null,
+      "202": 3,
+      "156": 16
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Polished_Ilmenite_Staff",
+   "name": "Polished Ilmenite Staff",
+   "live_id": 12118,
+   "why": "live DPS 16.5 vs ours 14.1: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 14.1,
+     "live": 16.5
+    },
+    "bonuses": {
+     "ours": {
+      "2": 10,
+      "3": 10,
+      "164": null,
+      "202": null,
+      "203": null,
+      "48": 4
+     },
+     "live": {
+      "2": 13,
+      "3": 13,
+      "164": 3,
+      "202": 3,
+      "203": 3,
+      "48": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Brilliant_Point_of_the_Infidel",
+   "name": "Point of the Infidel",
+   "live_id": 12161,
+   "why": "live DPS 16.5 vs ours 12.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 12.0,
+     "live": 16.5
+    },
+    "bonuses": {
+     "ours": {
+      "1": 12,
+      "2": 12,
+      "164": null,
+      "201": null,
+      "44": 3
+     },
+     "live": {
+      "1": 18,
+      "2": 15,
+      "164": 3,
+      "201": 3,
+      "44": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Sword_of_Avengement",
+   "name": "Sword of Avengement",
+   "live_id": 12164,
+   "why": "live DPS 16.5 vs ours 12.9: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 12.9,
+     "live": 16.5
+    },
+    "bonuses": {
+     "ours": {
+      "1": 3,
+      "2": 6,
+      "3": null,
+      "164": null,
+      "44": 1
+     },
+     "live": {
+      "1": 15,
+      "2": 15,
+      "3": 15,
+      "164": 3,
+      "44": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Vae_Inimicus_Lochaber_Axe",
+   "name": "Vae Inimicus Lochaber Axe",
+   "live_id": 13579,
+   "why": "live DPS 13.8 vs ours 11.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 11.0,
+     "live": 13.8
+    },
+    "speed": {
+     "ours": 5.8,
+     "live": 4.8
+    }
+   }
+  },
+  {
+   "Id_nb": "Despoiled_War_Sword",
+   "name": "Despoiled War Sword",
+   "live_id": 13631,
+   "why": "live DPS 13.8 vs ours 9.8: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 9.8,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "1": 13,
+      "40": null,
+      "201": null
+     },
+     "live": {
+      "1": 15,
+      "40": 2,
+      "201": 3
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Despoiled_Short_Sword",
+   "name": "Despoiled Short Sword",
+   "live_id": 13632,
+   "why": "live DPS 13.8 vs ours 9.9: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 9.9,
+     "live": 13.8
+    }
+   }
+  },
+  {
+   "Id_nb": "Despoiled_Gladius",
+   "name": "Despoiled Gladius",
+   "live_id": 13633,
+   "why": "live DPS 13.8 vs ours 9.9: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 9.9,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "50": 2,
+      "4": 12,
+      "204": null
+     },
+     "live": {
+      "50": 3,
+      "4": 13,
+      "204": 3
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Despoiled_Gauche",
+   "name": "Despoiled Gauche",
+   "live_id": 13634,
+   "why": "live DPS 13.8 vs ours 9.9: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 9.9,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "50": 2,
+      "2": 13,
+      "202": null
+     },
+     "live": {
+      "50": 3,
+      "2": 15,
+      "202": 3
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Despoiled_Mace",
+   "name": "Despoiled Mace",
+   "live_id": 13636,
+   "why": "live DPS 13.8 vs ours 10.2: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 10.2,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "1": 12,
+      "167": null,
+      "201": null,
+      "13": 3,
+      "28": 2
+     },
+     "live": {
+      "1": 16,
+      "167": 2,
+      "201": 3,
+      "13": 4,
+      "28": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Despoiled_Two-handed_Sword",
+   "name": "Despoiled Two-handed Sword",
+   "live_id": 13637,
+   "why": "live DPS 13.8 vs ours 10.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 10.5,
+     "live": 13.8
+    }
+   }
+  },
+  {
+   "Id_nb": "Despoiled_Mattock",
+   "name": "Despoiled Mattock",
+   "live_id": 13638,
+   "why": "live DPS 13.8 vs ours 10.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 10.5,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "1": 12,
+      "3": 6,
+      "201": null
+     },
+     "live": {
+      "1": 16,
+      "3": 10,
+      "201": 3
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Despoiled_Great_Hammer",
+   "name": "Despoiled Great Hammer",
+   "live_id": 13639,
+   "why": "live DPS 13.8 vs ours 10.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 10.5,
+     "live": 13.8
+    }
+   }
+  },
+  {
+   "Id_nb": "Despoiled_Lochaber_Axe",
+   "name": "Despoiled Lochaber Axe",
+   "live_id": 13640,
+   "why": "live DPS 13.8 vs ours 10.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 10.5,
+     "live": 13.8
+    }
+   }
+  },
+  {
+   "Id_nb": "Despoiled_Lucerne_Hammer",
+   "name": "Despoiled Lucerne Hammer",
+   "live_id": 13642,
+   "why": "live DPS 13.8 vs ours 10.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 10.5,
+     "live": 13.8
+    }
+   }
+  },
+  {
+   "Id_nb": "Bow_of_the_Decaying_Legions",
+   "name": "Bow of the Decaying Legions",
+   "live_id": 13646,
+   "why": "live DPS 13.8 vs ours 11.1: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 11.1,
+     "live": 13.8
+    }
+   }
+  },
+  {
+   "Id_nb": "Antiquated_Crossbow",
+   "name": "Antiquated Crossbow",
+   "live_id": 13647,
+   "why": "live DPS 13.8 vs ours 11.1: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 11.1,
+     "live": 13.8
+    }
+   }
+  },
+  {
+   "Id_nb": "Tribunus_Staff_of_the_Damned3",
+   "name": "Tribunus Staff of the Damned",
+   "live_id": 13654,
+   "why": "live DPS 13.8 vs ours 11.8: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 11.8,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "2": null,
+      "196": null,
+      "5": 6,
+      "165": null,
+      "9": 2,
+      "10": null,
+      "205": null,
+      "124": 32
+     },
+     "live": {
+      "2": 9,
+      "196": 2,
+      "5": 15,
+      "165": 44,
+      "9": null,
+      "10": 40,
+      "205": 4,
+      "124": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Tribunus_Staff_of_the_Damned",
+   "name": "Tribunus Staff of the Damned",
+   "live_id": 13656,
+   "why": "live DPS 13.8 vs ours 11.2: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 11.2,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "1": null,
+      "196": null,
+      "5": 6,
+      "165": null,
+      "9": 2,
+      "201": null,
+      "10": null
+     },
+     "live": {
+      "1": 15,
+      "196": 2,
+      "5": 9,
+      "165": 44,
+      "9": null,
+      "201": 4,
+      "10": 40
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Praetorian_Gladius",
+   "name": "Praetorian Gladius",
+   "live_id": 13661,
+   "why": "live DPS 13.8 vs ours 11.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 11.0,
+     "live": 13.8
+    },
+    "speed": {
+     "ours": 4.3,
+     "live": 3.3
+    },
+    "bonuses": {
+     "ours": {
+      "2": 10,
+      "202": null
+     },
+     "live": {
+      "2": 18,
+      "202": 4
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Singular_War_Sword",
+   "name": "Singular War Sword",
+   "live_id": 13662,
+   "why": "live DPS 13.8 vs ours 11.1: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 11.1,
+     "live": 13.8
+    },
+    "speed": {
+     "ours": 4.6,
+     "live": 3.8
+    }
+   }
+  },
+  {
+   "Id_nb": "Spiked_War_Scepter",
+   "name": "Spiked War Scepter",
+   "live_id": 13663,
+   "why": "live DPS 13.8 vs ours 11.6: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 11.6,
+     "live": 13.8
+    },
+    "speed": {
+     "ours": 4.7,
+     "live": 3.7
+    },
+    "bonuses": {
+     "ours": {
+      "1": 3,
+      "6": 3,
+      "13": 2,
+      "206": null,
+      "18": null,
+      "25": null
+     },
+     "live": {
+      "1": 13,
+      "6": 10,
+      "13": null,
+      "206": 4,
+      "18": 5,
+      "25": 3
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Imperial_Sword_of_the_Depths",
+   "name": "Imperial Sword of the Depths",
+   "live_id": 13722,
+   "why": "live DPS 11.7 vs ours 8.6: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 8.6,
+     "live": 11.7
+    },
+    "speed": {
+     "ours": 4.0,
+     "live": 3.5
+    },
+    "bonuses": {
+     "ours": {
+      "1": 7,
+      "2": 7,
+      "164": null,
+      "4": null,
+      "72": 2
+     },
+     "live": {
+      "1": 13,
+      "2": null,
+      "164": 1,
+      "4": 10,
+      "72": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Abandoned_Recurve_Bow",
+   "name": "Abandoned Recurve Bow",
+   "live_id": 13729,
+   "why": "live DPS 11.7 vs ours 8.7: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 8.7,
+     "live": 11.7
+    },
+    "speed": {
+     "ours": 4.4,
+     "live": 4.2
+    },
+    "bonuses": {
+     "ours": {
+      "2": 7,
+      "115": 2,
+      "4": 7,
+      "198": null,
+      "168": null
+     },
+     "live": {
+      "2": 18,
+      "115": null,
+      "4": null,
+      "198": 2,
+      "168": 3
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Twisted_Coral_Staff",
+   "name": "Twisted Coral Staff",
+   "live_id": 13740,
+   "why": "live DPS 11.7 vs ours 8.1: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 8.1,
+     "live": 11.7
+    },
+    "bonuses": {
+     "ours": {
+      "67": 2,
+      "163": null,
+      "5": 9,
+      "134": 24,
+      "165": null,
+      "198": null,
+      "9": 4,
+      "156": null
+     },
+     "live": {
+      "67": null,
+      "163": 1,
+      "5": null,
+      "134": null,
+      "165": 50,
+      "198": 2,
+      "9": null,
+      "156": 18
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "Pearl_Rapier",
+   "name": "Pearl Rapier",
+   "live_id": 13761,
+   "why": "live DPS 11.7 vs ours 9.3: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 9.3,
+     "live": 11.7
+    },
+    "speed": {
+     "ours": 3.0,
+     "live": 3.2
+    },
+    "bonuses": {
+     "ours": {
+      "81": 2,
+      "2": 10,
+      "3": 9,
+      "164": null,
+      "4": null
+     },
+     "live": {
+      "81": null,
+      "2": 13,
+      "3": null,
+      "164": 1,
+      "4": 10
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Sight_Blighter",
+   "name": "Sight Blighter",
+   "live_id": 13762,
+   "why": "live DPS 11.7 vs ours 9.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 9.0,
+     "live": 11.7
+    },
+    "bonuses": {
+     "ours": {
+      "1": 6,
+      "3": 6,
+      "164": null,
+      "10": 24
+     },
+     "live": {
+      "1": 18,
+      "3": null,
+      "164": 1,
+      "10": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Spear_of_Elder_Pearl",
+   "name": "Spear of Elder Pearl",
+   "live_id": 13764,
+   "why": "live DPS 11.7 vs ours 9.3: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 9.3,
+     "live": 11.7
+    },
+    "speed": {
+     "ours": 5.4,
+     "live": 4.2
+    },
+    "bonuses": {
+     "ours": {
+      "1": 9,
+      "82": 2,
+      "3": 10,
+      "164": null,
+      "4": null
+     },
+     "live": {
+      "1": 13,
+      "82": null,
+      "3": null,
+      "164": 1,
+      "4": 10
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Peligan Blade Cutter",
+   "name": "Peligan Blade Cutter",
+   "live_id": 13785,
+   "why": "live DPS 11.7 vs ours 9.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 9.0,
+     "live": 11.7
+    },
+    "speed": {
+     "ours": 5.0,
+     "live": 4.2
+    },
+    "bonuses": {
+     "ours": {
+      "1": 12,
+      "164": null,
+      "4": null,
+      "40": 2,
+      "89": 1,
+      "90": 2
+     },
+     "live": {
+      "1": 13,
+      "164": 1,
+      "4": 10,
+      "40": null,
+      "89": null,
+      "90": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Bone-handle_Great_Axe",
+   "name": "Bone-handle Great Axe",
+   "live_id": 14637,
+   "why": "live DPS 9.3 vs ours 6.9: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 6.9,
+     "live": 9.3
+    },
+    "speed": {
+     "ours": 5.5,
+     "live": 4.5
+    },
+    "bonuses": {
+     "ours": {
+      "1": 7,
+      "3": 7,
+      "164": null,
+      "54": 2
+     },
+     "live": {
+      "1": 13,
+      "3": null,
+      "164": 1,
+      "54": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Accursed_Great_Hammer",
+   "name": "Accursed Great Hammer",
+   "live_id": 14644,
+   "why": "live DPS 9.3 vs ours 8.4: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 8.4,
+     "live": 9.3
+    },
+    "speed": {
+     "ours": 5.4,
+     "live": 4.5
+    },
+    "bonuses": {
+     "ours": {
+      "2": null,
+      "3": 9,
+      "4": 9,
+      "163": null,
+      "6": 9,
+      "156": null,
+      "254": null
+     },
+     "live": {
+      "2": 6,
+      "3": null,
+      "4": null,
+      "163": 1,
+      "6": null,
+      "156": 10,
+      "254": 2
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Moldy_Tombdweller's_Bow",
+   "name": "Moldy Tombdweller's Bow",
+   "live_id": 14646,
+   "why": "live DPS 9.3 vs ours 7.2: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 7.2,
+     "live": 9.3
+    },
+    "speed": {
+     "ours": 4.0,
+     "live": 4.2
+    },
+    "bonuses": {
+     "ours": {
+      "2": 9,
+      "3": 6,
+      "68": 2,
+      "4": 3,
+      "168": null,
+      "254": null
+     },
+     "live": {
+      "2": 13,
+      "3": null,
+      "68": null,
+      "4": null,
+      "168": 3,
+      "254": 2
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Mora_Staff_of_Darkness",
+   "name": "Mora Staff of Darkness",
+   "live_id": 14656,
+   "why": "live DPS 9.3 vs ours 8.3: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 8.3,
+     "live": 9.3
+    },
+    "speed": {
+     "ours": 4.4,
+     "live": 5.0
+    },
+    "bonuses": {
+     "ours": {
+      "163": null,
+      "165": null,
+      "6": 9,
+      "10": 24,
+      "156": null,
+      "120": 24,
+      "60": 2,
+      "254": null
+     },
+     "live": {
+      "163": 1,
+      "165": 50,
+      "6": null,
+      "10": null,
+      "156": 13,
+      "120": null,
+      "60": null,
+      "254": 2
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Cursed_Spirit_Spear",
+   "name": "Cursed Spirit Spear",
+   "live_id": 14662,
+   "why": "live DPS 9.3 vs ours 8.1: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 8.1,
+     "live": 9.3
+    },
+    "speed": {
+     "ours": 5.8,
+     "live": 4.2
+    },
+    "damage_type": {
+     "ours": 3,
+     "live": "2 Slash"
+    },
+    "bonuses": {
+     "ours": {
+      "49": 1,
+      "2": 9,
+      "1": null,
+      "4": 9,
+      "164": null,
+      "56": 2
+     },
+     "live": {
+      "49": null,
+      "2": null,
+      "1": 10,
+      "4": 6,
+      "164": 1,
+      "56": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "2_LP_1hAxe",
+   "name": "Lupine Axe",
+   "live_id": 14726,
+   "why": "live DPS 13.8 vs ours 11.7: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 11.7,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "1": 7,
+      "201": null
+     },
+     "live": {
+      "1": 13,
+      "201": 3
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "2_GS_1hSword",
+   "name": "Garou Sword",
+   "live_id": 14727,
+   "why": "live DPS 13.8 vs ours 11.7: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 11.7,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "1": 7,
+      "201": null
+     },
+     "live": {
+      "1": 13,
+      "201": 3
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "2_GGW_1hHammer",
+   "name": "Growling Garou Warhammer",
+   "live_id": 14728,
+   "why": "live DPS 13.8 vs ours 11.7: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 11.7,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "2": 10,
+      "6": 10,
+      "206": null
+     },
+     "live": {
+      "2": 12,
+      "6": 12,
+      "206": 3
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "2_VH_Bow",
+   "name": "Varulvhamn Bow",
+   "live_id": 14731,
+   "why": "live DPS 13.8 vs ours 11.6: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 11.6,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "2": 12,
+      "115": 3,
+      "168": null,
+      "202": null,
+      "10": 28
+     },
+     "live": {
+      "2": 16,
+      "115": null,
+      "168": 3,
+      "202": 3,
+      "10": 32
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "2_VSoR_Staff",
+   "name": "Varulv Staff of Runecarving",
+   "live_id": 14732,
+   "why": "live DPS 13.8 vs ours 10.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 10.5,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "165": null,
+      "6": 7,
+      "122": 35,
+      "206": null
+     },
+     "live": {
+      "165": 35,
+      "6": 12,
+      "122": null,
+      "206": 3
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "2_VSoSUM_Staff",
+   "name": "Varulv Staff of Summoning",
+   "live_id": 14733,
+   "why": "live DPS 13.8 vs ours 10.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 10.5,
+     "live": 13.8
+    }
+   }
+  },
+  {
+   "Id_nb": "2_GL_1hAxe",
+   "name": "Gnarling Lupine Axe",
+   "live_id": 14735,
+   "why": "live DPS 13.8 vs ours 12.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 12.5,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "2": 13,
+      "202": null
+     },
+     "live": {
+      "2": 16,
+      "202": 4
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "2_VSoD_Staff",
+   "name": "Varulv Staff of Darkness",
+   "live_id": 14740,
+   "why": "live DPS 13.8 vs ours 11.1: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 11.1,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "165": null,
+      "6": 12,
+      "120": 38,
+      "206": null
+     },
+     "live": {
+      "165": 38,
+      "6": 15,
+      "120": null,
+      "206": 4
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "2_VSoSUP_Staff",
+   "name": "Varulv Staff of Suppression",
+   "live_id": 14741,
+   "why": "live DPS 13.8 vs ours 11.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 11.0,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "165": null,
+      "6": 12,
+      "121": 38,
+      "206": null
+     },
+     "live": {
+      "165": 38,
+      "6": 15,
+      "121": null,
+      "206": 4
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "2_LLL_1hSword",
+   "name": "Lupine Lumen Longsword",
+   "live_id": 14755,
+   "why": "live DPS 13.8 vs ours 12.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 12.0,
+     "live": 13.8
+    }
+   }
+  },
+  {
+   "Id_nb": "Goblin_Rapier",
+   "name": "Goblin Rapier",
+   "live_id": 14814,
+   "why": "live DPS 11.7 vs ours 8.1: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 8.1,
+     "live": 11.7
+    },
+    "bonuses": {
+     "ours": {
+      "49": 2,
+      "50": 2,
+      "2": 7,
+      "4": 6,
+      "164": null
+     },
+     "live": {
+      "49": null,
+      "50": null,
+      "2": 13,
+      "4": 10,
+      "164": 1
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Goblin_Archer_Long_Bow",
+   "name": "Goblin Archer Long Bow",
+   "live_id": 14827,
+   "why": "live DPS 11.7 vs ours 9.6: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 9.6,
+     "live": 11.7
+    },
+    "speed": {
+     "ours": 5.3,
+     "live": 4.2
+    },
+    "bonuses": {
+     "ours": {
+      "2": 9,
+      "115": 2,
+      "4": 9,
+      "198": null,
+      "168": null
+     },
+     "live": {
+      "2": 18,
+      "115": null,
+      "4": null,
+      "198": 2,
+      "168": 3
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "2_SRLH_1hHammer",
+   "name": "Regal Lupine Hammer",
+   "live_id": 14883,
+   "why": "live DPS 13.8 vs ours 16.2: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 16.2,
+     "live": 13.8
+    }
+   }
+  },
+  {
+   "Id_nb": "Luminous_Regal_Lupine_War_Hammer",
+   "name": "Regal Lupine War Hammer",
+   "live_id": 14885,
+   "why": "live DPS 13.8 vs ours 16.2: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 16.2,
+     "live": 13.8
+    },
+    "speed": {
+     "ours": 5.8,
+     "live": 4.9
+    }
+   }
+  },
+  {
+   "Id_nb": "2_LRL_Staff",
+   "name": "Regal Lupine Staff",
+   "live_id": 14889,
+   "why": "live DPS 13.8 vs ours 16.2: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 16.2,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "163": null,
+      "165": null,
+      "14": null,
+      "206": null,
+      "122": 50,
+      "62": 4
+     },
+     "live": {
+      "163": 4,
+      "165": 50,
+      "14": 3,
+      "206": 4,
+      "122": null,
+      "62": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "2_LRoyL_Staff",
+   "name": "Royal Lupine Staff",
+   "live_id": 14890,
+   "why": "live DPS 13.8 vs ours 16.2: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 16.2,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "98": 4,
+      "2": null,
+      "163": null,
+      "165": null,
+      "6": 15,
+      "137": 50,
+      "202": null,
+      "12": null
+     },
+     "live": {
+      "98": null,
+      "2": 15,
+      "163": 4,
+      "165": 50,
+      "6": null,
+      "137": null,
+      "202": 4,
+      "12": 3
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Conquering Hero`s Staff",
+   "name": "Conquering Hero's Staff",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "pictslayer_dirge",
+   "name": "Pictslayer Dirge",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "Cuiseag`s Blade",
+   "name": "Cuiseag's Blade",
+   "live_id": 17969,
+   "why": "live DPS 4.2 vs ours 3.2: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 3.2,
+     "live": 4.2
+    }
+   }
+  },
+  {
+   "Id_nb": "Cuiseags_Steel",
+   "name": "Cuiseag's Steel",
+   "live_id": 17971,
+   "why": "object type differs ({'ours': '19 Blades', 'live': '21 Piercing'}); not changed (skill/class use would change)"
+  },
+  {
+   "Id_nb": "Boglach's_Blade",
+   "name": "Boglach's Blade",
+   "live_id": 17978,
+   "why": "object type differs ({'ours': '8 Staff', 'live': '19 Blades'}); not changed (skill/class use would change)"
+  },
+  {
+   "Id_nb": "Snaebjorn's_Hammer",
+   "name": "Snaebjorn's Hammer",
+   "live_id": 17996,
+   "why": "live DPS 5.7 vs ours 6.8: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 6.8,
+     "live": 5.7
+    }
+   }
+  },
+  {
+   "Id_nb": "Cattylong_Talon",
+   "name": "Cattylong Talon",
+   "live_id": 18127,
+   "why": "live DPS 6.0 vs ours 8.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 8.0,
+     "live": 6.0
+    }
+   }
+  },
+  {
+   "Id_nb": "deathknight_nethersbane",
+   "name": "Nethersbane",
+   "live_id": 18346,
+   "why": "not changed: Death Knight test gear (custom class)",
+   "diffs": {
+    "speed": {
+     "ours": 5.0,
+     "live": 6.0
+    },
+    "bonuses": {
+     "ours": {
+      "222": null,
+      "230": null,
+      "244": null
+     },
+     "live": {
+      "222": 5,
+      "230": 5,
+      "244": 10
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "bounty_nevermore_s_broken_bone_alb",
+   "name": "Nevermore's Broken Bone",
+   "live_id": 18994,
+   "why": "not changed: Bountycraft products",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "bounty_nevermore_s_broken_bone_mid",
+   "name": "Nevermore's Broken Bone",
+   "live_id": 18995,
+   "why": "not changed: Bountycraft products",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "bounty_nevermore_s_broken_bone_hib",
+   "name": "Nevermore's Broken Bone",
+   "live_id": 18996,
+   "why": "not changed: Bountycraft products",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "Cursed_Wanderers_Staff",
+   "name": "Cursed Wanderer's Staff",
+   "live_id": 20717,
+   "why": "live DPS 4.5 vs ours 3.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 3.0,
+     "live": 4.5
+    },
+    "bonuses": {
+     "ours": {
+      "160": 5,
+      "161": 5
+     },
+     "live": {
+      "160": 11,
+      "161": 11
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Ogre_Forged_Quarterstaff",
+   "name": "Ogre Forged Quarterstaff",
+   "live_id": 20732,
+   "why": "live DPS 7.8 vs ours 5.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 5.0,
+     "live": 7.8
+    }
+   }
+  },
+  {
+   "Id_nb": "Tuscarian_Runewalkers_Staff",
+   "name": "Tuscarian Runewalkers Staff",
+   "live_id": 21073,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 5.8,
+     "live": 5.0
+    },
+    "bonuses": {
+     "ours": {
+      "196": null,
+      "9": 13
+     },
+     "live": {
+      "196": 13,
+      "9": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Tuscarian_Soul-tethering_Staff",
+   "name": "Tuscarian Soul-tethering Staff",
+   "live_id": 21074,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 5.8,
+     "live": 5.0
+    },
+    "bonuses": {
+     "ours": {
+      "196": null,
+      "9": 13
+     },
+     "live": {
+      "196": 13,
+      "9": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Tuscarian_Nifl-tethered_Staff",
+   "name": "Tuscarian Nifl-tethered Staff",
+   "live_id": 21075,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "196": null,
+      "9": 13
+     },
+     "live": {
+      "196": 13,
+      "9": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Tuscarian_Soul-wrenchers_Staff",
+   "name": "Tuscarian Soul-wrenchers Staff",
+   "live_id": 21076,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "196": null,
+      "9": 13
+     },
+     "live": {
+      "196": 13,
+      "9": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Tuscarian_Bonewalkers_Staff",
+   "name": "Tuscarian Bonewalkers Staff",
+   "live_id": 21078,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "196": null,
+      "9": 13
+     },
+     "live": {
+      "196": 13,
+      "9": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Frozen_Blackhearted_Hammer",
+   "name": "Frozen Blackhearted Hammer",
+   "live_id": 21088,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "196": null,
+      "9": 8
+     },
+     "live": {
+      "196": 8,
+      "9": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Dread_Bone_Great_Sword",
+   "name": "Dread Bone Great Sword",
+   "live_id": 21098,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 4.5,
+     "live": 4.7
+    }
+   }
+  },
+  {
+   "Id_nb": "Dragon-shadow Staff",
+   "name": "Dragon-shadow Staff",
+   "live_id": 21106,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "6": null,
+      "156": 15
+     },
+     "live": {
+      "6": 15,
+      "156": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "ancientwitherwoodebark",
+   "name": "Icy War Greave",
+   "live_id": 21110,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "damage_type": {
+     "ours": 2,
+     "live": "3 Thrust"
+    }
+   }
+  },
+  {
+   "Id_nb": "Lord_of_Niflheim_Staff",
+   "name": "Lord of Niflheim Staff",
+   "live_id": 21213,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "Staff of Fire and Ice",
+   "name": "Staff of Fire and Ice",
+   "live_id": 21335,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "196": null,
+      "9": 13
+     },
+     "live": {
+      "196": 13,
+      "9": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Staff_of_Fire_and_Earth",
+   "name": "Staff of Fire and Earth",
+   "live_id": 21336,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "196": null,
+      "9": 13
+     },
+     "live": {
+      "196": 13,
+      "9": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Staff_of_Ice_and_Earth",
+   "name": "Staff of Ice and Earth",
+   "live_id": 21337,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "196": null,
+      "9": 13
+     },
+     "live": {
+      "196": 13,
+      "9": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Staff_of_Wind_and_Ice",
+   "name": "Staff of Wind and Ice",
+   "live_id": 21338,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "196": null,
+      "9": 13
+     },
+     "live": {
+      "196": 13,
+      "9": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Staff_of_Spirit_and_Body",
+   "name": "Staff of Spirit and Body",
+   "live_id": 21341,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "196": null,
+      "9": 13
+     },
+     "live": {
+      "196": 13,
+      "9": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Staff_of_Matter_and_Body",
+   "name": "Staff of Matter and Body",
+   "live_id": 21342,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "196": null,
+      "9": 13
+     },
+     "live": {
+      "196": 13,
+      "9": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Staff_of_Mind_and_Body",
+   "name": "Staff of Mind and Body",
+   "live_id": 21344,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "196": null,
+      "9": 13
+     },
+     "live": {
+      "196": 13,
+      "9": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Staff_of_Sight_and_Servitude",
+   "name": "Staff of Sight and Servitude",
+   "live_id": 21346,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "196": null,
+      "9": 13
+     },
+     "live": {
+      "196": 13,
+      "9": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Staff_of_Pain_and_Servitude",
+   "name": "Staff of Pain and Servitude",
+   "live_id": 21347,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "196": null,
+      "9": 13
+     },
+     "live": {
+      "196": 13,
+      "9": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Fate Slayer`s Mandible",
+   "name": "Fate Slayer's Mandible",
+   "live_id": 21463,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "Verdant Staff",
+   "name": "Verdant Staff",
+   "live_id": 21635,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "196": null,
+      "9": 13
+     },
+     "live": {
+      "196": 13,
+      "9": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Ancient_Verdant_Staff",
+   "name": "Ancient Verdant Staff",
+   "live_id": 21636,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "196": null,
+      "9": 13
+     },
+     "live": {
+      "196": 13,
+      "9": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "deathknight_icebrand_20",
+   "name": "Icebrand",
+   "live_id": 21897,
+   "why": "not changed: Death Knight test gear (custom class)",
+   "diffs": {
+    "DPS": {
+     "ours": 7.2,
+     "live": 6.7
+    },
+    "speed": {
+     "ours": 4.5,
+     "live": 5.0
+    },
+    "bonuses": {
+     "ours": {
+      "257": null
+     },
+     "live": {
+      "257": 1
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "deathknight_icebrand_25",
+   "name": "Icebrand",
+   "live_id": 21898,
+   "why": "not changed: Death Knight test gear (custom class)",
+   "diffs": {
+    "DPS": {
+     "ours": 8.7,
+     "live": 8.4
+    },
+    "speed": {
+     "ours": 4.5,
+     "live": 5.5
+    },
+    "bonuses": {
+     "ours": {
+      "257": null
+     },
+     "live": {
+      "257": 1
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "deathknight_icebrand_35",
+   "name": "Icebrand",
+   "live_id": 21899,
+   "why": "not changed: Death Knight test gear (custom class)",
+   "diffs": {
+    "DPS": {
+     "ours": 11.7,
+     "live": 11.4
+    },
+    "speed": {
+     "ours": 4.5,
+     "live": 5.5
+    },
+    "bonuses": {
+     "ours": {
+      "257": null
+     },
+     "live": {
+      "257": 1
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "deathknight_icebrand_5",
+   "name": "Icebrand",
+   "live_id": 21895,
+   "why": "not changed: Death Knight test gear (custom class)",
+   "diffs": {
+    "DPS": {
+     "ours": 2.7,
+     "live": 3.5
+    },
+    "speed": {
+     "ours": 4.5,
+     "live": 5.0
+    },
+    "bonuses": {
+     "ours": {
+      "257": null
+     },
+     "live": {
+      "257": 1
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "deathknight_icebrand_50",
+   "name": "Icebrand",
+   "live_id": 21929,
+   "why": "not changed: Death Knight test gear (custom class)",
+   "diffs": {
+    "DPS": {
+     "ours": 16.2,
+     "live": 16.5
+    },
+    "speed": {
+     "ours": 4.5,
+     "live": 5.7
+    },
+    "bonuses": {
+     "ours": {
+      "230": null,
+      "209": null
+     },
+     "live": {
+      "230": 2,
+      "209": 5
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "deathknight_icebrand_15",
+   "name": "Icebrand",
+   "live_id": 21896,
+   "why": "not changed: Death Knight test gear (custom class)",
+   "diffs": {
+    "DPS": {
+     "ours": 5.7,
+     "live": 5.2
+    },
+    "speed": {
+     "ours": 4.5,
+     "live": 5.0
+    },
+    "bonuses": {
+     "ours": {
+      "257": null,
+      "3": 10,
+      "4": 7,
+      "10": 15
+     },
+     "live": {
+      "257": 1,
+      "3": 7,
+      "4": 5,
+      "10": 10
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "deathknight_icebrand_45",
+   "name": "Icebrand",
+   "live_id": 21900,
+   "why": "not changed: Death Knight test gear (custom class)",
+   "diffs": {
+    "DPS": {
+     "ours": 14.7,
+     "live": 14.4
+    },
+    "speed": {
+     "ours": 4.5,
+     "live": 5.6
+    },
+    "bonuses": {
+     "ours": {
+      "163": 4,
+      "197": 3,
+      "3": null,
+      "173": 3,
+      "205": null
+     },
+     "live": {
+      "163": 3,
+      "197": 2,
+      "3": 25,
+      "173": 2,
+      "205": 5
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "Cabalist_Staff_of_TabFren",
+   "name": "Cabalist Staff of Tab'Fren",
+   "live_id": 21932,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 5.8,
+     "live": 5.0
+    }
+   }
+  },
+  {
+   "Id_nb": "Xaga's_Tethered_Staff",
+   "name": "Xaga's Tethered Staff",
+   "live_id": 21936,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "Xaga's_Enshrouded_Staff",
+   "name": "Xaga's Enshrouded Staff",
+   "live_id": 21937,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "Aroons_Ancient_Staff",
+   "name": "Aroon's Ancient Staff",
+   "live_id": 21938,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "DPS": {
+     "ours": 16.2,
+     "live": 16.5
+    },
+    "speed": {
+     "ours": 4.2,
+     "live": 4.0
+    }
+   }
+  },
+  {
+   "Id_nb": "DarkPriestStaff",
+   "name": "Dark Priest Staff",
+   "live_id": 22254,
+   "why": "live DPS 5.1 vs ours 0.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 0.5,
+     "live": 5.1
+    }
+   }
+  },
+  {
+   "Id_nb": "JoylessAbsolution",
+   "name": "Joyless Absolution",
+   "live_id": 22269,
+   "why": "live DPS 6.0 vs ours 0.6: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 0.6,
+     "live": 6.0
+    }
+   }
+  },
+  {
+   "Id_nb": "StaffOfContinualSplinters",
+   "name": "Staff Of Continual Splinters",
+   "live_id": 22271,
+   "why": "live DPS 6.0 vs ours 0.6: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 0.6,
+     "live": 6.0
+    },
+    "speed": {
+     "ours": 4.4,
+     "live": 5.0
+    }
+   }
+  },
+  {
+   "Id_nb": "Bow_of_Monstrosities",
+   "name": "Bow of Monstrosities",
+   "live_id": 23553,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "DPS": {
+     "ours": 16.5,
+     "live": 16.2
+    },
+    "bonuses": {
+     "ours": {
+      "168": null,
+      "83": 5
+     },
+     "live": {
+      "168": 5,
+      "83": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Massive_Barbed_Broadhead_Arrow",
+   "name": "Massive Barbed Broadhead Arrow",
+   "live_id": 23833,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 5.2,
+     "live": 5.4
+    }
+   }
+  },
+  {
+   "Id_nb": "Diamond_Studded_Mace_Of_Stars",
+   "name": "Diamond Studded Mace Of Stars",
+   "live_id": 23872,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 3.0,
+     "live": 3.4
+    }
+   }
+  },
+  {
+   "Id_nb": "Ice_Forged_Battle_Hammer",
+   "name": "Ice Forged Battle Hammer",
+   "live_id": 25627,
+   "why": "live DPS 13.5 vs ours 0.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 0.0,
+     "live": 13.5
+    },
+    "speed": {
+     "ours": 4.7,
+     "live": 3.7
+    }
+   }
+  },
+  {
+   "Id_nb": "bounty_glimmer_war_staff_hib",
+   "name": "Glimmer War Staff",
+   "live_id": 25718,
+   "why": "not changed: Bountycraft products",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "bounty_granite_war_staff_alb",
+   "name": "Granite War Staff",
+   "live_id": 25719,
+   "why": "not changed: Bountycraft products",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "bounty_drakulv_war_staff_mid",
+   "name": "Drakulv War Staff",
+   "live_id": 25720,
+   "why": "not changed: Bountycraft products",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "bounty_never_ending_flame_alb",
+   "name": "Never-ending Flame",
+   "live_id": 25781,
+   "why": "not changed: Bountycraft products",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "171": null,
+      "253": null
+     },
+     "live": {
+      "171": 2,
+      "253": 5
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Duskwood_Rod_of_Kepa",
+   "name": "Duskwood Rod of Kepa",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "bounty_lunatic_edge_mid",
+   "name": "Lunatic Edge",
+   "live_id": 26135,
+   "why": "not changed: Bountycraft products",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "171": null,
+      "253": null
+     },
+     "live": {
+      "171": 2,
+      "253": 5
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "bounty_gatekeeper_s_sickle_hib",
+   "name": "Gatekeeper's Sickle",
+   "live_id": 26192,
+   "why": "not changed: Bountycraft products",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "171": null,
+      "253": null
+     },
+     "live": {
+      "171": 2,
+      "253": 5
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "bounty_abagath_strider_sickle_hib",
+   "name": "Abagath Strider Sickle",
+   "live_id": 26462,
+   "why": "not changed: Bountycraft products",
+   "diffs": {
+    "damage_type": {
+     "ours": 3,
+     "live": "2 Slash"
+    }
+   }
+  },
+  {
+   "Id_nb": "Leth-bhreac_Stiletto",
+   "name": "Leth-bhreac Stiletto",
+   "live_id": 27066,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "2": 19,
+      "3": 19,
+      "1": null
+     },
+     "live": {
+      "2": 15,
+      "3": 15,
+      "1": 15
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Dealrach_Corcra_Sleagh",
+   "name": "Dealrach Corcra Sleagh",
+   "live_id": 27081,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "1": 22,
+      "3": 22,
+      "164": null,
+      "201": null,
+      "203": null,
+      "82": 4
+     },
+     "live": {
+      "1": 15,
+      "3": 15,
+      "164": 4,
+      "201": 5,
+      "203": 5,
+      "82": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Dealrach_Corcra_Speal",
+   "name": "Dealrach Corcra Speal",
+   "live_id": 27082,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "1": 22,
+      "3": 22,
+      "164": null,
+      "201": null,
+      "203": null,
+      "90": 4
+     },
+     "live": {
+      "1": 15,
+      "3": 15,
+      "164": 4,
+      "201": 5,
+      "203": 5,
+      "90": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Arcanium_Sobekhoteps_Greave",
+   "name": "Arcanium Sobekhotep's Greave",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "Duskwood_Staff_of_Shadows",
+   "name": "Duskwood Staff of Shadows",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "Duskwood_Staff_of_the_Whispering_Wind",
+   "name": "Duskwood Staff of the Whispering Wind",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "Duskwood_Rod_of_Desert_Shadow",
+   "name": "Duskwood Rod of Desert Shadow",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "Duskwood_Twisted_Rod_of_Magma",
+   "name": "Duskwood Twisted Rod of Magma",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "Duskwood_Staff_of_the_Heavens",
+   "name": "Duskwood Staff of the Heavens",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "Duskwood_Staff_of_the_Squall",
+   "name": "Duskwood Staff of the Squall",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "Duskwood_Staff_of_the_Comet",
+   "name": "Duskwood Staff of the Comet",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "2_VSoC_Staff",
+   "name": "Varulv Staff of Cursing",
+   "live_id": 32546,
+   "why": "live DPS 13.8 vs ours 10.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 10.5,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "160": 35,
+      "165": null,
+      "6": 7,
+      "206": null
+     },
+     "live": {
+      "160": null,
+      "165": 35,
+      "6": 12,
+      "206": 3
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "2_VSoDE_Staff",
+   "name": "Varulv Staff of Devilry",
+   "live_id": 32547,
+   "why": "live DPS 13.8 vs ours 11.1: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 11.1,
+     "live": 13.8
+    },
+    "bonuses": {
+     "ours": {
+      "160": 38,
+      "165": null,
+      "6": 12,
+      "206": null
+     },
+     "live": {
+      "160": null,
+      "165": 38,
+      "6": 15,
+      "206": 4
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "2_LCRL_Staff",
+   "name": "Cursed Regal Lupine Staff",
+   "live_id": 32549,
+   "why": "live DPS 13.8 vs ours 16.2: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 16.2,
+     "live": 13.8
+    }
+   }
+  },
+  {
+   "Id_nb": "Maleficent_Darkspire_Shortbow",
+   "name": "Maleficent Darkspire Shortbow",
+   "live_id": 32631,
+   "why": "object type differs ({'ours': '9 Longbow', 'live': '5 Short bow'}); not changed (skill/class use would change)"
+  },
+  {
+   "Id_nb": "Long_Claw_of_the_Wulfen",
+   "name": "Long Claw of the Wulfen",
+   "live_id": 33388,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "164": null,
+      "201": null,
+      "202": null,
+      "56": 5
+     },
+     "live": {
+      "164": 4,
+      "201": 5,
+      "202": 5,
+      "56": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Paw_of_the_Wulfen",
+   "name": "Paw of the Wulfen",
+   "live_id": 33395,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "3": 15,
+      "4": null,
+      "202": null,
+      "204": null
+     },
+     "live": {
+      "3": null,
+      "4": 15,
+      "202": 3,
+      "204": 3
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Exceptional_Maligned_Avernal_Great_Sword2",
+   "name": "Exceptional Maligned Avernal Great Sword",
+   "live_id": 34374,
+   "why": "live DPS 12.3 vs ours 11.1: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 11.1,
+     "live": 12.3
+    },
+    "bonuses": {
+     "ours": {
+      "1": 19,
+      "52": 3,
+      "164": null,
+      "201": null
+     },
+     "live": {
+      "1": 21,
+      "52": null,
+      "164": 3,
+      "201": 2
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Exceptional_Maligned_Avernal_Great_Hammer2",
+   "name": "Exceptional Maligned Avernal Great Hammer",
+   "live_id": 34376,
+   "why": "live DPS 10.8 vs ours 12.9: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 12.9,
+     "live": 10.8
+    },
+    "bonuses": {
+     "ours": {
+      "1": 15,
+      "4": 9,
+      "164": null,
+      "201": null,
+      "13": null,
+      "17": null,
+      "19": null,
+      "53": 3
+     },
+     "live": {
+      "1": null,
+      "4": null,
+      "164": 3,
+      "201": 2,
+      "13": 4,
+      "17": 4,
+      "19": 4,
+      "53": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Arcanite_Astral_Blade_of_Illusions",
+   "name": "Arcanite Astral Blade of Illusions",
+   "live_id": 37462,
+   "why": "object type differs ({'ours': '20 Blunt', 'live': '19 Blades'}); not changed (skill/class use would change)"
+  },
+  {
+   "Id_nb": "Duskwood_Magus_Staff_of_the_Chasm",
+   "name": "Duskwood Magus Staff of the Chasm",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "Duskwood_Magus_Staff_of_the_Depths",
+   "name": "Duskwood Magus Staff of the Depths",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "Duskwood_Staff_of_Blood",
+   "name": "Duskwood Staff of Blood",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "Legend_Slayer's_Bow",
+   "name": "Legend Slayer's Bow",
+   "live_id": 38926,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "49": 3,
+      "2": 15,
+      "4": 15,
+      "36": 6,
+      "168": null
+     },
+     "live": {
+      "49": null,
+      "2": 30,
+      "4": null,
+      "36": null,
+      "168": 6
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "k109_recruits_short_sword",
+   "name": "Recruit's Short Sword",
+   "live_id": 39424,
+   "why": "object type differs ({'ours': '3 Slash', 'live': '19 Blades'}); not changed (skill/class use would change)"
+  },
+  {
+   "Id_nb": "recruits_dirk",
+   "name": "Recruit's Dirk",
+   "live_id": 39426,
+   "why": "object type differs ({'ours': '4 Thrust', 'live': '21 Piercing'}); not changed (skill/class use would change)"
+  },
+  {
+   "Id_nb": "cq_mid_willow_wind_bow",
+   "name": "Willow Wind Bow",
+   "live_id": 40299,
+   "why": "live DPS 8.4 vs ours 6.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 6.5,
+     "live": 8.4
+    },
+    "bonuses": {
+     "ours": {
+      "2": 6,
+      "4": 6
+     },
+     "live": {
+      "2": 25,
+      "4": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Duskwood_Staff_of_Lothissi",
+   "name": "Duskwood Staff of Lothissi",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "Crackling_Ebony_Sunderer",
+   "name": "Crackling Ebony Sunderer",
+   "live_id": 41182,
+   "why": "live DPS 15.6 vs ours 1.5: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 1.5,
+     "live": 15.6
+    },
+    "speed": {
+     "ours": 5.4,
+     "live": 5.7
+    },
+    "bonuses": {
+     "ours": {
+      "2": 12,
+      "4": null,
+      "164": null,
+      "202": null,
+      "204": null,
+      "14": 6,
+      "48": 4
+     },
+     "live": {
+      "2": 27,
+      "4": 15,
+      "164": 5,
+      "202": 5,
+      "204": 5,
+      "14": null,
+      "48": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "recruits_short_sword",
+   "name": "Recruit's Short Sword",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "Princely Elven Rapier",
+   "name": "Princely Elven Rapier",
+   "live_id": 49219,
+   "why": "live DPS 7.8 vs ours 78.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 78.0,
+     "live": 7.8
+    }
+   }
+  },
+  {
+   "Id_nb": "Princely Elven Spear",
+   "name": "Princely Elven Spear",
+   "live_id": 49220,
+   "why": "live DPS 8.3 vs ours 83.0: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 83.0,
+     "live": 8.3
+    },
+    "hand": {
+     "ours": 0,
+     "live": "two-handed (1)"
+    },
+    "bonuses": {
+     "ours": {
+      "200": 3,
+      "184": null
+     },
+     "live": {
+      "200": null,
+      "184": 3
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Spraggon_Reflex_Blade",
+   "name": "Spraggon Reflex Blade",
+   "live_id": 49746,
+   "why": "live DPS 10.8 vs ours 9.3: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 9.3,
+     "live": 10.8
+    }
+   }
+  },
+  {
+   "Id_nb": "Spraggon_Reflex_Hammer",
+   "name": "Spraggon Reflex Hammer",
+   "live_id": 49747,
+   "why": "live DPS 10.8 vs ours 9.3: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 9.3,
+     "live": 10.8
+    },
+    "bonuses": {
+     "ours": {
+      "184": 2,
+      "186": null
+     },
+     "live": {
+      "184": 5,
+      "186": 2
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "Spraggon_Reflex_Rapier",
+   "name": "Spraggon Reflex Rapier",
+   "live_id": 49748,
+   "why": "live DPS 10.8 vs ours 9.3: another level version or a different item of the same name; row left as it is",
+   "diffs": {
+    "DPS": {
+     "ours": 9.3,
+     "live": 10.8
+    }
+   }
+  },
+  {
+   "Id_nb": "Villianous_Darkspire_Hand_Axe",
+   "name": "Villianous Darkspire Hand Axe",
+   "live_id": 49862,
+   "why": "object type differs ({'ours': '17 Left Axe', 'live': '13 Axe'}); not changed (skill/class use would change)"
+  },
+  {
+   "Id_nb": "Venom_Veil_Dagger",
+   "name": "Venom Veil Dagger",
+   "live_id": 49912,
+   "why": "object type differs ({'ours': '19 Blades', 'live': '21 Piercing'}); not changed (skill/class use would change)"
+  },
+  {
+   "Id_nb": "Olcasgean Root Harp",
+   "name": "Olcasgean Root Harp",
+   "live_id": 50022,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "196": null,
+      "199": null,
+      "10": 64,
+      "12": 9,
+      "14": 9,
+      "15": 9
+     },
+     "live": {
+      "196": 7,
+      "199": 7,
+      "10": 60,
+      "12": 8,
+      "14": 8,
+      "15": 8
+     }
+    },
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "Olcasgean_Warped_Branch",
+   "name": "Olcasgean Warped Branch",
+   "live_id": 50026,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "2": null,
+      "3": null,
+      "168": null,
+      "202": null,
+      "11": null,
+      "15": null,
+      "16": null,
+      "49": 3,
+      "17": 6,
+      "19": 6,
+      "83": 6,
+      "148": null
+     },
+     "live": {
+      "2": 24,
+      "3": 24,
+      "168": 3,
+      "202": 5,
+      "11": 4,
+      "15": 4,
+      "16": 5,
+      "49": null,
+      "17": null,
+      "19": null,
+      "83": null,
+      "148": 10
+     }
+    },
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "Olcasgean_Barbed_Claw",
+   "name": "Olcasgean Barbed Claw",
+   "live_id": 50027,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "194": null,
+      "164": null,
+      "81": 6,
+      "148": null
+     },
+     "live": {
+      "194": 7,
+      "164": 4,
+      "81": 4,
+      "148": 10
+     }
+    },
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "Mace_of_the_Under_Forest",
+   "name": "Mace of the Under Forest",
+   "live_id": 50028,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "1": 22,
+      "2": null,
+      "196": null,
+      "7": 30,
+      "11": 6,
+      "14": null,
+      "18": null,
+      "156": null
+     },
+     "live": {
+      "1": null,
+      "2": 22,
+      "196": 7,
+      "7": null,
+      "11": 5,
+      "14": 5,
+      "18": 5,
+      "156": 22
+     }
+    },
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "Warlords_Golden_War_Mace",
+   "name": "Warlord's Golden War Mace",
+   "live_id": 50047,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 3.5,
+     "live": 4.4
+    },
+    "bonuses": {
+     "ours": {
+      "194": null,
+      "164": null,
+      "201": null,
+      "203": null,
+      "13": null,
+      "17": null,
+      "19": null,
+      "25": 6
+     },
+     "live": {
+      "194": 5,
+      "164": 5,
+      "201": 5,
+      "203": 5,
+      "13": 1,
+      "17": 1,
+      "19": 1,
+      "25": null
+     }
+    },
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "Warlords_Golden_Flail",
+   "name": "Warlord's Golden Flail",
+   "live_id": 50048,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "33": 5,
+      "194": null,
+      "163": null,
+      "10": null,
+      "203": null,
+      "13": null,
+      "46": 5,
+      "17": null,
+      "210": null,
+      "19": null
+     },
+     "live": {
+      "33": 2,
+      "194": 5,
+      "163": 2,
+      "10": 40,
+      "203": 10,
+      "13": 1,
+      "46": null,
+      "17": 1,
+      "210": 40,
+      "19": 1
+     }
+    },
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_upsilon_cabalist_staff",
+   "name": "Upsilon Cabalist Staff",
+   "live_id": 57201,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_upsilon_theurgist_staff",
+   "name": "Upsilon Theurgist Staff",
+   "live_id": 57203,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_upsilon_wizard_staff",
+   "name": "Upsilon Wizard Staff",
+   "live_id": 57204,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_upsilon_necromancer_staff",
+   "name": "Upsilon Necromancer Staff",
+   "live_id": 57205,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_infiltrator_dextera_blade",
+   "name": "Infiltrator Dextera Blade",
+   "live_id": 57206,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_infiltrator_dextera_blade_v2",
+   "name": "Infiltrator Dextera Blade",
+   "live_id": 57406,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_infiltrator_dextera_edge",
+   "name": "Infiltrator Dextera Edge",
+   "live_id": 57208,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_infiltrator_dextera_edge_v2",
+   "name": "Infiltrator Dextera Edge",
+   "live_id": 57408,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_infiltrator_laevus_edge",
+   "name": "Infiltrator Laevus Edge",
+   "live_id": 57409,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_friar_satago_quarter_staff",
+   "name": "Friar Satago Quarter-Staff",
+   "live_id": 57410,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_friar_dextera_mace",
+   "name": "Friar Dextera Mace",
+   "live_id": 57411,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_scout_dextera_blade",
+   "name": "Scout Dextera Blade",
+   "live_id": 57213,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_scout_dextera_blade_v2",
+   "name": "Scout Dextera Blade",
+   "live_id": 57413,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_scout_dextera_edge",
+   "name": "Scout Dextera Edge",
+   "live_id": 57214,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_scout_dextera_edge_v2",
+   "name": "Scout Dextera Edge",
+   "live_id": 57414,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_minstrel_dextera_edge",
+   "name": "Minstrel Dextera Edge",
+   "live_id": 57216,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_minstrel_dextera_edge_v2",
+   "name": "Minstrel Dextera Edge",
+   "live_id": 57416,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_cleric_dextera_mace",
+   "name": "Cleric Dextera Mace",
+   "live_id": 57218,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_mercenary_dextera_blade",
+   "name": "Mercenary Dextera Blade",
+   "live_id": 57219,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_mercenary_dextera_blade_v2",
+   "name": "Mercenary Dextera Blade",
+   "live_id": 57419,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_mercenary_laevus_blade",
+   "name": "Mercenary Laevus Blade",
+   "live_id": 57220,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_mercenary_laevus_blade_v2",
+   "name": "Mercenary Laevus Blade",
+   "live_id": 57420,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_mercenary_dextera_edge",
+   "name": "Mercenary Dextera Edge",
+   "live_id": 57221,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_mercenary_dextera_edge_v2",
+   "name": "Mercenary Dextera Edge",
+   "live_id": 57421,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_mercenary_dextera_mace",
+   "name": "Mercenary Dextera Mace",
+   "live_id": 57223,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_mercenary_dextera_mace_v2",
+   "name": "Mercenary Dextera Mace",
+   "live_id": 57423,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_mercenary_laevus_mace",
+   "name": "Mercenary Laevus Mace",
+   "live_id": 57224,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_mercenary_laevus_mace_v2",
+   "name": "Mercenary Laevus Mace",
+   "live_id": 57424,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_heretic_dextera_mace",
+   "name": "Heretic Dextera Mace",
+   "live_id": 57225,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_heretic_dextera_flail",
+   "name": "Heretic Dextera Flail",
+   "live_id": 57226,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_heretic_dextera_barbed_chain",
+   "name": "Heretic Dextera Barbed Chain",
+   "live_id": 57227,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_reaver_dextera_blade",
+   "name": "Reaver Dextera Blade",
+   "live_id": 57228,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_reaver_dextera_blade_v2",
+   "name": "Reaver Dextera Blade",
+   "live_id": 57428,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_reaver_dextera_edge",
+   "name": "Reaver Dextera Edge",
+   "live_id": 57429,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_reaver_dextera_mace",
+   "name": "Reaver Dextera Mace",
+   "live_id": 57230,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_reaver_dextera_mace_v2",
+   "name": "Reaver Dextera Mace",
+   "live_id": 57430,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_reaver_dextera_barbed_chain",
+   "name": "Reaver Dextera Barbed Chain",
+   "live_id": 57431,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_reaver_dextera_flail",
+   "name": "Reaver Dextera Flail",
+   "live_id": 57432,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_armsman_dextera_mace",
+   "name": "Armsman Dextera Mace",
+   "live_id": 57234,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_armsman_dextera_edge",
+   "name": "Armsman Dextera Edge",
+   "live_id": 57235,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_armsman_satago_halberd",
+   "name": "Armsman Satago Halberd",
+   "live_id": 57236,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_armsman_satago_pike",
+   "name": "Armsman Satago Pike",
+   "live_id": 57237,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_armsman_satago_mattock",
+   "name": "Armsman Satago Mattock",
+   "live_id": 57238,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_armsman_satago_flamberge",
+   "name": "Armsman Satago Flamberge",
+   "live_id": 57239,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_armsman_satago_lance",
+   "name": "Armsman Satago Lance",
+   "live_id": 57240,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_armsman_satago_arch_mace",
+   "name": "Armsman Satago Arch-Mace",
+   "live_id": 57241,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_paladin_dextera_mace",
+   "name": "Paladin Dextera Mace",
+   "live_id": 57242,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_paladin_dextera_mace_v2",
+   "name": "Paladin Dextera Mace",
+   "live_id": 57442,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_paladin_dextera_blade",
+   "name": "Paladin Dextera Blade",
+   "live_id": 57243,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_paladin_dextera_blade_v2",
+   "name": "Paladin Dextera Blade",
+   "live_id": 57443,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_paladin_dextera_edge",
+   "name": "Paladin Dextera Edge",
+   "live_id": 57444,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_paladin_satago_great_sword",
+   "name": "Paladin Satago Great-Sword",
+   "live_id": 57445,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_paladin_satago_great_edge",
+   "name": "Paladin Satago Great-Edge",
+   "live_id": 57246,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_paladin_satago_great_edge_v2",
+   "name": "Paladin Satago Great-Edge",
+   "live_id": 57446,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_paladin_satago_great_hammer",
+   "name": "Paladin Satago Great-Hammer",
+   "live_id": 57247,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_paladin_satago_great_hammer_v2",
+   "name": "Paladin Satago Great-Hammer",
+   "live_id": 57447,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_draiocht_eldritch_staff",
+   "name": "Draiocht Eldritch Staff",
+   "live_id": 57251,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_draiocht_mentalist_staff",
+   "name": "Draiocht Mentalist Staff",
+   "live_id": 57253,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_draiocht_animist_staff",
+   "name": "Draiocht Animist Staff",
+   "live_id": 57254,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_valewalker_scythe",
+   "name": "Dochar Valewalker Scythe",
+   "live_id": 57256,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_vampiir_fuar_steel",
+   "name": "Vampiir Fuar Steel",
+   "live_id": 57257,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_nightshade_fuar_steel",
+   "name": "Nightshade Fuar Steel",
+   "live_id": 57258,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_nightshade_fuar_steel_v2",
+   "name": "Nightshade Fuar Steel",
+   "live_id": 57458,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_nightshade_steel",
+   "name": "Dochar Nightshade Steel",
+   "live_id": 57259,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_nightshade_steel_v2",
+   "name": "Dochar Nightshade Steel",
+   "live_id": 57459,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_nightshade_fuar_blade",
+   "name": "Nightshade Fuar Blade",
+   "live_id": 57260,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_nightshade_fuar_blade_v2",
+   "name": "Nightshade Fuar Blade",
+   "live_id": 57460,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_draiocht_harp",
+   "name": "Draiocht Harp",
+   "live_id": 57262,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_bard_hammer",
+   "name": "Dochar Bard Hammer",
+   "live_id": 57263,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_bard_hammer_v2",
+   "name": "Dochar Bard Hammer",
+   "live_id": 57463,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_bard_blade",
+   "name": "Dochar Bard Blade",
+   "live_id": 57264,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_bard_blade_v2",
+   "name": "Dochar Bard Blade",
+   "live_id": 57464,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_ranger_fuar_steel",
+   "name": "Ranger Fuar Steel",
+   "live_id": 57065,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_ranger_fuar_steel_v2",
+   "name": "Ranger Fuar Steel",
+   "live_id": 57265,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_ranger_fuar_steel_v3",
+   "name": "Ranger Fuar Steel",
+   "live_id": 57465,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_ranger_steel",
+   "name": "Dochar Ranger Steel",
+   "live_id": 57066,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_ranger_steel_v2",
+   "name": "Dochar Ranger Steel",
+   "live_id": 57266,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_ranger_steel_v3",
+   "name": "Dochar Ranger Steel",
+   "live_id": 57466,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_ranger_fuar_blade",
+   "name": "Ranger Fuar Blade",
+   "live_id": 57267,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_ranger_fuar_blade_v2",
+   "name": "Ranger Fuar Blade",
+   "live_id": 57467,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_ranger_blade",
+   "name": "Dochar Ranger Blade",
+   "live_id": 57268,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_ranger_blade_v2",
+   "name": "Dochar Ranger Blade",
+   "live_id": 57468,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_blademaster_blade",
+   "name": "Dochar Blademaster Blade",
+   "live_id": 57273,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_blademaster_blade_v2",
+   "name": "Dochar Blademaster Blade",
+   "live_id": 57473,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_blademaster_fuar_hammer",
+   "name": "Blademaster Fuar Hammer",
+   "live_id": 57274,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_blademaster_fuar_hammer_v2",
+   "name": "Blademaster Fuar Hammer",
+   "live_id": 57474,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_blademaster_hammer",
+   "name": "Dochar Blademaster Hammer",
+   "live_id": 57275,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_blademaster_hammer_v2",
+   "name": "Dochar Blademaster Hammer",
+   "live_id": 57475,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_warden_blade",
+   "name": "Dochar Warden Blade",
+   "live_id": 57278,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_warden_blade_v2",
+   "name": "Dochar Warden Blade",
+   "live_id": 57478,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_warden_hammer",
+   "name": "Dochar Warden Hammer",
+   "live_id": 57279,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_warden_hammer_v2",
+   "name": "Dochar Warden Hammer",
+   "live_id": 57479,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_champion_blade",
+   "name": "Dochar Champion Blade",
+   "live_id": 57281,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_champion_blade_v2",
+   "name": "Dochar Champion Blade",
+   "live_id": 57481,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_champion_hammer",
+   "name": "Dochar Champion Hammer",
+   "live_id": 57282,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_champion_hammer_v2",
+   "name": "Dochar Champion Hammer",
+   "live_id": 57482,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_champion_warhammer",
+   "name": "Dochar Champion Warhammer",
+   "live_id": 57283,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_champion_warhammer_v2",
+   "name": "Dochar Champion Warhammer",
+   "live_id": 57483,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_champion_warblade",
+   "name": "Dochar Champion Warblade",
+   "live_id": 57284,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_champion_warblade_v2",
+   "name": "Dochar Champion Warblade",
+   "live_id": 57484,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_hero_blade",
+   "name": "Dochar Hero Blade",
+   "live_id": 57286,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_hero_warhammer",
+   "name": "Dochar Hero Warhammer",
+   "live_id": 57288,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_hero_warblade",
+   "name": "Dochar Hero Warblade",
+   "live_id": 57289,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_dochar_hero_spear",
+   "name": "Dochar Hero Spear",
+   "live_id": 57290,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_ansuz_runemaster_staff",
+   "name": "Ansuz Runemaster Staff",
+   "live_id": 57301,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_ansuz_spiritmaster_staff",
+   "name": "Ansuz Spiritmaster Staff",
+   "live_id": 57302,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_ansuz_warlock_staff",
+   "name": "Ansuz Warlock Staff",
+   "live_id": 57304,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_shadowblade_heavy_sword",
+   "name": "Thurisaz Shadowblade Heavy Sword",
+   "live_id": 57307,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_shadowblade_heavy_sword_v2",
+   "name": "Thurisaz Shadowblade Heavy Sword",
+   "live_id": 57507,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_shadowblade_heavy_axe",
+   "name": "Thurisaz Shadowblade Heavy Axe",
+   "live_id": 57309,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_shadowblade_heavy_axe_v2",
+   "name": "Thurisaz Shadowblade Heavy Axe",
+   "live_id": 57509,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_shadowblade_heavy_axe_v3",
+   "name": "Thurisaz Shadowblade Heavy Axe",
+   "live_id": 57108,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "speed": {
+     "ours": 5.7,
+     "live": 4.3
+    },
+    "hand": {
+     "ours": 1,
+     "live": "one-handed (0/2)"
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_hunter_sword",
+   "name": "Thurisaz Hunter Sword",
+   "live_id": 57310,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_hunter_sword_v2",
+   "name": "Thurisaz Hunter Sword",
+   "live_id": 57510,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_hunter_two_handed_sword",
+   "name": "Thurisaz Hunter Two-handed Sword",
+   "live_id": 57311,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_hunter_two_handed_sword_v2",
+   "name": "Thurisaz Hunter Two-handed Sword",
+   "live_id": 57511,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_compound_bow",
+   "name": "Thurisaz Compound Bow",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "champion_thurisaz_compound_bow_v2",
+   "name": "Thurisaz Compound Bow",
+   "live_id": 57512,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_hunter_spear",
+   "name": "Thurisaz Hunter Spear",
+   "live_id": 57113,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_hunter_spear_v2",
+   "name": "Thurisaz Hunter Spear",
+   "live_id": 57313,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_hunter_spear_v3",
+   "name": "Thurisaz Hunter Spear",
+   "live_id": 57513,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_hunter_slashing_spear",
+   "name": "Thurisaz Hunter Slashing Spear",
+   "live_id": 57114,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_hunter_slashing_spear_v2",
+   "name": "Thurisaz Hunter Slashing Spear",
+   "live_id": 57314,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_hunter_slashing_spear_v3",
+   "name": "Thurisaz Hunter Slashing Spear",
+   "live_id": 57514,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_berserker_axe",
+   "name": "Thurisaz Berserker Axe",
+   "live_id": 57315,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_berserker_axe_v2",
+   "name": "Thurisaz Berserker Axe",
+   "live_id": 57515,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_berserker_sword",
+   "name": "Thurisaz Berserker Sword",
+   "live_id": 57316,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_berserker_sword_v2",
+   "name": "Thurisaz Berserker Sword",
+   "live_id": 57516,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_berserker_hammer",
+   "name": "Thurisaz Berserker Hammer",
+   "live_id": 57320,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_berserker_hammer_v2",
+   "name": "Thurisaz Berserker Hammer",
+   "live_id": 57520,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_axe",
+   "name": "Thurisaz Savage Axe",
+   "live_id": 57122,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_axe_v2",
+   "name": "Thurisaz Savage Axe",
+   "live_id": 57322,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_axe_v3",
+   "name": "Thurisaz Savage Axe",
+   "live_id": 57522,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_two_handed_axe",
+   "name": "Thurisaz Savage Two-handed Axe",
+   "live_id": 57123,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_two_handed_axe_v2",
+   "name": "Thurisaz Savage Two-handed Axe",
+   "live_id": 57323,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_two_handed_axe_v3",
+   "name": "Thurisaz Savage Two-handed Axe",
+   "live_id": 57523,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_sword",
+   "name": "Thurisaz Savage Sword",
+   "live_id": 57124,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_sword_v2",
+   "name": "Thurisaz Savage Sword",
+   "live_id": 57324,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_sword_v3",
+   "name": "Thurisaz Savage Sword",
+   "live_id": 57524,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_two_handed_sword",
+   "name": "Thurisaz Savage Two-handed Sword",
+   "live_id": 57125,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_two_handed_sword_v2",
+   "name": "Thurisaz Savage Two-handed Sword",
+   "live_id": 57325,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_two_handed_sword_v3",
+   "name": "Thurisaz Savage Two-handed Sword",
+   "live_id": 57525,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_hammer",
+   "name": "Thurisaz Savage Hammer",
+   "live_id": 57126,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_hammer_v2",
+   "name": "Thurisaz Savage Hammer",
+   "live_id": 57326,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_hammer_v3",
+   "name": "Thurisaz Savage Hammer",
+   "live_id": 57526,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_two_handed_hammer",
+   "name": "Thurisaz Savage Two-handed Hammer",
+   "live_id": 57127,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_two_handed_hammer_v2",
+   "name": "Thurisaz Savage Two-handed Hammer",
+   "live_id": 57327,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_two_handed_hammer_v3",
+   "name": "Thurisaz Savage Two-handed Hammer",
+   "live_id": 57527,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_thrashing_glaive",
+   "name": "Thurisaz Savage Thrashing Glaive",
+   "live_id": 57328,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_thrashing_glaive_v2",
+   "name": "Thurisaz Savage Thrashing Glaive",
+   "live_id": 57528,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_thrashing_claw",
+   "name": "Thurisaz Savage Thrashing Claw",
+   "live_id": 57129,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_thrashing_claw_v2",
+   "name": "Thurisaz Savage Thrashing Claw",
+   "live_id": 57329,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_thrashing_claw_v3",
+   "name": "Thurisaz Savage Thrashing Claw",
+   "live_id": 57529,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_slashing_glaive",
+   "name": "Thurisaz Savage Slashing Glaive",
+   "live_id": 57330,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_slashing_glaive_v2",
+   "name": "Thurisaz Savage Slashing Glaive",
+   "live_id": 57530,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_slashing_claw",
+   "name": "Thurisaz Savage Slashing Claw",
+   "live_id": 57131,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_slashing_claw_v2",
+   "name": "Thurisaz Savage Slashing Claw",
+   "live_id": 57331,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_savage_slashing_claw_v3",
+   "name": "Thurisaz Savage Slashing Claw",
+   "live_id": 57531,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_ansuz_healer_hammer",
+   "name": "Ansuz Healer Hammer",
+   "live_id": 57332,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_ansuz_shaman_hammer",
+   "name": "Ansuz Shaman Hammer",
+   "live_id": 57334,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_skald_sword",
+   "name": "Thurisaz Skald Sword",
+   "live_id": 57336,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_skald_sword_v2",
+   "name": "Thurisaz Skald Sword",
+   "live_id": 57536,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_skald_two_handed_sword",
+   "name": "Thurisaz Skald Two-handed Sword",
+   "live_id": 57337,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_skald_two_handed_sword_v2",
+   "name": "Thurisaz Skald Two-handed Sword",
+   "live_id": 57537,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_skald_axe",
+   "name": "Thurisaz Skald Axe",
+   "live_id": 57338,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_skald_axe_v2",
+   "name": "Thurisaz Skald Axe",
+   "live_id": 57538,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_skald_two_handed_axe",
+   "name": "Thurisaz Skald Two-handed Axe",
+   "live_id": 57339,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_skald_two_handed_axe_v2",
+   "name": "Thurisaz Skald Two-handed Axe",
+   "live_id": 57539,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_skald_hammer",
+   "name": "Thurisaz Skald Hammer",
+   "live_id": 57340,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_skald_hammer_v2",
+   "name": "Thurisaz Skald Hammer",
+   "live_id": 57540,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_skald_two_handed_hammer",
+   "name": "Thurisaz Skald Two-handed Hammer",
+   "live_id": 57341,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "procs": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_thurisaz_skald_two_handed_hammer_v2",
+   "name": "Thurisaz Skald Two-handed Hammer",
+   "live_id": 57541,
+   "why": "not changed: Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "13": 5,
+      "17": 5,
+      "19": 5
+     },
+     "live": {
+      "13": null,
+      "17": null,
+      "19": null
+     }
+    },
+    "charges": {
+     "ours": 0,
+     "live": 1
+    }
+   }
+  },
+  {
+   "Id_nb": "champion_mauler_satago_war_staff",
+   "name": "Mauler Satago War Staff",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "Superior_Accursed_Avernal_Fist_Wrap",
+   "name": "Superior Accursed Avernal Fist Wrap",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "Superior_Accursed_Avernal_Hand_Wrap",
+   "name": "Superior Accursed Avernal Hand Wrap",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "Exceptional_Maligned_Avernal_Hand_Wrap",
+   "name": "Exceptional Maligned Avernal Hand Wrap",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "Disillusioned",
+   "name": "Disillusioned",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "Disenchanted_Lab",
+   "name": "Disenchanted",
+   "why": "one row matched by several live items (e.g. an all-realm row and realm versions); not changed"
+  },
+  {
+   "Id_nb": "Eouss_Short_Lab",
+   "name": "Eous's Short Bow",
+   "live_id": 60909,
+   "why": "object type differs ({'ours': '10 Crossbow', 'live': '5 Short bow'}); not changed (skill/class use would change)"
+  },
+  {
+   "Id_nb": "dragonsworn_fist_wrap_mid",
+   "name": "Dragonsworn Fist Wrap",
+   "live_id": 62748,
+   "why": "not changed: crafted 1.130 recipes",
+   "diffs": {
+    "speed": {
+     "ours": 2.9,
+     "live": 3.1
+    },
+    "bonuses": {
+     "ours": {
+      "12": null,
+      "15": 6
+     },
+     "live": {
+      "12": 6,
+      "15": null
+     }
+    }
+   }
+  },
+  {
+   "Id_nb": "3Dragonsworn_Dagger_Hib",
+   "name": "Dragonsworn Dagger ",
+   "live_id": 62752,
+   "why": "object type differs ({'ours': '19 Blades', 'live': '21 Piercing'}); not changed (skill/class use would change)"
+  },
+  {
+   "Id_nb": "3_Bruadar_Speal",
+   "name": "Bruadar Speal",
+   "live_id": 63404,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 5.5,
+     "live": 5.8
+    },
+    "bonuses": {
+     "ours": {
+      "1": null,
+      "164": null,
+      "4": null,
+      "197": null,
+      "201": null,
+      "12": 9,
+      "204": null,
+      "14": 9,
+      "15": 9,
+      "13": null,
+      "17": null,
+      "18": null,
+      "19": null,
+      "90": 4
+     },
+     "live": {
+      "1": 15,
+      "164": 5,
+      "4": 15,
+      "197": 5,
+      "201": 6,
+      "12": null,
+      "204": 6,
+      "14": null,
+      "15": null,
+      "13": 1,
+      "17": 1,
+      "18": 1,
+      "19": 1,
+      "90": null
+     }
+    },
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "3_Destroyer_of_Dreams",
+   "name": "Destroyer of Dreams",
+   "live_id": 63407,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 5.5,
+     "live": 6.0
+    },
+    "bonuses": {
+     "ours": {
+      "1": 24,
+      "4": 24,
+      "164": null,
+      "201": null,
+      "75": 4,
+      "173": null,
+      "14": 9,
+      "13": null,
+      "17": null,
+      "18": null,
+      "19": null,
+      "148": null
+     },
+     "live": {
+      "1": 30,
+      "4": null,
+      "164": 5,
+      "201": 10,
+      "75": null,
+      "173": 4,
+      "14": 1,
+      "13": 1,
+      "17": 1,
+      "18": 1,
+      "19": 1,
+      "148": 10
+     }
+    },
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "Fine_Steel_Long_Sword_Hib",
+   "name": "Fine Steel Long Sword",
+   "live_id": 63410,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 3.4,
+     "live": 4.2
+    },
+    "bonuses": {
+     "ours": {
+      "4": 15,
+      "164": null,
+      "40": 5,
+      "72": 5,
+      "201": null,
+      "204": null,
+      "173": null,
+      "13": null,
+      "14": null,
+      "17": null,
+      "18": null,
+      "19": null
+     },
+     "live": {
+      "4": null,
+      "164": 5,
+      "40": null,
+      "72": null,
+      "201": 10,
+      "204": 10,
+      "173": 4,
+      "13": 1,
+      "14": 1,
+      "17": 1,
+      "18": 1,
+      "19": 1
+     }
+    },
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "Soul_Glimmer",
+   "name": "Soul Glimmer",
+   "live_id": 63411,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 2.4,
+     "live": 4.2
+    },
+    "bonuses": {
+     "ours": {
+      "1": null,
+      "2": 27,
+      "164": null,
+      "201": null,
+      "10": 56,
+      "74": 4,
+      "202": null,
+      "173": null,
+      "13": null,
+      "49": 4,
+      "17": null,
+      "18": null,
+      "19": null
+     },
+     "live": {
+      "1": 15,
+      "2": 15,
+      "164": 3,
+      "201": 10,
+      "10": null,
+      "74": null,
+      "202": 10,
+      "173": 4,
+      "13": 1,
+      "49": null,
+      "17": 1,
+      "18": 1,
+      "19": 1
+     }
+    },
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "Azure Crusher",
+   "name": "Azure Crusher",
+   "live_id": 63612,
+   "why": "object type differs ({'ours': '22 Large Weaponry', 'live': '20 Blunt'}); not changed (skill/class use would change)"
+  },
+  {
+   "Id_nb": "Gloom_Warder's_Spear",
+   "name": "Gloom Warder's Spear",
+   "live_id": 63415,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 4.5,
+     "live": 5.9
+    },
+    "bonuses": {
+     "ours": {
+      "1": 30,
+      "164": null,
+      "4": null,
+      "201": null,
+      "10": 40,
+      "204": null,
+      "173": null,
+      "13": null,
+      "17": 6,
+      "82": 5,
+      "18": null,
+      "19": null
+     },
+     "live": {
+      "1": 15,
+      "164": 3,
+      "4": 15,
+      "201": 10,
+      "10": null,
+      "204": 10,
+      "173": 4,
+      "13": 1,
+      "17": 1,
+      "82": null,
+      "18": 1,
+      "19": 1
+     }
+    },
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "3_Ghostly_Great_Falcata",
+   "name": "Ghostly Great Falcata",
+   "live_id": 63418,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 4.5,
+     "live": 6.0
+    },
+    "bonuses": {
+     "ours": {
+      "1": 30,
+      "164": null,
+      "4": null,
+      "200": null,
+      "201": null,
+      "10": 40,
+      "75": 5,
+      "204": null,
+      "13": null,
+      "17": null,
+      "18": 6,
+      "19": null
+     },
+     "live": {
+      "1": 15,
+      "164": 3,
+      "4": 15,
+      "200": 4,
+      "201": 10,
+      "10": null,
+      "75": null,
+      "204": 10,
+      "13": 1,
+      "17": 1,
+      "18": 1,
+      "19": 1
+     }
+    },
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "Dragonmight",
+   "name": "Dragonmight",
+   "live_id": 63637,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 4.2,
+     "live": 4.4
+    },
+    "object_type": {
+     "ours": "17 Left Axe",
+     "live": "13 Axe"
+    },
+    "bonuses": {
+     "ours": {
+      "1": 24,
+      "164": null,
+      "4": null,
+      "201": null,
+      "11": 9,
+      "204": null,
+      "173": null,
+      "13": null,
+      "15": 9,
+      "12": null,
+      "19": null,
+      "54": 4
+     },
+     "live": {
+      "1": 15,
+      "164": 3,
+      "4": 15,
+      "201": 10,
+      "11": 1,
+      "204": 10,
+      "173": 4,
+      "13": 1,
+      "15": null,
+      "12": 1,
+      "19": 1,
+      "54": null
+     }
+    },
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "Dragonfury",
+   "name": "Dragonfury",
+   "live_id": 63438,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 5.7,
+     "live": 6.0
+    },
+    "bonuses": {
+     "ours": {
+      "1": 24,
+      "164": null,
+      "201": null,
+      "11": null,
+      "12": 9,
+      "173": null,
+      "13": null,
+      "17": null,
+      "18": 9,
+      "19": null,
+      "52": 4,
+      "148": null
+     },
+     "live": {
+      "1": 30,
+      "164": 5,
+      "201": 10,
+      "11": 1,
+      "12": 1,
+      "173": 4,
+      "13": 1,
+      "17": 1,
+      "18": null,
+      "19": 1,
+      "52": null,
+      "148": 10
+     }
+    },
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "Dragonstorm",
+   "name": "Dragonstorm",
+   "live_id": 63439,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 5.8,
+     "live": 6.0
+    },
+    "bonuses": {
+     "ours": {
+      "1": 24,
+      "164": null,
+      "201": null,
+      "11": 9,
+      "12": null,
+      "173": null,
+      "13": null,
+      "16": 9,
+      "17": null,
+      "19": null,
+      "148": null,
+      "53": 4
+     },
+     "live": {
+      "1": 30,
+      "164": 5,
+      "201": 10,
+      "11": 1,
+      "12": 1,
+      "173": 4,
+      "13": 1,
+      "16": null,
+      "17": 1,
+      "19": 1,
+      "148": 10,
+      "53": null
+     }
+    },
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "Staff_of_Ageless_Power",
+   "name": "Staff of Ageless Power",
+   "live_id": 63441,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "bonuses": {
+     "ours": {
+      "2": 34,
+      "163": 3,
+      "196": null,
+      "6": 34,
+      "198": null,
+      "202": null,
+      "11": null,
+      "12": null,
+      "209": null,
+      "211": null,
+      "254": null
+     },
+     "live": {
+      "2": 15,
+      "163": null,
+      "196": 5,
+      "6": null,
+      "198": 4,
+      "202": 10,
+      "11": 1,
+      "12": 1,
+      "209": 10,
+      "211": 5,
+      "254": 10
+     }
+    },
+    "charges": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "Fine_Steel_Long_Sword_Mid",
+   "name": "Fine Steel Long Sword",
+   "live_id": 63444,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 3.3,
+     "live": 4.2
+    },
+    "bonuses": {
+     "ours": {
+      "4": 15,
+      "164": null,
+      "40": 5,
+      "201": null,
+      "11": null,
+      "204": null,
+      "173": null,
+      "13": null,
+      "12": null,
+      "17": null,
+      "19": null,
+      "52": 5
+     },
+     "live": {
+      "4": null,
+      "164": 5,
+      "40": null,
+      "201": 10,
+      "11": 1,
+      "204": 10,
+      "173": 4,
+      "13": 1,
+      "12": 1,
+      "17": 1,
+      "19": 1,
+      "52": null
+     }
+    },
+    "procs": {
+     "ours": 1,
+     "live": 2
+    }
+   }
+  },
+  {
+   "Id_nb": "Staff of the Icesplinter",
+   "name": "Staff of the Icesplinter",
+   "live_id": 63657,
+   "why": "object type differs ({'ours': '8 Staff', 'live': '28 Mauler Staff'}); not changed (skill/class use would change)"
+  },
+  {
+   "Id_nb": "Staff_of_Perfect_Incantation",
+   "name": "Staff of Perfect Incantation",
+   "live_id": 63461,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 4.0,
+     "live": 3.2
+    }
+   }
+  },
+  {
+   "Id_nb": "Dark_Knights_Fury",
+   "name": "Dark Knight's Fury",
+   "live_id": 63462,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 4.0,
+     "live": 3.0
+    }
+   }
+  },
+  {
+   "Id_nb": "Dragonfire",
+   "name": "Dragonfire",
+   "live_id": 63463,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 5.5,
+     "live": 6.0
+    }
+   }
+  },
+  {
+   "Id_nb": "Fine_Steel_Long_Sword_Alb",
+   "name": "Fine Steel Long Sword",
+   "live_id": 63470,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 3.2,
+     "live": 4.2
+    }
+   }
+  },
+  {
+   "Id_nb": "Virulent_Soul_Sapper",
+   "name": "Virulent Soul Sapper",
+   "live_id": 63472,
+   "why": "not changed: Atlas orb gear (own system, Atlas stats)",
+   "diffs": {
+    "speed": {
+     "ours": 3.0,
+     "live": 4.2
+    }
+   }
+  },
+  {
+   "Id_nb": "Conquering_Heretic_Stone_Render",
+   "name": "Conquering Heretic Stone Render",
+   "live_id": 64025,
+   "why": "object type differs ({'ours': '24 Flexible', 'live': '2 Crush'}); not changed (skill/class use would change)"
+  },
+  {
+   "Id_nb": "Conquering_Armsman_Stone_Render",
+   "name": "Conquering Armsman Stone Render",
+   "live_id": 64034,
+   "why": "object type differs ({'ours': '7 Polearm', 'live': '2 Crush'}); not changed (skill/class use would change)"
+  },
+  {
+   "Id_nb": "3Dragonsworn_Dagger_Hib",
+   "name": "Dragonsworn Dagger ",
+   "why": "damage type Type_Damage 3 Thrust never seen on live Blades (live: {'Slash': 346}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "alloy_hand_wrap",
+   "name": "Alloy Hand Wrap",
+   "why": "damage type Type_Damage 3 Thrust never seen on live Fist Wraps (live: {'Crush': 222}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "Anger_Lab_Hib",
+   "name": "Anger",
+   "why": "damage type Type_Damage 2 Slash never seen on live Blunt (live: {'Crush': 324}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "BlademasterDragonslayerFuarSteel",
+   "name": "Blademaster Dragonslayer Fuar Steel",
+   "why": "damage type Type_Damage 1 Crush never seen on live Sword (live: {'Slash': 402}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "BlademasterFuarSteel",
+   "name": "Blademaster Fuar Steel",
+   "why": "damage type Type_Damage 3 Thrust never seen on live Sword (live: {'Slash': 402}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "InfiltratorLaevusBlade",
+   "name": "Infiltrator Laevus Blade",
+   "why": "damage type Type_Damage 1 Crush never seen on live Slash (live: {'Slash': 328}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "Khertik`s Staff",
+   "name": "Khertik's Staff",
+   "why": "damage type Type_Damage 2 Slash never seen on live Staff (live: {'Crush': 1399, 'Thrust': 1}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "MercenaryLaevusBlade",
+   "name": "Mercenary Laevus Blade",
+   "why": "damage type Type_Damage 1 Crush never seen on live Slash (live: {'Slash': 328}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "ReaverDexteraBlade",
+   "name": "Reaver Dextera Blade",
+   "why": "damage type Type_Damage 2 Slash never seen on live Crush (live: {'Crush': 344}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "recruits_staff",
+   "name": "Recruit's Staff",
+   "why": "damage type Type_Damage 2 Slash never seen on live Staff (live: {'Crush': 1399, 'Thrust': 1}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "Spite_Lab_Mid",
+   "name": "Spite",
+   "why": "damage type Type_Damage 2 Slash never seen on live Hammer (live: {'Crush': 494}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "ThurisazBerserkerSword",
+   "name": "Thurisaz Berserker Sword",
+   "why": "damage type Type_Damage 1 Crush never seen on live Sword (live: {'Slash': 402}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "ThurisazBerserkerTwohandedSword",
+   "name": "Thurisaz Berserker Two-handed Sword",
+   "why": "damage type Type_Damage 1 Crush never seen on live Sword (live: {'Slash': 402}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "ThurisazHunterTwohandedSword",
+   "name": "Thurisaz Hunter Two-handed Sword",
+   "why": "damage type Type_Damage 1 Crush never seen on live Sword (live: {'Slash': 402}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "ThurisazSavageSword",
+   "name": "Thurisaz Savage Sword",
+   "why": "damage type Type_Damage 1 Crush never seen on live Sword (live: {'Slash': 402}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "ThurisazSavageTwohandedSword",
+   "name": "Thurisaz Savage Two-handed Sword",
+   "why": "damage type Type_Damage 1 Crush never seen on live Sword (live: {'Slash': 402}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "ThurisazThaneTwohandedSword",
+   "name": "Thurisaz Thane Two-handed Sword",
+   "why": "damage type Type_Damage 1 Crush never seen on live Sword (live: {'Slash': 402}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "ThurisazWarriorHammer",
+   "name": "Thurisaz Warrior Hammer",
+   "why": "damage type Type_Damage 2 Slash never seen on live Hammer (live: {'Crush': 494}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "ThurisazWarriorTwohandedHammer",
+   "name": "Thurisaz Warrior Two-handed Hammer",
+   "why": "damage type Type_Damage 2 Slash never seen on live Hammer (live: {'Crush': 494}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "Vexation",
+   "name": "Vexation",
+   "why": "damage type Type_Damage 2 Slash never seen on live Crush (live: {'Crush': 344}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "offline50_20260904_c43_s10_t19",
+   "name": "Offline level 50 Blademaster 19/10",
+   "why": "damage type Type_Damage 3 Thrust never seen on live Blades (live: {'Slash': 346}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "offline50_20260904_c44_s10_t19",
+   "name": "Offline level 50 Hero 19/10",
+   "why": "damage type Type_Damage 3 Thrust never seen on live Blades (live: {'Slash': 346}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "offline50_20260904_c45_s10_t19",
+   "name": "Offline level 50 Champion 19/10",
+   "why": "damage type Type_Damage 3 Thrust never seen on live Blades (live: {'Slash': 346}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "offline50_20260904_c46_s10_t19",
+   "name": "Offline level 50 Warden 19/10",
+   "why": "damage type Type_Damage 3 Thrust never seen on live Blades (live: {'Slash': 346}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "offline50_20260904_c47_s10_t19",
+   "name": "Offline level 50 Druid 19/10",
+   "why": "damage type Type_Damage 3 Thrust never seen on live Blades (live: {'Slash': 346}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "offline50_20260904_c49_s10_t19",
+   "name": "Offline level 50 Nightshade 19/10",
+   "why": "damage type Type_Damage 3 Thrust never seen on live Blades (live: {'Slash': 346}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "offline50_20260904_c50_s10_t19",
+   "name": "Offline level 50 Ranger 19/10",
+   "why": "damage type Type_Damage 3 Thrust never seen on live Blades (live: {'Slash': 346}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "cq_hib_cathbad_s_blade",
+   "name": "Cathbad's Blade",
+   "why": "damage type Type_Damage 1 Crush never seen on live Blades (live: {'Slash': 346}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "bounty_venomous_bard_hammer_hib",
+   "name": "Venomous Bard Hammer",
+   "why": "damage type Type_Damage 2 Slash never seen on live Blunt (live: {'Crush': 324}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "bounty_abagath_strider_sickle_hib",
+   "name": "Abagath Strider Sickle",
+   "why": "damage type Type_Damage 3 Thrust never seen on live Scythe (live: {'Slash': 167}); not changed (no live match)"
+  },
+  {
+   "Id_nb": "dolomite_hand_wrap_hib",
+   "name": "dolomite hand wrap",
+   "why": "damage type Type_Damage 3 Thrust never seen on live Fist Wraps (live: {'Crush': 222}); not changed (no live match)"
+  }
+ ]
+}

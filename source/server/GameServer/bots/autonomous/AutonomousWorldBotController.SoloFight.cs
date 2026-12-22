@@ -63,6 +63,17 @@ namespace DOL.GS
             return true;
         }
 
+        private static GameNPC[] SoloFleeAttackers(GameBot bot) =>
+            bot.attackComponent?.AttackerTracker?.Attackers?.OfType<GameNPC>()
+                .Where(npc => npc.IsAlive && npc is not GameBot && npc.Realm == eRealm.None && npc.CurrentRegionID == bot.CurrentRegionID &&
+                              npc.Brain is not IControlledBrain && bot.IsWithinRadius(npc, 2_000))
+                .ToArray() ?? [];
+
+        private static GameNPC[] SoloFleeNeighbors(GameBot bot) =>
+            bot.GetNPCsInRadius((ushort)AutonomousRouteThreatPolicy.ScanRadius)
+                .Where(npc => IsExperienceMonster(npc) && npc.IsAlive && npc.Brain is StandardMobBrain { AggroRange: > 0 })
+                .Take(24).ToArray();
+
         /// <summary>
         /// A solo bot losing a PvE fight badly breaks off and runs (AutonomousSoloFightReadiness.ShouldDisengage). Parties use
         /// TryGroupBreakOff. True consumes this turn.
@@ -72,10 +83,7 @@ namespace DOL.GS
             if (now < _nextSoloFleeTick || bot.Group != null || _groupDirective?.IsDynamic == true ||
                 AutonomousRealmRaid.GetView(bot.Group) != null || bot.IsCrowdControlled || !bot.IsAlive)
                 return false;
-            GameNPC[] foes = bot.attackComponent?.AttackerTracker?.Attackers?.OfType<GameNPC>()
-                .Where(npc => npc.IsAlive && npc is not GameBot && npc.Realm == eRealm.None && npc.CurrentRegionID == bot.CurrentRegionID &&
-                              npc.Brain is not IControlledBrain && bot.IsWithinRadius(npc, 2_000))
-                .ToArray() ?? [];
+            GameNPC[] foes = SoloFleeAttackers(bot);
             if (foes.Length == 0)
                 return false;
             bool canSelfHeal = bot.CharacterClass != null && BotPartyRoles.IsHealingClass((eCharacterClass)bot.CharacterClass.ID) &&
@@ -90,12 +98,7 @@ namespace DOL.GS
             if (zone == null || !nav.IsAvailable || !nav.HasNavmesh(zone))
                 return false;
             _nextSoloFleeTick = now + AutonomousSoloFightReadiness.FleeCooldownMilliseconds;
-            GameNPC[] others = bot.GetNPCsInRadius((ushort)AutonomousRouteThreatPolicy.ScanRadius)
-                .Where(npc => IsExperienceMonster(npc) && npc.IsAlive && npc.Brain is StandardMobBrain { AggroRange: > 0 })
-                .Take(24).ToArray();
-            brain.PrepareForTankPull();
-            if (!BackAwayFrom(bot, nav, zone, foes[0], foes, AutonomousRouteThreatPolicy.RangedMargin, others,
-                    AutonomousSoloFightReadiness.FleeRadius))
+            if (!BackAwayFrom(bot, nav, zone, foes[0], foes, AutonomousRouteThreatPolicy.RangedMargin, SoloFleeNeighbors(bot), brain))
             {
                 Log.Info($"AUTONOMOUS_SOLO_DISENGAGE bot={bot.Name} id={bot.DatabaseID} class=\"{bot.ClassName}\" level={bot.Level} result=no_way_out " +
                          $"hp={bot.HealthPercent} foes={foes.Length} foe=\"{foes[0].Name}\" foeLevel={foes[0].Level} foeHp={strongest} con={hardest} " +
@@ -130,16 +133,19 @@ namespace DOL.GS
                 _soloFleeUntilTick = 0;
                 return false;
             }
-            if (brain.HasAggro || bot.IsAttacking || bot.TargetObject != null)
-                brain.PrepareForTankPull();
-            if (!bot.IsMoving)
+            if (bot.IsMoving)
             {
-                // The first point was reached with the monster still on it: one more leg away.
+                if (brain.HasAggro || bot.IsAttacking || bot.TargetObject != null)
+                    brain.PrepareForTankPull();
+            }
+            else
+            {
+                // Recheck nearby monsters before the next leg. A blocked bot keeps its target and fights back.
                 IPathfindingMgr nav = PathfindingProvider.Instance;
-                GameNPC chaser = bot.attackComponent?.AttackerTracker?.Attackers?.OfType<GameNPC>().FirstOrDefault(npc => npc.IsAlive);
-                if (chaser == null || bot.CurrentZone == null || !nav.IsAvailable || !nav.HasNavmesh(bot.CurrentZone) ||
-                    !BackAwayFrom(bot, nav, bot.CurrentZone, chaser, [chaser], AutonomousRouteThreatPolicy.RangedMargin, [],
-                        AutonomousSoloFightReadiness.FleeRadius))
+                GameNPC[] foes = SoloFleeAttackers(bot);
+                if (foes.Length == 0 || bot.CurrentZone == null || !nav.IsAvailable || !nav.HasNavmesh(bot.CurrentZone) ||
+                    !BackAwayFrom(bot, nav, bot.CurrentZone, foes[0], foes, AutonomousRouteThreatPolicy.RangedMargin,
+                        SoloFleeNeighbors(bot), brain))
                 {
                     _soloFleeUntilTick = 0;
                     return false;

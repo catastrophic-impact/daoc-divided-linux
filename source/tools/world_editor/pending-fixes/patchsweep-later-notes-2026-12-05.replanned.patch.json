@@ -1,0 +1,117 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-05T13:53:48.699625+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Spell",
+   "key": "local-mauler-test-v1-67250",
+   "op": "update",
+   "before": {
+    "Duration": 60,
+    "RecastDelay": 20
+   },
+   "after": {
+    "Duration": 30,
+    "RecastDelay": 60
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-mauler-test-v1-67251",
+   "op": "update",
+   "before": {
+    "Duration": 60,
+    "RecastDelay": 20
+   },
+   "after": {
+    "Duration": 30,
+    "RecastDelay": 60
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-mauler-test-v1-67252",
+   "op": "update",
+   "before": {
+    "Duration": 60,
+    "RecastDelay": 20
+   },
+   "after": {
+    "Duration": 30,
+    "RecastDelay": 60
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-mauler-test-v1-67253",
+   "op": "update",
+   "before": {
+    "Duration": 60,
+    "RecastDelay": 20
+   },
+   "after": {
+    "Duration": 30,
+    "RecastDelay": 60
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66200",
+   "op": "update",
+   "before": {
+    "RecastDelay": 8
+   },
+   "after": {
+    "RecastDelay": 12
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66201",
+   "op": "update",
+   "before": {
+    "RecastDelay": 8
+   },
+   "after": {
+    "RecastDelay": 12
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66202",
+   "op": "update",
+   "before": {
+    "RecastDelay": 8
+   },
+   "after": {
+    "RecastDelay": 12
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75019",
+   "op": "update",
+   "before": {
+    "SharedTimerGroup": 75900
+   },
+   "after": {
+    "SharedTimerGroup": 75901
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77525",
+   "op": "update",
+   "before": {
+    "Damage": 110.0,
+    "Radius": 300
+   },
+   "after": {
+    "Damage": 54.6,
+    "Radius": 0
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

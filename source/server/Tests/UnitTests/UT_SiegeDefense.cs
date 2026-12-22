@@ -5,7 +5,7 @@ using NUnit.Framework;
 
 namespace DOL.UnitTests
 {
-    /// <summary>Siege Resistance (33%), the siege-protection songs (10-50%) and Memories of War (10% at 50).</summary>
+    /// <summary>Siege Resistance (33%), the siege-protection songs (10-50%) and Memories of War (20% at 50, patch 1.84).</summary>
     [TestFixture]
     public class UT_SiegeDefense
     {
@@ -20,12 +20,15 @@ namespace DOL.UnitTests
         }
 
         [Test]
-        public void MemoriesOfWarReachesTenPercentAtFifty()
+        public void MemoriesOfWarReachesTwentyPercentAtFifty()
         {
+            // Ability levels 1-10 are granted at character levels 41-50 (SpecXAbility, all three tank careers).
             var memories = new MemoriesOfWar(new DbAbility { KeyName = Abilities.MemoriesOfWar, Name = "Memories of War" }, 10);
-            Assert.That(memories.GetAmountForLevel(1), Is.EqualTo(1));
-            Assert.That(memories.GetAmountForLevel(10), Is.EqualTo(10));
-            Assert.That(memories.GetAmountForLevel(12), Is.EqualTo(10));
+            Assert.That(memories.GetAmountForLevel(0), Is.EqualTo(0));
+            Assert.That(memories.GetAmountForLevel(1), Is.EqualTo(2), "level 41");
+            Assert.That(memories.GetAmountForLevel(5), Is.EqualTo(10), "level 45");
+            Assert.That(memories.GetAmountForLevel(10), Is.EqualTo(20), "level 50: patch 1.84");
+            Assert.That(memories.GetAmountForLevel(12), Is.EqualTo(20));
         }
     }
 }

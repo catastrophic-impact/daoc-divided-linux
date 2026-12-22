@@ -143,9 +143,11 @@ namespace DOL.GS.RealmAbilities
 
     public class ModernDecimationTrap : ModernGroupRealmAbility
     {
-        public const int Lifetime = 600000;
+        // Live 1.119: 5-minute reuse at every rank, 5-second cast, and the trap only reacts to enemy realm players.
+        public const int Lifetime = 600000, CastMs = 5000;
         public ModernDecimationTrap(DbAbility ability, int level) : base(ability, level) { }
-        public override int GetReUseDelay(int rank) => 900;
+        public override bool LevelGated => true;
+        public override int GetReUseDelay(int rank) => 300;
         public static int Damage(int rank) => ModernRealmRanks.Value(rank, 300, 450, 600, 750, 900);
         public Spell BuildSpell(int rank) => new(new DbSpell { Name = "Decimation Trap", Type = eSpellType.DirectDamage.ToString(),
             Target = eSpellTarget.ENEMY.ToString(), Range = 350, Radius = 350, Damage = Damage(rank), DamageType = (int)eDamageType.Energy,
@@ -154,7 +156,7 @@ namespace DOL.GS.RealmAbilities
         {
             if (CannotUse(living) || living.IsCasting) return;
             int rank = Level;
-            ModernRealmCast.Begin(living, 2000, 7153, () => true, () =>
+            ModernRealmCast.Begin(living, CastMs, 7153, () => true, () =>
             {
                 var trap = new ModernDecimationTrapMine(BuildSpell(rank), GameLoop.GameLoopTime + Lifetime)
                 {
@@ -168,10 +170,18 @@ namespace DOL.GS.RealmAbilities
         }
         public override void AddEffectsInfo(IList<string> list)
         {
-            list.Add("2-second uninterruptible cast; moving or crowd control cancels it.");
-            list.Add("Places a trap that detonates on the first enemy within 350, dealing 300/450/600/750/900 energy damage in a 350 radius.");
+            list.Add("5-second uninterruptible cast; moving or crowd control cancels it. Reuse: 5 minutes.");
+            list.Add("Places a trap that detonates on the first enemy realm player within 350 (monsters are ignored), dealing 300/450/600/750/900 energy damage in a 350 radius.");
             list.Add("The trap lasts 10 minutes or until it detonates.");
         }
+    }
+
+    // The blast skips monsters as well (1.119): only players and gamebots in the radius take damage.
+    public class ModernDecimationDamage : ModernRealmDamage
+    {
+        public ModernDecimationDamage(GameLiving caster, Spell spell) : base(caster, spell) { }
+        public static bool Counts(GameLiving target) => target is GamePlayer or GameBot;
+        public override List<GameLiving> SelectTargets(GameObject castTarget) => base.SelectTargets(castTarget).Where(Counts).ToList();
     }
 
     public class ModernDecimationTrapMine : GameMine
@@ -190,8 +200,9 @@ namespace DOL.GS.RealmAbilities
         {
             foreach (GamePlayer player in trap.GetPlayersInRadius((ushort)radius))
                 if (player.IsAlive && GameServer.ServerRules.IsAllowedToAttack(caster, player, true)) return player;
+            // Gamebots live in the NPC collection but count as players; monsters, guards and pets do not spring it.
             foreach (GameNPC npc in trap.GetNPCsInRadius((ushort)radius))
-                if (npc is not GameMine && npc.IsAlive && GameServer.ServerRules.IsAllowedToAttack(caster, npc, true)) return npc;
+                if (npc is GameBot && npc.IsAlive && GameServer.ServerRules.IsAllowedToAttack(caster, npc, true)) return npc;
             return null;
         }
         public override void Think()
@@ -205,7 +216,7 @@ namespace DOL.GS.RealmAbilities
             GameLiving target = FindTrigger(trap.Owner, trap, (int)trap.Spell.Radius);
             if (target == null) return;
             // Damage is centered on the enemy that sprang the trap, through the normal resist and combat pipeline.
-            new ModernRealmDamage(trap.Owner, trap.Spell).StartSpell(target);
+            new ModernDecimationDamage(trap.Owner, trap.Spell).StartSpell(target);
             trap.Die(trap);
         }
         public override void KillFSM() { }
@@ -317,6 +328,7 @@ namespace DOL.GS.RealmAbilities
     {
         public const int Range = 2000, BuffDuration = 1200000;
         public ModernDivineIntervention(DbAbility ability, int level) : base(ability, level) { }
+        public override bool LevelGated => true;
         public static int Pool(int rank) => ModernRealmRanks.Value(rank, 1000, 1500, 2000, 2500, 3000);
         public override void Execute(GameLiving living)
         {

@@ -1,0 +1,52 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-04T22:44:04.935759+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Mob",
+   "key": "cl15-blood-weapons-alb",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60164924
+   },
+   "after": {
+    "NPCTemplateID": -1
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "cl15-blood-weapons-mid",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60162268
+   },
+   "after": {
+    "NPCTemplateID": -1
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "cl15-blood-weapons-hib",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60162201
+   },
+   "after": {
+    "NPCTemplateID": -1
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "0499de58-e4c9-4849-8fd5-da0b98739f78",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60167153
+   },
+   "after": {
+    "NPCTemplateID": -1
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

@@ -64,6 +64,9 @@ namespace DOL.GS {
                 bool named = context.IsNamed;
                 bool frontier = context.IsFrontier;
                 double chance = rules.BaseChance + ((killedcon < 0 ? killedcon + 1 : killedcon) * rules.ChancePerCon);
+                // named and epic mobs roll quality as if they conned higher (loot-rules NamedQualityConBonus); the drop
+                // chance above still uses the real con
+                int qualityCon = killedcon + (named ? rules.NamedQualityConBonus : 0);
 
                 //chance = 100;
 
@@ -76,12 +79,13 @@ namespace DOL.GS {
                     if (mob is GameEpicNPC)
                         maxDropCap *= rules.EpicBattlegroupDropMultiplier;
                     chance = rules.Scale(rules.BattlegroupChance, named, frontier);
+                    double legacyBgChance = rules.WithXpRate(chance, XpRateOf(owner));
 
                     if (rules.PersonalLoot)
                     {
                         // each member in sight of the mob rolls for an item of their own class (owner 2026-11-05)
                         var inSight = bg.Members.Keys.OfType<GamePlayer>().Where(member => member.GetDistance(mob) <= WorldMgr.VISIBILITY_DISTANCE);
-                        RollPersonal(inSight, chance, maxDropCap, 0, mob, killedcon, loot, rules);
+                        RollPersonal(inSight, chance, maxDropCap, 0, mob, qualityCon, loot, rules);
                         return loot;
                     }
 
@@ -91,10 +95,10 @@ namespace DOL.GS {
                         if(bgMember.GetDistance(owner) > WorldMgr.VISIBILITY_DISTANCE)
                             continue;
                         
-                        if (RollDropChance(chance) && numDrops < maxDropCap)
+                        if (RollDropChance(legacyBgChance) && numDrops < maxDropCap)
                         {
                             classForLoot = GetRandomClassFromBattlegroup(bg);
-                            var item = GenerateItemTemplate(owner, classForLoot, (byte)(mob.Level + 1), killedcon);
+                            var item = GenerateItemTemplate(owner, classForLoot, (byte)(mob.Level + 1), qualityCon);
                             loot.AddFixed(item, 1);
                             numDrops++;
                         }
@@ -115,7 +119,7 @@ namespace DOL.GS {
                     if (rules.PersonalLoot)
                     {
                         // each member in sight of the mob rolls for an item of their own class (owner 2026-11-05)
-                        RollPersonal(context.Participants, chance, (int)MaxDropCap, guaranteedDrop, mob, killedcon, loot, rules);
+                        RollPersonal(context.Participants, chance, (int)MaxDropCap, guaranteedDrop, mob, qualityCon, loot, rules);
                         return loot;
                     }
 
@@ -125,11 +129,11 @@ namespace DOL.GS {
                     {
                         if(groupPlayer.GetDistance(owner) > WorldMgr.VISIBILITY_DISTANCE)
                             continue;
-                        
-                        if (RollDropChance(chance) && numDrops < MaxDropCap)
+
+                        if (RollDropChance(rules.WithXpRate(chance, XpRateOf(groupPlayer))) && numDrops < MaxDropCap)
                         {
                             classForLoot = GetRandomClassFromGroup(owner.Group);
-                            var item = GenerateItemTemplate(owner, classForLoot, (byte)(mob.Level + 1), killedcon);
+                            var item = GenerateItemTemplate(owner, classForLoot, (byte)(mob.Level + 1), qualityCon);
                             loot.AddFixed(item, 1);
                             numDrops++;
                         }
@@ -139,7 +143,7 @@ namespace DOL.GS {
                     if (numDrops < MaxDropCap && guaranteedDrop > 0)
                     {
                         classForLoot = GetRandomClassFromGroup(owner.Group);
-                        var item = GenerateItemTemplate(owner, classForLoot, (byte)(mob.Level + 1), killedcon);
+                        var item = GenerateItemTemplate(owner, classForLoot, (byte)(mob.Level + 1), qualityCon);
                         loot.AddFixed(item, 1);
                     }
 
@@ -155,10 +159,12 @@ namespace DOL.GS {
                     }
 
                     chance = rules.Scale(chance + rules.SoloBonus, named, frontier); //solo drop bonus
+                    chance = rules.WithXpRate(chance, XpRateOf(owner));
 
                     if (RollWithBadLuck(owner, chance, rules))
                     {
-                        DbItemTemplate item = GenerateItemTemplate(owner, classForLoot, (byte)(mob.Level + 1), killedcon, false);
+                        // quality from the real con, as group drops get (2026-11-15: solo drops kept a random -3..+3 con)
+                        DbItemTemplate item = GenerateItemTemplate(owner, classForLoot, (byte)(mob.Level + 1), qualityCon);
                         loot.AddFixed(item, 1, owner);
                     }
                     //tmp.GenerateItemQuality(killedcon);
@@ -207,14 +213,22 @@ namespace DOL.GS {
         /// <summary>Percent added to this participant's next roll for the rolls they missed (phase 5 bad-luck protection).</summary>
         public const string BadLuckProperty = "LOOT_RANDOM_ITEM_BAD_LUCK";
 
-        public static double BadLuck(GameLiving participant) => participant?.TempProperties.GetProperty<double>(BadLuckProperty) ?? 0;
+        public static double BadLuck(GameLiving participant)
+        {
+            if (participant == null)
+                return 0;
+            if (participant is GamePlayer player)
+                LootBadLuckStore.EnsureLoaded(player);
+            return participant.TempProperties.GetProperty<double>(BadLuckProperty);
+        }
 
         /// <summary>One roll with the participant's bad-luck bonus: a hit clears it, a miss adds BadLuckStep (up to BadLuckMax).</summary>
         protected bool RollWithBadLuck(GameLiving participant, double chance, RandomItemLootRules rules)
         {
             double bonus = rules.BadLuckStep > 0 ? BadLuck(participant) : 0;
             bool hit = RollDropChance(Math.Min(100, chance + bonus));
-            if (rules.BadLuckStep > 0 && participant != null)
+            // a simulation (/mob viewloot sim) uses the bonus but never moves it: it is the character's real, saved value
+            if (rules.BadLuckStep > 0 && participant != null && !LootSimulator.IsSimulating)
             {
                 participant.TempProperties.SetProperty(BadLuckProperty,
                     hit ? 0.0 : Math.Min(rules.BadLuckMax, bonus + rules.BadLuckStep));
@@ -237,15 +251,16 @@ namespace DOL.GS {
 
             foreach (GameLiving member in order)
             {
+                double memberChance = rules.WithXpRate(chance, XpRateOf(member));
                 if (drops >= cap)
                 {
                     // past the cap a roll still happens (it always did), but can neither drop nor count as bad luck
-                    RollDropChance(chance);
+                    RollDropChance(memberChance);
                     empty.Add(member);
                     continue;
                 }
 
-                if (RollWithBadLuck(member, chance, rules))
+                if (RollWithBadLuck(member, memberChance, rules))
                 {
                     loot.AddFixed(GenerateItemTemplate(member, GetLootClass(member), lootLevel, killedcon), 1, member);
                     drops++;
@@ -257,10 +272,32 @@ namespace DOL.GS {
             if (drops < cap && guaranteed > 0 && empty.Count > 0)
             {
                 GameLiving lucky = empty[Util.Random(empty.Count - 1)];
-                if (rules.BadLuckStep > 0)
+                if (rules.BadLuckStep > 0 && !LootSimulator.IsSimulating)
                     lucky.TempProperties.SetProperty(BadLuckProperty, 0.0);
                 loot.AddFixed(GenerateItemTemplate(lucky, GetLootClass(lucky), lootLevel, killedcon), 1, lucky);
             }
+        }
+
+        /// <summary>
+        /// The experience rate this roller's kills use: xp_rate / xp_rate_by_level for players, bot_xp_rate /
+        /// bot_xp_rate_by_level for autonomous gamebots, xp_rate for companions; times rvr_zones_xp_rate in RvR zones.
+        /// </summary>
+        protected virtual double XpRateOf(GameLiving roller) => KillXpRate(roller);
+
+        public static double KillXpRate(GameLiving roller)
+        {
+            if (roller == null)
+                return 1.0;
+            bool rvr = roller.CurrentRegion?.IsRvR == true || roller.CurrentZone?.IsRvR == true;
+            double rate = roller switch
+            {
+                GamePlayer player => LevelRangeXpRates.PlayerRate(player.Level),
+                GameBot { IsAutonomousWorldBot: true } bot => LevelRangeXpRates.BotRate(bot.Level),
+                _ => ServerProperties.Properties.XP_RATE,
+            };
+            if (rvr)
+                rate *= ServerProperties.Properties.RvR_XP_RATE;
+            return rate;
         }
 
         public static GameLiving ResolveEquipmentLootOwner(GameObject killer) => LootContext.ResolveOwner(killer);
@@ -281,9 +318,10 @@ namespace DOL.GS {
             DbItemTemplate item = null;
                 
                 
-            GeneratedUniqueItem tmp = AtlasROGManager.GenerateMonsterLootROG(owner.Realm, classForLoot, lootLevel, owner.CurrentZone?.IsOF ?? false);
-            if (adjustQuality)
-                tmp.GenerateItemQuality(killedcon);
+            // with adjustQuality the item's quality comes from the kill's con before its bonuses are rolled, so the
+            // ToA chance (loot-rules ToaChancePerQuality) and the bonus budget both see the real quality
+            GeneratedUniqueItem tmp = AtlasROGManager.GenerateMonsterLootROG(owner.Realm, classForLoot, lootLevel, owner.CurrentZone?.IsOF ?? false,
+                adjustQuality ? killedcon : null);
             //tmp.CapUtility(mob.Level + 1);
             item = tmp;
             item.MaxCount = 1;

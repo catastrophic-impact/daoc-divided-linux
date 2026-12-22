@@ -1,0 +1,149 @@
+[
+ {
+  "table": "Mob",
+  "key": "alb_100014960",
+  "set": {
+   "X": 348310,
+   "Y": 582018
+  },
+  "why": "sobekite khu rager r30 in a mesh hole: (348316,582012,8523) -> (348310, 582018, 8523), 8 sideways, +0 up (DR-622, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "mid_100014960",
+  "set": {
+   "X": 348310,
+   "Y": 582018
+  },
+  "why": "sobekite khu rager r73 in a mesh hole: (348316,582012,8523) -> (348310, 582018, 8523), 8 sideways, +0 up (DR-622, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "100014960",
+  "set": {
+   "X": 348310,
+   "Y": 582018
+  },
+  "why": "sobekite khu rager r130 in a mesh hole: (348316,582012,8523) -> (348310, 582018, 8523), 8 sideways, +0 up (DR-622, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "alb_100007109",
+  "set": {
+   "Z": 9693
+  },
+  "why": "siam-he devotee r30 flat import height 10855, ground 1,150-1,270 below: (480333,566761,10855) -> (480333, 566761, 9693), 0 sideways, -1162 up (DR-622, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "alb_100010012",
+  "set": {
+   "Z": 9673
+  },
+  "why": "siam-he devotee r30 flat import height 10855, ground 1,150-1,270 below: (492778,575593,10855) -> (492778, 575593, 9673), 0 sideways, -1182 up (DR-622, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "alb_100014335",
+  "set": {
+   "Z": 9594
+  },
+  "why": "siam-he devotee r30 flat import height 10855, ground 1,150-1,270 below: (481441,574369,10855) -> (481441, 574369, 9594), 0 sideways, -1261 up (DR-622, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "alb_100015206",
+  "set": {
+   "Z": 9647
+  },
+  "why": "siam-he devotee r30 flat import height 10855, ground 1,150-1,270 below: (481020,566408,10855) -> (481020, 566408, 9647), 0 sideways, -1208 up (DR-622, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "alb_100016551",
+  "set": {
+   "Z": 9594
+  },
+  "why": "siam-he devotee r30 flat import height 10855, ground 1,150-1,270 below: (490755,572293,10855) -> (490755, 572293, 9594), 0 sideways, -1261 up (DR-622, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "mid_100007109",
+  "set": {
+   "Z": 9693
+  },
+  "why": "siam-he devotee r73 flat import height 10855, ground 1,150-1,270 below: (480333,566761,10855) -> (480333, 566761, 9693), 0 sideways, -1162 up (DR-622, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "mid_100010012",
+  "set": {
+   "Z": 9673
+  },
+  "why": "siam-he devotee r73 flat import height 10855, ground 1,150-1,270 below: (492778,575593,10855) -> (492778, 575593, 9673), 0 sideways, -1182 up (DR-622, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "mid_100014335",
+  "set": {
+   "Z": 9594
+  },
+  "why": "siam-he devotee r73 flat import height 10855, ground 1,150-1,270 below: (481441,574369,10855) -> (481441, 574369, 9594), 0 sideways, -1261 up (DR-622, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "mid_100015206",
+  "set": {
+   "Z": 9647
+  },
+  "why": "siam-he devotee r73 flat import height 10855, ground 1,150-1,270 below: (481020,566408,10855) -> (481020, 566408, 9647), 0 sideways, -1208 up (DR-622, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "mid_100016551",
+  "set": {
+   "Z": 9594
+  },
+  "why": "siam-he devotee r73 flat import height 10855, ground 1,150-1,270 below: (490755,572293,10855) -> (490755, 572293, 9594), 0 sideways, -1261 up (DR-622, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "100007109",
+  "set": {
+   "Z": 9693
+  },
+  "why": "siam-he devotee r130 flat import height 10855, ground 1,150-1,270 below: (480333,566761,10855) -> (480333, 566761, 9693), 0 sideways, -1162 up (DR-622, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "100010012",
+  "set": {
+   "Z": 9673
+  },
+  "why": "siam-he devotee r130 flat import height 10855, ground 1,150-1,270 below: (492778,575593,10855) -> (492778, 575593, 9673), 0 sideways, -1182 up (DR-622, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "100014335",
+  "set": {
+   "Z": 9594
+  },
+  "why": "siam-he devotee r130 flat import height 10855, ground 1,150-1,270 below: (481441,574369,10855) -> (481441, 574369, 9594), 0 sideways, -1261 up (DR-622, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "100015206",
+  "set": {
+   "Z": 9647
+  },
+  "why": "siam-he devotee r130 flat import height 10855, ground 1,150-1,270 below: (481020,566408,10855) -> (481020, 566408, 9647), 0 sideways, -1208 up (DR-622, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "100016551",
+  "set": {
+   "Z": 9594
+  },
+  "why": "siam-he devotee r130 flat import height 10855, ground 1,150-1,270 below: (490755,572293,10855) -> (490755, 572293, 9594), 0 sideways, -1261 up (DR-622, old spot is off the mesh)"
+ }
+]

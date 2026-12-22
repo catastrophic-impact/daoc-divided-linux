@@ -39,6 +39,34 @@ namespace DOL.UnitTests
         }
 
         [Test]
+        public void APartialWarbandDepartureNeverLeavesTheLeaderBehind()
+        {
+            // DR-538: members rode into Emain alone while their leader staged at Svasud Faste.
+            Assert.That(AutonomousFrontierTransport.PartialDepartureKeepsLeader(true, false), Is.False);
+            Assert.That(AutonomousFrontierTransport.PartialDepartureKeepsLeader(true, true), Is.True);
+            Assert.That(AutonomousFrontierTransport.PartialDepartureKeepsLeader(false, false), Is.True, "solo or no bot leader");
+        }
+
+        [Test]
+        public void APorterRequestToAnotherRegionIsStaleWhileTheGroupAssembles()
+        {
+            var emain = AutonomousFrontierTransport.Destination(eRealm.Midgard, 200);
+            var home = AutonomousFrontierTransport.Destination(eRealm.Midgard, 100);
+            Assert.That(AutonomousFrontierTransport.IsStaleForRendezvous(emain, 100), Is.True, "solo plan left over");
+            Assert.That(AutonomousFrontierTransport.IsStaleForRendezvous(home, 100), Is.False, "riding home to the rendezvous");
+            Assert.That(AutonomousFrontierTransport.IsStaleForRendezvous(null, 100), Is.False);
+        }
+
+        [Test]
+        public void AMemberInTheWrongFrontierRidesThePorterToItsGroup()
+        {
+            Assert.That(AutonomousFrontierTransport.ShouldRidePorterToGroup(200, 100), Is.True, "Midgarder in Emain, group at Svasud");
+            Assert.That(AutonomousFrontierTransport.ShouldRidePorterToGroup(100, 100), Is.False, "same region");
+            Assert.That(AutonomousFrontierTransport.ShouldRidePorterToGroup(101, 100), Is.False, "capital walks out");
+            Assert.That(AutonomousFrontierTransport.ShouldRidePorterToGroup(200, 101), Is.False, "group outside the frontiers");
+        }
+
+        [Test]
         public void PooledForcedPartiesKeepTheFinalFourRule()
         {
             Assert.That(AutonomousBotGroupCoordinator.ForcedPartyCanUseFinalFour(4, 4), Is.True);

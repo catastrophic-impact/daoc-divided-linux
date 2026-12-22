@@ -1,0 +1,38 @@
+[
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 67115
+  },
+  "set": {
+   "Damage": 7
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 67116
+  },
+  "set": {
+   "Damage": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 67117
+  },
+  "set": {
+   "Damage": 21
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 67118
+  },
+  "set": {
+   "Damage": 28
+  }
+ }
+]

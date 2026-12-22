@@ -157,6 +157,12 @@ namespace DOL.GS
         public int MaxFollowDistance { get; private set; }
         public string PathID { get; set; }
         public PathPoint CurrentPathPoint { get; set; }
+        /// <summary>
+        /// Offline DAoC: the first point of a path built in code (MovementMgr.CreatePath) for a scripted boss's patrol, set by
+        /// <see cref="SetScriptedPath"/>. Upstream OpenDAoC-Core lets such a CurrentPathPoint drive the patrol state on its own
+        /// (its path rework); here a scripted path counts as a path the brain patrols, like a database PathID.
+        /// </summary>
+        public PathPoint ScriptedPath { get; private set; }
         public bool IsReturningToSpawnPoint { get; private set; }
         public int RoamingRange { get; set; }
         public long MovementStartTick { get; set; }
@@ -169,7 +175,15 @@ namespace DOL.GS
         public bool IsDestinationValid { get; private set; }
         public bool IsAtDestination => !IsDestinationValid || (_destination - _ownerPosition).LengthSquared() < 1.0f;
         public bool CanRoam => Properties.ALLOW_ROAM && RoamingRange > 0 && !CanMoveOnPath;
-        public bool CanMoveOnPath => !string.IsNullOrEmpty(PathID);
+        public bool CanMoveOnPath => !string.IsNullOrEmpty(PathID) || ScriptedPath != null;
+
+        /// <summary>Patrols <paramref name="first"/> (a chain from MovementMgr.CreatePath, not shared with another NPC) from its
+        /// first point; null clears it.</summary>
+        public void SetScriptedPath(PathPoint first)
+        {
+            ScriptedPath = first;
+            CurrentPathPoint = first;
+        }
         public double HorizontalVelocityForClient { get; private set; }
         public bool HasActiveResetHeadingAction => _resetHeadingAction != null && _resetHeadingAction.IsAlive;
         public ref Vector3 DestinationForClient => ref _destinationForClient;
@@ -310,6 +324,9 @@ namespace DOL.GS
             $"state={_movementState} speed={CurrentSpeed} dest={_destination.X:0},{_destination.Y:0},{_destination.Z:0} " +
             $"casting={Owner.IsCasting} combat={Owner.InCombat} {_pathfinder.DescribeRoute()}";
 
+        /// <summary>A movement order was given and the mover has not taken it yet (diagnostics).</summary>
+        public bool HasPendingMoveRequest => IsFlagSet(MovementState.Request);
+
         /// <summary>The pathfinder's last result (diagnostics).</summary>
         public PathfindingStatus LastPathfindingStatus => _pathfinder.PathfindingStatus;
 
@@ -368,6 +385,9 @@ namespace DOL.GS
 
             // Move to the first path point if we don't have any.
             // Otherwise and if we're not currently moving on path, move to the previous one (current path point if none).
+            if (CurrentPathPoint == null && ScriptedPath != null)
+                CurrentPathPoint = ScriptedPath; // a scripted patrol starts again from its first point (death clears the current one)
+
             if (CurrentPathPoint == null)
             {
                 if (PathID == null)
@@ -378,7 +398,11 @@ namespace DOL.GS
                     return;
                 }
 
-                CurrentPathPoint = MovementMgr.LoadPath(PathID);
+                // Keep patrol paths are stored relative to their keep piece, so the plain loader would place them
+                // at the world origin; a patrol guard restarts from its group's path instead.
+                CurrentPathPoint = Owner is DOL.GS.Keeps.GameKeepGuard { PatrolGroup.PatrolPath: not null } patrolGuard
+                    ? patrolGuard.PatrolGroup.PatrolPath
+                    : MovementMgr.LoadPath(PathID);
 
                 if (CurrentPathPoint == null)
                 {
@@ -389,7 +413,7 @@ namespace DOL.GS
                 }
 
                 SetFlag(MovementState.OnPath);
-                PathTo(new(CurrentPathPoint.X, CurrentPathPoint.Y, CurrentPathPoint.Z), Math.Min(_moveOnPathSpeed, CurrentPathPoint.MaxSpeed));
+                MoveToPathPoint(new(CurrentPathPoint.X, CurrentPathPoint.Y, CurrentPathPoint.Z), Math.Min(_moveOnPathSpeed, CurrentPathPoint.MaxSpeed));
                 return;
             }
             else if (!IsFlagSet(MovementState.OnPath))
@@ -410,7 +434,7 @@ namespace DOL.GS
                 else if (CurrentPathPoint.Prev != null)
                     CurrentPathPoint = CurrentPathPoint.Prev;
 
-                PathTo(new(CurrentPathPoint.X, CurrentPathPoint.Y, CurrentPathPoint.Z), Owner.MaxSpeed);
+                MoveToPathPoint(new(CurrentPathPoint.X, CurrentPathPoint.Y, CurrentPathPoint.Z), Owner.MaxSpeed);
             }
             else if (log.IsErrorEnabled)
                 log.Error($"Called {nameof(MoveOnPath)} but both {nameof(CurrentPathPoint)} and {nameof(MovementState.OnPath)} are already set. (NPC: {Owner})");
@@ -457,7 +481,8 @@ namespace DOL.GS
 
             int maxRoamingRadius = Owner.RoamingRange;
 
-            if (Owner.CurrentZone.IsPathfindingEnabled && !Pathfinder.IsBelowAtlantisSea(Owner.CurrentZone.ID, (int) Owner.SpawnPoint.Z))
+            if (Owner.CurrentZone.IsPathfindingEnabled && !Pathfinder.IsBelowAtlantisSea(Owner.CurrentZone.ID, (int) Owner.SpawnPoint.Z) &&
+                (Owner is GameBot || !Pathfinder.IsWaterSpawn(Owner.CurrentZone, (int) Owner.SpawnPoint.X, (int) Owner.SpawnPoint.Y, (int) Owner.SpawnPoint.Z)))
             {
                 EDtPolyFlags[] filters = PathfindingProvider.Instance.DefaultFilters;
                 Vector3? target = PathfindingProvider.Instance.GetRandomPoint(Owner.CurrentZone, new(Owner.SpawnPoint.X, Owner.SpawnPoint.Y, Owner.SpawnPoint.Z), maxRoamingRadius, filters);
@@ -709,6 +734,24 @@ namespace DOL.GS
 
             Zone zone = Owner.CurrentZone;
 
+            // DR-423: the Atlantis sea is meshed as a flat sheet on the surface, so a bot there swims straight to and
+            // from anything under it; from land it first walks to the water above the place. Pets too (DR-624).
+            if (BotSeaSwim.Applies(Owner))
+            {
+                switch (BotSeaSwim.Choose(zone, Owner, _ownerPosition, destination))
+                {
+                    case BotSeaSwim.Route.Straight:
+                        ClearAutonomousPathFailure();
+                        FallbackToWalk(this, destination, speed);
+                        return;
+                    case BotSeaSwim.Route.SurfaceAbove:
+                        Vector3 surface = BotSeaSwim.SurfaceAbove(destination);
+                        if (PathfindingProvider.Instance.TrySnapToMesh(zone, ref surface, BotSeaSwim.SurfaceSnapDistance))
+                            destination = surface;
+                        break;
+                }
+            }
+
             if (!_pathfinder.ShouldPath(zone, destination))
             {
                 if (IsPersistentAutonomous(this))
@@ -756,8 +799,11 @@ namespace DOL.GS
                     PathToInternal(destination, speed, false);
                     break;
                 }
+                // DR-474: companions following a player get the same repair. A straight walk out of a zone with no
+                // mesh, or across a zone border, can leave them off the mesh, and a failed path then paused them for good.
                 case PathfindingStatus.NoPathFound when allowFloorRepair &&
-                    Owner is GameBot { IsAutonomousWorldBot: true, IsOnStableMasterRoute: false, InCombat: false }:
+                    Owner is GameBot { IsOnStableMasterRoute: false, InCombat: false } repairBot &&
+                    (repairBot.IsAutonomousWorldBot || repairBot.IsTemporaryGroupHelper):
                 {
                     // Only a failed path triggers these two bounded lookups.
                     // Old mob/bind Z and interrupted slope movement can leave a
@@ -1063,7 +1109,10 @@ namespace DOL.GS
             }
 
             // Snap the destination to the mesh with a generous search distance. Use the follow target's position as a fallback.
-            if (!TrySnapToMesh(ref destination))
+            // DR-030: not for an NPC that never paths (a sea or river monster, a flyer): it swims straight to its target.
+            // The Atlantis seas are meshed as a sheet on the surface, and the snap put a sea-floor fight's chase
+            // destination up on it (a triton zenes at z3912 chasing a player at z3912 swam to z7997).
+            if (!_pathfinder.MovesOffMesh(Owner.CurrentZone) && !TrySnapToMesh(ref destination))
             {
                 destination = targetPos;
                 TrySnapToMesh(ref destination);
@@ -1180,6 +1229,19 @@ namespace DOL.GS
             }
         }
 
+        /// <summary>
+        /// Keep patrol points are placed by hand around keep and tower walls, which are not in the zone navmesh, and
+        /// sit at the keep piece's height rather than on the ground the mesh knows; routing them through the mesh
+        /// left tower patrols standing still. Patrol guards walk straight from point to point, as before navmeshes.
+        /// </summary>
+        private void MoveToPathPoint(Vector3 point, short speed)
+        {
+            if (Owner is DOL.GS.Keeps.GameKeepGuard { PatrolGroup: not null })
+                WalkTo(point, speed);
+            else
+                PathTo(point, speed);
+        }
+
         private void MoveToNextPathPoint()
         {
             PathPoint oldPathPoint = CurrentPathPoint;
@@ -1216,7 +1278,7 @@ namespace DOL.GS
             oldPathPoint.FiredFlag = !oldPathPoint.FiredFlag;
 
             if (CurrentPathPoint != null)
-                PathTo(new(CurrentPathPoint.X, CurrentPathPoint.Y, CurrentPathPoint.Z), Math.Min(_moveOnPathSpeed, CurrentPathPoint.MaxSpeed));
+                MoveToPathPoint(new(CurrentPathPoint.X, CurrentPathPoint.Y, CurrentPathPoint.Z), Math.Min(_moveOnPathSpeed, CurrentPathPoint.MaxSpeed));
             else
                 StopMovingOnPath();
         }

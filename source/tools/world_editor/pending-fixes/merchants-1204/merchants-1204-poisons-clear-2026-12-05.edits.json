@@ -1,0 +1,2359 @@
+[
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-000",
+  "why": "minor_lethal_poison on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-001",
+  "why": "minor_weakening_poison on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-002",
+  "why": "minor_imbalancing_poison on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-003",
+  "why": "minor_infectious_serum on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-004",
+  "why": "lesser_lethal_poison on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-005",
+  "why": "lesser_weakening_poison on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-006",
+  "why": "lesser_imbalancing_poison on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-007",
+  "why": "lethal_poison on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-008",
+  "why": "major_weakening_poison on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-009",
+  "why": "major_imbalancing_poison on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-010",
+  "why": "major_lethal_poison on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-011",
+  "why": "lesser_infectious_serum on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-012",
+  "why": "greater_weakening_poison on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-013",
+  "why": "greater_imbalancing_poison on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-014",
+  "why": "greater_lethal_poison on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-015",
+  "why": "minor_enervating_poison on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-016",
+  "why": "minor_crippling_poison on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-017",
+  "why": "minor_lethal_venom on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-018",
+  "why": "infectious_serum on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-019",
+  "why": "lesser_crippling_poison on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-020",
+  "why": "lesser_enervating_poison on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-021",
+  "why": "lesser_lethal_venom on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-022",
+  "why": "major_crippling_poison on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-023",
+  "why": "major_lethal_venom on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-024",
+  "why": "major_enervating_poison on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-025",
+  "why": "major_infectious_serum on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-026",
+  "why": "greater_lethal_venom on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-027",
+  "why": "greater_crippling_poison on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-028",
+  "why": "insidious_lethal_venom on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-029",
+  "why": "greater_enervating_poison on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-030",
+  "why": "greater_infectious_serum on list 0797b3bc-bd94-45b1-813a-6d28deddf5aa: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-000",
+  "why": "minor_lethal_poison3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-001",
+  "why": "minor_weakening_poison3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-002",
+  "why": "minor_imbalancing_poison3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-003",
+  "why": "minor_infectious_serum3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-004",
+  "why": "lesser_lethal_poison3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-005",
+  "why": "lesser_weakening_poison3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-006",
+  "why": "lesser_imbalancing_poison3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-007",
+  "why": "lethal_poison3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-008",
+  "why": "major_weakening_poison3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-009",
+  "why": "major_imbalancing_poison3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-010",
+  "why": "major_lethal_poison3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-011",
+  "why": "lesser_infectious_serum3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-012",
+  "why": "greater_weakening_poison3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-013",
+  "why": "greater_imbalancing_poison3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-014",
+  "why": "greater_lethal_poison3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-015",
+  "why": "minor_enervating_poison3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-016",
+  "why": "minor_crippling_poison3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-017",
+  "why": "minor_lethal_venom3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-018",
+  "why": "infectious_serum3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-019",
+  "why": "lesser_crippling_poison3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-020",
+  "why": "lesser_enervating_poison3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-021",
+  "why": "lesser_lethal_venom3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-022",
+  "why": "major_crippling_poison3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-023",
+  "why": "major_lethal_venom3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-024",
+  "why": "major_enervating_poison3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-025",
+  "why": "major_infectious_serum3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-026",
+  "why": "greater_lethal_venom3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-027",
+  "why": "greater_crippling_poison3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-028",
+  "why": "insidious_lethal_venom3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-029",
+  "why": "greater_enervating_poison3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-030",
+  "why": "greater_infectious_serum3 on list 2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "8d4a5fb5-d524-436b-ad4e-5438bc4413ea",
+  "why": "minor_lethal_poison on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "0ea28283-34de-419e-9828-8c98d3dc0452",
+  "why": "minor_weakening_poison on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "59422366-5778-48f4-863e-9efe03f4f57a",
+  "why": "minor_imbalancing_poison on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "0a81b314-abf1-4a8f-b0e7-e541095082ec",
+  "why": "minor_infectious_serum on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "5b9771df-9d19-4346-93ce-55321a74076a",
+  "why": "lesser_lethal_poison on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "5291bc06-e79f-46a7-ab12-ade53577eca7",
+  "why": "lesser_weakening_poison on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "99010348-e1cc-4bb4-9c35-3e2f34e180c3",
+  "why": "lesser_imbalancing_poison on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "43c4170b-78c1-4d9d-8718-267fb6512898",
+  "why": "lethal_poison on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "41853be8-a442-4fb6-94d1-de66a29faeaf",
+  "why": "major_weakening_poison on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "cfe5b23a-65a2-4416-8c52-6bdbeeaef0f5",
+  "why": "major_imbalancing_poison on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "96680eb2-968a-44a7-bcd3-4c84c8dc56fa",
+  "why": "major_lethal_poison on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "c9d0cf42-3426-4bdb-a58a-d651e3c4dab8",
+  "why": "lesser_infectious_serum on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "b189158d-f3c4-42ef-a575-b8ac99610cbf",
+  "why": "greater_weakening_poison on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "06183422-3dcd-4f67-81e6-d22bad71b8e8",
+  "why": "greater_imbalancing_poison on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "9b4e9c03-b41d-44c1-a3aa-d21ce1fafa83",
+  "why": "greater_lethal_poison on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dd0c5afe-7bf1-40d5-a69c-bbffcc37c19a",
+  "why": "minor_enervating_poison on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "ab8693f5-78f3-4769-b46b-08b57a3e0344",
+  "why": "minor_crippling_poison on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "82a6dc85-a3e4-43ca-b77b-56e137af5524",
+  "why": "minor_lethal_venom on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "013b574c-90b5-47d8-919a-d201f47f64cb",
+  "why": "infectious_serum on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "8c505411-5b0a-470a-9fc6-57171d025167",
+  "why": "lesser_crippling_poison on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "3397996d-74ac-4bc5-b551-6f80c12121e5",
+  "why": "lesser_enervating_poison on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "fdb1400c-8cc1-42d4-a07e-b6af24c000bb",
+  "why": "lesser_lethal_venom on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "62890112-5345-46ba-91dd-73a9590be7fa",
+  "why": "major_crippling_poison on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "4474629b-1ce0-446f-ac26-c23fabaea9f0",
+  "why": "major_lethal_venom on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "25cd81a7-5b65-4655-b936-671c04f1b668",
+  "why": "major_enervating_poison on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "3c000a54-29de-47ca-b0f9-88a60ddf826f",
+  "why": "major_infectious_serum on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "f807a884-b903-48e9-a2bd-967b0fde2d38",
+  "why": "greater_lethal_venom on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "06b46ea7-d146-4334-92ed-38fd0d5687b2",
+  "why": "greater_crippling_poison on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "1111d712-bdea-402f-85d1-bde49c471b0b",
+  "why": "insidious_lethal_venom on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "04b6d986-4381-493e-a265-5566aecad84e",
+  "why": "greater_enervating_poison on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "aa579056-00da-4d88-860c-22c942631be3",
+  "why": "greater_infectious_serum on list 9704f11f-6082-47b6-bd9e-99fc72f27237: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-000",
+  "why": "minor_lethal_poison3 on list 9fa6a629-1346-4d51-8b6d-27e1ff16ba64: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-001",
+  "why": "minor_weakening_poison3 on list 9fa6a629-1346-4d51-8b6d-27e1ff16ba64: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-002",
+  "why": "minor_imbalancing_poison3 on list 9fa6a629-1346-4d51-8b6d-27e1ff16ba64: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-003",
+  "why": "minor_infectious_serum3 on list 9fa6a629-1346-4d51-8b6d-27e1ff16ba64: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-004",
+  "why": "lesser_lethal_poison3 on list 9fa6a629-1346-4d51-8b6d-27e1ff16ba64: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-005",
+  "why": "lesser_weakening_poison3 on list 9fa6a629-1346-4d51-8b6d-27e1ff16ba64: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-006",
+  "why": "lesser_imbalancing_poison3 on list 9fa6a629-1346-4d51-8b6d-27e1ff16ba64: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-007",
+  "why": "lethal_poison3 on list 9fa6a629-1346-4d51-8b6d-27e1ff16ba64: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-008",
+  "why": "major_weakening_poison3 on list 9fa6a629-1346-4d51-8b6d-27e1ff16ba64: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-009",
+  "why": "major_imbalancing_poison3 on list 9fa6a629-1346-4d51-8b6d-27e1ff16ba64: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-010",
+  "why": "major_lethal_poison3 on list 9fa6a629-1346-4d51-8b6d-27e1ff16ba64: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-011",
+  "why": "lesser_infectious_serum3 on list 9fa6a629-1346-4d51-8b6d-27e1ff16ba64: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-012",
+  "why": "greater_weakening_poison3 on list 9fa6a629-1346-4d51-8b6d-27e1ff16ba64: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-013",
+  "why": "greater_imbalancing_poison3 on list 9fa6a629-1346-4d51-8b6d-27e1ff16ba64: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-014",
+  "why": "greater_lethal_poison3 on list 9fa6a629-1346-4d51-8b6d-27e1ff16ba64: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-015",
+  "why": "minor_enervating_poison3 on list 9fa6a629-1346-4d51-8b6d-27e1ff16ba64: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-000",
+  "why": "minor_crippling_poison on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-001",
+  "why": "minor_lethal_venom on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-002",
+  "why": "infectious_serum on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-003",
+  "why": "lesser_crippling_poison on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-004",
+  "why": "lesser_enervating_poison on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-005",
+  "why": "lesser_lethal_venom on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-006",
+  "why": "major_crippling_poison on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-007",
+  "why": "major_lethal_venom on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-008",
+  "why": "major_enervating_poison on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-009",
+  "why": "major_infectious_serum on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-010",
+  "why": "greater_lethal_venom on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-011",
+  "why": "greater_crippling_poison on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-012",
+  "why": "insidious_lethal_venom on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-013",
+  "why": "greater_enervating_poison on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-014",
+  "why": "greater_infectious_serum on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-016",
+  "why": "minor_lethal_poison on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-017",
+  "why": "minor_weakening_poison on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-018",
+  "why": "minor_imbalancing_poison on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-019",
+  "why": "minor_infectious_serum on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-020",
+  "why": "lesser_lethal_poison on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-021",
+  "why": "lesser_weakening_poison on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-022",
+  "why": "lesser_imbalancing_poison on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-023",
+  "why": "lethal_poison on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-024",
+  "why": "major_weakening_poison on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-025",
+  "why": "major_imbalancing_poison on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-026",
+  "why": "major_lethal_poison on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-027",
+  "why": "lesser_infectious_serum on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-028",
+  "why": "greater_weakening_poison on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-029",
+  "why": "greater_imbalancing_poison on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-030",
+  "why": "greater_lethal_poison on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-alb-031",
+  "why": "minor_enervating_poison on list dr587-poisons-all-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-000",
+  "why": "minor_lethal_poison3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-001",
+  "why": "minor_weakening_poison3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-002",
+  "why": "minor_imbalancing_poison3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-003",
+  "why": "minor_infectious_serum3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-004",
+  "why": "lesser_lethal_poison3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-005",
+  "why": "lesser_weakening_poison3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-006",
+  "why": "lesser_imbalancing_poison3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-007",
+  "why": "lethal_poison3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-008",
+  "why": "major_weakening_poison3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-009",
+  "why": "major_imbalancing_poison3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-010",
+  "why": "major_lethal_poison3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-011",
+  "why": "lesser_infectious_serum3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-012",
+  "why": "greater_weakening_poison3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-013",
+  "why": "greater_imbalancing_poison3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-014",
+  "why": "greater_lethal_poison3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-015",
+  "why": "minor_enervating_poison3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-016",
+  "why": "minor_crippling_poison3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-017",
+  "why": "minor_lethal_venom3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-018",
+  "why": "infectious_serum3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-019",
+  "why": "lesser_crippling_poison3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-020",
+  "why": "lesser_enervating_poison3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-021",
+  "why": "lesser_lethal_venom3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-022",
+  "why": "major_crippling_poison3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-023",
+  "why": "major_lethal_venom3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-024",
+  "why": "major_enervating_poison3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-025",
+  "why": "major_infectious_serum3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-026",
+  "why": "greater_lethal_venom3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-027",
+  "why": "greater_crippling_poison3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-028",
+  "why": "insidious_lethal_venom3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-029",
+  "why": "greater_enervating_poison3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-hib-030",
+  "why": "greater_infectious_serum3 on list dr587-poisons-all-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-000",
+  "why": "minor_lethal_poison2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-001",
+  "why": "minor_weakening_poison2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-002",
+  "why": "minor_imbalancing_poison2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-003",
+  "why": "minor_infectious_serum2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-004",
+  "why": "lesser_lethal_poison2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-005",
+  "why": "lesser_weakening_poison2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-006",
+  "why": "lesser_imbalancing_poison2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-007",
+  "why": "lethal_poison2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-008",
+  "why": "major_weakening_poison2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-009",
+  "why": "major_imbalancing_poison2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-010",
+  "why": "major_lethal_poison2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-011",
+  "why": "lesser_infectious_serum2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-012",
+  "why": "greater_weakening_poison2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-013",
+  "why": "greater_imbalancing_poison2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-014",
+  "why": "greater_lethal_poison2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-015",
+  "why": "minor_enervating_poison2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-016",
+  "why": "minor_crippling_poison2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-017",
+  "why": "minor_lethal_venom2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-018",
+  "why": "infectious_serum2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-019",
+  "why": "lesser_crippling_poison2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-020",
+  "why": "lesser_enervating_poison2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-021",
+  "why": "lesser_lethal_venom2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-022",
+  "why": "major_crippling_poison2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-023",
+  "why": "major_lethal_venom2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-024",
+  "why": "major_enervating_poison2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-025",
+  "why": "major_infectious_serum2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-026",
+  "why": "greater_lethal_venom2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-027",
+  "why": "greater_crippling_poison2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-028",
+  "why": "insidious_lethal_venom2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-029",
+  "why": "greater_enervating_poison2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-all-mid-030",
+  "why": "greater_infectious_serum2 on list dr587-poisons-all-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-alb-000",
+  "why": "minor_crippling_poison on list dr587-poisons-high-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-alb-001",
+  "why": "minor_lethal_venom on list dr587-poisons-high-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-alb-002",
+  "why": "infectious_serum on list dr587-poisons-high-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-alb-003",
+  "why": "lesser_crippling_poison on list dr587-poisons-high-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-alb-004",
+  "why": "lesser_enervating_poison on list dr587-poisons-high-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-alb-005",
+  "why": "lesser_lethal_venom on list dr587-poisons-high-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-alb-006",
+  "why": "major_crippling_poison on list dr587-poisons-high-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-alb-007",
+  "why": "major_lethal_venom on list dr587-poisons-high-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-alb-008",
+  "why": "major_enervating_poison on list dr587-poisons-high-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-alb-009",
+  "why": "major_infectious_serum on list dr587-poisons-high-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-alb-010",
+  "why": "greater_lethal_venom on list dr587-poisons-high-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-alb-011",
+  "why": "greater_crippling_poison on list dr587-poisons-high-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-alb-012",
+  "why": "insidious_lethal_venom on list dr587-poisons-high-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-alb-013",
+  "why": "greater_enervating_poison on list dr587-poisons-high-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-alb-014",
+  "why": "greater_infectious_serum on list dr587-poisons-high-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-hib-000",
+  "why": "minor_crippling_poison3 on list dr587-poisons-high-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-hib-001",
+  "why": "minor_lethal_venom3 on list dr587-poisons-high-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-hib-002",
+  "why": "infectious_serum3 on list dr587-poisons-high-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-hib-003",
+  "why": "lesser_crippling_poison3 on list dr587-poisons-high-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-hib-004",
+  "why": "lesser_enervating_poison3 on list dr587-poisons-high-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-hib-005",
+  "why": "lesser_lethal_venom3 on list dr587-poisons-high-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-hib-006",
+  "why": "major_crippling_poison3 on list dr587-poisons-high-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-hib-007",
+  "why": "major_lethal_venom3 on list dr587-poisons-high-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-hib-008",
+  "why": "major_enervating_poison3 on list dr587-poisons-high-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-hib-009",
+  "why": "major_infectious_serum3 on list dr587-poisons-high-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-hib-010",
+  "why": "greater_lethal_venom3 on list dr587-poisons-high-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-hib-011",
+  "why": "greater_crippling_poison3 on list dr587-poisons-high-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-hib-012",
+  "why": "insidious_lethal_venom3 on list dr587-poisons-high-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-hib-013",
+  "why": "greater_enervating_poison3 on list dr587-poisons-high-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-hib-014",
+  "why": "greater_infectious_serum3 on list dr587-poisons-high-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-mid-000",
+  "why": "minor_crippling_poison2 on list dr587-poisons-high-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-mid-001",
+  "why": "minor_lethal_venom2 on list dr587-poisons-high-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-mid-002",
+  "why": "infectious_serum2 on list dr587-poisons-high-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-mid-003",
+  "why": "lesser_crippling_poison2 on list dr587-poisons-high-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-mid-004",
+  "why": "lesser_enervating_poison2 on list dr587-poisons-high-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-mid-005",
+  "why": "lesser_lethal_venom2 on list dr587-poisons-high-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-mid-006",
+  "why": "major_crippling_poison2 on list dr587-poisons-high-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-mid-007",
+  "why": "major_lethal_venom2 on list dr587-poisons-high-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-mid-008",
+  "why": "major_enervating_poison2 on list dr587-poisons-high-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-mid-009",
+  "why": "major_infectious_serum2 on list dr587-poisons-high-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-mid-010",
+  "why": "greater_lethal_venom2 on list dr587-poisons-high-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-mid-011",
+  "why": "greater_crippling_poison2 on list dr587-poisons-high-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-mid-012",
+  "why": "insidious_lethal_venom2 on list dr587-poisons-high-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-mid-013",
+  "why": "greater_enervating_poison2 on list dr587-poisons-high-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-high-mid-014",
+  "why": "greater_infectious_serum2 on list dr587-poisons-high-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-alb-000",
+  "why": "minor_lethal_poison on list dr587-poisons-low-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-alb-001",
+  "why": "minor_weakening_poison on list dr587-poisons-low-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-alb-002",
+  "why": "minor_imbalancing_poison on list dr587-poisons-low-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-alb-003",
+  "why": "minor_infectious_serum on list dr587-poisons-low-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-alb-004",
+  "why": "lesser_lethal_poison on list dr587-poisons-low-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-alb-005",
+  "why": "lesser_weakening_poison on list dr587-poisons-low-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-alb-006",
+  "why": "lesser_imbalancing_poison on list dr587-poisons-low-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-alb-007",
+  "why": "lethal_poison on list dr587-poisons-low-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-alb-008",
+  "why": "major_weakening_poison on list dr587-poisons-low-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-alb-009",
+  "why": "major_imbalancing_poison on list dr587-poisons-low-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-alb-010",
+  "why": "major_lethal_poison on list dr587-poisons-low-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-alb-011",
+  "why": "lesser_infectious_serum on list dr587-poisons-low-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-alb-012",
+  "why": "greater_weakening_poison on list dr587-poisons-low-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-alb-013",
+  "why": "greater_imbalancing_poison on list dr587-poisons-low-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-alb-014",
+  "why": "greater_lethal_poison on list dr587-poisons-low-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-alb-015",
+  "why": "minor_enervating_poison on list dr587-poisons-low-alb: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-hib-000",
+  "why": "minor_lethal_poison3 on list dr587-poisons-low-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-hib-001",
+  "why": "minor_weakening_poison3 on list dr587-poisons-low-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-hib-002",
+  "why": "minor_imbalancing_poison3 on list dr587-poisons-low-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-hib-003",
+  "why": "minor_infectious_serum3 on list dr587-poisons-low-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-hib-004",
+  "why": "lesser_lethal_poison3 on list dr587-poisons-low-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-hib-005",
+  "why": "lesser_weakening_poison3 on list dr587-poisons-low-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-hib-006",
+  "why": "lesser_imbalancing_poison3 on list dr587-poisons-low-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-hib-007",
+  "why": "lethal_poison3 on list dr587-poisons-low-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-hib-008",
+  "why": "major_weakening_poison3 on list dr587-poisons-low-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-hib-009",
+  "why": "major_imbalancing_poison3 on list dr587-poisons-low-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-hib-010",
+  "why": "major_lethal_poison3 on list dr587-poisons-low-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-hib-011",
+  "why": "lesser_infectious_serum3 on list dr587-poisons-low-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-hib-012",
+  "why": "greater_weakening_poison3 on list dr587-poisons-low-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-hib-013",
+  "why": "greater_imbalancing_poison3 on list dr587-poisons-low-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-hib-014",
+  "why": "greater_lethal_poison3 on list dr587-poisons-low-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-hib-015",
+  "why": "minor_enervating_poison3 on list dr587-poisons-low-hib: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-mid-000",
+  "why": "minor_lethal_poison2 on list dr587-poisons-low-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-mid-001",
+  "why": "minor_weakening_poison2 on list dr587-poisons-low-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-mid-002",
+  "why": "minor_imbalancing_poison2 on list dr587-poisons-low-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-mid-003",
+  "why": "minor_infectious_serum2 on list dr587-poisons-low-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-mid-004",
+  "why": "lesser_lethal_poison2 on list dr587-poisons-low-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-mid-005",
+  "why": "lesser_weakening_poison2 on list dr587-poisons-low-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-mid-006",
+  "why": "lesser_imbalancing_poison2 on list dr587-poisons-low-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-mid-007",
+  "why": "lethal_poison2 on list dr587-poisons-low-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-mid-008",
+  "why": "major_weakening_poison2 on list dr587-poisons-low-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-mid-009",
+  "why": "major_imbalancing_poison2 on list dr587-poisons-low-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-mid-010",
+  "why": "major_lethal_poison2 on list dr587-poisons-low-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-mid-011",
+  "why": "lesser_infectious_serum2 on list dr587-poisons-low-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-mid-012",
+  "why": "greater_weakening_poison2 on list dr587-poisons-low-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-mid-013",
+  "why": "greater_imbalancing_poison2 on list dr587-poisons-low-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-mid-014",
+  "why": "greater_lethal_poison2 on list dr587-poisons-low-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-dr587-poisons-low-mid-015",
+  "why": "minor_enervating_poison2 on list dr587-poisons-low-mid: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-000",
+  "why": "minor_lethal_poison3 on list f653c7f7-a474-4f10-ae57-fda44a7db391: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-001",
+  "why": "minor_weakening_poison3 on list f653c7f7-a474-4f10-ae57-fda44a7db391: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-002",
+  "why": "minor_imbalancing_poison3 on list f653c7f7-a474-4f10-ae57-fda44a7db391: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-003",
+  "why": "minor_infectious_serum3 on list f653c7f7-a474-4f10-ae57-fda44a7db391: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-004",
+  "why": "lesser_lethal_poison3 on list f653c7f7-a474-4f10-ae57-fda44a7db391: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-005",
+  "why": "lesser_weakening_poison3 on list f653c7f7-a474-4f10-ae57-fda44a7db391: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-006",
+  "why": "lesser_imbalancing_poison3 on list f653c7f7-a474-4f10-ae57-fda44a7db391: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-007",
+  "why": "lethal_poison3 on list f653c7f7-a474-4f10-ae57-fda44a7db391: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-008",
+  "why": "major_weakening_poison3 on list f653c7f7-a474-4f10-ae57-fda44a7db391: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-009",
+  "why": "major_imbalancing_poison3 on list f653c7f7-a474-4f10-ae57-fda44a7db391: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-010",
+  "why": "major_lethal_poison3 on list f653c7f7-a474-4f10-ae57-fda44a7db391: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-011",
+  "why": "lesser_infectious_serum3 on list f653c7f7-a474-4f10-ae57-fda44a7db391: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-012",
+  "why": "greater_weakening_poison3 on list f653c7f7-a474-4f10-ae57-fda44a7db391: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-013",
+  "why": "greater_imbalancing_poison3 on list f653c7f7-a474-4f10-ae57-fda44a7db391: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-014",
+  "why": "greater_lethal_poison3 on list f653c7f7-a474-4f10-ae57-fda44a7db391: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-015",
+  "why": "minor_enervating_poison3 on list f653c7f7-a474-4f10-ae57-fda44a7db391: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-000",
+  "why": "minor_lethal_poison3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-001",
+  "why": "minor_weakening_poison3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-002",
+  "why": "minor_imbalancing_poison3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-003",
+  "why": "minor_infectious_serum3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-004",
+  "why": "lesser_lethal_poison3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-005",
+  "why": "lesser_weakening_poison3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-006",
+  "why": "lesser_imbalancing_poison3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-007",
+  "why": "lethal_poison3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-008",
+  "why": "major_weakening_poison3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-009",
+  "why": "major_imbalancing_poison3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-010",
+  "why": "major_lethal_poison3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-011",
+  "why": "lesser_infectious_serum3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-012",
+  "why": "greater_weakening_poison3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-013",
+  "why": "greater_imbalancing_poison3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-014",
+  "why": "greater_lethal_poison3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-015",
+  "why": "minor_enervating_poison3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-016",
+  "why": "minor_crippling_poison3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-017",
+  "why": "minor_lethal_venom3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-018",
+  "why": "infectious_serum3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-019",
+  "why": "lesser_crippling_poison3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-020",
+  "why": "lesser_enervating_poison3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-021",
+  "why": "lesser_lethal_venom3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-022",
+  "why": "major_crippling_poison3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-023",
+  "why": "major_lethal_venom3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-024",
+  "why": "major_enervating_poison3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-025",
+  "why": "major_infectious_serum3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-026",
+  "why": "greater_lethal_venom3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-027",
+  "why": "greater_crippling_poison3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-028",
+  "why": "insidious_lethal_venom3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-029",
+  "why": "greater_enervating_poison3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison-030",
+  "why": "greater_infectious_serum3 on list HibPoison: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-000",
+  "why": "minor_lethal_poison3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-001",
+  "why": "minor_weakening_poison3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-002",
+  "why": "minor_imbalancing_poison3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-003",
+  "why": "minor_infectious_serum3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-004",
+  "why": "lesser_lethal_poison3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-005",
+  "why": "lesser_weakening_poison3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-006",
+  "why": "lesser_imbalancing_poison3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-007",
+  "why": "lethal_poison3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-008",
+  "why": "major_weakening_poison3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-009",
+  "why": "major_imbalancing_poison3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-010",
+  "why": "major_lethal_poison3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-011",
+  "why": "lesser_infectious_serum3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-012",
+  "why": "greater_weakening_poison3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-013",
+  "why": "greater_imbalancing_poison3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-014",
+  "why": "greater_lethal_poison3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-015",
+  "why": "minor_enervating_poison3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-016",
+  "why": "minor_crippling_poison3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-017",
+  "why": "minor_lethal_venom3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-018",
+  "why": "infectious_serum3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-019",
+  "why": "lesser_crippling_poison3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-020",
+  "why": "lesser_enervating_poison3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-021",
+  "why": "lesser_lethal_venom3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-022",
+  "why": "major_crippling_poison3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-023",
+  "why": "major_lethal_venom3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-024",
+  "why": "major_enervating_poison3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-025",
+  "why": "major_infectious_serum3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-026",
+  "why": "greater_lethal_venom3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-027",
+  "why": "greater_crippling_poison3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-028",
+  "why": "insidious_lethal_venom3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-029",
+  "why": "greater_enervating_poison3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-HibPoison3-030",
+  "why": "greater_infectious_serum3 on list HibPoison3: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-000",
+  "why": "minor_lethal_poison2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-001",
+  "why": "minor_weakening_poison2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-002",
+  "why": "minor_imbalancing_poison2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-003",
+  "why": "minor_infectious_serum2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-004",
+  "why": "lesser_lethal_poison2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-005",
+  "why": "lesser_weakening_poison2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-006",
+  "why": "lesser_imbalancing_poison2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-007",
+  "why": "lethal_poison2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-008",
+  "why": "major_weakening_poison2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-009",
+  "why": "major_imbalancing_poison2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-010",
+  "why": "major_lethal_poison2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-011",
+  "why": "lesser_infectious_serum2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-012",
+  "why": "greater_weakening_poison2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-013",
+  "why": "greater_imbalancing_poison2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-014",
+  "why": "greater_lethal_poison2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-015",
+  "why": "minor_enervating_poison2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-016",
+  "why": "minor_crippling_poison2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-017",
+  "why": "minor_lethal_venom2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-018",
+  "why": "infectious_serum2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-019",
+  "why": "lesser_crippling_poison2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-020",
+  "why": "lesser_enervating_poison2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-021",
+  "why": "lesser_lethal_venom2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-022",
+  "why": "major_crippling_poison2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-023",
+  "why": "major_lethal_venom2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-024",
+  "why": "major_enervating_poison2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-025",
+  "why": "major_infectious_serum2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-026",
+  "why": "greater_lethal_venom2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-027",
+  "why": "greater_crippling_poison2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-028",
+  "why": "insidious_lethal_venom2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-029",
+  "why": "greater_enervating_poison2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "MerchantItem",
+  "delete": "dr587-MidPoisons-030",
+  "why": "greater_infectious_serum2 on list MidPoisons: item poison, no longer sold (live 1.126, DR-642)"
+ },
+ {
+  "table": "Mob",
+  "key": "0038b1cd-d8bb-4610-8243-9cf9aa73000a",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "Guild": ""
+  },
+  "why": "Riber r0 region 27 (Poison Merchant, list HibPoison2, 0 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "Mob",
+  "key": "100033304",
+  "set": {
+   "Guild": ""
+  },
+  "why": "DeVille r2 region 242 (Poison Merchant, list none, 0 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "NpcTemplate",
+  "where": {
+   "TemplateId": 60159931
+  },
+  "set": {
+   "GuildName": ""
+  },
+  "why": "DeVille: template 60159931 sets the class/list/title at load (DeVille r2 region 242 (Poison Merchant, list none, 0 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642))"
+ },
+ {
+  "table": "Mob",
+  "key": "1cf20b0e-fe08-459b-9671-cb6752c08681",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "Guild": ""
+  },
+  "why": "Krazckz r0 region 181 (Poison Merchant, list HibPoison2, 0 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "Mob",
+  "key": "1ecc83be-0f50-4e1e-a399-e449d42e5209",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "Guild": ""
+  },
+  "why": "Halwyn r0 region 181 (Poison Merchant, list HibPoison2, 0 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "Mob",
+  "key": "2c6c3637-bb10-42fd-ad39-84a3ca9de0eb",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "Guild": ""
+  },
+  "why": "Kalla r3 region 200 (Poison Merchant, list dr587-poisons-low-hib, 16 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "NpcTemplate",
+  "where": {
+   "TemplateId": 60162743
+  },
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "GuildName": ""
+  },
+  "why": "Kalla: template 60162743 sets the class/list/title at load (Kalla r3 region 200 (Poison Merchant, list dr587-poisons-low-hib, 16 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642))"
+ },
+ {
+  "table": "Mob",
+  "key": "37b2625f-3ae8-451e-8645-0979c18f7e6b",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "Guild": ""
+  },
+  "why": "Ander r2 region 101 (Poison Merchant, list dr587-poisons-low-mid, 16 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "NpcTemplate",
+  "where": {
+   "TemplateId": 60157876
+  },
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "GuildName": ""
+  },
+  "why": "Ander: template 60157876 sets the class/list/title at load (Ander r2 region 101 (Poison Merchant, list dr587-poisons-low-mid, 16 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642))"
+ },
+ {
+  "table": "Mob",
+  "key": "3d9e7de2-6f02-4ca8-ad60-5278c5ba61ef",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "Guild": ""
+  },
+  "why": "Aibhne r3 region 200 (Poison Merchant, list f653c7f7-a474-4f10-ae57-fda44a7db391, 16 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "Mob",
+  "key": "7316c6f2-9b8e-4408-b1ab-9b8894bf3cd0",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "Guild": ""
+  },
+  "why": "Serani r0 region 27 (Poison Merchant, list c95ecb0c-fbaa-45d2-a6b2-04954bd045af, 0 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "Mob",
+  "key": "896c4811-a351-4032-b301-8405d90a5be7",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "Guild": ""
+  },
+  "why": "Kinney r3 region 200 (Poison Merchant, list f653c7f7-a474-4f10-ae57-fda44a7db391, 16 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "NpcTemplate",
+  "where": {
+   "TemplateId": 60162913
+  },
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "GuildName": ""
+  },
+  "why": "Kinney: template 60162913 sets the class/list/title at load (Kinney r3 region 200 (Poison Merchant, list f653c7f7-a474-4f10-ae57-fda44a7db391, 16 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642))"
+ },
+ {
+  "table": "Mob",
+  "key": "8b6b2714-4946-47ba-90c9-d0cd628a6a2a",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "Guild": ""
+  },
+  "why": "Nydomath r1 region 1 (Poison Merchant, list dr587-poisons-low-alb, 16 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "NpcTemplate",
+  "where": {
+   "TemplateId": 60164562
+  },
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "GuildName": ""
+  },
+  "why": "Nydomath: template 60164562 sets the class/list/title at load (Nydomath r1 region 1 (Poison Merchant, list dr587-poisons-low-alb, 16 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642))"
+ },
+ {
+  "table": "Mob",
+  "key": "980599dd-2518-4d51-921a-b78431476312",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "Guild": ""
+  },
+  "why": "Sissel r2 region 100 (Poison Merchant, list dr587-poisons-low-mid, 16 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "Mob",
+  "key": "9e0021cb-271f-4f44-b606-ee8ed562ea29",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "Guild": ""
+  },
+  "why": "Onyg r1 region 1 (Poison Merchant, list dr587-poisons-low-alb, 16 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "NpcTemplate",
+  "where": {
+   "TemplateId": 60164668
+  },
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "GuildName": ""
+  },
+  "why": "Onyg: template 60164668 sets the class/list/title at load (Onyg r1 region 1 (Poison Merchant, list dr587-poisons-low-alb, 16 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642))"
+ },
+ {
+  "table": "Mob",
+  "key": "a52b0033-a46a-4b43-aded-a01f572d1f8b",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "Guild": ""
+  },
+  "why": "Oilibhear r0 region 27 (Poison Merchant, list c95ecb0c-fbaa-45d2-a6b2-04954bd045af, 0 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "Mob",
+  "key": "b0652cc4-a88a-4286-a362-ae9ec82a81f7",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "Guild": ""
+  },
+  "why": "Wiceit r1 region 1 (Poison Merchant, list dr587-poisons-low-alb, 16 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "NpcTemplate",
+  "where": {
+   "TemplateId": 60167921
+  },
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "GuildName": ""
+  },
+  "why": "Wiceit: template 60167921 sets the class/list/title at load (Wiceit r1 region 1 (Poison Merchant, list dr587-poisons-low-alb, 16 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642))"
+ },
+ {
+  "table": "Mob",
+  "key": "b283112c-3a11-4b5e-85a9-34f4b5bc14b4",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "Guild": ""
+  },
+  "why": "Onyg r1 region 1 (Poison Merchant, list dr587-poisons-low-alb, 16 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "Mob",
+  "key": "b7c42a11-f5fa-4006-8665-4f82090f7792",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "Guild": ""
+  },
+  "why": "Helja r2 region 100 (Poison Merchant, list dr587-poisons-low-mid, 16 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "Mob",
+  "key": "cad28cd0-9c52-4e03-b549-88196258a1d2",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "Guild": ""
+  },
+  "why": "Poisonbot-3000 r0 region 165 (Poison Merchant, list c95ecb0c-fbaa-45d2-a6b2-04954bd045af, 0 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "Mob",
+  "key": "de8f93c0-305f-46be-8be7-8ee3648a1f9b",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "Guild": ""
+  },
+  "why": "Lexie r3 region 200 (Poison Merchant, list 9fa6a629-1346-4d51-8b6d-27e1ff16ba64, 16 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "NpcTemplate",
+  "where": {
+   "TemplateId": 60163255
+  },
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "GuildName": ""
+  },
+  "why": "Lexie: template 60163255 sets the class/list/title at load (Lexie r3 region 200 (Poison Merchant, list 9fa6a629-1346-4d51-8b6d-27e1ff16ba64, 16 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642))"
+ },
+ {
+  "table": "Mob",
+  "key": "f98600aa-316f-461a-b6ff-e513cb8e2a78",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "Guild": ""
+  },
+  "why": "Osk r2 region 100 (Poison Merchant, list dr587-poisons-low-mid, 16 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "Mob",
+  "key": "2990675f-a3f3-5a51-b9c7-b2b7c7b1d9b9",
+  "set": {
+   "Guild": ""
+  },
+  "why": "Keapi r2 region 100 (Poison Merchant, list none, 0 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "NpcTemplate",
+  "where": {
+   "TemplateId": 60162788
+  },
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "GuildName": ""
+  },
+  "why": "Keapi: template 60162788 sets the class/list/title at load (Keapi r2 region 100 (Poison Merchant, list none, 0 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642))"
+ },
+ {
+  "table": "Mob",
+  "key": "100033403",
+  "set": {
+   "Guild": ""
+  },
+  "why": "Vangthar r2 region 243 (Poison Merchant, list none, 0 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "NpcTemplate",
+  "where": {
+   "TemplateId": 60167529
+  },
+  "set": {
+   "GuildName": ""
+  },
+  "why": "Vangthar: template 60167529 sets the class/list/title at load (Vangthar r2 region 243 (Poison Merchant, list none, 0 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642))"
+ },
+ {
+  "table": "Mob",
+  "key": "99997397",
+  "set": {
+   "Guild": ""
+  },
+  "why": "Baetryna r1 region 65 (Poison Merchant, list none, 0 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642)"
+ },
+ {
+  "table": "NpcTemplate",
+  "where": {
+   "TemplateId": 60158205
+  },
+  "set": {
+   "GuildName": ""
+  },
+  "why": "Baetryna: template 60158205 sets the class/list/title at load (Baetryna r1 region 65 (Poison Merchant, list none, 0 poisons removed, nothing left): plain NPC, no title (live 1.126, DR-642))"
+ }
+]

@@ -1,0 +1,138 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-28T00:21:39.641418+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "LineXSpell",
+   "key": "Way of the Eclipse_8",
+   "op": "delete",
+   "before": {
+    "LineName": "Way of the Eclipse",
+    "SpellID": 4531,
+    "Level": 7,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Way of the Eclipse_8"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Way of the Eclipse_15",
+   "op": "delete",
+   "before": {
+    "LineName": "Way of the Eclipse",
+    "SpellID": 4532,
+    "Level": 15,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Way of the Eclipse_15"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Way of the Eclipse_21",
+   "op": "delete",
+   "before": {
+    "LineName": "Way of the Eclipse",
+    "SpellID": 4533,
+    "Level": 21,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Way of the Eclipse_21"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Way of the Eclipse_29",
+   "op": "delete",
+   "before": {
+    "LineName": "Way of the Eclipse",
+    "SpellID": 4534,
+    "Level": 29,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Way of the Eclipse_29"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Way of the Eclipse_35",
+   "op": "delete",
+   "before": {
+    "LineName": "Way of the Eclipse",
+    "SpellID": 4535,
+    "Level": 35,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Way of the Eclipse_35"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Way of the Eclipse_43",
+   "op": "delete",
+   "before": {
+    "LineName": "Way of the Eclipse",
+    "SpellID": 4536,
+    "Level": 43,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Way of the Eclipse_43"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Way of the Eclipse_50",
+   "op": "delete",
+   "before": {
+    "LineName": "Way of the Eclipse",
+    "SpellID": 4537,
+    "Level": 49,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Way of the Eclipse_50"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "WatcherRylieNuke",
+   "op": "delete",
+   "before": {
+    "LineName": "Way of the Eclipse",
+    "SpellID": 9802,
+    "Level": 17,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "WatcherRylieNuke"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Regrowth Druid Spec_6",
+   "op": "delete",
+   "before": {
+    "LineName": "Regrowth Druid Spec",
+    "SpellID": 4983,
+    "Level": 3,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Regrowth Druid Spec_6"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Regrowth Druid Spec_7",
+   "op": "delete",
+   "before": {
+    "LineName": "Regrowth Druid Spec",
+    "SpellID": 4869,
+    "Level": 7,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Regrowth Druid Spec_7"
+   },
+   "after": {}
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

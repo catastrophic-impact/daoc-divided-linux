@@ -1,0 +1,1585 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-04T23:15:38.191133+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ItemTemplate",
+   "key": "bounty_pictslayer_pike_alb_shop",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "Id_nb": "bounty_pictslayer_pike_alb_shop",
+    "TranslationId": "",
+    "Name": "Pictslayer Pike",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "Level": 51,
+    "Durability": 50000,
+    "MaxDurability": 50000,
+    "IsNotLosingDur": 0,
+    "Condition": 50000,
+    "MaxCondition": 50000,
+    "Quality": 100,
+    "DPS_AF": 165,
+    "SPD_ABS": 57,
+    "Hand": 1,
+    "Type_Damage": 3,
+    "Object_Type": 7,
+    "Item_Type": 12,
+    "Color": 0,
+    "Emblem": 0,
+    "Effect": 0,
+    "Weight": 55,
+    "SalvageExtension": null,
+    "Model": 4296,
+    "Extension": 0,
+    "Bonus": 35,
+    "Bonus1": 3,
+    "Bonus2": 21,
+    "Bonus3": 22,
+    "Bonus4": 5,
+    "Bonus5": 5,
+    "Bonus6": 4,
+    "Bonus7": 4,
+    "Bonus8": 4,
+    "Bonus9": 0,
+    "Bonus10": 0,
+    "ExtraBonus": 0,
+    "Bonus1Type": 164,
+    "Bonus2Type": 4,
+    "Bonus3Type": 1,
+    "Bonus4Type": 201,
+    "Bonus5Type": 204,
+    "Bonus6Type": 173,
+    "Bonus7Type": 200,
+    "Bonus8Type": 155,
+    "Bonus9Type": 0,
+    "Bonus10Type": 0,
+    "ExtraBonusType": 0,
+    "CanUseEvery": 0,
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "ProcChance": 0,
+    "ProcSpellID": 811091,
+    "ProcSpellID1": 802340,
+    "PoisonSpellID": 0,
+    "PoisonCharges": 0,
+    "PoisonMaxCharges": 0,
+    "IsPickable": 1,
+    "IsDropable": 1,
+    "CanDropAsLoot": 0,
+    "IsTradable": 1,
+    "Price": 20000000,
+    "MaxCount": 1,
+    "IsIndestructible": 0,
+    "PackSize": 1,
+    "Realm": 1,
+    "AllowedClasses": "0",
+    "Flags": 0,
+    "BonusLevel": 41,
+    "LevelRequirement": 45,
+    "PackageID": "OfflineBountycraft",
+    "Description": "Shop copy of bounty_pictslayer_pike_alb (items2 2026-12-04)",
+    "ClassType": "",
+    "SalvageYieldID": 0,
+    "LastTimeRowUpdated": "2026-11-08 00:00:00",
+    "ItemTemplate_ID": "bb526caa-8f80-4ad4-9f07-b22a33cc5283"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "0f52fce8-2b4c-449a-9c4b-bce8997f4467",
+   "op": "update",
+   "before": {
+    "ItemTemplateID": "bounty_pictslayer_pike_alb"
+   },
+   "after": {
+    "ItemTemplateID": "bounty_pictslayer_pike_alb_shop"
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "bounty_pictslayer_flail_alb_shop",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "Id_nb": "bounty_pictslayer_flail_alb_shop",
+    "TranslationId": "",
+    "Name": "Pictslayer Flail",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "Level": 51,
+    "Durability": 50000,
+    "MaxDurability": 50000,
+    "IsNotLosingDur": 0,
+    "Condition": 50000,
+    "MaxCondition": 50000,
+    "Quality": 100,
+    "DPS_AF": 165,
+    "SPD_ABS": 43,
+    "Hand": 2,
+    "Type_Damage": 1,
+    "Object_Type": 24,
+    "Item_Type": 11,
+    "Color": 0,
+    "Emblem": 0,
+    "Effect": 0,
+    "Weight": 2,
+    "SalvageExtension": null,
+    "Model": 4280,
+    "Extension": 0,
+    "Bonus": 35,
+    "Bonus1": 3,
+    "Bonus2": 21,
+    "Bonus3": 22,
+    "Bonus4": 5,
+    "Bonus5": 5,
+    "Bonus6": 2,
+    "Bonus7": 2,
+    "Bonus8": 2,
+    "Bonus9": 3,
+    "Bonus10": 3,
+    "ExtraBonus": 0,
+    "Bonus1Type": 164,
+    "Bonus2Type": 2,
+    "Bonus3Type": 1,
+    "Bonus4Type": 201,
+    "Bonus5Type": 202,
+    "Bonus6Type": 173,
+    "Bonus7Type": 155,
+    "Bonus8Type": 200,
+    "Bonus9Type": 11,
+    "Bonus10Type": 14,
+    "ExtraBonusType": 0,
+    "CanUseEvery": 0,
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "ProcChance": 0,
+    "ProcSpellID": 811095,
+    "ProcSpellID1": 802340,
+    "PoisonSpellID": 0,
+    "PoisonCharges": 0,
+    "PoisonMaxCharges": 0,
+    "IsPickable": 1,
+    "IsDropable": 1,
+    "CanDropAsLoot": 0,
+    "IsTradable": 1,
+    "Price": 20000000,
+    "MaxCount": 1,
+    "IsIndestructible": 0,
+    "PackSize": 1,
+    "Realm": 1,
+    "AllowedClasses": "0",
+    "Flags": 0,
+    "BonusLevel": 41,
+    "LevelRequirement": 45,
+    "PackageID": "OfflineBountycraft",
+    "Description": "Shop copy of bounty_pictslayer_flail_alb (items2 2026-12-04)",
+    "ClassType": "",
+    "SalvageYieldID": 0,
+    "LastTimeRowUpdated": "2026-11-08 00:00:00",
+    "ItemTemplate_ID": "be87da01-ce86-4b66-a377-b22c8324d0e1"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "16672251-65d1-4465-bec3-ae8d90f40a3c",
+   "op": "update",
+   "before": {
+    "ItemTemplateID": "bounty_pictslayer_flail_alb"
+   },
+   "after": {
+    "ItemTemplateID": "bounty_pictslayer_flail_alb_shop"
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "bounty_pictslayer_defender_hib_shop",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "Id_nb": "bounty_pictslayer_defender_hib_shop",
+    "TranslationId": "",
+    "Name": "Pictslayer Defender",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "Level": 51,
+    "Durability": 50000,
+    "MaxDurability": 50000,
+    "IsNotLosingDur": 0,
+    "Condition": 50000,
+    "MaxCondition": 50000,
+    "Quality": 100,
+    "DPS_AF": 168,
+    "SPD_ABS": 35,
+    "Hand": 2,
+    "Type_Damage": 3,
+    "Object_Type": 42,
+    "Item_Type": 11,
+    "Color": 0,
+    "Emblem": 0,
+    "Effect": 0,
+    "Weight": 52,
+    "SalvageExtension": null,
+    "Model": 4295,
+    "Extension": 0,
+    "Bonus": 35,
+    "Bonus1": 5,
+    "Bonus2": 22,
+    "Bonus3": 6,
+    "Bonus4": 4,
+    "Bonus5": 2,
+    "Bonus6": 10,
+    "Bonus7": 2,
+    "Bonus8": 2,
+    "Bonus9": 2,
+    "Bonus10": 0,
+    "ExtraBonus": 0,
+    "Bonus1Type": 43,
+    "Bonus2Type": 2,
+    "Bonus3Type": 202,
+    "Bonus4Type": 200,
+    "Bonus5Type": 155,
+    "Bonus6Type": 148,
+    "Bonus7Type": 19,
+    "Bonus8Type": 13,
+    "Bonus9Type": 17,
+    "Bonus10Type": 0,
+    "ExtraBonusType": 0,
+    "CanUseEvery": 0,
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "ProcChance": 0,
+    "ProcSpellID": 802092,
+    "ProcSpellID1": 802096,
+    "PoisonSpellID": 0,
+    "PoisonCharges": 0,
+    "PoisonMaxCharges": 0,
+    "IsPickable": 1,
+    "IsDropable": 1,
+    "CanDropAsLoot": 0,
+    "IsTradable": 1,
+    "Price": 20000000,
+    "MaxCount": 1,
+    "IsIndestructible": 0,
+    "PackSize": 1,
+    "Realm": 3,
+    "AllowedClasses": "0",
+    "Flags": 0,
+    "BonusLevel": 44,
+    "LevelRequirement": 45,
+    "PackageID": "OfflineBountycraft",
+    "Description": "Shop copy of bounty_pictslayer_defender_hib (items2 2026-12-04)",
+    "ClassType": "",
+    "SalvageYieldID": 0,
+    "LastTimeRowUpdated": "2026-11-08 00:00:00",
+    "ItemTemplate_ID": "6aaca172-1e60-4901-8812-c83ddccc4736"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "48866976-d5c4-46dd-b3bc-321f60c2fe85",
+   "op": "update",
+   "before": {
+    "ItemTemplateID": "bounty_pictslayer_defender_hib"
+   },
+   "after": {
+    "ItemTemplateID": "bounty_pictslayer_defender_hib_shop"
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "bounty_pictslayer_blade_alb_shop",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "Id_nb": "bounty_pictslayer_blade_alb_shop",
+    "TranslationId": "",
+    "Name": "Pictslayer Blade",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "Level": 51,
+    "Durability": 50000,
+    "MaxDurability": 50000,
+    "IsNotLosingDur": 0,
+    "Condition": 50000,
+    "MaxCondition": 50000,
+    "Quality": 100,
+    "DPS_AF": 165,
+    "SPD_ABS": 43,
+    "Hand": 2,
+    "Type_Damage": 2,
+    "Object_Type": 3,
+    "Item_Type": 11,
+    "Color": 0,
+    "Emblem": 0,
+    "Effect": 0,
+    "Weight": 18,
+    "SalvageExtension": null,
+    "Model": 4300,
+    "Extension": 0,
+    "Bonus": 35,
+    "Bonus1": 3,
+    "Bonus2": 21,
+    "Bonus3": 22,
+    "Bonus4": 5,
+    "Bonus5": 5,
+    "Bonus6": 2,
+    "Bonus7": 2,
+    "Bonus8": 2,
+    "Bonus9": 3,
+    "Bonus10": 3,
+    "ExtraBonus": 0,
+    "Bonus1Type": 164,
+    "Bonus2Type": 4,
+    "Bonus3Type": 1,
+    "Bonus4Type": 201,
+    "Bonus5Type": 204,
+    "Bonus6Type": 173,
+    "Bonus7Type": 155,
+    "Bonus8Type": 200,
+    "Bonus9Type": 11,
+    "Bonus10Type": 14,
+    "ExtraBonusType": 0,
+    "CanUseEvery": 0,
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "ProcChance": 0,
+    "ProcSpellID": 811079,
+    "ProcSpellID1": 802340,
+    "PoisonSpellID": 0,
+    "PoisonCharges": 0,
+    "PoisonMaxCharges": 0,
+    "IsPickable": 1,
+    "IsDropable": 1,
+    "CanDropAsLoot": 0,
+    "IsTradable": 1,
+    "Price": 20000000,
+    "MaxCount": 1,
+    "IsIndestructible": 0,
+    "PackSize": 1,
+    "Realm": 1,
+    "AllowedClasses": "0",
+    "Flags": 0,
+    "BonusLevel": 41,
+    "LevelRequirement": 45,
+    "PackageID": "OfflineBountycraft",
+    "Description": "Shop copy of bounty_pictslayer_blade_alb (items2 2026-12-04)",
+    "ClassType": "",
+    "SalvageYieldID": 0,
+    "LastTimeRowUpdated": "2026-11-08 00:00:00",
+    "ItemTemplate_ID": "a440ccfe-d599-4716-880d-370361d994c8"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "a35f05e2-a091-43a3-81b1-b556f2688137",
+   "op": "update",
+   "before": {
+    "ItemTemplateID": "bounty_pictslayer_blade_alb"
+   },
+   "after": {
+    "ItemTemplateID": "bounty_pictslayer_blade_alb_shop"
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "bounty_pictslayer_quarterstaff_alb_shop",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "Id_nb": "bounty_pictslayer_quarterstaff_alb_shop",
+    "TranslationId": "",
+    "Name": "Pictslayer Quarterstaff",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "Level": 51,
+    "Durability": 50000,
+    "MaxDurability": 50000,
+    "IsNotLosingDur": 0,
+    "Condition": 50000,
+    "MaxCondition": 50000,
+    "Quality": 100,
+    "DPS_AF": 165,
+    "SPD_ABS": 57,
+    "Hand": 1,
+    "Type_Damage": 1,
+    "Object_Type": 8,
+    "Item_Type": 12,
+    "Color": 0,
+    "Emblem": 0,
+    "Effect": 0,
+    "Weight": 45,
+    "SalvageExtension": null,
+    "Model": 4291,
+    "Extension": 0,
+    "Bonus": 35,
+    "Bonus1": 2,
+    "Bonus2": 2,
+    "Bonus3": 21,
+    "Bonus4": 22,
+    "Bonus5": 5,
+    "Bonus6": 5,
+    "Bonus7": 4,
+    "Bonus8": 4,
+    "Bonus9": 4,
+    "Bonus10": 0,
+    "ExtraBonus": 0,
+    "Bonus1Type": 164,
+    "Bonus2Type": 40,
+    "Bonus3Type": 4,
+    "Bonus4Type": 2,
+    "Bonus5Type": 202,
+    "Bonus6Type": 204,
+    "Bonus7Type": 200,
+    "Bonus8Type": 155,
+    "Bonus9Type": 173,
+    "Bonus10Type": 0,
+    "ExtraBonusType": 0,
+    "CanUseEvery": 0,
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "ProcChance": 0,
+    "ProcSpellID": 811095,
+    "ProcSpellID1": 802091,
+    "PoisonSpellID": 0,
+    "PoisonCharges": 0,
+    "PoisonMaxCharges": 0,
+    "IsPickable": 1,
+    "IsDropable": 1,
+    "CanDropAsLoot": 0,
+    "IsTradable": 1,
+    "Price": 20000000,
+    "MaxCount": 1,
+    "IsIndestructible": 0,
+    "PackSize": 1,
+    "Realm": 1,
+    "AllowedClasses": "10",
+    "Flags": 0,
+    "BonusLevel": 41,
+    "LevelRequirement": 45,
+    "PackageID": "OfflineBountycraft",
+    "Description": "Shop copy of bounty_pictslayer_quarterstaff_alb (items2 2026-12-04)",
+    "ClassType": "",
+    "SalvageYieldID": 0,
+    "LastTimeRowUpdated": "2026-11-08 00:00:00",
+    "ItemTemplate_ID": "b9ed8058-12f7-47d6-85cc-1ac324cce981"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "a7312e6f-b1d0-406a-bda5-2dd0250ebf00",
+   "op": "update",
+   "before": {
+    "ItemTemplateID": "bounty_pictslayer_quarterstaff_alb"
+   },
+   "after": {
+    "ItemTemplateID": "bounty_pictslayer_quarterstaff_alb_shop"
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "bounty_pictslayer_defender_all_shop",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "Id_nb": "bounty_pictslayer_defender_all_shop",
+    "TranslationId": "",
+    "Name": "Pictslayer Defender",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "Level": 51,
+    "Durability": 50000,
+    "MaxDurability": 50000,
+    "IsNotLosingDur": 0,
+    "Condition": 50000,
+    "MaxCondition": 50000,
+    "Quality": 100,
+    "DPS_AF": 168,
+    "SPD_ABS": 35,
+    "Hand": 2,
+    "Type_Damage": 3,
+    "Object_Type": 42,
+    "Item_Type": 11,
+    "Color": 0,
+    "Emblem": 0,
+    "Effect": 0,
+    "Weight": 3,
+    "SalvageExtension": null,
+    "Model": 4295,
+    "Extension": 0,
+    "Bonus": 35,
+    "Bonus1": 5,
+    "Bonus2": 22,
+    "Bonus3": 6,
+    "Bonus4": 4,
+    "Bonus5": 2,
+    "Bonus6": 10,
+    "Bonus7": 2,
+    "Bonus8": 2,
+    "Bonus9": 2,
+    "Bonus10": 0,
+    "ExtraBonus": 0,
+    "Bonus1Type": 43,
+    "Bonus2Type": 2,
+    "Bonus3Type": 202,
+    "Bonus4Type": 200,
+    "Bonus5Type": 155,
+    "Bonus6Type": 148,
+    "Bonus7Type": 19,
+    "Bonus8Type": 17,
+    "Bonus9Type": 13,
+    "Bonus10Type": 0,
+    "ExtraBonusType": 0,
+    "CanUseEvery": 0,
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "ProcChance": 0,
+    "ProcSpellID": 802092,
+    "ProcSpellID1": 802097,
+    "PoisonSpellID": 0,
+    "PoisonCharges": 0,
+    "PoisonMaxCharges": 0,
+    "IsPickable": 1,
+    "IsDropable": 1,
+    "CanDropAsLoot": 0,
+    "IsTradable": 1,
+    "Price": 20000000,
+    "MaxCount": 1,
+    "IsIndestructible": 0,
+    "PackSize": 1,
+    "Realm": 0,
+    "AllowedClasses": "0",
+    "Flags": 0,
+    "BonusLevel": 44,
+    "LevelRequirement": 45,
+    "PackageID": "OfflineBountycraft",
+    "Description": "Shop copy of bounty_pictslayer_defender_all (items2 2026-12-04)",
+    "ClassType": "",
+    "SalvageYieldID": 0,
+    "LastTimeRowUpdated": "2026-11-08 00:00:00",
+    "ItemTemplate_ID": "e7dbfd07-67ee-41b7-9c39-2e33b4e68c76"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "a8e170d7-8fc1-49e5-a1f1-1ea80fc11a2b",
+   "op": "update",
+   "before": {
+    "ItemTemplateID": "bounty_pictslayer_defender_all"
+   },
+   "after": {
+    "ItemTemplateID": "bounty_pictslayer_defender_all_shop"
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "bounty_pictslayer_scythe_hib_shop",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "Id_nb": "bounty_pictslayer_scythe_hib_shop",
+    "TranslationId": "",
+    "Name": "Pictslayer Scythe",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "Level": 51,
+    "Durability": 50000,
+    "MaxDurability": 50000,
+    "IsNotLosingDur": 0,
+    "Condition": 50000,
+    "MaxCondition": 50000,
+    "Quality": 100,
+    "DPS_AF": 165,
+    "SPD_ABS": 57,
+    "Hand": 1,
+    "Type_Damage": 2,
+    "Object_Type": 26,
+    "Item_Type": 12,
+    "Color": 0,
+    "Emblem": 0,
+    "Effect": 0,
+    "Weight": 31,
+    "SalvageExtension": null,
+    "Model": 4290,
+    "Extension": 0,
+    "Bonus": 35,
+    "Bonus1": 3,
+    "Bonus2": 21,
+    "Bonus3": 22,
+    "Bonus4": 5,
+    "Bonus5": 5,
+    "Bonus6": 4,
+    "Bonus7": 4,
+    "Bonus8": 4,
+    "Bonus9": 0,
+    "Bonus10": 0,
+    "ExtraBonus": 0,
+    "Bonus1Type": 164,
+    "Bonus2Type": 4,
+    "Bonus3Type": 1,
+    "Bonus4Type": 201,
+    "Bonus5Type": 204,
+    "Bonus6Type": 173,
+    "Bonus7Type": 200,
+    "Bonus8Type": 155,
+    "Bonus9Type": 0,
+    "Bonus10Type": 0,
+    "ExtraBonusType": 0,
+    "CanUseEvery": 0,
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "ProcChance": 0,
+    "ProcSpellID": 811079,
+    "ProcSpellID1": 802091,
+    "PoisonSpellID": 0,
+    "PoisonCharges": 0,
+    "PoisonMaxCharges": 0,
+    "IsPickable": 1,
+    "IsDropable": 1,
+    "CanDropAsLoot": 0,
+    "IsTradable": 1,
+    "Price": 20000000,
+    "MaxCount": 1,
+    "IsIndestructible": 0,
+    "PackSize": 1,
+    "Realm": 3,
+    "AllowedClasses": "0",
+    "Flags": 0,
+    "BonusLevel": 41,
+    "LevelRequirement": 45,
+    "PackageID": "OfflineBountycraft",
+    "Description": "Shop copy of bounty_pictslayer_scythe_hib (items2 2026-12-04)",
+    "ClassType": "",
+    "SalvageYieldID": 0,
+    "LastTimeRowUpdated": "2026-11-08 00:00:00",
+    "ItemTemplate_ID": "c8a90670-3b00-4557-ae4c-b343f1cd47d2"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "bb18c735-a5a3-401e-9074-a437dcad402b",
+   "op": "update",
+   "before": {
+    "ItemTemplateID": "bounty_pictslayer_scythe_hib"
+   },
+   "after": {
+    "ItemTemplateID": "bounty_pictslayer_scythe_hib_shop"
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "bounty_pictslayer_recurve_bow_hib_shop",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "Id_nb": "bounty_pictslayer_recurve_bow_hib_shop",
+    "TranslationId": "",
+    "Name": "Pictslayer Recurve Bow",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "Level": 51,
+    "Durability": 50000,
+    "MaxDurability": 50000,
+    "IsNotLosingDur": 0,
+    "Condition": 50000,
+    "MaxCondition": 50000,
+    "Quality": 100,
+    "DPS_AF": 165,
+    "SPD_ABS": 57,
+    "Hand": 1,
+    "Type_Damage": 3,
+    "Object_Type": 18,
+    "Item_Type": 13,
+    "Color": 0,
+    "Emblem": 0,
+    "Effect": 0,
+    "Weight": 31,
+    "SalvageExtension": null,
+    "Model": 4288,
+    "Extension": 0,
+    "Bonus": 35,
+    "Bonus1": 4,
+    "Bonus2": 25,
+    "Bonus3": 8,
+    "Bonus4": 2,
+    "Bonus5": 4,
+    "Bonus6": 4,
+    "Bonus7": 3,
+    "Bonus8": 3,
+    "Bonus9": 3,
+    "Bonus10": 0,
+    "ExtraBonus": 0,
+    "Bonus1Type": 168,
+    "Bonus2Type": 2,
+    "Bonus3Type": 202,
+    "Bonus4Type": 153,
+    "Bonus5Type": 198,
+    "Bonus6Type": 191,
+    "Bonus7Type": 16,
+    "Bonus8Type": 12,
+    "Bonus9Type": 15,
+    "Bonus10Type": 0,
+    "ExtraBonusType": 0,
+    "CanUseEvery": 600,
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "SpellID1": 802339,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "ProcChance": 0,
+    "ProcSpellID": 802093,
+    "ProcSpellID1": 0,
+    "PoisonSpellID": 0,
+    "PoisonCharges": 0,
+    "PoisonMaxCharges": 0,
+    "IsPickable": 1,
+    "IsDropable": 1,
+    "CanDropAsLoot": 0,
+    "IsTradable": 1,
+    "Price": 20000000,
+    "MaxCount": 1,
+    "IsIndestructible": 0,
+    "PackSize": 1,
+    "Realm": 3,
+    "AllowedClasses": "0",
+    "Flags": 0,
+    "BonusLevel": 43,
+    "LevelRequirement": 45,
+    "PackageID": "OfflineBountycraft",
+    "Description": "Shop copy of bounty_pictslayer_recurve_bow_hib (items2 2026-12-04)",
+    "ClassType": "",
+    "SalvageYieldID": 0,
+    "LastTimeRowUpdated": "2026-11-08 00:00:00",
+    "ItemTemplate_ID": "5c4c2bd2-15ac-424c-acd5-86f72f31b536"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dde8a4bb-c20b-4d73-a4d6-2301a6c023be",
+   "op": "update",
+   "before": {
+    "ItemTemplateID": "bounty_pictslayer_recurve_bow_hib"
+   },
+   "after": {
+    "ItemTemplateID": "bounty_pictslayer_recurve_bow_hib_shop"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "41073374-9677-5db7-b2af-43f4e02035b8",
+   "op": "update",
+   "before": {
+    "ItemTemplateID": "bounty_hauberk_of_demonic_means_all"
+   },
+   "after": {
+    "ItemTemplateID": "bounty_hauberk_of_demonic_means_all2"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "132388d1-4ea9-554a-9cf6-57489d406b1f",
+   "op": "update",
+   "before": {
+    "ItemTemplateID": "bounty_hauberk_of_demonic_intent_all"
+   },
+   "after": {
+    "ItemTemplateID": "bounty_hauberk_of_demonic_intent_all2"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "262efc8f-1fae-54fb-b666-0d2881d17dd5",
+   "op": "update",
+   "before": {
+    "ItemTemplateID": "bounty_hauberk_of_demonic_dreams_all"
+   },
+   "after": {
+    "ItemTemplateID": "bounty_hauberk_of_demonic_dreams_all2"
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Astral_Divine_Light1",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Astral_Hauberk_of_the_Favored1",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 780000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Astral_Leggings_of_the_Leech1",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 780000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Astral_Plaguebringer1",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Duskwood_Astral_Bow_of_Dismay1",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 537719
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Duskwood_Astral_Bow_of_Dismay2",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 537719
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Duskwood_Astral_Staff_of_Swarms1",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 780000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Duskwood_Astral_Staff_of_Swarms2",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 780000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Belt2",
+   "op": "update",
+   "before": {
+    "Price": 75438
+   },
+   "after": {
+    "Price": 5000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Belt3",
+   "op": "update",
+   "before": {
+    "Price": 75438
+   },
+   "after": {
+    "Price": 5000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Gem2",
+   "op": "update",
+   "before": {
+    "Price": 75438
+   },
+   "after": {
+    "Price": 5000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Gem3",
+   "op": "update",
+   "before": {
+    "Price": 75438
+   },
+   "after": {
+    "Price": 5000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Necklace",
+   "op": "update",
+   "before": {
+    "Price": 75438
+   },
+   "after": {
+    "Price": 5000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Necklace2",
+   "op": "update",
+   "before": {
+    "Price": 75438
+   },
+   "after": {
+    "Price": 5000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Silksteel_Astral_Pants_of_Stellar_Warding1",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 780000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Silksteel_Astral_Robe_of_Virulence1",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 780000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Summoners_Silken_Shawl1",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 250000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Summoners_Silken_Shawl2",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 250000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Tempered_Astral_Torporific_Leggings1",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 780000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Tempered_Astral_Torporific_Leggings2",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 780000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "amber_tacuil_vest3",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 216000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "bounty_hauberk_of_demonic_dreams_all",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 5000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "bounty_hauberk_of_demonic_dreams_all2",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 5000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "bounty_hauberk_of_demonic_intent_all",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 5000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "bounty_hauberk_of_demonic_intent_all2",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 5000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "bounty_hauberk_of_demonic_means_all2",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 5000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "bounty_jerkin_of_demonic_dreams_all",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 5000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cobalt_two-handed_sword3",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 158400
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "fossil_tacuil_vest3",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 108000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "heartwood_Bainshee_Staff_of_Shrieking",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 144000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "heartwood_Bainshee_Staff_of_Wailing",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 144000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "heartwood_Bainshee_Staff_of_the_Spectre",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 144000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ice_ball2",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 5000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ice_ball3",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 5000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv17025",
+   "op": "update",
+   "before": {
+    "Price": 100
+   },
+   "after": {
+    "Price": 134303
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv18484",
+   "op": "update",
+   "before": {
+    "Price": 100
+   },
+   "after": {
+    "Price": 1013945
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv18686",
+   "op": "update",
+   "before": {
+    "Price": 100
+   },
+   "after": {
+    "Price": 193168
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv18979",
+   "op": "update",
+   "before": {
+    "Price": 100
+   },
+   "after": {
+    "Price": 134303
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50201",
+   "op": "update",
+   "before": {
+    "Price": 21
+   },
+   "after": {
+    "Price": 93600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50324",
+   "op": "update",
+   "before": {
+    "Price": 100
+   },
+   "after": {
+    "Price": 57600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50539",
+   "op": "update",
+   "before": {
+    "Price": 100
+   },
+   "after": {
+    "Price": 57600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50734",
+   "op": "update",
+   "before": {
+    "Price": 21
+   },
+   "after": {
+    "Price": 133920
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50745",
+   "op": "update",
+   "before": {
+    "Price": 100
+   },
+   "after": {
+    "Price": 115200
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50819",
+   "op": "update",
+   "before": {
+    "Price": 20
+   },
+   "after": {
+    "Price": 403200
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50823",
+   "op": "update",
+   "before": {
+    "Price": 100
+   },
+   "after": {
+    "Price": 115200
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51118",
+   "op": "update",
+   "before": {
+    "Price": 100
+   },
+   "after": {
+    "Price": 172800
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52082",
+   "op": "update",
+   "before": {
+    "Price": 19
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52195",
+   "op": "update",
+   "before": {
+    "Price": 16
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52199",
+   "op": "update",
+   "before": {
+    "Price": 100
+   },
+   "after": {
+    "Price": 1013945
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52219",
+   "op": "update",
+   "before": {
+    "Price": 100
+   },
+   "after": {
+    "Price": 1013945
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52269",
+   "op": "update",
+   "before": {
+    "Price": 15
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52305",
+   "op": "update",
+   "before": {
+    "Price": 19
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52346",
+   "op": "update",
+   "before": {
+    "Price": 16
+   },
+   "after": {
+    "Price": 180112
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv56786",
+   "op": "update",
+   "before": {
+    "Price": 350
+   },
+   "after": {
+    "Price": 2500
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv62859",
+   "op": "update",
+   "before": {
+    "Price": 100
+   },
+   "after": {
+    "Price": 134303
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63350",
+   "op": "update",
+   "before": {
+    "Price": 100
+   },
+   "after": {
+    "Price": 134303
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_fire_scored_sleeves_alb",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 152880
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_sabatons_of_the_shard_alb",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 265302
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_saliva_flecked_sabatons_alb",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 265302
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "potion_of_aquatic_respiration2",
+   "op": "update",
+   "before": {
+    "Price": 0,
+    "Charges": 3,
+    "MaxCharges": 3
+   },
+   "after": {
+    "Price": 27000,
+    "Charges": 20,
+    "MaxCharges": 20
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "runewood_Bainshee_Staff_of_Magic",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 288000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "runewood_Bainshee_Staff_of_Shrieking",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 288000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "runewood_Bainshee_Staff_of_Wailing",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 288000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "runewood_Bainshee_Staff_of_the_Spectre",
+   "op": "update",
+   "before": {
+    "Price": 30
+   },
+   "after": {
+    "Price": 288000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "stone_shot2",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 5000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "stone_shot3",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 5000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "woodsmans_cap",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "woodsmans_hat",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

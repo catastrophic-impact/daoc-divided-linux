@@ -217,6 +217,33 @@ namespace DOL.UnitTests
         }
 
         [Test]
+        public void OneScanReusesTheWornProfileButANewScanStartsFresh()
+        {
+            DecisionBot bot = Bot();
+            var slot = eInventorySlot.LegsArmor;
+            var worn = GameInventoryItem.Create(Item("worn trousers", 10, 80, (int)slot, 100, 10));
+            Assert.That(bot.Inventory.AddItem(slot, worn), Is.True);
+            var scan = typeof(AutonomousBotEconomy).GetMethod("TryUpgradeInScan",
+                System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static);
+            object[] args = { bot, null, eInventorySlot.Invalid, null };
+            object first = null;
+            foreach (int level in new[] { 20, 5, 15 })
+            {
+                var candidate = GameInventoryItem.Create(Item("trousers", level, 90, (int)slot, 100, level));
+                args[1] = candidate;
+                bool direct = AutonomousBotEconomy.TryGetEquipmentUpgrade(bot, candidate, out var target);
+                Assert.That(scan.Invoke(null, args), Is.EqualTo(direct));
+                Assert.That(args[2], Is.EqualTo(target));
+                first ??= args[3];
+                Assert.That(first, Is.Not.Null);
+                Assert.That(args[3], Is.SameAs(first));
+            }
+            args[3] = null;
+            scan.Invoke(null, args);
+            Assert.That(args[3], Is.Not.SameAs(first));
+        }
+
+        [Test]
         public void PotentialEquipmentUpgradeIsProtectedFromListingAndVendorTrash()
         {
             DecisionBot bot = Bot();

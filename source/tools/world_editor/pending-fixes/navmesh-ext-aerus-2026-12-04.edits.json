@@ -1,0 +1,170 @@
+[
+ {
+  "table": "Mob",
+  "key": "alb_100017605",
+  "set": {
+   "X": 42931,
+   "Y": 25696,
+   "Z": 5334
+  },
+  "why": "Advisor Timanthes r47 under a small dais: (42982,25645,5331) -> (42931, 25696, 5334), 72 sideways, +3 up (DR-623, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "mid_100017605",
+  "set": {
+   "X": 42931,
+   "Y": 25696,
+   "Z": 5334
+  },
+  "why": "Advisor Timanthes r90 under a small dais: (42982,25645,5331) -> (42931, 25696, 5334), 72 sideways, +3 up (DR-623, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "100017605",
+  "set": {
+   "X": 42931,
+   "Y": 25696,
+   "Z": 5334
+  },
+  "why": "Advisor Timanthes r147 under a small dais: (42982,25645,5331) -> (42931, 25696, 5334), 72 sideways, +3 up (DR-623, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "alb_100017654",
+  "set": {
+   "X": 42496,
+   "Y": 23902,
+   "Z": 5287
+  },
+  "why": "Advisor Anzelm r47 under a small dais: (42513,23964,5278) -> (42496, 23902, 5287), 64 sideways, +9 up (DR-623, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "mid_100017654",
+  "set": {
+   "X": 42496,
+   "Y": 23902,
+   "Z": 5287
+  },
+  "why": "Advisor Anzelm r90 under a small dais: (42513,23964,5278) -> (42496, 23902, 5287), 64 sideways, +9 up (DR-623, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "100017654",
+  "set": {
+   "X": 42496,
+   "Y": 23902,
+   "Z": 5287
+  },
+  "why": "Advisor Anzelm r147 under a small dais: (42513,23964,5278) -> (42496, 23902, 5287), 64 sideways, +9 up (DR-623, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "9de7a671-78b2-4047-af0f-0d08b8149602",
+  "set": {
+   "Z": 19054
+  },
+  "why": "Council of Battle r90 386 under the upper floor: (37322,35827,18668) -> (37322, 35827, 19054), 0 sideways, +386 up (DR-623, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "bace2ed7-a304-4ee4-ad05-b7851714cbfe",
+  "set": {
+   "X": 35193,
+   "Y": 33009,
+   "Z": 18806
+  },
+  "why": "isolationist armsman r90 under a small platform: (35189,32994,18803) -> (35193, 33009, 18806), 16 sideways, +3 up (DR-623, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "de19a3b8-d08b-475a-a5f0-aa1f973793ad",
+  "set": {
+   "X": 35335,
+   "Y": 33010,
+   "Z": 18796
+  },
+  "why": "isolationist armsman r90 under a small platform: (35318,32993,18789) -> (35335, 33010, 18796), 24 sideways, +7 up (DR-623, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "f100a55a-038d-42c3-8ea9-5ec71abd4881",
+  "set": {
+   "X": 35430,
+   "Y": 33002,
+   "Z": 18761
+  },
+  "why": "isolationist armsman r90 under a small platform: (35438,32988,18752) -> (35430, 33002, 18761), 16 sideways, +9 up (DR-623, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "alb_100017549",
+  "set": {
+   "X": 33698,
+   "Y": 48314,
+   "Z": 12018
+  },
+  "why": "elusive jinni r47 on unmeshed steps: (33712,48322,12060) -> (33698, 48314, 12018), 16 sideways, -42 up (DR-623, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "mid_100017549",
+  "set": {
+   "X": 33698,
+   "Y": 48314,
+   "Z": 12018
+  },
+  "why": "elusive jinni r90 on unmeshed steps: (33712,48322,12060) -> (33698, 48314, 12018), 16 sideways, -42 up (DR-623, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "100017549",
+  "set": {
+   "X": 33698,
+   "Y": 48314,
+   "Z": 12018
+  },
+  "why": "elusive jinni r147 on unmeshed steps: (33712,48322,12060) -> (33698, 48314, 12018), 16 sideways, -42 up (DR-623, old spot is off the mesh)"
+ },
+ {
+  "table": "Mob",
+  "key": "MidToa-364",
+  "set": {
+   "X": 29266,
+   "Y": 46138,
+   "Z": 12072
+  },
+  "why": "sapphire simulacrum r47 on a pedestal hole: (29283,46121,12070) -> (29266, 46138, 12072), 24 sideways, +2 up (DR-623, old spot is off the mesh)"
+ },
+ {
+  "table": "ZonePoint",
+  "key": "361",
+  "set": {
+   "TargetX": 52880,
+   "TargetY": 38900,
+   "TargetZ": 11932
+  },
+  "why": "zone point 143 r1 Celestius -> region 90: landing (51377,39790,11231) is in the air beside the 1.130 city (no geometry within 200); now 250 west of the Aerus -> Celestius portal (zonejump 142) on its floor (DR-623)"
+ },
+ {
+  "table": "ZonePoint",
+  "key": "362",
+  "set": {
+   "TargetX": 52880,
+   "TargetY": 38900,
+   "TargetZ": 11932
+  },
+  "why": "zone point 143 r2 Celestius -> region 47: landing (51377,39790,11231) is in the air beside the 1.130 city (no geometry within 200); now 250 west of the Aerus -> Celestius portal (zonejump 142) on its floor (DR-623)"
+ },
+ {
+  "table": "ZonePoint",
+  "key": "363",
+  "set": {
+   "TargetX": 52880,
+   "TargetY": 38900,
+   "TargetZ": 11932
+  },
+  "why": "zone point 143 r3 Celestius -> region 147: landing (51377,39790,11231) is in the air beside the 1.130 city (no geometry within 200); now 250 west of the Aerus -> Celestius portal (zonejump 142) on its floor (DR-623)"
+ }
+]

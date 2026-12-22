@@ -40,45 +40,50 @@ namespace DOL.GS.Spells
 		}
 
 		
+		// Players, bots and mobs alike: GameNPC (and so bots) keep an Effectiveness value since DR-636, and NPC weapon skill
+		// and every caster's spell damage use it. Before, only players were debuffed, so the Swarm of Insects item proc
+		// did nothing on mobs.
 		public override void OnEffectStart(GameSpellEffect effect)
 		{
+			GameLiving owner = effect.Owner;
 
-			if (effect.Owner is GamePlayer)
+			if (owner == null)
+				return;
+
+			base.OnEffectStart(effect);
+			owner.Effectiveness *= Factor;
+			MessageToLiving(owner, Spell.Message1, eChatType.CT_Spell);
+			Message.SystemToArea(owner, Util.MakeSentence(Spell.Message2, owner.GetName(0, true)), eChatType.CT_Spell, owner);
+
+			if (owner is GamePlayer player)
 			{
-				base.OnEffectStart(effect);
-				GamePlayer player = effect.Owner as GamePlayer;
-				player.Effectiveness *= Factor;
-
-				MessageToLiving(effect.Owner, Spell.Message1, eChatType.CT_Spell);
-				Message.SystemToArea(effect.Owner, Util.MakeSentence(Spell.Message2, effect.Owner.GetName(0, true)), eChatType.CT_Spell, effect.Owner);
-
-				// Added to fix?
 				player.Out.SendUpdateWeaponAndArmorStats();
 				player.Out.SendStatusUpdate();
 			}
-			
 		}
 
-		
 		public override int OnEffectExpires(GameSpellEffect effect, bool noMessages)
 		{
-			if (effect.Owner is GamePlayer)
-			{
-				GamePlayer player = effect.Owner as GamePlayer;
-				player.Effectiveness /= Factor;
-				MessageToLiving(effect.Owner, Spell.Message3, eChatType.CT_Spell);
-				Message.SystemToArea(effect.Owner, Util.MakeSentence(Spell.Message4, effect.Owner.GetName(0, true)), eChatType.CT_Spell, effect.Owner);
+			GameLiving owner = effect.Owner;
 
-				// Added to fix?
+			if (owner == null)
+				return 0;
+
+			if (Factor > 0)
+				owner.Effectiveness /= Factor;
+
+			MessageToLiving(owner, Spell.Message3, eChatType.CT_Spell);
+			Message.SystemToArea(owner, Util.MakeSentence(Spell.Message4, owner.GetName(0, true)), eChatType.CT_Spell, owner);
+
+			if (owner is GamePlayer player)
+			{
 				player.Out.SendUpdateWeaponAndArmorStats();
 				player.Out.SendStatusUpdate();
 			}
+
 			return 0;
 		}
 
-
-
-		
 		public override IList<string> DelveInfo 
 		{
 			get 

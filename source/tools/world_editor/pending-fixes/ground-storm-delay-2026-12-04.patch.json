@@ -1,0 +1,164 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-05T12:33:15.954396+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "SpellXCustomValues",
+   "key": 619001,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 81,
+    "KeyName": "ImpactDelayMs",
+    "Value": "550",
+    "CustomParamID": 619001,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "SpellXCustomValues",
+   "key": 619002,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 82,
+    "KeyName": "ImpactDelayMs",
+    "Value": "550",
+    "CustomParamID": 619002,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "SpellXCustomValues",
+   "key": 619003,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 83,
+    "KeyName": "ImpactDelayMs",
+    "Value": "550",
+    "CustomParamID": 619003,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "SpellXCustomValues",
+   "key": 619004,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 84,
+    "KeyName": "ImpactDelayMs",
+    "Value": "550",
+    "CustomParamID": 619004,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "SpellXCustomValues",
+   "key": 619005,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 4591,
+    "KeyName": "ImpactDelayMs",
+    "Value": "550",
+    "CustomParamID": 619005,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "SpellXCustomValues",
+   "key": 619006,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 4592,
+    "KeyName": "ImpactDelayMs",
+    "Value": "550",
+    "CustomParamID": 619006,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "SpellXCustomValues",
+   "key": 619007,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 4593,
+    "KeyName": "ImpactDelayMs",
+    "Value": "550",
+    "CustomParamID": 619007,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "SpellXCustomValues",
+   "key": 619008,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 4594,
+    "KeyName": "ImpactDelayMs",
+    "Value": "550",
+    "CustomParamID": 619008,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "SpellXCustomValues",
+   "key": 619009,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 2991,
+    "KeyName": "ImpactDelayMs",
+    "Value": "550",
+    "CustomParamID": 619009,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "SpellXCustomValues",
+   "key": 619010,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 2992,
+    "KeyName": "ImpactDelayMs",
+    "Value": "550",
+    "CustomParamID": 619010,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "SpellXCustomValues",
+   "key": 619011,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 2993,
+    "KeyName": "ImpactDelayMs",
+    "Value": "550",
+    "CustomParamID": 619011,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "SpellXCustomValues",
+   "key": 619012,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 2994,
+    "KeyName": "ImpactDelayMs",
+    "Value": "550",
+    "CustomParamID": 619012,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

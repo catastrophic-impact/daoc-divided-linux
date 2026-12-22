@@ -1,0 +1,1731 @@
+{
+ "about": "DR-663 (owner 2026-12-07): trophy mobs drop their finished house trophy on every kill instead of remains for a Taxidermist. New trophy items for the remains-only mobs, their remains rows removed; mobs that already dropped a trophy at 5% now always drop it. Barracuda and Voracious Barracuda keep their old chance. Made by make_trophy_drops_edits.py. Glare: skipped, pixie colour unknown Lefilam: skipped, no trophy model known",
+ "issue": "DR-663",
+ "vars": {},
+ "edits": [
+  {
+   "recipe": "item",
+   "id": "dr_trophy_ammut",
+   "like": "Badger_Trophy2",
+   "name": "Ammut Trophy",
+   "set": {
+    "Model": 2532,
+    "Object_Type": 50,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "ammut",
+   "table": "ammut",
+   "items": {
+    "dr_trophy_ammut": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "ammut",
+    "ItemTemplateID": "Ammuts_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "drop",
+   "mob": "Balor",
+   "table": "Balor",
+   "items": {
+    "Balor_Trophy3": 100
+   }
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_barracuda",
+   "like": "Badger_Trophy2",
+   "name": "Barracuda Trophy",
+   "set": {
+    "Model": 2533,
+    "Object_Type": 50,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "barracuda",
+   "table": "barracuda",
+   "items": {
+    "dr_trophy_barracuda": 20
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "barracuda",
+    "ItemTemplateID": "Barracuda_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_bertha",
+   "like": "Badger_Trophy2",
+   "name": "Bertha Trophy",
+   "set": {
+    "Model": 1367,
+    "Object_Type": 51
+   },
+   "realm": "Hibernia"
+  },
+  {
+   "recipe": "drop",
+   "mob": "bertha",
+   "table": "bertha",
+   "items": {
+    "dr_trophy_bertha": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "bertha",
+    "ItemTemplateID": "Bertha's_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "drop",
+   "mob": "Bignose",
+   "table": "Bignose",
+   "items": {
+    "Boar_Trophy3": 100
+   }
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_bristle",
+   "like": "Badger_Trophy2",
+   "name": "Bristle Trophy",
+   "set": {
+    "Model": 1365,
+    "Object_Type": 51
+   },
+   "realm": "Hibernia"
+  },
+  {
+   "recipe": "drop",
+   "mob": "bristle",
+   "table": "bristle",
+   "items": {
+    "dr_trophy_bristle": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "bristle",
+    "ItemTemplateID": "Bristles_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_cetus",
+   "like": "Badger_Trophy2",
+   "name": "Cetus Trophy",
+   "set": {
+    "Model": 2528,
+    "Object_Type": 50,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "cetus",
+   "table": "cetus",
+   "items": {
+    "dr_trophy_cetus": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "cetus",
+    "ItemTemplateID": "Cetus's_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_chimera",
+   "like": "Badger_Trophy2",
+   "name": "Chimera Trophy",
+   "set": {
+    "Model": 2534,
+    "Object_Type": 50,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "chimera",
+   "table": "chimera",
+   "items": {
+    "dr_trophy_chimera": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "chimera",
+    "ItemTemplateID": "Chimeras_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_chisisi",
+   "like": "Badger_Trophy2",
+   "name": "Chisisi Trophy",
+   "set": {
+    "Model": 2574,
+    "Object_Type": 50,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "chisisi",
+   "table": "chisisi",
+   "items": {
+    "dr_trophy_chisisi": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "chisisi",
+    "ItemTemplateID": "Chisisis_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "drop",
+   "mob": "Croaker Jigdorn",
+   "table": "Croaker Jigdorn",
+   "items": {
+    "Frog_Trophy1": 100
+   }
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_cronker",
+   "like": "Badger_Trophy2",
+   "name": "Cronker Trophy",
+   "set": {
+    "Model": 1369,
+    "Object_Type": 51
+   },
+   "realm": "Albion"
+  },
+  {
+   "recipe": "drop",
+   "mob": "cronker",
+   "table": "cronker",
+   "items": {
+    "dr_trophy_cronker": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "cronker",
+    "ItemTemplateID": "Cronker's_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_cubby",
+   "like": "Badger_Trophy2",
+   "name": "Cubby Trophy",
+   "set": {
+    "Model": 1365,
+    "Object_Type": 51,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "cubby",
+   "table": "cubby",
+   "items": {
+    "dr_trophy_cubby": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "cubby",
+    "ItemTemplateID": "Cubbys_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "drop",
+   "mob": "Cuuldurach the Glimmer King",
+   "table": "Cuuldurach the Glimmer King",
+   "items": {
+    "Cuul_Trophy": 100
+   }
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_daehien",
+   "like": "Badger_Trophy2",
+   "name": "Daehien Trophy",
+   "set": {
+    "Model": 2574,
+    "Object_Type": 50,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "daehien",
+   "table": "daehien",
+   "items": {
+    "dr_trophy_daehien": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "daehien",
+    "ItemTemplateID": "Daehiens_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "drop",
+   "mob": "Daewain",
+   "table": "Daewain",
+   "items": {
+    "Frog_Trophy3": 100
+   }
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_deep_chasm_matriarch",
+   "like": "Badger_Trophy2",
+   "name": "Deep-Chasm Matriarch Trophy",
+   "set": {
+    "Model": 2569,
+    "Object_Type": 51,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "deep-chasm matriarch",
+   "table": "deep-chasm matriarch",
+   "items": {
+    "dr_trophy_deep_chasm_matriarch": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "deep-chasm matriarch",
+    "ItemTemplateID": "Deep-Chasm_Matriarch_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_dodger",
+   "like": "Badger_Trophy2",
+   "name": "Dodger Trophy",
+   "set": {
+    "Model": 1365,
+    "Object_Type": 51,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "dodger",
+   "table": "dodger",
+   "items": {
+    "dr_trophy_dodger": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "dodger",
+    "ItemTemplateID": "Dodger's_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "drop",
+   "mob": "Easmarach",
+   "table": "Easmarach",
+   "items": {
+    "Manta_Trophy3": 100
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "Evern",
+   "table": "Evern",
+   "items": {
+    "Evern_trophy": 100
+   }
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_fire_ant_frendrat",
+   "like": "Badger_Trophy2",
+   "name": "Fire Ant Frendrat Trophy",
+   "set": {
+    "Model": 1364,
+    "Object_Type": 51
+   },
+   "realm": "Albion"
+  },
+  {
+   "recipe": "drop",
+   "mob": "fire ant frendrat",
+   "table": "fire ant frendrat",
+   "items": {
+    "dr_trophy_fire_ant_frendrat": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "fire ant frendrat",
+    "ItemTemplateID": "Fire_Ant_Frendrats_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "drop",
+   "mob": "Fostra Orm",
+   "table": "Fostra Orm",
+   "items": {
+    "Wooly_trophy2": 100
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "Gjalpinulva",
+   "table": "Gjalpinulva",
+   "items": {
+    "Gjal_trophy": 100
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "Glacier Giant",
+   "table": "Glacier Giant",
+   "items": {
+    "Glacier_trophy": 100
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "Golestandt",
+   "table": "Golestandt",
+   "items": {
+    "Gole_Trophy": 100
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "Green Knight",
+   "table": "Green Knight",
+   "items": {
+    "GreenKnight_Trophy": 100
+   }
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_grubthor",
+   "like": "Badger_Trophy2",
+   "name": "Grubthor Trophy",
+   "set": {
+    "Model": 3025,
+    "Object_Type": 51,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "grubthor",
+   "table": "grubthor",
+   "items": {
+    "dr_trophy_grubthor": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "grubthor",
+    "ItemTemplateID": "Grubthors_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_grunge",
+   "like": "Badger_Trophy2",
+   "name": "Grunge Trophy",
+   "set": {
+    "Model": 1367,
+    "Object_Type": 51,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "grunge",
+   "table": "grunge",
+   "items": {
+    "dr_trophy_grunge": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "grunge",
+    "ItemTemplateID": "Grunge's_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_hallea",
+   "like": "Badger_Trophy2",
+   "name": "Hallea Trophy",
+   "set": {
+    "Model": 2576,
+    "Object_Type": 50,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "hallea",
+   "table": "hallea",
+   "items": {
+    "dr_trophy_hallea": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "hallea",
+    "ItemTemplateID": "Hallea's_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_hrrgyf",
+   "like": "Badger_Trophy2",
+   "name": "Hrrgyf Trophy",
+   "set": {
+    "Model": 1376,
+    "Object_Type": 51
+   },
+   "realm": "Midgard"
+  },
+  {
+   "recipe": "drop",
+   "mob": "hrrgyf",
+   "table": "hrrgyf",
+   "items": {
+    "dr_trophy_hrrgyf": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "hrrgyf",
+    "ItemTemplateID": "Hrrgyfs_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "drop",
+   "mob": "Hurika",
+   "table": "Hurika",
+   "items": {
+    "Griff_Trophy2": 100
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "Ibicus",
+   "table": "Ibicus",
+   "items": {
+    "Lizard_Trophy2": 100
+   }
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_irusan",
+   "like": "Badger_Trophy2",
+   "name": "Irusan Trophy",
+   "set": {
+    "Model": 1376,
+    "Object_Type": 51,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "irusan",
+   "table": "irusan",
+   "items": {
+    "dr_trophy_irusan": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "irusan",
+    "ItemTemplateID": "Irusans_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_ixach",
+   "like": "Badger_Trophy2",
+   "name": "Ixach Trophy",
+   "set": {
+    "Model": 2580,
+    "Object_Type": 50,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "ixach",
+   "table": "ixach",
+   "items": {
+    "dr_trophy_ixach": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "ixach",
+    "ItemTemplateID": "Ixachs_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_jari",
+   "like": "Badger_Trophy2",
+   "name": "Jari Trophy",
+   "set": {
+    "Model": 1367,
+    "Object_Type": 51
+   },
+   "realm": "Albion"
+  },
+  {
+   "recipe": "drop",
+   "mob": "jari",
+   "table": "jari",
+   "items": {
+    "dr_trophy_jari": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "jari",
+    "ItemTemplateID": "Jaris_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "drop",
+   "mob": "Kalnraw",
+   "table": "Kalnraw",
+   "items": {
+    "Lion_Trophy1": 100
+   }
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_keres",
+   "like": "Badger_Trophy2",
+   "name": "Keres Trophy",
+   "set": {
+    "Model": 2573,
+    "Object_Type": 50,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "keres",
+   "table": "keres",
+   "items": {
+    "dr_trophy_keres": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "keres",
+    "ItemTemplateID": "Keress_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_khrin",
+   "like": "Badger_Trophy2",
+   "name": "Khrin Trophy",
+   "set": {
+    "Model": 1436,
+    "Object_Type": 50
+   },
+   "realm": "Midgard"
+  },
+  {
+   "recipe": "drop",
+   "mob": "khrin",
+   "table": "khrin",
+   "items": {
+    "dr_trophy_khrin": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "khrin",
+    "ItemTemplateID": "Khrin's_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_kleps",
+   "like": "Badger_Trophy2",
+   "name": "Kleps Trophy",
+   "set": {
+    "Model": 2568,
+    "Object_Type": 51,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "kleps",
+   "table": "kleps",
+   "items": {
+    "dr_trophy_kleps": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "kleps",
+    "ItemTemplateID": "Kleps_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_klops",
+   "like": "Badger_Trophy2",
+   "name": "Klops Trophy",
+   "set": {
+    "Model": 2568,
+    "Object_Type": 51,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "klops",
+   "table": "klops",
+   "items": {
+    "dr_trophy_klops": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "klops",
+    "ItemTemplateID": "Klops_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_kosma",
+   "like": "Badger_Trophy2",
+   "name": "Kosma Trophy",
+   "set": {
+    "Model": 2576,
+    "Object_Type": 50,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "kosma",
+   "table": "kosma",
+   "items": {
+    "dr_trophy_kosma": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "kosma",
+    "ItemTemplateID": "Kosmas_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "drop",
+   "mob": "Lashold",
+   "table": "Lashold",
+   "items": {
+    "Wolf_Trophy3": 100
+   }
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_legendary_afanc",
+   "like": "Badger_Trophy2",
+   "name": "Legendary Afanc Trophy",
+   "set": {
+    "Model": 2609,
+    "Object_Type": 50
+   },
+   "realm": "Albion"
+  },
+  {
+   "recipe": "drop",
+   "mob": "legendary afanc",
+   "table": "legendary afanc",
+   "items": {
+    "dr_trophy_legendary_afanc": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "legendary afanc",
+    "ItemTemplateID": "Legendary_Afancs_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "drop",
+   "mob": "Maldahar the Glimmer Prince",
+   "table": "Maldahar the Glimmer Prince",
+   "items": {
+    "Glimmer_Trophy3": 100
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "Martley",
+   "table": "Martley",
+   "items": {
+    "Drak_Trophy1": 100
+   }
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_medusa",
+   "like": "Badger_Trophy2",
+   "name": "Medusa Trophy",
+   "set": {
+    "Model": 2535,
+    "Object_Type": 50,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "medusa",
+   "table": "medusa",
+   "items": {
+    "dr_trophy_medusa": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "medusa",
+    "ItemTemplateID": "Medusa's_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_melancholic_fairy_queen",
+   "like": "Badger_Trophy2",
+   "name": "Melancholic Fairy Queen Trophy",
+   "set": {
+    "Model": 1485,
+    "Object_Type": 50
+   },
+   "realm": "Hibernia"
+  },
+  {
+   "recipe": "drop",
+   "mob": "melancholic fairy queen",
+   "table": "melancholic fairy queen",
+   "items": {
+    "dr_trophy_melancholic_fairy_queen": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "melancholic fairy queen",
+    "ItemTemplateID": "Melancholic_Fairy_Queen's_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_morty",
+   "like": "Badger_Trophy2",
+   "name": "Morty Trophy",
+   "set": {
+    "Model": 1369,
+    "Object_Type": 51
+   },
+   "realm": "Hibernia"
+  },
+  {
+   "recipe": "drop",
+   "mob": "morty",
+   "table": "morty",
+   "items": {
+    "dr_trophy_morty": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "morty",
+    "ItemTemplateID": "Morty's_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "drop",
+   "mob": "Myrddraxis",
+   "table": "Myrddraxis",
+   "items": {
+    "Myrddraxis_trophy3": 100
+   }
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_naxos_tidal_lord",
+   "like": "Badger_Trophy2",
+   "name": "Naxos Tidal Lord Trophy",
+   "set": {
+    "Model": 2579,
+    "Object_Type": 50,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "naxos tidal lord",
+   "table": "naxos tidal lord",
+   "items": {
+    "dr_trophy_naxos_tidal_lord": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "naxos tidal lord",
+    "ItemTemplateID": "Naxos_Tidal_Lords_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "drop",
+   "mob": "Nosdoden",
+   "table": "Nosdoden",
+   "items": {
+    "Nosdoden_trophy2": 100
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "Oldest",
+   "table": "Oldest",
+   "items": {
+    "Cock_Trophy1": 100
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "Orey-eyed Oghamist",
+   "table": "Orey-eyed Oghamist",
+   "items": {
+    "Orey_Trophy3": 100
+   }
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_pallida_uraei",
+   "like": "Badger_Trophy2",
+   "name": "Pallida-Uraei Trophy",
+   "set": {
+    "Model": 2580,
+    "Object_Type": 50,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "pallida-uraei",
+   "table": "pallida-uraei",
+   "items": {
+    "dr_trophy_pallida_uraei": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "pallida-uraei",
+    "ItemTemplateID": "Pallida-Uraeis_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "drop",
+   "mob": "Prince Abdin",
+   "table": "Prince Abdin",
+   "items": {
+    "Abdin_Trophy": 100
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "Prince Ba'alorien",
+   "table": "Prince Ba'alorien",
+   "items": {
+    "Baalorien_trophy": 100
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "Prugor",
+   "table": "Prugor",
+   "items": {
+    "Vengo_Trophy2": 100
+   }
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_queen_major",
+   "like": "Badger_Trophy2",
+   "name": "Queen Major Trophy",
+   "set": {
+    "Model": 1364,
+    "Object_Type": 51
+   },
+   "realm": "Midgard"
+  },
+  {
+   "recipe": "drop",
+   "mob": "queen major",
+   "table": "queen major",
+   "items": {
+    "dr_trophy_queen_major": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "queen major",
+    "ItemTemplateID": "Queen_Majors_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_royal_iceweaver",
+   "like": "Badger_Trophy2",
+   "name": "Royal Iceweaver Trophy",
+   "set": {
+    "Model": 1437,
+    "Object_Type": 50
+   },
+   "realm": "Midgard"
+  },
+  {
+   "recipe": "drop",
+   "mob": "royal iceweaver",
+   "table": "royal iceweaver",
+   "items": {
+    "dr_trophy_royal_iceweaver": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "royal iceweaver",
+    "ItemTemplateID": "Royal_Iceweavers_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_runihura",
+   "like": "Badger_Trophy2",
+   "name": "Runihura Trophy",
+   "set": {
+    "Model": 2537,
+    "Object_Type": 50,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "runihura",
+   "table": "runihura",
+   "items": {
+    "dr_trophy_runihura": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "runihura",
+    "ItemTemplateID": "Runihuras_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_scuab",
+   "like": "Badger_Trophy2",
+   "name": "Scuab Trophy",
+   "set": {
+    "Model": 1365,
+    "Object_Type": 51,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "scuab",
+   "table": "scuab",
+   "items": {
+    "dr_trophy_scuab": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "scuab",
+    "ItemTemplateID": "Scuabs_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "drop",
+   "mob": "Sentry Incin",
+   "table": "Sentry Incin",
+   "items": {
+    "Skeleton_Trophy2": 100
+   }
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_sgt_cosworth",
+   "like": "Badger_Trophy2",
+   "name": "Sgt. Cosworth Trophy",
+   "set": {
+    "Model": 1373,
+    "Object_Type": 51
+   },
+   "realm": "Albion"
+  },
+  {
+   "recipe": "drop",
+   "mob": "sergeant cosworth",
+   "table": "sergeant cosworth",
+   "items": {
+    "dr_trophy_sgt_cosworth": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "sergeant cosworth",
+    "ItemTemplateID": "Sergeant_Cosworth's_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_sinovia",
+   "like": "Badger_Trophy2",
+   "name": "Sinovia Trophy",
+   "set": {
+    "Model": 2569,
+    "Object_Type": 51,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "sinovia",
+   "table": "sinovia",
+   "items": {
+    "dr_trophy_sinovia": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "sinovia",
+    "ItemTemplateID": "Sinovia's_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_sir_gerenth",
+   "like": "Badger_Trophy2",
+   "name": "Sir Gerenth Trophy",
+   "set": {
+    "Model": 1373,
+    "Object_Type": 51
+   },
+   "realm": "Albion"
+  },
+  {
+   "recipe": "drop",
+   "mob": "sir gerenth",
+   "table": "sir gerenth",
+   "items": {
+    "dr_trophy_sir_gerenth": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "sir gerenth",
+    "ItemTemplateID": "Sir_Gerenths_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_sladug",
+   "like": "Badger_Trophy2",
+   "name": "Sladug Trophy",
+   "set": {
+    "Model": 1370,
+    "Object_Type": 51
+   },
+   "realm": "Albion"
+  },
+  {
+   "recipe": "drop",
+   "mob": "sladug",
+   "table": "sladug",
+   "items": {
+    "dr_trophy_sladug": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "sladug",
+    "ItemTemplateID": "Sladugs_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "drop",
+   "mob": "Snarls",
+   "table": "Snarls",
+   "items": {
+    "Wolf_trophy2": 100
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "Spat",
+   "table": "Spat",
+   "items": {
+    "Lion_Trophy2": 100
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "Stanga",
+   "table": "Stanga",
+   "items": {
+    "Stanga_Trophy2": 100
+   }
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_stripe",
+   "like": "Badger_Trophy2",
+   "name": "Stripe Trophy",
+   "set": {
+    "Model": 1365,
+    "Object_Type": 51
+   },
+   "realm": "Midgard"
+  },
+  {
+   "recipe": "drop",
+   "mob": "stripe",
+   "table": "stripe",
+   "items": {
+    "dr_trophy_stripe": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "stripe",
+    "ItemTemplateID": "Stripes_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_supreme_iaculus",
+   "like": "Badger_Trophy2",
+   "name": "Supreme Iaculus Trophy",
+   "set": {
+    "Model": 2574,
+    "Object_Type": 50,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "supreme iaculus",
+   "table": "supreme iaculus",
+   "items": {
+    "dr_trophy_supreme_iaculus": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "supreme iaculus",
+    "ItemTemplateID": "Supreme_Iaculus_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_sylver",
+   "like": "Badger_Trophy2",
+   "name": "Sylver Trophy",
+   "set": {
+    "Model": 2573,
+    "Object_Type": 50,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "sylver",
+   "table": "sylver",
+   "items": {
+    "dr_trophy_sylver": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "sylver",
+    "ItemTemplateID": "Sylver's_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_talos",
+   "like": "Badger_Trophy2",
+   "name": "Talos Trophy",
+   "set": {
+    "Model": 2530,
+    "Object_Type": 51,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "talos",
+   "table": "talos",
+   "items": {
+    "dr_trophy_talos": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "talos",
+    "ItemTemplateID": "Taloss_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_throatripper",
+   "like": "Badger_Trophy2",
+   "name": "Throatripper Trophy",
+   "set": {
+    "Model": 1366,
+    "Object_Type": 51
+   },
+   "realm": "Albion"
+  },
+  {
+   "recipe": "drop",
+   "mob": "throatripper",
+   "table": "throatripper",
+   "items": {
+    "dr_trophy_throatripper": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "throatripper",
+    "ItemTemplateID": "Throatripper's_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_tuka",
+   "like": "Badger_Trophy2",
+   "name": "Tuka Trophy",
+   "set": {
+    "Model": 1368,
+    "Object_Type": 51
+   },
+   "realm": "Albion"
+  },
+  {
+   "recipe": "drop",
+   "mob": "tuka",
+   "table": "tuka",
+   "items": {
+    "dr_trophy_tuka": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "tuka",
+    "ItemTemplateID": "Tukas_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "drop",
+   "mob": "Tusker",
+   "table": "Tusker",
+   "items": {
+    "Boar_Trophy1": 100
+   }
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_typhon",
+   "like": "Badger_Trophy2",
+   "name": "Typhon Trophy",
+   "set": {
+    "Model": 2531,
+    "Object_Type": 50,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "typhon",
+   "table": "typhon",
+   "items": {
+    "dr_trophy_typhon": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "typhon",
+    "ItemTemplateID": "Typhon's_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "drop",
+   "mob": "Ulor se Bysen",
+   "table": "Ulor se Bysen",
+   "items": {
+    "Ulor_Trophy1": 100
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "Valmak",
+   "table": "Valmak",
+   "items": {
+    "Bird_Trophy2": 100
+   }
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_veviel",
+   "like": "Badger_Trophy2",
+   "name": "Veviel Trophy",
+   "set": {
+    "Model": 1487,
+    "Object_Type": 50
+   },
+   "realm": "Albion"
+  },
+  {
+   "recipe": "drop",
+   "mob": "veviel",
+   "table": "veviel",
+   "items": {
+    "dr_trophy_veviel": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "veviel",
+    "ItemTemplateID": "Veviels_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_voracious_barracuda",
+   "like": "Badger_Trophy2",
+   "name": "Voracious Barracuda Trophy",
+   "set": {
+    "Model": 2533,
+    "Object_Type": 50,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "voracious barracuda",
+   "table": "voracious barracuda",
+   "items": {
+    "dr_trophy_voracious_barracuda": 15
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "voracious barracuda",
+    "ItemTemplateID": "Voracious_Barracuda_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "drop",
+   "mob": "Water Spider Gleek",
+   "table": "Water Spider Gleek",
+   "items": {
+    "Spider_Trophy1": 100
+   }
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_winged_terror",
+   "like": "Badger_Trophy2",
+   "name": "Winged Terror Trophy",
+   "set": {
+    "Model": 3025,
+    "Object_Type": 51,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "winged terror",
+   "table": "winged terror",
+   "items": {
+    "dr_trophy_winged_terror": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "winged terror",
+    "ItemTemplateID": "Winged_Terror_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_worry_wort",
+   "like": "Badger_Trophy2",
+   "name": "Worry Wort Trophy",
+   "set": {
+    "Model": 1369,
+    "Object_Type": 51,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "worry wort",
+   "table": "worry wort",
+   "items": {
+    "dr_trophy_worry_wort": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "worry wort",
+    "ItemTemplateID": "Worry_Worts_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "drop",
+   "mob": "Xanxicar",
+   "table": "Xanxicar",
+   "items": {
+    "Xanxi_trophy": 100
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "Xcrzrk",
+   "table": "Xcrzrk",
+   "items": {
+    "Mantis_Trophy3": 100
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "Yar",
+   "table": "Yar",
+   "items": {
+    "Werewolf_trophy2": 100
+   }
+  },
+  {
+   "recipe": "item",
+   "id": "dr_trophy_zoea",
+   "like": "Badger_Trophy2",
+   "name": "Zoea Trophy",
+   "set": {
+    "Model": 2576,
+    "Object_Type": 50,
+    "Realm": 0
+   }
+  },
+  {
+   "recipe": "drop",
+   "mob": "zoea",
+   "table": "zoea",
+   "items": {
+    "dr_trophy_zoea": 100
+   }
+  },
+  {
+   "table": "LootTemplate",
+   "delete": true,
+   "where": {
+    "TemplateName": "zoea",
+    "ItemTemplateID": "Zoeas_Remains"
+   },
+   "expect": 1
+  },
+  {
+   "recipe": "drop",
+   "mob": "Zrit-Zrit",
+   "table": "Zrit-Zrit",
+   "items": {
+    "Badger_Trophy2": 100
+   }
+  }
+ ]
+}

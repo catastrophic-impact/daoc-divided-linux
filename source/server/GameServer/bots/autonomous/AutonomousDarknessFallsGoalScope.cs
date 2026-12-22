@@ -64,6 +64,17 @@ public static class AutonomousDarknessFallsGoalScope
 
     public const string ClassicQuestPackage = "ClassicQuest";
 
+    /// <summary>
+    /// Darkness Falls spawns this server added after the audit, by package: not grind targets, and never part of the
+    /// audited snapshot. DR-485 (DR-dev-0.1l, 2026-11-20) spawned Lilith the Demon Queen (package OfflineDFLilith); the
+    /// row count then failed and DF_CERTIFICATE_CLOSED shut every Darkness Falls goal and route for gamebots (found
+    /// 2026-12-04 under DR-034: no bot entered region 249 in the test world's 11-28..11-30 logs).
+    /// </summary>
+    public static readonly string[] AddedEventPackages = [ClassicQuestPackage, "OfflineDFLilith"];
+
+    public static bool IsAddedEventSpawn(string packageId) =>
+        packageId != null && AddedEventPackages.Contains(packageId, StringComparer.Ordinal);
+
     public static bool TryGetOrdinaryCombatRows(IEnumerable<DbMob> databaseRows, out DbMob[] ordinary)
     {
         ordinary = [];
@@ -72,7 +83,7 @@ public static class AutonomousDarknessFallsGoalScope
         // (2026-10-07) made the snapshot count fail, which shut every Darkness Falls route and raid (0.35 known issue).
         DbMob[] combat = databaseRows.Where(mob => mob != null &&
             mob.Region == AutonomousDarknessFallsPolicy.RegionId && mob.Realm == 0 && mob.Level > 0 &&
-            !string.Equals(mob.PackageID, ClassicQuestPackage, StringComparison.Ordinal)).ToArray();
+            !IsAddedEventSpawn(mob.PackageID)).ToArray();
         if (combat.Length != TotalCombatRows ||
             combat.Any(mob => string.IsNullOrWhiteSpace(mob.ObjectId)) ||
             combat.Select(mob => mob.ObjectId).Distinct(StringComparer.Ordinal).Count() != TotalCombatRows ||

@@ -47,11 +47,15 @@ namespace DOL.GS
 			// loot-rules.json: on top of money_drop (both 1.0 by default)
 			CoinLootRules coin = LootRulesFile.Current.Coin;
 			double coinMultiplier = coin.Multiplier * (LootContext.IsNamedMob(mob) ? coin.NamedMultiplier : 1.0);
+			GameObject looter = killer is GameNPC { Brain: AI.Brain.IControlledBrain pet } ? pet.GetPlayerOwner() : killer;
+			// Coin.XpRate (owner 2026-11-15): the kill's owner's experience rate, on the same curve as random items
+			if (coin.XpRate.Enabled)
+				coinMultiplier *= coin.XpRate.Factor(ROGMobGenerator.KillXpRate(LootContext.ResolveOwner(killer)));
 			if (coinMultiplier != 1.0)
 				moneyCount = (long)(moneyCount * coinMultiplier);
-			GameObject looter = killer is GameNPC { Brain: AI.Brain.IControlledBrain pet } ? pet.GetPlayerOwner() : killer;
 			if (MasterLevelRules.HasPassive(looter as GameLiving, "Spymaster", 1))
 				moneyCount = moneyCount * 3 / 2;
+			moneyCount = WithZoneCoinBonus(moneyCount, mob.CurrentZone?.BonusCoin ?? 0, ServerProperties.Properties.ENABLE_ZONE_BONUSES);
 
 			DbItemTemplate money = new DbItemTemplate();
 			money.Model = 488;
@@ -63,5 +67,12 @@ namespace DOL.GS
 			loot.AddFixed(money, 1);
 			return loot;
 		}
+
+		/// <summary>
+		/// DR-197: the zone's coin bonus in percent (live 1.87: +100% in classic, Shrouded Isles and RvR zones; 1.116:
+		/// +150% in Darkness Falls). The zone table held it but nothing applied it. Pure.
+		/// </summary>
+		public static long WithZoneCoinBonus(long money, int bonusPercent, bool zoneBonusesOn) =>
+			zoneBonusesOn && bonusPercent > 0 ? money + money * bonusPercent / 100 : money;
 	}
 }

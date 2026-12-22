@@ -1,0 +1,309 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-27T16:47:49.200914+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "SpellLine",
+   "key": 1793,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellLineID": 1793,
+    "KeyName": "Spirit Empowerment",
+    "Name": "Spirit Empowerment",
+    "Spec": "Summoning",
+    "IsBaseLine": 0,
+    "ClassIDHint": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_3",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_7",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_12",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_18",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_24",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_32",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_42",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_1",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_5",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_8",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_13",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_19",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_25",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_33",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_43",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_10",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_16",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_21",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_27",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_34",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_41",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_28",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_38",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_48",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_35",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_45",
+   "op": "update",
+   "before": {
+    "LineName": "Spirit Enhancement"
+   },
+   "after": {
+    "LineName": "Spirit Empowerment"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

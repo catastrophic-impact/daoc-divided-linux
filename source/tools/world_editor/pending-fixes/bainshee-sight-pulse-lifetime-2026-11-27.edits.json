@@ -1,0 +1,47 @@
+[
+ {
+  "table": "SpellXCustomValues",
+  "insert": {
+   "CustomParamID": 870109,
+   "SpellID": 68075,
+   "KeyName": "PulseLifetime",
+   "Value": "30"
+  }
+ },
+ {
+  "table": "SpellXCustomValues",
+  "insert": {
+   "CustomParamID": 870110,
+   "SpellID": 68076,
+   "KeyName": "PulseLifetime",
+   "Value": "30"
+  }
+ },
+ {
+  "table": "SpellXCustomValues",
+  "insert": {
+   "CustomParamID": 870111,
+   "SpellID": 68077,
+   "KeyName": "PulseLifetime",
+   "Value": "30"
+  }
+ },
+ {
+  "table": "SpellXCustomValues",
+  "insert": {
+   "CustomParamID": 870112,
+   "SpellID": 68078,
+   "KeyName": "PulseLifetime",
+   "Value": "30"
+  }
+ },
+ {
+  "table": "SpellXCustomValues",
+  "insert": {
+   "CustomParamID": 870113,
+   "SpellID": 68079,
+   "KeyName": "PulseLifetime",
+   "Value": "30"
+  }
+ }
+]

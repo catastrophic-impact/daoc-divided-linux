@@ -1,0 +1,416 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-13T20:54:58.015403+00:00",
+ "clientWorld": "bb01d5e0ea8847ce322f77ff0f61fa511cdd4b62aee99f583e39db36b54983dc",
+ "changes": [
+  {
+   "table": "LineXSpell",
+   "key": "Rebirth (Cleric)_6",
+   "op": "update",
+   "before": {
+    "LineName": "Rebirth (Cleric)"
+   },
+   "after": {
+    "LineName": "Rejuvenation"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Rebirth (Cleric)_7",
+   "op": "update",
+   "before": {
+    "LineName": "Rebirth (Cleric)"
+   },
+   "after": {
+    "LineName": "Rejuvenation"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Healer Mending Spec_6",
+   "op": "update",
+   "before": {
+    "LineName": "Healer Mending Spec"
+   },
+   "after": {
+    "LineName": "Mending"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Healer Mending Spec_7",
+   "op": "update",
+   "before": {
+    "LineName": "Healer Mending Spec"
+   },
+   "after": {
+    "LineName": "Mending"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Druid Nature Spec_8",
+   "op": "update",
+   "before": {
+    "LineName": "Druid Nature Spec"
+   },
+   "after": {
+    "LineName": "Druid Nature Magic"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Druid Nature Spec_19",
+   "op": "update",
+   "before": {
+    "LineName": "Druid Nature Spec"
+   },
+   "after": {
+    "LineName": "Druid Nature Magic"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Druid Nature Spec_30",
+   "op": "update",
+   "before": {
+    "LineName": "Druid Nature Spec"
+   },
+   "after": {
+    "LineName": "Druid Nature Magic"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Druid Nature Spec_41",
+   "op": "update",
+   "before": {
+    "LineName": "Druid Nature Spec"
+   },
+   "after": {
+    "LineName": "Druid Nature Magic"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Druid Nature Spec_48",
+   "op": "update",
+   "before": {
+    "LineName": "Druid Nature Spec"
+   },
+   "after": {
+    "LineName": "Druid Nature Magic"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-heretic-test-v1-70089",
+   "op": "update",
+   "before": {
+    "LineName": "Heretic Enhancement Spec"
+   },
+   "after": {
+    "LineName": "Heretic Enhancement"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-heretic-test-v1-70090",
+   "op": "update",
+   "before": {
+    "LineName": "Heretic Enhancement Spec"
+   },
+   "after": {
+    "LineName": "Heretic Enhancement"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Regrowth Warden Spec_2",
+   "op": "update",
+   "before": {
+    "LineName": "Regrowth Warden Spec"
+   },
+   "after": {
+    "LineName": "Nurture Warden Spec"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Regrowth Warden Spec_12",
+   "op": "update",
+   "before": {
+    "LineName": "Regrowth Warden Spec"
+   },
+   "after": {
+    "LineName": "Nurture Warden Spec"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Regrowth Warden Spec_22",
+   "op": "update",
+   "before": {
+    "LineName": "Regrowth Warden Spec"
+   },
+   "after": {
+    "LineName": "Nurture Warden Spec"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Regrowth Warden Spec_32",
+   "op": "update",
+   "before": {
+    "LineName": "Regrowth Warden Spec"
+   },
+   "after": {
+    "LineName": "Nurture Warden Spec"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Regrowth Warden Spec_41",
+   "op": "update",
+   "before": {
+    "LineName": "Regrowth Warden Spec"
+   },
+   "after": {
+    "LineName": "Nurture Warden Spec"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-envenom-live-v1-77463",
+   "op": "update",
+   "before": {
+    "LineName": "Nightshade Stealth"
+   },
+   "after": {
+    "LineName": "Nightshade"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-envenom-live-v1-77464",
+   "op": "update",
+   "before": {
+    "LineName": "Nightshade Stealth"
+   },
+   "after": {
+    "LineName": "Nightshade"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-envenom-live-v1-77465",
+   "op": "update",
+   "before": {
+    "LineName": "Nightshade Stealth"
+   },
+   "after": {
+    "LineName": "Nightshade"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-envenom-live-v1-77466",
+   "op": "update",
+   "before": {
+    "LineName": "Nightshade Stealth"
+   },
+   "after": {
+    "LineName": "Nightshade"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-envenom-live-v1-77467",
+   "op": "update",
+   "before": {
+    "LineName": "Nightshade Stealth"
+   },
+   "after": {
+    "LineName": "Nightshade"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-envenom-live-v1-77468",
+   "op": "update",
+   "before": {
+    "LineName": "Nightshade Stealth"
+   },
+   "after": {
+    "LineName": "Nightshade"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-envenom-live-v1-77469",
+   "op": "update",
+   "before": {
+    "LineName": "Nightshade Stealth"
+   },
+   "after": {
+    "LineName": "Nightshade"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-envenom-live-v1-77470",
+   "op": "update",
+   "before": {
+    "LineName": "Nightshade Stealth"
+   },
+   "after": {
+    "LineName": "Nightshade"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-envenom-live-v1-77471",
+   "op": "update",
+   "before": {
+    "LineName": "Nightshade Stealth"
+   },
+   "after": {
+    "LineName": "Nightshade"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-envenom-live-v1-77478",
+   "op": "update",
+   "before": {
+    "LineName": "Nightshade Stealth"
+   },
+   "after": {
+    "LineName": "Nightshade"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "cdfca6b0-d004-485f-9b40-66a85fcc8aa8",
+   "op": "update",
+   "before": {
+    "LineName": "Bone Guardians"
+   },
+   "after": {
+    "LineName": "Bone Army (Summons)"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "4838f94d-9d3b-4534-9119-68f1ce46dca2",
+   "op": "update",
+   "before": {
+    "LineName": "Bone Guardians"
+   },
+   "after": {
+    "LineName": "Bone Army (Summons)"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "01ade6ea-9653-40ed-92bc-4fa75774dcf7",
+   "op": "update",
+   "before": {
+    "LineName": "Bone Mystics"
+   },
+   "after": {
+    "LineName": "Bone Army (Summons)"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Rebirth_6",
+   "op": "delete",
+   "before": {
+    "LineName": "Rebirth",
+    "SpellID": 1371,
+    "Level": 3,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Rebirth_6"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Rebirth_7",
+   "op": "delete",
+   "before": {
+    "LineName": "Rebirth",
+    "SpellID": 1372,
+    "Level": 7,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Rebirth_7"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Shaman Mend Spec_6",
+   "op": "delete",
+   "before": {
+    "LineName": "Shaman Mend Spec",
+    "SpellID": 3071,
+    "Level": 7,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Shaman Mend Spec_6"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Shaman Mend Spec_7",
+   "op": "delete",
+   "before": {
+    "LineName": "Shaman Mend Spec",
+    "SpellID": 3072,
+    "Level": 3,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Shaman Mend Spec_7"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-bd-legion-77281",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Bone Army (Summons)",
+    "SpellID": 77281,
+    "Level": 40,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "local-bd-legion-77281"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-bd-legion-77287",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Bone Army (Summons)",
+    "SpellID": 77287,
+    "Level": 45,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "local-bd-legion-77287"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-linked-live-v1-77287",
+   "op": "update",
+   "before": {
+    "Level": 45
+   },
+   "after": {
+    "Level": 40
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

@@ -1,0 +1,74 @@
+Proof on a scratch copy of runtime\data\opendaoc.sqlite3.db, 2026-11-14
+-- before
+ItemTemplate 51940 3db130caadf2d54c
+LootTemplate 41643 5f663edf74d38edc
+LootOTD 772 51149109e908d329
+MobXLootTemplate 9188 06b59a81f02da6e0
+Spell 9329 be189492590c43be
+LineXSpell 7157 63487a16bc429464
+-- after apply 20261114-061931-bb37845e
+ItemTemplate 52011 dc162568968fd5f6
+LootTemplate 41645 cc5b500b7d247448
+LootOTD 772 51149109e908d329
+MobXLootTemplate 9192 855bd701bbfa01b4
+Spell 9329 be189492590c43be
+LineXSpell 7157 63487a16bc429464
+-- after undo 20261114-061931-bb37845e
+ItemTemplate 51940 3db130caadf2d54c
+LootTemplate 41643 5f663edf74d38edc
+LootOTD 772 51149109e908d329
+MobXLootTemplate 9188 06b59a81f02da6e0
+Spell 9329 be189492590c43be
+LineXSpell 7157 63487a16bc429464
+-- real world (read-only) at the end
+ItemTemplate 51940 3db130caadf2d54c
+LootTemplate 41643 5f663edf74d38edc
+LootOTD 772 51149109e908d329
+MobXLootTemplate 9188 06b59a81f02da6e0
+Spell 9329 be189492590c43be
+LineXSpell 7157 63487a16bc429464
+-- dr world lint --no-save: findings identical before and after apply (diff empty)
+-- dr art check per model used:
+37 | 37: model 37 0 problem(s) in the chain. 
+60 | 60: model 60 0 problem(s) in the chain. 
+89 | 89: model 89 1 problem(s): items.csv has no row 4 (race col 74) 
+98 | 98: model 98 2 problem(s): items.csv has no row 5 (race col 74); items.csv has no row 5 (race col 75) 
+103 | 103: model 103 0 problem(s) in the chain. 
+110 | 110: model 110 0 problem(s) in the chain. 
+113 | 113: model 113 0 problem(s) in the chain. 
+117 | 117: model 117 0 problem(s) in the chain. 
+134 | 134: model 134 1 problem(s): items.csv has no row 19 (race col 73) 
+156 | 156: model 156 1 problem(s): items.csv has no row 19 (race col 73) 
+181 | 181: model 181 1 problem(s): items.csv has no row 6 (race col 73) 
+265 | 265: model 265 0 problem(s) in the chain. 
+270 | 270: model 270 1 problem(s): items.csv has no row 19 (race col 73) 
+275 | 275: model 275 1 problem(s): items.csv has no row 6 (race col 73) 
+423 | 423: model 423 1 problem(s): items.csv has no row 13 (race col 73) 
+428 | 428: model 428 1 problem(s): items.csv has no row 18 (race col 73) 
+430 | 430: model 430 0 problem(s) in the chain. 
+433 | 433: model 433 1 problem(s): items.csv has no row 20 (race col 73) 
+437 | 437: model 437 1 problem(s): items.csv has no row 3 (race col 75) 
+540 | 540: model 540 0 problem(s) in the chain. 
+598 | 598: model 598 0 problem(s) in the chain. 
+685 | 685: model 685 2 problem(s): items.csv has no row 5 (race col 74); items.csv has no row 5 (race col 75) 
+687 | 687: model 687 2 problem(s): items.csv has no row 5 (race col 74); items.csv has no row 5 (race col 75) 
+761 | 761: model 761 1 problem(s): items.csv has no row 7 (race col 73) 
+1046 | 1046: model 1046 0 problem(s) in the chain. 
+1127 | 1127: model 1127 0 problem(s) in the chain. 
+1130 | 1130: model 1130 0 problem(s) in the chain. 
+1136 | 1136: model 1136 0 problem(s) in the chain. 
+1272 | 1272: model 1272 1 problem(s): items.csv has no row 12 (race col 73) 
+1278 | 1278: model 1278 0 problem(s) in the chain. 
+1281 | 1281: model 1281 0 problem(s) in the chain. 
+1283 | 1283: model 1283 0 problem(s) in the chain. 
+1284 | 1284: model 1284 0 problem(s) in the chain. 
+1287 | 1287: model 1287 0 problem(s) in the chain. 
+1288 | 1288: model 1288 0 problem(s) in the chain. 
+1289 | 1289: model 1289 0 problem(s) in the chain. 
+2921 | 2921: model 2921 2 problem(s): items.csv has no row 5 (race col 74); items.csv has no row 5 (race col 75) 
+2922 | 2922: model 2922 2 problem(s): items.csv has no row 5 (race col 74); items.csv has no row 5 (race col 75) 
+2923 | 2923: model 2923 1 problem(s): items.csv has no row 7 (race col 73) 
+2928 | 2928: model 2928 1 problem(s): items.csv has no row 5 (race col 73) 
+2933 | 2933: model 2933 2 problem(s): items.csv has no row 5 (race col 74); items.csv has no row 5 (race col 75) 
+3990 | 3990: model 3990 0 problem(s) in the chain. 
+4115 | 4115: model 4115 0 problem(s) in the chain. 

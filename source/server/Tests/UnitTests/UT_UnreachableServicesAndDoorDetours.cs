@@ -11,6 +11,18 @@ namespace DOL.UnitTests
         public void Reset() => AutonomousServiceReachability.Clear();
 
         [Test]
+        public void NearbyTimerStartsOnArrivalAndRewardsProgressOnlyOnce()
+        {
+            var walk = new AutonomousServiceReachability.NearbyWalk();
+            Assert.That(walk.TimedOut(false, 4000, 1), Is.False);
+            Assert.That(walk.TimedOut(true, 6000, 200000), Is.False);
+            Assert.That(walk.TimedOut(true, 4000, 400000), Is.False);
+            Assert.That(walk.TimedOut(true, 3400, 580000), Is.False);
+            Assert.That(walk.TimedOut(true, 4050, 610000), Is.False);
+            Assert.That(walk.TimedOut(true, 3400, 760000), Is.True);
+        }
+
+        [Test]
         public void AMerchantOneBotCannotReachIsSkippedByThatBotOnly()
         {
             Assert.That(AutonomousServiceReachability.ReportFailure("kel", 1, 0), Is.False);

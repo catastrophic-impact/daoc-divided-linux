@@ -1,0 +1,182 @@
+[
+ {
+  "table": "ZonePoint",
+  "insert": {
+   "Id": 430,
+   "Realm": 1,
+   "TargetX": 40776,
+   "TargetY": 48665,
+   "TargetZ": 16301,
+   "TargetRegion": 66,
+   "TargetHeading": 2065,
+   "SourceX": 25763,
+   "SourceY": 21147,
+   "SourceZ": 15635,
+   "SourceRegion": 196,
+   "ClassType": "",
+   "ZonePoint_ID": "dr592-430-1"
+  }
+ },
+ {
+  "table": "ZonePoint",
+  "insert": {
+   "Id": 646,
+   "Realm": 3,
+   "TargetX": 54808,
+   "TargetY": 48639,
+   "TargetZ": 4262,
+   "TargetRegion": 335,
+   "TargetHeading": 329,
+   "SourceX": 0,
+   "SourceY": 0,
+   "SourceZ": 0,
+   "SourceRegion": 0,
+   "ClassType": "",
+   "ZonePoint_ID": "dr593-646-3"
+  }
+ },
+ {
+  "table": "ZonePoint",
+  "insert": {
+   "Id": 641,
+   "Realm": 3,
+   "TargetX": 445694,
+   "TargetY": 489144,
+   "TargetZ": 6496,
+   "TargetRegion": 200,
+   "TargetHeading": 796,
+   "SourceX": 0,
+   "SourceY": 0,
+   "SourceZ": 0,
+   "SourceRegion": 0,
+   "ClassType": "",
+   "ZonePoint_ID": "dr593-641-3"
+  }
+ },
+ {
+  "table": "ZonePoint",
+  "insert": {
+   "Id": 647,
+   "Realm": 3,
+   "TargetX": 312747,
+   "TargetY": 423672,
+   "TargetZ": 5636,
+   "TargetRegion": 200,
+   "TargetHeading": 3788,
+   "SourceX": 0,
+   "SourceY": 0,
+   "SourceZ": 0,
+   "SourceRegion": 0,
+   "ClassType": "",
+   "ZonePoint_ID": "dr593-647-3"
+  }
+ },
+ {
+  "table": "ZonePoint",
+  "insert": {
+   "Id": 668,
+   "Realm": 3,
+   "TargetX": 15791,
+   "TargetY": 56578,
+   "TargetZ": 16053,
+   "TargetRegion": 352,
+   "TargetHeading": 1092,
+   "SourceX": 0,
+   "SourceY": 0,
+   "SourceZ": 0,
+   "SourceRegion": 0,
+   "ClassType": "",
+   "ZonePoint_ID": "dr593-668-3"
+  }
+ },
+ {
+  "table": "ZonePoint",
+  "delete": "Cata H rift=>refuge A"
+ },
+ {
+  "table": "ZonePoint",
+  "delete": "Cata H rift=>refuge H"
+ },
+ {
+  "table": "ZonePoint",
+  "delete": "Cata H rift=>refuge M"
+ },
+ {
+  "table": "ZonePoint",
+  "delete": "Cata H rift=>broken H"
+ },
+ {
+  "table": "ZonePoint",
+  "delete": "Cata H rift=>broken A"
+ },
+ {
+  "table": "ZonePoint",
+  "delete": "Cata H rift=>broken M"
+ },
+ {
+  "table": "ZonePoint",
+  "key": "eod-catexit-713-3",
+  "set": {
+   "TargetX": 354836,
+   "TargetY": 486152,
+   "TargetZ": 5967,
+   "TargetRegion": 200,
+   "TargetHeading": 1696
+  }
+ },
+ {
+  "table": "ZonePoint",
+  "key": "eod-catexit-716-3",
+  "set": {
+   "TargetX": 347206,
+   "TargetY": 472737,
+   "TargetZ": 5923,
+   "TargetRegion": 200,
+   "TargetHeading": 2048
+  }
+ },
+ {
+  "table": "ZonePoint",
+  "key": "eod-catexit-714-1",
+  "set": {
+   "TargetX": 562771,
+   "TargetY": 514546,
+   "TargetZ": 2746,
+   "TargetRegion": 1,
+   "TargetHeading": 2048
+  }
+ },
+ {
+  "table": "ZonePoint",
+  "key": "eod-catexit-717-1",
+  "set": {
+   "TargetX": 524359,
+   "TargetY": 479941,
+   "TargetZ": 4828,
+   "TargetRegion": 1,
+   "TargetHeading": 2048
+  }
+ },
+ {
+  "table": "ZonePoint",
+  "key": "eod-catexit-715-2",
+  "set": {
+   "TargetX": 808199,
+   "TargetY": 722232,
+   "TargetZ": 4860,
+   "TargetRegion": 100,
+   "TargetHeading": 433
+  }
+ },
+ {
+  "table": "ZonePoint",
+  "key": "eod-catexit-718-2",
+  "set": {
+   "TargetX": 764300,
+   "TargetY": 742771,
+   "TargetZ": 4859,
+   "TargetRegion": 100,
+   "TargetHeading": 1096
+  }
+ }
+]

@@ -1,0 +1,543 @@
+[
+ {
+  "table": "Spell",
+  "copy": "local-mauler-test-v1-67810",
+  "key": "class-audit-1113-79030",
+  "set": {
+   "SpellID": 79030,
+   "Value": 75.0,
+   "Duration": 15,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "Reduces the target's movement speed by 75% for 15 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "Your movement returns to normal.",
+   "Message4": "{0}'s movement returns to normal."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "local-mauler-test-v1-style-60-4010",
+  "set": {
+   "SpellID": 79030
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "class-audit-1113-79018",
+  "key": "class-audit-1113-79031",
+  "set": {
+   "SpellID": 79031,
+   "Value": 50.0,
+   "Duration": 15,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "Reduces the target's movement speed by 50% for 15 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "Your movement returns to normal.",
+   "Message4": "{0}'s movement returns to normal."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "local-mauler-test-v1-style-60-4008",
+  "set": {
+   "SpellID": 79031
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-mauler-test-v1-67813",
+  "key": "class-audit-1113-79032",
+  "set": {
+   "SpellID": 79032,
+   "Value": 60.0,
+   "Duration": 10,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "Reduces the target's movement speed by 60% for 10 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "Your movement returns to normal.",
+   "Message4": "{0}'s movement returns to normal."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "local-mauler-test-v1-style-60-4013",
+  "set": {
+   "SpellID": 79032
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "f0bb3d23-9b52-419a-abea-a3059043500a",
+  "key": "class-audit-1113-79033",
+  "set": {
+   "SpellID": 79033,
+   "Value": 50.0,
+   "Duration": 6,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "Reduces the target's movement speed by 50% for 6 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "Your movement returns to normal.",
+   "Message4": "{0}'s movement returns to normal."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "a24f7a7a-832e-4035-ad02-8c2e6dd699a2",
+  "set": {
+   "SpellID": 79033
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-10-238-20090",
+   "SpellID": 20090,
+   "ClassID": 10,
+   "StyleID": 238,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "Style",
+  "delete": 1873
+ },
+ {
+  "table": "StyleXSpell",
+  "delete": "local-mauler-test-v1-style-60-4019"
+ },
+ {
+  "table": "Style",
+  "delete": 1882
+ },
+ {
+  "table": "StyleXSpell",
+  "delete": "local-mauler-test-v1-style-60-4022"
+ },
+ {
+  "table": "Style",
+  "delete": 1888
+ },
+ {
+  "table": "StyleXSpell",
+  "delete": "local-mauler-test-v1-style-60-4024"
+ },
+ {
+  "table": "Spell",
+  "key": "class-audit-1113-79319",
+  "set": {
+   "Value": 75,
+   "Duration": 15,
+   "Description": "The target is slowed by 75%."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "class-audit-1113-79320",
+  "set": {
+   "Value": 60,
+   "Description": "The target is slowed by 60%."
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "3af0419b-5ca7-4164-85de-a0c29c8111e6",
+  "key": "class-audit-1113-79330",
+  "set": {
+   "SpellID": 79330,
+   "Name": "AF Debuff",
+   "Value": 90,
+   "Duration": 15,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "Decreases the target's armor factor by 90 for 15 seconds.",
+   "Message1": "Your armor is weakened!",
+   "Message2": "{0}'s armor is weakened!",
+   "Message3": "Your armor returns to normal.",
+   "Message4": "{0}'s armor returns to normal."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-snare50-32-378",
+  "set": {
+   "SpellID": 79330
+  }
+ },
+ {
+  "table": "Style",
+  "delete": 1874
+ },
+ {
+  "table": "Style",
+  "delete": 1883
+ },
+ {
+  "table": "Style",
+  "delete": 1889
+ },
+ {
+  "table": "StyleXSpell",
+  "delete": "local-mauler-test-v1-style-61-4019"
+ },
+ {
+  "table": "StyleXSpell",
+  "delete": "local-mauler-test-v1-style-61-4022"
+ },
+ {
+  "table": "StyleXSpell",
+  "delete": "local-mauler-test-v1-style-61-4024"
+ },
+ {
+  "table": "Spell",
+  "copy": "local-linked-live-v1-77309",
+  "key": "class-audit-1113-79331",
+  "set": {
+   "SpellID": 79331,
+   "Name": "Warding Aid",
+   "Type": "DamageReduction",
+   "Target": "Group",
+   "Range": 1875,
+   "Radius": 0,
+   "Power": 0,
+   "CastTime": 0,
+   "Value": 2,
+   "Duration": 10,
+   "SpellGroup": 79331,
+   "EffectGroup": 0,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "Reduces all damage taken by 2% for 10 seconds.",
+   "Message1": "You are warded from harm.",
+   "Message2": "{0} is warded from harm.",
+   "Message3": "Your ward fades.",
+   "Message4": "{0}'s ward fades."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-round3-live-v1-77714",
+  "set": {
+   "SubSpellID": 79331
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-linked-live-v1-77309",
+  "key": "class-audit-1113-79332",
+  "set": {
+   "SpellID": 79332,
+   "Name": "Warding Favor",
+   "Type": "DamageReduction",
+   "Target": "Group",
+   "Range": 1875,
+   "Radius": 0,
+   "Power": 0,
+   "CastTime": 0,
+   "Value": 4,
+   "Duration": 10,
+   "SpellGroup": 79331,
+   "EffectGroup": 0,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "Reduces all damage taken by 4% for 10 seconds.",
+   "Message1": "You are warded from harm.",
+   "Message2": "{0} is warded from harm.",
+   "Message3": "Your ward fades.",
+   "Message4": "{0}'s ward fades."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-round3-live-v1-77715",
+  "set": {
+   "SubSpellID": 79332
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-linked-live-v1-77309",
+  "key": "class-audit-1113-79333",
+  "set": {
+   "SpellID": 79333,
+   "Name": "Warding Boon",
+   "Type": "DamageReduction",
+   "Target": "Group",
+   "Range": 1875,
+   "Radius": 0,
+   "Power": 0,
+   "CastTime": 0,
+   "Value": 6,
+   "Duration": 10,
+   "SpellGroup": 79331,
+   "EffectGroup": 0,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "Reduces all damage taken by 6% for 10 seconds.",
+   "Message1": "You are warded from harm.",
+   "Message2": "{0} is warded from harm.",
+   "Message3": "Your ward fades.",
+   "Message4": "{0}'s ward fades."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-round3-live-v1-77716",
+  "set": {
+   "SubSpellID": 79333
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-linked-live-v1-77309",
+  "key": "class-audit-1113-79334",
+  "set": {
+   "SpellID": 79334,
+   "Name": "Warding Dispensation",
+   "Type": "DamageReduction",
+   "Target": "Group",
+   "Range": 1875,
+   "Radius": 0,
+   "Power": 0,
+   "CastTime": 0,
+   "Value": 8,
+   "Duration": 10,
+   "SpellGroup": 79331,
+   "EffectGroup": 0,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "Reduces all damage taken by 8% for 10 seconds.",
+   "Message1": "You are warded from harm.",
+   "Message2": "{0} is warded from harm.",
+   "Message3": "Your ward fades.",
+   "Message4": "{0}'s ward fades."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-round3-live-v1-77717",
+  "set": {
+   "SubSpellID": 79334
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-linked-live-v1-77309",
+  "key": "class-audit-1113-79335",
+  "set": {
+   "SpellID": 79335,
+   "Name": "Warding Tribute",
+   "Type": "DamageReduction",
+   "Target": "Group",
+   "Range": 1875,
+   "Radius": 0,
+   "Power": 0,
+   "CastTime": 0,
+   "Value": 10,
+   "Duration": 10,
+   "SpellGroup": 79331,
+   "EffectGroup": 0,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "Reduces all damage taken by 10% for 10 seconds.",
+   "Message1": "You are warded from harm.",
+   "Message2": "{0} is warded from harm.",
+   "Message3": "Your ward fades.",
+   "Message4": "{0}'s ward fades."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-round3-live-v1-77718",
+  "set": {
+   "SubSpellID": 79335
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 69027
+  },
+  "set": {
+   "Value": 10,
+   "ResurrectMana": 5
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 69028
+  },
+  "set": {
+   "Value": 20,
+   "ResurrectMana": 10
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 69029
+  },
+  "set": {
+   "Value": 30,
+   "ResurrectMana": 15
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 69030
+  },
+  "set": {
+   "Value": 50,
+   "ResurrectMana": 25
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 69031
+  },
+  "set": {
+   "Value": 60,
+   "ResurrectMana": 30
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-mauler-test-v1-67810",
+  "key": "class-audit-1113-79630",
+  "set": {
+   "SpellID": 79630,
+   "Value": 75,
+   "Duration": 15,
+   "SpellGroup": 79630,
+   "PackageID": "class-audit-1113",
+   "Name": "Hindered",
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Description": "Reduces the target's movement speed by 75% for 15 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} begins moving more slowly!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "local-mauler-test-v1-style-62-4010",
+  "set": {
+   "SpellID": 79630
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-mauler-test-v1-67813",
+  "key": "class-audit-1113-79631",
+  "set": {
+   "SpellID": 79631,
+   "Value": 60,
+   "Duration": 10,
+   "SpellGroup": 79631,
+   "PackageID": "class-audit-1113",
+   "Name": "Cross",
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Description": "Reduces the target's movement speed by 60% for 10 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} begins moving more slowly!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "local-mauler-test-v1-style-62-4013",
+  "set": {
+   "SpellID": 79631
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 79615
+  },
+  "set": {
+   "Duration": 15,
+   "Description": "Reduces the target's movement speed by 50% for 15 seconds."
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 77682
+  },
+  "set": {
+   "Duration": 65535
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 77683
+  },
+  "set": {
+   "Duration": 65535
+  }
+ },
+ {
+  "table": "Style",
+  "delete": "1875"
+ },
+ {
+  "table": "StyleXSpell",
+  "delete": "local-mauler-test-v1-style-62-4019"
+ },
+ {
+  "table": "Style",
+  "delete": "1884"
+ },
+ {
+  "table": "StyleXSpell",
+  "delete": "local-mauler-test-v1-style-62-4022"
+ },
+ {
+  "table": "Style",
+  "delete": "1890"
+ },
+ {
+  "table": "StyleXSpell",
+  "delete": "local-mauler-test-v1-style-62-4024"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Regrowth Warden Spec_CNS1"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Regrowth Warden Spec_CNS2"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Regrowth Druid Spec_CNS1"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Regrowth Druid Spec_CNS2"
+ },
+ {
+  "table": "Style",
+  "key": "981",
+  "set": {
+   "OpeningRequirementType": 2,
+   "OpeningRequirementValue": 0,
+   "AttackResultRequirement": 0
+  }
+ }
+]

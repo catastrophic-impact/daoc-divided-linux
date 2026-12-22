@@ -1,0 +1,352 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-21T12:08:07.179038+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ItemTemplate",
+   "key": "AnsuzHealerTwohandedHammer",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "AnsuzShamanTwohandedHammer",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ArmsmanSatagoArchMace",
+   "op": "update",
+   "before": {
+    "SPD_ABS": 42
+   },
+   "after": {
+    "SPD_ABS": 56
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DocharBlademasterBlade",
+   "op": "update",
+   "before": {
+    "SPD_ABS": 42
+   },
+   "after": {
+    "SPD_ABS": 40
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DocharHeroSpear",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "FriarSatagoQuarterStaff",
+   "op": "update",
+   "before": {
+    "SPD_ABS": 35
+   },
+   "after": {
+    "SPD_ABS": 54
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "InfiltratorLaevusBlade",
+   "op": "update",
+   "before": {
+    "SPD_ABS": 42
+   },
+   "after": {
+    "SPD_ABS": 40
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "MercenaryLaevusMace",
+   "op": "update",
+   "before": {
+    "SPD_ABS": 42
+   },
+   "after": {
+    "SPD_ABS": 40
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazBerserkerTwohandedAxe",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazBerserkerTwohandedHammer",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazBerserkerTwohandedSword",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazHunterSlashingSpear",
+   "op": "update",
+   "before": {
+    "SPD_ABS": 45,
+    "Hand": 0
+   },
+   "after": {
+    "SPD_ABS": 50,
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazHunterSpear",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazHunterTwohandedSword",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazSavageAxe",
+   "op": "update",
+   "before": {
+    "SPD_ABS": 42
+   },
+   "after": {
+    "SPD_ABS": 43
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazSavageSword",
+   "op": "update",
+   "before": {
+    "SPD_ABS": 42
+   },
+   "after": {
+    "SPD_ABS": 43
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazSavageTwohandedAxe",
+   "op": "update",
+   "before": {
+    "SPD_ABS": 42,
+    "Hand": 0
+   },
+   "after": {
+    "SPD_ABS": 55,
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazSavageTwohandedHammer",
+   "op": "update",
+   "before": {
+    "SPD_ABS": 42,
+    "Hand": 0
+   },
+   "after": {
+    "SPD_ABS": 55,
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazSavageTwohandedSword",
+   "op": "update",
+   "before": {
+    "SPD_ABS": 42,
+    "Hand": 0
+   },
+   "after": {
+    "SPD_ABS": 55,
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazShadowbladeHeavyAxe",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazShadowbladeHeavySword",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazThaneTwohandedAxe",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazThaneTwohandedHammer",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazThaneTwohandedSword",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazValkyrieSlashingSpear",
+   "op": "update",
+   "before": {
+    "SPD_ABS": 43,
+    "Hand": 0
+   },
+   "after": {
+    "SPD_ABS": 45,
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazValkyrieThrustingSpear",
+   "op": "update",
+   "before": {
+    "SPD_ABS": 43,
+    "Hand": 0
+   },
+   "after": {
+    "SPD_ABS": 45,
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazValkyrieTwohandedSword",
+   "op": "update",
+   "before": {
+    "SPD_ABS": 43,
+    "Hand": 0
+   },
+   "after": {
+    "SPD_ABS": 50,
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazWarriorTwohandedAxe",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazWarriorTwohandedHammer",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazWarriorTwohandedSword",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 1
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

@@ -1,0 +1,827 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-28T13:32:37.753701+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ItemTemplate",
+   "key": "Conquering_Heretic_Stone_Render",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Conquering_Scout_Dextera_Breaker",
+   "op": "update",
+   "before": {
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0
+   },
+   "after": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Ranger_Blade",
+   "op": "update",
+   "before": {
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0
+   },
+   "after": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Valewalker_Scythe",
+   "op": "update",
+   "before": {
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0
+   },
+   "after": {
+    "Bonus6Type": 13,
+    "Bonus6": 5,
+    "Bonus7Type": 17,
+    "Bonus7": 5,
+    "Bonus8Type": 19,
+    "Bonus8": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Warden_Blade",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Warden_Hammer",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64004",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64005",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64030",
+   "op": "update",
+   "before": {
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0
+   },
+   "after": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64048",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64054",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64055",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64056",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64059",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64061",
+   "op": "update",
+   "before": {
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0
+   },
+   "after": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64065",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64066",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64067",
+   "op": "update",
+   "before": {
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0
+   },
+   "after": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64068",
+   "op": "update",
+   "before": {
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0
+   },
+   "after": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64090",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64091",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64092",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64104",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64110",
+   "op": "update",
+   "before": {
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0
+   },
+   "after": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64111",
+   "op": "update",
+   "before": {
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0
+   },
+   "after": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64113",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64114",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64115",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64148",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64149",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64159",
+   "op": "update",
+   "before": {
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0
+   },
+   "after": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ranger_Fuar_Blade",
+   "op": "update",
+   "before": {
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0
+   },
+   "after": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Thurisaz_Hunter_Sword",
+   "op": "update",
+   "before": {
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0
+   },
+   "after": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Thurisaz_Hunter_TwoHanded_Sword",
+   "op": "update",
+   "before": {
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0
+   },
+   "after": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazSavageSlashingGlaiverh",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazSavageThrashingGlaiverh",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Triumphant_Heretic_Stone_Breaker",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Triumphant_Heretic_Stone_Render",
+   "op": "update",
+   "before": {
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Triumphant_Minstrel_Stone_Shaper",
+   "op": "update",
+   "before": {
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0
+   },
+   "after": {
+    "Bonus6Type": 13,
+    "Bonus6": 5,
+    "Bonus7Type": 17,
+    "Bonus7": 5,
+    "Bonus8Type": 19,
+    "Bonus8": 5
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

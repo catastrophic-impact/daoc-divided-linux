@@ -141,6 +141,9 @@ namespace DOL.GS.RealmAbilities
     public class AtlasOF_Dodger : RAPropertyEnhancer
     {
         public AtlasOF_Dodger(DbAbility dba, int level) : base(dba, level, eProperty.EvadeChance) { }
+        // Owner 2026-12-05 (DR-249): Dodger is back "for fun" with its Atlas values, so keep it at five ranks
+        // (3/6/9/12/15% evade, 1/3/6/10/14 points) whatever the passive-scaling server flag says.
+        public override int MaxLevel => 5;
         protected override string ValueUnit { get { return "%"; } }
         public override bool CheckRequirement(GamePlayer player) { return AtlasRAHelpers.GetAugQuiLevel(player) >= 2; }
         public override int GetAmountForLevel(int level) { return AtlasRAHelpers.GetPropertyEnhancer3AmountForLevel(level); }

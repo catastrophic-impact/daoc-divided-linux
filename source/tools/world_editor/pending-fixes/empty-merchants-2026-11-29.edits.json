@@ -1,0 +1,4515 @@
+[
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "minor_lethal_poison",
+   "PageNumber": 0,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-000"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "minor_weakening_poison",
+   "PageNumber": 0,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-001"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "minor_imbalancing_poison",
+   "PageNumber": 0,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-002"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "minor_infectious_serum",
+   "PageNumber": 0,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-003"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "lesser_lethal_poison",
+   "PageNumber": 0,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-004"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "lesser_weakening_poison",
+   "PageNumber": 0,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-005"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "lesser_imbalancing_poison",
+   "PageNumber": 0,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-006"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "lethal_poison",
+   "PageNumber": 0,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-007"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "major_weakening_poison",
+   "PageNumber": 0,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-008"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "major_imbalancing_poison",
+   "PageNumber": 0,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-009"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "major_lethal_poison",
+   "PageNumber": 0,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-010"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "lesser_infectious_serum",
+   "PageNumber": 0,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-011"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "greater_weakening_poison",
+   "PageNumber": 0,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-012"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "greater_imbalancing_poison",
+   "PageNumber": 0,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-013"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "greater_lethal_poison",
+   "PageNumber": 0,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-014"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "minor_enervating_poison",
+   "PageNumber": 0,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-015"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "minor_crippling_poison",
+   "PageNumber": 1,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-016"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "minor_lethal_venom",
+   "PageNumber": 1,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-017"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "infectious_serum",
+   "PageNumber": 1,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-018"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "lesser_crippling_poison",
+   "PageNumber": 1,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-019"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "lesser_enervating_poison",
+   "PageNumber": 1,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-020"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "lesser_lethal_venom",
+   "PageNumber": 1,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-021"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "major_crippling_poison",
+   "PageNumber": 1,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-022"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "major_lethal_venom",
+   "PageNumber": 1,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-023"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "major_enervating_poison",
+   "PageNumber": 1,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-024"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "major_infectious_serum",
+   "PageNumber": 1,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-025"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "greater_lethal_venom",
+   "PageNumber": 1,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-026"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "greater_crippling_poison",
+   "PageNumber": 1,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-027"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "insidious_lethal_venom",
+   "PageNumber": 1,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-028"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "greater_enervating_poison",
+   "PageNumber": 1,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-029"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "greater_infectious_serum",
+   "PageNumber": 1,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-030"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   "ItemTemplateID": "lifebane",
+   "PageNumber": 1,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-0797b3bc-bd94-45b1-813a-6d28deddf5aa-031"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "minor_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-000"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "minor_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-001"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "minor_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-002"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "minor_infectious_serum3",
+   "PageNumber": 0,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-003"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "lesser_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-004"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "lesser_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-005"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "lesser_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-006"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-007"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "major_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-008"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "major_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-009"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "major_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-010"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "lesser_infectious_serum3",
+   "PageNumber": 0,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-011"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "greater_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-012"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "greater_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-013"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "greater_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-014"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "minor_enervating_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-015"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "minor_crippling_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-016"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "minor_lethal_venom3",
+   "PageNumber": 1,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-017"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "infectious_serum3",
+   "PageNumber": 1,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-018"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "lesser_crippling_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-019"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "lesser_enervating_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-020"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "lesser_lethal_venom3",
+   "PageNumber": 1,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-021"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "major_crippling_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-022"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "major_lethal_venom3",
+   "PageNumber": 1,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-023"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "major_enervating_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-024"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "major_infectious_serum3",
+   "PageNumber": 1,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-025"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "greater_lethal_venom3",
+   "PageNumber": 1,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-026"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "greater_crippling_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-027"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "insidious_lethal_venom3",
+   "PageNumber": 1,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-028"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "greater_enervating_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-029"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "greater_infectious_serum3",
+   "PageNumber": 1,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-030"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   "ItemTemplateID": "lifebane3",
+   "PageNumber": 1,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9-031"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "ItemTemplateID": "potion_of_aquatic_respiration2",
+   "PageNumber": 0,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-5a21c055-4f7b-4a3f-8dde-1fecbe788957-000"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "ItemTemplateID": "red_hull_paint",
+   "PageNumber": 1,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-5a21c055-4f7b-4a3f-8dde-1fecbe788957-001"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "ItemTemplateID": "orange_hull_paint",
+   "PageNumber": 1,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-5a21c055-4f7b-4a3f-8dde-1fecbe788957-002"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "ItemTemplateID": "yellow_hull_paint",
+   "PageNumber": 1,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-5a21c055-4f7b-4a3f-8dde-1fecbe788957-003"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "ItemTemplateID": "lime_green_hull_paint",
+   "PageNumber": 1,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-5a21c055-4f7b-4a3f-8dde-1fecbe788957-004"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "ItemTemplateID": "green_hull_paint",
+   "PageNumber": 1,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-5a21c055-4f7b-4a3f-8dde-1fecbe788957-005"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "ItemTemplateID": "turquoise_hull_paint",
+   "PageNumber": 1,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-5a21c055-4f7b-4a3f-8dde-1fecbe788957-006"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "ItemTemplateID": "blue_hull_paint",
+   "PageNumber": 1,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-5a21c055-4f7b-4a3f-8dde-1fecbe788957-007"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "ItemTemplateID": "purple_hull_paint",
+   "PageNumber": 1,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-5a21c055-4f7b-4a3f-8dde-1fecbe788957-008"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "ItemTemplateID": "pink_hull_paint",
+   "PageNumber": 1,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-5a21c055-4f7b-4a3f-8dde-1fecbe788957-009"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "ItemTemplateID": "charcoal_hull_paint",
+   "PageNumber": 1,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-5a21c055-4f7b-4a3f-8dde-1fecbe788957-010"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "ItemTemplateID": "red_trim_paint",
+   "PageNumber": 1,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-5a21c055-4f7b-4a3f-8dde-1fecbe788957-011"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "ItemTemplateID": "orange_trim_paint",
+   "PageNumber": 1,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-5a21c055-4f7b-4a3f-8dde-1fecbe788957-012"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "ItemTemplateID": "green_trim_paint",
+   "PageNumber": 1,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-5a21c055-4f7b-4a3f-8dde-1fecbe788957-013"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "ItemTemplateID": "turquoise_trim_paint",
+   "PageNumber": 1,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-5a21c055-4f7b-4a3f-8dde-1fecbe788957-014"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "ItemTemplateID": "blue_trim_paint",
+   "PageNumber": 1,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-5a21c055-4f7b-4a3f-8dde-1fecbe788957-015"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "ItemTemplateID": "purple_trim_paint",
+   "PageNumber": 1,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-5a21c055-4f7b-4a3f-8dde-1fecbe788957-016"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "ItemTemplateID": "charcoal_trim_paint",
+   "PageNumber": 1,
+   "SlotPosition": 16,
+   "MerchantItem_ID": "dr587-5a21c055-4f7b-4a3f-8dde-1fecbe788957-017"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "ItemTemplateID": "hibernian_plain_bowsprit",
+   "PageNumber": 1,
+   "SlotPosition": 17,
+   "MerchantItem_ID": "dr587-5a21c055-4f7b-4a3f-8dde-1fecbe788957-018"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "ItemTemplateID": "hibernia_blade_bowsprit",
+   "PageNumber": 1,
+   "SlotPosition": 18,
+   "MerchantItem_ID": "dr587-5a21c055-4f7b-4a3f-8dde-1fecbe788957-019"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "ItemTemplateID": "hibernia_stag-head_bowsprit",
+   "PageNumber": 1,
+   "SlotPosition": 19,
+   "MerchantItem_ID": "dr587-5a21c055-4f7b-4a3f-8dde-1fecbe788957-020"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "minor_lethal_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-000"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "minor_weakening_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-001"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "minor_imbalancing_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-002"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "minor_infectious_serum2",
+   "PageNumber": 0,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-003"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "lesser_lethal_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-004"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "lesser_weakening_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-005"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "lesser_imbalancing_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-006"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "lethal_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-007"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "major_weakening_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-008"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "major_imbalancing_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-009"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "major_lethal_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-010"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "lesser_infectious_serum2",
+   "PageNumber": 0,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-011"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "greater_weakening_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-012"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "greater_imbalancing_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-013"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "greater_lethal_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-014"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "minor_enervating_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-015"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "minor_crippling_poison2",
+   "PageNumber": 1,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-016"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "minor_lethal_venom2",
+   "PageNumber": 1,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-017"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "infectious_serum2",
+   "PageNumber": 1,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-018"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "lesser_crippling_poison2",
+   "PageNumber": 1,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-019"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "lesser_enervating_poison2",
+   "PageNumber": 1,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-020"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "lesser_lethal_venom2",
+   "PageNumber": 1,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-021"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "major_crippling_poison2",
+   "PageNumber": 1,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-022"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "major_lethal_venom2",
+   "PageNumber": 1,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-023"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "major_enervating_poison2",
+   "PageNumber": 1,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-024"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "major_infectious_serum2",
+   "PageNumber": 1,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-025"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "greater_lethal_venom2",
+   "PageNumber": 1,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-026"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "greater_crippling_poison2",
+   "PageNumber": 1,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-027"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "insidious_lethal_venom2",
+   "PageNumber": 1,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-028"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "greater_enervating_poison2",
+   "PageNumber": 1,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-029"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "greater_infectious_serum2",
+   "PageNumber": 1,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-030"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-mid",
+   "ItemTemplateID": "lifebane2",
+   "PageNumber": 1,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-mid-031"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "82f32e80-e59f-41f6-85f6-eb7fe9ac0922",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-mid"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "minor_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-000"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "minor_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-001"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "minor_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-002"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "minor_infectious_serum3",
+   "PageNumber": 0,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-003"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "lesser_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-004"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "lesser_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-005"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "lesser_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-006"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-007"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "major_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-008"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "major_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-009"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "major_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-010"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "lesser_infectious_serum3",
+   "PageNumber": 0,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-011"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "greater_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-012"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "greater_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-013"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "greater_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-014"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "minor_enervating_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-015"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "minor_crippling_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-016"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "minor_lethal_venom3",
+   "PageNumber": 1,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-017"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "infectious_serum3",
+   "PageNumber": 1,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-018"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "lesser_crippling_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-019"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "lesser_enervating_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-020"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "lesser_lethal_venom3",
+   "PageNumber": 1,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-021"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "major_crippling_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-022"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "major_lethal_venom3",
+   "PageNumber": 1,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-023"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "major_enervating_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-024"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "major_infectious_serum3",
+   "PageNumber": 1,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-025"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "greater_lethal_venom3",
+   "PageNumber": 1,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-026"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "greater_crippling_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-027"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "insidious_lethal_venom3",
+   "PageNumber": 1,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-028"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "greater_enervating_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-029"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "greater_infectious_serum3",
+   "PageNumber": 1,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-030"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-hib",
+   "ItemTemplateID": "lifebane3",
+   "PageNumber": 1,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-hib-031"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "100003976",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-hib"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "9fa6a629-1346-4d51-8b6d-27e1ff16ba64",
+   "ItemTemplateID": "minor_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-000"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "9fa6a629-1346-4d51-8b6d-27e1ff16ba64",
+   "ItemTemplateID": "minor_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-001"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "9fa6a629-1346-4d51-8b6d-27e1ff16ba64",
+   "ItemTemplateID": "minor_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-002"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "9fa6a629-1346-4d51-8b6d-27e1ff16ba64",
+   "ItemTemplateID": "minor_infectious_serum3",
+   "PageNumber": 0,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-003"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "9fa6a629-1346-4d51-8b6d-27e1ff16ba64",
+   "ItemTemplateID": "lesser_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-004"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "9fa6a629-1346-4d51-8b6d-27e1ff16ba64",
+   "ItemTemplateID": "lesser_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-005"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "9fa6a629-1346-4d51-8b6d-27e1ff16ba64",
+   "ItemTemplateID": "lesser_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-006"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "9fa6a629-1346-4d51-8b6d-27e1ff16ba64",
+   "ItemTemplateID": "lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-007"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "9fa6a629-1346-4d51-8b6d-27e1ff16ba64",
+   "ItemTemplateID": "major_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-008"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "9fa6a629-1346-4d51-8b6d-27e1ff16ba64",
+   "ItemTemplateID": "major_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-009"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "9fa6a629-1346-4d51-8b6d-27e1ff16ba64",
+   "ItemTemplateID": "major_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-010"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "9fa6a629-1346-4d51-8b6d-27e1ff16ba64",
+   "ItemTemplateID": "lesser_infectious_serum3",
+   "PageNumber": 0,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-011"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "9fa6a629-1346-4d51-8b6d-27e1ff16ba64",
+   "ItemTemplateID": "greater_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-012"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "9fa6a629-1346-4d51-8b6d-27e1ff16ba64",
+   "ItemTemplateID": "greater_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-013"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "9fa6a629-1346-4d51-8b6d-27e1ff16ba64",
+   "ItemTemplateID": "greater_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-014"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "9fa6a629-1346-4d51-8b6d-27e1ff16ba64",
+   "ItemTemplateID": "minor_enervating_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-9fa6a629-1346-4d51-8b6d-27e1ff16ba64-015"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "d9d4ed05-a2ea-49f1-a124-0d14e97b180b",
+  "set": {
+   "ItemsListTemplateID": "b50a7efc-da05-4244-96b4-955a16b754b1"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "f881768c-4cbb-4a0f-9686-614ad386acf2",
+  "set": {
+   "ItemsListTemplateID": "9704f11f-6082-47b6-bd9e-99fc72f27237"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "4c148013-e1a7-420a-9835-e140f144aaa7",
+  "set": {
+   "ItemsListTemplateID": "9704f11f-6082-47b6-bd9e-99fc72f27237"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-mid",
+   "ItemTemplateID": "minor_crippling_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-mid-000"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-mid",
+   "ItemTemplateID": "minor_lethal_venom2",
+   "PageNumber": 0,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-mid-001"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-mid",
+   "ItemTemplateID": "infectious_serum2",
+   "PageNumber": 0,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-mid-002"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-mid",
+   "ItemTemplateID": "lesser_crippling_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-mid-003"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-mid",
+   "ItemTemplateID": "lesser_enervating_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-mid-004"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-mid",
+   "ItemTemplateID": "lesser_lethal_venom2",
+   "PageNumber": 0,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-mid-005"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-mid",
+   "ItemTemplateID": "major_crippling_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-mid-006"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-mid",
+   "ItemTemplateID": "major_lethal_venom2",
+   "PageNumber": 0,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-mid-007"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-mid",
+   "ItemTemplateID": "major_enervating_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-mid-008"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-mid",
+   "ItemTemplateID": "major_infectious_serum2",
+   "PageNumber": 0,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-mid-009"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-mid",
+   "ItemTemplateID": "greater_lethal_venom2",
+   "PageNumber": 0,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-mid-010"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-mid",
+   "ItemTemplateID": "greater_crippling_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-mid-011"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-mid",
+   "ItemTemplateID": "insidious_lethal_venom2",
+   "PageNumber": 0,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-mid-012"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-mid",
+   "ItemTemplateID": "greater_enervating_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-mid-013"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-mid",
+   "ItemTemplateID": "greater_infectious_serum2",
+   "PageNumber": 0,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-mid-014"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-mid",
+   "ItemTemplateID": "lifebane2",
+   "PageNumber": 0,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-mid-015"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "06977b68-21c4-48d9-bcfa-c1cdd1263f2d",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-high-mid"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-alb",
+   "ItemTemplateID": "minor_crippling_poison",
+   "PageNumber": 0,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-alb-000"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-alb",
+   "ItemTemplateID": "minor_lethal_venom",
+   "PageNumber": 0,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-alb-001"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-alb",
+   "ItemTemplateID": "infectious_serum",
+   "PageNumber": 0,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-alb-002"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-alb",
+   "ItemTemplateID": "lesser_crippling_poison",
+   "PageNumber": 0,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-alb-003"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-alb",
+   "ItemTemplateID": "lesser_enervating_poison",
+   "PageNumber": 0,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-alb-004"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-alb",
+   "ItemTemplateID": "lesser_lethal_venom",
+   "PageNumber": 0,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-alb-005"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-alb",
+   "ItemTemplateID": "major_crippling_poison",
+   "PageNumber": 0,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-alb-006"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-alb",
+   "ItemTemplateID": "major_lethal_venom",
+   "PageNumber": 0,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-alb-007"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-alb",
+   "ItemTemplateID": "major_enervating_poison",
+   "PageNumber": 0,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-alb-008"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-alb",
+   "ItemTemplateID": "major_infectious_serum",
+   "PageNumber": 0,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-alb-009"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-alb",
+   "ItemTemplateID": "greater_lethal_venom",
+   "PageNumber": 0,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-alb-010"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-alb",
+   "ItemTemplateID": "greater_crippling_poison",
+   "PageNumber": 0,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-alb-011"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-alb",
+   "ItemTemplateID": "insidious_lethal_venom",
+   "PageNumber": 0,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-alb-012"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-alb",
+   "ItemTemplateID": "greater_enervating_poison",
+   "PageNumber": 0,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-alb-013"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-alb",
+   "ItemTemplateID": "greater_infectious_serum",
+   "PageNumber": 0,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-alb-014"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-alb",
+   "ItemTemplateID": "lifebane",
+   "PageNumber": 0,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-alb-015"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "361a7b95-ae76-430d-8196-8144dbd970bf",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-high-alb"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "627c7c86-e468-4ad5-88ba-4cadac03e362",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-high-alb"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-hib",
+   "ItemTemplateID": "minor_crippling_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-hib-000"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-hib",
+   "ItemTemplateID": "minor_lethal_venom3",
+   "PageNumber": 0,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-hib-001"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-hib",
+   "ItemTemplateID": "infectious_serum3",
+   "PageNumber": 0,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-hib-002"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-hib",
+   "ItemTemplateID": "lesser_crippling_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-hib-003"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-hib",
+   "ItemTemplateID": "lesser_enervating_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-hib-004"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-hib",
+   "ItemTemplateID": "lesser_lethal_venom3",
+   "PageNumber": 0,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-hib-005"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-hib",
+   "ItemTemplateID": "major_crippling_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-hib-006"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-hib",
+   "ItemTemplateID": "major_lethal_venom3",
+   "PageNumber": 0,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-hib-007"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-hib",
+   "ItemTemplateID": "major_enervating_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-hib-008"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-hib",
+   "ItemTemplateID": "major_infectious_serum3",
+   "PageNumber": 0,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-hib-009"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-hib",
+   "ItemTemplateID": "greater_lethal_venom3",
+   "PageNumber": 0,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-hib-010"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-hib",
+   "ItemTemplateID": "greater_crippling_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-hib-011"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-hib",
+   "ItemTemplateID": "insidious_lethal_venom3",
+   "PageNumber": 0,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-hib-012"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-hib",
+   "ItemTemplateID": "greater_enervating_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-hib-013"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-hib",
+   "ItemTemplateID": "greater_infectious_serum3",
+   "PageNumber": 0,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-hib-014"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-high-hib",
+   "ItemTemplateID": "lifebane3",
+   "PageNumber": 0,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-dr587-poisons-high-hib-015"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "7446b62d-33d1-48fd-a269-f2b0ebfb3d63",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-high-hib"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "7a7d6c28-f55d-4280-ab37-8ea03f870915",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-high-hib"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "94042aea-525c-4d1e-bcb2-fe2c76bdd8b2",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-high-alb"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "c103e7ce-fd96-4426-aff7-a57b19f0bdde",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-high-hib"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "c5c69ed9-bdfb-49f0-826a-705747cf50e3",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-high-hib"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "ccdccd49-ee12-4155-a5f1-34d2b70dadf7",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-high-alb"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "c51b7d67-850a-44e4-ba08-b03b1606c5c5",
+   "ItemTemplateID": "fifth_of_rotgut",
+   "PageNumber": 0,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-c51b7d67-850a-44e4-ba08-b03b1606c5c5-000"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "c51b7d67-850a-44e4-ba08-b03b1606c5c5",
+   "ItemTemplateID": "goblet_of_wine",
+   "PageNumber": 0,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-c51b7d67-850a-44e4-ba08-b03b1606c5c5-001"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "c51b7d67-850a-44e4-ba08-b03b1606c5c5",
+   "ItemTemplateID": "stein_of_ale",
+   "PageNumber": 0,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-c51b7d67-850a-44e4-ba08-b03b1606c5c5-002"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "c51b7d67-850a-44e4-ba08-b03b1606c5c5",
+   "ItemTemplateID": "hard_cider",
+   "PageNumber": 0,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-c51b7d67-850a-44e4-ba08-b03b1606c5c5-003"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "c51b7d67-850a-44e4-ba08-b03b1606c5c5",
+   "ItemTemplateID": "stout_ale",
+   "PageNumber": 0,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-c51b7d67-850a-44e4-ba08-b03b1606c5c5-004"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "c51b7d67-850a-44e4-ba08-b03b1606c5c5",
+   "ItemTemplateID": "campaign_champagne",
+   "PageNumber": 0,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-c51b7d67-850a-44e4-ba08-b03b1606c5c5-005"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "c51b7d67-850a-44e4-ba08-b03b1606c5c5",
+   "ItemTemplateID": "earl_grey_tea",
+   "PageNumber": 0,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-c51b7d67-850a-44e4-ba08-b03b1606c5c5-006"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "c51b7d67-850a-44e4-ba08-b03b1606c5c5",
+   "ItemTemplateID": "Albion_tonic",
+   "PageNumber": 0,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-c51b7d67-850a-44e4-ba08-b03b1606c5c5-007"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "c51b7d67-850a-44e4-ba08-b03b1606c5c5",
+   "ItemTemplateID": "hot_toddy",
+   "PageNumber": 0,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-c51b7d67-850a-44e4-ba08-b03b1606c5c5-008"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "c51b7d67-850a-44e4-ba08-b03b1606c5c5",
+   "ItemTemplateID": "Avalon_Isle_Iced_Tea",
+   "PageNumber": 0,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-c51b7d67-850a-44e4-ba08-b03b1606c5c5-009"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "c51b7d67-850a-44e4-ba08-b03b1606c5c5",
+   "ItemTemplateID": "turkey_leg",
+   "PageNumber": 0,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-c51b7d67-850a-44e4-ba08-b03b1606c5c5-010"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "minor_crippling_poison",
+   "PageNumber": 0,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-000"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "minor_lethal_venom",
+   "PageNumber": 0,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-001"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "infectious_serum",
+   "PageNumber": 0,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-002"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "lesser_crippling_poison",
+   "PageNumber": 0,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-003"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "lesser_enervating_poison",
+   "PageNumber": 0,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-004"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "lesser_lethal_venom",
+   "PageNumber": 0,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-005"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "major_crippling_poison",
+   "PageNumber": 0,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-006"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "major_lethal_venom",
+   "PageNumber": 0,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-007"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "major_enervating_poison",
+   "PageNumber": 0,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-008"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "major_infectious_serum",
+   "PageNumber": 0,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-009"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "greater_lethal_venom",
+   "PageNumber": 0,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-010"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "greater_crippling_poison",
+   "PageNumber": 0,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-011"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "insidious_lethal_venom",
+   "PageNumber": 0,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-012"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "greater_enervating_poison",
+   "PageNumber": 0,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-013"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "greater_infectious_serum",
+   "PageNumber": 0,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-014"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "lifebane",
+   "PageNumber": 0,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-015"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "minor_lethal_poison",
+   "PageNumber": 1,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-016"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "minor_weakening_poison",
+   "PageNumber": 1,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-017"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "minor_imbalancing_poison",
+   "PageNumber": 1,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-018"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "minor_infectious_serum",
+   "PageNumber": 1,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-019"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "lesser_lethal_poison",
+   "PageNumber": 1,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-020"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "lesser_weakening_poison",
+   "PageNumber": 1,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-021"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "lesser_imbalancing_poison",
+   "PageNumber": 1,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-022"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "lethal_poison",
+   "PageNumber": 1,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-023"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "major_weakening_poison",
+   "PageNumber": 1,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-024"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "major_imbalancing_poison",
+   "PageNumber": 1,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-025"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "major_lethal_poison",
+   "PageNumber": 1,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-026"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "lesser_infectious_serum",
+   "PageNumber": 1,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-027"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "greater_weakening_poison",
+   "PageNumber": 1,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-028"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "greater_imbalancing_poison",
+   "PageNumber": 1,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-029"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "greater_lethal_poison",
+   "PageNumber": 1,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-030"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-all-alb",
+   "ItemTemplateID": "minor_enervating_poison",
+   "PageNumber": 1,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-dr587-poisons-all-alb-031"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "1a3ab01b-9f62-443d-ba41-dde26e5f12af",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-alb"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "702c13ae-2ac5-4728-930b-c5657825435c",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-mid"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "99996105",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-alb"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "9e10d601-a145-4058-8f34-a3a36a0b478c",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-mid"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "b67ef2d1-d8af-452f-a5e8-c6e72c7174c3",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-alb"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "cvalb2",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-alb"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "cvmid24",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-mid"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-hib",
+   "ItemTemplateID": "minor_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-hib-000"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-hib",
+   "ItemTemplateID": "minor_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-hib-001"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-hib",
+   "ItemTemplateID": "minor_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-hib-002"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-hib",
+   "ItemTemplateID": "minor_infectious_serum3",
+   "PageNumber": 0,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-hib-003"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-hib",
+   "ItemTemplateID": "lesser_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-hib-004"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-hib",
+   "ItemTemplateID": "lesser_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-hib-005"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-hib",
+   "ItemTemplateID": "lesser_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-hib-006"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-hib",
+   "ItemTemplateID": "lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-hib-007"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-hib",
+   "ItemTemplateID": "major_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-hib-008"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-hib",
+   "ItemTemplateID": "major_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-hib-009"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-hib",
+   "ItemTemplateID": "major_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-hib-010"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-hib",
+   "ItemTemplateID": "lesser_infectious_serum3",
+   "PageNumber": 0,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-hib-011"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-hib",
+   "ItemTemplateID": "greater_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-hib-012"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-hib",
+   "ItemTemplateID": "greater_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-hib-013"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-hib",
+   "ItemTemplateID": "greater_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-hib-014"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-hib",
+   "ItemTemplateID": "minor_enervating_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-hib-015"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "2c6c3637-bb10-42fd-ad39-84a3ca9de0eb",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-low-hib"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-alb",
+   "ItemTemplateID": "minor_lethal_poison",
+   "PageNumber": 0,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-alb-000"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-alb",
+   "ItemTemplateID": "minor_weakening_poison",
+   "PageNumber": 0,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-alb-001"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-alb",
+   "ItemTemplateID": "minor_imbalancing_poison",
+   "PageNumber": 0,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-alb-002"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-alb",
+   "ItemTemplateID": "minor_infectious_serum",
+   "PageNumber": 0,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-alb-003"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-alb",
+   "ItemTemplateID": "lesser_lethal_poison",
+   "PageNumber": 0,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-alb-004"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-alb",
+   "ItemTemplateID": "lesser_weakening_poison",
+   "PageNumber": 0,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-alb-005"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-alb",
+   "ItemTemplateID": "lesser_imbalancing_poison",
+   "PageNumber": 0,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-alb-006"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-alb",
+   "ItemTemplateID": "lethal_poison",
+   "PageNumber": 0,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-alb-007"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-alb",
+   "ItemTemplateID": "major_weakening_poison",
+   "PageNumber": 0,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-alb-008"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-alb",
+   "ItemTemplateID": "major_imbalancing_poison",
+   "PageNumber": 0,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-alb-009"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-alb",
+   "ItemTemplateID": "major_lethal_poison",
+   "PageNumber": 0,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-alb-010"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-alb",
+   "ItemTemplateID": "lesser_infectious_serum",
+   "PageNumber": 0,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-alb-011"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-alb",
+   "ItemTemplateID": "greater_weakening_poison",
+   "PageNumber": 0,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-alb-012"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-alb",
+   "ItemTemplateID": "greater_imbalancing_poison",
+   "PageNumber": 0,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-alb-013"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-alb",
+   "ItemTemplateID": "greater_lethal_poison",
+   "PageNumber": 0,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-alb-014"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-alb",
+   "ItemTemplateID": "minor_enervating_poison",
+   "PageNumber": 0,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-alb-015"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "8b6b2714-4946-47ba-90c9-d0cd628a6a2a",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-low-alb"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "9e0021cb-271f-4f44-b606-ee8ed562ea29",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-low-alb"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "b0652cc4-a88a-4286-a362-ae9ec82a81f7",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-low-alb"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "b283112c-3a11-4b5e-85a9-34f4b5bc14b4",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-low-alb"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-mid",
+   "ItemTemplateID": "minor_lethal_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-mid-000"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-mid",
+   "ItemTemplateID": "minor_weakening_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-mid-001"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-mid",
+   "ItemTemplateID": "minor_imbalancing_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-mid-002"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-mid",
+   "ItemTemplateID": "minor_infectious_serum2",
+   "PageNumber": 0,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-mid-003"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-mid",
+   "ItemTemplateID": "lesser_lethal_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-mid-004"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-mid",
+   "ItemTemplateID": "lesser_weakening_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-mid-005"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-mid",
+   "ItemTemplateID": "lesser_imbalancing_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-mid-006"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-mid",
+   "ItemTemplateID": "lethal_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-mid-007"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-mid",
+   "ItemTemplateID": "major_weakening_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-mid-008"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-mid",
+   "ItemTemplateID": "major_imbalancing_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-mid-009"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-mid",
+   "ItemTemplateID": "major_lethal_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-mid-010"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-mid",
+   "ItemTemplateID": "lesser_infectious_serum2",
+   "PageNumber": 0,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-mid-011"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-mid",
+   "ItemTemplateID": "greater_weakening_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-mid-012"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-mid",
+   "ItemTemplateID": "greater_imbalancing_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-mid-013"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-mid",
+   "ItemTemplateID": "greater_lethal_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-mid-014"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "dr587-poisons-low-mid",
+   "ItemTemplateID": "minor_enervating_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-dr587-poisons-low-mid-015"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "f98600aa-316f-461a-b6ff-e513cb8e2a78",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-low-mid"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "f653c7f7-a474-4f10-ae57-fda44a7db391",
+   "ItemTemplateID": "minor_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-000"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "f653c7f7-a474-4f10-ae57-fda44a7db391",
+   "ItemTemplateID": "minor_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-001"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "f653c7f7-a474-4f10-ae57-fda44a7db391",
+   "ItemTemplateID": "minor_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-002"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "f653c7f7-a474-4f10-ae57-fda44a7db391",
+   "ItemTemplateID": "minor_infectious_serum3",
+   "PageNumber": 0,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-003"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "f653c7f7-a474-4f10-ae57-fda44a7db391",
+   "ItemTemplateID": "lesser_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-004"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "f653c7f7-a474-4f10-ae57-fda44a7db391",
+   "ItemTemplateID": "lesser_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-005"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "f653c7f7-a474-4f10-ae57-fda44a7db391",
+   "ItemTemplateID": "lesser_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-006"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "f653c7f7-a474-4f10-ae57-fda44a7db391",
+   "ItemTemplateID": "lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-007"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "f653c7f7-a474-4f10-ae57-fda44a7db391",
+   "ItemTemplateID": "major_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-008"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "f653c7f7-a474-4f10-ae57-fda44a7db391",
+   "ItemTemplateID": "major_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-009"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "f653c7f7-a474-4f10-ae57-fda44a7db391",
+   "ItemTemplateID": "major_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-010"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "f653c7f7-a474-4f10-ae57-fda44a7db391",
+   "ItemTemplateID": "lesser_infectious_serum3",
+   "PageNumber": 0,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-011"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "f653c7f7-a474-4f10-ae57-fda44a7db391",
+   "ItemTemplateID": "greater_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-012"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "f653c7f7-a474-4f10-ae57-fda44a7db391",
+   "ItemTemplateID": "greater_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-013"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "f653c7f7-a474-4f10-ae57-fda44a7db391",
+   "ItemTemplateID": "greater_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-014"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "f653c7f7-a474-4f10-ae57-fda44a7db391",
+   "ItemTemplateID": "minor_enervating_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-f653c7f7-a474-4f10-ae57-fda44a7db391-015"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "minor_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-HibPoison-000"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "minor_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-HibPoison-001"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "minor_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-HibPoison-002"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "minor_infectious_serum3",
+   "PageNumber": 0,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-HibPoison-003"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "lesser_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-HibPoison-004"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "lesser_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-HibPoison-005"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "lesser_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-HibPoison-006"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-HibPoison-007"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "major_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-HibPoison-008"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "major_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-HibPoison-009"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "major_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-HibPoison-010"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "lesser_infectious_serum3",
+   "PageNumber": 0,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-HibPoison-011"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "greater_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-HibPoison-012"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "greater_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-HibPoison-013"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "greater_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-HibPoison-014"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "minor_enervating_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-HibPoison-015"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "minor_crippling_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-HibPoison-016"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "minor_lethal_venom3",
+   "PageNumber": 1,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-HibPoison-017"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "infectious_serum3",
+   "PageNumber": 1,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-HibPoison-018"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "lesser_crippling_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-HibPoison-019"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "lesser_enervating_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-HibPoison-020"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "lesser_lethal_venom3",
+   "PageNumber": 1,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-HibPoison-021"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "major_crippling_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-HibPoison-022"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "major_lethal_venom3",
+   "PageNumber": 1,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-HibPoison-023"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "major_enervating_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-HibPoison-024"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "major_infectious_serum3",
+   "PageNumber": 1,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-HibPoison-025"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "greater_lethal_venom3",
+   "PageNumber": 1,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-HibPoison-026"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "greater_crippling_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-HibPoison-027"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "insidious_lethal_venom3",
+   "PageNumber": 1,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-HibPoison-028"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "greater_enervating_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-HibPoison-029"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "greater_infectious_serum3",
+   "PageNumber": 1,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-HibPoison-030"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison",
+   "ItemTemplateID": "lifebane3",
+   "PageNumber": 1,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-HibPoison-031"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "143b2731-4e82-4646-a3be-745ffd919eae",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-hib"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "1bf91bdd-c1f2-4ede-9560-b6db670dc3c5",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-hib"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "20045234-5408-4cd9-a367-492686d0d264",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-hib"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "26d35fd3-5b3f-4c19-aad6-a5165a9956cf",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-hib"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "27ab4a84-06b4-4ca0-a67e-5f337103a686",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-hib"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "31c1988b-057c-4881-a7a9-1cb026df7b07",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-hib"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "3f415822-d6e6-4923-b30a-2dd72d73aad9",
+  "set": {
+   "ItemsListTemplateID": "9704f11f-6082-47b6-bd9e-99fc72f27237"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "42372299-c628-43d9-9f31-d0253f727152",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-hib"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "5a325b22-275c-45d6-b016-7918bacfe213",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-hib"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "minor_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-HibPoison3-000"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "minor_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-HibPoison3-001"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "minor_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-HibPoison3-002"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "minor_infectious_serum3",
+   "PageNumber": 0,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-HibPoison3-003"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "lesser_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-HibPoison3-004"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "lesser_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-HibPoison3-005"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "lesser_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-HibPoison3-006"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-HibPoison3-007"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "major_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-HibPoison3-008"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "major_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-HibPoison3-009"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "major_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-HibPoison3-010"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "lesser_infectious_serum3",
+   "PageNumber": 0,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-HibPoison3-011"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "greater_weakening_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-HibPoison3-012"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "greater_imbalancing_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-HibPoison3-013"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "greater_lethal_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-HibPoison3-014"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "minor_enervating_poison3",
+   "PageNumber": 0,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-HibPoison3-015"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "minor_crippling_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-HibPoison3-016"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "minor_lethal_venom3",
+   "PageNumber": 1,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-HibPoison3-017"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "infectious_serum3",
+   "PageNumber": 1,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-HibPoison3-018"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "lesser_crippling_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-HibPoison3-019"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "lesser_enervating_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-HibPoison3-020"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "lesser_lethal_venom3",
+   "PageNumber": 1,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-HibPoison3-021"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "major_crippling_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-HibPoison3-022"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "major_lethal_venom3",
+   "PageNumber": 1,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-HibPoison3-023"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "major_enervating_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-HibPoison3-024"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "major_infectious_serum3",
+   "PageNumber": 1,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-HibPoison3-025"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "greater_lethal_venom3",
+   "PageNumber": 1,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-HibPoison3-026"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "greater_crippling_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-HibPoison3-027"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "insidious_lethal_venom3",
+   "PageNumber": 1,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-HibPoison3-028"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "greater_enervating_poison3",
+   "PageNumber": 1,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-HibPoison3-029"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "greater_infectious_serum3",
+   "PageNumber": 1,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-HibPoison3-030"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "HibPoison3",
+   "ItemTemplateID": "lifebane3",
+   "PageNumber": 1,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-HibPoison3-031"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "aa27ee0c-12dd-4d46-8ee2-c9f19777b499",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-mid"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "b6c29d73-2c44-48c0-b762-35321f090d62",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-high-mid"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "de983c72-921b-43a1-8abc-56891a528646",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-mid"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "37b2625f-3ae8-451e-8645-0979c18f7e6b",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-low-mid"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "980599dd-2518-4d51-921a-b78431476312",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-low-mid"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "9c70fb2f-321f-440d-8708-90839be9559e",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-mid"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "b7c42a11-f5fa-4006-8665-4f82090f7792",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-low-mid"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "05044bfc-bc06-4e65-8ac1-511d2bf2b0ff",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-mid"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "16cdb49f-3f39-48a2-89af-1f2f483b6392",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-high-mid"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "minor_lethal_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-MidPoisons-000"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "minor_weakening_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-MidPoisons-001"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "minor_imbalancing_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-MidPoisons-002"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "minor_infectious_serum2",
+   "PageNumber": 0,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-MidPoisons-003"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "lesser_lethal_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-MidPoisons-004"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "lesser_weakening_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-MidPoisons-005"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "lesser_imbalancing_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-MidPoisons-006"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "lethal_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-MidPoisons-007"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "major_weakening_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-MidPoisons-008"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "major_imbalancing_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-MidPoisons-009"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "major_lethal_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-MidPoisons-010"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "lesser_infectious_serum2",
+   "PageNumber": 0,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-MidPoisons-011"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "greater_weakening_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-MidPoisons-012"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "greater_imbalancing_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-MidPoisons-013"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "greater_lethal_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-MidPoisons-014"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "minor_enervating_poison2",
+   "PageNumber": 0,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-MidPoisons-015"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "minor_crippling_poison2",
+   "PageNumber": 1,
+   "SlotPosition": 0,
+   "MerchantItem_ID": "dr587-MidPoisons-016"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "minor_lethal_venom2",
+   "PageNumber": 1,
+   "SlotPosition": 1,
+   "MerchantItem_ID": "dr587-MidPoisons-017"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "infectious_serum2",
+   "PageNumber": 1,
+   "SlotPosition": 2,
+   "MerchantItem_ID": "dr587-MidPoisons-018"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "lesser_crippling_poison2",
+   "PageNumber": 1,
+   "SlotPosition": 3,
+   "MerchantItem_ID": "dr587-MidPoisons-019"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "lesser_enervating_poison2",
+   "PageNumber": 1,
+   "SlotPosition": 4,
+   "MerchantItem_ID": "dr587-MidPoisons-020"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "lesser_lethal_venom2",
+   "PageNumber": 1,
+   "SlotPosition": 5,
+   "MerchantItem_ID": "dr587-MidPoisons-021"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "major_crippling_poison2",
+   "PageNumber": 1,
+   "SlotPosition": 6,
+   "MerchantItem_ID": "dr587-MidPoisons-022"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "major_lethal_venom2",
+   "PageNumber": 1,
+   "SlotPosition": 7,
+   "MerchantItem_ID": "dr587-MidPoisons-023"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "major_enervating_poison2",
+   "PageNumber": 1,
+   "SlotPosition": 8,
+   "MerchantItem_ID": "dr587-MidPoisons-024"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "major_infectious_serum2",
+   "PageNumber": 1,
+   "SlotPosition": 9,
+   "MerchantItem_ID": "dr587-MidPoisons-025"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "greater_lethal_venom2",
+   "PageNumber": 1,
+   "SlotPosition": 10,
+   "MerchantItem_ID": "dr587-MidPoisons-026"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "greater_crippling_poison2",
+   "PageNumber": 1,
+   "SlotPosition": 11,
+   "MerchantItem_ID": "dr587-MidPoisons-027"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "insidious_lethal_venom2",
+   "PageNumber": 1,
+   "SlotPosition": 12,
+   "MerchantItem_ID": "dr587-MidPoisons-028"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "greater_enervating_poison2",
+   "PageNumber": 1,
+   "SlotPosition": 13,
+   "MerchantItem_ID": "dr587-MidPoisons-029"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "greater_infectious_serum2",
+   "PageNumber": 1,
+   "SlotPosition": 14,
+   "MerchantItem_ID": "dr587-MidPoisons-030"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "ItemListID": "MidPoisons",
+   "ItemTemplateID": "lifebane2",
+   "PageNumber": 1,
+   "SlotPosition": 15,
+   "MerchantItem_ID": "dr587-MidPoisons-031"
+  }
+ },
+ {
+  "table": "NpcTemplate",
+  "where": {
+   "TemplateId": 60165075,
+   "ItemsListTemplateID": "c61a2db1-cc95-4636-8140-88db7674ba9bh"
+  },
+  "set": {
+   "ItemsListTemplateID": "c61a2db1-cc95-4636-8140-88db7674ba9b"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "5a2e9062-61b3-4294-b1c8-3301dddb9a14",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-hib"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "2989b704-b7f1-42c1-bd3f-9261d0487194",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-mid"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "53f8f527-de06-4c6b-94a0-5c86ad28b096",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-mid"
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "a9dca031-a9f4-4bd0-91f3-16ef991fd7d0",
+  "set": {
+   "ItemsListTemplateID": "dr587-poisons-all-hib"
+  }
+ }
+]

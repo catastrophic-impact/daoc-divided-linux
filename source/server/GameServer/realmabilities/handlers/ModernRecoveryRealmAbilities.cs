@@ -71,8 +71,9 @@ namespace DOL.GS.RealmAbilities
         public ModernPurge(DbAbility ability, int level) : base(ability, level) { }
         public override int MaxLevel => 5;
         public override int CostForUpgrade(int currentLevel) => ModernRealmRanks.ActiveCost(currentLevel);
-        public override int GetReUseDelay(int rank) => ModernRealmRanks.Value(rank, 900, 900, 900, 600, 300);
-        public static int DelaySeconds(int rank) => rank == 1 ? 5 : rank == 2 ? 2 : 0;
+        // Live 1.113: rank 2 lost its delay, ranks 3/4 went to 10/7.5 minutes.
+        public override int GetReUseDelay(int rank) => ModernRealmRanks.Value(rank, 900, 900, 600, 450, 300);
+        public static int DelaySeconds(int rank) => rank == 1 ? 5 : 0;
         public override void Execute(GameLiving living)
         {
             if (Level < 1 || Level > MaxLevel || CheckPreconditions(living, DEAD | SITTING))
@@ -102,7 +103,7 @@ namespace DOL.GS.RealmAbilities
         public override void AddEffectsInfo(IList<string> list)
         {
             list.Add("Removes negative effects while preserving immunity timers.");
-            list.Add("Ranks 1/2 activate after 5/2 seconds; ranks 3–5 activate immediately.");
+            list.Add("Rank 1 activates after 5 seconds; ranks 2-5 activate immediately. Reuse: 15/15/10/7.5/5 minutes.");
         }
     }
     public class ModernPurgeReduced : ModernPurge
@@ -122,8 +123,14 @@ namespace DOL.GS.RealmAbilities
     {
         public ModernCharge(DbAbility ability, int level) : base(ability, level) { }
         public override int MaxLevel => 5;
-        // Live 1.128c: 3/3/3/5/6 instead of the standard 5/5/5/7/8 active costs.
-        public override int CostForUpgrade(int currentLevel) => currentLevel < 0 || currentLevel >= 5 ? 1000 : new[] { 3, 3, 3, 5, 6 }[currentLevel];
+        // Live 1.128c cut Charge to 3/3/3/5/6 for Reaver, Valkyrie and Vampiir only. The light tanks (Mercenary, Blademaster,
+        // Berserker, Savage) train it again since 1.128 at the standard 5/5/5/7/8. The cost call has no player, so the
+        // cheaper classes use their own keys.
+        public const string ReducedKey = "Modern_ReducedCharge", ValkyrieKey = "Valkyrie_Charge";
+        public const int DurationMs = 10000;
+        public bool Reduced => KeyName is ReducedKey or ValkyrieKey;
+        public override int CostForUpgrade(int currentLevel) => !Reduced ? ModernRealmRanks.ActiveCost(currentLevel) :
+            currentLevel < 0 || currentLevel >= 5 ? 1000 : new[] { 3, 3, 3, 5, 6 }[currentLevel];
         public override int GetReUseDelay(int rank) => ModernRealmRanks.Value(rank, 900, 600, 300, 180, 90);
         public override bool CheckRequirement(GamePlayer player) => player.Level >= 40;
         public override void Execute(GameLiving living)
@@ -132,12 +139,13 @@ namespace DOL.GS.RealmAbilities
                 living.effectListComponent.ContainsEffectForEffectType(eEffect.MovementSpeedDebuff) ||
                 living.effectListComponent.ContainsEffectForEffectType(eEffect.Charge))
                 return;
-            ECSGameEffectFactory.Create(new(living, 15000, 1, null), static (in i) => new ModernChargeEffect(i));
+            // daoc.gg: 10 seconds (1.108 said 15; no later note).
+            ECSGameEffectFactory.Create(new(living, DurationMs, 1, null), static (in i) => new ModernChargeEffect(i));
             DisableSkill(living);
         }
         public override void AddEffectsInfo(IList<string> list)
         {
-            list.Add("15 seconds of movement speed and crowd-control immunity. Target: Self.");
+            list.Add("10 seconds of movement speed and crowd-control immunity. Target: Self.");
             list.Add("Does not remove existing roots or snares.");
         }
     }

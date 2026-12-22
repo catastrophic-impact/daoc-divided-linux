@@ -1,0 +1,323 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-27T13:58:57.913902+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "KeepPosition",
+   "key": "51472ae3-c69f-4e27-b55a-916106abab88",
+   "op": "delete",
+   "before": {
+    "ComponentSkin": 24,
+    "ComponentRotation": 0,
+    "TemplateID": "e0af8c98-8dfb-4888-97ec-25f4a8bdadd9",
+    "Height": 0,
+    "XOff": 364,
+    "YOff": -765,
+    "ZOff": 0,
+    "HOff": -4,
+    "ClassType": "DOL.GS.Keeps.GameKeepDoor",
+    "TemplateType": 1,
+    "KeepType": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "KeepPosition_ID": "51472ae3-c69f-4e27-b55a-916106abab88"
+   },
+   "after": {}
+  },
+  {
+   "table": "KeepPosition",
+   "key": "e740d0e9-76bc-4cc3-81f7-3b2c8fd01ea7",
+   "op": "delete",
+   "before": {
+    "ComponentSkin": 24,
+    "ComponentRotation": 0,
+    "TemplateID": "f8c3647a-a4e4-4f39-83a2-2b981c6aed40",
+    "Height": 0,
+    "XOff": 372,
+    "YOff": -804,
+    "ZOff": 0,
+    "HOff": 2035,
+    "ClassType": "DOL.GS.Keeps.GameKeepDoor",
+    "TemplateType": 1,
+    "KeepType": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "KeepPosition_ID": "e740d0e9-76bc-4cc3-81f7-3b2c8fd01ea7"
+   },
+   "after": {}
+  },
+  {
+   "table": "KeepPosition",
+   "key": "f915c19c-9ea7-420d-bdb5-fe519c98a364",
+   "op": "delete",
+   "before": {
+    "ComponentSkin": 24,
+    "ComponentRotation": 0,
+    "TemplateID": "e19bb713-e92c-47be-a72c-9a5ea1472614",
+    "Height": 0,
+    "XOff": 374,
+    "YOff": -863,
+    "ZOff": -92,
+    "HOff": 2044,
+    "ClassType": "DOL.GS.Keeps.GameKeepDoor",
+    "TemplateType": 1,
+    "KeepType": 0,
+    "LastTimeRowUpdated": "2021-06-21 22:45:33",
+    "KeepPosition_ID": "f915c19c-9ea7-420d-bdb5-fe519c98a364"
+   },
+   "after": {}
+  },
+  {
+   "table": "KeepPosition",
+   "key": "e9dcfb1c-9408-456f-aab4-b3fbcafcf60d",
+   "op": "delete",
+   "before": {
+    "ComponentSkin": 24,
+    "ComponentRotation": 0,
+    "TemplateID": "ef4df668-09bb-43f3-9871-2b10bb82e46c",
+    "Height": 0,
+    "XOff": 377,
+    "YOff": -771,
+    "ZOff": 0,
+    "HOff": -15,
+    "ClassType": "DOL.GS.Keeps.GameKeepDoor",
+    "TemplateType": 1,
+    "KeepType": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "KeepPosition_ID": "e9dcfb1c-9408-456f-aab4-b3fbcafcf60d"
+   },
+   "after": {}
+  },
+  {
+   "table": "KeepPosition",
+   "key": "03049474-8ed2-4ec8-a3aa-9a603942178b",
+   "op": "delete",
+   "before": {
+    "ComponentSkin": 24,
+    "ComponentRotation": 0,
+    "TemplateID": "349926f2-b089-4fa1-ab52-5d073b4f657f",
+    "Height": 0,
+    "XOff": 381,
+    "YOff": -763,
+    "ZOff": 0,
+    "HOff": 4074,
+    "ClassType": "DOL.GS.Keeps.GameKeepDoor",
+    "TemplateType": 1,
+    "KeepType": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "KeepPosition_ID": "03049474-8ed2-4ec8-a3aa-9a603942178b"
+   },
+   "after": {}
+  },
+  {
+   "table": "KeepPosition",
+   "key": "fecb5138-f9e3-4240-bf8e-7239916b49f1",
+   "op": "delete",
+   "before": {
+    "ComponentSkin": 24,
+    "ComponentRotation": 1,
+    "TemplateID": "3ac30fcd-22cd-4ae2-9077-71044a290d14",
+    "Height": 0,
+    "XOff": 367,
+    "YOff": -908,
+    "ZOff": 0,
+    "HOff": 2002,
+    "ClassType": "DOL.GS.Keeps.GameKeepDoor",
+    "TemplateType": 1,
+    "KeepType": 0,
+    "LastTimeRowUpdated": "2021-06-28 18:10:48",
+    "KeepPosition_ID": "fecb5138-f9e3-4240-bf8e-7239916b49f1"
+   },
+   "after": {}
+  },
+  {
+   "table": "KeepPosition",
+   "key": "54c1f0b1-af08-455b-8500-6bb865ec5aad",
+   "op": "delete",
+   "before": {
+    "ComponentSkin": 24,
+    "ComponentRotation": 1,
+    "TemplateID": "121c4b56-3d02-490b-a8f3-eaedb80a0ffd",
+    "Height": 0,
+    "XOff": 369,
+    "YOff": -919,
+    "ZOff": 0,
+    "HOff": 2028,
+    "ClassType": "DOL.GS.Keeps.GameKeepDoor",
+    "TemplateType": 1,
+    "KeepType": 0,
+    "LastTimeRowUpdated": "2021-06-28 16:07:30",
+    "KeepPosition_ID": "54c1f0b1-af08-455b-8500-6bb865ec5aad"
+   },
+   "after": {}
+  },
+  {
+   "table": "KeepPosition",
+   "key": "dd47acfd-e437-459e-abc0-fbd653e8b55a",
+   "op": "delete",
+   "before": {
+    "ComponentSkin": 24,
+    "ComponentRotation": 1,
+    "TemplateID": "4855c2b6-d30e-4446-b6fc-8bf1d6d75e45",
+    "Height": 0,
+    "XOff": 371,
+    "YOff": -891,
+    "ZOff": 0,
+    "HOff": 2047,
+    "ClassType": "DOL.GS.Keeps.GameKeepDoor",
+    "TemplateType": 1,
+    "KeepType": 0,
+    "LastTimeRowUpdated": "2021-06-21 22:38:27",
+    "KeepPosition_ID": "dd47acfd-e437-459e-abc0-fbd653e8b55a"
+   },
+   "after": {}
+  },
+  {
+   "table": "KeepPosition",
+   "key": "f1b6179a-d1cf-4ce3-98c3-3afe7d2f61b4",
+   "op": "delete",
+   "before": {
+    "ComponentSkin": 24,
+    "ComponentRotation": 1,
+    "TemplateID": "6f473e33-1c2c-4bd8-bfd2-e384ae630f27",
+    "Height": 0,
+    "XOff": 375,
+    "YOff": -738,
+    "ZOff": 0,
+    "HOff": 4079,
+    "ClassType": "DOL.GS.Keeps.GameKeepDoor",
+    "TemplateType": 1,
+    "KeepType": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "KeepPosition_ID": "f1b6179a-d1cf-4ce3-98c3-3afe7d2f61b4"
+   },
+   "after": {}
+  },
+  {
+   "table": "KeepPosition",
+   "key": "cf0567e2-9ec9-460d-885f-af586706288f",
+   "op": "delete",
+   "before": {
+    "ComponentSkin": 24,
+    "ComponentRotation": 1,
+    "TemplateID": "e583d13d-521c-4b1c-8575-afe6b6bfadb7",
+    "Height": 0,
+    "XOff": 375,
+    "YOff": -532,
+    "ZOff": 0,
+    "HOff": 2067,
+    "ClassType": "DOL.GS.Keeps.GameKeepDoor",
+    "TemplateType": 1,
+    "KeepType": 0,
+    "LastTimeRowUpdated": "2021-06-28 16:07:37",
+    "KeepPosition_ID": "cf0567e2-9ec9-460d-885f-af586706288f"
+   },
+   "after": {}
+  },
+  {
+   "table": "KeepPosition",
+   "key": "96298180-faaa-4372-82e9-2c464fe5826c",
+   "op": "delete",
+   "before": {
+    "ComponentSkin": 24,
+    "ComponentRotation": 1,
+    "TemplateID": "2f8add4d-4687-42c2-b907-2d15ed4f8865",
+    "Height": 0,
+    "XOff": 388,
+    "YOff": -908,
+    "ZOff": 0,
+    "HOff": 2028,
+    "ClassType": "DOL.GS.Keeps.GameKeepDoor",
+    "TemplateType": 1,
+    "KeepType": 0,
+    "LastTimeRowUpdated": "2021-06-28 16:07:34",
+    "KeepPosition_ID": "96298180-faaa-4372-82e9-2c464fe5826c"
+   },
+   "after": {}
+  },
+  {
+   "table": "KeepPosition",
+   "key": "b923fa3e-31a6-4960-be1c-b18ca92ce979",
+   "op": "delete",
+   "before": {
+    "ComponentSkin": 30,
+    "ComponentRotation": 1,
+    "TemplateID": "0d5314d5-f161-428f-af77-b53ba33dca7a",
+    "Height": 0,
+    "XOff": 575,
+    "YOff": -340,
+    "ZOff": 0,
+    "HOff": -33,
+    "ClassType": "DOL.GS.Keeps.GameKeepDoor",
+    "TemplateType": 1,
+    "KeepType": 0,
+    "LastTimeRowUpdated": "2021-06-21 22:38:53",
+    "KeepPosition_ID": "b923fa3e-31a6-4960-be1c-b18ca92ce979"
+   },
+   "after": {}
+  },
+  {
+   "table": "KeepPosition",
+   "key": "a6da9552-8aab-4cae-8cfd-76e68b20dfe9",
+   "op": "delete",
+   "before": {
+    "ComponentSkin": 30,
+    "ComponentRotation": 2,
+    "TemplateID": "55e19c01-2b13-47de-a4ab-3f3466aa248d",
+    "Height": 0,
+    "XOff": 602,
+    "YOff": -459,
+    "ZOff": 2,
+    "HOff": 2006,
+    "ClassType": "DOL.GS.Keeps.GameKeepDoor",
+    "TemplateType": 1,
+    "KeepType": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "KeepPosition_ID": "a6da9552-8aab-4cae-8cfd-76e68b20dfe9"
+   },
+   "after": {}
+  },
+  {
+   "table": "KeepPosition",
+   "key": "703d825b-42d2-4f3f-a738-51b076d2186c",
+   "op": "delete",
+   "before": {
+    "ComponentSkin": 30,
+    "ComponentRotation": 2,
+    "TemplateID": "559352ac-7fea-4d96-9f54-8bc673919c7e",
+    "Height": 0,
+    "XOff": 560,
+    "YOff": -173,
+    "ZOff": 0,
+    "HOff": -259,
+    "ClassType": "DOL.GS.Keeps.GameKeepDoor",
+    "TemplateType": 1,
+    "KeepType": 0,
+    "LastTimeRowUpdated": "2021-10-07 13:27:01",
+    "KeepPosition_ID": "703d825b-42d2-4f3f-a738-51b076d2186c"
+   },
+   "after": {}
+  },
+  {
+   "table": "KeepPosition",
+   "key": "ede6ab00-0569-4785-b0da-5838b13bf882",
+   "op": "delete",
+   "before": {
+    "ComponentSkin": 30,
+    "ComponentRotation": 2,
+    "TemplateID": "c7a2b6f0-f8cd-4afb-b2d9-698252c574a9",
+    "Height": 0,
+    "XOff": 560,
+    "YOff": -173,
+    "ZOff": 0,
+    "HOff": -259,
+    "ClassType": "DOL.GS.Keeps.GameKeepDoor",
+    "TemplateType": 1,
+    "KeepType": 0,
+    "LastTimeRowUpdated": "2021-10-07 13:27:10",
+    "KeepPosition_ID": "ede6ab00-0569-4785-b0da-5838b13bf882"
+   },
+   "after": {}
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

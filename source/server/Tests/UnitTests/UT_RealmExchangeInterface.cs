@@ -124,6 +124,41 @@ public sealed class UT_RealmExchangeInterface
     }
 
     [Test]
+    public void FindItems_MarketExplorerSkipsRealmExchangeListings()
+    {
+        // DR-161: the Market Explorer listed Realm Exchange goods (owner lots 65001-65003, no consignment merchant),
+        // so every buy failed with "I can't find the consignment merchant for this item!".
+        DbInventoryItem houseItem = Listing("Market cloth house", 120, eObjectType.Cloth, 10);
+        Add(houseItem);
+        Add(Listing("Market cloth exchange alb", RealmExchangeBroker.AlbionOwnerLot, eObjectType.Cloth, 10));
+        Add(Listing("Market cloth exchange mid", RealmExchangeBroker.MidgardOwnerLot, eObjectType.Cloth, 10));
+        Add(Listing("Market cloth exchange hib", RealmExchangeBroker.HiberniaOwnerLot, eObjectType.Cloth, 10));
+
+        int previousLimit = ServerProperties.Properties.MARKET_SEARCH_LIMIT;
+        ServerProperties.Properties.MARKET_SEARCH_LIMIT = 300;
+        try
+        {
+            foreach (eRealm realm in new[] { eRealm.None, eRealm.Albion, eRealm.Midgard, eRealm.Hibernia })
+            {
+                MarketSearch.SearchData search = new() { name = "market cloth", realm = realm, levelMax = 50 };
+                List<DbInventoryItem> results = new MarketSearch(null).FindItems(search);
+                Assert.That(results.Any(item => item.OwnerLot >= RealmExchangeBroker.AlbionOwnerLot && item.OwnerLot <= RealmExchangeBroker.HiberniaOwnerLot), Is.False,
+                    $"Market Explorer search for realm {realm} must not offer Realm Exchange listings.");
+            }
+
+            List<DbInventoryItem> albion = new MarketSearch(null).FindItems(new MarketSearch.SearchData { name = "market cloth", realm = eRealm.Albion, levelMax = 50 });
+            Assert.That(albion, Is.EqualTo(new[] { houseItem }), "House consignment items (lot 120 is Albion) still show.");
+
+            List<DbInventoryItem> exchange = new MarketSearch(null).FindExchangeItems(new MarketSearch.SearchData { name = "market cloth", levelMax = 50 }, RealmExchangeBroker.MidgardOwnerLot);
+            Assert.That(exchange.Select(item => item.Name), Is.EqualTo(new[] { "Market cloth exchange mid" }), "The broker still finds its own listings.");
+        }
+        finally
+        {
+            ServerProperties.Properties.MARKET_SEARCH_LIMIT = previousLimit;
+        }
+    }
+
+    [Test]
     public void ExchangeOwnerLots_AreIndexedToTheirRealmForMarketCandidates()
     {
         Assert.That(MarketSearchEngine.GetRealmOfLot(RealmExchangeBroker.AlbionOwnerLot), Is.EqualTo(eRealm.Albion));

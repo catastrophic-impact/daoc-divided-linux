@@ -1,0 +1,629 @@
+[
+ {
+  "table": "ItemTemplate",
+  "copy": "bounty_pictslayer_pike_alb",
+  "key": "bounty_pictslayer_pike_alb_shop",
+  "set": {
+   "Price": 20000000,
+   "Description": "Shop copy of bounty_pictslayer_pike_alb (items2 2026-12-04)"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "key": "0f52fce8-2b4c-449a-9c4b-bce8997f4467",
+  "set": {
+   "ItemTemplateID": "bounty_pictslayer_pike_alb_shop"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "copy": "bounty_pictslayer_flail_alb",
+  "key": "bounty_pictslayer_flail_alb_shop",
+  "set": {
+   "Price": 20000000,
+   "Description": "Shop copy of bounty_pictslayer_flail_alb (items2 2026-12-04)"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "key": "16672251-65d1-4465-bec3-ae8d90f40a3c",
+  "set": {
+   "ItemTemplateID": "bounty_pictslayer_flail_alb_shop"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "copy": "bounty_pictslayer_defender_hib",
+  "key": "bounty_pictslayer_defender_hib_shop",
+  "set": {
+   "Price": 20000000,
+   "Description": "Shop copy of bounty_pictslayer_defender_hib (items2 2026-12-04)"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "key": "48866976-d5c4-46dd-b3bc-321f60c2fe85",
+  "set": {
+   "ItemTemplateID": "bounty_pictslayer_defender_hib_shop"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "copy": "bounty_pictslayer_blade_alb",
+  "key": "bounty_pictslayer_blade_alb_shop",
+  "set": {
+   "Price": 20000000,
+   "Description": "Shop copy of bounty_pictslayer_blade_alb (items2 2026-12-04)"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "key": "a35f05e2-a091-43a3-81b1-b556f2688137",
+  "set": {
+   "ItemTemplateID": "bounty_pictslayer_blade_alb_shop"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "copy": "bounty_pictslayer_quarterstaff_alb",
+  "key": "bounty_pictslayer_quarterstaff_alb_shop",
+  "set": {
+   "Price": 20000000,
+   "Description": "Shop copy of bounty_pictslayer_quarterstaff_alb (items2 2026-12-04)"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "key": "a7312e6f-b1d0-406a-bda5-2dd0250ebf00",
+  "set": {
+   "ItemTemplateID": "bounty_pictslayer_quarterstaff_alb_shop"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "copy": "bounty_pictslayer_defender_all",
+  "key": "bounty_pictslayer_defender_all_shop",
+  "set": {
+   "Price": 20000000,
+   "Description": "Shop copy of bounty_pictslayer_defender_all (items2 2026-12-04)"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "key": "a8e170d7-8fc1-49e5-a1f1-1ea80fc11a2b",
+  "set": {
+   "ItemTemplateID": "bounty_pictslayer_defender_all_shop"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "copy": "bounty_pictslayer_scythe_hib",
+  "key": "bounty_pictslayer_scythe_hib_shop",
+  "set": {
+   "Price": 20000000,
+   "Description": "Shop copy of bounty_pictslayer_scythe_hib (items2 2026-12-04)"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "key": "bb18c735-a5a3-401e-9074-a437dcad402b",
+  "set": {
+   "ItemTemplateID": "bounty_pictslayer_scythe_hib_shop"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "copy": "bounty_pictslayer_recurve_bow_hib",
+  "key": "bounty_pictslayer_recurve_bow_hib_shop",
+  "set": {
+   "Price": 20000000,
+   "Description": "Shop copy of bounty_pictslayer_recurve_bow_hib (items2 2026-12-04)"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "key": "dde8a4bb-c20b-4d73-a4d6-2301a6c023be",
+  "set": {
+   "ItemTemplateID": "bounty_pictslayer_recurve_bow_hib_shop"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "key": "41073374-9677-5db7-b2af-43f4e02035b8",
+  "set": {
+   "ItemTemplateID": "bounty_hauberk_of_demonic_means_all2"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "key": "132388d1-4ea9-554a-9cf6-57489d406b1f",
+  "set": {
+   "ItemTemplateID": "bounty_hauberk_of_demonic_intent_all2"
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "key": "262efc8f-1fae-54fb-b666-0d2881d17dd5",
+  "set": {
+   "ItemTemplateID": "bounty_hauberk_of_demonic_dreams_all2"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Arcanium_Astral_Divine_Light1",
+  "set": {
+   "Price": 1000000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Arcanium_Astral_Hauberk_of_the_Favored1",
+  "set": {
+   "Price": 780000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Arcanium_Astral_Leggings_of_the_Leech1",
+  "set": {
+   "Price": 780000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Arcanium_Astral_Plaguebringer1",
+  "set": {
+   "Price": 1000000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Duskwood_Astral_Bow_of_Dismay1",
+  "set": {
+   "Price": 537719
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Duskwood_Astral_Bow_of_Dismay2",
+  "set": {
+   "Price": 537719
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Duskwood_Astral_Staff_of_Swarms1",
+  "set": {
+   "Price": 780000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Duskwood_Astral_Staff_of_Swarms2",
+  "set": {
+   "Price": 780000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Searing_Fiend_Belt2",
+  "set": {
+   "Price": 5000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Searing_Fiend_Belt3",
+  "set": {
+   "Price": 5000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Searing_Fiend_Gem2",
+  "set": {
+   "Price": 5000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Searing_Fiend_Gem3",
+  "set": {
+   "Price": 5000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Searing_Fiend_Necklace",
+  "set": {
+   "Price": 5000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Searing_Fiend_Necklace2",
+  "set": {
+   "Price": 5000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Silksteel_Astral_Pants_of_Stellar_Warding1",
+  "set": {
+   "Price": 780000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Silksteel_Astral_Robe_of_Virulence1",
+  "set": {
+   "Price": 780000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Summoners_Silken_Shawl1",
+  "set": {
+   "Price": 250000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Summoners_Silken_Shawl2",
+  "set": {
+   "Price": 250000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tempered_Astral_Torporific_Leggings1",
+  "set": {
+   "Price": 780000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tempered_Astral_Torporific_Leggings2",
+  "set": {
+   "Price": 780000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "amber_tacuil_vest3",
+  "set": {
+   "Price": 216000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_hauberk_of_demonic_dreams_all",
+  "set": {
+   "Price": 5000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_hauberk_of_demonic_dreams_all2",
+  "set": {
+   "Price": 5000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_hauberk_of_demonic_intent_all",
+  "set": {
+   "Price": 5000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_hauberk_of_demonic_intent_all2",
+  "set": {
+   "Price": 5000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_hauberk_of_demonic_means_all2",
+  "set": {
+   "Price": 5000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_jerkin_of_demonic_dreams_all",
+  "set": {
+   "Price": 5000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cobalt_two-handed_sword3",
+  "set": {
+   "Price": 158400
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "fossil_tacuil_vest3",
+  "set": {
+   "Price": 108000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "heartwood_Bainshee_Staff_of_Shrieking",
+  "set": {
+   "Price": 144000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "heartwood_Bainshee_Staff_of_Wailing",
+  "set": {
+   "Price": 144000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "heartwood_Bainshee_Staff_of_the_Spectre",
+  "set": {
+   "Price": 144000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ice_ball2",
+  "set": {
+   "Price": 5000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ice_ball3",
+  "set": {
+   "Price": 5000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv17025",
+  "set": {
+   "Price": 134303
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv18484",
+  "set": {
+   "Price": 1013945
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv18686",
+  "set": {
+   "Price": 193168
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv18979",
+  "set": {
+   "Price": 134303
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv50201",
+  "set": {
+   "Price": 93600
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv50324",
+  "set": {
+   "Price": 57600
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv50539",
+  "set": {
+   "Price": 57600
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv50734",
+  "set": {
+   "Price": 133920
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv50745",
+  "set": {
+   "Price": 115200
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv50819",
+  "set": {
+   "Price": 403200
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv50823",
+  "set": {
+   "Price": 115200
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv51118",
+  "set": {
+   "Price": 172800
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv52082",
+  "set": {
+   "Price": 1000000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv52195",
+  "set": {
+   "Price": 1000000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv52199",
+  "set": {
+   "Price": 1013945
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv52219",
+  "set": {
+   "Price": 1013945
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv52269",
+  "set": {
+   "Price": 1000000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv52305",
+  "set": {
+   "Price": 1000000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv52346",
+  "set": {
+   "Price": 180112
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv56786",
+  "set": {
+   "Price": 2500
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv62859",
+  "set": {
+   "Price": 134303
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv63350",
+  "set": {
+   "Price": 134303
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "md_fire_scored_sleeves_alb",
+  "set": {
+   "Price": 152880
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "md_sabatons_of_the_shard_alb",
+  "set": {
+   "Price": 265302
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "md_saliva_flecked_sabatons_alb",
+  "set": {
+   "Price": 265302
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "potion_of_aquatic_respiration2",
+  "set": {
+   "Price": 27000,
+   "Charges": 20,
+   "MaxCharges": 20
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "runewood_Bainshee_Staff_of_Magic",
+  "set": {
+   "Price": 288000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "runewood_Bainshee_Staff_of_Shrieking",
+  "set": {
+   "Price": 288000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "runewood_Bainshee_Staff_of_Wailing",
+  "set": {
+   "Price": 288000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "runewood_Bainshee_Staff_of_the_Spectre",
+  "set": {
+   "Price": 288000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "stone_shot2",
+  "set": {
+   "Price": 5000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "stone_shot3",
+  "set": {
+   "Price": 5000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "woodsmans_cap",
+  "set": {
+   "Price": 1000
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "woodsmans_hat",
+  "set": {
+   "Price": 1000
+  }
+ }
+]

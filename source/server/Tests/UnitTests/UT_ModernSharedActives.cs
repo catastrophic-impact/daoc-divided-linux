@@ -63,7 +63,8 @@ namespace DOL.UnitTests
             Assert.That(Enumerable.Range(1, 5).Select(rush.GetReUseDelay), Is.EqualTo(new[] { 1200, 900, 600, 450, 300 }));
             Assert.That(new ModernSpeedOfSound(Def("sos"), 1).GetReUseDelay(5), Is.EqualTo(600));
             Assert.That(new ModernPerfectRecovery(Def("pr"), 1).GetReUseDelay(5), Is.EqualTo(300));
-            Assert.That(new ModernDecimationTrap(Def("dt"), 1).GetReUseDelay(5), Is.EqualTo(900));
+            Assert.That(Enumerable.Range(1, 5).Select(new ModernDecimationTrap(Def("dt"), 1).GetReUseDelay), Is.EqualTo(new[] { 300, 300, 300, 300, 300 }), "1.119");
+            Assert.That(ModernDecimationTrap.CastMs, Is.EqualTo(5000), "1.119");
             foreach (var ability in new TimedRealmAbility[] { rush, new ModernSpeedOfSound(Def("s"), 1), new ModernPerfectRecovery(Def("p"), 1), new ModernDecimationTrap(Def("d"), 1) })
             {
                 Assert.That(ability.MaxLevel, Is.EqualTo(5));
@@ -141,6 +142,14 @@ namespace DOL.UnitTests
             Assert.That(spell.Damage, Is.EqualTo(750)); Assert.That(spell.Radius, Is.EqualTo(350));
             Assert.That(spell.DamageType, Is.EqualTo(eDamageType.Energy));
             Assert.That(ModernDecimationTrap.Lifetime, Is.EqualTo(600000));
+        }
+
+        [Test]
+        public void DecimationTrapIgnoresMonsters()
+        {
+            // Live 1.119: the trap only affects enemy realm players; gamebots count as players.
+            Assert.That(ModernDecimationDamage.Counts(New()), Is.False);
+            Assert.That(ModernDecimationDamage.Counts(null), Is.False);
         }
 
         [Test]

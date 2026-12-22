@@ -1525,6 +1525,30 @@ namespace DOL.GS.Commands
 
 							List<string> list = new List<string>();
 
+							// Generated equipment uses the live calculator, independently of the legacy preview switch.
+							if (Salvage.UsesCalculatedAtlasYield(item))
+							{
+								eCraftingSkill skill = CraftingMgr.GetSecondaryCraftingSkillToWorkOnItem(item);
+								if (item.Level < 1 || skill == eCraftingSkill.NoCrafting || item.IsNotLosingDur || item.IsIndestructible)
+								{
+									list.Add("This item cannot be salvaged.");
+								}
+								else if (client.Player.GetCraftingSkillValue(skill) < 0.75 * CraftingMgr.GetItemCraftLevel(item))
+								{
+									list.Add($"Insufficient {skill} skill to salvage this item.");
+								}
+								else
+								{
+									DbSalvageYield result = Salvage.GetCalculatedYield(client.Player, item);
+									DbItemTemplate resource = GameServer.Database.FindObjectByKey<DbItemTemplate>(result.MaterialId_nb);
+									list.Add("Calculated yield at your skill");
+									list.Add($"       Material: {resource?.Name ?? "Not Found!"} ({result.MaterialId_nb})");
+									list.Add($"          Count: {result.Count}");
+								}
+								client.Out.SendCustomTextWindow("Salvage info for " + item.Name, list);
+								break;
+							}
+
 							DbSalvageYield salvageYield = null;
 							bool calculated = true;
 							var whereClause = WhereClause.Empty;

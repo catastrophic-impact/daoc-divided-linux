@@ -1,0 +1,1303 @@
+{
+ "Golestandt": {
+  "live_drops": 40,
+  "loot_rows_removed": 49,
+  "loot_rows_added": 40,
+  "kept": [
+   "Gole_Trophy"
+  ],
+  "removed": [
+   "2_Cloth_Cap",
+   "Ageless_Fluted_Protector",
+   "Ancient_Indigo_Mail",
+   "Archaic_Assassin_Vest",
+   "Band of Ilmenite",
+   "Band of Ircon",
+   "Band_of_Eldspar",
+   "Belt_of_the_Protector",
+   "Bloodstained_War_Hammer",
+   "Charred Dragonscale Chain Boots",
+   "Cloak_of_the_Maelstrom",
+   "Cloth_Cap_Alb",
+   "Dark_Knights_Fury",
+   "Defender_of_Scorched_Dreams",
+   "Diamond_Spiked_Vest",
+   "Dragon Knight`s Flame",
+   "Dragonfire",
+   "Dragonflame_Protector",
+   "Dragonscale",
+   "Dragonscale_Buckler",
+   "Ensorcelled Robes of Severity",
+   "Ensorcelled Staff of Severity",
+   "Ensorcelled_Staff_of_Celerity",
+   "Fallen_Soldier's_Rage",
+   "Fallen_Soldiers_Rage",
+   "Fine_Steel_Long_Sword_Alb",
+   "Flamecrusher_Gauntlets",
+   "Golestandt`s Fire",
+   "Golestandts_Tooth",
+   "Heart_of_the_North",
+   "Lament of Dartmoor",
+   "Magma_Imbued_Cloak",
+   "Opposition_Pin",
+   "Ring_of_Arcane_Gestures",
+   "Ring_of_Arcane_Strength",
+   "Ring_of_Granite_Enhancement",
+   "Ring_of_the_Obsidian",
+   "Ring_of_the_Pumice",
+   "Robes_of_the_Magus",
+   "Runic_Giant_Ring",
+   "Searing War Hammer",
+   "Soot_Covered_Vest",
+   "Staff_of_Perfect_Incantation",
+   "Stonewatch Pin",
+   "Stonewatch_Bracer",
+   "Timeless_Indigo_Mail",
+   "Toxic_Soul-piercer",
+   "Virulent_Soul_Sapper"
+  ],
+  "created": 0,
+  "matched": 40,
+  "skipped": [],
+  "items": [
+   {
+    "live_id": 63474,
+    "name": "Ageless Fluted Protector",
+    "result": "matched",
+    "Id_nb": "Ageless_Fluted_Protector",
+    "score": 0,
+    "package": "atlas_orbs_item"
+   },
+   {
+    "live_id": 63482,
+    "name": "Ancient Indigo Mail",
+    "result": "matched",
+    "Id_nb": "Ancient_Indigo_Mail",
+    "score": 0,
+    "package": "dolpubdb"
+   },
+   {
+    "live_id": 63479,
+    "name": "Archaic Assassin's Vest",
+    "result": "matched",
+    "Id_nb": "Archaic_Assassin_Vest",
+    "score": 0,
+    "package": "atlas_orbs_item"
+   },
+   {
+    "live_id": 12173,
+    "name": "Band of Eldspar",
+    "result": "matched",
+    "Id_nb": "Band_of_Eldspar",
+    "score": 0,
+    "package": "Public_DB"
+   },
+   {
+    "live_id": 12177,
+    "name": "Band of Ilmenite",
+    "result": "matched",
+    "Id_nb": "Band of Ilmenite",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 12178,
+    "name": "Band of Ircon",
+    "result": "matched",
+    "Id_nb": "Band of Ircon",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 12174,
+    "name": "Belt of Granite Enhancement",
+    "result": "matched",
+    "Id_nb": "Belt_of_Granite_Enhancement",
+    "score": 0,
+    "package": "atlas_orbs_item"
+   },
+   {
+    "live_id": 12176,
+    "name": "Belt of the Protector",
+    "result": "matched",
+    "Id_nb": "Belt_of_the_Protector",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63471,
+    "name": "Bloodstained War Hammer",
+    "result": "matched",
+    "Id_nb": "Bloodstained_War_Hammer",
+    "score": 0,
+    "package": "atlas_orbs_item"
+   },
+   {
+    "live_id": 63490,
+    "name": "Charred Dragonscale Chain Boots",
+    "result": "matched",
+    "Id_nb": "Charred Dragonscale Chain Boots",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63480,
+    "name": "Cloth Cap",
+    "result": "matched",
+    "Id_nb": "Cloth_Cap_Alb",
+    "score": 0,
+    "package": "Public_DB"
+   },
+   {
+    "live_id": 63462,
+    "name": "Dark Knight's Fury",
+    "result": "matched",
+    "Id_nb": "Dark_Knights_Fury",
+    "score": 0,
+    "package": "atlas_orbs_item"
+   },
+   {
+    "live_id": 63467,
+    "name": "Defender of Scorched Dreams",
+    "result": "matched",
+    "Id_nb": "Defender_of_Scorched_Dreams",
+    "score": 0,
+    "package": "atlas_orbs_item"
+   },
+   {
+    "live_id": 63465,
+    "name": "Diamond Spiked Vest",
+    "result": "matched",
+    "Id_nb": "Diamond_Spiked_Vest",
+    "score": 0,
+    "package": "atlas_orbs_item"
+   },
+   {
+    "live_id": 63485,
+    "name": "Dragon Knight's Flame",
+    "result": "matched",
+    "Id_nb": "Dragon Knight`s Flame",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63463,
+    "name": "Dragonfire",
+    "result": "matched",
+    "Id_nb": "Dragonfire",
+    "score": 0,
+    "package": "atlas_orbs_item"
+   },
+   {
+    "live_id": 63468,
+    "name": "Dragonflame Protector",
+    "result": "matched",
+    "Id_nb": "Dragonflame_Protector",
+    "score": 0,
+    "package": "atlas_orbs_item"
+   },
+   {
+    "live_id": 63466,
+    "name": "Dragonscale Buckler",
+    "result": "matched",
+    "Id_nb": "Dragonscale_Buckler",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63476,
+    "name": "Ensorcelled Robes of Severity",
+    "result": "matched",
+    "Id_nb": "Ensorcelled Robes of Severity",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63477,
+    "name": "Ensorcelled Staff of Severity",
+    "result": "matched",
+    "Id_nb": "Ensorcelled Staff of Severity",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63464,
+    "name": "Fallen Soldier's Rage",
+    "result": "matched",
+    "Id_nb": "Fallen_Soldiers_Rage",
+    "score": 0,
+    "package": "dolpubdb"
+   },
+   {
+    "live_id": 63470,
+    "name": "Fine Steel Long Sword",
+    "result": "matched",
+    "Id_nb": "Fine_Steel_Long_Sword_Alb",
+    "score": 0,
+    "package": "atlas_orbs_item"
+   },
+   {
+    "live_id": 63483,
+    "name": "Flamecrusher Gauntlets",
+    "result": "matched",
+    "Id_nb": "Flamecrusher_Gauntlets",
+    "score": 0,
+    "package": ""
+   },
+   {
+    "live_id": 63478,
+    "name": "Golestandt's Fire",
+    "result": "matched",
+    "Id_nb": "Golestandt`s Fire",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63488,
+    "name": "Golestandt's Tooth",
+    "result": "matched",
+    "Id_nb": "Golestandts_Tooth",
+    "score": 0,
+    "package": "dolpubdb"
+   },
+   {
+    "live_id": 63486,
+    "name": "Lament of Dartmoor",
+    "result": "matched",
+    "Id_nb": "Lament of Dartmoor",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 12171,
+    "name": "Magma Imbued Cloak",
+    "result": "matched",
+    "Id_nb": "Magma_Imbued_Cloak",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 12175,
+    "name": "Opposition Pin",
+    "result": "matched",
+    "Id_nb": "Opposition_Pin",
+    "score": 0,
+    "package": "Public_DB"
+   },
+   {
+    "live_id": 63481,
+    "name": "Ring of Arcane Gestures",
+    "result": "matched",
+    "Id_nb": "Ring_of_Arcane_Gestures",
+    "score": 0,
+    "package": "atlas_orbs_item"
+   },
+   {
+    "live_id": 63469,
+    "name": "Ring of Arcane Strength",
+    "result": "matched",
+    "Id_nb": "Ring_of_Arcane_Strength",
+    "score": 0,
+    "package": "atlas_orbs_item"
+   },
+   {
+    "live_id": 12179,
+    "name": "Ring of Granite Enhancement",
+    "result": "matched",
+    "Id_nb": "Ring_of_Granite_Enhancement",
+    "score": 0,
+    "package": "Public_DB"
+   },
+   {
+    "live_id": 63473,
+    "name": "Robes of the Magus",
+    "result": "matched",
+    "Id_nb": "Robes_of_the_Magus",
+    "score": 0,
+    "package": "atlas_orbs_item"
+   },
+   {
+    "live_id": 63487,
+    "name": "Searing War Hammer",
+    "result": "matched",
+    "Id_nb": "Searing War Hammer",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63489,
+    "name": "Soot Covered Vest",
+    "result": "matched",
+    "Id_nb": "Soot_Covered_Vest",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63484,
+    "name": "Staff of Flamestrike",
+    "result": "matched",
+    "Id_nb": "toa_staff_of_flamestrike_alb",
+    "score": 0,
+    "package": "OfflineToANamedDrops"
+   },
+   {
+    "live_id": 63461,
+    "name": "Staff of Perfect Incantation",
+    "result": "matched",
+    "Id_nb": "Staff_of_Perfect_Incantation",
+    "score": 0,
+    "package": "atlas_orbs_item"
+   },
+   {
+    "live_id": 12180,
+    "name": "Stonewatch Bracer",
+    "result": "matched",
+    "Id_nb": "Stonewatch_Bracer",
+    "score": 0,
+    "package": "Public_DB"
+   },
+   {
+    "live_id": 12172,
+    "name": "Stonewatch Pin",
+    "result": "matched",
+    "Id_nb": "Stonewatch Pin",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63475,
+    "name": "Timeless Indigo Mail",
+    "result": "matched",
+    "Id_nb": "Timeless_Indigo_Mail",
+    "score": 0,
+    "package": "atlas_orbs_item"
+   },
+   {
+    "live_id": 63472,
+    "name": "Virulent Soul Sapper",
+    "result": "matched",
+    "Id_nb": "Virulent_Soul_Sapper",
+    "score": 0,
+    "package": "atlas_orbs_item"
+   }
+  ]
+ },
+ "Gjalpinulva": {
+  "live_drops": 40,
+  "loot_rows_removed": 51,
+  "loot_rows_added": 40,
+  "kept": [
+   "Gjal_trophy"
+  ],
+  "removed": [
+   "2_Cloth_Cap",
+   "Ancient_Ebon_Bracer",
+   "Ancient_Ebon_Ring",
+   "Arcane_Assassins_Leggings",
+   "Azure_Soul_Quencher",
+   "Azure_Swathe_Cutter",
+   "Bearman_Battle_Gauntlets",
+   "Bewitched_Draconic_Shield",
+   "Bloodbound_Book",
+   "Bloodbound_Totem",
+   "Bloodfire_Battle_Spear",
+   "Bloodfrost Battle Spear",
+   "Brutish_Brawler's_Armguards",
+   "Cloak_of_the_Bloodwolf",
+   "Cloth_Cap_Mid",
+   "Dragon_Bone_Bracer",
+   "Dragonclaw",
+   "Dragonfang",
+   "Dragonfury",
+   "Dragonmight",
+   "Dragons_Blood_Boots",
+   "Dragonscale_Bracelet",
+   "Dragonstorm",
+   "Dragontooth",
+   "Ensorcelled_Draconic_Shield",
+   "Fine_Steel_Long_Sword_Mid",
+   "Flame_Wrought_Cloak",
+   "Frigid Soul Crusher",
+   "Frigid Soul Quencher",
+   "Frigid Swathe Cutter",
+   "Frozen Dragonscale Chain Boots",
+   "Gjalpinulva`s Claw",
+   "Gjalpinulva`s Frost",
+   "Great_Shadowed_Impaler",
+   "Hauberk_of_Valhalla",
+   "Icebreaker Gauntlets",
+   "Long_Claw_of_the_Wulfen",
+   "Lost_Hauberk_of_Valhalla",
+   "Mystical_Golden_Scale_Belt",
+   "Ring_of_the_Mindwall",
+   "Royal Dragonslayer`s Gloves",
+   "Royal_Dragonslayer_Gloves",
+   "Runed_Asgardian_Vest",
+   "Runed_Saga_Etched_Shield",
+   "Soulbinder's_Belt",
+   "Staff_of_Ageless_Power",
+   "md_dragonclaw_mid",
+   "md_dragonfang_mid",
+   "md_dragonmight_mid",
+   "md_lost_hauberk_of_niflheim_mid",
+   "md_staff_of_the_icesplinter_mid"
+  ],
+  "created": 17,
+  "matched": 23,
+  "skipped": [],
+  "items": [
+   {
+    "live_id": 63433,
+    "name": "Arcane Assassin's Leggings",
+    "result": "created",
+    "Id_nb": "lv63433",
+    "copied_from": "Arcane_Assassins_Leggings",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 13.3,
+    "notes": []
+   },
+   {
+    "live_id": 63451,
+    "name": "Bearman Battle Gauntlets",
+    "result": "created",
+    "Id_nb": "lv63451",
+    "copied_from": "Bearman_Battle_Gauntlets",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 16.3,
+    "notes": []
+   },
+   {
+    "live_id": 63436,
+    "name": "Bewitched Draconic Shield",
+    "result": "created",
+    "Id_nb": "lv63436",
+    "copied_from": "Bewitched_Draconic_Shield",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 12,
+    "notes": []
+   },
+   {
+    "live_id": 12512,
+    "name": "Bloodbound Book",
+    "result": "matched",
+    "Id_nb": "Bloodbound_Book",
+    "score": 0,
+    "package": "Public_DB"
+   },
+   {
+    "live_id": 12513,
+    "name": "Bloodbound Totem",
+    "result": "matched",
+    "Id_nb": "Bloodbound_Totem",
+    "score": 0,
+    "package": "Public_DB"
+   },
+   {
+    "live_id": 63446,
+    "name": "Bloodfrost Battle Spear",
+    "result": "matched",
+    "Id_nb": "Bloodfrost Battle Spear",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 12492,
+    "name": "Bracer of Embodiment",
+    "result": "created",
+    "Id_nb": "lv12492",
+    "copied_from": "Bracer_of_Embodiment",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 9.3,
+    "notes": []
+   },
+   {
+    "live_id": 63434,
+    "name": "Brutish Brawler's Armguards",
+    "result": "created",
+    "Id_nb": "lv63434",
+    "copied_from": "Brutish_Brawler's_Armguards",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 12,
+    "notes": []
+   },
+   {
+    "live_id": 12496,
+    "name": "Cloak of the Bloodwolf",
+    "result": "matched",
+    "Id_nb": "Cloak_of_the_Bloodwolf",
+    "score": 0,
+    "package": "Public_DB"
+   },
+   {
+    "live_id": 63452,
+    "name": "Cloth Cap",
+    "result": "matched",
+    "Id_nb": "Cloth_Cap_Mid",
+    "score": 0,
+    "package": "Public_DB"
+   },
+   {
+    "live_id": 63431,
+    "name": "Dragon's Blood Boots",
+    "result": "matched",
+    "Id_nb": "Dragon?s_Blood_Boots",
+    "score": 0,
+    "package": ""
+   },
+   {
+    "live_id": 63453,
+    "name": "Dragonclaw",
+    "result": "matched",
+    "Id_nb": "md_dragonclaw_mid",
+    "score": 0,
+    "package": "OfflineMissingDrops"
+   },
+   {
+    "live_id": 63440,
+    "name": "Dragonfang",
+    "result": "matched",
+    "Id_nb": "md_dragonfang_mid",
+    "score": 0,
+    "package": "OfflineMissingDrops"
+   },
+   {
+    "live_id": 63438,
+    "name": "Dragonfury",
+    "result": "created",
+    "Id_nb": "lv63438",
+    "copied_from": "Dragonfury",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 14,
+    "notes": []
+   },
+   {
+    "live_id": 63437,
+    "name": "Dragonmight",
+    "result": "matched",
+    "Id_nb": "md_dragonmight_mid",
+    "score": 0,
+    "package": "OfflineMissingDrops"
+   },
+   {
+    "live_id": 63442,
+    "name": "Dragonscale Bracelet",
+    "result": "created",
+    "Id_nb": "lv63442",
+    "copied_from": "Dragonscale_Bracelet",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 11.3,
+    "notes": []
+   },
+   {
+    "live_id": 63439,
+    "name": "Dragonstorm",
+    "result": "created",
+    "Id_nb": "lv63439",
+    "copied_from": "Dragonstorm",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 14,
+    "notes": []
+   },
+   {
+    "live_id": 63454,
+    "name": "Dragontooth Bracelet",
+    "result": "matched",
+    "Id_nb": "Dragontooth",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63435,
+    "name": "Ensorcelled Draconic Shield",
+    "result": "created",
+    "Id_nb": "lv63435",
+    "copied_from": "Ensorcelled_Draconic_Shield",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 12,
+    "notes": []
+   },
+   {
+    "live_id": 63444,
+    "name": "Fine Steel Long Sword",
+    "result": "created",
+    "Id_nb": "lv63444",
+    "copied_from": "Fine_Steel_Long_Sword_Mid",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 14.3,
+    "notes": []
+   },
+   {
+    "live_id": 12478,
+    "name": "Flame Wrought Belt",
+    "result": "created",
+    "Id_nb": "lv12478",
+    "copied_from": "Flame_Wrought_Belt",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 8.3,
+    "notes": []
+   },
+   {
+    "live_id": 12476,
+    "name": "Flame Wrought Cloak",
+    "result": "matched",
+    "Id_nb": "Flame_Wrought_Cloak",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 12477,
+    "name": "Flame Wrought Ring",
+    "result": "created",
+    "Id_nb": "lv12477",
+    "copied_from": "Flame_Wrought_Ring",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 6.3,
+    "notes": []
+   },
+   {
+    "live_id": 63458,
+    "name": "Frigid Soul Crusher",
+    "result": "matched",
+    "Id_nb": "Frigid Soul Crusher",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63445,
+    "name": "Frigid Soul Quencher",
+    "result": "matched",
+    "Id_nb": "Frigid Soul Quencher",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63443,
+    "name": "Frigid Swathe Cutter",
+    "result": "matched",
+    "Id_nb": "Frigid Swathe Cutter",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63492,
+    "name": "Frozen Dragonscale Chain Boots",
+    "result": "matched",
+    "Id_nb": "Frozen Dragonscale Chain Boots",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63459,
+    "name": "Gjalpinulva's Claw",
+    "result": "matched",
+    "Id_nb": "Gjalpinulva`s Claw",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63447,
+    "name": "Gjalpinulva's Frost",
+    "result": "matched",
+    "Id_nb": "Gjalpinulva`s Frost",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63456,
+    "name": "Icebreaker Gauntlets",
+    "result": "matched",
+    "Id_nb": "Icebreaker Gauntlets",
+    "score": 0.3,
+    "package": null
+   },
+   {
+    "live_id": 63455,
+    "name": "Lost Hauberk of Niflheim",
+    "result": "matched",
+    "Id_nb": "md_lost_hauberk_of_niflheim_mid",
+    "score": 0,
+    "package": "OfflineMissingDrops"
+   },
+   {
+    "live_id": 63449,
+    "name": "Lost Hauberk of Valhalla",
+    "result": "created",
+    "Id_nb": "lv63449",
+    "copied_from": "Lost_Hauberk_of_Valhalla",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 14.3,
+    "notes": []
+   },
+   {
+    "live_id": 12489,
+    "name": "Ring of the Mindwall",
+    "result": "matched",
+    "Id_nb": "Ring_of_the_Mindwall",
+    "score": 0,
+    "package": "Public_DB"
+   },
+   {
+    "live_id": 63432,
+    "name": "Royal Dragonslayer's Gloves",
+    "result": "matched",
+    "Id_nb": "Royal Dragonslayer`s Gloves",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63448,
+    "name": "Runed Asgardian Vest",
+    "result": "created",
+    "Id_nb": "lv63448",
+    "copied_from": "Runed_Asgardian_Vest",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 13.3,
+    "notes": []
+   },
+   {
+    "live_id": 63450,
+    "name": "Runed Saga Etched Shield",
+    "result": "created",
+    "Id_nb": "lv63450",
+    "copied_from": "Runed_Saga_Etched_Shield",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 13.3,
+    "notes": []
+   },
+   {
+    "live_id": 12490,
+    "name": "Soulbinder's Belt",
+    "result": "matched",
+    "Id_nb": "Soulbinder's_Belt",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 12491,
+    "name": "Soulbound Necklace",
+    "result": "created",
+    "Id_nb": "lv12491",
+    "copied_from": "Soulbound_Necklace",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 12.3,
+    "notes": []
+   },
+   {
+    "live_id": 63441,
+    "name": "Staff of Ageless Power",
+    "result": "created",
+    "Id_nb": "lv63441",
+    "copied_from": "Staff_of_Ageless_Power",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 11.3,
+    "notes": []
+   },
+   {
+    "live_id": 63457,
+    "name": "Staff of the Icesplinter",
+    "result": "matched",
+    "Id_nb": "Staff of the Icesplinter",
+    "score": 0,
+    "package": null
+   }
+  ]
+ },
+ "Cuuldurach the Glimmer King": {
+  "live_drops": 49,
+  "loot_rows_removed": 51,
+  "loot_rows_added": 49,
+  "kept": [
+   "Cuul_Trophy"
+  ],
+  "removed": [
+   "2_Cloth_Cap",
+   "3_Black_Velvet-lined_Armguards",
+   "3_Bloody_Suede_Boots",
+   "3_Blue_Suede_Boots",
+   "3_Bruadar_Speal",
+   "3_Buckler_of_Crystalline_Mist",
+   "3_Destroyer_of_Dreams",
+   "3_Frigid_Azure_Crusher",
+   "3_Gauntlets_of_the_Veil",
+   "3_Ghostly_Great_Falcata",
+   "3_Jerkin_of_the_Ghostly_Soul",
+   "3_Netherworldly_Scale_Hauberk",
+   "3_Netherworldly_Scale_Hauberk_melee",
+   "3_Semi-Ethereal_Robe",
+   "3_Vest_of_The_Veil_Warder",
+   "Azures`s Folly",
+   "Black_Velvet-lined_Armguards",
+   "Buckler_of_Crystalline_Mist",
+   "Calignous_Shroud",
+   "Celestial_Gem_of_the_Sky",
+   "Cloth_Cap_Hib",
+   "Cuuldurach`s Corruption",
+   "Cuuldurach`s Fang",
+   "Dirge of Sheeroe Hills",
+   "Empathic_Deathwatcher_Chain",
+   "Ethereal_Gem_of_the_Sky",
+   "Fine_Steel_Long_Sword_Hib",
+   "Glimmer_Spirit_Cloak",
+   "Glimmer_Spirit_Trammel",
+   "Gloom_Warder's_Spear",
+   "Jerkin_of_the_Ghostly_Soul",
+   "Lurid_Mantle",
+   "Moss Covered Robes",
+   "Netherworld_Flower",
+   "Potent_Gem_of_the_Sky",
+   "Protector_of_Weary_Souls",
+   "Rams_Folly",
+   "Ring of Zo`arkat",
+   "Ring of the Azure",
+   "Ring_of_Tarkaoz",
+   "Shadow_Ring",
+   "Shield_of_Tornadic_Fury",
+   "Smoldering_Crimson_Bow",
+   "Sorcerous_Deathwatcher",
+   "Soul_Glimmer",
+   "Spectral Great Falcata",
+   "entwined_silken_strand",
+   "md_azure_crusher_hib",
+   "md_dreamcrusher_gauntlets_hib",
+   "md_staff_of_torments_hib",
+   "md_veil_touched_hauberk_hib"
+  ],
+  "created": 20,
+  "matched": 29,
+  "skipped": [],
+  "items": [
+   {
+    "live_id": 63412,
+    "name": "Azure Crusher",
+    "result": "matched",
+    "Id_nb": "md_azure_crusher_hib",
+    "score": 0,
+    "package": "OfflineMissingDrops"
+   },
+   {
+    "live_id": 63408,
+    "name": "Azure's Folly",
+    "result": "matched",
+    "Id_nb": "Azures`s Folly",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63405,
+    "name": "Black Velvet-lined Armguards",
+    "result": "matched",
+    "Id_nb": "Black_Velvet-lined_Armguards",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63427,
+    "name": "Bloody Suede Boots",
+    "result": "matched",
+    "Id_nb": "3_Bloody_Suede_Boots",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63406,
+    "name": "Blue Suede Boots",
+    "result": "created",
+    "Id_nb": "lv63406",
+    "copied_from": "3_Blue_Suede_Boots",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 14.3,
+    "notes": []
+   },
+   {
+    "live_id": 63404,
+    "name": "Bruadar Speal",
+    "result": "created",
+    "Id_nb": "lv63404",
+    "copied_from": "3_Bruadar_Speal",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 16,
+    "notes": []
+   },
+   {
+    "live_id": 63401,
+    "name": "Buckler of Crystalline Mist",
+    "result": "matched",
+    "Id_nb": "Buckler_of_Crystalline_Mist",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 12309,
+    "name": "Calignous Shroud",
+    "result": "matched",
+    "Id_nb": "Calignous_Shroud",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 12305,
+    "name": "Celestial Gem of the Sky",
+    "result": "matched",
+    "Id_nb": "Celestial_Gem_of_the_Sky",
+    "score": 0,
+    "package": "Public_DB"
+   },
+   {
+    "live_id": 63421,
+    "name": "Cloth Cap",
+    "result": "matched",
+    "Id_nb": "Cloth_Cap_Hib",
+    "score": 0,
+    "package": "Public_DB"
+   },
+   {
+    "live_id": 63413,
+    "name": "Cuuldurach's Corruption",
+    "result": "matched",
+    "Id_nb": "Cuuldurach`s Corruption",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63428,
+    "name": "Cuuldurach's Fang",
+    "result": "matched",
+    "Id_nb": "Cuuldurach`s Fang",
+    "score": 0.3,
+    "package": null
+   },
+   {
+    "live_id": 12299,
+    "name": "Deathshadow Bracer",
+    "result": "created",
+    "Id_nb": "lv12299",
+    "copied_from": "Deathshadow_Bracer",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 11.3,
+    "notes": []
+   },
+   {
+    "live_id": 63407,
+    "name": "Destroyer of Dreams",
+    "result": "created",
+    "Id_nb": "lv63407",
+    "copied_from": "3_Destroyer_of_Dreams",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 14,
+    "notes": []
+   },
+   {
+    "live_id": 63426,
+    "name": "Dirge of Sheeroe Hills",
+    "result": "created",
+    "Id_nb": "lv63426",
+    "copied_from": "Dirge of Sheeroe Hills",
+    "donor_package": null,
+    "donor_score": 2,
+    "notes": []
+   },
+   {
+    "live_id": 63424,
+    "name": "Dreamcrusher Gauntlets",
+    "result": "matched",
+    "Id_nb": "md_dreamcrusher_gauntlets_hib",
+    "score": 0,
+    "package": "OfflineMissingDrops"
+   },
+   {
+    "live_id": 12304,
+    "name": "Empathic Deathwatcher Chain",
+    "result": "matched",
+    "Id_nb": "Empathic_Deathwatcher_Chain",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 12233,
+    "name": "Entwined Silken Strand",
+    "result": "matched",
+    "Id_nb": "entwined_silken_strand",
+    "score": 0,
+    "package": "Public_DB"
+   },
+   {
+    "live_id": 12307,
+    "name": "Ethereal Gem of the Sky",
+    "result": "matched",
+    "Id_nb": "Ethereal_Gem_of_the_Sky",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63410,
+    "name": "Fine Steel Long Sword",
+    "result": "created",
+    "Id_nb": "lv63410",
+    "copied_from": "Fine_Steel_Long_Sword_Hib",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 14.3,
+    "notes": []
+   },
+   {
+    "live_id": 63420,
+    "name": "Gauntlets of the Veil",
+    "result": "created",
+    "Id_nb": "lv63420",
+    "copied_from": "3_Gauntlets_of_the_Veil",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 13.3,
+    "notes": []
+   },
+   {
+    "live_id": 63418,
+    "name": "Ghostly Great Falcata",
+    "result": "created",
+    "Id_nb": "lv63418",
+    "copied_from": "3_Ghostly_Great_Falcata",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 14,
+    "notes": []
+   },
+   {
+    "live_id": 12231,
+    "name": "Glimmer Spirit Band",
+    "result": "created",
+    "Id_nb": "lv12231",
+    "copied_from": "Glimmer_Spirit_Band",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 9.3,
+    "notes": []
+   },
+   {
+    "live_id": 12230,
+    "name": "Glimmer Spirit Cloak",
+    "result": "matched",
+    "Id_nb": "Glimmer_Spirit_Cloak",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 12232,
+    "name": "Glimmer Spirit Trammel",
+    "result": "matched",
+    "Id_nb": "Glimmer_Spirit_Trammel",
+    "score": 0,
+    "package": "Public_DB"
+   },
+   {
+    "live_id": 12297,
+    "name": "Glimmer Striker Ring",
+    "result": "created",
+    "Id_nb": "lv12297",
+    "copied_from": "Glimmer_Striker_Ring",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 7.3,
+    "notes": []
+   },
+   {
+    "live_id": 12301,
+    "name": "Glimmershade Bracer",
+    "result": "created",
+    "Id_nb": "lv12301",
+    "copied_from": "Glimmershade_Bracer",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 10.3,
+    "notes": []
+   },
+   {
+    "live_id": 63415,
+    "name": "Gloom Warder's Spear",
+    "result": "created",
+    "Id_nb": "lv63415",
+    "copied_from": "Gloom_Warder's_Spear",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 14,
+    "notes": []
+   },
+   {
+    "live_id": 63419,
+    "name": "Jerkin of the Ghostly Soul ",
+    "result": "matched",
+    "Id_nb": "Jerkin_of_the_Ghostly_Soul",
+    "score": 0,
+    "package": ""
+   },
+   {
+    "live_id": 12308,
+    "name": "Lurid Mantle",
+    "result": "matched",
+    "Id_nb": "Lurid_Mantle",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63423,
+    "name": "Moss Covered Robes",
+    "result": "matched",
+    "Id_nb": "Moss Covered Robes",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 12234,
+    "name": "Netherworld Flower",
+    "result": "matched",
+    "Id_nb": "Netherworld_Flower",
+    "score": 0,
+    "package": "Public_DB"
+   },
+   {
+    "live_id": 63429,
+    "name": "Netherworldly Scale Hauberk",
+    "result": "matched",
+    "Id_nb": "3_Netherworldly_Scale_Hauberk_melee",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 12303,
+    "name": "Potent Deathwatcher Chain",
+    "result": "matched",
+    "Id_nb": "Potent_Deathwatcher_Chain",
+    "score": 0,
+    "package": "atlas_orbs_item"
+   },
+   {
+    "live_id": 12306,
+    "name": "Potent Gem of the Sky",
+    "result": "matched",
+    "Id_nb": "Potent_Gem_of_the_Sky",
+    "score": 0,
+    "package": "Public_DB"
+   },
+   {
+    "live_id": 63403,
+    "name": "Protector of Weary Souls",
+    "result": "created",
+    "Id_nb": "lv63403",
+    "copied_from": "Protector_of_Weary_Souls",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 13,
+    "notes": []
+   },
+   {
+    "live_id": 63409,
+    "name": "Ring of Tarka'oz",
+    "result": "created",
+    "Id_nb": "lv63409",
+    "copied_from": "Ring_of_Tarkaoz",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 10.3,
+    "notes": []
+   },
+   {
+    "live_id": 63422,
+    "name": "Ring of the Azure",
+    "result": "matched",
+    "Id_nb": "Ring of the Azure",
+    "score": 0.3,
+    "package": null
+   },
+   {
+    "live_id": 63414,
+    "name": "Semi-ethereal Robe",
+    "result": "created",
+    "Id_nb": "lv63414",
+    "copied_from": "3_Semi-Ethereal_Robe",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 11.3,
+    "notes": []
+   },
+   {
+    "live_id": 12298,
+    "name": "Shadow Ring",
+    "result": "matched",
+    "Id_nb": "Shadow_Ring",
+    "score": 0,
+    "package": "Public_DB"
+   },
+   {
+    "live_id": 12296,
+    "name": "Shadowstrike Ring",
+    "result": "created",
+    "Id_nb": "lv12296",
+    "copied_from": "Shadowstrike_Ring",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 7.3,
+    "notes": []
+   },
+   {
+    "live_id": 63402,
+    "name": "Shield of Tornadic Fury",
+    "result": "created",
+    "Id_nb": "lv63402",
+    "copied_from": "Shield_of_Tornadic_Fury",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 16,
+    "notes": []
+   },
+   {
+    "live_id": 12302,
+    "name": "Sorcerous Deathwatcher Chain",
+    "result": "matched",
+    "Id_nb": "Sorcerous_Deathwatcher",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63411,
+    "name": "Soul Glimmer",
+    "result": "created",
+    "Id_nb": "lv63411",
+    "copied_from": "Soul_Glimmer",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 15,
+    "notes": []
+   },
+   {
+    "live_id": 63493,
+    "name": "Spectral Great Falcata",
+    "result": "matched",
+    "Id_nb": "Spectral Great Falcata",
+    "score": 0,
+    "package": null
+   },
+   {
+    "live_id": 63425,
+    "name": "Staff of Torments",
+    "result": "matched",
+    "Id_nb": "md_staff_of_torments_hib",
+    "score": 0,
+    "package": "OfflineMissingDrops"
+   },
+   {
+    "live_id": 63416,
+    "name": "Veil-Touched Hauberk",
+    "result": "matched",
+    "Id_nb": "md_veil_touched_hauberk_hib",
+    "score": 0,
+    "package": "OfflineMissingDrops"
+   },
+   {
+    "live_id": 63417,
+    "name": "Vest of the Veil Warder",
+    "result": "created",
+    "Id_nb": "lv63417",
+    "copied_from": "3_Vest_of_The_Veil_Warder",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 15.3,
+    "notes": []
+   },
+   {
+    "live_id": 12300,
+    "name": "Warshadow Bracer",
+    "result": "created",
+    "Id_nb": "lv12300",
+    "copied_from": "Warshadow_Bracer",
+    "donor_package": "atlas_orbs_item",
+    "donor_score": 12.3,
+    "notes": []
+   }
+  ]
+ }
+}

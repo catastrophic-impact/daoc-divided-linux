@@ -24,6 +24,7 @@ namespace DOL.GS
 
     public static partial class ArtifactEncounters
     {
+        private static readonly Logging.Logger log = Logging.LoggerManager.Create(typeof(ArtifactEncounters));
         public const string PackagePrefix = "artifact:";
         public const int RepeatGlassReward = 25;
         public const int CreditRadius = 7000;
@@ -116,8 +117,54 @@ namespace DOL.GS
 
             Add(killer);
 
-            players.RemoveWhere(player => !CanEarnReward(player) || player.CurrentRegionID != boss.CurrentRegionID || !player.IsWithinRadius(boss, CreditRadius));
+            foreach (GamePlayer player in players)
+            {
+                string reason = MissedReason(player, boss);
+                if (reason != null)
+                    TellMissed(player, boss, reason);
+            }
+
+            players.RemoveWhere(player => MissedReason(player, boss) != null);
             return players;
+        }
+
+        /// <summary>
+        /// Why a player on the kill gets no encounter credit, or null when they get it. Dead players and players beyond
+        /// <see cref="CreditRadius"/> of the boss get none (DR-495: before this they were told nothing).
+        /// </summary>
+        public static string MissedReason(GamePlayer player, GameNPC boss)
+        {
+            if (player == null || player.ObjectState != GameObject.eObjectState.Active)
+                return "offline";
+
+            if (!player.IsAlive)
+                return "dead";
+
+            if (player.CurrentRegionID != boss.CurrentRegionID || !player.IsWithinRadius(boss, CreditRadius))
+                return "far";
+
+            return null;
+        }
+
+        public static string MissedMessage(string bossName, string encounterName, string reason) => reason switch
+        {
+            "dead" => $"{bossName} fell while you were dead, so the encounter for {encounterName} gives you no credit. Stay alive to the last kill.",
+            "far" => $"{bossName} fell too far from you, so the encounter for {encounterName} gives you no credit. Stay within {CreditRadius} of the fight.",
+            _ => null
+        };
+
+        private static void TellMissed(GamePlayer player, GameNPC boss, string reason)
+        {
+            string artifactId = (boss as ArtifactBoss)?.ArtifactId ?? ArtifactIdOf(boss);
+            if (artifactId == null)
+                return;
+
+            string encounterName = ArtifactCatalog.NameOf(artifactId);
+            log.Info($"ARTIFACT_CREDIT_MISSED artifact={artifactId} boss=\"{boss.Name}\" player={player?.Name} reason={reason}");
+
+            string message = MissedMessage(boss.GetName(0, true), encounterName, reason);
+            if (message != null && player?.Out != null)
+                player.Out.SendMessage(message, eChatType.CT_Important, eChatLoc.CL_SystemWindow);
         }
 
         /// <summary>Only a living player in the world earns encounter credit or glass.</summary>
@@ -147,6 +194,7 @@ namespace DOL.GS
             }
 
             AwardCredit(players, artifactId);
+            AwardCompanionCredit(players, artifactId, boss);
         }
 
         private static bool AllKilled(string[] required, string artifactId, ushort region, long now, out HashSet<GamePlayer> everyone)
@@ -177,14 +225,50 @@ namespace DOL.GS
 
                 if (ArtifactProgress.Get(player, artifactId)?.EncounterDone == true)
                 {
+                    // A repeat said only "You receive Atlantean Glass", which read as no credit at all (DR-495).
+                    player.Out.SendMessage($"You already have the encounter credit for {name}. /quest lists your artifact encounters.", eChatType.CT_Important, eChatLoc.CL_SystemWindow);
                     GiveGlass(player, RepeatGlassReward);
                     continue;
                 }
 
                 ArtifactProgress.Update(player, artifactId, row => row.EncounterDone = true);
+                log.Info($"ARTIFACT_CREDIT artifact={artifactId} player={player.Name}");
                 player.Out.SendMessage($"You have completed the encounter for {name}! Speak to an Artifact Scholar to receive it.", eChatType.CT_Important, eChatLoc.CL_SystemWindow);
             }
         }
+
+        /// <summary>
+        /// Account companions (the player's own characters as bots) of the credited players earn the encounter too when
+        /// they are alive and within <see cref="CreditRadius"/> of the boss (DR-245). It is saved on their character, so
+        /// the Artifact Scholar hands them the artifact when that character logs in.
+        /// </summary>
+        public static void AwardCompanionCredit(IEnumerable<GamePlayer> players, string artifactId, GameObject boss)
+        {
+            string name = ArtifactCatalog.NameOf(artifactId);
+
+            foreach (GamePlayer player in players)
+            {
+                if (!CanEarnReward(player))
+                    continue;
+
+                foreach (GameBot companion in AccountCompanionManager.ActiveFor(player))
+                {
+                    if (!CompanionEarns(companion.IsAlive, companion.ObjectState == GameObject.eObjectState.Active,
+                            boss != null && companion.CurrentRegionID == boss.CurrentRegionID && companion.IsWithinRadius(boss, CreditRadius)))
+                        continue;
+
+                    if (!ArtifactProgress.MarkEncounterDone(companion.CompanionCharacterId, artifactId))
+                        continue;
+
+                    log.Info($"ARTIFACT_CREDIT artifact={artifactId} companion={companion.Name} owner={player.Name}");
+                    player.Out.SendMessage($"{companion.Name} has also completed the encounter for {name}. Log in as {companion.Name} and speak to an Artifact Scholar to receive it.",
+                        eChatType.CT_Important, eChatLoc.CL_SystemWindow);
+                }
+            }
+        }
+
+        /// <summary>Pure rule: a companion earns encounter credit when it is alive, in the world and near the boss.</summary>
+        public static bool CompanionEarns(bool alive, bool inWorld, bool near) => alive && inWorld && near;
 
         private static void GiveGlass(GamePlayer player, int count)
         {
@@ -264,9 +348,12 @@ namespace DOL.GS
             return base.AddToWorld();
         }
 
+        /// <summary>True while any of the mobs it is guarded by still stands.</summary>
+        public bool IsGuarded => GuardedBy != null && GuardedBy.Any(guard => guard.IsAlive && guard.ObjectState == eObjectState.Active);
+
         private bool Guarded(GameObject source)
         {
-            if (GuardedBy == null || !GuardedBy.Any(guard => guard.IsAlive && guard.ObjectState == eObjectState.Active))
+            if (!IsGuarded)
                 return false;
 
             if (source is GamePlayer player && GameLoop.GameLoopTime >= _nextGuardMessage)
@@ -374,6 +461,9 @@ namespace DOL.GS
         private int _originY;
         private int _originZ;
         private long _lastPlayerNear;
+        // DR-120: players this fight lent water breathing to (sea-floor sites).
+        private readonly HashSet<GamePlayer> _breathing = [];
+        private bool _underwater;
         private long _readyAt;
 
         public bool Running => _timer != null;
@@ -468,6 +558,7 @@ namespace DOL.GS
             _originY = Y;
             _originZ = Z;
             _lastPlayerNear = GameLoop.GameLoopTime;
+            _underwater = SeaFloorBreath.FightIsUnderwater(encounter.Underwater, IsUnderwater);
             _timer = new ECSGameTimer(this, Tick, TickMs);
             NextStage();
         }
@@ -502,12 +593,24 @@ namespace DOL.GS
             {
                 List<ArtifactBoss> adds = spawned.Where(mob => !mob.IsStageBoss).ToList();
 
-                // Gates are things to break: columns, chests, links. They hold their ground.
+                // Gates are things to break: columns, chests, links. They hold their ground and wait to be attacked, so
+                // a group can break them one at a time (live: Karise's links did not aggro a careful group). All ten
+                // Control Links coming at once wiped a full group of bots twice (bot playtest 2026-11-14).
                 foreach (ArtifactBoss add in adds)
+                {
                     add.MaxSpeedBase = 0;
+                    MakeGateAddWait(add.Brain as StandardMobBrain);
+                }
 
                 foreach (ArtifactBoss boss in spawned.Where(mob => mob.IsStageBoss))
+                {
                     boss.GuardedBy = adds;
+
+                    // An unhurtable boss that fights pulls the bots onto it (they cannot see the guard), so it waits
+                    // until its gate breaks: Egg columns took 6 minutes each while the bots hit Sililia.
+                    if (adds.Count > 0)
+                        MakeGateAddWait(boss.Brain as StandardMobBrain);
+                }
             }
 
             if (stage.Escort != null)
@@ -601,10 +704,43 @@ namespace DOL.GS
                 return;
 
             ArtifactEncounters.AwardCredit(_credited.ToList(), _encounter.ArtifactId);
+            ArtifactEncounters.AwardCompanionCredit(_credited.ToList(), _encounter.ArtifactId, boss);
             _credited.Clear();
         }
 
         public static bool IsCaster(ArtifactSpawnDef spawn) => spawn.IsBoss;
+
+        /// <summary>A boss whose gate has broken takes up the fight against the nearest living player.</summary>
+        private void WakeUnguardedBosses()
+        {
+            foreach (ArtifactBoss boss in _alive)
+            {
+                if (boss.GuardedBy == null || !boss.IsAlive || boss.ObjectState != eObjectState.Active || boss.IsGuarded)
+                    continue;
+
+                boss.GuardedBy = null;
+
+                if (boss.Brain is not StandardMobBrain brain)
+                    continue;
+
+                brain.AggroLevel = 100;
+                GamePlayer target = boss.GetPlayersInRadius(WorldMgr.VISIBILITY_DISTANCE).Cast<GamePlayer>()
+                    .Where(player => player.IsAlive).OrderBy(player => player.GetDistanceTo(boss)).FirstOrDefault();
+
+                if (target != null)
+                    brain.AddToAggroList(target, 1);
+            }
+        }
+
+        /// <summary>A gate add, or a boss behind its gate, forgets the starter and fights only what attacks it.</summary>
+        public static void MakeGateAddWait(StandardMobBrain brain)
+        {
+            if (brain == null)
+                return;
+
+            brain.ClearAggroList();
+            brain.AggroLevel = 0;
+        }
 
         private ArtifactBoss SpawnMob(ArtifactSpawnDef spawn, bool givesCredit)
         {
@@ -657,6 +793,9 @@ namespace DOL.GS
                 return 0;
             }
 
+            WakeUnguardedBosses();
+            LendBreath();
+
             if (TickEscort())
                 return Running ? TickMs : 0;
 
@@ -681,6 +820,19 @@ namespace DOL.GS
             return TickMs;
         }
 
+        private void LendBreath()
+        {
+            if (!_underwater)
+                return;
+
+            foreach (GamePlayer player in GetPlayersInRadius((ushort) LeashRadius))
+            {
+                if (player.IsAlive && SeaFloorBreath.Lend(player))
+                    player.Out.SendMessage("The site's old magic lets you breathe underwater while the fight lasts.", eChatType.CT_Important, eChatLoc.CL_SystemWindow);
+                _breathing.Add(player);
+            }
+        }
+
         private static bool PlayerNear(GameObject place)
         {
             return place.ObjectState == eObjectState.Active && place.GetPlayersInRadius((ushort) LeashRadius).Cast<GamePlayer>().Any(player => player.IsAlive);
@@ -702,6 +854,8 @@ namespace DOL.GS
 
             _alive.Clear();
             _credited.Clear();
+            SeaFloorBreath.ReleaseLater(_breathing, $"The fight for {_encounter?.Name}");
+            _breathing.Clear();
             _timer = null;
             _starter = null;
             _readyAt = GameLoop.GameLoopTime + (_watch != null ? RareSpawnCooldownMs : CooldownMs);

@@ -1,0 +1,121 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-17T00:04:04.576865+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Regions",
+   "key": 163,
+   "op": "update",
+   "before": {
+    "DivingEnabled": 0
+   },
+   "after": {
+    "DivingEnabled": 1
+   }
+  },
+  {
+   "table": "Door",
+   "key": "1e1b14f2-880a-492a-a4b8-c868e3dc5de7",
+   "op": "update",
+   "before": {
+    "X": 517990,
+    "Y": 445345,
+    "Z": 9080,
+    "Heading": 2267
+   },
+   "after": {
+    "X": 524690,
+    "Y": 444183,
+    "Z": 10512,
+    "Heading": 34
+   }
+  },
+  {
+   "table": "Door",
+   "key": "bfe29488-1ea0-4149-985e-89ff0a4f0c85",
+   "op": "update",
+   "before": {
+    "X": 517990,
+    "Y": 445345,
+    "Z": 9080,
+    "Heading": 2267
+   },
+   "after": {
+    "X": 524690,
+    "Y": 444183,
+    "Z": 10512,
+    "Heading": 34
+   }
+  },
+  {
+   "table": "Door",
+   "key": "71578a96-b74d-4252-873b-9f7cca653c1f",
+   "op": "update",
+   "before": {
+    "X": 507538,
+    "Y": 470764,
+    "Z": 8648,
+    "Heading": 324
+   },
+   "after": {
+    "X": 499891,
+    "Y": 471072,
+    "Z": 10509,
+    "Heading": 2139
+   }
+  },
+  {
+   "table": "Door",
+   "key": "d7cd10c5-d366-436a-b69e-d02339bab1c0",
+   "op": "update",
+   "before": {
+    "X": 507392,
+    "Y": 471093,
+    "Z": 8648,
+    "Heading": 400
+   },
+   "after": {
+    "X": 499891,
+    "Y": 471072,
+    "Z": 10509,
+    "Heading": 2139
+   }
+  },
+  {
+   "table": "Door",
+   "key": "45bd3f5a-9a1d-4c42-b7a1-9bad0868cbc4",
+   "op": "update",
+   "before": {
+    "X": 545289,
+    "Y": 470233,
+    "Z": 9100,
+    "Heading": 1565
+   },
+   "after": {
+    "X": 548353,
+    "Y": 471096,
+    "Z": 10535,
+    "Heading": 1900
+   }
+  },
+  {
+   "table": "Door",
+   "key": "90b8e5ec-141e-421a-8937-25c2f846af9c",
+   "op": "update",
+   "before": {
+    "X": 545508,
+    "Y": 470469,
+    "Z": 9127,
+    "Heading": 1565
+   },
+   "after": {
+    "X": 548353,
+    "Y": 471096,
+    "Z": 10535,
+    "Heading": 1900
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

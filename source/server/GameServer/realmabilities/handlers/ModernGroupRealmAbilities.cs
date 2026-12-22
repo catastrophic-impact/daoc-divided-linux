@@ -12,6 +12,9 @@ namespace DOL.GS.RealmAbilities
         public override int MaxLevel => 5;
         public override int CostForUpgrade(int currentLevel) => ModernRealmRanks.ActiveCost(currentLevel);
         public override int GetReUseDelay(int rank) => 600;
+        // daoc.gg "minimum_level 40" abilities (see ModernRealmRanks.MeetsMinimumLevel).
+        public virtual bool LevelGated => false;
+        public override bool CheckRequirement(GamePlayer player) => !LevelGated || ModernRealmRanks.MeetsMinimumLevel(player);
         public static IEnumerable<GameLiving> Members(GameLiving caster, int range, bool includeCaster = true)
         {
             var members = caster.Group?.GetMembersInTheGroup() ?? new List<GameLiving> { caster };
@@ -126,6 +129,8 @@ namespace DOL.GS.RealmAbilities
         public ModernBrilliantAura(DbAbility ability, int level) : base(ability, level) { }
         protected override ModernRealmBuff Kind => ModernRealmBuff.Aura;
         protected override ushort EffectIcon => 7030;
+        // daoc.gg: 20 seconds (1.108 said 30; no later note).
+        protected override int Duration => 20000;
     }
     public class ModernSoldiersBarricade : ModernRealmBarrier
     {
@@ -147,7 +152,9 @@ namespace DOL.GS.RealmAbilities
     public class ModernVehementRenewal : ModernGroupRealmAbility
     {
         public ModernVehementRenewal(DbAbility ability, int level) : base(ability, level) { }
-        public int Amount(int rank) => ModernRealmRanks.Value(rank, 375, 525, 750, 1125, 1500);
+        public override bool LevelGated => true;
+        // Live 1.113: 500/875/1250/1750/2250.
+        public int Amount(int rank) => ModernRealmRanks.Value(rank, 500, 875, 1250, 1750, 2250);
         public override void Execute(GameLiving living)
         {
             if (CannotUse(living)) return;
@@ -156,13 +163,15 @@ namespace DOL.GS.RealmAbilities
                 used |= target.ChangeHealth(living, eHealthChangeType.Spell, Amount(Level)) > 0;
             if (used) { SendCasterSpellEffectAndCastMessage(living, 7017, true); DisableSkill(living); }
         }
-        public override void AddEffectsInfo(IList<string> list) => list.Add("Heals other living group members within 2000 units for 375/525/750/1125/1500 health.");
+        public override void AddEffectsInfo(IList<string> list) => list.Add("Heals other living group members within 2000 units for 500/875/1250/1750/2250 health.");
     }
     public class ModernAmelioratingMelodies : ModernGroupRealmAbility
     {
         public ModernAmelioratingMelodies(DbAbility ability, int level) : base(ability, level) { }
+        public override bool LevelGated => true;
         public override int GetReUseDelay(int rank) => 900;
-        public int Amount(int rank) => ModernRealmRanks.Value(rank, 100, 175, 250, 325, 400);
+        // daoc.gg: 99 then +75 per rank (1.108 said 100/175/250/325/400; no later note).
+        public int Amount(int rank) => ModernRealmRanks.Value(rank, 99, 174, 249, 324, 399);
         public override void Execute(GameLiving living)
         {
             if (CannotUse(living) || !Members(living, 1500, false).Any() ||
@@ -170,7 +179,7 @@ namespace DOL.GS.RealmAbilities
             ECSGameEffectFactory.Create(new(living, 30000, Amount(Level)), static (in i) => new ModernRealmMelodiesEffect(i));
             DisableSkill(living);
         }
-        public override void AddEffectsInfo(IList<string> list) => list.Add("Heals other living group members within 1500 units ten times over 30 seconds: 100/175/250/325/400 per tick.");
+        public override void AddEffectsInfo(IList<string> list) => list.Add("Heals other living group members within 1500 units ten times over 30 seconds: 99/174/249/324/399 per tick.");
     }
     public class ModernRealmMelodiesEffect : ECSGameAbilityEffect
     {
@@ -194,6 +203,7 @@ namespace DOL.GS.RealmAbilities
     public class ModernAngerOfTheGods : ModernGroupRealmAbility
     {
         public ModernAngerOfTheGods(DbAbility ability, int level) : base(ability, level) { }
+        public override bool LevelGated => true;
         public override int GetReUseDelay(int rank) => ModernRealmRanks.Value(rank, 600, 525, 450, 375, 300);
         public static double Damage(int rank) => rank <= 0 ? 0 : new[] { 15.0, 22.5, 30.0, 37.5, 45.0 }[Math.Min(rank, 5) - 1];
         public override void Execute(GameLiving living)

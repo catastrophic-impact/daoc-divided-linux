@@ -118,6 +118,9 @@ public sealed partial class AutonomousWorldBotController
                 new(_keepTravelPoints[^1].X,_keepTravelPoints[^1].Y)) > 650 &&
             TryBeginFasterStableRoute(bot,_keepTravelPoints[^1],destination.ZoneName))
         {
+            // A pending price comparison has not superseded the proven foot route.
+            if (_townPort == null && _pendingStableChoice == null && !bot.IsOnStableMasterRoute &&
+                (_stableSearch != null || _townPortSearch != null)) return true;
             _keepTravelKey = null; _keepTravelPoints = null;
             return true;
         }

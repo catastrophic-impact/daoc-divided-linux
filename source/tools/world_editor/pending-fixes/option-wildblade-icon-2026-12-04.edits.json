@@ -1,0 +1,20 @@
+[
+ {
+  "table": "Style",
+  "where": {
+   "StyleID": 6861
+  },
+  "set": {
+   "Icon": 450
+  }
+ },
+ {
+  "table": "Style",
+  "where": {
+   "StyleID": 6849
+  },
+  "set": {
+   "Icon": 450
+  }
+ }
+]

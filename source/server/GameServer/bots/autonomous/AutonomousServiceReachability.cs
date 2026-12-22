@@ -55,6 +55,24 @@ namespace DOL.GS
             sameZone && distance <= NearbyApproachDistance && routingSinceTick > 0 &&
             now - routingSinceTick >= NearbyApproachLimitMilliseconds;
 
+        // A long horse ride or cross-zone walk cannot consume the nearby
+        // approach allowance. Reset on real progress, never small oscillations.
+        public struct NearbyWalk
+        {
+            private long _since;
+            private float _best;
+            public bool TimedOut(bool sameZone, float distance, long now)
+            {
+                if (!sameZone || distance > NearbyApproachDistance) return false;
+                if (_since == 0 || distance <= _best - ProgressDistance)
+                {
+                    _since = now;
+                    _best = distance;
+                }
+                return NearbyApproachTimedOut(sameZone, distance, _since, now);
+            }
+        }
+
         public const int FailuresBeforeSkip = 3;
         public const long GiveUpMilliseconds = 60_000;
         public const float ProgressDistance = 500f;

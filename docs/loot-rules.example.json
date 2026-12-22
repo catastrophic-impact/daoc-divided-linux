@@ -1,22 +1,24 @@
 // Loot tuning. Copy to runtime/server/loot-rules.json (beside bot-goals.json). The server re-reads it within
 // 10 seconds of a save; /lootrules shows what is in use and /lootrules reload reads it at once.
-// Leave a setting out to keep its default (the defaults are the drop rates from before this file existed).
+// Leave a setting out to keep its default. Since 2026-11-15 the defaults are the values below (the owner's tuning), so this
+// file only needs the settings you want different. LootRules.Legacy in the code lists the drop rates from before.
 {
   "Version": 1,
   "RandomItems": {
-    // Owner 2026-11-05: about 1 in 8 solo random items instead of about 1 in 4. Groups are halved the same way.
-    "ChanceMultiplier": 0.5,
-    "NamedChanceMultiplier": 1.0,
+    // Owner 2026-11-05: about 1 in 8 solo random items instead of about 1 in 4 (0.5). Owner 2026-12-05 (DR-535): 0.35,
+    // so with bad-luck protection about 1 in 7.5 solo against an even con mob. The launcher's "Loot drop rate" sets this.
+    "ChanceMultiplier": 0.35,
+    // Owner OK 2026-11-15: named mobs drop twice as often.
+    "NamedChanceMultiplier": 2.0,
     "FrontierChanceMultiplier": 1.0,
     "BaseChance": 14,
     "ChancePerCon": 3,
     "SoloBonus": 10,
-    "GroupLevelPenalties": [
-      { "AboveLevel": 27, "Chance": 3 },
-      { "AboveLevel": 40, "Chance": 3 }
-    ],
-    "GroupMembersPerDrop": 3,
-    "GroupMaxDrops": 3,
+    // Owner 2026-11-15: grouping is no loot penalty. The old -3% above mob level 27 and -3% above 40 are gone, and a
+    // group may get one item per 2 members (was 3), up to 4 (was 3).
+    "GroupLevelPenalties": [],
+    "GroupMembersPerDrop": 2,
+    "GroupMaxDrops": 4,
     "GroupExtraDropAboveLevel": 65,
     "GroupGuaranteedDropAboveLevel": 67,
     "BattlegroupChance": 2,
@@ -25,28 +27,63 @@
     // Owner 2026-11-05: personal loot. Each group or battlegroup member who rolls an item gets one for their own class.
     "PersonalLoot": true,
     // Bad-luck protection: each missed roll adds this many percent to that member's next roll (up to BadLuckMax) until
-    // they get an item. 0 is off. Try 1 with BadLuckMax 25 to soften long dry spells at the 1 in 8 rate.
-    "BadLuckStep": 0,
+    // they get an item. 0 is off. Owner OK 2026-11-15: on at 1 (a dry spell of 25 misses adds 25%).
+    "BadLuckStep": 1,
     "BadLuckMax": 25,
+    // Owner 2026-11-15: a real player's bad-luck bonus is saved with the character, so logging out keeps it.
+    "SaveBadLuck": true,
+    // Owner 2026-11-15: named mobs and epic NPCs roll item quality as if they conned 2 steps higher (more 98-99 items).
+    "NamedQualityConBonus": 2,
+    // Owner 2026-11-15: each quality point above 95 adds 3% to the rog_toa_item_chance server setting (15 on the test
+    // world): quality 95 items roll 15% ToA lines, quality 99 items 27%.
+    "ToaChancePerQuality": 3,
+    // DR-575 (owner 2026-12-05): most bonus lines on a random item. 5 is the standard game (4 lines, a 5th above level 75).
+    // Up to 10: an item that rolled its full 4 lines rolls for more, the first at ExtraLineChance percent, each next at
+    // ExtraLineFalloff times the one before, stopping at the first miss. Each extra line adds ExtraLineBudget of a normal
+    // line to the item's strength (Budget.Max still caps it). The launcher's "Random item bonus lines" sets MaxBonusLines.
+    "MaxBonusLines": 5,
+    "ExtraLineChance": 50,
+    "ExtraLineFalloff": 0.75,
+    "ExtraLineBudget": 0.5,
     // Budget-first bonuses (phase 3). Set Enabled to true to use them: a mid quality item then matches the old average
     // strength, low quality is a little weaker and high quality (orange and red kills) stronger.
+    // Owner 2026-11-15 ("items too weak"): on, PerLevel 0.88 -> 0.95 (about 8% more for the same quality) and a wider
+    // quality spread (0.85-1.05 -> 0.90-1.15), so a level 51 red kill aims at about 49 utility instead of about 39.
     "Budget": {
-      "Enabled": false,
-      "PerLevel": 0.88,
+      "Enabled": true,
+      "PerLevel": 0.95,
       "LevelOffset": 6,
       "Floor": 5,
       "Max": 80,
       "LowQuality": 95,
-      "LowQualityFactor": 0.85,
+      "LowQualityFactor": 0.90,
       "HighQuality": 99,
-      "HighQualityFactor": 1.05,
+      "HighQualityFactor": 1.15,
       "ProcFactor": 0.7,
       "LineCapFactor": 1.5
+    },
+    // Owner 2026-11-15: drops follow the XP multiplier. Each roller's chance is multiplied by
+    // (their XP rate) ^ Exponent, kept from MinMultiplier to MaxMultiplier. The rate is the one their kills use
+    // (xp_rate / xp_rate_by_level, bot_xp_rate / bot_xp_rate_by_level for gamebots, times rvr_zones_xp_rate in RvR).
+    // Exponent 0.4: 2x XP -> 1.32x drops, 5x and 10x -> capped at 1.5x (owner 2026-12-05, DR-535; was 3.0, i.e. 2.5x at 10x).
+    // Exponent 1 follows the rate exactly.
+    "XpRate": {
+      "Enabled": true,
+      "Exponent": 0.4,
+      "MinMultiplier": 0.5,
+      "MaxMultiplier": 1.5
     }
   },
   "Coin": {
     // On top of the money_drop server setting.
     "Multiplier": 1.0,
-    "NamedMultiplier": 1.0
+    "NamedMultiplier": 1.0,
+    // Owner 2026-11-15: coin follows the kill owner's XP rate on the same curve as random items (10x XP: about 2.5x coin).
+    "XpRate": {
+      "Enabled": true,
+      "Exponent": 0.4,
+      "MinMultiplier": 0.5,
+      "MaxMultiplier": 3.0
+    }
   }
 }

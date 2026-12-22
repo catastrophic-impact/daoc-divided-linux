@@ -145,10 +145,13 @@ namespace DOL.UnitTests
         }
 
         [Test]
-        public void ChargeUsesTheReducedLiveCosts()
+        public void ChargeUsesTheReducedLiveCostsOnlyForReaverValkyrieAndVampiir()
         {
-            var charge = new ModernCharge(new DbAbility { KeyName = "Charge", Name = "Charge", Description = "Charge" }, 0);
-            Assert.That(Enumerable.Range(0, 5).Select(charge.CostForUpgrade), Is.EqualTo(new[] { 3, 3, 3, 5, 6 }), "1.128c");
+            ModernCharge Charge(string key) => new(new DbAbility { KeyName = key, Name = "Charge", Description = "Charge" }, 0);
+            Assert.That(Enumerable.Range(0, 5).Select(Charge(ModernCharge.ReducedKey).CostForUpgrade), Is.EqualTo(new[] { 3, 3, 3, 5, 6 }), "1.128c");
+            Assert.That(Enumerable.Range(0, 5).Select(Charge(ModernCharge.ValkyrieKey).CostForUpgrade), Is.EqualTo(new[] { 3, 3, 3, 5, 6 }), "1.128c");
+            // The light tanks train the shared key at the normal active cost again (1.128 took away their free Charge).
+            Assert.That(Enumerable.Range(0, 5).Select(Charge("Charge").CostForUpgrade), Is.EqualTo(new[] { 5, 5, 5, 7, 8 }));
         }
 
         [Test]

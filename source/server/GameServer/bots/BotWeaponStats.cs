@@ -45,7 +45,10 @@ namespace DOL.GS
                 return false;
 
             BotSpec spec = bot.BotSpec;
-            if (spec == null || spec.WeaponOneType == 0 && spec.WeaponTwoType == 0)
+            // An account companion uses what its player gives it (Discord 2026-11-18, DR-391): any melee weapon it is
+            // trained for. Matching its build plan's rolled weapon type made a Paladin holding a crush hammer on a slash
+            // plan refuse to swing, or make and wield a starter weapon of the plan's type instead.
+            if (spec == null || bot.IsAccountCompanion || spec.WeaponOneType == 0 && spec.WeaponTwoType == 0)
                 return HasConfiguredWeaponProficiency(bot, item);
 
             eObjectType type = (eObjectType)item.Object_Type;
@@ -72,8 +75,16 @@ namespace DOL.GS
             bot != null && item?.Template != null &&
             IsConfiguredMeleeWeapon(bot, item.Template) &&
             HasFunctionalMeleeStats(item) &&
-            item.LevelRequirement <= bot.Level &&
+            MeetsLevelRequirement(bot, item) &&
             HasConfiguredWeaponProficiency(bot, item.Template);
+
+        /// <summary>
+        /// DR-580: a player swings a weapon whose "level required" is above its level (the requirement only gates the
+        /// weapon's procs, charges and bonuses), so an account companion does too. A level 40 Blademaster handed level
+        /// 45-50 drops held them and stood idle in every fight. World bots keep the gate: it drives their gear picks.
+        /// </summary>
+        public static bool MeetsLevelRequirement(GameBot bot, DbInventoryItem item) =>
+            bot != null && item != null && (bot.IsAccountCompanion || item.LevelRequirement <= bot.Level);
 
         /// <summary>
         /// Reavers can have a real Flexible specialization while their
@@ -111,14 +122,18 @@ namespace DOL.GS
             if (!CanUseMelee(bot, item)) return false;
             if (slot is eInventorySlot.RightHandWeapon or eInventorySlot.LeftHandWeapon &&
                 (item.Item_Type == Slot.TWOHAND || item.Hand == 1)) return false;
-            if (slot == eInventorySlot.TwoHandWeapon && item.Item_Type != Slot.TWOHAND) return false;
+            // DR-580: a player may keep a one-hander in the two-hand slot and swing it from there; an account companion
+            // whose player did so used to hold it and never swing.
+            if (slot == eInventorySlot.TwoHandWeapon && item.Item_Type != Slot.TWOHAND &&
+                !(bot.IsAccountCompanion && item.Item_Type is Slot.RIGHTHAND or Slot.LEFTHAND)) return false;
             // Only dual-wield classes swing an offhand weapon. Bards, Druids and Champions put
             // left-hand-capable loot there and lost their shield slot to a weapon they never used.
             if (slot == eInventorySlot.LeftHandWeapon && !CanWieldOffhandWeapon(bot)) return false;
             if (slot == eInventorySlot.LeftHandWeapon && bot.BotSpec?.SpecType == eSpecType.LeftAxe)
                 return item.Object_Type is (int)eObjectType.Axe or (int)eObjectType.LeftAxe;
+            // DR-489: an account companion swings the main-hand weapon its player gave it, of any type it can use.
             if (slot is eInventorySlot.RightHandWeapon or eInventorySlot.TwoHandWeapon &&
-                bot.BotSpec?.SpecType == eSpecType.LeftAxe)
+                bot.BotSpec?.SpecType == eSpecType.LeftAxe && !bot.IsAccountCompanion)
                 return item.Object_Type == (int)bot.BotSpec.WeaponOneType;
             return true;
         }

@@ -1,0 +1,128 @@
+[
+ {
+  "table": "Ability",
+  "where": {
+   "KeyName": "AtlasOF_Juggernaut"
+  },
+  "set": {
+   "Description": "Raises your pet by 5/10/15/20/25 levels for 60 seconds, capped at 70. 900-second reuse."
+  }
+ },
+ {
+  "table": "Ability",
+  "where": {
+   "KeyName": "AtlasOF_MasteryOfMagery"
+  },
+  "set": {
+   "Description": "Additional effectiveness of magical damage: 1/2/3/5/7/9/11/13/15%."
+  }
+ },
+ {
+  "table": "Ability",
+  "where": {
+   "KeyName": "AtlasOF_Purge"
+  },
+  "set": {
+   "Description": "Removes all negative effects but leaves any applicable immunity timers in place. Rank 1 waits 5 seconds; reuse 15/15/10/7.5/5 minutes."
+  }
+ },
+ {
+  "table": "Ability",
+  "where": {
+   "KeyName": "AtlasOF_PurgeReduced"
+  },
+  "set": {
+   "Description": "Removes all negative effects but leaves any applicable immunity timers in place. Rank 1 waits 5 seconds; reuse 15/15/10/7.5/5 minutes."
+  }
+ },
+ {
+  "table": "Ability",
+  "where": {
+   "KeyName": "AtlasOF_ReflexAttack"
+  },
+  "set": {
+   "Description": "Passive 6/12/19/26/33 percent chance to counter damaging melee hits with unstyled attacks."
+  }
+ },
+ {
+  "table": "Ability",
+  "where": {
+   "KeyName": "AtlasOF_StaticTempest"
+  },
+  "set": {
+   "Description": "Targeted storm, 360 radius, lasting 14/19/24/29/34 seconds. Every 5 seconds enemies inside are stunned for 2 seconds (unresistable)."
+  }
+ },
+ {
+  "table": "Ability",
+  "where": {
+   "KeyName": "AtlasOF_ThornweedField"
+  },
+  "set": {
+   "Description": "Instant (stand still) ground-target field, 500 radius, lasting 10/15/20/25/30 seconds. Every 3 seconds enemies inside take 30/60/120/210/300 essence damage and are snared 50%."
+  }
+ },
+ {
+  "table": "Ability",
+  "where": {
+   "KeyName": "AtlasOF_Viper"
+  },
+  "set": {
+   "Description": "Passive poison damage bonus: 10/20/30/45/60 percent. No activation timer."
+  }
+ },
+ {
+  "table": "Ability",
+  "where": {
+   "KeyName": "Decimation Trap"
+  },
+  "set": {
+   "Description": "5-second uninterruptible cast. Places a trap that deals 300/450/600/750/900 energy damage in a 350 radius around the first enemy realm player to approach; monsters are ignored. Lasts 10 minutes or until detonated. 5-minute reuse."
+  }
+ },
+ {
+  "table": "Ability",
+  "where": {
+   "KeyName": "Vanish"
+  },
+  "set": {
+   "Description": "Instantly hides you in unbreakable stealth, purging damage over time, bleeds and crowd control, with crowd-control immunity for 3/3/4/5/6 seconds at normal speed, speed 1, speed 3, speed 4 and speed 5. Cures poisons when it ends. You cannot attack or cast for 30 seconds. Reuse 15/15/10/10/10 minutes."
+  }
+ },
+ {
+  "table": "Ability",
+  "where": {
+   "KeyName": "Vehement Renewal"
+  },
+  "set": {
+   "Description": "Instantly heals all group members (except the user) within 2000 range for 500/875/1250/1750/2250."
+  }
+ },
+ {
+  "table": "Ability",
+  "where": {
+   "KeyName": "AtlasOF_BrilliantAura"
+  },
+  "set": {
+   "Description": "Gives your group 10/15/20/30/40% extra resistance to magic damage for 20 seconds. Does not stack with Barrier of Fortitude or Soldier's Barricade."
+  }
+ },
+ {
+  "table": "Ability",
+  "where": {
+   "KeyName": "Strike Prediction"
+  },
+  "set": {
+   "Description": "30-second group minimum evade chance: 5/10/15/20/25 percent, without adding to a higher existing chance."
+  }
+ },
+ {
+  "table": "Ability",
+  "where": {
+   "KeyName": "AtlasOF_AmelioratingMelodies"
+  },
+  "set": {
+   "Description": "Heals other group members within 1500 ten times over 30 seconds: 99/174/249/324/399 per tick."
+  }
+ }
+]

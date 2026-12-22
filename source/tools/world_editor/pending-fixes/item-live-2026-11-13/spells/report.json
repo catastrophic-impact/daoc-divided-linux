@@ -1,0 +1,4379 @@
+{
+ "not built": [
+  [
+   800001,
+   "Path of Earth",
+   "no rule for \"{'Target': 'Self', 'Casting time': '2.0 sec'}\"",
+   1,
+   false
+  ],
+  [
+   801985,
+   "Pendragon's Gift",
+   "no rule for \"reward bonus\"",
+   1,
+   false
+  ],
+  [
+   803427,
+   "Infernal Rampage",
+   "no rule for \"resistance enhancement\"",
+   2,
+   false
+  ],
+  [
+   803430,
+   "Weariness",
+   "no rule for \"{'Penalty to all stats': '35', 'Vulnerability to melee': '5%', 'Target': 'Targeted', 'Range': '500', 'Duration': '20s', 'Casting time': 'instant', 'Damage': 'Body'}\"",
+   3,
+   false
+  ],
+  [
+   804014,
+   "Grove Druid",
+   "no rule for \"summon turret\"",
+   2,
+   false
+  ],
+  [
+   806911,
+   "Enervating Spirit",
+   "no rule for \"{'- Requirement': 'not in housing & level 5 artifact'}\"",
+   6,
+   true
+  ],
+  [
+   806916,
+   "Moon Staff",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   1,
+   true
+  ],
+  [
+   806918,
+   "Blade Shadow",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   1,
+   true
+  ],
+  [
+   806919,
+   "Summon Wand",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   3,
+   true
+  ],
+  [
+   806920,
+   "Summon Rod",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   3,
+   true
+  ],
+  [
+   806921,
+   "Spear of the Golden Flame",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   3,
+   true
+  ],
+  [
+   806922,
+   "Ethereal Harp",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   1,
+   true
+  ],
+  [
+   806929,
+   "Shape Change (sobekite)",
+   "no rule for \"illusion\"",
+   3,
+   true
+  ],
+  [
+   806936,
+   "Intermediate Realm Lore",
+   "no rule for \"{'Effect': 'Realm Lore', 'Target': 'Targeted', 'Range': '2000', 'Casting time': 'instant'}\"",
+   3,
+   true
+  ],
+  [
+   806937,
+   "Realm Lore",
+   "no rule for \"{'Effect': 'Realm Lore', 'Target': 'Targeted', 'Range': '2000', 'Casting time': 'instant'}\"",
+   14,
+   true
+  ],
+  [
+   806938,
+   "Improved Realm Lore",
+   "no rule for \"{'Effect': 'Realm Lore', 'Target': 'Targeted', 'Range': '2000', 'Casting time': 'instant'}\"",
+   7,
+   true
+  ],
+  [
+   806939,
+   "Greater Realm Lore",
+   "no rule for \"{'Effect': 'Realm Lore', 'Target': 'Targeted', 'Range': '2000', 'Casting time': 'instant'}\"",
+   6,
+   true
+  ],
+  [
+   806941,
+   "Shape Change (LSobekite)",
+   "no rule for \"illusion\"",
+   3,
+   true
+  ],
+  [
+   806942,
+   "Shape Change (Black Lion)",
+   "no rule for \"illusion\"",
+   3,
+   true
+  ],
+  [
+   806943,
+   "Shape Change (Black Lion)",
+   "no rule for \"illusion\"",
+   3,
+   true
+  ],
+  [
+   806947,
+   "Summon Flaming Spears",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   7,
+   true
+  ],
+  [
+   806948,
+   "Summon Lightstone",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Duration': '18 sec', 'Casting time': 'instant'}\"",
+   3,
+   true
+  ],
+  [
+   806949,
+   "Summon Darkstone",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   3,
+   true
+  ],
+  [
+   806960,
+   "Bruiser's Rage",
+   "no rule for \"{'Effect': 'Siege Lore', 'Bonus multiplier': '8', 'Target': 'Self', 'Duration': '5 sec', 'Casting time': 'instant'}\"",
+   7,
+   true
+  ],
+  [
+   806969,
+   "Celestial Cure",
+   "no rule for \"{'Effect': 'Recovery', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   3,
+   true
+  ],
+  [
+   806970,
+   "Might of Oglidarsh",
+   "no rule for \"stat drain\"",
+   3,
+   true
+  ],
+  [
+   806971,
+   "Scepter's Curse",
+   "no rule for \"stat drain\"",
+   3,
+   true
+  ],
+  [
+   806976,
+   "Shape change (Wolf)",
+   "no rule for \"illusion\"",
+   13,
+   true
+  ],
+  [
+   806985,
+   "Restoration",
+   "no rule for \"efficient endurance\"",
+   11,
+   true
+  ],
+  [
+   807670,
+   "Enchantment of Crystal",
+   "no rule for \"{'Underhill Stalker and Compatriot': 'Gains a snare style.', 'Underhill Ally': 'Gains a defensive snare-proc.', 'Underhil Companion': 'Gains a cold damage snare/nuke.', 'Underhill Zealot': 'No effect.'}\"",
+   2,
+   false
+  ],
+  [
+   807673,
+   "Ice Reflection",
+   "no rule for \"{}\"",
+   2,
+   false
+  ],
+  [
+   807682,
+   "Own Tempo",
+   "no rule for \"{}\"",
+   2,
+   false
+  ],
+  [
+   807700,
+   "Soldier's March",
+   "no rule for \"{}\"",
+   2,
+   false
+  ],
+  [
+   807701,
+   "Daedalus",
+   "no rule for \"{}\"",
+   2,
+   false
+  ],
+  [
+   807704,
+   "Heavenly Armor",
+   "no rule for \"{}\"",
+   2,
+   false
+  ],
+  [
+   807707,
+   "Simulacrum Shield",
+   "no rule for \"resistance enhancement\"",
+   2,
+   false
+  ],
+  [
+   807711,
+   "Thor's Reach",
+   "no rule for \"arcane leadership\"",
+   2,
+   false
+  ],
+  [
+   807717,
+   "Skinless",
+   "no rule for \"illusion\"",
+   2,
+   false
+  ],
+  [
+   807721,
+   "Ferocity",
+   "no rule for \"{}\"",
+   2,
+   false
+  ],
+  [
+   807723,
+   "Unstoppable",
+   "no rule for \"stun\"",
+   2,
+   false
+  ],
+  [
+   807876,
+   "Bravado",
+   "no rule for \"reward bonus\"",
+   1,
+   false
+  ],
+  [
+   808558,
+   "Farsia's Guidance",
+   "no rule for \"cost reduction\"",
+   3,
+   false
+  ],
+  [
+   808706,
+   "Shatter Illusions",
+   "no rule for \"{}\"",
+   3,
+   true
+  ],
+  [
+   808707,
+   "Wrath of the Sea God",
+   "no rule for \"{'Effect': 'Tempest', 'Movement penalty': '25%', 'Accuracy penalty': '10%', 'Target': 'Targeted', 'Range': '1500', 'Duration': '30 sec', 'Casting time': 'instant', 'Radius': '700', 'Damage': 'Body'}\"",
+   7,
+   true
+  ],
+  [
+   808709,
+   "Hunter of the Depths",
+   "no rule for \"illusion\"",
+   13,
+   true
+  ],
+  [
+   808722,
+   "Shadow Curse",
+   "no rule for \"stat drain\"",
+   10,
+   true
+  ],
+  [
+   808728,
+   "Baleful Shape Change",
+   "no rule for \"illusion\"",
+   3,
+   true
+  ],
+  [
+   808730,
+   "Curse of the Scarab",
+   "no rule for \"illusion\"",
+   10,
+   true
+  ],
+  [
+   808738,
+   "Malice",
+   "no rule for \"vision of malice\"",
+   12,
+   true
+  ],
+  [
+   808740,
+   "Divine Waters of Life",
+   "no rule for \"cheat death\"",
+   3,
+   true
+  ],
+  [
+   808750,
+   "Weight of a Feather",
+   "no rule for \"weight of a feather\"",
+   3,
+   true
+  ],
+  [
+   808757,
+   "Cushion of Air",
+   "no rule for \"weight of a feather\"",
+   7,
+   true
+  ],
+  [
+   808770,
+   "Protection of the Stars",
+   "no rule for \"{}\"",
+   3,
+   false
+  ],
+  [
+   808969,
+   "Ravage",
+   "no rule for \"pet command\"",
+   2,
+   false
+  ],
+  [
+   809419,
+   "Wilting",
+   "no rule for \"{'- Requirement': 'not in housing & level 5 artifact'}\"",
+   6,
+   true
+  ],
+  [
+   809442,
+   "Banish Nightmare",
+   "no rule for \"{'Effect': 'Recovery', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   9,
+   true
+  ],
+  [
+   809568,
+   "Soul Healing",
+   "no rule for \"{'Value': '100', 'Target': 'Self', 'Duration': '30 sec', 'Casting time': 'instant'}\"",
+   14,
+   false
+  ],
+  [
+   809609,
+   "Soothing Wisp",
+   "no rule for \"{}\"",
+   3,
+   false
+  ],
+  [
+   809611,
+   "Dispel Enhancements",
+   "no rule for \"{'- Requirement': 'Dispel Enhancements (new'}\"",
+   3,
+   false
+  ],
+  [
+   809621,
+   "Ethereal Harp",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   1,
+   true
+  ],
+  [
+   809622,
+   "Blade Shadow",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   1,
+   true
+  ],
+  [
+   809623,
+   "Shadow Tooth",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   1,
+   true
+  ],
+  [
+   809624,
+   "Shadow Tooth",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   1,
+   true
+  ],
+  [
+   809629,
+   "Shadow Tooth",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   1,
+   true
+  ],
+  [
+   809630,
+   "Blade Shadow",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   1,
+   true
+  ],
+  [
+   809631,
+   "Blade Shadow",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   1,
+   true
+  ],
+  [
+   809638,
+   "Swarm of Insects",
+   "no spell row of type EffectivenessDebuff to copy",
+   4,
+   false
+  ],
+  [
+   809639,
+   "Shades of Mist",
+   "no rule for \"{'- Requirement': 'Shades of Mist /use 2'}\"",
+   3,
+   true
+  ],
+  [
+   809653,
+   "Celestial Toll",
+   "no rule for \"stat decrease\"",
+   3,
+   false
+  ],
+  [
+   809671,
+   "Moon Staff",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   1,
+   true
+  ],
+  [
+   809672,
+   "Moon Staff",
+   "no rule for \"{}\"",
+   1,
+   true
+  ],
+  [
+   809698,
+   "Blade Shadow",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   1,
+   true
+  ],
+  [
+   809711,
+   "Spear of the Golden Flame",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   3,
+   true
+  ],
+  [
+   809712,
+   "Spear of the Golden Flame",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   3,
+   true
+  ],
+  [
+   809713,
+   "Blade Shadow",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   1,
+   true
+  ],
+  [
+   809714,
+   "Blade Shadow",
+   "no rule for \"{'Effect': 'Create Item', 'Target': 'Self', 'Casting time': 'instant'}\"",
+   1,
+   true
+  ],
+  [
+   809722,
+   "Enter the Storm",
+   "no rule for \"{}\"",
+   10,
+   false
+  ],
+  [
+   810208,
+   "Create Sun Weapons",
+   "no rule for \"{'- Requirement': 'No Housing or Capitals, Must be Daytime'}\"",
+   3,
+   true
+  ],
+  [
+   810534,
+   "Dark Dragon's Gift",
+   "no rule for \"speed enhancement\"",
+   1,
+   false
+  ],
+  [
+   810537,
+   "Soul Power",
+   "no rule for \"{}\"",
+   29,
+   false
+  ],
+  [
+   810577,
+   "Great Crescendo",
+   "no rule for \"speed enhancement\"",
+   1,
+   false
+  ],
+  [
+   810672,
+   "Curse of the Soul Stone",
+   "no rule for \"{}\"",
+   4,
+   false
+  ],
+  [
+   811210,
+   "Shatter Illusions",
+   "no rule for \"{}\"",
+   1,
+   true
+  ],
+  [
+   811242,
+   "Wrath of the Sea God",
+   "no rule for \"pet command\"",
+   1,
+   true
+  ],
+  [
+   811257,
+   "Flame of Tartaros",
+   "no rule for \"pet command\"",
+   1,
+   true
+  ],
+  [
+   811298,
+   "Bonds of Ice",
+   "no rule for \"pet command\"",
+   1,
+   true
+  ],
+  [
+   811299,
+   "Unyielding Cold",
+   "no rule for \"pet command\"",
+   1,
+   true
+  ],
+  [
+   811441,
+   "Restore the Soul",
+   "no rule for \"{'Target': 'Self', 'Casting time': 'instant', 'Effect': 'Recovery', 'Range': '1500'}\"",
+   1,
+   false
+  ],
+  [
+   812833,
+   "The Blood Stone",
+   "no rule for \"omni heal\"",
+   13,
+   false
+  ],
+  [
+   813604,
+   "Witch's Curse",
+   "no rule for \"illusion\"",
+   7,
+   false
+  ],
+  [
+   813605,
+   "Witch's Curse",
+   "no rule for \"illusion\"",
+   8,
+   false
+  ],
+  [
+   813606,
+   "Witch's Curse",
+   "no rule for \"illusion\"",
+   7,
+   false
+  ],
+  [
+   813631,
+   "Honor of the Realm",
+   "no rule for \"reward bonus\"",
+   1,
+   false
+  ],
+  [
+   813780,
+   "Mordant Strike",
+   "no rule for \"armor wither\"",
+   5,
+   false
+  ],
+  [
+   816684,
+   "Bravado",
+   "no rule for \"reward bonus\"",
+   1,
+   false
+  ]
+ ],
+ "created": [
+  [
+   800431,
+   "Protection of Midwinter",
+   "BothAblativeArmor",
+   200.0,
+   50.0,
+   600,
+   "Target gains a temporary health buffer that absorbs 50% of the physical and magical damage"
+  ],
+  [
+   800488,
+   "Radius of Awe",
+   "Mesmerize",
+   0.0,
+   0.0,
+   20,
+   "The target is mesmerized and cannot take any actions."
+  ],
+  [
+   800592,
+   "Level 10 PvE Weapons",
+   "DirectDamage",
+   0.0,
+   22.0,
+   0,
+   "Does 22.0 Spirit damage to the target."
+  ],
+  [
+   800593,
+   "Level 10 RvR Weapons",
+   "DirectDamage",
+   0.0,
+   33.0,
+   0,
+   "Damages the target. Damage: Spirit"
+  ],
+  [
+   800594,
+   "Level 15 PvE Weapons",
+   "DirectDamage",
+   0.0,
+   39.0,
+   0,
+   "Does 39.0 Spirit damage to the target."
+  ],
+  [
+   800596,
+   "Level 15 RvR Weapons",
+   "DirectDamage",
+   0.0,
+   51.0,
+   0,
+   "Damages the target. Damage: Spirit"
+  ],
+  [
+   800598,
+   "Protector's Enlightenment",
+   "PowerHeal",
+   -15.0,
+   0.0,
+   0,
+   "The target regains 15% power points."
+  ],
+  [
+   800599,
+   "Killaloe's Enlightenment",
+   "PowerHeal",
+   -25.0,
+   0.0,
+   0,
+   "Replenishes the target's power pool."
+  ],
+  [
+   800635,
+   "Level 20 PvE Weapons",
+   "DirectDamage",
+   0.0,
+   57.0,
+   0,
+   "Does 57.0 Spirit damage to the target."
+  ],
+  [
+   800636,
+   "Level 20 RvR Weapons",
+   "DirectDamage",
+   0.0,
+   69.0,
+   0,
+   "Damages the target. Damage: Spirit"
+  ],
+  [
+   800637,
+   "Guardian's Enlightenment",
+   "PowerHeal",
+   -20.0,
+   0.0,
+   0,
+   "The target regains 20% power points."
+  ],
+  [
+   800638,
+   "Thidranki's Enlightenment",
+   "PowerHeal",
+   -35.0,
+   0.0,
+   0,
+   "Replenishes the target's power pool."
+  ],
+  [
+   800639,
+   "Level 25 PvE Weapons",
+   "DirectDamage",
+   0.0,
+   75.0,
+   0,
+   "Does 75.0 Spirit damage to the target."
+  ],
+  [
+   800642,
+   "Level 25 RvR Weapons",
+   "DirectDamage",
+   0.0,
+   87.0,
+   0,
+   "Damages the target. Damage: Spirit"
+  ],
+  [
+   800643,
+   "Champion's Enlightenment",
+   "PowerHeal",
+   -25.0,
+   0.0,
+   0,
+   "The target regains 25% power points."
+  ],
+  [
+   800649,
+   "Braemar's Enlightenment",
+   "PowerHeal",
+   -40.0,
+   0.0,
+   0,
+   "Replenishes the target's power pool."
+  ],
+  [
+   801181,
+   "Level 30 RvR Weapons",
+   "DirectDamage",
+   0.0,
+   105.0,
+   0,
+   "Damages the target. Damage: Spirit"
+  ],
+  [
+   801193,
+   "Wilton's Enlightenment",
+   "PowerHeal",
+   -45.0,
+   0.0,
+   0,
+   "Replenishes the target's power pool."
+  ],
+  [
+   801197,
+   "Level 35 PvE Weapons",
+   "DirectDamage",
+   0.0,
+   110.0,
+   0,
+   "Does 110.0 Spirit damage to the target."
+  ],
+  [
+   801198,
+   "Conqueror's Enlightenment",
+   "PowerHeal",
+   -35.0,
+   0.0,
+   0,
+   "The target regains 35% power points."
+  ],
+  [
+   801238,
+   "Level 35 RvR Weapons",
+   "DirectDamage",
+   0.0,
+   123.0,
+   0,
+   "Damages the target. Damage: Spirit"
+  ],
+  [
+   801242,
+   "Molvik's Enlightenment",
+   "PowerHeal",
+   -50.0,
+   0.0,
+   0,
+   "Replenishes the target's power pool."
+  ],
+  [
+   801243,
+   "Level 40 PvE Weapons",
+   "DirectDamage",
+   0.0,
+   127.0,
+   0,
+   "Does 127.0 Spirit damage to the target."
+  ],
+  [
+   801244,
+   "Vanquisher's Edification",
+   "PowerHeal",
+   -35.0,
+   0.0,
+   0,
+   "The target regains 35% power points."
+  ],
+  [
+   801245,
+   "Level 40 RvR Weapons",
+   "DirectDamage",
+   0.0,
+   142.0,
+   0,
+   "Damages the target. Damage: Spirit"
+  ],
+  [
+   801260,
+   "Leirvik's Enlightenment",
+   "PowerHeal",
+   -50.0,
+   0.0,
+   0,
+   "Replenishes the target's power pool."
+  ],
+  [
+   801261,
+   "Level 50 Weapons",
+   "DirectDamage",
+   0.0,
+   179.0,
+   0,
+   "Damages the target. Damage: Spirit"
+  ],
+  [
+   801263,
+   "Exemplar's Enlightenment",
+   "PowerHeal",
+   -50.0,
+   0.0,
+   0,
+   "Replenishes the target's power pool."
+  ],
+  [
+   801264,
+   "Level 45 PvE Weapons",
+   "DirectDamage",
+   0.0,
+   145.0,
+   0,
+   "Does 145.0 Spirit damage to the target."
+  ],
+  [
+   801265,
+   "Paragon's Edification",
+   "PowerHeal",
+   -35.0,
+   0.0,
+   0,
+   "The target regains 35% power points."
+  ],
+  [
+   801267,
+   "Level 45 RvR Weapons",
+   "DirectDamage",
+   0.0,
+   160.0,
+   0,
+   "Damages the target. Damage: Spirit"
+  ],
+  [
+   801269,
+   "Cathal's Enlightenment",
+   "PowerHeal",
+   -50.0,
+   0.0,
+   0,
+   "Replenishes the target's power pool."
+  ],
+  [
+   801584,
+   "Summoner's Dexterity",
+   "DexterityBuff",
+   50.0,
+   0.0,
+   600,
+   "Increases your dexterity by 50."
+  ],
+  [
+   801587,
+   "Withering Siphon",
+   "EnduranceDrain",
+   25.0,
+   25.0,
+   0,
+   "25% endurance is stolen from the target and given to the caster."
+  ],
+  [
+   801588,
+   "Summoner's Wilting",
+   "ArmorAbsorptionDebuff",
+   20.0,
+   0.0,
+   20,
+   "Reduces the target's absorption (ABS) by 20%%."
+  ],
+  [
+   801589,
+   "Summoner's Torpor",
+   "CombatSpeedDebuff",
+   40.0,
+   0.0,
+   20,
+   "Target's attack speed reduced by 40% for 20 sec."
+  ],
+  [
+   801590,
+   "Summoner's Sloth",
+   "SpeedDecrease",
+   40.0,
+   0.0,
+   20,
+   "Target moves 40% slower for 20 sec."
+  ],
+  [
+   801815,
+   "Cold DD 1",
+   "DirectDamage",
+   0.0,
+   26.0,
+   0,
+   "Damages the target. Damage: Cold"
+  ],
+  [
+   801816,
+   "Cold DD 2",
+   "DirectDamage",
+   0.0,
+   46.0,
+   0,
+   "Damages the target. Damage: Cold"
+  ],
+  [
+   801817,
+   "Cold DD 3",
+   "DirectDamage",
+   0.0,
+   72.0,
+   0,
+   "Damages the target. Damage: Cold"
+  ],
+  [
+   801818,
+   "Cold DD 4",
+   "DirectDamage",
+   0.0,
+   92.0,
+   0,
+   "Damages the target. Damage: Cold"
+  ],
+  [
+   801819,
+   "Cold DD 5",
+   "DirectDamage",
+   0.0,
+   133.0,
+   0,
+   "Damages the target. Damage: Cold"
+  ],
+  [
+   801845,
+   "Earth DD 3",
+   "DirectDamage",
+   0.0,
+   72.0,
+   0,
+   "Damages the target. Damage: Matter"
+  ],
+  [
+   801899,
+   "Lingering Disease",
+   "Disease",
+   0.0,
+   0.0,
+   20,
+   "Inflicts a wasting disease on the target that slows target by 15%, reduces its strength by"
+  ],
+  [
+   801992,
+   "Pictish Protection",
+   "CrushSlashThrustBuff",
+   10.0,
+   0.0,
+   20,
+   "Increases the target's resistance to Crush, Slash and Thrust damage by 10%."
+  ],
+  [
+   801993,
+   "Pictish Clarity",
+   "PowerRegenBuff",
+   2.0,
+   0.0,
+   300,
+   "You regenerate 2 extra power."
+  ],
+  [
+   801994,
+   "Pictish Invigoration",
+   "EnduranceRegenBuff",
+   1.0,
+   0.0,
+   300,
+   "You regenerate 1 extra fatigue."
+  ],
+  [
+   801995,
+   "Pictish Draining",
+   "OmniLifedrain",
+   0.0,
+   18.0,
+   0,
+   "Does 18.0 Body to the target. A portion of the damage is returned to the caster as health "
+  ],
+  [
+   801996,
+   "Pictish Celerity",
+   "CombatSpeedBuff",
+   5.0,
+   0.0,
+   60,
+   "Increases your attack speed by 5%."
+  ],
+  [
+   802025,
+   "Pictish Precision",
+   "ToHitBuff",
+   2.0,
+   0.0,
+   30,
+   "2% Accuracy bonus granted to the player for landing all spells, melee, and ranged attacks."
+  ],
+  [
+   802026,
+   "Withering of the Picts",
+   "ArmorAbsorptionDebuff",
+   2.0,
+   0.0,
+   30,
+   "Target's armor becomes 2% less effective for 30 sec."
+  ],
+  [
+   802027,
+   "Pictish Weakening",
+   "StrengthConstitutionDebuff",
+   15.0,
+   0.0,
+   60,
+   "Target's strength and constitution are reduced by 15."
+  ],
+  [
+   802029,
+   "Pictish Draining",
+   "OmniLifedrain",
+   0.0,
+   27.0,
+   0,
+   "Does 27.0 Body to the target. A portion of the damage is returned to the caster as health "
+  ],
+  [
+   802031,
+   "Pictish Clarity",
+   "PowerRegenBuff",
+   2.0,
+   0.0,
+   300,
+   "You regenerate 2 extra power."
+  ],
+  [
+   802032,
+   "Pictish Invigoration",
+   "EnduranceRegenBuff",
+   1.0,
+   0.0,
+   300,
+   "You regenerate 1 extra fatigue."
+  ],
+  [
+   802033,
+   "Pictish Draining",
+   "OmniLifedrain",
+   0.0,
+   36.0,
+   0,
+   "Does 36.0 Body to the target. A portion of the damage is returned to the caster as health "
+  ],
+  [
+   802034,
+   "Pictish Celerity",
+   "CombatSpeedBuff",
+   10.0,
+   0.0,
+   60,
+   "Increases your attack speed by 10%."
+  ],
+  [
+   802035,
+   "Pictish Precision",
+   "ToHitBuff",
+   4.0,
+   0.0,
+   30,
+   "4% Accuracy bonus granted to the player for landing all spells, melee, and ranged attacks."
+  ],
+  [
+   802036,
+   "Withering of the Picts",
+   "ArmorAbsorptionDebuff",
+   4.0,
+   0.0,
+   30,
+   "Target's armor becomes 4% less effective for 30 sec."
+  ],
+  [
+   802038,
+   "Pictish Weakening",
+   "StrengthConstitutionDebuff",
+   22.0,
+   0.0,
+   60,
+   "Target's strength and constitution are reduced by 22."
+  ],
+  [
+   802040,
+   "Pictish Draining",
+   "OmniLifedrain",
+   0.0,
+   45.0,
+   0,
+   "Does 45.0 Body to the target. A portion of the damage is returned to the caster as health "
+  ],
+  [
+   802042,
+   "Pictish Clarity",
+   "PowerRegenBuff",
+   2.0,
+   0.0,
+   300,
+   "You regenerate 2 extra power."
+  ],
+  [
+   802043,
+   "Pictish Invigoration",
+   "EnduranceRegenBuff",
+   1.0,
+   0.0,
+   300,
+   "You regenerate 1 extra fatigue."
+  ],
+  [
+   802044,
+   "Pictish Draining",
+   "OmniLifedrain",
+   0.0,
+   55.0,
+   0,
+   "Does 55.0 Body to the target. A portion of the damage is returned to the caster as health "
+  ],
+  [
+   802045,
+   "Pictish Celerity",
+   "CombatSpeedBuff",
+   15.0,
+   0.0,
+   60,
+   "Increases your attack speed by 15%."
+  ],
+  [
+   802046,
+   "Pictish Precision",
+   "ToHitBuff",
+   6.0,
+   0.0,
+   30,
+   "6% Accuracy bonus granted to the player for landing all spells, melee, and ranged attacks."
+  ],
+  [
+   802047,
+   "Withering of the Picts",
+   "ArmorAbsorptionDebuff",
+   6.0,
+   0.0,
+   30,
+   "Target's armor becomes 6% less effective for 30 sec."
+  ],
+  [
+   802048,
+   "Pictish Weakening",
+   "StrengthConstitutionDebuff",
+   29.0,
+   0.0,
+   60,
+   "Target's strength and constitution are reduced by 29."
+  ],
+  [
+   802083,
+   "Pictish Draining",
+   "OmniLifedrain",
+   0.0,
+   64.0,
+   0,
+   "Does 64.0 Body to the target. A portion of the damage is returned to the caster as health "
+  ],
+  [
+   802084,
+   "Shield of the Picts",
+   "BothAblativeArmor",
+   175.0,
+   50.0,
+   300,
+   "Target gains a temporary health buffer that absorbs 50% of the physical and magical damage"
+  ],
+  [
+   802085,
+   "Pictish Clarity",
+   "PowerRegenBuff",
+   10.0,
+   0.0,
+   0,
+   "You regenerate 2 extra power."
+  ],
+  [
+   802086,
+   "Pictish Invigoration",
+   "EnduranceRegenBuff",
+   3.0,
+   0.0,
+   300,
+   "You regenerate 1 extra fatigue."
+  ],
+  [
+   802087,
+   "Pictish Draining",
+   "OmniLifedrain",
+   0.0,
+   73.0,
+   0,
+   "Does 73.0 Body to the target. A portion of the damage is returned to the caster as health "
+  ],
+  [
+   802088,
+   "Pictish Celerity",
+   "CombatSpeedBuff",
+   20.0,
+   0.0,
+   60,
+   "Increases your attack speed by 20%."
+  ],
+  [
+   802089,
+   "Pictish Precision",
+   "ToHitBuff",
+   8.0,
+   0.0,
+   30,
+   "8% Accuracy bonus granted to the player for landing all spells, melee, and ranged attacks."
+  ],
+  [
+   802090,
+   "Withering of the Picts",
+   "ArmorAbsorptionDebuff",
+   10.0,
+   0.0,
+   30,
+   "Reduces the target's absorption (ABS) by 10%."
+  ],
+  [
+   802094,
+   "Pictish Clarity",
+   "PowerRegenBuff",
+   2.0,
+   0.0,
+   300,
+   "You regenerate 2 extra power."
+  ],
+  [
+   802095,
+   "Pictish Invigoration",
+   "EnduranceRegenBuff",
+   1.0,
+   0.0,
+   300,
+   "You regenerate 1 extra fatigue."
+  ],
+  [
+   802887,
+   "Cure Sight",
+   "CureNearsight",
+   0.0,
+   0.0,
+   0,
+   "Cure Nearsight And Silence."
+  ],
+  [
+   803289,
+   "Ultimate Supremacy",
+   "CombatSpeedBuff",
+   20.0,
+   0.0,
+   7200,
+   "Increases the target's combat speed. Also casts: Also casts: Function: stat enhancement En"
+  ],
+  [
+   803359,
+   "Haste of the Fallen",
+   "CombatSpeedBuff",
+   17.0,
+   0.0,
+   600,
+   "Increases your combat speed by 18%."
+  ],
+  [
+   803431,
+   "Frozen Boon",
+   "Heal",
+   -15.0,
+   0.0,
+   0,
+   "Heals the target for 15% health, power and fatigue."
+  ],
+  [
+   803502,
+   "Dark Direct Damage 2",
+   "DirectDamage",
+   0.0,
+   57.0,
+   0,
+   "Damages the target. Damage: Cold"
+  ],
+  [
+   803736,
+   "Light DD Proc 1",
+   "DirectDamage",
+   0.0,
+   41.0,
+   0,
+   "Does 41.0 Heat damage to the target."
+  ],
+  [
+   803738,
+   "Light DD Proc 3",
+   "DirectDamage",
+   0.0,
+   59.0,
+   0,
+   "Does 59.0 Heat damage to the target."
+  ],
+  [
+   803751,
+   "Ice DD Proc 2",
+   "DirectDamage",
+   0.0,
+   50.0,
+   0,
+   "Does 50.0 Cold damage to the target."
+  ],
+  [
+   803779,
+   "Protective Aura of Flame",
+   "DamageShield",
+   0.0,
+   3.3,
+   20,
+   "The target deals 3.3 Heat damage to enemies that hit them with a melee attack."
+  ],
+  [
+   803811,
+   "Elixir of Mending",
+   "HealthRegenBuff",
+   4.0,
+   0.0,
+   600,
+   "You regenerate 4 extra health."
+  ],
+  [
+   803814,
+   "Weak Elixir of Invigoration",
+   "EnduranceRegenBuff",
+   1.0,
+   0.0,
+   120,
+   "You regenerate 1 extra fatigue."
+  ],
+  [
+   803816,
+   "Impr. Elixir of Invigoration",
+   "EnduranceRegenBuff",
+   3.0,
+   0.0,
+   120,
+   "You regenerate 3 extra fatigue."
+  ],
+  [
+   803818,
+   "Weak Elixir of Clarity",
+   "PowerRegenBuff",
+   1.0,
+   0.0,
+   600,
+   "You regenerate 1 extra power."
+  ],
+  [
+   803835,
+   "Shadowrap",
+   "Bladeturn",
+   0.0,
+   0.0,
+   15,
+   "Creates a 'bubble' that absorbs the damage of a single melee hit."
+  ],
+  [
+   803837,
+   "Shadowrap",
+   "Bladeturn",
+   0.0,
+   0.0,
+   15,
+   "A 'bubble' that absorbs the damage of a single melee hit."
+  ],
+  [
+   803880,
+   "Weak Essence of Lethargy",
+   "CombatSpeedDebuff",
+   20.0,
+   0.0,
+   30,
+   "Target's attack speed reduced by 20%."
+  ],
+  [
+   803882,
+   "Weak Essence of Bloodfire",
+   "DirectDamageWithDebuff",
+   10.0,
+   142.8,
+   30,
+   "Does 142.8 Body damage and decreases the target's resistances to Body by 10%."
+  ],
+  [
+   803884,
+   "Aura of Defense",
+   "SpecArmorFactorBuff",
+   75.0,
+   0.0,
+   60,
+   "Increases your armor factor (AF) by 75."
+  ],
+  [
+   803885,
+   "Aura of Defense",
+   "SpecArmorFactorBuff",
+   75.0,
+   0.0,
+   60,
+   "Increases your armor factor (AF) by 75."
+  ],
+  [
+   803887,
+   "Instant Counter",
+   "DamageShield",
+   0.0,
+   5.1,
+   600,
+   "The target deals 5.1 Heat damage to enemies that hit them with a melee attack."
+  ],
+  [
+   805880,
+   "Forevermore",
+   "SummonElemental",
+   0.0,
+   0.0,
+   15,
+   "Summons an elemental spirit to attack the target."
+  ],
+  [
+   805881,
+   "Forevermore",
+   "SummonElemental",
+   0.0,
+   0.0,
+   15,
+   "Summons an elemental spirit to attack the target."
+  ],
+  [
+   805882,
+   "Forevermore",
+   "SummonElemental",
+   0.0,
+   0.0,
+   15,
+   "Summons an elemental spirit to attack the target."
+  ],
+  [
+   806923,
+   "Herbal Mending",
+   "Heal",
+   150.0,
+   0.0,
+   0,
+   "The target regains 150 hit points."
+  ],
+  [
+   806924,
+   "Herbal Regrowth",
+   "Heal",
+   250.0,
+   0.0,
+   0,
+   "The target regains 250 hit points."
+  ],
+  [
+   806925,
+   "Cure Poison",
+   "CurePoison",
+   0.0,
+   0.0,
+   0,
+   "All damage over time effects (such as poisons) are removed from you."
+  ],
+  [
+   806926,
+   "Cure Disease",
+   "CureDisease",
+   0.0,
+   0.0,
+   0,
+   "All disease effects are removed from you."
+  ],
+  [
+   806928,
+   "Speed of the Messenger",
+   "SpeedEnhancement",
+   140.0,
+   0.0,
+   600,
+   "Your speed is increased to 140% of normal."
+  ],
+  [
+   806951,
+   "Stealth Lore",
+   "StealthSkillBuff",
+   35.0,
+   0.0,
+   60,
+   "Your have a 35% increased chance to uncover hidden opponents. Your ability to stealth is a"
+  ],
+  [
+   806954,
+   "Atlantean Insight",
+   "ThrustResistDebuff",
+   15.0,
+   0.0,
+   15,
+   "Decreases the target's resistances to Thrust damage by 15%."
+  ],
+  [
+   806957,
+   "Magnanimous Aura",
+   "StyleAbsorbBuff",
+   50.0,
+   0.0,
+   300,
+   "Absorbs 75% style damage."
+  ],
+  [
+   806961,
+   "Celestial Healing",
+   "Heal",
+   -33.0,
+   0.0,
+   0,
+   "Heals target within view of the caster for 33% health."
+  ],
+  [
+   806964,
+   "Shared Might",
+   "AblativeArmor",
+   150.0,
+   20.0,
+   300,
+   "Target gains a temporary health buffer that absorbs 20% of the physical damage dealt, up t"
+  ],
+  [
+   806972,
+   "Scepter's Boon",
+   "AfHitsBuff",
+   -4.0,
+   0.0,
+   600,
+   "You gain a 4% bonus to armor and health."
+  ],
+  [
+   806973,
+   "Zahur's Vestment",
+   "HealingReceivedBuff",
+   10.0,
+   0.0,
+   600,
+   "Heals cast on you are 10% more effective."
+  ],
+  [
+   806974,
+   "Waters of life",
+   "HealingReceivedBuff",
+   10.0,
+   0.0,
+   600,
+   "Heals cast on you are 10% more effective."
+  ],
+  [
+   806981,
+   "Scarab Armor",
+   "CrushSlashThrustBuff",
+   3.0,
+   0.0,
+   0,
+   "Increases the target's resistance to Crush, Slash and Thrust damage by 3%."
+  ],
+  [
+   806984,
+   "Arcane Lore",
+   "LoreDebuff",
+   5.0,
+   0.0,
+   60,
+   "Target becomes 5% less effective at casting and resisting spells 5%. Reports target's prim"
+  ],
+  [
+   806987,
+   "Minions of Zo'Arkat",
+   "SummonElemental",
+   0.0,
+   0.0,
+   30,
+   "Summons an elemental spirit to attack the target."
+  ],
+  [
+   806988,
+   "Minions of Zo'Arkat",
+   "SummonElemental",
+   0.0,
+   0.0,
+   30,
+   "Summons an elemental spirit to attack the target."
+  ],
+  [
+   806989,
+   "Minions of Zo'Arkat",
+   "SummonElemental",
+   0.0,
+   0.0,
+   30,
+   "Summons an elemental spirit to attack the target."
+  ],
+  [
+   807422,
+   "Icy Swings",
+   "DamageAdd",
+   0.0,
+   1.0,
+   30,
+   "Target's melee attacks do additional damage."
+  ],
+  [
+   807423,
+   "Frozen Hands",
+   "Disarm",
+   0.0,
+   0.0,
+   2,
+   "Target drops their weapon and cannot use melee attacks."
+  ],
+  [
+   807424,
+   "Frozen Grasp",
+   "SpeedDecrease",
+   95.0,
+   0.0,
+   4,
+   "Target moves slower for the spell's duration. Also casts: Function: direct damage Damages "
+  ],
+  [
+   807426,
+   "Death's Door",
+   "MeleeCritBuff",
+   25.0,
+   0.0,
+   7,
+   "Target's chance to inflict critical melee damage increased."
+  ],
+  [
+   807570,
+   "Snowgrasp",
+   "SpeedDecrease",
+   35.0,
+   0.0,
+   11,
+   "Target moves slower for the spell's duration."
+  ],
+  [
+   807666,
+   "Speed Stasis",
+   "RandomBuffShear",
+   155.0,
+   0.0,
+   0,
+   "Destroys a positive enhancement on the target."
+  ],
+  [
+   807667,
+   "Multitasking",
+   "ResetQuickcast",
+   0.0,
+   0.0,
+   0,
+   "Resets your quick cast timer."
+  ],
+  [
+   807686,
+   "Critical Point",
+   "MeleeCritBuff",
+   10.0,
+   0.0,
+   12,
+   "Target's chance to inflict critical melee damage increased."
+  ],
+  [
+   807691,
+   "Frozen Bulwark",
+   "SpeedDecrease",
+   99.0,
+   0.0,
+   1,
+   "Target moves slower for the spell's duration."
+  ],
+  [
+   807706,
+   "Veteran",
+   "DamageReduction",
+   10.0,
+   0.0,
+   6,
+   "Reduces damage taken by 10% for 6 seconds."
+  ],
+  [
+   807722,
+   "Power Stasis",
+   "RandomBuffShear",
+   150.0,
+   0.0,
+   0,
+   "Destroys a positive enhancement on the target."
+  ],
+  [
+   807729,
+   "Freezing Shield",
+   "DamageReduction",
+   5.0,
+   0.0,
+   8,
+   "Reduces all damage taken by 5% for 8 seconds."
+  ],
+  [
+   807834,
+   "Magician's Curse",
+   "CastingSpeedDebuff",
+   75.0,
+   0.0,
+   25,
+   "Single target debuff that penalizes the casting time of enemy casters by 75% for 25 second"
+  ],
+  [
+   808681,
+   "Skin of the Picts",
+   "AblativeArmor",
+   125.0,
+   50.0,
+   300,
+   "Adds a shield to the recipient which will temporarily absorb some of the damage type speci"
+  ],
+  [
+   808682,
+   "Skin of the Picts",
+   "AblativeArmor",
+   75.0,
+   50.0,
+   300,
+   "Adds a shield to the recipient which will temporarily absorb some of the damage type speci"
+  ],
+  [
+   808683,
+   "Skin of the Picts",
+   "AblativeArmor",
+   50.0,
+   50.0,
+   300,
+   "Adds a shield to the recipient which will temporarily absorb some of the damage type speci"
+  ],
+  [
+   808684,
+   "Skin of the Picts",
+   "AblativeArmor",
+   35.0,
+   50.0,
+   300,
+   "Adds a shield to the recipient which will temporarily absorb some of the damage type speci"
+  ],
+  [
+   808685,
+   "Skin of the Picts",
+   "AblativeArmor",
+   25.0,
+   50.0,
+   300,
+   "Adds a shield to the recipient which will temporarily absorb some of the damage type speci"
+  ],
+  [
+   808704,
+   "Legendary Youth",
+   "HealAllOverTime",
+   7.0,
+   0.0,
+   30,
+   "You regenerate 7% health, endurance and power every 5 sec."
+  ],
+  [
+   808712,
+   "Bedazzlement",
+   "FumbleChanceDebuff",
+   15.0,
+   0.0,
+   30,
+   "Bedazzles target, causing it to suffer a 15% chance to miscast and a 15% chance to fumble "
+  ],
+  [
+   808713,
+   "Dazzler",
+   "FumbleChanceDebuff",
+   10.0,
+   0.0,
+   30,
+   "Bedazzles target, causing it to suffer a 10% chance to miscast and a 10% chance to fumble "
+  ],
+  [
+   808716,
+   "Inversion",
+   "Conversion",
+   50.0,
+   0.0,
+   20,
+   "50% of damage done to you by the next spell is converted to healing."
+  ],
+  [
+   808717,
+   "Silver Fire",
+   "OmniLifedrain",
+   0.0,
+   100.0,
+   0,
+   "Does 100.0 Body to the target. A portion of the damage is returned to the caster as health"
+  ],
+  [
+   808720,
+   "Arcane Bonds",
+   "DamageOverTime",
+   0.0,
+   30.0,
+   45,
+   "Target takes 30 Body damage every 4.999 seconds."
+  ],
+  [
+   808734,
+   "Unyielding Cold",
+   "DefensiveProc",
+   858734.0,
+   0.0,
+   300,
+   "Triggers the following spell with a 5% chance when being attacked."
+  ],
+  [
+   808737,
+   "Flame of Tartaros",
+   "OmniLifedrain",
+   0.0,
+   150.0,
+   0,
+   "Does 150.0 Spirit to the target. A portion of the damage is returned to the caster as heal"
+  ],
+  [
+   808739,
+   "Focused Malice",
+   "ArtifactAllStats",
+   25.0,
+   0.0,
+   20,
+   "You gain a 25% immunity to melee damage and a 25 bonus to all stats for 20 sec."
+  ],
+  [
+   808758,
+   "Dirge of Dodging",
+   "ToHitDebuff",
+   20.0,
+   0.0,
+   15,
+   "Target becomes disoriented for 15 sec. Reduces target's melee to-hit chance by 20%. Reduce"
+  ],
+  [
+   808776,
+   "Minor Water Breathing",
+   "WaterBreathing",
+   60.0,
+   0.0,
+   1800,
+   "Target can breathe underwater. The target may also be able to move faster than normal swim"
+  ],
+  [
+   808798,
+   "Silver Aura",
+   "DamageShield",
+   0.0,
+   6.1,
+   30,
+   "The target deals 6.1 Spirit damage to enemies that hit them with a melee attack."
+  ],
+  [
+   809428,
+   "Cure Poison",
+   "CurePoison",
+   0.0,
+   0.0,
+   0,
+   "All damage over time effects (such as poison) are removed from the target."
+  ],
+  [
+   809433,
+   "Silver Aura",
+   "DamageShield",
+   0.0,
+   6.1,
+   30,
+   "The target deals 6.1 Spirit damage to enemies that hit them with a melee attack."
+  ],
+  [
+   809600,
+   "Dismay",
+   "ArmorFactorDebuff",
+   60.0,
+   0.0,
+   30,
+   "Reduces the target's armor factor (AF) by 60 for 30 sec."
+  ],
+  [
+   809602,
+   "Illusory Blade",
+   "SummonElemental",
+   0.0,
+   0.0,
+   8,
+   "Summons an elemental spirit to attack the target."
+  ],
+  [
+   809603,
+   "Divine Light",
+   "OmniLifedrain",
+   0.0,
+   100.0,
+   0,
+   "Does 100.0 Essence to the target. A portion of the damage is returned to the caster as hea"
+  ],
+  [
+   809604,
+   "Divine Warmth",
+   "SpreadHeal",
+   100.0,
+   0.0,
+   0,
+   "Spreadheal for 100."
+  ],
+  [
+   809606,
+   "Induce Torpor",
+   "CombatSpeedDebuff",
+   50.0,
+   0.0,
+   25,
+   "Target's attack speed reduced by 50%."
+  ],
+  [
+   809608,
+   "Withering Backlash",
+   "EnduranceDrain",
+   60.0,
+   60.0,
+   0,
+   "60% endurance is stolen from the target and given to the caster."
+  ],
+  [
+   809614,
+   "Shroud of Protection",
+   "AllMagicResistsBuff",
+   30.0,
+   0.0,
+   20,
+   "Increases the target's resistance to All Magic damage by 30%."
+  ],
+  [
+   809615,
+   "Illusory Mace",
+   "SummonElemental",
+   0.0,
+   0.0,
+   8,
+   "Summons an elemental spirit to attack the target."
+  ],
+  [
+   809616,
+   "Virulence",
+   "DefensiveProc",
+   859616.0,
+   0.0,
+   120,
+   "Triggers the following spell with a 10% chance when being attacked."
+  ],
+  [
+   809654,
+   "Irritating Wisp",
+   "SummonElemental",
+   0.0,
+   0.0,
+   120,
+   "Summons an elemental spirit to attack the target."
+  ],
+  [
+   809656,
+   "Catastrophic Bolt",
+   "Bolt",
+   0.0,
+   200.0,
+   0,
+   "A magical bolt shoots toward the target, exploding on impact for 200.0 Essence damage. Can"
+  ],
+  [
+   809658,
+   "Mephitic Strike",
+   "DirectDamage",
+   0.0,
+   115.0,
+   0,
+   "Does 150.0 Essence damage to the target."
+  ],
+  [
+   809662,
+   "Purifying Winds",
+   "HealOverTime",
+   82.0,
+   0.0,
+   14,
+   "You regenerate 82 health every 1.999 sec."
+  ],
+  [
+   809664,
+   "Celestial Sheath",
+   "Conversion",
+   10.0,
+   0.0,
+   30,
+   "10% of any damage done to you by the next spell is converted to healing."
+  ],
+  [
+   809715,
+   "Atlantean Insight",
+   "SlashResistDebuff",
+   15.0,
+   0.0,
+   15,
+   "Decreases the target's resistances to Slash damage by 15%."
+  ],
+  [
+   809719,
+   "Impeding Toxin",
+   "DamageSpeedDecrease",
+   15.0,
+   65.0,
+   10,
+   "The target is slowed by 15%. Does 65.0 Essence damage to the target."
+  ],
+  [
+   809720,
+   "Mephitic Cloud",
+   "Disease",
+   0.0,
+   0.0,
+   20,
+   "Inflicts a wasting disease on the target that slows target by 15%, reduces its strength by"
+  ],
+  [
+   809723,
+   "Swarm of Insects",
+   "FumbleChanceDebuff",
+   50.0,
+   0.0,
+   10,
+   "Increase target's fumble chance by 50%."
+  ],
+  [
+   809734,
+   "Insidious Plague",
+   "SummonElemental",
+   0.0,
+   0.0,
+   2,
+   "Summons an elemental spirit to attack the target."
+  ],
+  [
+   810184,
+   "Transpose Essence",
+   "PowerTransfer",
+   75.0,
+   0.0,
+   0,
+   "Transfers 75 power from the caster to the target."
+  ],
+  [
+   810185,
+   "Underling's Might",
+   "StrengthBuff",
+   50.0,
+   0.0,
+   600,
+   "Increases the target's strength by 50."
+  ],
+  [
+   810335,
+   "Skill of the Dragon (Critical",
+   "SpecSkillBuff",
+   10.0,
+   0.0,
+   60,
+   "Increases your Critical by 10%."
+  ],
+  [
+   810337,
+   "Skill of the Dragon (Scythe)",
+   "SpecSkillBuff",
+   10.0,
+   0.0,
+   60,
+   "Increases your Scythe by 10%."
+  ],
+  [
+   810532,
+   "Bodolf's Fire",
+   "Conversion",
+   100.0,
+   0.0,
+   10,
+   "A portion of any damage done to the target is converted to heal the target instead."
+  ],
+  [
+   810533,
+   "Sayri's Fire",
+   "Conversion",
+   100.0,
+   0.0,
+   10,
+   "A portion of any damage done to the target is converted to heal the target instead."
+  ],
+  [
+   810555,
+   "Illusory Blade",
+   "SummonElemental",
+   0.0,
+   0.0,
+   8,
+   "Summons an elemental spirit to attack the target."
+  ],
+  [
+   810556,
+   "Illusory Hammer",
+   "SummonElemental",
+   0.0,
+   0.0,
+   8,
+   "Summons an elemental spirit to attack the target."
+  ],
+  [
+   810557,
+   "Illusory Blade",
+   "SummonElemental",
+   0.0,
+   0.0,
+   8,
+   "Summons an elemental spirit to attack the target."
+  ],
+  [
+   810558,
+   "Illusory Mace",
+   "SummonElemental",
+   0.0,
+   0.0,
+   8,
+   "Summons an elemental spirit to attack the target."
+  ],
+  [
+   810892,
+   "Warrior's Bane",
+   "DamageOverTime",
+   0.0,
+   50.0,
+   20,
+   "Inflicts damage to the target repeatedly over a given time period."
+  ],
+  [
+   810900,
+   "Warrior's Bane",
+   "DamageOverTime",
+   0.0,
+   50.0,
+   20,
+   "Target takes 50 Energy damage every 4.000 seconds."
+  ],
+  [
+   810910,
+   "Withered Vitality",
+   "StrengthConstitutionDebuff",
+   12.0,
+   0.0,
+   60,
+   "Target's strength and constitution are reduced by 12."
+  ],
+  [
+   811083,
+   "King's Shield",
+   "CrushSlashThrustBuff",
+   5.0,
+   0.0,
+   0,
+   "Increases the target's resistance to Crush, Slash and Thrust damage by 5%."
+  ],
+  [
+   811670,
+   "Gift of Health",
+   "ConstitutionBuff",
+   14.0,
+   0.0,
+   1200,
+   "Increases your constitution by 14."
+  ],
+  [
+   811790,
+   "Dulling Embrace",
+   "EnduranceDrain",
+   10.0,
+   10.0,
+   0,
+   "10% endurance is stolen from the target and given to the caster."
+  ],
+  [
+   811831,
+   "Call of the Raven",
+   "FumbleChanceDebuff",
+   10.0,
+   0.0,
+   30,
+   "Increase target's fumble chance by 10%."
+  ],
+  [
+   811966,
+   "Hib Guild Proc 10",
+   "DirectDamage",
+   0.0,
+   20.0,
+   0,
+   "Does 20.0 Matter damage to the target."
+  ],
+  [
+   811967,
+   "Hib Guild Proc 15",
+   "DirectDamage",
+   0.0,
+   30.0,
+   0,
+   "Does 30.0 Matter damage to the target."
+  ],
+  [
+   811968,
+   "Hib Guild Proc 20",
+   "DirectDamage",
+   0.0,
+   40.0,
+   0,
+   "Does 40.0 Matter damage to the target."
+  ],
+  [
+   811969,
+   "Hib Guild Proc 25",
+   "DirectDamage",
+   0.0,
+   50.0,
+   0,
+   "Does 50.0 Matter damage to the target."
+  ],
+  [
+   811970,
+   "Mauler Guild Proc 10",
+   "DirectDamage",
+   0.0,
+   20.0,
+   0,
+   "Does 20.0 Energy damage to the target."
+  ],
+  [
+   811971,
+   "Mauler Guild Proc 15",
+   "DirectDamage",
+   0.0,
+   30.0,
+   0,
+   "Does 30.0 Energy damage to the target."
+  ],
+  [
+   811972,
+   "Mauler Guild Proc 20",
+   "DirectDamage",
+   0.0,
+   40.0,
+   0,
+   "Does 40.0 Energy damage to the target."
+  ],
+  [
+   811973,
+   "Mauler Guild Proc 25",
+   "DirectDamage",
+   0.0,
+   50.0,
+   0,
+   "Does 50.0 Energy damage to the target."
+  ],
+  [
+   811989,
+   "Earth Blast",
+   "DirectDamage",
+   0.0,
+   331.0,
+   0,
+   "Does 331.5 Energy damage to the target."
+  ],
+  [
+   812205,
+   "Flames of the Infernal",
+   "DamageShield",
+   0.0,
+   5.1,
+   20,
+   "The target deals 5.1 Heat damage to enemies that hit them with a melee attack."
+  ],
+  [
+   812206,
+   "Bargain with the Infernal",
+   "Heal",
+   230.0,
+   0.0,
+   0,
+   "The target regains 230 hit points."
+  ],
+  [
+   812209,
+   "Demon's Speed",
+   "CombatSpeedBuff",
+   20.0,
+   0.0,
+   60,
+   "Increases your combat speed by 20%."
+  ],
+  [
+   812213,
+   "Dark Embrace",
+   "HealthRegenBuff",
+   52.0,
+   0.0,
+   20,
+   "You regenerate 52 extra health."
+  ],
+  [
+   812214,
+   "Demon's Strength",
+   "DamageAdd",
+   0.0,
+   11.3,
+   600,
+   "Your melee attacks do additional 11.3 Matter damage."
+  ],
+  [
+   812224,
+   "Rune DD Proc 7",
+   "DirectDamage",
+   0.0,
+   95.0,
+   0,
+   "Does 95.0 Heat damage to the target."
+  ],
+  [
+   812227,
+   "Hag's Caress",
+   "Stun",
+   0.0,
+   0.0,
+   10,
+   "The target is stunned and cannot take any actions."
+  ],
+  [
+   812228,
+   "Icy Binds",
+   "Stun",
+   0.0,
+   0.0,
+   10,
+   "The target is stunned and cannot take any actions."
+  ],
+  [
+   812229,
+   "Nature's Grasp",
+   "Stun",
+   0.0,
+   0.0,
+   10,
+   "The target is stunned and cannot take any actions."
+  ],
+  [
+   812905,
+   "Gjalpinulva Frost AE DD",
+   "DirectDamage",
+   0.0,
+   75.0,
+   0,
+   "Does 75.0 Cold damage to the target."
+  ],
+  [
+   812906,
+   "Cuuldurach Spirit AE DD",
+   "DirectDamage",
+   0.0,
+   75.0,
+   0,
+   "Does 75.0 Spirit damage to the target."
+  ],
+  [
+   812910,
+   "Boon of the Realm",
+   "Heal",
+   -10.0,
+   0.0,
+   0,
+   "Heals the target for 10% health, power and fatigue."
+  ],
+  [
+   812913,
+   "Mid Archer Omni Drain",
+   "OmniLifedrain",
+   0.0,
+   100.0,
+   0,
+   "Does 100.0 Body to the target. A portion of the damage is returned to the caster as health"
+  ],
+  [
+   812914,
+   "Hib Archer Omni Drain",
+   "OmniLifedrain",
+   0.0,
+   100.0,
+   0,
+   "Does 100.0 Body to the target. A portion of the damage is returned to the caster as health"
+  ],
+  [
+   812920,
+   "Wither Defenses",
+   "ArmorFactorDebuff",
+   40.0,
+   0.0,
+   30,
+   "Reduces the target's armor factor (AF) by 40 for 30 sec."
+  ],
+  [
+   812925,
+   "Perfectly Balanced",
+   "ThrustResistDebuff",
+   20.0,
+   0.0,
+   15,
+   "Decreases the target's resistances to Thrust damage by 20%."
+  ],
+  [
+   812927,
+   "Perfectly Balanced",
+   "SlashResistDebuff",
+   20.0,
+   0.0,
+   15,
+   "Decreases the target's resistances to Slash damage by 20%."
+  ],
+  [
+   812928,
+   "Perfectly Balanced",
+   "ThrustResistDebuff",
+   20.0,
+   0.0,
+   15,
+   "Decreases the target's resistances to Thrust damage by 20%."
+  ],
+  [
+   812929,
+   "Perfectly Balanced",
+   "CrushResistDebuff",
+   20.0,
+   0.0,
+   15,
+   "Decreases the target's resistances to Crush damage by 20%."
+  ],
+  [
+   812930,
+   "Perfectly Balanced",
+   "SlashResistDebuff",
+   20.0,
+   0.0,
+   15,
+   "Decreases the target's resistances to Slash damage by 20%."
+  ],
+  [
+   812931,
+   "Perfectly Balanced",
+   "ThrustResistDebuff",
+   20.0,
+   0.0,
+   15,
+   "Decreases the target's resistances to Thrust damage by 20%."
+  ],
+  [
+   812932,
+   "Perfectly Balanced",
+   "CrushResistDebuff",
+   20.0,
+   0.0,
+   15,
+   "Decreases the target's resistances to Crush damage by 20%."
+  ],
+  [
+   812933,
+   "Confound",
+   "FumbleChanceDebuff",
+   5.0,
+   0.0,
+   15,
+   "A magical attack which causes the enemy to fumble their attacks while increasing your chan"
+  ],
+  [
+   812934,
+   "Confound",
+   "FumbleChanceDebuff",
+   5.0,
+   0.0,
+   15,
+   "A magical attack which causes the enemy to fumble their attacks while increasing your chan"
+  ],
+  [
+   812935,
+   "Confound",
+   "FumbleChanceDebuff",
+   5.0,
+   0.0,
+   15,
+   "A magical attack which causes the enemy to fumble their attacks while increasing your chan"
+  ],
+  [
+   812936,
+   "Sapped Breath",
+   "EnduranceDrain",
+   25.0,
+   25.0,
+   0,
+   "The target loses 25 endurance."
+  ],
+  [
+   812937,
+   "Sapped Breath",
+   "EnduranceDrain",
+   25.0,
+   25.0,
+   0,
+   "The target loses 25 endurance."
+  ],
+  [
+   812938,
+   "Sapped Breath",
+   "EnduranceDrain",
+   25.0,
+   25.0,
+   0,
+   "The target loses 25 endurance."
+  ],
+  [
+   812939,
+   "Withered Assault",
+   "CombatSpeedDebuff",
+   31.0,
+   0.0,
+   15,
+   "Target's attack speed reduced by 31%."
+  ],
+  [
+   812941,
+   "Withered Assault",
+   "CombatSpeedDebuff",
+   31.0,
+   0.0,
+   15,
+   "Target's attack speed reduced by 31%."
+  ],
+  [
+   812994,
+   "Dragonbane",
+   "DirectDamage",
+   0.0,
+   100.0,
+   0,
+   "Damages the target. Damage: Essence"
+  ],
+  [
+   812996,
+   "Glimmer DD Proc 7",
+   "DirectDamage",
+   0.0,
+   95.0,
+   0,
+   "Does 95.0 Spirit damage to the target."
+  ],
+  [
+   813779,
+   "Kinetic Reverberation",
+   "DamageReflection",
+   10.0,
+   0.0,
+   30,
+   "Returns 10% damage."
+  ],
+  [
+   813793,
+   "Astral Shield",
+   "BothAblativeArmor",
+   150.0,
+   50.0,
+   600,
+   "Target gains a temporary health buffer that absorbs 50% of the physical and magical damage"
+  ],
+  [
+   813794,
+   "Astral Blessing",
+   "Heal",
+   -10.0,
+   0.0,
+   0,
+   "Heals the target for 10% health, power and fatigue."
+  ],
+  [
+   813795,
+   "Astral Omni Drain",
+   "OmniLifedrain",
+   0.0,
+   100.0,
+   0,
+   "Does 100.0 Essence to the target. A portion of the damage is returned to the caster as hea"
+  ],
+  [
+   813796,
+   "Astral DD Proc 8",
+   "DirectDamage",
+   0.0,
+   150.0,
+   0,
+   "Does 150.0 Essence damage to the target."
+  ],
+  [
+   813797,
+   "Constellation Collective",
+   "PowerHeal",
+   -50.0,
+   0.0,
+   0,
+   "The target regains 50% power points."
+  ],
+  [
+   813799,
+   "Astral Solace",
+   "HealAllOverTime",
+   4.0,
+   0.0,
+   30,
+   "You regenerate 4% health, endurance and power every 5 sec."
+  ],
+  [
+   814871,
+   "Wither Defenses",
+   "ArmorFactorDebuff",
+   100.0,
+   0.0,
+   30,
+   "Reduces the target's armor factor (AF) by 100 for 30 sec."
+  ],
+  [
+   814912,
+   "Strong Elixir of Power",
+   "PowerHeal",
+   90.0,
+   0.0,
+   0,
+   "Replenishes the target's power pool."
+  ],
+  [
+   814985,
+   "Call Zarees",
+   "SummonElemental",
+   0.0,
+   0.0,
+   120,
+   "Summons an elemental spirit to attack the target."
+  ],
+  [
+   814986,
+   "Call Zarees",
+   "SummonElemental",
+   0.0,
+   0.0,
+   120,
+   "Summons an elemental spirit to attack the target."
+  ],
+  [
+   814987,
+   "Shield of the Nether",
+   "BothAblativeArmor",
+   200.0,
+   50.0,
+   600,
+   "Target gains a temporary health buffer that absorbs 50% of the physical and magical damage"
+  ],
+  [
+   815147,
+   "Draught of Deftness",
+   "AcuityBuff",
+   50.0,
+   0.0,
+   1200,
+   "Enhances the target's listed stat(s). Also casts: Also casts: Function: improved stat enha"
+  ],
+  [
+   816742,
+   "Hypothermia",
+   "Disease",
+   0.0,
+   0.0,
+   10,
+   "Inflicts a wasting disease on the target that slows target by 15%, reduces its strength by"
+  ],
+  [
+   816743,
+   "Gift of Tartaros",
+   "Lifedrain",
+   -70,
+   70.0,
+   0,
+   "The target takes 70.5 Body damage and the attacker is healed for 70% of the damage dealt."
+  ],
+  [
+   816745,
+   "Last Chance",
+   "SpeedDecrease",
+   40.0,
+   0.0,
+   6,
+   "The target is slowed by 40%."
+  ],
+  [
+   816790,
+   "Alb Guild Proc 10",
+   "DirectDamage",
+   0.0,
+   20.0,
+   0,
+   "Does 20.0 Heat damage to the target."
+  ],
+  [
+   816791,
+   "Alb Guild Proc 15",
+   "DirectDamage",
+   0.0,
+   30.0,
+   0,
+   "Does 30.0 Heat damage to the target."
+  ],
+  [
+   816792,
+   "Alb Guild Proc 20",
+   "DirectDamage",
+   0.0,
+   40.0,
+   0,
+   "Does 40.0 Heat damage to the target."
+  ],
+  [
+   816793,
+   "Alb Guild Proc 25",
+   "DirectDamage",
+   0.0,
+   50.0,
+   0,
+   "Does 50.0 Heat damage to the target."
+  ],
+  [
+   816795,
+   "Mid Guild Proc 10",
+   "DirectDamage",
+   0.0,
+   20.0,
+   0,
+   "Does 20.0 Cold damage to the target."
+  ],
+  [
+   816796,
+   "Mid Guild Proc 15",
+   "DirectDamage",
+   0.0,
+   30.0,
+   0,
+   "Does 30.0 Cold damage to the target."
+  ],
+  [
+   816797,
+   "Mid Guild Proc 20",
+   "DirectDamage",
+   0.0,
+   40.0,
+   0,
+   "Does 40.0 Cold damage to the target."
+  ],
+  [
+   816798,
+   "Mid Guild Proc 25",
+   "DirectDamage",
+   0.0,
+   50.0,
+   0,
+   "Does 50.0 Cold damage to the target."
+  ]
+ ],
+ "fixed": [
+  [
+   802092,
+   "Item Effect (2092)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "AblativeArmor",
+     "BothAblativeArmor"
+    ]
+   }
+  ],
+  [
+   802093,
+   "Omni-Lifedrain (2093)",
+   "OfflineItemEffects",
+   {
+    "LifeDrainReturn": [
+     100,
+     20
+    ],
+    "ResurrectMana": [
+     60,
+     100
+    ],
+    "ResurrectHealth": [
+     40,
+     100
+    ]
+   }
+  ],
+  [
+   802849,
+   "Boon Of Kings (2849)",
+   "OfflineItemEffects",
+   {
+    "Radius": [
+     0,
+     1500
+    ]
+   }
+  ],
+  [
+   803403,
+   "Ablativearmor (3403)",
+   "OfflineToANamedDrops",
+   {
+    "Type": [
+     "AblativeArmor",
+     "MagicAblativeArmor"
+    ],
+    "CastTime": [
+     0.0,
+     3.0
+    ]
+   }
+  ],
+  [
+   803419,
+   "Melee Absorption Debuff (3419)",
+   "OfflineBountycraft",
+   {
+    "Radius": [
+     0,
+     150
+    ]
+   }
+  ],
+  [
+   803423,
+   "Item Effect (3423)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "AblativeArmor",
+     "BothAblativeArmor"
+    ]
+   }
+  ],
+  [
+   803429,
+   "Ablativearmor (3429)",
+   "OfflineBountycraft",
+   {
+    "Type": [
+     "AblativeArmor",
+     "BothAblativeArmor"
+    ]
+   }
+  ],
+  [
+   803478,
+   "Ablativearmor (3478)",
+   "OfflineBountycraft",
+   {
+    "Type": [
+     "AblativeArmor",
+     "BothAblativeArmor"
+    ]
+   }
+  ],
+  [
+   803482,
+   "Heal (3482)",
+   "OfflineBountycraft",
+   {
+    "Radius": [
+     0,
+     500
+    ]
+   }
+  ],
+  [
+   803483,
+   "Resistance Enhancement (3483)",
+   "OfflineBountycraft",
+   {
+    "CastTime": [
+     0.0,
+     3.0
+    ]
+   }
+  ],
+  [
+   803485,
+   "Heal All Over Time (3485)",
+   "OfflineBountycraft",
+   {
+    "CastTime": [
+     0.0,
+     2.0
+    ]
+   }
+  ],
+  [
+   803685,
+   "Ablativearmor (3685)",
+   "OfflineToANamedDrops",
+   {
+    "Type": [
+     "AblativeArmor",
+     "BothAblativeArmor"
+    ]
+   }
+  ],
+  [
+   803774,
+   "Direct Damage (3774)",
+   "OfflineToANamedDrops",
+   {
+    "Radius": [
+     0,
+     350
+    ]
+   }
+  ],
+  [
+   803775,
+   "Direct Damage (3775)",
+   "OfflineToANamedDrops",
+   {
+    "Radius": [
+     0,
+     350
+    ]
+   }
+  ],
+  [
+   803850,
+   "Shield (3850)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "AblativeArmor",
+     "SpecArmorFactorBuff"
+    ],
+    "Damage": [
+     50.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   803851,
+   "Shield (3851)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "AblativeArmor",
+     "SpecArmorFactorBuff"
+    ],
+    "Damage": [
+     50.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   803852,
+   "Shield (3852)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "AblativeArmor",
+     "SpecArmorFactorBuff"
+    ],
+    "Damage": [
+     50.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   806087,
+   "Heal (6087)",
+   "DR-209 live epic sets",
+   {
+    "Radius": [
+     0,
+     3000
+    ]
+   }
+  ],
+  [
+   806174,
+   "Dmg-Over-Time (6174)",
+   "DR-209 live epic sets",
+   {
+    "Radius": [
+     0,
+     250
+    ]
+   }
+  ],
+  [
+   806968,
+   "Boon Of Kings (6968)",
+   "OfflineItemEffects",
+   {
+    "Radius": [
+     0,
+     1500
+    ]
+   }
+  ],
+  [
+   807709,
+   "Lifedrain (7709)",
+   "OfflineBountycraft",
+   {
+    "DamageType": [
+     0,
+     11
+    ]
+   }
+  ],
+  [
+   807713,
+   "Direct Damage (7713)",
+   "OfflineBountycraft",
+   {
+    "DamageType": [
+     0,
+     11
+    ]
+   }
+  ],
+  [
+   807824,
+   "Direct Damage (7824)",
+   "OfflineToANamedDrops",
+   {
+    "DamageType": [
+     0,
+     12
+    ]
+   }
+  ],
+  [
+   808735,
+   "Omni-Lifedrain (8735)",
+   "OfflineItemEffects",
+   {
+    "LifeDrainReturn": [
+     35,
+     7
+    ],
+    "ResurrectMana": [
+     21,
+     100
+    ],
+    "ResurrectHealth": [
+     14,
+     100
+    ]
+   }
+  ],
+  [
+   809510,
+   "Direct Damage (9510)",
+   "OfflineBountycraft",
+   {
+    "DamageType": [
+     0,
+     14
+    ]
+   }
+  ],
+  [
+   809577,
+   "Direct Damage (9577)",
+   "OfflineBountycraft",
+   {
+    "Radius": [
+     0,
+     250
+    ],
+    "DamageType": [
+     0,
+     13
+    ]
+   }
+  ],
+  [
+   810166,
+   "Shield (10166)",
+   "OfflineToANamedDrops",
+   {
+    "Type": [
+     "BaseArmorFactorBuff",
+     "SpecArmorFactorBuff"
+    ],
+    "Damage": [
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   810167,
+   "Shield (10167)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "AblativeArmor",
+     "SpecArmorFactorBuff"
+    ],
+    "Damage": [
+     50.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   810168,
+   "Shield (10168)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "AblativeArmor",
+     "SpecArmorFactorBuff"
+    ],
+    "Damage": [
+     50.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   810181,
+   "Improved Stat Decrease (10181)",
+   "OfflineToANamedDrops",
+   {
+    "Radius": [
+     0,
+     250
+    ]
+   }
+  ],
+  [
+   810463,
+   "Shield (10463)",
+   "OfflineToANamedDrops",
+   {
+    "Type": [
+     "BaseArmorFactorBuff",
+     "SpecArmorFactorBuff"
+    ],
+    "Damage": [
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   810850,
+   "Shield (10850)",
+   "OfflineToANamedDrops",
+   {
+    "Type": [
+     "BaseArmorFactorBuff",
+     "SpecArmorFactorBuff"
+    ],
+    "Damage": [
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   811090,
+   "Direct Damage (11090)",
+   "OfflineItemEffects",
+   {
+    "CastTime": [
+     0.0,
+     2.0
+    ]
+   }
+  ],
+  [
+   811985,
+   "Item Effect (11985)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "AblativeArmor",
+     "BothAblativeArmor"
+    ]
+   }
+  ],
+  [
+   811986,
+   "Item Effect (11986)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "AblativeArmor",
+     "BothAblativeArmor"
+    ]
+   }
+  ],
+  [
+   811987,
+   "Item Effect (11987)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "AblativeArmor",
+     "BothAblativeArmor"
+    ]
+   }
+  ],
+  [
+   812051,
+   "Direct Damage (12051)",
+   "OfflineToANamedDrops",
+   {
+    "DamageType": [
+     0,
+     12
+    ]
+   }
+  ],
+  [
+   812202,
+   "Shield (12202)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "AblativeArmor",
+     "SpecArmorFactorBuff"
+    ],
+    "Damage": [
+     50.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   812210,
+   "Improved Stat Enhancement (12210)",
+   "OfflineBountycraft",
+   {
+    "CastTime": [
+     3.0,
+     2.0
+    ]
+   }
+  ],
+  [
+   812911,
+   "Item Effect (12911)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "AblativeArmor",
+     "MagicAblativeArmor"
+    ]
+   }
+  ],
+  [
+   812912,
+   "Omni-Lifedrain (12912)",
+   "OfflineItemEffects",
+   {
+    "LifeDrainReturn": [
+     100,
+     20
+    ],
+    "ResurrectMana": [
+     60,
+     100
+    ],
+    "ResurrectHealth": [
+     40,
+     100
+    ]
+   }
+  ],
+  [
+   812921,
+   "Omni-Lifedrain (12921)",
+   "OfflineItemEffects",
+   {
+    "LifeDrainReturn": [
+     100,
+     20
+    ],
+    "ResurrectMana": [
+     60,
+     100
+    ],
+    "ResurrectHealth": [
+     40,
+     100
+    ]
+   }
+  ],
+  [
+   812922,
+   "Omni-Lifedrain (12922)",
+   "OfflineItemEffects",
+   {
+    "LifeDrainReturn": [
+     100,
+     20
+    ],
+    "ResurrectMana": [
+     60,
+     100
+    ],
+    "ResurrectHealth": [
+     40,
+     100
+    ]
+   }
+  ],
+  [
+   812923,
+   "Omni-Lifedrain (12923)",
+   "OfflineItemEffects",
+   {
+    "LifeDrainReturn": [
+     100,
+     20
+    ],
+    "ResurrectMana": [
+     60,
+     100
+    ],
+    "ResurrectHealth": [
+     40,
+     100
+    ]
+   }
+  ],
+  [
+   813417,
+   "Item Effect (13417)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "AblativeArmor",
+     "BothAblativeArmor"
+    ]
+   }
+  ],
+  [
+   813784,
+   "Dmg-Over-Time (13784)",
+   "OfflineToANamedDrops",
+   {
+    "DamageType": [
+     0,
+     12
+    ]
+   }
+  ],
+  [
+   816657,
+   "Direct Damage (16657)",
+   "OfflineToANamedDrops",
+   {
+    "Radius": [
+     0,
+     350
+    ]
+   }
+  ]
+ ],
+ "differs, not changed": [
+  [
+   802093,
+   "Omni-Lifedrain (2093)",
+   "OfflineItemEffects",
+   {
+    "Value": [
+     -100.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   802339,
+   "Resistance Enhancement (2339)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "AllMeleeResistsBuff",
+     "CrushSlashThrustBuff"
+    ],
+    "DamageType": [
+     0,
+     3
+    ]
+   }
+  ],
+  [
+   802849,
+   "Boon Of Kings (2849)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "BaseArmorFactorBuff",
+     "AfHitsBuff"
+    ],
+    "Value": [
+     50.0,
+     -4.0
+    ],
+    "Duration": [
+     30,
+     5
+    ],
+    "Target": [
+     "Group",
+     "Self"
+    ],
+    "Range": [
+     1500,
+     0
+    ]
+   }
+  ],
+  [
+   803371,
+   "Boon Of Kings (3371)",
+   "OfflineBountycraft",
+   {
+    "Value": [
+     -15.0,
+     -6.0
+    ]
+   }
+  ],
+  [
+   803464,
+   "Boon Of Kings (3464)",
+   "OfflineBountycraft",
+   {
+    "Value": [
+     -5.0,
+     -4.0
+    ]
+   }
+  ],
+  [
+   805887,
+   "Loyal Elemental",
+   "DR-216",
+   {
+    "DamageType": [
+     12,
+     0
+    ]
+   }
+  ],
+  [
+   806083,
+   "Plague Ward",
+   "DR-216",
+   {
+    "Frequency": [
+     10,
+     1000
+    ]
+   }
+  ],
+  [
+   806930,
+   "Speed Enhancement (6930)",
+   "OfflineItemEffects",
+   {
+    "DamageType": [
+     10,
+     0
+    ]
+   }
+  ],
+  [
+   806962,
+   "Raise Dead (6962)",
+   "OfflineItemEffects",
+   {
+    "Range": [
+     0,
+     1500
+    ]
+   }
+  ],
+  [
+   806966,
+   "Resistance Enhancement (6966)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "AllMeleeResistsBuff",
+     "CrushSlashThrustBuff"
+    ],
+    "DamageType": [
+     0,
+     3
+    ]
+   }
+  ],
+  [
+   806968,
+   "Boon Of Kings (6968)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "BaseArmorFactorBuff",
+     "AfHitsBuff"
+    ],
+    "Value": [
+     50.0,
+     -5.0
+    ],
+    "Duration": [
+     30,
+     5
+    ],
+    "Target": [
+     "Group",
+     "Self"
+    ],
+    "Range": [
+     1500,
+     0
+    ]
+   }
+  ],
+  [
+   808705,
+   "Heal All Over Time (8705)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "HealOverTime",
+     "HealAllOverTime"
+    ],
+    "Value": [
+     80.0,
+     4.0
+    ]
+   }
+  ],
+  [
+   808735,
+   "Omni-Lifedrain (8735)",
+   "OfflineItemEffects",
+   {
+    "Value": [
+     -35.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   808753,
+   "Improved Stat Decrease (8753)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "StrengthConstitutionDebuff",
+     "DexterityQuicknessDebuff"
+    ],
+    "Value": [
+     12.0,
+     0
+    ]
+   }
+  ],
+  [
+   808759,
+   "Heal (8759)",
+   "OfflineItemEffects",
+   {
+    "Value": [
+     25.0,
+     -25.0
+    ],
+    "Range": [
+     0,
+     1500
+    ]
+   }
+  ],
+  [
+   808760,
+   "Replenish Power (8760)",
+   "OfflineItemEffects",
+   {
+    "Range": [
+     0,
+     1500
+    ]
+   }
+  ],
+  [
+   808764,
+   "Offensive Proc (8764)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "Disarm",
+     "OffensiveProc"
+    ],
+    "Value": [
+     0.0,
+     858764.0
+    ],
+    "Duration": [
+     4,
+     600
+    ],
+    "Target": [
+     "Enemy",
+     "Self"
+    ],
+    "Range": [
+     250,
+     0
+    ],
+    "Frequency": [
+     0,
+     500
+    ],
+    "DamageType": [
+     10,
+     0
+    ]
+   }
+  ],
+  [
+   808767,
+   "Item Effect (8767)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "ToHitDebuff",
+     "DamageOverTime"
+    ],
+    "Value": [
+     10.0,
+     0.0
+    ],
+    "Damage": [
+     0.0,
+     20.0
+    ],
+    "Frequency": [
+     0,
+     50
+    ]
+   }
+  ],
+  [
+   810163,
+   "Endurance Heal (10163)",
+   "OfflineToANamedDrops",
+   {
+    "Value": [
+     20.0,
+     -20.0
+    ]
+   }
+  ],
+  [
+   810164,
+   "Endurance Heal (10164)",
+   "OfflineToANamedDrops",
+   {
+    "Value": [
+     20.0,
+     -20.0
+    ]
+   }
+  ],
+  [
+   810535,
+   "Castingspeeddebuff (10535)",
+   "OfflineBountycraft",
+   {
+    "CastTime": [
+     3.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   811085,
+   "Item Effect (11085)",
+   "OfflineItemEffects",
+   {
+    "Target": [
+     "Group",
+     "Self"
+    ]
+   }
+  ],
+  [
+   812901,
+   "Resistance Enhancement (12901)",
+   "OfflineItemEffects",
+   {
+    "Type": [
+     "AllMeleeResistsBuff",
+     "CrushSlashThrustBuff"
+    ],
+    "DamageType": [
+     0,
+     3
+    ]
+   }
+  ],
+  [
+   812912,
+   "Omni-Lifedrain (12912)",
+   "OfflineItemEffects",
+   {
+    "Value": [
+     -100.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   812921,
+   "Omni-Lifedrain (12921)",
+   "OfflineItemEffects",
+   {
+    "Value": [
+     -100.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   812922,
+   "Omni-Lifedrain (12922)",
+   "OfflineItemEffects",
+   {
+    "Value": [
+     -100.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   812923,
+   "Omni-Lifedrain (12923)",
+   "OfflineItemEffects",
+   {
+    "Value": [
+     -100.0,
+     0.0
+    ]
+   }
+  ]
+ ],
+ "exists, not checkable": [
+  [
+   803422,
+   "Item Effect (3422)",
+   "SpeedDecrease",
+   "no rule for \"{'Effect': 'Tempest', 'Movement penalty': '25%', 'Accuracy penalty': '10%', 'Target': 'Targeted', 'Range': '1500', 'Duration': '30 sec', 'Casting time': 'instant', 'Damage': 'Body'}\""
+  ],
+  [
+   805888,
+   "Arcane Leadership",
+   "LoyalArcaneLeadership",
+   "no rule for \"arcane leadership\""
+  ],
+  [
+   805889,
+   "Arcane Renewal",
+   "RefreshClassTimers",
+   "no rule for \"{}\""
+  ],
+  [
+   805890,
+   "Mindfulness",
+   "ResetQuickcast",
+   "no rule for \"{}\""
+  ],
+  [
+   805891,
+   "Call of the Wild",
+   "CharmableDecoy",
+   "no rule for \"{}\""
+  ],
+  [
+   805893,
+   "Bladeturn Breaker",
+   "IgnoreBladeturn",
+   "no rule for \"{}\""
+  ],
+  [
+   805895,
+   "Shadow Step",
+   "EvadeBuff",
+   "no rule for \"evade boost\""
+  ],
+  [
+   805897,
+   "Healing Strikes",
+   "OffensiveProc",
+   "no rule for \"offensive proc\""
+  ],
+  [
+   806071,
+   "Terrify Minions",
+   "PetScareArea",
+   "no rule for \"{}\""
+  ],
+  [
+   806074,
+   "Storm Insight",
+   "SpellCritAura",
+   "no rule for \"increase spell critical damage chance\""
+  ],
+  [
+   806076,
+   "Loyal Bulwark",
+   "ControlShrug",
+   "no rule for \"resistance bonus\""
+  ],
+  [
+   806077,
+   "Killing Edge",
+   "MeleeCritBuff",
+   "no rule for \"{}\""
+  ],
+  [
+   806078,
+   "Arcane Fury",
+   "ArtifactSpellDamage",
+   "no rule for \"{}\""
+  ],
+  [
+   806080,
+   "Pack Speed",
+   "SpeedEnhancement",
+   "no rule for \"speed enhancement\""
+  ],
+  [
+   806085,
+   "Healing Torrent",
+   "HealOverTime",
+   "no rule for \"heal hits over time\""
+  ],
+  [
+   806086,
+   "Runic Fury",
+   "ArtifactSpellDamage",
+   "no rule for \"{}\""
+  ],
+  [
+   806090,
+   "Hunter Senses",
+   "StealthDetectionAura",
+   "no rule for \"{'Effect': 'Stealth Enhancement', 'Bonus': '40', 'Target': 'Self', 'Duration': '5:00 min', 'Casting time': 'instant'}\""
+  ],
+  [
+   806091,
+   "Bladeturn Breaker",
+   "IgnoreBladeturn",
+   "no rule for \"{}\""
+  ],
+  [
+   806093,
+   "Spirit Veil",
+   "DamageReduction",
+   "no rule for \"{}\""
+  ],
+  [
+   806094,
+   "Mistwalk",
+   "SelfStealth",
+   "no rule for \"{}\""
+  ],
+  [
+   806095,
+   "Spreading Flames",
+   "GroupDDRadius",
+   "no rule for \"{}\""
+  ],
+  [
+   806099,
+   "Warden Stance",
+   "ParryBlockBuff",
+   "no rule for \"combat enhancement\""
+  ],
+  [
+   806171,
+   "Ward of Health",
+   "DiseaseWard",
+   "no rule for \"{}\""
+  ],
+  [
+   806173,
+   "Battle Stride",
+   "InCombatSpeed",
+   "no rule for \"{}\""
+  ],
+  [
+   806178,
+   "Loyal Turret",
+   "SummonAnimistFnF",
+   "no rule for \"summon turret\""
+  ],
+  [
+   806179,
+   "Arcane Fury",
+   "ArtifactSpellDamage",
+   "no rule for \"{}\""
+  ],
+  [
+   806180,
+   "Chain of Thorns",
+   "ChainDirectDamage",
+   "no rule for \"chained direct damage\""
+  ],
+  [
+   806182,
+   "Soul Thirst",
+   "OffensiveProc",
+   "no rule for \"offensive proc\""
+  ],
+  [
+   806187,
+   "Loyal Guard",
+   "ControlShrug",
+   "no rule for \"resistance bonus\""
+  ],
+  [
+   806910,
+   "Arch Magery (6910)",
+   "ResiPierceBuff",
+   "no rule for \"arch magery\""
+  ],
+  [
+   806953,
+   "Heal Hits Over Time (6953)",
+   "HealOverTime",
+   "no rule for \"heal hits over time\""
+  ],
+  [
+   806965,
+   "Resistance Enhancement (6965)",
+   "AllMeleeResistsBuff",
+   "no rule for \"{'- Requirement': 'No Housing or Capitals, Must be Daytime'}\""
+  ],
+  [
+   806979,
+   "Arcane Leadership (6979)",
+   "PowerRegenBuff",
+   "no rule for \"arcane leadership\""
+  ],
+  [
+   806980,
+   "Item Effect (6980)",
+   "DamageToPower",
+   "no rule for \"{'Effect': 'Powershield', 'Power converted': '25%', 'Target': 'Self', 'Duration': '10:00 min', 'Casting time': 'instant'}\""
+  ],
+  [
+   808710,
+   "Stun Feedback (8710)",
+   "CCResist",
+   "no rule for \"stun feedback\""
+  ],
+  [
+   808741,
+   "Item Effect (8741)",
+   "ToHitBuff",
+   "no rule for \"{}\""
+  ],
+  [
+   808751,
+   "Arcane Leadership (8751)",
+   "PowerRegenBuff",
+   "no rule for \"arcane leadership\""
+  ],
+  [
+   808752,
+   "Resistance Decrease (8752)",
+   "CrushSlashThrustDebuff",
+   "no spell type for None"
+  ],
+  [
+   809735,
+   "Morning Light",
+   "CureMezz",
+   "no rule for \"cure mesmerize\""
+  ],
+  [
+   810152,
+   "Dmg-Over-Time (10152)",
+   "DamageOverTime",
+   "no rule for \"defensive proc\""
+  ],
+  [
+   811077,
+   "Speed Decrease (11077)",
+   "SpeedDecrease",
+   "no rule for \"defensive proc\""
+  ],
+  [
+   811086,
+   "Melee Absorption Debuff (11086)",
+   "ArmorAbsorptionDebuff",
+   "no rule for \"melee absorption debuff\""
+  ],
+  [
+   811093,
+   "Arch Magery (11093)",
+   "ResiPierceBuff",
+   "no rule for \"arch magery\""
+  ],
+  [
+   811098,
+   "Shield (11098)",
+   "BaseArmorFactorBuff",
+   "no rule for \"pet command\""
+  ],
+  [
+   812050,
+   "Direct Damage (12050)",
+   "DirectDamage",
+   "no rule for \"{'Effect': 'Siege Lore', 'Bonus multiplier': '20', 'Target': 'Group', 'Range': '2000', 'Duration': '2:00 min', 'Casting time': 'instant', '- Requirement': 'Restricted to Gaheris Frontiers.'}\""
+  ],
+  [
+   813354,
+   "Heal (13354)",
+   "Heal",
+   "no rule for \"stat enhancement\""
+  ],
+  [
+   816907,
+   "Arcane Leadership (16907)",
+   "PowerRegenBuff",
+   "no rule for \"arcane leadership\""
+  ]
+ ],
+ "potions": [
+  [
+   8111,
+   "Draught of Strength",
+   "StrengthBuff",
+   38.0,
+   1200
+  ],
+  [
+   8112,
+   "Draught of Fortitude",
+   "ConstitutionBuff",
+   38.0,
+   1200
+  ],
+  [
+   8113,
+   "Draught of Dexterity",
+   "DexterityBuff",
+   38.0,
+   1200
+  ],
+  [
+   8114,
+   "Draught of Enlightenment",
+   "AcuityBuff",
+   50.0,
+   1200
+  ],
+  [
+   8115,
+   "Draught of Might",
+   "StrengthConstitutionBuff",
+   57.0,
+   1200
+  ],
+  [
+   8116,
+   "Draught of Deftness",
+   "DexterityQuicknessBuff",
+   57.0,
+   1200
+  ],
+  [
+   8108,
+   "Draught of Courage",
+   "StrengthBuff",
+   38.0,
+   1200
+  ],
+  [
+   8109,
+   "Draught of Superior Courage",
+   "AcuityBuff",
+   50.0,
+   1200
+  ],
+  [
+   8110,
+   "Draught of Heroism",
+   "StrengthBuff",
+   38.0,
+   1200
+  ],
+  [
+   870005,
+   "Draught of Celerity",
+   "CombatSpeedBuff",
+   15.0,
+   600
+  ],
+  [
+   870001,
+   "Draught of Supremacy",
+   "not built: no numbers on any source (patch notes name it only)"
+  ],
+  [
+   870002,
+   "Draught of Omni-Healing",
+   "not built: no numbers on any source"
+  ],
+  [
+   870003,
+   "Draught of Omni-Regen",
+   "not built: no numbers on any source"
+  ],
+  [
+   870004,
+   "Draught of Tenacity",
+   "not built: no numbers on any source"
+  ],
+  [
+   870006,
+   "Draught of Restoration",
+   "not built: cure resurrection sickness: no handler (YouthIllness has none)"
+  ]
+ ],
+ "invalid art, no fix": [
+  [
+   30102,
+   "Minion's of Zo'arkat",
+   "ZoSummon",
+   451,
+   30102
+  ],
+  [
+   805891,
+   "Call of the Wild",
+   "CharmableDecoy",
+   4320,
+   4320
+  ],
+  [
+   806171,
+   "Ward of Health",
+   "DiseaseWard",
+   4320,
+   4320
+  ]
+ ],
+ "art fixed": [
+  [
+   31198,
+   "11.3 Dmg Add 30 sec",
+   "DefensiveProc",
+   {
+    "Icon": [
+     31198,
+     1560
+    ],
+    "ClientEffect": [
+     31198,
+     1560
+    ]
+   },
+   4
+  ]
+ ],
+ "dangling": [
+  {
+   "spell": 32140,
+   "items": [
+    [
+     "Flute_of_rebels",
+     "Flute of rebels",
+     "SpellID"
+    ]
+   ],
+   "item_count": 1,
+   "made by this pass": false,
+   "eod db-public": null,
+   "dolpubdb": null
+  }
+ ]
+}

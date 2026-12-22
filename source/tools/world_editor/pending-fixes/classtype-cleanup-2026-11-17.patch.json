@@ -1,0 +1,85 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-17T19:07:48.248581+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "NpcTemplate",
+   "key": "bd-41",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameNPC"
+   },
+   "after": {
+    "ClassType": ""
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Cultist_Staff",
+   "op": "update",
+   "before": {
+    "ClassType": "0"
+   },
+   "after": {
+    "ClassType": ""
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Cultist_Supplie",
+   "op": "update",
+   "before": {
+    "ClassType": "0"
+   },
+   "after": {
+    "ClassType": ""
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Icebound_Bracer3",
+   "op": "update",
+   "before": {
+    "ClassType": "0"
+   },
+   "after": {
+    "ClassType": ""
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "rack_of_megaloceros_antlers",
+   "op": "update",
+   "before": {
+    "ClassType": "0"
+   },
+   "after": {
+    "ClassType": ""
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Kelteen_Helm",
+   "op": "update",
+   "before": {
+    "ClassType": "helm"
+   },
+   "after": {
+    "ClassType": ""
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "d2_starter_scythe",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.Storm.GameInventoryItem_D2"
+   },
+   "after": {
+    "ClassType": ""
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

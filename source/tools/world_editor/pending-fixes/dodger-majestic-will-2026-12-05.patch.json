@@ -1,0 +1,332 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-05T12:34:41.425324+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-dodger-3",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 3,
+    "AbilityKey": "AtlasOF_Dodger",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-dodger-3"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-dodger-4",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 4,
+    "AbilityKey": "AtlasOF_Dodger",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-dodger-4"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-dodger-9",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 9,
+    "AbilityKey": "AtlasOF_Dodger",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-dodger-9"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-dodger-10",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 10,
+    "AbilityKey": "AtlasOF_Dodger",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-dodger-10"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-dodger-11",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 11,
+    "AbilityKey": "AtlasOF_Dodger",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-dodger-11"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-dodger-23",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 23,
+    "AbilityKey": "AtlasOF_Dodger",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-dodger-23"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-dodger-25",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 25,
+    "AbilityKey": "AtlasOF_Dodger",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-dodger-25"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-dodger-31",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 31,
+    "AbilityKey": "AtlasOF_Dodger",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-dodger-31"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-dodger-32",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 32,
+    "AbilityKey": "AtlasOF_Dodger",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-dodger-32"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-dodger-43",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 43,
+    "AbilityKey": "AtlasOF_Dodger",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-dodger-43"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-dodger-48",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 48,
+    "AbilityKey": "AtlasOF_Dodger",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-dodger-48"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-dodger-49",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 49,
+    "AbilityKey": "AtlasOF_Dodger",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-dodger-49"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-dodger-50",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 50,
+    "AbilityKey": "AtlasOF_Dodger",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-dodger-50"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-dodger-56",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 56,
+    "AbilityKey": "AtlasOF_Dodger",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-dodger-56"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-majesticwill-5",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 5,
+    "AbilityKey": "AtlasOF_MajesticWill",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-majesticwill-5"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-majesticwill-6",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 6,
+    "AbilityKey": "AtlasOF_MajesticWill",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-majesticwill-6"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-majesticwill-7",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 7,
+    "AbilityKey": "AtlasOF_MajesticWill",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-majesticwill-7"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-majesticwill-8",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 8,
+    "AbilityKey": "AtlasOF_MajesticWill",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-majesticwill-8"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-majesticwill-12",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 12,
+    "AbilityKey": "AtlasOF_MajesticWill",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-majesticwill-12"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-majesticwill-13",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 13,
+    "AbilityKey": "AtlasOF_MajesticWill",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-majesticwill-13"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-majesticwill-27",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 27,
+    "AbilityKey": "AtlasOF_MajesticWill",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-majesticwill-27"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-majesticwill-29",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 29,
+    "AbilityKey": "AtlasOF_MajesticWill",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-majesticwill-29"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-majesticwill-30",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 30,
+    "AbilityKey": "AtlasOF_MajesticWill",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-majesticwill-30"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-majesticwill-40",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 40,
+    "AbilityKey": "AtlasOF_MajesticWill",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-majesticwill-40"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-majesticwill-41",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 41,
+    "AbilityKey": "AtlasOF_MajesticWill",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-majesticwill-41"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-majesticwill-42",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 42,
+    "AbilityKey": "AtlasOF_MajesticWill",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-majesticwill-42"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "dr249-majesticwill-55",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 55,
+    "AbilityKey": "AtlasOF_MajesticWill",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "dr249-majesticwill-55"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

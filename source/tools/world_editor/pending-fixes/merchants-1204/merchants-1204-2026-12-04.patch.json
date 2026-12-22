@@ -1,0 +1,227 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-05T03:59:58.914473+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Mob",
+   "key": "9aabbc54-e289-4ef6-895d-b3e2147da62a",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null
+   },
+   "after": {
+    "ItemsListTemplateID": "AlbSlashing2"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "e82ccd2a-4c1c-40cb-9139-194b1eb2be04",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null
+   },
+   "after": {
+    "ItemsListTemplateID": "lv_store_faction_alb"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100033303",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null
+   },
+   "after": {
+    "ItemsListTemplateID": "MidArrows"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100032966",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null
+   },
+   "after": {
+    "ItemsListTemplateID": "SiegeMerchantAlb"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100033202",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null
+   },
+   "after": {
+    "ItemsListTemplateID": "SiegeMerchantAlb"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100032981",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null,
+    "ClassType": "DOL.GS.GameNPC"
+   },
+   "after": {
+    "ItemsListTemplateID": "SiegeMerchantMid",
+    "ClassType": "DOL.GS.GameMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100032982",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null,
+    "ClassType": "DOL.GS.GameNPC"
+   },
+   "after": {
+    "ItemsListTemplateID": "SiegeMerchantMid",
+    "ClassType": "DOL.GS.GameMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100033000",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null,
+    "ClassType": "DOL.GS.GameNPC"
+   },
+   "after": {
+    "ItemsListTemplateID": "SiegeMerchantHib",
+    "ClassType": "DOL.GS.GameMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "c9a83d56-6ce2-4b0d-b879-3c3c59b42aad",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameNPC"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "0f4f4a1d-c1f6-5c59-b62d-242d2f2d4139",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameNPC"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameMerchant"
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "deploy_siege_trebuchet3",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 3
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "1332a00c-8b6e-4ab4-ad8b-bb9d80dba6ed",
+   "op": "update",
+   "before": {
+    "Guild": "Merchant"
+   },
+   "after": {
+    "Guild": ""
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "3fce024e-5715-4670-ab27-eae21f3c2daa",
+   "op": "update",
+   "before": {
+    "Guild": "Merchant"
+   },
+   "after": {
+    "Guild": ""
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "bc359593-fb68-482b-8333-2fb7c504e51f",
+   "op": "update",
+   "before": {
+    "Guild": "Merchant"
+   },
+   "after": {
+    "Guild": ""
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "fc42f60d-864d-4355-90f3-ea551016f372",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameMerchant",
+    "ItemsListTemplateID": "a8f55388-4880-40c3-8eb1-90a90f2b0452",
+    "Guild": "Merchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameNPC",
+    "ItemsListTemplateID": "",
+    "Guild": ""
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "137a6c1f-fd03-4458-82a3-a4a9f93037f9",
+   "op": "update",
+   "before": {
+    "Guild": "Merchant"
+   },
+   "after": {
+    "Guild": ""
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "35d2faa5-666e-4b9d-86d5-0bf92e5e988d",
+   "op": "update",
+   "before": {
+    "Guild": "Merchant"
+   },
+   "after": {
+    "Guild": ""
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "6298da21-d9ee-4881-9ec0-0feb061fd2d4",
+   "op": "update",
+   "before": {
+    "Guild": "Merchant"
+   },
+   "after": {
+    "Guild": ""
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "e109012a-bb7d-4d94-bca3-e743cc9442d2",
+   "op": "update",
+   "before": {
+    "Guild": "Merchant"
+   },
+   "after": {
+    "Guild": ""
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

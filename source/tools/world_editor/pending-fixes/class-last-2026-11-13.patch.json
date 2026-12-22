@@ -1,0 +1,72 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-14T00:33:26.891655+00:00",
+ "clientWorld": "bb01d5e0ea8847ce322f77ff0f61fa511cdd4b62aee99f583e39db36b54983dc",
+ "changes": [
+  {
+   "table": "Spell",
+   "key": "20120",
+   "op": "update",
+   "before": {
+    "Type": "SlashResistDebuff",
+    "Description": "Decreases a target's given resistance to Slash by 15% for 20 seconds"
+   },
+   "after": {
+    "Type": "CrushSlashThrustDebuff",
+    "Description": "The target takes 15% more damage from all melee attacks (crush, slash and thrust resistance lowered) for 20 seconds."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-vampiir-test-v1-69124",
+   "op": "update",
+   "before": {
+    "Type": "VampiirStealthDetection",
+    "Value": 125.0,
+    "Radius": 0,
+    "Description": "Increases the target's ability to detect stealthed players and monsters. "
+   },
+   "after": {
+    "Type": "StealthDetectionAura",
+    "Value": 19,
+    "Radius": 250,
+    "Description": "Increases your stealth detection by 19% for 60 seconds (250 radius)."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-vampiir-test-v1-69125",
+   "op": "update",
+   "before": {
+    "Type": "VampiirStealthDetection",
+    "Value": 162.5,
+    "Radius": 0,
+    "Description": "Increases the target's ability to detect stealthed players and monsters. "
+   },
+   "after": {
+    "Type": "StealthDetectionAura",
+    "Value": 29,
+    "Radius": 325,
+    "Description": "Increases your stealth detection by 29% for 60 seconds (325 radius)."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-vampiir-test-v1-69126",
+   "op": "update",
+   "before": {
+    "Type": "VampiirStealthDetection",
+    "Value": 225.0,
+    "Radius": 0,
+    "Description": "Increases the target's ability to detect stealthed players and monsters. "
+   },
+   "after": {
+    "Type": "StealthDetectionAura",
+    "Value": 50,
+    "Radius": 450,
+    "Description": "Increases your stealth detection by 50% for 60 seconds (450 radius)."
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

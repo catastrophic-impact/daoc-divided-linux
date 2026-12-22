@@ -16,6 +16,8 @@ namespace DOL.GS
     public sealed partial class AutonomousWorldBotController
     {
         private AutonomousTownTeleporters.Plan _townPort;
+        private AutonomousTravelSearch _townPortSearch;
+        private double _townPortWalkSeconds;
         private ushort _townPortGoalRegion;
         private Vector3 _townPortGoal;
         private long _townPortStartedTick, _townPortChannelUntil, _townPortGatherSinceTick, _nextTownPortPlanTick, _townPortActiveTick;
@@ -58,6 +60,23 @@ namespace DOL.GS
         /// </summary>
         public const float TownPortSteeredAwayDistance = 4_000f;
 
+        private bool TryCompareTownPort(GameBot bot, out AutonomousTownTeleporters.Plan choice)
+        {
+            return AutonomousTravelSearch.TryChoose(ref _townPortSearch, bot, _townPortGoal, Compare, out choice);
+
+            AutonomousTownTeleporters.Plan Compare()
+            {
+                var plan = AutonomousTownTeleporters.TryPlan(bot, _townPortGoalRegion, _townPortGoal,
+                    _townPortWalkSeconds, _failedTownPorters);
+                // A faster horse keeps its place. Neither result is actionable until
+                // both the porter approach and the first boarding walk are known.
+                if (plan != null && _townPortGoalRegion == bot.CurrentRegionID &&
+                    AutonomousStableRoutePlanner.FindBest(bot, _townPortGoal) is { } horse && horse.EstimatedSeconds <= plan.Seconds)
+                    return null;
+                return plan;
+            }
+        }
+
         /// <summary>
         /// True when this turn went to teleporter travel (planning succeeded, walking, gathering,
         /// channelling or the jump itself). <paramref name="walkSeconds"/> is the on-foot estimate;
@@ -80,24 +99,39 @@ namespace DOL.GS
             if (_townPort != null && now - _townPortActiveTick > TownPortIdleDropMilliseconds)
                 ClearTownPort();
             if (_townPort != null && (_townPort.Porter.ObjectState != GameObject.eObjectState.Active ||
-                                      _townPort.Porter.CurrentRegion != bot.CurrentRegion || _townPortGoalRegion != goalRegion ||
-                                      Vector3.DistanceSquared(_townPortGoal, goal) > 2_000f * 2_000f))
+                                      _townPort.Porter.CurrentRegion != bot.CurrentRegion))
                 ClearTownPort();
+            // DR-539: one turn asks for a teleport twice with different goals (the cross-region step for the camp, then the
+            // faster-route check for the next zone connection in this region). A request for another goal used to clear the
+            // plan the other had just made, so a party stood at the porter re-planning every minute until its task expired
+            // (11-29: one party 6,600 s, 71,020 plans and no teleport in a day). Another goal's request leaves the plan alone;
+            // a plan nobody works on still drops after TownPortIdleDropMilliseconds, so a real change of goal plans again.
+            if (_townPortSearch != null && !_townPortSearch.MatchesOrigin(PathfindingProvider.Instance,
+                    bot.CurrentZone, new(bot.X, bot.Y, bot.Z)))
+                _townPortSearch = null;
+            if ((_townPort != null || _townPortSearch != null) &&
+                !SameTownPortGoal(_townPortGoalRegion, _townPortGoal, goalRegion, goal))
+                return false;
             if (_townPort == null)
             {
                 if (now < _nextTownPortPlanTick) return false;
-                _nextTownPortPlanTick = now + 20_000 + bot.ObjectID % 5_000;
+                if (_townPortSearch == null)
+                {
+                    _townPortGoalRegion = goalRegion;
+                    _townPortGoal = goal;
+                    _townPortWalkSeconds = walkSeconds;
+                }
                 foreach (GameObject expired in _failedTownPorters.Where(pair => pair.Value <= now).Select(pair => pair.Key).ToArray())
                     _failedTownPorters.Remove(expired);
-                AutonomousTownTeleporters.Plan plan = AutonomousTownTeleporters.TryPlan(bot, goalRegion, goal, walkSeconds, _failedTownPorters);
+                if (!TryCompareTownPort(bot, out var plan))
+                {
+                    ResumeTravelSearchSoon(bot);
+                    return true;
+                }
+                _nextTownPortPlanTick = now + 20_000 + bot.ObjectID % 5_000;
                 if (plan == null) return false;
-                // A horse that beats the teleporter trip keeps its place (same goal, same region only).
-                if (goalRegion == bot.CurrentRegionID &&
-                    AutonomousStableRoutePlanner.FindBest(bot, goal) is { } horse && horse.EstimatedSeconds <= plan.Seconds)
-                    return false;
+                _stableSearch = null;
                 _townPort = plan;
-                _townPortGoalRegion = goalRegion;
-                _townPortGoal = goal;
                 _townPortStartedTick = now;
                 _townPortChannelUntil = 0;
                 _townPortGatherSinceTick = 0;
@@ -109,7 +143,7 @@ namespace DOL.GS
                 _townPortTurns = 0;
                 if (BotDiagnostics.Enabled) Log.Info($"AUTONOMOUS_TOWN_TELEPORT_PLANNED bot={bot.Name} id={bot.DatabaseID} realm={GlobalConstants.RealmToName(bot.Realm)} " +
                          $"group={(assembledParty ? _groupDirective.GroupId : "solo")} porter=\"{plan.Porter.Name}\" " +
-                         $"destination=\"{plan.Destination.TeleportID}\" seconds={plan.Seconds:0} walkSeconds={walkSeconds:0}");
+                         $"destination=\"{plan.Destination.TeleportID}\" seconds={plan.Seconds:0} walkSeconds={_townPortWalkSeconds:0}");
             }
 
             AutonomousTownTeleporters.Plan port = _townPort;
@@ -166,6 +200,8 @@ namespace DOL.GS
                 foreach (Vector3 target in AutonomousTownTeleporters.StandOffs(port.Porter, bot).Take(TownPortStandOffTries))
                     if (IssuePath(bot, target, retargetWhileMoving: true))
                     {
+                        // A paused crossing has not proven this approach for other bots.
+                        if (_boundarySearch != null) return true;
                         _townPortLastTarget = target;
                         AutonomousTownTeleporters.RememberStandOff(port.Porter, target);
                         walking = true;
@@ -249,6 +285,10 @@ namespace DOL.GS
             return true;
         }
 
+        /// <summary>A teleport request is for the plan in hand: same goal region, goal within 2,000. Pure.</summary>
+        public static bool SameTownPortGoal(ushort planRegion, Vector3 planGoal, ushort goalRegion, Vector3 goal) =>
+            planRegion == goalRegion && Vector3.DistanceSquared(planGoal, goal) <= 2_000f * 2_000f;
+
         /// <summary>Cross-region form: on foot means walking to the crossing and on from its far side.</summary>
         private bool TryTownTeleportAcross(GameBot bot, DOL.Database.DbZonePoint crossing, ushort goalRegion,
             int goalX, int goalY, int goalZ)
@@ -281,6 +321,7 @@ namespace DOL.GS
 
         private void ClearTownPort()
         {
+            _townPortSearch = null;
             _townPort = null;
             _townPortChannelUntil = 0;
             _townPortGatherSinceTick = 0;

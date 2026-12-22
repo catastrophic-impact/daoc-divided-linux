@@ -1,0 +1,297 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-04T22:24:42.783831+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ZonePoint",
+   "key": "Cata M jarlsberg=>burial A",
+   "op": "update",
+   "before": {
+    "TargetZ": 16609
+   },
+   "after": {
+    "TargetZ": 18625
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "Cata M jarlsberg=>burial M",
+   "op": "update",
+   "before": {
+    "TargetZ": 16609
+   },
+   "after": {
+    "TargetZ": 18625
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "Cata M jarlsberg=>burial H",
+   "op": "update",
+   "before": {
+    "TargetZ": 16609
+   },
+   "after": {
+    "TargetZ": 18625
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "Cata M jarlsberg=>burial/e A",
+   "op": "update",
+   "before": {
+    "TargetZ": 16609
+   },
+   "after": {
+    "TargetZ": 18625
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "Cata M jarlsberg=>burial/e M",
+   "op": "update",
+   "before": {
+    "TargetZ": 16609
+   },
+   "after": {
+    "TargetZ": 18625
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "Cata M jarlsberg=>burial/e H",
+   "op": "update",
+   "before": {
+    "TargetZ": 16609
+   },
+   "after": {
+    "TargetZ": 18625
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "Cata M forest=>annwn A",
+   "op": "update",
+   "before": {
+    "TargetX": 27085,
+    "TargetZ": 16000
+   },
+   "after": {
+    "TargetX": 37085,
+    "TargetZ": 16020
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "Cata M forest=>annwn M",
+   "op": "update",
+   "before": {
+    "TargetX": 27085,
+    "TargetZ": 16000
+   },
+   "after": {
+    "TargetX": 37085,
+    "TargetZ": 16020
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "Cata M forest=>annwn H",
+   "op": "update",
+   "before": {
+    "TargetX": 27085,
+    "TargetZ": 16000
+   },
+   "after": {
+    "TargetX": 37085,
+    "TargetZ": 16020
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "d9d6dda3-ac55-43f3-befb-4380e2b04634",
+   "op": "update",
+   "before": {
+    "TargetX": 15791,
+    "TargetY": 56578,
+    "TargetZ": 16053,
+    "TargetHeading": 1092
+   },
+   "after": {
+    "TargetX": 32247,
+    "TargetY": 32083,
+    "TargetZ": 16080,
+    "TargetHeading": 745
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "dr593-668-3",
+   "op": "update",
+   "before": {
+    "TargetX": 15791,
+    "TargetY": 56578,
+    "TargetZ": 16053,
+    "TargetHeading": 1092
+   },
+   "after": {
+    "TargetX": 32247,
+    "TargetY": 32083,
+    "TargetZ": 16080,
+    "TargetHeading": 745
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "Cata A forge=>fof M",
+   "op": "update",
+   "before": {
+    "TargetX": 36492,
+    "TargetY": 36355,
+    "TargetZ": 16765,
+    "TargetHeading": 2056
+   },
+   "after": {
+    "TargetX": 29501,
+    "TargetY": 30492,
+    "TargetZ": 16378,
+    "TargetHeading": 1024
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "Cata A forge=>fof H",
+   "op": "update",
+   "before": {
+    "TargetX": 36492,
+    "TargetY": 36355,
+    "TargetZ": 16765,
+    "TargetHeading": 2056
+   },
+   "after": {
+    "TargetX": 29501,
+    "TargetY": 30492,
+    "TargetZ": 16378,
+    "TargetHeading": 1024
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "Cata H darksp=>forest A",
+   "op": "update",
+   "before": {
+    "TargetZ": 16358
+   },
+   "after": {
+    "TargetZ": 16380
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "Cata H darksp=>forest M",
+   "op": "update",
+   "before": {
+    "TargetZ": 16358
+   },
+   "after": {
+    "TargetZ": 16380
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "Cata H darksp=>forest H",
+   "op": "update",
+   "before": {
+    "TargetZ": 16358
+   },
+   "after": {
+    "TargetZ": 16380
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "310",
+   "op": "update",
+   "before": {
+    "TargetZ": 16086
+   },
+   "after": {
+    "TargetZ": 15760
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "311",
+   "op": "update",
+   "before": {
+    "TargetZ": 16086
+   },
+   "after": {
+    "TargetZ": 15760
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "312",
+   "op": "update",
+   "before": {
+    "TargetZ": 16086
+   },
+   "after": {
+    "TargetZ": 15760
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "sidi exit",
+   "op": "update",
+   "before": {
+    "TargetZ": 5342
+   },
+   "after": {
+    "TargetZ": 5255
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "NF-MountCollory-BriLeith-Alb",
+   "op": "update",
+   "before": {
+    "TargetX": 421281,
+    "TargetY": 483193
+   },
+   "after": {
+    "TargetX": 421257,
+    "TargetY": 485590
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "NF-MountCollory-BriLeith-Mid",
+   "op": "update",
+   "before": {
+    "TargetX": 421281,
+    "TargetY": 483193
+   },
+   "after": {
+    "TargetX": 421257,
+    "TargetY": 485590
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "NF-MountCollory-BriLeith-Hib",
+   "op": "update",
+   "before": {
+    "TargetX": 421281,
+    "TargetY": 483193
+   },
+   "after": {
+    "TargetX": 421257,
+    "TargetY": 485590
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

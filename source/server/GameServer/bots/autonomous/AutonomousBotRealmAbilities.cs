@@ -28,13 +28,23 @@ public static class AutonomousBotRealmAbilities
         IgnorePain = "AtlasOF_IgnorePain", IgnorePainTank = "AtlasOF_IgnorePainTank", SecondWind = "AtlasOF_SecondWind",
         Purge = "AtlasOF_Purge", PurgeReduced = "AtlasOF_PurgeReduced";
 
+    // Stormforged trains its own uncut copies of some RAs (owner rule: never nerfed); a build step naming the shared
+    // key buys the class's copy at the same point. Static Tempest has no build step (bots never buy that active).
+    public const string SovereignMasteryOfMagery = "Modern_SovereignMasteryOfMagery";
+    private static readonly Dictionary<string, string> StepAliases = new(StringComparer.OrdinalIgnoreCase)
+    {
+        ["AtlasOF_MasteryOfMagery"] = SovereignMasteryOfMagery,
+    };
+    public static string StepKey(string key, IReadOnlyDictionary<string, int> available) =>
+        !available.ContainsKey(key) && StepAliases.TryGetValue(key, out string alias) && available.ContainsKey(alias) ? alias : key;
+
     /// <summary>Prerequisites, as the Atlas handlers' CheckRequirement (written for GamePlayer only).</summary>
     public static (string Key, int Level)? Requirement(string key, int classId) => key switch
     {
         "AtlasOF_MasteryOfPain" or "AtlasOF_MasteryOfParrying" or "AtlasOF_MasteryOfBlocking" or
             "AtlasOF_DualistsReflexes" or "AtlasOF_FalconsEye" => (AugDex, 2),
         "AtlasOF_MasteryOfArchery" or "AtlasOF_HailOfBlows" or "AtlasOF_Bladedance" or "AtlasOF_WhirlingDervish" => (AugDex, 3),
-        "AtlasOF_MasteryOfHealing" or "AtlasOF_MasteryOfMagery" or "AtlasOF_MasteryOfTheArcane" or
+        "AtlasOF_MasteryOfHealing" or "AtlasOF_MasteryOfMagery" or SovereignMasteryOfMagery or "AtlasOF_MasteryOfTheArcane" or
             "AtlasOF_WildPower" or "AtlasOF_WildHealing" or "AtlasOF_WildArcana" or "AtlasOF_WildMinion" => (AugAcuity, 2),
         "AtlasOF_MasteryOfTheArt" or "AtlasOF_MasteryOfConcentration" => (AugAcuity, 3),
         "AtlasOF_MasteryOfArms" => classId == (int)eCharacterClass.Friar ? (AugDex, 3) : (AugStr, 3),
@@ -149,8 +159,9 @@ public static class AutonomousBotRealmAbilities
         };
         foreach (Step step in build)
         {
-            if (!available.TryGetValue(step.Key, out int max) || Redundant(step.Key) || !Meets(step.Key)) continue;
-            if (!Raise(step.Key, Math.Min(step.Level, max))) return owned;
+            string key = StepKey(step.Key, available);
+            if (!available.TryGetValue(key, out int max) || Redundant(key) || !Meets(key)) continue;
+            if (!Raise(key, Math.Min(step.Level, max))) return owned;
         }
         // The rest, cheapest next level first (ties by name), low-value passives last.
         while (true)
@@ -312,11 +323,33 @@ public static class AutonomousBotRealmAbilities
         }
     }
 
+    /// <summary>A crowd control lasting at least this long more is worth a healer's Purge in a PvE fight.</summary>
+    public const long HealerPurgeControlMilliseconds = 10_000;
+
+    /// <summary>
+    /// Pure: Purge on a stunned or mesmerized bot. As before in a fight against other realms or under 60% health. And
+    /// (dragon-fight L3) a healer in any fight held by a crowd control with 10 s or more left: the dragons stun everything
+    /// within 2,000 for about 40 s every two to three minutes, and the raid's healers stood stunned with Purge ready while
+    /// its fighters died (healers first, from heal threat). A veteran healer purges that.
+    /// </summary>
+    public static bool PurgeWanted(bool inCombat, int health, bool battleground, bool healer, long controlRemainingMs) =>
+        (inCombat || health < 90) && (battleground || health < 60) ||
+        inCombat && healer && controlRemainingMs >= HealerPurgeControlMilliseconds;
+
+    /// <summary>The longer of the bot's stun and mez, in milliseconds left (0 when neither).</summary>
+    private static long ControlRemaining(GameBot bot)
+    {
+        long stun = bot.IsStunned ? EffectListService.GetEffectOnTarget(bot, eEffect.Stun)?.GetRemainingTimeForClient() ?? 0 : 0;
+        long mez = bot.IsMezzed ? EffectListService.GetEffectOnTarget(bot, eEffect.Mez)?.GetRemainingTimeForClient() ?? 0 : 0;
+        return Math.Max(stun, mez);
+    }
+
     private static bool Wanted(GameBot bot, string key) => key switch
     {
-        // Crowd control in a fight against other realms (or when it is going badly).
-        Purge or PurgeReduced => (bot.IsMezzed || bot.IsStunned) && (bot.InCombat || bot.HealthPercent < 90) &&
-            (AutonomousWorldBotController.IsBattleground(bot) || bot.HealthPercent < 60),
+        // Crowd control in a fight against other realms (or when it is going badly), or a healer held by a long stun or
+        // mez in any fight (dragon-fight L3).
+        Purge or PurgeReduced => (bot.IsMezzed || bot.IsStunned) && PurgeWanted(bot.InCombat, bot.HealthPercent,
+            AutonomousWorldBotController.IsBattleground(bot), bot.CanCastHealSpells, ControlRemaining(bot)),
         IgnorePain or IgnorePainTank => bot.InCombat && bot.HealthPercent < 30 && !bot.IsMezzed && !bot.IsStunned,
         SecondWind => bot.InCombat && bot.EndurancePercent < 10 && !bot.IsMezzed && !bot.IsStunned,
         FirstAid => !bot.InCombat && bot.HealthPercent < 50 && !bot.IsSitting,

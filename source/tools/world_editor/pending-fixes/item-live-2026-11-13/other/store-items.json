@@ -1,0 +1,766 @@
+[
+ {
+  "Id_nb": "glowing_dreaded_seal / sanguine_dreaded_seal",
+  "name": "Dreaded Seals",
+  "live_source": "drops (LootGeneratorDreadedSeals: level 25+ mobs glowing, keep/tower lords and Agramon sanguine); turned in at Dreaded Seal Collector NPCs",
+  "suggestion": "owner decision: add LootGenerator row DOL.GS.LootGeneratorDreadedSeals and DreadedSealCollector NPCs (ClassType DOL.GS.DreadedSealCollector); not store items"
+ },
+ {
+  "Id_nb": "lvci_runed_demon_seal_fragment",
+  "name": "Runed Demon Seal Fragment",
+  "live_source": "ground spawn on Agramon island (1.90); not a store item",
+  "suggestion": "needs a ground-spawn/loot source; no store on live"
+ },
+ {
+  "Id_nb": "lvci_essence_of_supremacy",
+  "name": "Essence of Supremacy",
+  "live_source": "Otherworlds essence plants -> Otherworldly Clipping (1.125); Supremacy/Celerity essences also on the Bounty Point store (2018 grab bag)",
+  "currency": "bounty points (suggested)",
+  "price": null
+ },
+ {
+  "Id_nb": "lvci_essence_of_omni_healing",
+  "name": "Essence of Omni-Healing",
+  "live_source": "Otherworlds essence plants -> Otherworldly Clipping (1.125); Supremacy/Celerity essences also on the Bounty Point store (2018 grab bag)",
+  "currency": "bounty points (suggested)",
+  "price": null
+ },
+ {
+  "Id_nb": "lvci_essence_of_omni_regen",
+  "name": "Essence of Omni-Regen",
+  "live_source": "Otherworlds essence plants -> Otherworldly Clipping (1.125); Supremacy/Celerity essences also on the Bounty Point store (2018 grab bag)",
+  "currency": "bounty points (suggested)",
+  "price": null
+ },
+ {
+  "Id_nb": "lvci_essence_of_tenacity",
+  "name": "Essence of Tenacity",
+  "live_source": "Otherworlds essence plants -> Otherworldly Clipping (1.125); Supremacy/Celerity essences also on the Bounty Point store (2018 grab bag)",
+  "currency": "bounty points (suggested)",
+  "price": null
+ },
+ {
+  "Id_nb": "lvci_essence_of_celerity",
+  "name": "Essence of Celerity",
+  "live_source": "Otherworlds essence plants -> Otherworldly Clipping (1.125); Supremacy/Celerity essences also on the Bounty Point store (2018 grab bag)",
+  "currency": "bounty points (suggested)",
+  "price": null
+ },
+ {
+  "Id_nb": "lvci_essence_of_restoration",
+  "name": "Essence of Restoration",
+  "live_source": "Otherworlds essence plants -> Otherworldly Clipping (1.125); Supremacy/Celerity essences also on the Bounty Point store (2018 grab bag)",
+  "currency": "bounty points (suggested)",
+  "price": null
+ },
+ {
+  "Id_nb": "lv1899",
+  "name": "Vulcan's Charm",
+  "live_source": "Amminus pilus",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv1935",
+  "name": "Volundr's Eye",
+  "live_source": "Faz",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv1989",
+  "name": "Ariadne's Favor",
+  "live_source": "Pericolias the Dreaded",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv2593",
+  "name": "Vulcan's Eye",
+  "live_source": "Amminus pilus",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv2594",
+  "name": "Vulcan's Favor",
+  "live_source": "Amminus pilus",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv2595",
+  "name": "Volundr's Favor",
+  "live_source": "Faz",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv2596",
+  "name": "Volundr's Essence",
+  "live_source": "Faz",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv2597",
+  "name": "Ariadne's Charm",
+  "live_source": "Pericolias the Dreaded",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv2644",
+  "name": "Ariadne's Jewel",
+  "live_source": "Pericolias the Dreaded",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27851",
+  "name": "Worn Armor Etching Tool",
+  "live_source": "Dunstan",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27857",
+  "name": "Worn Armorcrafting Hammer",
+  "live_source": "Dunstan",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27863",
+  "name": "Worn Armorsmith's Knife",
+  "live_source": "Dunstan",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27870",
+  "name": "Worn Weapon Etching Tool",
+  "live_source": "Aase",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27876",
+  "name": "Worn Weaponcrafting Hammer",
+  "live_source": "Aase",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27882",
+  "name": "Worn Weaponsmith's Knife",
+  "live_source": "Aase",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27889",
+  "name": "Worn Pair of Scissors",
+  "live_source": "Arliss Eadig",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27895",
+  "name": "Worn Needle",
+  "live_source": "Arliss Eadig",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27901",
+  "name": "Worn Skinning Knife",
+  "live_source": "Arliss Eadig",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27908",
+  "name": "Worn Planing Tool",
+  "live_source": "Acey Dalston",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27914",
+  "name": "Worn Fletcher's Knife",
+  "live_source": "Acey Dalston",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27970",
+  "name": "Worn Armor Etching Tool",
+  "live_source": "TL tradeskill quest rewards",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27971",
+  "name": "Worn Armorcrafting Hammer",
+  "live_source": "TL tradeskill quest rewards",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27972",
+  "name": "Worn Armorsmith's Knife",
+  "live_source": "TL tradeskill quest rewards",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27973",
+  "name": "Worn Weapon Etching Tool",
+  "live_source": "TL tradeskill quest rewards",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27974",
+  "name": "Worn Weaponcrafting Hammer",
+  "live_source": "TL tradeskill quest rewards",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27975",
+  "name": "Worn Weaponsmith's Knife",
+  "live_source": "TL tradeskill quest rewards",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27976",
+  "name": "Worn Pair of Scissors",
+  "live_source": "TL tradeskill quest rewards",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27977",
+  "name": "Worn Needle",
+  "live_source": "TL tradeskill quest rewards",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27978",
+  "name": "Worn Skinning Knife",
+  "live_source": "TL tradeskill quest rewards",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27979",
+  "name": "Worn Planing Tool",
+  "live_source": "TL tradeskill quest rewards",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27980",
+  "name": "Worn Fletcher's Knife",
+  "live_source": "TL tradeskill quest rewards",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27981",
+  "name": "Worn Arrowhead Chisel",
+  "live_source": "TL tradeskill quest rewards",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27982",
+  "name": "Worn Gem File",
+  "live_source": "TL tradeskill quest rewards",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27983",
+  "name": "Worn Gem Chisel",
+  "live_source": "TL tradeskill quest rewards",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27984",
+  "name": "Worn Gem Hammer",
+  "live_source": "TL tradeskill quest rewards",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27985",
+  "name": "Worn Herb-cutting Knife",
+  "live_source": "TL tradeskill quest rewards",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27986",
+  "name": "Worn Stirring Rod",
+  "live_source": "TL tradeskill quest rewards",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv27987",
+  "name": "Worn Pestle",
+  "live_source": "TL tradeskill quest rewards",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv38458",
+  "name": "Bloodcore's Favor",
+  "live_source": "unknown",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv58525",
+  "name": "Major Crafter's Focus",
+  "live_source": "Steward Arva",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv58526",
+  "name": "Legendary Crafter's Focus",
+  "live_source": "Steward Arva",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64275",
+  "name": "Swift Siege Hammer",
+  "live_source": "For the Realm! (1)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64276",
+  "name": "Precise Siege Hammer",
+  "live_source": "For the Realm! (1)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64277",
+  "name": "Honed Swift Siege Hammer",
+  "live_source": "Call to Agramon (1)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64278",
+  "name": "Honed Precise Siege Hammer",
+  "live_source": "Call to Agramon (1)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64279",
+  "name": "Forged Precise Siege Hammer",
+  "live_source": "Supply, Supply, Supply (1)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64280",
+  "name": "Forged Swift Siege Hammer",
+  "live_source": "Supply, Supply, Supply (1)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64281",
+  "name": "Perfect Swift Siege Hammer",
+  "live_source": "Supple the main forces (1)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64282",
+  "name": "Perfect Precise Siege Hammer",
+  "live_source": "Supple the main forces (1)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64283",
+  "name": "Weak Precise Siege Hammer",
+  "live_source": "A trip to Campacorentin Station (1)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64284",
+  "name": "Weak Swift Siege Hammer",
+  "live_source": "A trip to Campacorentin Station (1)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64285",
+  "name": "Worn Precise Siege Hammer",
+  "live_source": "A trip to Caer Witrin (1)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64286",
+  "name": "Worn Swift Siege Hammer",
+  "live_source": "A trip to Caer Witrin (1)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64311",
+  "name": "Precision Siege Hammer",
+  "live_source": "Aiding the Order (2)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64312",
+  "name": "Swift Siege Hammer",
+  "live_source": "Aiding the Order (2)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64313",
+  "name": "Honed Swift Siege Hammer",
+  "live_source": "Service to the Order (2)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64314",
+  "name": "Forged Swift Siege Hammer",
+  "live_source": "Further Service to Rensamark (2)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64315",
+  "name": "Perfect Swift Siege Hammer",
+  "live_source": "Aid and Indiscretions (2)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64316",
+  "name": "Honed Precision Siege Hammer",
+  "live_source": "Service to the Order (2)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64317",
+  "name": "Forged Precision Siege Hammer",
+  "live_source": "Further Service to Rensamark (2)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64318",
+  "name": "Perfect Precision Siege Hammer",
+  "live_source": "Aid and Indiscretions (2)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64319",
+  "name": "Weak Precision Siege Hammer",
+  "live_source": "Delivery to Veldon (2)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64320",
+  "name": "Worn Precision Siege Hammer",
+  "live_source": "Delivery to Alta (2)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64321",
+  "name": "Weak Swift Siege Hammer",
+  "live_source": "Delivery to Veldon (2)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "lv64322",
+  "name": "Worn Swift Siege Hammer",
+  "live_source": "Delivery to Alta (2)",
+  "suggestion": "quest/task reward on live; no source here yet"
+ },
+ {
+  "Id_nb": "simple_cot",
+  "name": "simple cot",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "full_sized_bed",
+  "name": "full sized bed",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "four_poster_bed",
+  "name": "four poster bed",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "plain_wooden_bench",
+  "name": "plain wooded bench",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "padded_bench",
+  "name": "padded bench",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "marble_bench",
+  "name": "marble bench",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "wooden_stool",
+  "name": "wooden stool",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 10000
+ },
+ {
+  "Id_nb": "wooden_chair",
+  "name": "wooden chair",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "teal_cushioned_chair",
+  "name": "teal cushioned chair",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "teal_oval-back_cushioned_chair",
+  "name": "teal oval-back cushioned chair",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "marble_chair",
+  "name": "marble chair",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "marble_throne",
+  "name": "marble throne",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "plain_wooden_desk",
+  "name": "plain wooded desk",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "solid_oak_desk",
+  "name": "solid oak desk",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "gilded_marble_desk",
+  "name": "gilded marble desk",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "wooden_round_table",
+  "name": "wooden round table",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "marble-topped_round_table",
+  "name": "marble-topped round table",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "plain_wooden_table",
+  "name": "plain wooded table",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "black_cushioned_chair",
+  "name": "black cushioned chair",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "green_cushioned_chair",
+  "name": "green cushioned chair",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "purple_cushioned_chair",
+  "name": "purple cushioned chair",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "red_cushioned_chair",
+  "name": "red cushioned chair",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "yellow_cushioned_chair",
+  "name": "yellow cushioned chair",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "black_oval-back_cushioned_chair",
+  "name": "black oval-back cushioned chair",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "green_oval-back_cushioned_chair",
+  "name": "green oval-back cushioned chair",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "purple_oval-back_cushioned_chair",
+  "name": "purple oval-back cushioned chair",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "red_oval-back_cushioned_chair",
+  "name": "red oval-back cushioned chair",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "yellow_oval-back_cushioned_chair",
+  "name": "yellow oval-back cushioned chair",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "teal_rectangular-back_cushioned_chair",
+  "name": "teal rectangular-back cushioned chair",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "chess_table",
+  "name": "chess table",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "card_table",
+  "name": "card table",
+  "blocks_recipes": 6,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "arcanium_exceptional_hand_wrap",
+  "name": "Arcanium Exceptional Hand Wrap",
+  "blocks_recipes": 4,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "crushed_diamond_seal_dust",
+  "name": "crushed diamond seal dust",
+  "blocks_recipes": 1,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 4904
+ },
+ {
+  "Id_nb": "crushed_diamond_seal_dust3",
+  "name": "crushed diamond seal dust",
+  "blocks_recipes": 1,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 4904
+ },
+ {
+  "Id_nb": "cleansed_diamond_seal",
+  "name": "cleansed diamond seal",
+  "blocks_recipes": 1,
+  "live_source": "housing merchant (base furniture) / see audit",
+  "suggestion": "sell on the realm housing/woodworking supply merchants",
+  "currency": "copper",
+  "price": 0
+ },
+ {
+  "Id_nb": "respec_full",
+  "name": "Luminescent Exerpise Stone",
+  "note": "sold with Price 0 (archive 25); name typo \"Exerpise\"; stores agent owns its merchant row"
+ }
+]

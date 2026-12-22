@@ -28,7 +28,7 @@ namespace DOL.GS
                 (eCharacterClass.Minstrel, 1151) => (5, -3),
                 (eCharacterClass.Minstrel, 1152) => (13, -2),
                 (eCharacterClass.Minstrel, 1153) => (20, -1),
-                (eCharacterClass.Minstrel, 1154) => (28, 0),
+                (eCharacterClass.Minstrel, 1154) => (27, 0),   // Instruments 27 in the world (DR-605)
                 (eCharacterClass.Minstrel, 1155) => (34, 1),
                 (eCharacterClass.Minstrel, 1156) => (41, 2),
                 (eCharacterClass.Hunter, 3551) => (1, -3),

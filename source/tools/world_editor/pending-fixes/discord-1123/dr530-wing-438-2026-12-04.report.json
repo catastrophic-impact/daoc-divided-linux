@@ -1,0 +1,212 @@
+{
+ "zone": "The Goblin Workshop",
+ "floor_points": 685,
+ "spots": 119,
+ "spawns": 21,
+ "bosses": [
+  "Forgemaster Zruxet"
+ ],
+ "unplaced": [
+  "Glashtin Eldah Slosho",
+  "Glashtin Armorer",
+  "Glashtin Forger",
+  "Glashtin Artisan",
+  "Glashtin Master Artisan",
+  "Glashtin Master Craftsman",
+  "Glashtin Master Metal Worker"
+ ],
+ "deepest_walk": 13339,
+ "spawn_list": [
+  {
+   "name": "Glashtin Fixah",
+   "at": [
+    32189,
+    28800,
+    15997
+   ],
+   "walk": 306
+  },
+  {
+   "name": "Glashtin Fixah",
+   "at": [
+    31680,
+    30336,
+    15993
+   ],
+   "walk": 1869
+  },
+  {
+   "name": "Glashtin Fixah",
+   "at": [
+    30912,
+    30336,
+    15962
+   ],
+   "walk": 2651
+  },
+  {
+   "name": "Glashtin Fixah",
+   "at": [
+    31680,
+    31680,
+    16095
+   ],
+   "walk": 3210
+  },
+  {
+   "name": "Glashtin Teknishun",
+   "at": [
+    32640,
+    32064,
+    16005
+   ],
+   "walk": 3691
+  },
+  {
+   "name": "Glashtin Teknishun",
+   "at": [
+    33408,
+    28992,
+    15427
+   ],
+   "walk": 4290
+  },
+  {
+   "name": "Glashtin Teknishun",
+   "at": [
+    33792,
+    31872,
+    15994
+   ],
+   "walk": 4738
+  },
+  {
+   "name": "Glashtin Teknishun",
+   "at": [
+    32064,
+    33704,
+    16028
+   ],
+   "walk": 5155
+  },
+  {
+   "name": "Glashtin Weaponsmith",
+   "at": [
+    32832,
+    33600,
+    16004
+   ],
+   "walk": 5451
+  },
+  {
+   "name": "Glashtin Weaponsmith",
+   "at": [
+    34813,
+    29693,
+    15325
+   ],
+   "walk": 5819
+  },
+  {
+   "name": "Glashtin Weaponsmith",
+   "at": [
+    34944,
+    32448,
+    16094
+   ],
+   "walk": 6040
+  },
+  {
+   "name": "Glashtin Weaponsmith",
+   "at": [
+    33408,
+    34176,
+    16003
+   ],
+   "walk": 6290
+  },
+  {
+   "name": "Young Burning Gargoyle",
+   "at": [
+    36416,
+    28627,
+    15217
+   ],
+   "walk": 6991
+  },
+  {
+   "name": "Young Burning Gargoyle",
+   "at": [
+    33733,
+    35461,
+    15990
+   ],
+   "walk": 7597
+  },
+  {
+   "name": "Young Burning Gargoyle",
+   "at": [
+    36173,
+    30834,
+    16383
+   ],
+   "walk": 8405
+  },
+  {
+   "name": "Young Burning Gargoyle",
+   "at": [
+    37056,
+    33704,
+    16028
+   ],
+   "walk": 9063
+  },
+  {
+   "name": "Glashtin Master Smith",
+   "at": [
+    38189,
+    32865,
+    16003
+   ],
+   "walk": 10222
+  },
+  {
+   "name": "Glashtin Master Smith",
+   "at": [
+    38976,
+    33408,
+    15996
+   ],
+   "walk": 10813
+  },
+  {
+   "name": "Glashtin Master Smith",
+   "at": [
+    39360,
+    33408,
+    16207
+   ],
+   "walk": 11232
+  },
+  {
+   "name": "Glashtin Master Smith",
+   "at": [
+    39936,
+    33408,
+    16353
+   ],
+   "walk": 11825
+  },
+  {
+   "name": "Forgemaster Zruxet",
+   "boss": true,
+   "level": 41,
+   "at": [
+    41472,
+    33600,
+    16348
+   ],
+   "walk": 13339
+  }
+ ]
+}

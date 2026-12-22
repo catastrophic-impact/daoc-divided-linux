@@ -1,0 +1,324 @@
+{
+ "zone": "The Cursed Lair",
+ "floor_points": 1062,
+ "spots": 169,
+ "spawns": 34,
+ "bosses": [
+  "Lulf",
+  "Kuruk The Crazed"
+ ],
+ "unplaced": [],
+ "deepest_walk": 11217,
+ "spawn_list": [
+  {
+   "name": "Crazed Lycantic",
+   "at": [
+    36480,
+    28009,
+    16002
+   ],
+   "walk": 325
+  },
+  {
+   "name": "Crazed Lycantic",
+   "at": [
+    35710,
+    27479,
+    16026
+   ],
+   "walk": 758
+  },
+  {
+   "name": "Crazed Lycantic",
+   "at": [
+    35136,
+    27840,
+    16004
+   ],
+   "walk": 1317
+  },
+  {
+   "name": "Crazed Lycantic",
+   "at": [
+    34752,
+    27072,
+    16008
+   ],
+   "walk": 2138
+  },
+  {
+   "name": "Werewolf Churl",
+   "at": [
+    33984,
+    28416,
+    16011
+   ],
+   "walk": 2646
+  },
+  {
+   "name": "Werewolf Churl",
+   "at": [
+    34933,
+    29568,
+    16006
+   ],
+   "walk": 2971
+  },
+  {
+   "name": "Werewolf Churl",
+   "at": [
+    33792,
+    29184,
+    16002
+   ],
+   "walk": 3299
+  },
+  {
+   "name": "Werewolf Churl",
+   "at": [
+    32832,
+    27648,
+    16002
+   ],
+   "walk": 3647
+  },
+  {
+   "name": "Werewolf Scruff",
+   "at": [
+    33024,
+    27264,
+    16002
+   ],
+   "walk": 3986
+  },
+  {
+   "name": "Werewolf Scruff",
+   "at": [
+    32448,
+    27264,
+    16002
+   ],
+   "walk": 4182
+  },
+  {
+   "name": "Werewolf Scruff",
+   "at": [
+    33529,
+    27340,
+    16009
+   ],
+   "walk": 4458
+  },
+  {
+   "name": "Werewolf Scruff",
+   "at": [
+    33378,
+    30719,
+    16018
+   ],
+   "walk": 4681
+  },
+  {
+   "name": "Wolfaur Pragmatic",
+   "at": [
+    33600,
+    31104,
+    16002
+   ],
+   "walk": 4915
+  },
+  {
+   "name": "Wolfaur Pragmatic",
+   "at": [
+    34033,
+    31081,
+    16012
+   ],
+   "walk": 5205
+  },
+  {
+   "name": "Wolfaur Pragmatic",
+   "at": [
+    32940,
+    30952,
+    16003
+   ],
+   "walk": 5398
+  },
+  {
+   "name": "Wolfaur Pragmatic",
+   "at": [
+    34176,
+    31488,
+    16017
+   ],
+   "walk": 5581
+  },
+  {
+   "name": "Werewolf Bodyguard",
+   "at": [
+    30720,
+    27648,
+    16002
+   ],
+   "walk": 5755
+  },
+  {
+   "name": "Werewolf Bodyguard",
+   "at": [
+    31644,
+    30597,
+    16018
+   ],
+   "walk": 5951
+  },
+  {
+   "name": "Werewolf Bodyguard",
+   "at": [
+    30720,
+    28608,
+    16009
+   ],
+   "walk": 6099
+  },
+  {
+   "name": "Werewolf Bodyguard",
+   "at": [
+    30912,
+    26688,
+    16008
+   ],
+   "walk": 6263
+  },
+  {
+   "name": "Wolfaur Quixot",
+   "at": [
+    32256,
+    32064,
+    16003
+   ],
+   "walk": 6454
+  },
+  {
+   "name": "Wolfaur Quixot",
+   "at": [
+    31488,
+    31296,
+    16011
+   ],
+   "walk": 6659
+  },
+  {
+   "name": "Wolfaur Quixot",
+   "at": [
+    29568,
+    27648,
+    16007
+   ],
+   "walk": 6912
+  },
+  {
+   "name": "Wolfaur Quixot",
+   "at": [
+    31296,
+    31872,
+    16020
+   ],
+   "walk": 7180
+  },
+  {
+   "name": "Frenetic Wolfspider",
+   "at": [
+    32832,
+    33408,
+    16019
+   ],
+   "walk": 7484
+  },
+  {
+   "name": "Frenetic Wolfspider",
+   "at": [
+    36288,
+    31296,
+    15586
+   ],
+   "walk": 7605
+  },
+  {
+   "name": "Frenetic Wolfspider",
+   "at": [
+    29184,
+    29564,
+    15823
+   ],
+   "walk": 7931
+  },
+  {
+   "name": "Frenetic Wolfspider",
+   "at": [
+    35904,
+    32640,
+    15753
+   ],
+   "walk": 8038
+  },
+  {
+   "name": "Werewolf Noble",
+   "at": [
+    29568,
+    31296,
+    15750
+   ],
+   "walk": 8616
+  },
+  {
+   "name": "Werewolf Noble",
+   "at": [
+    29183,
+    31114,
+    15576
+   ],
+   "walk": 9096
+  },
+  {
+   "name": "Werewolf Noble",
+   "at": [
+    28800,
+    33408,
+    15767
+   ],
+   "walk": 10317
+  },
+  {
+   "name": "Werewolf Noble",
+   "at": [
+    29568,
+    33984,
+    15622
+   ],
+   "walk": 10776
+  },
+  {
+   "name": "Lulf",
+   "boss": true,
+   "level": 42,
+   "at": [
+    28800,
+    34368,
+    15964
+   ],
+   "walk": 11205
+  },
+  {
+   "name": "Kuruk The Crazed",
+   "boss": true,
+   "level": 38,
+   "at": [
+    29695,
+    34392,
+    15600
+   ],
+   "walk": 11217
+  }
+ ]
+}

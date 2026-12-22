@@ -1,0 +1,401 @@
+{
+ "zone": "Passage of Echoes",
+ "floor_points": 961,
+ "spots": 168,
+ "spawns": 42,
+ "bosses": [
+  "Zukral the Tainted",
+  "Bjarok the Festering"
+ ],
+ "unplaced": [
+  "Fanatical Tribal Chieftain",
+  "Fanatical Hand of Bragi",
+  "Fanatical Hand of Hel",
+  "Festering Guard Hound"
+ ],
+ "deepest_walk": 23832,
+ "spawn_list": [
+  {
+   "name": "Festering Hound",
+   "at": [
+    32064,
+    29376,
+    16058
+   ],
+   "walk": 309
+  },
+  {
+   "name": "Festering Hound",
+   "at": [
+    31872,
+    31104,
+    16055
+   ],
+   "walk": 1669
+  },
+  {
+   "name": "Festering Hound",
+   "at": [
+    32064,
+    32448,
+    16004
+   ],
+   "walk": 3001
+  },
+  {
+   "name": "Festering Hound",
+   "at": [
+    32448,
+    33408,
+    15989
+   ],
+   "walk": 4040
+  },
+  {
+   "name": "Savage Hound",
+   "at": [
+    32496,
+    33952,
+    16261
+   ],
+   "walk": 4619
+  },
+  {
+   "name": "Savage Hound",
+   "at": [
+    34176,
+    33408,
+    16025
+   ],
+   "walk": 5704
+  },
+  {
+   "name": "Savage Hound",
+   "at": [
+    34050,
+    32898,
+    16346
+   ],
+   "walk": 6282
+  },
+  {
+   "name": "Savage Hound",
+   "at": [
+    34944,
+    32640,
+    16218
+   ],
+   "walk": 6803
+  },
+  {
+   "name": "Quickstride Gargoyle",
+   "at": [
+    35251,
+    32537,
+    16490
+   ],
+   "walk": 7247
+  },
+  {
+   "name": "Quickstride Gargoyle",
+   "at": [
+    36096,
+    33408,
+    16024
+   ],
+   "walk": 7664
+  },
+  {
+   "name": "Quickstride Gargoyle",
+   "at": [
+    36480,
+    33216,
+    16003
+   ],
+   "walk": 8014
+  },
+  {
+   "name": "Quickstride Gargoyle",
+   "at": [
+    36864,
+    32640,
+    16223
+   ],
+   "walk": 8541
+  },
+  {
+   "name": "Stoneskin Gargoyle",
+   "at": [
+    36864,
+    33792,
+    16026
+   ],
+   "walk": 9078
+  },
+  {
+   "name": "Stoneskin Gargoyle",
+   "at": [
+    37056,
+    34368,
+    15998
+   ],
+   "walk": 9608
+  },
+  {
+   "name": "Stoneskin Gargoyle",
+   "at": [
+    37647,
+    34570,
+    16080
+   ],
+   "walk": 10207
+  },
+  {
+   "name": "Stoneskin Gargoyle",
+   "at": [
+    38016,
+    34368,
+    16044
+   ],
+   "walk": 10626
+  },
+  {
+   "name": "Fanatical Hand of Loki",
+   "at": [
+    38400,
+    34560,
+    16007
+   ],
+   "walk": 10941
+  },
+  {
+   "name": "Fanatical Hand of Loki",
+   "at": [
+    38550,
+    35282,
+    16342
+   ],
+   "walk": 11332
+  },
+  {
+   "name": "Fanatical Hand of Loki",
+   "at": [
+    39936,
+    34368,
+    15994
+   ],
+   "walk": 12455
+  },
+  {
+   "name": "Fanatical Hand of Loki",
+   "at": [
+    39693,
+    35582,
+    16281
+   ],
+   "walk": 13705
+  },
+  {
+   "name": "Fanatical Hand of Odin",
+   "at": [
+    40704,
+    36096,
+    15989
+   ],
+   "walk": 14249
+  },
+  {
+   "name": "Fanatical Hand of Odin",
+   "at": [
+    41400,
+    36187,
+    16111
+   ],
+   "walk": 14880
+  },
+  {
+   "name": "Fanatical Hand of Odin",
+   "at": [
+    42669,
+    36238,
+    16127
+   ],
+   "walk": 16026
+  },
+  {
+   "name": "Fanatical Hand of Odin",
+   "at": [
+    42925,
+    36577,
+    16118
+   ],
+   "walk": 17073
+  },
+  {
+   "name": "Fanatical Hand of Skadi",
+   "at": [
+    42816,
+    38208,
+    16107
+   ],
+   "walk": 18797
+  },
+  {
+   "name": "Fanatical Hand of Skadi",
+   "at": [
+    43776,
+    38592,
+    16080
+   ],
+   "walk": 19275
+  },
+  {
+   "name": "Fanatical Hand of Skadi",
+   "at": [
+    42048,
+    38208,
+    16154
+   ],
+   "walk": 19607
+  },
+  {
+   "name": "Fanatical Hand of Skadi",
+   "at": [
+    41280,
+    38208,
+    16089
+   ],
+   "walk": 20350
+  },
+  {
+   "name": "Fanatical Fist of Kelgor",
+   "at": [
+    43008,
+    39744,
+    15987
+   ],
+   "walk": 20526
+  },
+  {
+   "name": "Fanatical Fist of Kelgor",
+   "at": [
+    40896,
+    38400,
+    16002
+   ],
+   "walk": 20731
+  },
+  {
+   "name": "Fanatical Fist of Kelgor",
+   "at": [
+    43392,
+    39936,
+    15994
+   ],
+   "walk": 20954
+  },
+  {
+   "name": "Fanatical Fist of Kelgor",
+   "at": [
+    45017,
+    37337,
+    16101
+   ],
+   "walk": 21150
+  },
+  {
+   "name": "Fanatical Hand of Tyr",
+   "at": [
+    45312,
+    39744,
+    15985
+   ],
+   "walk": 21455
+  },
+  {
+   "name": "Fanatical Hand of Tyr",
+   "at": [
+    45696,
+    39552,
+    16019
+   ],
+   "walk": 21761
+  },
+  {
+   "name": "Fanatical Hand of Tyr",
+   "at": [
+    45888,
+    39936,
+    16004
+   ],
+   "walk": 22043
+  },
+  {
+   "name": "Fanatical Hand of Tyr",
+   "at": [
+    43550,
+    40586,
+    16110
+   ],
+   "walk": 22344
+  },
+  {
+   "name": "Fanatical Hand of Ymir",
+   "at": [
+    41083,
+    40326,
+    15987
+   ],
+   "walk": 22603
+  },
+  {
+   "name": "Fanatical Hand of Ymir",
+   "at": [
+    40704,
+    40512,
+    16072
+   ],
+   "walk": 22774
+  },
+  {
+   "name": "Fanatical Hand of Ymir",
+   "at": [
+    41280,
+    40704,
+    15993
+   ],
+   "walk": 23027
+  },
+  {
+   "name": "Fanatical Hand of Ymir",
+   "at": [
+    45312,
+    40896,
+    16021
+   ],
+   "walk": 23387
+  },
+  {
+   "name": "Zukral the Tainted",
+   "boss": true,
+   "level": 59,
+   "at": [
+    45696,
+    40704,
+    16075
+   ],
+   "walk": 23637
+  },
+  {
+   "name": "Bjarok the Festering",
+   "boss": true,
+   "level": 58,
+   "at": [
+    42240,
+    40704,
+    16063
+   ],
+   "walk": 23832
+  }
+ ]
+}

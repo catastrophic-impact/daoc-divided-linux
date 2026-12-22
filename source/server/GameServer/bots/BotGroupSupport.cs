@@ -24,6 +24,47 @@ namespace DOL.GS
             public readonly object Sync = new();
             public readonly CompanionRaidResurrectionReservations<GameLiving> Resurrection = new();
             public readonly Dictionary<GameBot, HealClaim> Heals = new();
+            public GameLiving[] Guests = [];
+            public long GuestsUntil;
+        }
+
+        /// <summary>How far round the asking healer a realm raid looks for real players fighting beside it.</summary>
+        public const int RaidGuestRadius = 2_000;
+        /// <summary>... at most this often per raid; every healer of the raid shares the list in between.</summary>
+        public const long RaidGuestRefreshMilliseconds = 1_000;
+
+        /// <summary>Pure (dragon-fight M1): a real player of the raid's realm, alive and in a fight, is healed with the raid.</summary>
+        public static bool IsRaidGuest(bool alive, bool sameRealm, bool inCombat) => alive && sameRealm && inCombat;
+
+        /// <summary>
+        /// dragon-fight M1: real players of the realm fighting beside a realm raid without being in one of its parties
+        /// (a player who came along without joining a party). The raid's shared heal claims covered only its roster, so its healers let
+        /// that player die to the dragon's glare and breaths. Built at most once a second per raid by whichever healer asks
+        /// first (one player-only search round that healer) and shared by all of them; empty outside a realm raid.
+        /// </summary>
+        public static GameLiving[] RaidGuests(GameBot bot)
+        {
+            if (bot == null || AutonomousRealmRaid.GetView(bot.Group) == null)
+                return [];
+            object scope = AutonomousRealmRaid.SupportScope(bot);
+            if (scope == null || scope is Group)
+                return [];
+            State state = States.GetOrCreateValue(scope);
+            long now = GameLoop.GameLoopTime;
+            lock (state.Sync)
+            {
+                if (now < state.GuestsUntil)
+                    return state.Guests;
+                state.GuestsUntil = now + RaidGuestRefreshMilliseconds;
+            }
+            List<GameLiving> found = null;
+            foreach (GamePlayer player in bot.GetPlayersInRadius(RaidGuestRadius))
+                if (player != null && IsRaidGuest(player.IsAlive, player.Realm == bot.Realm, player.InCombat))
+                    (found ??= new List<GameLiving>(2)).Add(player);
+            GameLiving[] guests = found?.ToArray() ?? [];
+            lock (state.Sync)
+                state.Guests = guests;
+            return guests;
         }
         private sealed record HealClaim(GameLiving Target, Spell Spell, long Started, long Expires);
         private static readonly ConditionalWeakTable<object, State> States = new();
@@ -45,6 +86,28 @@ namespace DOL.GS
             bot.StopCurrentSpellcast();
             CancelResurrection(bot);
             return false;
+        }
+
+        public static bool AnotherHealerIsRaising(GameBot bot, GameLiving corpse) =>
+            AutonomousRealmRaid.SupportScope(bot) is { } scope && States.TryGetValue(scope, out State state) &&
+            state.Resurrection.HeldByOther(bot, corpse, GameLoop.GameLoopTime);
+
+        // An explicit order can override the usual healer budget, but the group still needs a single caster
+        // per casualty. Reserve only when ready to cast so travel cannot consume the spell's reservation.
+        public static bool TryReserveOrderedResurrection(GameBot bot, GameLiving corpse)
+        {
+            if (bot?.Group is not Group group || bot.ResurrectionSpell is not Spell spell ||
+                !bot.IsAlive || corpse == null || corpse.IsAlive || corpse.Group != group ||
+                corpse.ObjectState != GameObject.eObjectState.Active || corpse.CurrentRegionID != bot.CurrentRegionID ||
+                corpse.TempProperties.GetProperty<GameLiving>("RESURRECT_CASTER") != null ||
+                RecentlyDeclined(corpse.TempProperties.GetProperty<long>(
+                    DOL.GS.Spells.ResurrectSpellHandler.RESURRECT_DECLINED_AT_PROPERTY), GameLoop.GameLoopTime) ||
+                AutonomousRealmRaid.SupportScope(bot) is not { } scope)
+                return false;
+
+            return States.GetOrCreateValue(scope).Resurrection.TryReserve(bot, corpse, GameLoop.GameLoopTime, spell.CastTime,
+                eligible: true, battleOngoing: false, availableHealers: int.MaxValue, urgentHealingNeeded: false,
+                usesHealer: bot.CanCastHealSpells);
         }
 
         public static void CancelResurrection(GameBot bot)
@@ -138,6 +201,79 @@ namespace DOL.GS
             foeFighting && conToCorpse >= ConColor.RED &&
             Vector2.Distance(new(corpse.X, corpse.Y), new(foe.X, foe.Y)) <= HardFoeCorpseRadius;
 
+        /// <summary>
+        /// DR-396: in a player's party the rule above gives way while a living member holds the monster. A companion that
+        /// died on a trial boss lay "under" it for the whole fight (ML 2.10: two dead for the last 12 minutes), though the
+        /// tank still had the boss and the healers were free. With nobody holding it the corpse still waits. Pure.
+        /// </summary>
+        public static bool HardFoeStopsRaise(bool corpseUnderHardFoe, bool playerLedParty, bool foeHeldByLivingMember) =>
+            corpseUnderHardFoe && !(playerLedParty && foeHeldByLivingMember);
+
+        private static bool HeldByLivingMember(GameNPC foe, Group group)
+        {
+            if (group == null || foe?.TargetObject is not GameLiving { IsAlive: true } held)
+                return false;
+            GameLiving owner = held is GameNPC { Brain: DOL.AI.Brain.IControlledBrain pet } and not GameBot ? pet.GetLivingOwner() : held;
+            return owner != null && group.IsInTheGroup(owner);
+        }
+
+        /// <summary>The hard monster that keeps this bot from raising <paramref name="corpse"/> in a fight, or null.</summary>
+        private static GameNPC HardFoeHoldingCorpse(GameBot bot, GameLiving corpse) =>
+            corpse is GameBot && HardFoeOverCorpse(corpse) is GameNPC foe &&
+            HardFoeStopsRaise(true, bot.IsPlayerLedGroup, HeldByLivingMember(foe, bot.Group)) ? foe : null;
+
+        /// <summary>
+        /// DR-396: a resurrection costs about half a healer's power, and companion healers heal without pause, so in a long
+        /// fight none of them ever had it ("not enough power to cast" was 38 of 80 block reports on ML 2.10). While a party
+        /// member lies dead in range and no resurrector can pay, the one closest to the cost stops its ordinary heals (not
+        /// the emergency ones) until it can, as long as another healer keeps healing. Pure.
+        /// </summary>
+        public static bool SavesPowerForResurrection(int shortfall, int smallestShortfallOfOthers, int otherHealers) =>
+            shortfall > 0 && otherHealers > 0 && smallestShortfallOfOthers > 0 && shortfall <= smallestShortfallOfOthers;
+
+        /// <summary>Whether this player-led healer holds its ordinary heals to afford a resurrection (see the pure overload).</summary>
+        public static bool SavesPowerForResurrection(GameBot bot)
+        {
+            Spell spell = bot?.ResurrectionSpell;
+            Group group = bot?.Group;
+            if (spell == null || group == null || !bot.IsPlayerLedGroup || !bot.IsAlive)
+                return false;
+            int range = bot.castingComponent.CalculateSpellRange(spell);
+            GameLiving corpse = null;
+            foreach (GameLiving member in group.GetMembersInTheGroup())
+            {
+                if (member != bot && !member.IsAlive && member.ObjectState == GameObject.eObjectState.Active &&
+                    member.CurrentRegionID == bot.CurrentRegionID && bot.IsWithinRadius(member, range) &&
+                    member.TempProperties.GetProperty<GameLiving>("RESURRECT_CASTER") == null)
+                {
+                    corpse = member;
+                    break;
+                }
+            }
+            if (corpse == null)
+                return false;
+            int shortfall = BotSpellPower.ResurrectCost(bot, corpse) - bot.Mana;
+            if (shortfall <= 0)
+                return false;
+            int others = int.MaxValue, healers = 0;
+            foreach (GameLiving member in group.GetMembersInTheGroup())
+            {
+                if (member is not GameBot other || other == bot || !other.IsAlive || other.CurrentRegionID != bot.CurrentRegionID)
+                    continue;
+                if (other.CanCastHealSpells)
+                    healers++;
+                if (other.ResurrectionSpell == null ||
+                    !other.IsWithinRadius(corpse, other.castingComponent.CalculateSpellRange(other.ResurrectionSpell)))
+                    continue;
+                int theirs = BotSpellPower.ResurrectCost(other, corpse) - other.Mana;
+                // Equal shortfalls: the lower object id saves, so exactly one of them does.
+                if (theirs == shortfall && other.ObjectID < bot.ObjectID)
+                    theirs--;
+                others = Math.Min(others, theirs);
+            }
+            return SavesPowerForResurrection(shortfall, others, healers);
+        }
+
         private static GameNPC HardFoeOverCorpse(GameLiving corpse)
         {
             Vector3 body = new(corpse.X, corpse.Y, corpse.Z);
@@ -229,7 +365,7 @@ namespace DOL.GS
                 if (RecentlyDeclined(corpse.TempProperties.GetProperty<long>(DOL.GS.Spells.ResurrectSpellHandler.RESURRECT_DECLINED_AT_PROPERTY),
                         GameLoop.GameLoopTime)) continue;
                 if (bot.Mana < BotSpellPower.ResurrectCost(bot, corpse)) continue;
-                if (combat && corpse is GameBot && HardFoeOverCorpse(corpse) != null) continue;
+                if (combat && HardFoeHoldingCorpse(bot, corpse) != null) continue;
                 if (state.Resurrection.TryReserve(bot, corpse, GameLoop.GameLoopTime, spell.CastTime,
                     true, combat, combat ? budget + 1 : healers, false, bot.CanCastHealSpells)) return corpse;
             }
@@ -253,7 +389,7 @@ namespace DOL.GS
             if (corpse.TempProperties.GetProperty<GameLiving>("RESURRECT_CASTER") != null) return "another resurrection is already pending on the corpse";
             int cost = BotSpellPower.ResurrectCost(bot, corpse);
             if (bot.Mana < cost) return $"not enough power for the reservation ({bot.Mana}/{cost} of {bot.MaxMana})";
-            if (corpse is GameBot && HardFoeOverCorpse(corpse) is GameNPC foe) return $"the corpse lies under {foe.Name}, still fighting";
+            if (HardFoeHoldingCorpse(bot, corpse) is GameNPC foe) return $"the corpse lies under {foe.Name}, still fighting";
             return "the shared reservation refused (another resurrector holds it, or healers are needed for combat)";
         }
 
@@ -265,6 +401,10 @@ namespace DOL.GS
 
         public static GameLiving ReserveHeal(GameBot bot, Spell spell, GameLiving preferred)
         {
+            // Cures target an ailment. Health-based reassignment could pick an injured ally without it.
+            if (spell.SpellType is eSpellType.CureMezz or eSpellType.CureDisease or eSpellType.CurePoison)
+                return preferred;
+
             if ((!CompanionRaid.IsMember(bot) && !AutonomousRealmRaid.HasSharedSupport(bot)) || !spell.IsHealing || spell.Target != eSpellTarget.REALM || spell.IsInstantCast || spell.Duration > 0)
                 return preferred;
             object scope = AutonomousRealmRaid.SupportScope(bot);
@@ -272,7 +412,8 @@ namespace DOL.GS
             State state = States.GetOrCreateValue(scope);
             int range = bot.castingComponent.CalculateSpellRange(spell);
             var candidates = AutonomousRealmRaid.SupportMembers(bot).Concat(AutonomousRealmRaid.SupportPets(bot, range)).Concat(
-                TemporaryCompanionPetHealing.TriageTargets(bot, range).Cast<GameLiving>()).Distinct().ToArray();
+                TemporaryCompanionPetHealing.TriageTargets(bot, range).Cast<GameLiving>()).Concat(RaidGuests(bot))   // M1
+                .Distinct().ToArray();
             lock (state.Sync)
             {
                 long now = GameLoop.GameLoopTime;

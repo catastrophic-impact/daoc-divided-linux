@@ -1,0 +1,78 @@
+{
+ "Albion": {
+  "DR-630": 99,
+  "DR-631": 96,
+  "already on daoc.gg": 170
+ },
+ "Hibernia": {
+  "DR-630": 90,
+  "DR-631": 92,
+  "already on daoc.gg": 183
+ },
+ "Midgard": {
+  "DR-630": 85,
+  "DR-631": 67,
+  "already on daoc.gg": 192
+ },
+ "by class DR-630": {
+  "Animist": 13,
+  "Bainshee": 1,
+  "Bard": 13,
+  "Bonedancer": 21,
+  "Cabalist": 17,
+  "Champion": 5,
+  "Cleric": 16,
+  "Death Knight (live Necromancer)": 2,
+  "Druid": 5,
+  "Eldritch": 24,
+  "Enchanter": 24,
+  "Heretic": 1,
+  "MaulerAlb": 1,
+  "MaulerHib": 1,
+  "MaulerMid": 1,
+  "Mentalist": 22,
+  "Minstrel": 5,
+  "Reaver": 5,
+  "Runemaster": 22,
+  "Shaman": 8,
+  "Skald": 10,
+  "Sorcerer": 9,
+  "Spiritmaster": 28,
+  "Thane": 18,
+  "Theurgist": 23,
+  "Valewalker": 8,
+  "Wizard": 29
+ },
+ "by class DR-631": {
+  "Animist": 12,
+  "Bainshee": 16,
+  "Bonedancer": 10,
+  "Cabalist": 10,
+  "Death Knight (live Necromancer)": 12,
+  "Eldritch": 40,
+  "Enchanter": 19,
+  "Heretic": 10,
+  "MaulerAlb": 4,
+  "MaulerHib": 4,
+  "MaulerMid": 4,
+  "Mentalist": 17,
+  "Reaver": 3,
+  "Runemaster": 47,
+  "Sorcerer": 16,
+  "Spiritmaster": 18,
+  "Thane": 8,
+  "Theurgist": 15,
+  "Valewalker": 5,
+  "Wizard": 41
+ },
+ "planned": 534,
+ "shared": {
+  "DR-630": 1,
+  "DR-631": 4,
+  "already on daoc.gg": 16
+ },
+ "skipped": {
+  "above daoc.gg/10 (never lowered here)": 9,
+  "below by another amount (not a scale pattern)": 2
+ }
+}

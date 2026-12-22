@@ -780,6 +780,19 @@ namespace DOL.UnitTests
         }
 
         [Test]
+        public void RealmTwinOfAMaterialCountsByName()
+        {
+            // Recipes name one realm's row (bronze_metal_bars); a Midgard merchant sells bronze_metal_bars2 with the
+            // same name. Players craft by name, so the bots' catalog matches by name too (items agent 2026-12-04).
+            Recipe recipe = MakeRecipe(eCraftingSkill.WeaponCrafting, 15);
+            AutonomousBotCrafting.SetCatalogForTests([recipe], eCraftingSkill.WeaponCrafting);
+            DbItemTemplate twin = Item(recipe.Ingredients[0].Material.Id_nb + "2", 10, 1, 100);
+            twin.Name = recipe.Ingredients[0].Material.Name;
+
+            Assert.That(AutonomousBotCrafting.IsMaterialFor(Bot("Smith", "1|30"), GameInventoryItem.Create(twin)), Is.True);
+        }
+
+        [Test]
         public void OwnWorkIsThePieceTheBotMadeItself()
         {
             TestBot smith = Bot("Smith");

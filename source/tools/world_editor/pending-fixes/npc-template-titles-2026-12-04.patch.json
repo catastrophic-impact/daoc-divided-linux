@@ -1,0 +1,382 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-04T23:58:03.660817+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "NpcTemplate",
+   "key": "98397893",
+   "op": "update",
+   "before": {
+    "GuildName": "Armor Merchant"
+   },
+   "after": {
+    "GuildName": "Weapon Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98397094",
+   "op": "update",
+   "before": {
+    "GuildName": "Weapon Merchant"
+   },
+   "after": {
+    "GuildName": "Instrument Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98397784",
+   "op": "update",
+   "before": {
+    "GuildName": ""
+   },
+   "after": {
+    "GuildName": "Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98390242",
+   "op": "update",
+   "before": {
+    "GuildName": "Armor Merchant"
+   },
+   "after": {
+    "GuildName": "Weapon Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98391822",
+   "op": "update",
+   "before": {
+    "GuildName": ""
+   },
+   "after": {
+    "GuildName": "Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98388698",
+   "op": "update",
+   "before": {
+    "GuildName": "Weapon Merchant"
+   },
+   "after": {
+    "GuildName": "Armor Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98392873",
+   "op": "update",
+   "before": {
+    "GuildName": ""
+   },
+   "after": {
+    "GuildName": "Weapon Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98391032",
+   "op": "update",
+   "before": {
+    "GuildName": ""
+   },
+   "after": {
+    "GuildName": "Weapon Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98394386",
+   "op": "update",
+   "before": {
+    "GuildName": "Armor Merchant"
+   },
+   "after": {
+    "GuildName": "Bolts Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98391093",
+   "op": "update",
+   "before": {
+    "GuildName": "Weapon Merchant"
+   },
+   "after": {
+    "GuildName": "Crossbow Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98397880",
+   "op": "update",
+   "before": {
+    "GuildName": ""
+   },
+   "after": {
+    "GuildName": "Dummy Supervisor"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98391938",
+   "op": "update",
+   "before": {
+    "GuildName": "Arrow Merchant"
+   },
+   "after": {
+    "GuildName": "Bolts Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98390513",
+   "op": "update",
+   "before": {
+    "GuildName": null
+   },
+   "after": {
+    "GuildName": "Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98394262",
+   "op": "update",
+   "before": {
+    "GuildName": "Weapon Merchant"
+   },
+   "after": {
+    "GuildName": "Arrows Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98393593",
+   "op": "update",
+   "before": {
+    "GuildName": ""
+   },
+   "after": {
+    "GuildName": "Mercenary Trainer"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98395440",
+   "op": "update",
+   "before": {
+    "GuildName": "Merchant"
+   },
+   "after": {
+    "GuildName": "Weapon Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98390636",
+   "op": "update",
+   "before": {
+    "GuildName": "Weapon Merchant"
+   },
+   "after": {
+    "GuildName": "Bows Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98391087",
+   "op": "update",
+   "before": {
+    "GuildName": ""
+   },
+   "after": {
+    "GuildName": "Armor Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98387854",
+   "op": "update",
+   "before": {
+    "GuildName": "Weapon Merchant"
+   },
+   "after": {
+    "GuildName": "Bows Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98392566",
+   "op": "update",
+   "before": {
+    "GuildName": ""
+   },
+   "after": {
+    "GuildName": "Vault Keeper"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98393007",
+   "op": "update",
+   "before": {
+    "GuildName": "Shield Merchant"
+   },
+   "after": {
+    "GuildName": "Crossbows Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98392731",
+   "op": "update",
+   "before": {
+    "GuildName": "Arrow Merchant"
+   },
+   "after": {
+    "GuildName": "Bolts Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98390199",
+   "op": "update",
+   "before": {
+    "GuildName": "Arrow Merchant"
+   },
+   "after": {
+    "GuildName": "Bolts Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98388067",
+   "op": "update",
+   "before": {
+    "GuildName": "Armor Merchant"
+   },
+   "after": {
+    "GuildName": "Weapon Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98392383",
+   "op": "update",
+   "before": {
+    "GuildName": "Weapon Merchant"
+   },
+   "after": {
+    "GuildName": "Crossbow Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98395910",
+   "op": "update",
+   "before": {
+    "GuildName": "Weapon Merchant"
+   },
+   "after": {
+    "GuildName": "Armor Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98391374",
+   "op": "update",
+   "before": {
+    "GuildName": "Shield Merchant"
+   },
+   "after": {
+    "GuildName": "Weapon Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98390243",
+   "op": "update",
+   "before": {
+    "GuildName": "Weapon Merchant"
+   },
+   "after": {
+    "GuildName": "Bow Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98394942",
+   "op": "update",
+   "before": {
+    "GuildName": "Weapon Merchant"
+   },
+   "after": {
+    "GuildName": "Bolts Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98396347",
+   "op": "update",
+   "before": {
+    "GuildName": "Weapon Merchant"
+   },
+   "after": {
+    "GuildName": "Bow Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98387544",
+   "op": "update",
+   "before": {
+    "GuildName": "Arrow Merchant"
+   },
+   "after": {
+    "GuildName": "Bolts Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98390559",
+   "op": "update",
+   "before": {
+    "GuildName": "Weapon Merchant"
+   },
+   "after": {
+    "GuildName": "Armor Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98391226",
+   "op": "update",
+   "before": {
+    "GuildName": "Arrow Merchant"
+   },
+   "after": {
+    "GuildName": "Bolts Merchant"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98387545",
+   "op": "update",
+   "before": {
+    "GuildName": "Weapon Merchant"
+   },
+   "after": {
+    "GuildName": "Bow Merchant"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

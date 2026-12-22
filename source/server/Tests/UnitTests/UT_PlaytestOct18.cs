@@ -140,8 +140,8 @@ namespace DOL.GS.Tests
             long waited = attendance.WaitedMilliseconds(7, start + 90_000);
             Assert.That(attendance.ReachedDeathLimit(7, 18, start + 90_000), Is.True);
             Assert.That(waited, Is.EqualTo(90_000), "Read before the limit is applied.");
-            Assert.That(attendance.WaitedMilliseconds(7, start + 90_000), Is.EqualTo(AutonomousRendezvousAttendance.TimeoutMilliseconds),
-                "Read after, it is the full wait - which is why the log line reads it first.");
+            Assert.That(attendance.WaitedMilliseconds(7, start + 90_000), Is.EqualTo(waited),
+                "The later no-show record must report the same ninety seconds as the death record.");
         }
 
         [TestCase(false, false, false, false, false)]

@@ -1,0 +1,6 @@
+[
+ {"table": "ItemTemplate", "key": "Arcanium_Vanjorndors_Helm", "set": {"Bonus5Type": 201, "Bonus6Type": 183, "Bonus6": 5}},
+ {"table": "ItemTemplate", "key": "Tempered_Vanjorndors_Helm", "set": {"Bonus5Type": 202, "Bonus6Type": 183, "Bonus6": 5}},
+ {"table": "ItemTemplate", "key": "Arcanium_Hrunduns_Jerkin", "set": {"Bonus5Type": 201, "Bonus6Type": 183, "Bonus6": 5}},
+ {"table": "ItemTemplate", "key": "Tempered_Hrunduns_Jerkin", "set": {"Bonus5Type": 202, "Bonus6Type": 183, "Bonus6": 5}}
+]

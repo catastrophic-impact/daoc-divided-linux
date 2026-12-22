@@ -16,7 +16,12 @@ namespace DOL.AI.Brain
     /// </summary>
     public partial class BotBrain
     {
-        private const long PveAddControlRetryMilliseconds = 15_000;
+        /// <summary>
+        /// How long the mezzer leaves an add alone after casting at it: just until the cast has landed. A mez or
+        /// stun that lands shows on the add; a resisted one is tried again straight away instead of 15 s later.
+        /// </summary>
+        public static long AddControlRetryMilliseconds(int castTimeMilliseconds) =>
+            Math.Max(1_500, castTimeMilliseconds + 1_000);
         private const long EmergencyRecastMilliseconds = 60_000;
         private const int EmergencyAddCount = 3;
         /// <summary>A healing class keeps this much power for heals, as a real healer does, before it mezzes or hastes.</summary>
@@ -123,7 +128,7 @@ namespace DOL.AI.Brain
 
                     if (_pveAddControlRetryUntil.Count >= 32)
                         _pveAddControlRetryUntil.Remove(_pveAddControlRetryUntil.OrderBy(pair => pair.Value).First().Key);
-                    _pveAddControlRetryUntil[add] = now + PveAddControlRetryMilliseconds;
+                    _pveAddControlRetryUntil[add] = now + AddControlRetryMilliseconds(spell.CastTime);
                     GameObject previous = bot.TargetObject;
                     bot.TargetObject = add;
                     try
@@ -145,6 +150,37 @@ namespace DOL.AI.Brain
                 }
             }
             return false;
+        }
+
+        /// <summary>
+        /// An encounter tactic's hold (EpicEncounterTactics: Summoner Lossren's kept soul, which no bot may hit): casts
+        /// <paramref name="spell"/>, a single-target mesmerize, stun or unbreakable root with no damage
+        /// (<see cref="EpicEncounterTactics.HoldRank"/>), on <paramref name="target"/> past the must-not-hit rule that keeps
+        /// every damaging spell, damage over time included, off it. True when the cast started.
+        /// </summary>
+        public bool HoldForEncounter(GameNPC target, Spell spell)
+        {
+            GameBot bot = BotBody;
+            if (bot == null || target is not { IsAlive: true } || EpicEncounterTactics.HoldRank(spell) < 0 || spell.Level > bot.Level ||
+                bot.IsIncapacitated || bot.IsCasting || bot.castingComponent?.HasPendingSkillRequests == true ||
+                bot.GetSkillDisabledDuration(spell) > 0 || bot.Mana < bot.PowerCost(spell) ||
+                spell.CastTime > 0 && !spell.Uninterruptible && bot.IsBeingInterrupted)
+                return false;
+            GameObject previous = bot.TargetObject;
+            bot.TargetObject = target;
+            try
+            {
+                if (spell.CastTime > 0)
+                {
+                    bot.StopMovingOnPath();
+                    bot.StopMoving();
+                }
+                return bot.CastSpell(spell, m_mobSpellLine);
+            }
+            finally
+            {
+                bot.TargetObject = previous;
+            }
         }
 
         private long _nextAddControlReport;

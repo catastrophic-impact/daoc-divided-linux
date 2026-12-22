@@ -57,13 +57,27 @@ namespace DOL.GS.Spells
             !owner.CurrentRegion.IsCapitalCity && owner.ControlledBrain == null &&
             PlayerGeneratedCharmPolicy.TargetLevel((eCharacterClass)owner.CharacterClass.ID, spell.ID, owner.Level) > 0;
 
+        /// <summary>
+        /// Why the charm menu refused. DR-605: one fixed "release your existing pet first" text covered every reason,
+        /// so a Minstrel refused for level alone was told to release a pet they no longer had.
+        /// </summary>
+        public static string RefusalReason(bool hasPet, bool levelTooLow)
+        {
+            if (hasPet)
+                return "Release your existing pet first.";
+            if (levelTooLow)
+                return "You are not yet high enough level to charm a creature with this rank; use an earlier rank.";
+            return "Use this charm while alive, outside a capital city.";
+        }
+
         public static void Open(GamePlayer owner, Spell spell, SpellLine line)
         {
             owner.TempProperties.GetProperty<PlayerCharmSelectionMenu>(MenuKey)?.Close();
             owner.TempProperties.RemoveProperty(ChoiceKey);
             if (!CanChoose(owner, spell))
             {
-                Tell(owner, "Release your existing pet first, and use this charm while alive outside a capital city.");
+                Tell(owner, RefusalReason(owner.ControlledBrain != null,
+                    PlayerGeneratedCharmPolicy.TargetLevel((eCharacterClass)owner.CharacterClass.ID, spell.ID, owner.Level) == 0));
                 return;
             }
             DbMob[] choices = AutonomousPetSupport.GetPlayerCharmChoices(owner, spell)

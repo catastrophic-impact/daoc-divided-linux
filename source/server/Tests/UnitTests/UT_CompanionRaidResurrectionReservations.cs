@@ -30,6 +30,28 @@ namespace DOL.UnitTests
             Assert.That(group.EnableCompanionRaid(owner, 40), Is.True);
         }
 
+        private sealed class LevelledOwner : GamePlayer
+        {
+            private LevelledOwner() : base(null, null) { }
+            public static byte TestLevel;
+            public override byte Level { get => TestLevel; set { } }
+        }
+
+        // DR-532: /raid 80 was refused for a level 255 (GM /player level) leader; level 50 and up may raid.
+        [TestCase((byte)49, false)]
+        [TestCase((byte)50, true)]
+        [TestCase((byte)255, true)]
+        public void RaidOpensFromLevelFiftyUp(byte level, bool opens)
+        {
+            LevelledOwner.TestLevel = level;
+            var owner = (LevelledOwner)System.Runtime.CompilerServices.RuntimeHelpers.GetUninitializedObject(typeof(LevelledOwner));
+            var group = new Group(owner);
+            var members = (System.Collections.Generic.List<GameLiving>)typeof(Group).GetField("_groupMembers",
+                System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance).GetValue(group);
+            members.Add(owner);
+            Assert.That(group.EnableCompanionRaid(owner, 80), Is.EqualTo(opens));
+        }
+
         [TestCase(false)]
         [TestCase(true)]
         public void EightyRaidHas79DistinctFormationSlots(bool interior)

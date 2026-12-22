@@ -1,0 +1,814 @@
+{
+ "groups": [
+  {
+   "name": "Augmented Speedy Mythirian",
+   "rows": [
+    {
+     "Id_nb": "Augmented Speedy Mythirian",
+     "Item_Type": 37,
+     "Level": 6,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "Augmented_Speedy_Mythirian",
+     "Item_Type": 37,
+     "Level": 50,
+     "PackageID": "Mythirians",
+     "refs": [
+      "merchant-pass-2026-11-13 patch (Mythirians list)"
+     ]
+    }
+   ],
+   "decision": "keep Augmented_Speedy_Mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Augmented Speedy Mythirian"
+   ]
+  },
+  {
+   "name": "Average Barricading Mythirian",
+   "rows": [
+    {
+     "Id_nb": "Average Barricading Mythirian",
+     "Item_Type": 37,
+     "Level": 8,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "Average_Barricading_Mythirian",
+     "Item_Type": 37,
+     "Level": 50,
+     "PackageID": "Mythirians",
+     "refs": [
+      "merchant-pass-2026-11-13 patch (Mythirians list)"
+     ]
+    }
+   ],
+   "decision": "keep Average_Barricading_Mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Average Barricading Mythirian"
+   ]
+  },
+  {
+   "name": "Average Beleaguered Mitigation Mythirian",
+   "rows": [
+    {
+     "Id_nb": "Average Beleaguered Mitigation Mythirian",
+     "Item_Type": 24,
+     "Level": 50,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "Average_Beleaguered_Mitigation_Mythirian",
+     "Item_Type": 37,
+     "Level": 50,
+     "PackageID": "Mythirians",
+     "refs": [
+      "merchant-pass-2026-11-13 patch (Mythirians list)"
+     ]
+    }
+   ],
+   "decision": "keep Average_Beleaguered_Mitigation_Mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Average Beleaguered Mitigation Mythirian"
+   ]
+  },
+  {
+   "name": "Average Focal Mythirian",
+   "rows": [
+    {
+     "Id_nb": "Average Focal Mythirian",
+     "Item_Type": 37,
+     "Level": 8,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "Average_Focal_Mythirian",
+     "Item_Type": 37,
+     "Level": 50,
+     "PackageID": "Mythirians",
+     "refs": [
+      "merchant-pass-2026-11-13 patch (Mythirians list)"
+     ]
+    }
+   ],
+   "decision": "keep Average_Focal_Mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Average Focal Mythirian"
+   ]
+  },
+  {
+   "name": "Average Irrepressible Mythirian",
+   "rows": [
+    {
+     "Id_nb": "Average Irrepressible Mythirian",
+     "Item_Type": 24,
+     "Level": 50,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "Average_Irrepressible_Mythirian",
+     "Item_Type": 37,
+     "Level": 50,
+     "PackageID": "Mythirians",
+     "refs": [
+      "merchant-pass-2026-11-13 patch (Mythirians list)"
+     ]
+    }
+   ],
+   "decision": "keep Average_Irrepressible_Mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Average Irrepressible Mythirian"
+   ]
+  },
+  {
+   "name": "Average Mythirian of Evasion",
+   "rows": [
+    {
+     "Id_nb": "Average Mythirian of Evasion",
+     "Item_Type": 37,
+     "Level": 8,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "Average_mythirian_of_evasion",
+     "Item_Type": 37,
+     "Level": 8,
+     "PackageID": null,
+     "refs": [
+      "merchant list Mythirians"
+     ]
+    }
+   ],
+   "decision": "keep Average_mythirian_of_evasion (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Average Mythirian of Evasion"
+   ]
+  },
+  {
+   "name": "Average Protection Mythirian",
+   "rows": [
+    {
+     "Id_nb": "Average Protection Mythirian",
+     "Item_Type": 24,
+     "Level": 50,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "Average_protection_mythirian",
+     "Item_Type": 37,
+     "Level": 8,
+     "PackageID": null,
+     "refs": [
+      "merchant list Mythirians"
+     ]
+    }
+   ],
+   "decision": "keep Average_protection_mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Average Protection Mythirian"
+   ]
+  },
+  {
+   "name": "Average Scathing Mythirian",
+   "rows": [
+    {
+     "Id_nb": "Average Scathing Mythirian",
+     "Item_Type": 37,
+     "Level": 10,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "Average_Scathing_Mythirian",
+     "Item_Type": 37,
+     "Level": 50,
+     "PackageID": "Mythirians",
+     "refs": [
+      "merchant-pass-2026-11-13 patch (Mythirians list)"
+     ]
+    }
+   ],
+   "decision": "keep Average_Scathing_Mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Average Scathing Mythirian"
+   ]
+  },
+  {
+   "name": "Bolstering Mighty Mythirian",
+   "rows": [
+    {
+     "Id_nb": "Bolstering Mighty Mythirian",
+     "Item_Type": 37,
+     "Level": 8,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "Bolstering_Mighty_Mythirian",
+     "Item_Type": 37,
+     "Level": 50,
+     "PackageID": "Mythirians",
+     "refs": [
+      "merchant-pass-2026-11-13 patch (Mythirians list)"
+     ]
+    }
+   ],
+   "decision": "keep Bolstering_Mighty_Mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Bolstering Mighty Mythirian"
+   ]
+  },
+  {
+   "name": "Bolstering Speedy Mythirian",
+   "rows": [
+    {
+     "Id_nb": "Bolstering Speedy Mythirian",
+     "Item_Type": 37,
+     "Level": 8,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "Bolstering_Speedy_Mythirian",
+     "Item_Type": 37,
+     "Level": 50,
+     "PackageID": "Mythirians",
+     "refs": [
+      "merchant-pass-2026-11-13 patch (Mythirians list)"
+     ]
+    }
+   ],
+   "decision": "keep Bolstering_Speedy_Mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Bolstering Speedy Mythirian"
+   ]
+  },
+  {
+   "name": "Greater Guerdon Mythirian",
+   "rows": [
+    {
+     "Id_nb": "Greater Guerdon Mythirian",
+     "Item_Type": 37,
+     "Level": 8,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "Greater_Guerdon_Mythirian",
+     "Item_Type": 37,
+     "Level": 50,
+     "PackageID": "Mythirians",
+     "refs": [
+      "merchant-pass-2026-11-13 patch (Mythirians list)"
+     ]
+    }
+   ],
+   "decision": "keep Greater_Guerdon_Mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Greater Guerdon Mythirian"
+   ]
+  },
+  {
+   "name": "Greater Mythirian of Evasion",
+   "rows": [
+    {
+     "Id_nb": "Greater Mythirian of Evasion",
+     "Item_Type": 37,
+     "Level": 10,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "greater_mythirian_of_evasion",
+     "Item_Type": 37,
+     "Level": 10,
+     "PackageID": null,
+     "refs": [
+      "merchant list Mythirians"
+     ]
+    }
+   ],
+   "decision": "keep greater_mythirian_of_evasion (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Greater Mythirian of Evasion"
+   ]
+  },
+  {
+   "name": "Greater Mythirian of Health",
+   "rows": [
+    {
+     "Id_nb": "Greater Mythirian of Health",
+     "Item_Type": 37,
+     "Level": 10,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "greater_mythirian_of_health",
+     "Item_Type": 37,
+     "Level": 10,
+     "PackageID": null,
+     "refs": [
+      "merchant list Mythirians"
+     ]
+    }
+   ],
+   "decision": "keep greater_mythirian_of_health (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Greater Mythirian of Health"
+   ]
+  },
+  {
+   "name": "Greater Mythirian of Power",
+   "rows": [
+    {
+     "Id_nb": "Greater Mythirian of Power",
+     "Item_Type": 37,
+     "Level": 10,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "greater_mythirian_of_power",
+     "Item_Type": 37,
+     "Level": 10,
+     "PackageID": null,
+     "refs": [
+      "merchant list Mythirians"
+     ]
+    }
+   ],
+   "decision": "keep greater_mythirian_of_power (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Greater Mythirian of Power"
+   ]
+  },
+  {
+   "name": "Greater Scathing Mythirian",
+   "rows": [
+    {
+     "Id_nb": "Greater Scathing Mythirian",
+     "Item_Type": 37,
+     "Level": 10,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "Greater_Scathing_Mythirian",
+     "Item_Type": 37,
+     "Level": 50,
+     "PackageID": "Mythirians",
+     "refs": [
+      "merchant-pass-2026-11-13 patch (Mythirians list)"
+     ]
+    }
+   ],
+   "decision": "keep Greater_Scathing_Mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Greater Scathing Mythirian"
+   ]
+  },
+  {
+   "name": "Lesser Barricading Mythirian",
+   "rows": [
+    {
+     "Id_nb": "Lesser Barricading Mythirian",
+     "Item_Type": 37,
+     "Level": 6,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "Lesser_Barricading_Mythirian",
+     "Item_Type": 37,
+     "Level": 50,
+     "PackageID": "Mythirians",
+     "refs": [
+      "merchant-pass-2026-11-13 patch (Mythirians list)"
+     ]
+    }
+   ],
+   "decision": "keep Lesser_Barricading_Mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Lesser Barricading Mythirian"
+   ]
+  },
+  {
+   "name": "Lesser Beleaguered Mitigation Mythirian",
+   "rows": [
+    {
+     "Id_nb": "Lesser Beleaguered Mitigation Mythirian",
+     "Item_Type": 37,
+     "Level": 6,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "Lesser_Beleaguered_Mitigation_Mythirian",
+     "Item_Type": 37,
+     "Level": 50,
+     "PackageID": "Mythirians",
+     "refs": [
+      "loot table active sercuritor",
+      "merchant-pass-2026-11-13 patch (Mythirians list)"
+     ]
+    }
+   ],
+   "decision": "keep Lesser_Beleaguered_Mitigation_Mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Lesser Beleaguered Mitigation Mythirian"
+   ]
+  },
+  {
+   "name": "Lesser Focal Mythirian",
+   "rows": [
+    {
+     "Id_nb": "Lesser Focal Mythirian",
+     "Item_Type": 37,
+     "Level": 6,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "Lesser_Focal_Mythirian",
+     "Item_Type": 37,
+     "Level": 50,
+     "PackageID": "Mythirians",
+     "refs": [
+      "merchant-pass-2026-11-13 patch (Mythirians list)"
+     ]
+    }
+   ],
+   "decision": "keep Lesser_Focal_Mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Lesser Focal Mythirian"
+   ]
+  },
+  {
+   "name": "Lesser Guerdon Mythirian",
+   "rows": [
+    {
+     "Id_nb": "Lesser Guerdon Mythirian",
+     "Item_Type": 37,
+     "Level": 6,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "Lesser_Guerdon_Mythirian",
+     "Item_Type": 37,
+     "Level": 50,
+     "PackageID": "Mythirians",
+     "refs": [
+      "merchant-pass-2026-11-13 patch (Mythirians list)"
+     ]
+    }
+   ],
+   "decision": "keep Lesser_Guerdon_Mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Lesser Guerdon Mythirian"
+   ]
+  },
+  {
+   "name": "Lesser Irrepressible Mythirian",
+   "rows": [
+    {
+     "Id_nb": "Lesser Irrepressible Mythirian",
+     "Item_Type": 37,
+     "Level": 6,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "Lesser_Irrepressible_Mythirian",
+     "Item_Type": 37,
+     "Level": 50,
+     "PackageID": "Mythirians",
+     "refs": [
+      "merchant-pass-2026-11-13 patch (Mythirians list)"
+     ]
+    }
+   ],
+   "decision": "keep Lesser_Irrepressible_Mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Lesser Irrepressible Mythirian"
+   ]
+  },
+  {
+   "name": "Lesser Mythirian of Deflection",
+   "rows": [
+    {
+     "Id_nb": "Lesser Mythirian of Deflection",
+     "Item_Type": 37,
+     "Level": 6,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "lesser_mythirian_of_deflection",
+     "Item_Type": 37,
+     "Level": 6,
+     "PackageID": null,
+     "refs": [
+      "merchant list Mythirians"
+     ]
+    }
+   ],
+   "decision": "keep lesser_mythirian_of_deflection (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Lesser Mythirian of Deflection"
+   ]
+  },
+  {
+   "name": "Lesser Mythirian of Evasion",
+   "rows": [
+    {
+     "Id_nb": "Lesser Mythirian of Evasion",
+     "Item_Type": 37,
+     "Level": 6,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "lesser_mythirian_of_evasion",
+     "Item_Type": 37,
+     "Level": 6,
+     "PackageID": null,
+     "refs": [
+      "merchant list Mythirians"
+     ]
+    }
+   ],
+   "decision": "keep lesser_mythirian_of_evasion (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Lesser Mythirian of Evasion"
+   ]
+  },
+  {
+   "name": "Lesser Mythirian of Health",
+   "rows": [
+    {
+     "Id_nb": "Lesser Mythirian of Health",
+     "Item_Type": 37,
+     "Level": 6,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "lesser_mythirian_of_health",
+     "Item_Type": 37,
+     "Level": 6,
+     "PackageID": null,
+     "refs": [
+      "merchant list Mythirians"
+     ]
+    }
+   ],
+   "decision": "keep lesser_mythirian_of_health (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Lesser Mythirian of Health"
+   ]
+  },
+  {
+   "name": "Mythirian of Endurance",
+   "rows": [
+    {
+     "Id_nb": "Mythirian of Endurance",
+     "Item_Type": 37,
+     "Level": 10,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "mythirian_of_endurance",
+     "Item_Type": 37,
+     "Level": 10,
+     "PackageID": null,
+     "refs": [
+      "merchant list Mythirians"
+     ]
+    }
+   ],
+   "decision": "keep mythirian_of_endurance (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Mythirian of Endurance"
+   ]
+  },
+  {
+   "name": "Protector's Bodybender Mythirian",
+   "rows": [
+    {
+     "Id_nb": "protector's_bodybender_mythirian",
+     "Item_Type": 37,
+     "Level": 8,
+     "PackageID": null,
+     "refs": [
+      "merchant list Mythirians"
+     ]
+    },
+    {
+     "Id_nb": "Protectors_Bodybender_Mythirian",
+     "Item_Type": 37,
+     "Level": 50,
+     "PackageID": "Mythirians",
+     "refs": []
+    },
+    {
+     "Id_nb": "Protector`s Bodybender Mythirian",
+     "Item_Type": 37,
+     "Level": 8,
+     "PackageID": null,
+     "refs": []
+    }
+   ],
+   "decision": "keep protector's_bodybender_mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Protectors_Bodybender_Mythirian",
+    "Protector`s Bodybender Mythirian"
+   ]
+  },
+  {
+   "name": "Protector's Edgebender Mythirian",
+   "rows": [
+    {
+     "Id_nb": "protector's_edgebender_mythirian",
+     "Item_Type": 37,
+     "Level": 8,
+     "PackageID": null,
+     "refs": [
+      "merchant list Mythirians"
+     ]
+    },
+    {
+     "Id_nb": "Protectors_Edgebender_Mythirian",
+     "Item_Type": 37,
+     "Level": 50,
+     "PackageID": "Mythirians",
+     "refs": []
+    }
+   ],
+   "decision": "keep protector's_edgebender_mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Protectors_Edgebender_Mythirian"
+   ]
+  },
+  {
+   "name": "Protector's Heatbender Mythirian",
+   "rows": [
+    {
+     "Id_nb": "protector's_heatbender_mythirian",
+     "Item_Type": 37,
+     "Level": 8,
+     "PackageID": null,
+     "refs": [
+      "merchant list Mythirians"
+     ]
+    },
+    {
+     "Id_nb": "Protectors_Heatbender_Mythirian",
+     "Item_Type": 37,
+     "Level": 50,
+     "PackageID": "Mythirians",
+     "refs": []
+    }
+   ],
+   "decision": "keep protector's_heatbender_mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Protectors_Heatbender_Mythirian"
+   ]
+  },
+  {
+   "name": "Protector's Icebender Mythirian",
+   "rows": [
+    {
+     "Id_nb": "protector's_icebender_mythirian",
+     "Item_Type": 37,
+     "Level": 8,
+     "PackageID": null,
+     "refs": [
+      "merchant list Mythirians"
+     ]
+    },
+    {
+     "Id_nb": "Protectors_Icebender_Mythirian",
+     "Item_Type": 37,
+     "Level": 50,
+     "PackageID": "Mythirians",
+     "refs": []
+    }
+   ],
+   "decision": "keep protector's_icebender_mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Protectors_Icebender_Mythirian"
+   ]
+  },
+  {
+   "name": "Protector's Matterbender Mythirian",
+   "rows": [
+    {
+     "Id_nb": "protector's_matterbender_mythirian",
+     "Item_Type": 37,
+     "Level": 8,
+     "PackageID": null,
+     "refs": [
+      "merchant list Mythirians"
+     ]
+    },
+    {
+     "Id_nb": "Protectors_Matterbender_Mythirian",
+     "Item_Type": 37,
+     "Level": 50,
+     "PackageID": "Mythirians",
+     "refs": []
+    }
+   ],
+   "decision": "keep protector's_matterbender_mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Protectors_Matterbender_Mythirian"
+   ]
+  },
+  {
+   "name": "Protector's Spiritbender Mythirian",
+   "rows": [
+    {
+     "Id_nb": "protector's_spiritbender_mythirian",
+     "Item_Type": 37,
+     "Level": 8,
+     "PackageID": null,
+     "refs": [
+      "merchant list Mythirians"
+     ]
+    },
+    {
+     "Id_nb": "Protectors_Spiritbender_Mythirian",
+     "Item_Type": 37,
+     "Level": 50,
+     "PackageID": "Mythirians",
+     "refs": []
+    }
+   ],
+   "decision": "keep protector's_spiritbender_mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Protectors_Spiritbender_Mythirian"
+   ]
+  },
+  {
+   "name": "Reinforcing Bodybender Mythirian",
+   "rows": [
+    {
+     "Id_nb": "Reinforcing Bodybender Mythirian",
+     "Item_Type": 37,
+     "Level": 6,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "reinforcing_bodybender_mythirian",
+     "Item_Type": 37,
+     "Level": 6,
+     "PackageID": null,
+     "refs": [
+      "merchant list Mythirians"
+     ]
+    }
+   ],
+   "decision": "keep reinforcing_bodybender_mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Reinforcing Bodybender Mythirian"
+   ]
+  },
+  {
+   "name": "Reinforcing Matterbender Mythirian",
+   "rows": [
+    {
+     "Id_nb": "Reinforcing Matterbender Mythirian",
+     "Item_Type": 37,
+     "Level": 6,
+     "PackageID": null,
+     "refs": []
+    },
+    {
+     "Id_nb": "reinforcing_matterbender_mythirian",
+     "Item_Type": 37,
+     "Level": 6,
+     "PackageID": null,
+     "refs": [
+      "merchant list Mythirians"
+     ]
+    }
+   ],
+   "decision": "keep reinforcing_matterbender_mythirian (referenced), remove the unreferenced twin(s)",
+   "removed": [
+    "Reinforcing Matterbender Mythirian"
+   ]
+  }
+ ],
+ "both_referenced": []
+}

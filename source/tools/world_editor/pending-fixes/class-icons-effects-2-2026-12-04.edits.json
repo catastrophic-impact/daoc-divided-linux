@@ -1,0 +1,209 @@
+[
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 2893
+  },
+  "set": {
+   "ClientEffect": 2890
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 2894
+  },
+  "set": {
+   "ClientEffect": 2891
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75146
+  },
+  "set": {
+   "ClientEffect": 4861
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75414
+  },
+  "set": {
+   "ClientEffect": 4861
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75147
+  },
+  "set": {
+   "ClientEffect": 4862
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75415
+  },
+  "set": {
+   "ClientEffect": 4862
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75149
+  },
+  "set": {
+   "ClientEffect": 4864
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75417
+  },
+  "set": {
+   "ClientEffect": 4864
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75150
+  },
+  "set": {
+   "ClientEffect": 4865
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75418
+  },
+  "set": {
+   "ClientEffect": 4865
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75072
+  },
+  "set": {
+   "Icon": 5221,
+   "ClientEffect": 5221
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 79614
+  },
+  "set": {
+   "Icon": 2135,
+   "ClientEffect": 2135
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 79615
+  },
+  "set": {
+   "Icon": 2135,
+   "ClientEffect": 2135
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 79630
+  },
+  "set": {
+   "Icon": 2135,
+   "ClientEffect": 2135
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 79631
+  },
+  "set": {
+   "Icon": 10717,
+   "ClientEffect": 10717
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 79700
+  },
+  "set": {
+   "Icon": 10719,
+   "ClientEffect": 10719
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 79802
+  },
+  "set": {
+   "Icon": 10716,
+   "ClientEffect": 10716
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 79400
+  },
+  "set": {
+   "Icon": 10702,
+   "ClientEffect": 10702
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 20707
+  },
+  "set": {
+   "Icon": 15348,
+   "ClientEffect": 15348
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 20604
+  },
+  "set": {
+   "Icon": 2140
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 20125
+  },
+  "set": {
+   "ClientEffect": 11265
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 79603
+  },
+  "set": {
+   "ClientEffect": 358
+  }
+ }
+]

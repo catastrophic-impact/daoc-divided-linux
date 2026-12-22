@@ -79,9 +79,18 @@ namespace DOL.GS.Spells
             return best;
         }
 
-        /// <summary>Moving ends the focus.</summary>
+        /// <summary>
+        /// Moving ends the focus. Live Track (daoc.gg, DR-558) pulses every 2 s, so the pulse that keeps re-applying
+        /// it ends too; a timed (non-pulsing) Track row only has the effect itself.
+        /// </summary>
         public static void OnMove(GameLiving living)
         {
+            foreach (ECSPulseEffect pulse in living.effectListComponent.GetPulseEffects())
+            {
+                if (pulse.SpellHandler?.Spell?.SpellType == eSpellType.TrackStealth)
+                    pulse.End();
+            }
+
             foreach (ECSGameSpellEffect effect in living.effectListComponent.GetSpellEffects(eEffect.TrackStealth))
                 effect.End();
         }

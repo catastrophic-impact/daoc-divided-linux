@@ -31,7 +31,7 @@ namespace DOL.GS.PropertyCalc
                     conc = 0;
 
                 if (MasterLevelRules.HasPassive(player, "Perfecter", 4))
-                    conc += 30 * conc / 100;
+                    conc = MasterLevelRules.WithGreatness(conc);
 
                 return conc;
             }
@@ -43,8 +43,11 @@ namespace DOL.GS.PropertyCalc
                 int stat = bot.GetModified((eProperty)bot.CharacterClass.ManaStat);
                 int conc = (concBase + (int)((stat - 50) * 2.8)) / 2;
                 conc = System.Math.Max(0, (int)(bot.Effectiveness * conc));
-                if (bot.MLLevel >= 4 && bot.GetSpellLine("Perfecter") != null)
-                    conc += 20 * conc / 100;
+                // DR-640: an account companion on its character's Perfecter path, as its player (CompanionMLLevel holds
+                // its Master Level; GameBot.MLLevel is never set).
+                if (MasterLevelRules.CompanionHasPassive(bot, "Perfecter", 4) ||
+                    bot.MLLevel >= 4 && bot.GetSpellLine("Perfecter") != null)
+                    conc = MasterLevelRules.WithGreatness(conc);
                 return conc;
             }
             else

@@ -28,7 +28,7 @@ namespace DOL.GS
         };
 
         public static bool CanUse(GameBot bot, DbInventoryItem item) => IsUsableWeapon(item) &&
-            item.LevelRequirement <= bot.Level && bot.HasAbilityToUseItem(item.Template);
+            BotWeaponStats.MeetsLevelRequirement(bot, item) && bot.HasAbilityToUseItem(item.Template);
 
         public static bool NeedsAttackStart(bool attacking, GameObject previousTarget, GameObject target) =>
             !attacking || previousTarget != target;

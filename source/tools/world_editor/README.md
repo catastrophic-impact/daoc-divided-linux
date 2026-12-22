@@ -32,6 +32,12 @@ To put it in a game: copy `WorldWorkshop\` to `<game>\runtime\world-workshop\` a
 
 ## Launch
 
+The workspace launcher opens the only complete profile automatically. When several profiles are available, pressing Enter selects Modern when available. Hover the profile label to see the database and client paths.
+
+In the developer workspace, start the local Dev Hub first. **Test pending edits** sends a copy of the pending patch to the Hub for review and sandbox testing. **Dev Hub** opens saved edit files. Neither button saves to the installed world. Release packages do not need the Hub.
+
+The editor highlights edited markers in pink and potential floor or route problems in orange. Click a placement warning to focus the object. **Check edits** checks changed positions in the current zone even on hidden layers. **Check visible** checks the current filters. Midpoint checks are a preview. Use the sandbox for navigation checks.
+
 Double-click **START WORLD EDITOR.cmd** in the DAoC Offline folder and choose Classic, Stormforged, or Modern client test. Python 3.10+ is required; this workspace already has Python 3.12. The bundled Three.js renderer needs no network connection. Keep the console open while editing; Ctrl+C closes the local editor.
 
 For another install:
@@ -245,7 +251,9 @@ python Source/source/tools/modern_world_overlay.py rollback "TARGET CLIENT/app" 
 
 ## Command line
 
-`cli.py` runs the same checks without the browser, for scripted fixes (and for an AI assistant fixing things):
+Each plan writes a sibling `*.plan.json` manifest listing the ordered patch names, SHA-256 hashes, edit input and client world. Use the files named by that manifest. Old numbered parts may still exist after replanning. To enforce a reviewed digest when applying an individual part, pass `apply <part.patch.json> --sha256 <digest>`. The editor captures complete deleted rows under the write lock, and undo backups identify the save they reversed.
+
+`cli.py` runs the same checks without the browser, for scripted fixes (and for an AI assistant fixing things). Edits files (version 2: names for numbers, where operators, set expressions, references, `each`, and recipes for drops, merchants, spawns, items, paths, spell lines, crafting and settings) are described in [EDITS-GUIDE.md](EDITS-GUIDE.md):
 
 ```
 python source/tools/world_editor/cli.py --profile classic find Mob --where "Name=Master Elementalist" --columns Mob_ID,Region,Level

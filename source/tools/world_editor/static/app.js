@@ -12,6 +12,8 @@ const S = {config:null, data:null, pending:new Map(), selected:new Set(), undo:[
   added:new Map(), mode:'worldView', table:null, rows:[], rowTotal:0, offset:0, query:{}, row:null, file:null};
 const identity = e => `${e.table}:${e.key}`;
 const clone = x => structuredClone(x);
+const placementWarnings = new Map(), routeWarnings = new Set();
+let placementTimer, lastPlacementEdit='';
 let toastTimer;
 function toast(message, error=false) {
   $('toast').textContent = message; $('toast').classList.remove('hidden'); $('toast').classList.toggle('error',error);
@@ -71,6 +73,8 @@ function syncAdded() {
 const allEntities = () => S.data?[...S.data.entities,...S.added.values()]:[];
 const selectedEntities = () => allEntities().filter(e=>S.selected.has(identity(e)));
 function changed() {
+  $('testEdits').disabled=!S.pending.size;
+  if(S.data)queuePlacementCheck();
   $('dirty').textContent=`${S.pending.size} pending edit${S.pending.size===1?'':'s'}`;
   $('undo').disabled=!S.undo.length; $('redo').disabled=!S.redo.length;
   if(S.data&&syncAdded())makeMarkers();
@@ -160,6 +164,7 @@ function buildCollision(data) {
   world.add(collision);if(terrain)terrain.visible=false;applyViewOptions();
   $('geometryStatus').textContent='client collision geometry · buildings & floors';
   $('auditResult').textContent='Floor geometry is ready. Check visible placements to review NPC heights.';
+  queuePlacementCheck(true);
 }
 const baseColors={Mob:0x67d2ac,WorldObject:0x85baff,Door:0xf0bc71,ZonePoint:0xc58cff,BindPoint:0x7be36f,Teleport:0x4fd9ff,
   JumpPoint:0xff9fdc,Keep:0xff7b5c,Relic:0xffe066,Area:0xb3b3b3,StartupLocation:0xffffff,PathPoints:0xffcf5a};
@@ -187,7 +192,8 @@ function visibleEntities() {
 function updateMarkers() {
   const visibleList=visibleCache=visibleEntities(),visible=new Set(visibleList.map(identity));
   for(const mesh of markers){const e=mesh.userData.entity,v=pendingValues(e);mesh.rotation.z=Math.PI;mesh.rotation.y=-(v.Heading||0)/4096*Math.PI*2;
-    const selected=S.selected.has(identity(e));mesh.material.color.setHex(selected?0xfff4b3:S.pending.has(identity(e))?0xeb8797:baseColors[e.table]||0xffffff);mesh.visible=visible.has(identity(e));}
+    const key=identity(e),selected=S.selected.has(key);
+    mesh.material.color.setHex(placementWarnings.has(key)?0xff8e24:selected?0xfff4b3:S.pending.has(key)?0xeb8797:baseColors[e.table]||0xffffff);mesh.visible=visible.has(key);}
   scaleMarkers();
   updateRings();updateExtras(visibleList);
 }
@@ -205,7 +211,7 @@ function updateExtras(list){
   }
   for(const [pathId,points] of paths){if(points.length<2)continue;points.sort((a,b)=>a.Step-b.Step);
     const path=pathEntity(pathId);if(path&&rawValues(path).PathType===3&&points.length>2)points.push(points[0]);
-    const line=new THREE.Line(new THREE.BufferGeometry().setFromPoints(points.map(p=>local(p).add(new THREE.Vector3(0,.5,0)))),new THREE.LineBasicMaterial({color:baseColors.PathPoints,depthTest:false,transparent:true}));line.renderOrder=4;extras.add(line);}
+    const line=new THREE.Line(new THREE.BufferGeometry().setFromPoints(points.map(p=>local(p).add(new THREE.Vector3(0,.5,0)))),new THREE.LineBasicMaterial({color:routeWarnings.has(pathId)?0xff8e24:baseColors.PathPoints,depthTest:false,transparent:true}));line.renderOrder=4;extras.add(line);}
 }
 controls.addEventListener('change',scaleMarkers);
 // Server water level (Zones.WaterLevel): below this height the server makes players swim. 0 means no water.
@@ -346,6 +352,7 @@ async function loadZone(id) {
   const seq=++S.loading;busy('Loading zone terrain and world records…');
   try {
     const data=await api('zone?id='+Number(id));if(seq!==S.loading)return;
+    clearTimeout(placementTimer);lastPlacementEdit='';placementWarnings.clear();routeWarnings.clear();
     S.data=data;S.added=new Map();S.paths=new Map();syncAdded();S.selected.clear();visuals.clear();dispose(world);terrain=collision=null;buildTerrain(data.geometry);makeMarkers();home();
     $('zones').value=String(data.zone.ZoneID);
     $('empty').classList.add('hidden');$('geometryStatus').textContent=data.geometry.heights?'client terrain · load buildings for exact placement':'no geometry loaded';
@@ -557,6 +564,8 @@ function renderEntities() {
   for(const e of visible.slice(0,1500)){
     const v=pendingValues(e),button=document.createElement('button');button.className='entity'+(S.selected.has(identity(e))?' selected':'');
     button.textContent=(e.isNew?'＋ ':S.pending.has(identity(e))?'● ':'')+(v.Name||'(unnamed)');
+    const warning=placementWarnings.get(identity(e));
+    if(warning){button.classList.add('needsReview');button.textContent='⚠ '+button.textContent;button.title=warning;}
     const sub=document.createElement('span');sub.textContent=`${v.Guild||layer(e.table).label||e.table} ${v.Level!==undefined&&e.table==='Mob'?'· Level '+v.Level:''}`;button.append(sub);
     button.onclick=ev=>{if(!ev.ctrlKey)S.selected.clear();const key=identity(e);if(ev.ctrlKey&&S.selected.has(key))S.selected.delete(key);else S.selected.add(key);changed();if(ev.detail>=2)focus();};list.append(button);
   }
@@ -698,15 +707,60 @@ $('fixtureApply').onclick=guarded(async()=>{
   }finally{busy(null);}
 });
 document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('#worldView .tab').forEach(x=>x.classList.toggle('hidden',x.id!==b.dataset.tab));});
-$('audit').onclick=()=>{
-  if(!collision)return toast('Load buildings / floors first.',true);
-  const issues=[];
-  for(const e of visibleEntities()){
-    const v=pendingValues(e);const h=floorAt(v.X,v.Y,v.Z);if(h===null||Math.abs(h-v.Z)>64)issues.push({e,text:h===null?'No floor found':`${Math.round(v.Z-h)} units from floor`});
+function queuePlacementCheck(force=false){
+  const signature=JSON.stringify([...S.pending.values()].filter(c=>layer(c.table).x));
+  if(!force&&signature===lastPlacementEdit)return;
+  const wasEdited=lastPlacementEdit&&lastPlacementEdit!=='[]';
+  lastPlacementEdit=signature;clearTimeout(placementTimer);
+  if(signature!=='[]'||wasEdited)placementTimer=setTimeout(()=>checkPlacements(true),300);
+}
+function checkPlacements(editsOnly){
+  clearTimeout(placementTimer);placementWarnings.clear();routeWarnings.clear();$('issues').replaceChildren();
+  if(!collision&&!S.data?.geometry.heights){
+    $('auditResult').textContent='No floor data yet. Load collision geometry or test the patch in a sandbox.';return;
   }
-  $('auditResult').textContent=`${issues.length} positions need review. Floor check only; navigation, roaming, and scripted encounters are not validated.`;
-  $('issues').replaceChildren();for(const {e,text} of issues.slice(0,100)){const b=document.createElement('button');b.textContent=`${pendingValues(e).Name}: ${text}`;b.onclick=()=>{S.selected=new Set([identity(e)]);changed();focus();};$('issues').append(b);}
-};
+  const all=allEntities().filter(e=>!isDeleted(e));
+  const rows=editsOnly?all.filter(e=>S.pending.has(identity(e))):visibleEntities();
+  const paths=new Map(rows.filter(e=>e.table==='PathPoints').map(e=>[pendingValues(e).PathID,[]]));
+  if(paths.size)for(const e of all)if(e.table==='PathPoints')paths.get(pendingValues(e).PathID)?.push(e);
+  const issues=[];
+  function warn(e,text){
+    if(e.table==='PathPoints')routeWarnings.add(pendingValues(e).PathID);
+    if(placementWarnings.has(identity(e)))return;
+    placementWarnings.set(identity(e),text);issues.push({e,text});
+  }
+  for(const e of rows){
+    const v=pendingValues(e),h=floorAt(v.X,v.Y,v.Z);
+    if(h===null||Math.abs(h-v.Z)>64)warn(e,h===null?'No floor found':'Floor '+Math.round(h)+' · Z '+v.Z);
+  }
+  // Sample the ground between adjacent waypoints. The sandbox checks actual navigation.
+  for(const [id,points] of paths){
+    points.sort((a,b)=>pendingValues(a).Step-pendingValues(b).Step);
+    const path=pathEntity(id),loop=path&&rawValues(path).PathType===3&&points.length>2;
+    if(loop)points.push(points[0]);
+    for(let i=1;i<points.length;i++){
+      const a=points[i-1],b=points[i];
+      if(editsOnly&&!S.pending.has(identity(a))&&!S.pending.has(identity(b)))continue;
+      const v=pendingValues(a),w=pendingValues(b);
+      if(Math.abs(v.Step-w.Step)!==1&&!(loop&&i===points.length-1))continue;
+      const z=(v.Z+w.Z)/2,h=floorAt((v.X+w.X)/2,(v.Y+w.Y)/2,z);
+      if(h===null||Math.abs(h-z)>96)warn(b,'Check route '+v.Step+' → '+w.Step+' · '+(h===null?'no floor':'midpoint floor '+Math.round(h)));
+    }
+  }
+  $('auditResult').textContent=rows.length+' '+(editsOnly?'edited':'visible')+' positions in this zone · '+issues.length+' to review. '+
+      (collision?'Collision floors':'Terrain estimate')+' and waypoint midpoints. Check navigation in a sandbox.';
+  for(const {e,text} of issues.slice(0,100)){
+    const b=document.createElement('button');b.textContent=(pendingValues(e).Name||e.key)+' · '+text;
+    b.onclick=()=>{
+      const input=[...document.querySelectorAll('[data-kind]')].find(x=>x.dataset.kind===e.table);
+      if(input)input.checked=true;
+      $('search').value='';$('townOnly').checked=false;S.selected=new Set([identity(e)]);changed();focus();
+    };$('issues').append(b);
+  }
+  updateMarkers();renderEntities();
+}
+$('audit').onclick=()=>checkPlacements(false);
+$('auditChanged').onclick=()=>checkPlacements(true);
 
 // ---------- Game data view ----------
 function renderTables() {
@@ -741,9 +795,14 @@ function dataEntities() {
   const added=[...S.pending.values()].filter(c=>c.table===S.table&&c.op==='insert').map(c=>({table:c.table,key:c.key,values:c.after,isNew:true}));
   return [...added,...S.rows.map(r=>rowEntity(S.table,r))].filter((e,i,all)=>all.findIndex(o=>String(o.key)===String(e.key))===i&&e.key!==undefined&&(e.isNew||e.values[key]!==undefined));
 }
+// Rules a table follows that its rows do not show (DR-528: Teleport rows added here never appeared at a porter).
+const tableNotes={
+  Teleport:"Porter menus are fixed text. A new destination only shows when its Type is Travel and its Realm is the players' realm: their porters list it under [anywhere else], grouped by its region, with TeleportID as the name they click (it must be filled and not already used for that realm). Teleport rows are read when the server starts, so restart the server after saving."
+};
 function renderRows() {
   if(!S.table||!S.config)return;const cols=gridColumns(S.table);
   $('dataTitle').textContent=S.table;
+  const note=tableNotes[S.table]||'';$('dataNote').textContent=note;$('dataNote').classList.toggle('hidden',!note);
   $('dataCount').textContent=S.rowTotal?`Rows ${S.offset+1}–${S.offset+S.rows.length} of ${S.rowTotal.toLocaleString()}`:'No matching rows';
   $('dataPrev').disabled=S.offset===0;$('dataNext').disabled=S.offset+S.rows.length>=S.rowTotal;
   const head=document.createElement('tr');for(const c of cols){const th=document.createElement('th');th.textContent=c;head.append(th);}$('dataHead').replaceChildren(head);
@@ -1282,8 +1341,37 @@ function describe(c) {
 function reviewBody(patch) {
   const div=document.createElement('div'),p=document.createElement('p'),count=op=>patch.changes.filter(c=>(c.op||'update')===op).length;
   p.textContent=`${count('update')} edited, ${count('insert')} new and ${count('delete')} deleted rows. A database backup and reversible row patch will be saved. Close the game and server before applying.`;div.append(p);
+  const target=document.createElement('p');target.className='path';target.textContent=S.config.database;div.append(target);
+  if(S.config.devHub&&patch.clientWorld){
+    const trial=document.createElement('button');trial.className='trialAction';trial.textContent='Test this patch in Dev Hub ↗';
+    trial.onclick=guarded(()=>sendTrial(patch));div.append(trial);
+  }
   const pre=document.createElement('pre');pre.textContent=patch.changes.map(describe).join('\n\n');div.append(pre);return div;
 }
+const hubOrigin='http://127.0.0.1:10398';
+async function sendTrial(reviewed){
+  if(!S.config.devHub)throw Error('Dev Hub is unavailable in this installation.');
+  const tab=window.open(hubOrigin+'/#trial','_blank');
+  if(!tab)throw Error('Allow a new tab for the local Dev Hub.');
+  // Act only on a handshake from the exact tab we opened. Never include the editor token.
+  let ready, timer;
+  const wait=new Promise((resolve,reject)=>{
+    ready=event=>{
+      if(event.source===tab&&event.origin===hubOrigin&&event.data?.type==='dr-ready')resolve();
+    };
+    window.addEventListener('message',ready);
+    timer=setTimeout(()=>reject(Error('Open START DEV HUB.cmd and retry. Your edits are still pending.')),12000);
+  });
+  try{
+    const [patch]=await Promise.all([reviewed||currentPatch(),wait]);
+    tab.postMessage({type:'dr-trial',patch},hubOrigin);
+    toast('Trial sent to Dev Hub. Review the target and start the sandbox there.');
+  }finally{
+    clearTimeout(timer);window.removeEventListener('message',ready);
+  }
+}
+$('testEdits').onclick=guarded(()=>sendTrial(null));
+$('savedEdits').onclick=()=>window.open(hubOrigin+'/#edits','_blank','noopener');
 $('pendingList').onclick=()=>{if(!S.pending.size)return toast('No pending edits.');showDialog('Pending edits',reviewBody({changes:[...S.pending.values()]}));};
 $('review').onclick=guarded(async()=>{
   const patch=await currentPatch();await api('validate',{patch});
@@ -1319,7 +1407,9 @@ $('backups').onclick=guarded(async()=>{
 });
 window.addEventListener('beforeunload',e=>{if(S.pending.size||fileDirty()){e.preventDefault();e.returnValue='';}});
 await guarded(async()=>{
-  S.config=await api('config');$('profile').textContent=S.config.database;$('profile').title=S.config.database+'\n'+S.config.client;$('sourcePath').textContent=S.config.client;
+  S.config=await api('config');$('profile').title=S.config.database+'\n'+S.config.client;$('sourcePath').textContent=S.config.client;
+  const target=S.config.database.split(/[\\/]/);$('profile').textContent=target.at(-4)||target.at(-1);
+  $('trialTools').classList.toggle('hidden',!S.config.devHub);
   for(const [id,path] of Object.entries(S.config.targets||{}))$('targets').add(new Option(path,id));
   $('compare').disabled=!$('targets').options.length;
   if(!$('targets').options.length)$('syncResult').textContent='No target clients configured. Launch with --target-client to enable synchronization.';

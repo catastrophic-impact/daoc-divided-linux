@@ -1,0 +1,4 @@
+[
+ {"table": "Spell", "where": {"SpellID": 20103}, "set": {"Damage": 113, "Description": "Does 113 cold damage to the target."}},
+ {"table": "Spell", "where": {"SpellID": 20106}, "set": {"Damage": 45, "Description": "The target takes 45 spirit damage and the attacker is healed for 30% of the damage dealt."}}
+]

@@ -1,0 +1,42 @@
+{
+ "world": "C:\\Users\\natex\\Desktop\\DAoC Offline\\Source\\artifacts\\modern-client-test\\runtime\\data\\opendaoc.sqlite3.db",
+ "listed": 474,
+ "created": 71,
+ "created_by_kind": {
+  "armor": 51,
+  "shield": 5,
+  "jewelry": 7,
+  "worn other": 8
+ },
+ "created_by_realm": {
+  "Albion": 19,
+  "Midgard": 18,
+  "Hibernia": 20,
+  "All": 14
+ },
+ "skipped": {
+  "same live item already in world": 346,
+  "artifact already in ArtifactXItem": 57
+ },
+ "drops": {
+  "LootTemplate rows": 2,
+  "MobXLootTemplate rows": 4,
+  "own-table keep rows": 0,
+  "LootOTD rows": 0,
+  "monsters getting drops": 4,
+  "items newly dropped": 1
+ },
+ "not_obtainable_here": 70,
+ "art_problems": 1,
+ "spells_referenced": 11,
+ "spells_already_in_world": 11,
+ "spells_made_here": [],
+ "spells_still_missing": [],
+ "spells_zeroed": 0,
+ "edits": 77,
+ "edits_by_table": {
+  "ItemTemplate": 71,
+  "LootTemplate": 2,
+  "MobXLootTemplate": 4
+ }
+}

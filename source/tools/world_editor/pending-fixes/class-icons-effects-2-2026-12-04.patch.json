@@ -1,0 +1,268 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-05T03:42:01.511610+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Spell",
+   "key": "2893",
+   "op": "update",
+   "before": {
+    "ClientEffect": 2889
+   },
+   "after": {
+    "ClientEffect": 2890
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2894",
+   "op": "update",
+   "before": {
+    "ClientEffect": 2889
+   },
+   "after": {
+    "ClientEffect": 2891
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75146",
+   "op": "update",
+   "before": {
+    "ClientEffect": 1307
+   },
+   "after": {
+    "ClientEffect": 4861
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75414",
+   "op": "update",
+   "before": {
+    "ClientEffect": 1307
+   },
+   "after": {
+    "ClientEffect": 4861
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75147",
+   "op": "update",
+   "before": {
+    "ClientEffect": 4806
+   },
+   "after": {
+    "ClientEffect": 4862
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75415",
+   "op": "update",
+   "before": {
+    "ClientEffect": 4806
+   },
+   "after": {
+    "ClientEffect": 4862
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75149",
+   "op": "update",
+   "before": {
+    "ClientEffect": 4842
+   },
+   "after": {
+    "ClientEffect": 4864
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75417",
+   "op": "update",
+   "before": {
+    "ClientEffect": 4842
+   },
+   "after": {
+    "ClientEffect": 4864
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75150",
+   "op": "update",
+   "before": {
+    "ClientEffect": 1337
+   },
+   "after": {
+    "ClientEffect": 4865
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75418",
+   "op": "update",
+   "before": {
+    "ClientEffect": 1337
+   },
+   "after": {
+    "ClientEffect": 4865
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75072",
+   "op": "update",
+   "before": {
+    "Icon": 5205,
+    "ClientEffect": 5205
+   },
+   "after": {
+    "Icon": 5221,
+    "ClientEffect": 5221
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79614",
+   "op": "update",
+   "before": {
+    "Icon": 10621,
+    "ClientEffect": 10621
+   },
+   "after": {
+    "Icon": 2135,
+    "ClientEffect": 2135
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79615",
+   "op": "update",
+   "before": {
+    "Icon": 10621,
+    "ClientEffect": 10621
+   },
+   "after": {
+    "Icon": 2135,
+    "ClientEffect": 2135
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79630",
+   "op": "update",
+   "before": {
+    "Icon": 10621,
+    "ClientEffect": 10621
+   },
+   "after": {
+    "Icon": 2135,
+    "ClientEffect": 2135
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79631",
+   "op": "update",
+   "before": {
+    "Icon": 10621,
+    "ClientEffect": 10621
+   },
+   "after": {
+    "Icon": 10717,
+    "ClientEffect": 10717
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79700",
+   "op": "update",
+   "before": {
+    "Icon": 10555,
+    "ClientEffect": 10555
+   },
+   "after": {
+    "Icon": 10719,
+    "ClientEffect": 10719
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79802",
+   "op": "update",
+   "before": {
+    "Icon": 10555,
+    "ClientEffect": 10555
+   },
+   "after": {
+    "Icon": 10716,
+    "ClientEffect": 10716
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79400",
+   "op": "update",
+   "before": {
+    "Icon": 0,
+    "ClientEffect": 159
+   },
+   "after": {
+    "Icon": 10702,
+    "ClientEffect": 10702
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2bbb1122-3966-432f-ba24-c33983ef68ac",
+   "op": "update",
+   "before": {
+    "Icon": 1654,
+    "ClientEffect": 1654
+   },
+   "after": {
+    "Icon": 15348,
+    "ClientEffect": 15348
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "f2d03ec5-c449-4502-80ff-e6bfa714faa5",
+   "op": "update",
+   "before": {
+    "Icon": 2130
+   },
+   "after": {
+    "Icon": 2140
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "20125",
+   "op": "update",
+   "before": {
+    "ClientEffect": 11266
+   },
+   "after": {
+    "ClientEffect": 11265
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79603",
+   "op": "update",
+   "before": {
+    "ClientEffect": 9644
+   },
+   "after": {
+    "ClientEffect": 358
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

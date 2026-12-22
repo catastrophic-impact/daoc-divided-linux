@@ -6,6 +6,7 @@ using System.Reflection;
 using System.Runtime.CompilerServices;
 using DOL.AI.Brain;
 using DOL.GS;
+using DOL.GS.Movement;
 using NUnit.Framework;
 using DOL.Database;
 using DOL.GS.ServerProperties;
@@ -36,6 +37,8 @@ namespace DOL.UnitTests
         {
             public int Queries;
             public bool Stalled;
+            public Func<Vector3, Vector3, bool> Reachable;
+            public float Step = 200;
             public override bool IsAvailable => true;
             public override bool HasNavmesh(Zone zone) => true;
             public override bool HasLineOfSight(Zone zone, Vector3 from, Vector3 to, EDtPolyFlags[] filters) => true;
@@ -44,8 +47,9 @@ namespace DOL.UnitTests
                 Queries++;
                 nodes[0] = new(from, EDtPolyFlags.Walk);
                 if (Stalled) return new(PathfindingStatus.PartialPathFound, 1);
-                bool partial = Vector3.Distance(from, to) > 200;
-                nodes[1] = new(partial ? from + Vector3.Normalize(to - from) * 200 : to, EDtPolyFlags.Walk);
+                if (Reachable != null && !Reachable(from, to)) return new(PathfindingStatus.NoPathFound, 0);
+                bool partial = Vector3.Distance(from, to) > Step;
+                nodes[1] = new(partial ? from + Vector3.Normalize(to - from) * Step : to, EDtPolyFlags.Walk);
                 return new(partial ? PathfindingStatus.PartialPathFound : PathfindingStatus.PathFound, 2);
             }
         }
@@ -99,6 +103,176 @@ namespace DOL.UnitTests
             return bot;
         }
         private static Zone Zone() => new(null, 2, "test", 0, 0, 65536, 65536, 2, false, 0, false, 0, 0, 0, 0, 0);
+        // Seed the ticket cache only. Use the real scoring, first walk, zone
+        // itinerary, failure memory and ticket cloning without a world database.
+        private static void WithRides(ushort id, int start, int end, int[] boardings,
+            Action<Actor, GameStableMaster, PathPoint> check)
+        {
+            var region = new Region(new RegionData { Id = id, Name = "rides", Description = "test", Mobs = [] });
+            region.Zones.Add(new Zone(region, id, "near", 0, 0, 65536, 65536, id, false, 0, false, 0, 0, 0, 0, 0));
+            if (end >= 65536)
+                region.Zones.Add(new Zone(region, (ushort)(id + 1), "far", 65536, 0, 65536, 65536, (ushort)(id + 1),
+                    false, 0, false, 0, 0, 0, 0, 0));
+            Actor bot = Bot();
+            bot.CurrentRegion = region;
+            bot.X = start; bot.Y = 1000; bot.Z = 512;
+            // An uninitialized actor bypasses the normal GameLiving / GameNPC field binding.
+            ((GameLiving)bot).movementComponent = bot.movementComponent = new NpcMovementComponent(bot);
+            var master = (GameStableMaster)RuntimeHelpers.GetUninitializedObject(typeof(GameStableMaster));
+            master.CurrentRegion = region;
+            master.ObjectState = GameObject.eObjectState.Active;
+            Type planner = typeof(AutonomousStableRoutePlanner);
+            Type candidate = planner.GetNestedType("Candidate", BindingFlags.NonPublic);
+            Array rides = Array.CreateInstance(candidate, boardings.Length);
+            PathPoint first = null;
+            for (int i = 0; i < boardings.Length; i++)
+            {
+                var route = new PathPoint(boardings[i], 1000, 512, 1500, EPathType.Once);
+                route.Next = new PathPoint(end, 1000, 512, 1500, EPathType.Once) { Prev = route };
+                first ??= route;
+                Vector3 boarding = new(route.X, route.Y, route.Z);
+                rides.SetValue(Activator.CreateInstance(candidate, master, new DbItemTemplate { Name = "Test ticket" },
+                    route, route.Next, 40d, boarding, boarding), i);
+            }
+            object cache = Activator.CreateInstance(planner.GetNestedType("CandidateCache", BindingFlags.NonPublic),
+                DateTime.UtcNow.AddMinutes(5), rides);
+            var network = (IDictionary)planner.GetField("NetworkCache", BindingFlags.NonPublic | BindingFlags.Static).GetValue(null);
+            var key = (id, bot.Realm);
+            network.Add(key, cache);
+            try { check(bot, master, first); }
+            finally
+            {
+                network.Remove(key);
+                if (end >= 65536)
+                {
+                    var solved = (IDictionary)typeof(AutonomousZoneItinerary)
+                        .GetField("SolvedSteps", BindingFlags.NonPublic | BindingFlags.Static).GetValue(null);
+                    foreach (ITuple entry in solved.Keys)
+                        if ((ushort)entry[0] == id && (ushort)entry[1] == id && (ushort)entry[2] == id + 1)
+                            solved.Remove(entry);
+                }
+                var walks = (IDictionary)planner.GetField("BoardingWalks", BindingFlags.NonPublic | BindingFlags.Static).GetValue(null);
+                var failures = (AutonomousStableBoardingFailureCache)planner.GetField("FirstBoardingFailures",
+                    BindingFlags.NonPublic | BindingFlags.Static).GetValue(null);
+                foreach (int x in boardings)
+                {
+                    walks.Remove((bot.Realm, id, start >> 8, 1000 >> 8, 512 >> 8, x >> 5, 1000 >> 5));
+                    failures.WasRecentlyUnreachable(new(bot.DatabaseID, bot.ObjectID, id, id,
+                        new(x, 1000, 512), new(start, 1000, 512)), DateTime.MaxValue);
+                }
+            }
+        }
+
+        private static AutonomousStableRoutePlanner.Choice FinishRide(Actor bot, Mesh mesh, Vector3 goal, int? portalRadius = null)
+        {
+            PathfindingProvider.SetPathfindingMgr(mesh);
+            AutonomousTravelSearch pending = null;
+            for (int turn = 0; turn < 100; turn++)
+            {
+                int before = mesh.Queries;
+                bool done = AutonomousStableRoutePlanner.TrySelectRide(ref pending, bot, goal, out var choice,
+                    portalArrivalRadius: portalRadius);
+                Assert.That(mesh.Queries - before, Is.InRange(1, AutonomousTravelSearch.QueriesPerSlice));
+                if (done)
+                {
+                    Assert.That(turn, Is.GreaterThan(0));
+                    Assert.That(pending, Is.Null);
+                    return choice;
+                }
+                Assert.That(pending, Is.Not.Null);
+                Assert.That(choice, Is.Null);
+                Assert.That(bot.IsOnStableMasterRoute, Is.False);
+            }
+            Assert.Fail("Boarding comparison did not finish");
+            return null;
+        }
+
+        [Test]
+        public void StableWalk_ResumesAtLateSeamAndCachesOnlyTheCompletedWalk()
+        {
+            WithRides(62020, 64000, 120000, [67000], (bot, master, route) =>
+            {
+                var mesh = new Mesh { Step = float.MaxValue, Reachable = (a, b) => a.X > 65536 || b.Y > 65000 };
+                Vector3 goal = new(120000, 1000, 512);
+                var choice = FinishRide(bot, mesh, goal);
+                Assert.That(choice.Master, Is.SameAs(master));
+                Assert.That(choice.Route, Is.Not.SameAs(route));
+                Assert.That(choice.Route.Next.X, Is.EqualTo(120000));
+                int calls = mesh.Queries;
+                Assert.That(AutonomousStableRoutePlanner.FindBest(bot, goal).Master, Is.SameAs(master));
+                Assert.That(mesh.Queries, Is.EqualTo(calls));
+            });
+        }
+
+        [Test]
+        public void TownComparison_PreservesTheBoatCheckAcrossCompetingGoalsAndOnlyThenStartsCooldown()
+        {
+            // Even bot IDs prefer a real boat in Atlantis. The delayed walk must
+            // finish before the controller can apply that preference.
+            WithRides(73, 64000, 120000, [67000], (bot, master, route) =>
+            {
+                var mesh = new Mesh { Step = float.MaxValue, Reachable = (a, b) => a.X > 65536 || b.Y > 65000 };
+                PathfindingProvider.SetPathfindingMgr(mesh);
+                var controller = new AutonomousWorldBotController();
+                const BindingFlags flags = BindingFlags.NonPublic | BindingFlags.Instance;
+                var method = controller.GetType().GetMethod("TryTownTeleport", flags);
+                object Read(string name) => controller.GetType().GetField(name, flags).GetValue(controller);
+                bool Plan(ushort region) => (bool)method.Invoke(controller, new object[]
+                    { bot, region, new Vector3(120000, 1000, 512), 280d });
+                bool enabled = AutonomousTownTeleporters.Enabled;
+                try
+                {
+                    AutonomousTownTeleporters.Enabled = true;
+                    Assert.That(Plan(73), Is.True);
+                    object search = Read("_townPortSearch");
+                    Assert.That(search, Is.Not.Null);
+                    Assert.That(Plan(30), Is.False);
+                    Assert.That(Read("_townPortSearch"), Is.SameAs(search));
+                    for (int turn = 0; turn < 100; turn++)
+                    {
+                        Assert.That(Read("_nextTownPortPlanTick"), Is.EqualTo(0L));
+                        Assert.That(Read("_townPort"), Is.Null);
+                        int before = mesh.Queries;
+                        if (!Plan(73)) break;
+                        Assert.That(mesh.Queries - before, Is.InRange(1, AutonomousTravelSearch.QueriesPerSlice));
+                    }
+                    Assert.That(Read("_townPortSearch"), Is.Null);
+                    Assert.That(Read("_townPort"), Is.Null);
+                    Assert.That((long)Read("_nextTownPortPlanTick"), Is.GreaterThan(GameLoop.GameLoopTime));
+                    Assert.That(bot.IsOnStableMasterRoute, Is.False);
+                }
+                finally { AutonomousTownTeleporters.Enabled = enabled; }
+            });
+        }
+
+        [Test]
+        public void StableWalk_PausingOnSecondFailureCannotUnlockAThirdAttempt()
+        {
+            WithRides(62022, 1000, 50000, [2700, 2800, 2900], (bot, master, route) =>
+            {
+                var mesh = new Mesh { Step = 100 };
+                Vector3 goal = new(50000, 1000, 512);
+                Assert.That(FinishRide(bot, mesh, goal), Is.Null);
+                Assert.That(mesh.Queries, Is.EqualTo(32));
+                mesh.Step = float.MaxValue;
+                Assert.That(AutonomousStableRoutePlanner.FindBest(bot, goal).BoardingPoint.X, Is.EqualTo(2900));
+                Assert.That(mesh.Queries, Is.EqualTo(33));
+            });
+        }
+
+        [TestCase(true)]
+        [TestCase(false)]
+        public void PortalRide_ChecksTheLastLandingApproachBeforeDeciding(bool connected)
+        {
+            WithRides(62023, 1000, 40000, [3000], (bot, master, route) =>
+            {
+                var mesh = new Mesh { Step = float.MaxValue,
+                    Reachable = (a, b) => a.X == 1000 || connected && b.X > 50150 };
+                var choice = FinishRide(bot, mesh, new(50000, 1000, 512), 174);
+                Assert.That(choice?.Master, Is.SameAs(connected ? master : null));
+            });
+        }
+
         [Test]
         public void RvrPlanningView_IsSharedOnlyWithinOneNpcPhase()
         {

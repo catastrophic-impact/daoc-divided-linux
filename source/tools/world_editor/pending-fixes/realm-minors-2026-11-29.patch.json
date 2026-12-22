@@ -1,0 +1,765 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-29T17:04:15.367579+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77532",
+   "op": "update",
+   "before": {
+    "DamageType": 15
+   },
+   "after": {
+    "DamageType": 10
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77533",
+   "op": "update",
+   "before": {
+    "DamageType": 15
+   },
+   "after": {
+    "DamageType": 10
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77751",
+   "op": "update",
+   "before": {
+    "ClientEffect": 4082
+   },
+   "after": {
+    "ClientEffect": 7236
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77752",
+   "op": "update",
+   "before": {
+    "ClientEffect": 4082
+   },
+   "after": {
+    "ClientEffect": 7237
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "ef327ff2-312a-5975-b5d6-9c445543a773",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameAuruliteMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "a2f812b4-051c-527c-b841-a0098ea9f1c4",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameAuruliteMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "bd14eaae-4edb-589d-aac6-7c9bd23a13f1",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameAuruliteMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "6c67329f-0d7d-54a4-9389-76985fa94792",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameAuruliteMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "0848438d-670a-58e4-911a-7bc71d36487a",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameAuruliteMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "6049b3a1-88a0-5fcc-8a1a-29af3bf9cc84",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameAuruliteMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "479d49c2-16c9-57fc-9f82-776717677a63",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameAuruliteMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "2b7a6e60-fde3-5890-9d76-66b6f22d47c1",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameAuruliteMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "85b4269b-db78-5b43-861a-94104b7fb251",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameAuruliteMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "f471eeee-5cd8-53fb-8d62-421c01a3e160",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameAuruliteMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "455bb0de-22fc-5d62-ab83-84db3c6bb426",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameAuruliteMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "56b76d6d-77fc-55e8-a64a-6f80cdb05a61",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameAuruliteMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "a0eb778e-2432-5087-8894-0032beaa42f2",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameAuruliteMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "e3fc65c9-3acb-5520-846a-b5b18073c254",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameAuruliteMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "975f72d5-3d83-5e5e-a1c2-1bece398308f",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameAuruliteMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "0e0498e3-f809-5145-8c59-527c034f4e08",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameAuruliteMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "c36c178d-4847-5834-be6d-058299808e2e",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameAuruliteMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "1305a1f1-87f3-5728-9971-9513041c22e4",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameAuruliteMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg35679",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 813796,
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "ProcSpellID1": 0,
+    "SpellID": 806951,
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 720
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg35681",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 813796,
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "ProcSpellID1": 0,
+    "SpellID": 806951,
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 720
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "BlademasterFuarSteel",
+   "op": "update",
+   "before": {
+    "Object_Type": 11,
+    "Realm": 0
+   },
+   "after": {
+    "Object_Type": 21,
+    "Realm": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "BlademasterDragonslayerFuarSteel",
+   "op": "update",
+   "before": {
+    "Object_Type": 11,
+    "Type_Damage": 1,
+    "Realm": 0
+   },
+   "after": {
+    "Object_Type": 21,
+    "Type_Damage": 3,
+    "Realm": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Staff of Torments",
+   "op": "update",
+   "before": {
+    "Object_Type": 8,
+    "SPD_ABS": 36
+   },
+   "after": {
+    "Object_Type": 28,
+    "SPD_ABS": 55
+   }
+  },
+  {
+   "table": "Regions",
+   "key": 1,
+   "op": "update",
+   "before": {
+    "DivingEnabled": 0
+   },
+   "after": {
+    "DivingEnabled": 1
+   }
+  },
+  {
+   "table": "Regions",
+   "key": 100,
+   "op": "update",
+   "before": {
+    "DivingEnabled": 0
+   },
+   "after": {
+    "DivingEnabled": 1
+   }
+  },
+  {
+   "table": "Regions",
+   "key": 200,
+   "op": "update",
+   "before": {
+    "DivingEnabled": 0
+   },
+   "after": {
+    "DivingEnabled": 1
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "eod-catexit-710-1",
+   "op": "update",
+   "before": {
+    "TargetX": 354820,
+    "TargetY": 486050,
+    "TargetZ": 5984,
+    "TargetRegion": 200
+   },
+   "after": {
+    "TargetX": 562771,
+    "TargetY": 514546,
+    "TargetZ": 2746,
+    "TargetRegion": 1
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "eod-catexit-712-1",
+   "op": "update",
+   "before": {
+    "TargetX": 808201,
+    "TargetY": 722226,
+    "TargetZ": 4860,
+    "TargetRegion": 100
+   },
+   "after": {
+    "TargetX": 562771,
+    "TargetY": 514546,
+    "TargetZ": 2746,
+    "TargetRegion": 1
+   }
+  },
+  {
+   "table": "ZonePoint",
+   "key": "eod-catexit-721-1",
+   "op": "update",
+   "before": {
+    "TargetX": 764211,
+    "TargetY": 742825,
+    "TargetZ": 4862,
+    "TargetRegion": 100
+   },
+   "after": {
+    "TargetX": 524359,
+    "TargetY": 479941,
+    "TargetZ": 4828,
+    "TargetRegion": 1
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "local-deathknight-test-v1-trainer-8",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.Trainer.DeathKnightTrainer",
+    "TranslationId": null,
+    "Name": "Isolde",
+    "Suffix": null,
+    "Guild": "Death Knight Trainer",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 31090,
+    "Y": 37123,
+    "Z": 16401,
+    "Speed": 191,
+    "Heading": 45,
+    "Region": 65,
+    "Model": 756,
+    "Size": 51,
+    "Strength": 266,
+    "Constitution": 0,
+    "Dexterity": 0,
+    "Quickness": 0,
+    "Intelligence": 0,
+    "Piety": 0,
+    "Empathy": 0,
+    "Charisma": 0,
+    "Level": 50,
+    "Realm": 1,
+    "EquipmentTemplateID": "fw16u188-55qk-3d37-ans2-5j8rg653f957",
+    "ItemsListTemplateID": null,
+    "NPCTemplateID": -1,
+    "Race": 0,
+    "Flags": 0,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 2,
+    "RespawnInterval": -1,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "local-deathknight-test-v1",
+    "VisibleWeaponSlots": 34,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "local-deathknight-test-v1-trainer-8"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "local-deathknight-test-v1-trainer-9",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.Trainer.DeathKnightTrainer",
+    "TranslationId": null,
+    "Name": "Branwen",
+    "Suffix": null,
+    "Guild": "Death Knight Trainer",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 568526,
+    "Y": 538827,
+    "Z": 6104,
+    "Speed": 200,
+    "Heading": 3481,
+    "Region": 70,
+    "Model": 749,
+    "Size": 50,
+    "Strength": 350,
+    "Constitution": 50,
+    "Dexterity": 100,
+    "Quickness": 50,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 1,
+    "EquipmentTemplateID": "necromancer",
+    "ItemsListTemplateID": null,
+    "NPCTemplateID": -1,
+    "Race": 0,
+    "Flags": 0,
+    "AggroLevel": 50,
+    "AggroRange": 500,
+    "MeleeDamageType": 2,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": "",
+    "PathID": "",
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "local-deathknight-test-v1",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "local-deathknight-test-v1-trainer-9"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "local-deathknight-test-v1-trainer-10",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.Trainer.DeathKnightTrainer",
+    "TranslationId": null,
+    "Name": "Aldric",
+    "Suffix": null,
+    "Guild": "Death Knight Trainer",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 676291,
+    "Y": 569123,
+    "Z": 8088,
+    "Speed": 180,
+    "Heading": 603,
+    "Region": 163,
+    "Model": 1670,
+    "Size": 50,
+    "Strength": 399,
+    "Constitution": 57,
+    "Dexterity": 114,
+    "Quickness": 57,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 57,
+    "Realm": 1,
+    "EquipmentTemplateID": "necromancer",
+    "ItemsListTemplateID": null,
+    "NPCTemplateID": -1,
+    "Race": 0,
+    "Flags": 1,
+    "AggroLevel": 57,
+    "AggroRange": 535,
+    "MeleeDamageType": 2,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 11,
+    "HouseNumber": 0,
+    "Brain": "",
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "local-deathknight-test-v1",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "local-deathknight-test-v1-trainer-10"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "local-deathknight-test-v1-trainer-11",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.Trainer.DeathKnightTrainer",
+    "TranslationId": null,
+    "Name": "Mordwen",
+    "Suffix": null,
+    "Guild": "Death Knight Trainer",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 567048,
+    "Y": 669811,
+    "Z": 8088,
+    "Speed": 180,
+    "Heading": 1160,
+    "Region": 163,
+    "Model": 1670,
+    "Size": 50,
+    "Strength": 399,
+    "Constitution": 57,
+    "Dexterity": 114,
+    "Quickness": 57,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 57,
+    "Realm": 1,
+    "EquipmentTemplateID": "necromancer",
+    "ItemsListTemplateID": null,
+    "NPCTemplateID": -1,
+    "Race": 0,
+    "Flags": 1,
+    "AggroLevel": 57,
+    "AggroRange": 535,
+    "MeleeDamageType": 2,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 11,
+    "HouseNumber": 0,
+    "Brain": "",
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "local-deathknight-test-v1",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "local-deathknight-test-v1-trainer-11"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "dr583-highlander-rogue-trainer",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.Trainer.AlbionRogueTrainer",
+    "TranslationId": "",
+    "Name": "Master Ailsa",
+    "Suffix": "",
+    "Guild": "Rogue Trainer",
+    "ExamineArticle": "",
+    "MessageArticle": "",
+    "X": 508600,
+    "Y": 476250,
+    "Z": 2304,
+    "Speed": 200,
+    "Heading": 986,
+    "Region": 1,
+    "Model": 50,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 1,
+    "Realm": 1,
+    "EquipmentTemplateID": "RogueTrainer",
+    "ItemsListTemplateID": null,
+    "NPCTemplateID": -1,
+    "Race": 2005,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 2,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 6,
+    "HouseNumber": 0,
+    "Brain": "",
+    "PathID": "",
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "dr583",
+    "VisibleWeaponSlots": 255,
+    "LastTimeRowUpdated": "2021-09-27 17:21:14",
+    "Mob_ID": "dr583-highlander-rogue-trainer"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "local-deathknight-test-v1-trainer-1",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60163522
+   },
+   "after": {
+    "NPCTemplateID": -1
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "local-deathknight-test-v1-trainer-2",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60168163
+   },
+   "after": {
+    "NPCTemplateID": -1
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "local-deathknight-test-v1-trainer-3",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166813
+   },
+   "after": {
+    "NPCTemplateID": -1
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "local-deathknight-test-v1-trainer-4",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60162633
+   },
+   "after": {
+    "NPCTemplateID": -1
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "local-deathknight-test-v1-trainer-5",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166785
+   },
+   "after": {
+    "NPCTemplateID": -1
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "local-deathknight-test-v1-trainer-6",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60162295
+   },
+   "after": {
+    "NPCTemplateID": -1
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "local-deathknight-test-v1-trainer-7",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60158961
+   },
+   "after": {
+    "NPCTemplateID": -1
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

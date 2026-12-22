@@ -1,0 +1,73 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-28T02:52:10.508115+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "SpellXCustomValues",
+   "key": 870109,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 68075,
+    "KeyName": "PulseLifetime",
+    "Value": "30",
+    "CustomParamID": 870109,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "SpellXCustomValues",
+   "key": 870110,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 68076,
+    "KeyName": "PulseLifetime",
+    "Value": "30",
+    "CustomParamID": 870110,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "SpellXCustomValues",
+   "key": 870111,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 68077,
+    "KeyName": "PulseLifetime",
+    "Value": "30",
+    "CustomParamID": 870111,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "SpellXCustomValues",
+   "key": 870112,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 68078,
+    "KeyName": "PulseLifetime",
+    "Value": "30",
+    "CustomParamID": 870112,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "SpellXCustomValues",
+   "key": 870113,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 68079,
+    "KeyName": "PulseLifetime",
+    "Value": "30",
+    "CustomParamID": 870113,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

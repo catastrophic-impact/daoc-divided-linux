@@ -27,6 +27,8 @@ namespace DOL.GS
 
         public const int SquadSize = 8;
         public const int AssistRadius = 1500;
+        /// <summary>How close the player stands to a targeted door for it to be the raid's door (DR-491).</summary>
+        public const int OrderedDoorRadius = 1000;
         private const long RequestFreshMilliseconds = 30_000;
         private const long QuietEndMilliseconds = 5 * 60_000;
         private const long AwayEndMilliseconds = 90_000;
@@ -65,7 +67,12 @@ namespace DOL.GS
 
         private static readonly ConcurrentDictionary<GamePlayer, Session> Sessions = new();
         private static readonly ConcurrentDictionary<GamePlayer, (AbstractGameKeep Keep, long Tick)> AssaultRequests = new();
-        private static readonly ConcurrentDictionary<AbstractGameKeep, long> FriendlyKeepsUnderAttack = new();
+        // Holder: the realm that owned the keep when it was hit. Discord 2026-11-17 (BornToReignGamingYT, third report after
+        // DR-163/DR-300): the raid's own hits were stored here keyed only by keep, so the moment the keep flipped the
+        // assault session ended ("keep taken") and the next think began a Defense session for the player's new keep from
+        // that stale "attack": every squad but the bodyguard went to hold the doors inside, leash recall off, for up to
+        // five quiet minutes, and only the player's own group followed them out.
+        private static readonly ConcurrentDictionary<AbstractGameKeep, (long Tick, eRealm Holder)> FriendlyKeepsUnderAttack = new();
         // Melee raid bots drop a target they cannot walk to (a wall archer) and leave it alone for a while.
         private static readonly ConcurrentDictionary<(GameBot Bot, GameLiving Target), long> Unreachable = new();
         private static readonly WeakKeyMap<GameBot, (GameLiving Target, int Failures, long Next)> ReachWatch = new();
@@ -106,8 +113,15 @@ namespace DOL.GS
         /// <summary>Any enemy damage to a keep; raids of that keep's realm nearby may rally to defend it.</summary>
         public static void ObserveKeepUnderAttack(AbstractGameKeep keep)
         {
-            if (keep != null && keep.Realm != eRealm.None) FriendlyKeepsUnderAttack[keep] = GameLoop.GameLoopTime;
+            if (keep != null && keep.Realm != eRealm.None) FriendlyKeepsUnderAttack[keep] = (GameLoop.GameLoopTime, keep.Realm);
         }
+
+        /// <summary>
+        /// A keep hit while <paramref name="holderWhenHit"/> owned it calls this raid to defend only when the raid's realm
+        /// owned it then and owns it now; a keep the raid has just taken is not under attack from its own earlier hits.
+        /// </summary>
+        public static bool CallsDefense(eRealm holderWhenHit, eRealm holderNow, eRealm raidRealm) =>
+            raidRealm != eRealm.None && holderWhenHit == raidRealm && holderNow == raidRealm;
 
         // ---- Queries used by the follow, engagement and recall code ----
 
@@ -165,7 +179,6 @@ namespace DOL.GS
             GameBot bot = brain?.BotBody;
             if (bot == null || !CompanionRaid.IsMember(bot) || bot.Owner is not GamePlayer owner || !bot.IsAlive) return false;
             long now = GameLoop.GameLoopTime;
-            if (AutonomousWorldBotController.IsBattleground(bot)) BreakUnreachableTarget(brain, bot, now);
             if (bot.TargetObject is GuardLord { ShieldedFromBots: true } shielded)
             {
                 // The lord is off limits while the keep door stands (GuardLord.ShieldedFromBots).
@@ -175,6 +188,10 @@ namespace DOL.GS
                 bot.TargetObject = null;
             }
             Session s = Sessions.GetValueOrDefault(owner) ?? TryBegin(owner, now);
+            // Discord 2026-11-17 (BornToReignGamingYT, "/raid bots don't always attack the doors"): this ran only in
+            // battlegrounds, so in the frontier a melee bot a wall archer had hit kept that archer as its target and stood
+            // under the wall. It now runs for every keep siege too.
+            if (s != null || AutonomousWorldBotController.IsBattleground(bot)) BreakUnreachableTarget(brain, bot, now);
             if (s == null) return false;
             if (Ended(s, now, out string reason)) { End(s, reason); return false; }
 
@@ -192,7 +209,7 @@ namespace DOL.GS
             {
                 // The bodyguard stays with the player, and joins in when the player hits the keep door (0.35 known issue:
                 // they stood at the door while the player attacked it).
-                if (s.Mode == Mode.Assault && !brain.HasAggro && !bot.InCombat &&
+                if (s.Mode == Mode.Assault && !brain.HasAggro &&
                     owner.TargetObject is GameKeepDoor guarded && guarded.IsAlive && guarded.Realm != bot.Realm &&
                     owner.IsAttacking && bot.IsWithinRadius(guarded, AssistRadius))
                     brain.AssistPlayerAttack(guarded);
@@ -202,7 +219,7 @@ namespace DOL.GS
 
             AbstractGameKeep keep = s.Keep;
             bool attacking = s.Mode == Mode.Assault;
-            GameKeepDoor door = attacking ? AutonomousWorldBotController.SiegeDoor(bot, keep) : null;
+            GameKeepDoor door = attacking ? RaidDoor(owner, bot, keep) : null;
             GameNPC[] nearby = bot.GetNPCsInRadius(5000).ToArray();
             GameSiegeWeapon[] engines = nearby.OfType<GameSiegeWeapon>().Where(w => w.IsAlive && w.ObjectState == GameObject.eObjectState.Active).ToArray();
             UpdatePost(s, squad, bot, door, engines, now);
@@ -215,8 +232,10 @@ namespace DOL.GS
             lock (s) { if (operating) s.Operating.Add(bot); else s.Operating.Remove(bot); }
             if (operating) return true;
 
-            // Everyone else works their job through the normal combat AI.
-            if (brain.HasAggro || bot.InCombat) return false;
+            // Everyone else works their job through the normal combat AI. Only a fight the bot actually has counts: wall
+            // archers keep the whole gate in combat (InCombat), and with that test the squads stood at the door doing
+            // nothing whenever arrows were landing (Discord 2026-11-17).
+            if (brain.HasAggro) return false;
             GameLiving target = squad.Job switch
             {
                 Job.WallClear => WallTarget(bot, keep, nearby),
@@ -249,8 +268,8 @@ namespace DOL.GS
                 mode = Mode.Defense;
                 foreach (var pair in FriendlyKeepsUnderAttack)
                 {
-                    if (now - pair.Value > RequestFreshMilliseconds) { FriendlyKeepsUnderAttack.TryRemove(pair.Key, out _); continue; }
-                    if (pair.Key.Realm == owner.Realm && owner.CurrentRegionID == pair.Key.Region &&
+                    if (now - pair.Value.Tick > RequestFreshMilliseconds) { FriendlyKeepsUnderAttack.TryRemove(pair.Key, out _); continue; }
+                    if (CallsDefense(pair.Value.Holder, pair.Key.Realm, owner.Realm) && owner.CurrentRegionID == pair.Key.Region &&
                         owner.IsWithinRadius(new Point3D(pair.Key.X, pair.Key.Y, pair.Key.Z), 3500))
                     { keep = pair.Key; break; }
                 }
@@ -287,7 +306,7 @@ namespace DOL.GS
                 bool near = owner.CurrentRegionID == keep.Region && owner.IsWithinRadius(new Point3D(keep.X, keep.Y, keep.Z), 9000);
                 lock (s) { if (near) s.AwaySince = 0; else if (s.AwaySince == 0) s.AwaySince = now; }
                 if (s.AwaySince != 0 && now - s.AwaySince > AwayEndMilliseconds) reason = "player left the keep";
-                long pressure = s.Mode == Mode.Defense ? FriendlyKeepsUnderAttack.GetValueOrDefault(keep)
+                long pressure = s.Mode == Mode.Defense ? FriendlyKeepsUnderAttack.GetValueOrDefault(keep).Tick
                     : AutonomousRvrEventLayer.LastKeepPressure(keep);
                 if (pressure > s.LastPressure) s.LastPressure = pressure;
                 if (reason == null && now - s.LastPressure > QuietEndMilliseconds) reason = "the fighting is over";
@@ -403,8 +422,8 @@ namespace DOL.GS
             Vector2 centre = new(keep.X, keep.Y);
             if (s.Mode == Mode.Assault && door == null)
             {
-                // Every door is down: storm the lord.
-                GuardLord lord = keep.Guards.Values.OfType<GuardLord>().FirstOrDefault(l => l.IsAlive);
+                // Every door is down: storm the lord (a relic keep's commander, DR-491).
+                GameKeepGuard lord = KeepBoss(keep);
                 if (lord != null) post = new(lord.X, lord.Y, lord.Z);
             }
             else if (anchor != null)
@@ -603,7 +622,7 @@ namespace DOL.GS
         {
             if (door == null)
             {
-                GuardLord lord = keep.Guards.Values.OfType<GuardLord>().FirstOrDefault(l => l.IsAlive);
+                GameKeepGuard lord = KeepBoss(keep);
                 if (lord != null && Reachable(bot, lord)) return lord;
             }
             return Attacker(bot, keep, nearby, 900, reachableOnly: true);
@@ -655,6 +674,42 @@ namespace DOL.GS
             bot.StopMovingOnPath();
             bot.TargetObject = null;
             Log.Info($"RAID_UNREACHABLE_TARGET player={bot.Owner?.Name} bot={bot.Name} target=\"{target.Name}\" heightAbove={target.Z - bot.Z} position={bot.X},{bot.Y},{bot.Z}");
+        }
+
+        /// <summary>
+        /// DR-491 (Discord 2026-11-18, relic raid): the door the squads batter. The player's own door comes first: one the
+        /// player has targeted and stands by. In a relic keep the next door is the closed one nearest the player, not the
+        /// next door number: after the gates the numbers lead to upper-floor doors the squads could not walk to, so they
+        /// stood under them and ignored the door the player was hitting. Elsewhere the gamebot siege order.
+        /// </summary>
+        private static GameKeepDoor RaidDoor(GamePlayer owner, GameBot bot, AbstractGameKeep keep)
+        {
+            if (owner.TargetObject is GameKeepDoor ordered &&
+                OrdersDoor(ordered.IsAlive, ordered.Realm != owner.Realm, ordered.CurrentRegionID == owner.CurrentRegionID,
+                    owner.GetDistanceTo(ordered)))
+                return ordered;
+            if (keep.IsRelic)
+            {
+                GameKeepDoor nearOwner = keep.Doors.Values
+                    .Where(d => d.IsAlive && d.IsAttackableDoor && d.State == eDoorState.Closed && d.Realm != owner.Realm)
+                    .OrderBy(owner.GetDistanceTo).FirstOrDefault();
+                if (nearOwner != null && owner.IsWithinRadius(nearOwner, AssistRadius)) return nearOwner;
+            }
+            return AutonomousWorldBotController.SiegeDoor(bot, keep);
+        }
+
+        /// <summary>The player's targeted door is the raid's door when it stands, is the enemy's and the player is at it. Pure.</summary>
+        public static bool OrdersDoor(bool alive, bool enemy, bool sameRegion, int ownerDistance) =>
+            alive && enemy && sameRegion && ownerDistance >= 0 && ownerDistance <= OrderedDoorRadius;
+
+        /// <summary>The keep's lord, or for a relic keep (no lord) its commander nearest the keep centre.</summary>
+        private static GameKeepGuard KeepBoss(AbstractGameKeep keep)
+        {
+            GameKeepGuard lord = keep.Guards.Values.OfType<GuardLord>().FirstOrDefault(l => l.IsAlive);
+            return lord ?? (keep.IsRelic
+                ? keep.Guards.Values.OfType<GuardCommander>().Where(c => c.IsAlive)
+                    .OrderBy(c => Vector2.DistanceSquared(new(c.X, c.Y), new(keep.X, keep.Y))).FirstOrDefault()
+                : null);
         }
 
         // A walkable route that does not pass a closed enemy door (melee never chases a wall-top archer).

@@ -1,0 +1,174 @@
+{
+ "about": "live spell ids the gap-fill weapon rows use as 800000 + id; in_world = the Spell row exists in the current test world. Rows without one are set 0 on the item.",
+ "spells": {
+  "803771": {
+   "live_spell_id": 3771,
+   "in_world": true,
+   "name": null,
+   "items": [
+    "lv11937",
+    "lv11939",
+    "lv11943",
+    "lv11944",
+    "lv11945",
+    "lv11946",
+    "lv11953",
+    "lv11954"
+   ]
+  },
+  "803772": {
+   "live_spell_id": 3772,
+   "in_world": true,
+   "name": null,
+   "items": [
+    "lv11938",
+    "lv11940",
+    "lv11942",
+    "lv11947",
+    "lv11948",
+    "lv11952"
+   ]
+  },
+  "803778": {
+   "live_spell_id": 3778,
+   "in_world": true,
+   "name": null,
+   "items": [
+    "lv21483"
+   ]
+  },
+  "803788": {
+   "live_spell_id": 3788,
+   "in_world": true,
+   "name": null,
+   "items": [
+    "lv21192"
+   ]
+  },
+  "803792": {
+   "live_spell_id": 3792,
+   "in_world": true,
+   "name": null,
+   "items": [
+    "lv21194",
+    "lv37314",
+    "lv37316",
+    "lv37384"
+   ]
+  },
+  "803821": {
+   "live_spell_id": 3821,
+   "in_world": true,
+   "name": null,
+   "items": [
+    "lv21491"
+   ]
+  },
+  "803825": {
+   "live_spell_id": 3825,
+   "in_world": true,
+   "name": null,
+   "items": [
+    "lv21489"
+   ]
+  },
+  "803828": {
+   "live_spell_id": 3828,
+   "in_world": true,
+   "name": null,
+   "items": [
+    "lv32904"
+   ]
+  },
+  "803833": {
+   "live_spell_id": 3833,
+   "in_world": true,
+   "name": null,
+   "items": [
+    "lv21191"
+   ]
+  },
+  "803838": {
+   "live_spell_id": 3838,
+   "in_world": true,
+   "name": null,
+   "items": [
+    "lv21482"
+   ]
+  },
+  "803839": {
+   "live_spell_id": 3839,
+   "in_world": true,
+   "name": null,
+   "items": [
+    "lv21190"
+   ]
+  },
+  "803840": {
+   "live_spell_id": 3840,
+   "in_world": true,
+   "name": null,
+   "items": [
+    "lv21759",
+    "lv32910"
+   ]
+  },
+  "803842": {
+   "live_spell_id": 3842,
+   "in_world": true,
+   "name": null,
+   "items": [
+    "lv21193"
+   ]
+  },
+  "803846": {
+   "live_spell_id": 3846,
+   "in_world": true,
+   "name": null,
+   "items": [
+    "lv21760"
+   ]
+  },
+  "803850": {
+   "live_spell_id": 3850,
+   "in_world": true,
+   "name": null,
+   "items": [
+    "lv21485"
+   ]
+  },
+  "803884": {
+   "live_spell_id": 3884,
+   "in_world": true,
+   "name": null,
+   "items": [
+    "lv21484"
+   ]
+  },
+  "808686": {
+   "live_spell_id": 8686,
+   "in_world": true,
+   "name": null,
+   "items": [
+    "lv21755"
+   ]
+  },
+  "809618": {
+   "live_spell_id": 9618,
+   "in_world": true,
+   "name": "Life Siphon",
+   "items": [
+    "lv37314"
+   ]
+  },
+  "809625": {
+   "live_spell_id": 9625,
+   "in_world": true,
+   "name": "Restitution to Arawn",
+   "items": [
+    "lv38929"
+   ]
+  }
+ },
+ "zeroed": []
+}

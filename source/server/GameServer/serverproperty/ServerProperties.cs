@@ -36,8 +36,11 @@ namespace DOL.GS.ServerProperties
 			AllCurrentProperties = propDict.ToDictionary(k => k.Key, v => v.Value.Item2.GetValue(null));
 		}
 
-        [ServerProperty("server", "hybrid_coop_pvp", "Cross-realm co-op, with normal realm vs realm in DF, battlegrounds and frontier zones. Requires restart.", false)]
+        [ServerProperty("server", "hybrid_coop_pvp", "Cross-realm co-op, with normal realm vs realm in the coop_war_zones (New Frontiers, DF, battlegrounds by default). Requires restart.", false)]
         public static bool HYBRID_COOP_PVP;
+
+        [ServerProperty("server", "coop_war_zones", "With hybrid_coop_pvp on: where realms fight realm against realm. Comma list of regions (163), region ranges (234-242) and single zones (region:zone, e.g. 1:11 for an Old Frontiers zone); everywhere else is co-op. Default: New Frontiers, battlegrounds, Summoner's Hall 233, Passage of Conflict, Labyrinth, Darkness Falls.", DOL.GS.ServerRules.HybridCoopRules.DefaultWarZones)]
+        public static string COOP_WAR_ZONES = DOL.GS.ServerRules.HybridCoopRules.DefaultWarZones;
 
         [ServerProperty("spells", "spell_damage_pushback", "Damage delays player/gamebot casts instead of interrupting or imposing a casting lockout.", true)]
         public static bool SPELL_DAMAGE_PUSHBACK = true;
@@ -356,8 +359,11 @@ namespace DOL.GS.ServerProperties
 		[ServerProperty("system", "use_npcguildscripts", "Use the NPC Guild Scripts", true)]
 		public static bool USE_NPCGUILDSCRIPTS;
 
-		[ServerProperty("system", "game_loop_tick_rate", "How many ticks per second the game loop tries to run at. If it can't keep up, the logic will effectively run slower than intended.", 30)]
+		[ServerProperty("system", "game_loop_tick_rate", "How many ticks per second the game loop tries to run at. If it can't keep up, it runs fewer ticks; see game_loop_max_tick_advance for what happens to game time.", 30)]
 		public static int GAME_LOOP_TICK_RATE;
+
+		[ServerProperty("system", "game_loop_max_tick_advance", "The most game time (ms) one tick may add to the game clock when the game loop falls behind. Time lost to slow ticks up to this much is kept, so casts, swings and durations keep real length on a busy server. 0 (or anything up to one tick length) gives the old behaviour: the game runs in slow motion whenever ticks overrun.", 500)]
+		public static int GAME_LOOP_MAX_TICK_ADVANCE;
 
 		#endregion
 
@@ -667,6 +673,12 @@ namespace DOL.GS.ServerProperties
 		public static bool ENABLE_PVE_SPEED;
 
 		/// <summary>
+		/// Base run speed of players and the companions that follow them, in percent (DR-450)
+		/// </summary>
+		[ServerProperty("server", "player_run_speed_percent", "Base run speed of players and their companion bots in percent of normal (100 = normal, 150 = half again as fast). Buffs, sprint and mounts multiply on top.", 100)]
+		public static int PLAYER_RUN_SPEED_PERCENT;
+
+		/// <summary>
 		/// Enable Encumberance Speed loss
 		/// </summary>
 		[ServerProperty("server", "enable_encumberance_speed_loss", "Set to true if you wish to enable the encumberance speed loss", true)]
@@ -779,8 +791,17 @@ namespace DOL.GS.ServerProperties
 		/// <summary>
 		/// Should we enable Zone Bonuses?
 		/// </summary>
-		[ServerProperty("world", "enable_zone_bonuses", "Are Zone Bonuses Enabled?", false)]
+		[ServerProperty("world", "enable_zone_bonuses", "Are Zone Bonuses Enabled? (DR-197: the Zones table holds live's fixed bonuses: classic and Shrouded Isles +50% XP and +100% coin, RvR areas +100% XP and coin, Darkness Falls +150% XP and coin and +50% RP)", true)]
 		public static bool ENABLE_ZONE_BONUSES;
+
+		[ServerProperty("world", "enable_rest_experience", "Rest experience (live 1.94, DR-196): characters gather bonus experience while logged out for an hour or more, paid on kills up to the kill's base experience; /rested shows it.", true)]
+		public static bool ENABLE_REST_EXPERIENCE;
+
+		[ServerProperty("world", "rest_experience_away_factor", "Share of the full rest experience rate a character gets when it logged out outside a capital city (live: capitals are 'Restful Nodes', elsewhere a lower, unstated rate). 0.5 = half.", 0.5)]
+		public static double REST_EXPERIENCE_AWAY_FACTOR;
+
+		[ServerProperty("world", "zone_bonus_rotation", "Atlas-style rotating bonus zones (one PvE zone per realm every 2 h, one realm's frontier every 45 min). It rewrites the Zones table's bonuses and clears them at shutdown, so it replaces live's fixed zone bonuses. Off by default (DR-197).", false)]
+		public static bool ZONE_BONUS_ROTATION;
 
 		/// <summary>
 		/// List of ZoneId where personnal mount is allowed
@@ -807,6 +828,18 @@ namespace DOL.GS.ServerProperties
 		/// </summary>
 		[ServerProperty("rates", "XP_PVP_Cap_Percent", "Maximum XP a player can earn killing another player, given in percent of their level. Default is 125%", 125)]
 		public static int XP_PVP_CAP_PERCENT;
+
+		[ServerProperty("mithril", "mithril_named_kill", "Mithril for killing a named monster, per 10 monster levels (at least 1).", 1)]
+		public static int MITHRIL_NAMED_KILL;
+
+		[ServerProperty("mithril", "mithril_boss_kill", "Mithril for killing an epic or boss monster (level 60+ named, GameEpicNPC).", 25)]
+		public static int MITHRIL_BOSS_KILL;
+
+		[ServerProperty("mithril", "mithril_rvr_kill", "Mithril for an enemy realm kill that gave realm points.", 3)]
+		public static int MITHRIL_RVR_KILL;
+
+		[ServerProperty("mithril", "mithril_quest", "Mithril for finishing a quest, plus 1 per 10 quest levels.", 2)]
+		public static int MITHRIL_QUEST;
 
 		/// <summary>
 		/// The Experience Rate
@@ -1417,7 +1450,7 @@ namespace DOL.GS.ServerProperties
 		[ServerProperty("npc", "epic_horsemen_tether_heal", "Caer Sidi: Fames, Morbus and Funus heal to full when drawn past their tether, as in the original (True, 1.2). The raid fights each horseman near his room and leads him back.", true)]
 		public static bool EPIC_HORSEMEN_TETHER_HEAL = true;
 
-		[ServerProperty("npc", "epic_funus_weapon_puzzle", "Caer Sidi: Funus takes damage only from clerics, and from mercenaries, armsmen, infiltrators and scouts with their listed weapon; any other hit (pets too) heals him to full (True). Off by default in 1.2 (owner 2026-11-08: off until the bots clear it with no heals). When on, the raid sends clerics, and scouts, mercenaries, armsmen and infiltrators who own their longbow, short bow or crossbow, which they draw and fight with; the rest stand clear and no bot's pet touches him. False (default): everyone hurts him, as in 1.1. Test first.", false)]
+		[ServerProperty("npc", "epic_funus_weapon_puzzle", "Caer Sidi: Funus takes damage only from clerics, and from mercenaries, armsmen, infiltrators and scouts with their listed weapon; any other hit (pets too) heals him to full (True). Off by default in 1.2. Do not turn it on yet: the tactic is not finished (owner 2026-11-08: off until the bots clear it with no heals). False (default): everyone hurts him, as in 1.1.", false)]
 		public static bool EPIC_FUNUS_WEAPON_PUZZLE = false;
 
 		[ServerProperty("npc", "epic_funus_bot_shield_guard", "Caer Sidi: while Funus's weapon puzzle is on, the sting of a damage shield on a bot he hits neither heals nor hurts him (True, 1.2): a bot can't take a shield off, and its sting would heal him to full. False: as the original, the sting of a bot of a class he doesn't take damage from heals him to full. Real players keep the original either way.", true)]
@@ -1461,6 +1494,9 @@ namespace DOL.GS.ServerProperties
 
 		[ServerProperty("npc", "epic_govannon_full_health", "Summoner's Hall: Grand Summoner Govannon has 300,000 health, as in the original (True), or 200,000 (False, the 1.2 default until a played check: a 60-bot raid took him about 1% a minute).", false)]
 		public static bool EPIC_GOVANNON_FULL_HEALTH = false;
+
+		[ServerProperty("npc", "epic_govannon_full_heal", "Summoner's Hall: when Grand Summoner Govannon turns into his demon at 50% health he heals to full, as in the original (True), or to 75% (False, the 1.2 default: owner 2026-11-11, after bot raids that stepped out of his Shroud still lost with the demon at 29% to 42%).", false)]
+		public static bool EPIC_GOVANNON_FULL_HEAL = false;
 
 		[ServerProperty("npc", "epic_easmarach_endless_falls_heal", "Galladoria: Easmarach heals an eighth on the waterfall top every time he falls to 30% and stays up there, as in the original (True), or heals there once a fight and then comes back down to fight on (False, the 1.2 default: a bot raid can only shoot him up there, about 1% a minute, and never finished him; play test 2026-11-07).", false)]
 		public static bool EPIC_EASMARACH_ENDLESS_FALLS_HEAL = false;
@@ -2228,6 +2264,15 @@ namespace DOL.GS.ServerProperties
 
 		[ServerProperty("pve", "lootgenerator_mythirian_min_level", "Lowest mob level that can drop a mythirian.", 45)]
 		public static int LOOTGENERATOR_MYTHIRIAN_MIN_LEVEL;
+
+		[ServerProperty("pve", "lootgenerator_df_weapon_base_chance", "Percent chance that a Darkness Falls kill drops a CL15 Darkness Falls weapon. Only worlds with a DOL.GS.LootGeneratorDarknessFallsWeapons LootGenerator row use it.", 1.0)]
+		public static double LOOTGENERATOR_DF_WEAPON_BASE_CHANCE;
+
+		[ServerProperty("pve", "lootgenerator_df_weapon_named_multiplier", "Multiplier on the CL15 Darkness Falls weapon drop chance for named and epic mobs.", 5.0)]
+		public static double LOOTGENERATOR_DF_WEAPON_NAMED_MULTIPLIER;
+
+		[ServerProperty("pve", "lootgenerator_df_weapon_min_level", "Lowest Darkness Falls mob level that can drop a CL15 Darkness Falls weapon.", 50)]
+		public static int LOOTGENERATOR_DF_WEAPON_MIN_LEVEL;
 		
 		/// <summary>
 		/// Atlantean Glass Loot Generator Named Boost Count
@@ -2663,6 +2708,18 @@ namespace DOL.GS.ServerProperties
 		public static bool BOT_GUILD_RECRUIT_PLAYER;
 
 		/// <summary>
+		/// Real players in a bot guild climb its ranks over time (AutonomousBotGuildPlayerRanks).
+		/// </summary>
+		[ServerProperty("guild", "bot_guild_player_promotion", "When bot guilds are on: a real player in a bot guild is promoted from rank 8 up to rank 0 over time (hours in the guild, time grouped with guildmates, level and the guild's kind of deeds). /gc standing shows the next step. Nobody is demoted.", true)]
+		public static bool BOT_GUILD_PLAYER_PROMOTION;
+
+		/// <summary>
+		/// Scales the hours a player needs for each bot guild rank.
+		/// </summary>
+		[ServerProperty("guild", "bot_guild_player_rank_pace", "Multiplies the hours (in the guild and grouped with guildmates) a player needs for each bot guild rank: 1 is normal, 0.5 twice as fast, 0.01 for testing.", 1.0)]
+		public static double BOT_GUILD_PLAYER_RANK_PACE;
+
+		/// <summary>
 		/// Bot guilds claim keeps and towers their realm takes, under the usual claim rules.
 		/// </summary>
 		[ServerProperty("guild", "bot_guild_claims_keeps", "When bot guilds are on: after a realm takes a keep or tower, a bot guild with enough members inside claims it (claim_num, half for towers; guilds_claim_limit), never while a real player of that realm is inside. Its warbands answer first when that keep is attacked.", true)]
@@ -2699,6 +2756,12 @@ namespace DOL.GS.ServerProperties
 		[ServerProperty("bots", "bot_incoming_fire_reaction", "Autonomous gamebots hit by a player, bot or pet react like a player: a 0.3-2.5 s reaction delay (healers heal meanwhile; shorter for tanks and bold personalities), an area spell from a distance doesn't make its caster the bot's target, and healers cure a dotted group with the group cure. Companions and bots in your group are not affected. False keeps the immediate reaction.", true)]
 		public static bool BOT_INCOMING_FIRE_REACTION;
 
+		[ServerProperty("bots", "bot_party_main_assist", "Autonomous PvE parties focus the first tank's monster. Bots leave controlled monsters alone and defend themselves below half health. Player groups, raids and battle zones keep their own targeting.", true)]
+		public static bool BOT_PARTY_MAIN_ASSIST;
+
+		[ServerProperty("bots", "bot_group_orders", "Enable temporary /bots order and /order commands for your own grouped companions. Passive companions and those told to stay keep their orders.", true)]
+		public static bool BOT_GROUP_ORDERS;
+
 		/// <summary>
 		/// RvR perception (owner 2026-11-01): autonomous gamebots notice enemy players in RvR by chance, react after a moment and call it to their group.
 		/// </summary>
@@ -2717,11 +2780,20 @@ namespace DOL.GS.ServerProperties
 		[ServerProperty("bots", "rvr_bot_spotters", "When rvr_bot_perception is on: the gamebot that notices an enemy player tells its group mates within 2,500 units, who engage after their own reaction delay; each other group of its warband hears it relayed half the time, 4 s later. A bot on a realm raid, in a battleground assault or in a player's group doesn't leave it to answer. With bot voices on it calls it in /group (\"inc 3 north\") when you are in that group. False: every bot has to notice for itself.", true)]
 		public static bool RVR_BOT_SPOTTERS;
 
+        [ServerProperty("bots", "rvr_bot_party_tactics", "Autonomous roaming parties coordinate their opening focus and mesmerize, and regroup when badly outnumbered and hurt. Off keeps the original combat choices and allows comparisons with Bot AI diagnostics.", true)]
+        public static bool RVR_BOT_PARTY_TACTICS = true;
+
 		/// <summary>
 		/// Pet caps (North Star audit 2026-11-03): how many pet classes may join one RvR group that gamebots form.
 		/// </summary>
 		[ServerProperty("bots", "rvr_group_pet_cap", "When gamebots form an RvR group (a roaming warband or a siege party), at most this many pet classes (Cabalist, Theurgist, Necromancer, Spiritmaster, Bonedancer, Enchanter, Animist) join a group of five or more, and half as many (at least 1) a group of four or fewer. The others wait for the next group. Groups you lead or join are never changed. 0 turns the cap off.", 2)]
 		public static int RVR_GROUP_PET_CAP;
+
+		/// <summary>
+		/// DR-545: the share of gamebot RvR warbands that fight in New Frontiers (region 163) instead of Old Frontiers.
+		/// </summary>
+		[ServerProperty("bots", "rvr_new_frontiers_share", "Percent (0-100) of gamebot RvR warbands and solo RvR bots that take and defend New Frontiers keeps and towers instead of the Old Frontiers ones; each warband's pick is fixed from its leader for two hours, then rolled again. A keep under attack in either frontier still calls defenders from both. 0 keeps the bots in Old Frontiers only (before 2026-12-04).", 35)]
+		public static int RVR_NEW_FRONTIERS_SHARE;
 
 		/// <summary>
 		/// Autonomous gamebots speak lines from the bot-voices corpus in their own writing style.
@@ -2843,9 +2915,25 @@ namespace DOL.GS.ServerProperties
 		[ServerProperty("bots", "bot_group_player_loot_weight", "In a group with you and gamebots, whoever leads: you count as this many members in the coin split and the item rotation (2: with seven bots nearby you get 2 of every 9 items and 2/9 of the coin), and an item your class can use that beats what you wear comes to you first. 1 to 8.", 2)]
 		public static int BOT_GROUP_PLAYER_LOOT_WEIGHT;
 
+		/// <summary>Bot cosmetics (owner 2026-11-12): gamebots spend coin on dyes and weapon lusters (AutonomousBotCosmetics).</summary>
+		[ServerProperty("bots", "bot_cosmetics", "Gamebots spend their coin on their looks as well as their gear: at a merchant between tasks, a bot with coin above its reserve buys the game's own dyes, enamels and weapon lusters, at their own prices, in its own colours (each bot has its own, leaning on its realm's; guild members often wear the guild's). Glowing weapons come only from epic bosses, dragons and Darkness Falls seal merchants, as in 1.65. New gear comes in its plain colour, so they pay again. Some bots never bother. False: no bot buys dyes.", true)]
+		public static bool BOT_COSMETICS;
+
+		/// <summary>Bot cosmetics: what dyes and lusters cost bots, in percent (AutonomousBotCosmetics).</summary>
+		[ServerProperty("bots", "bot_cosmetics_price_percent", "What dyes and weapon lusters cost gamebots, in percent of the game's own price (100: as the dye items cost, from 50 copper for a light shade to over 16 gold for royal and black ones and about 196 gold for a weapon luster). 1 to 1000.", 100)]
+		public static int BOT_COSMETICS_PRICE_PERCENT;
+
 		/// <summary>Bot-led groups, B2: what saying yes to a gamebot leader's invite does (follow or lead).</summary>
 		[ServerProperty("bots", "bot_led_group_join_mode", "Bot-led groups: when you say yes to a gamebot leader's invite. follow = the leader runs the group and you follow (/lead takes over at any time); lead = you become the leader at once and the bots follow you, as bots you /invite do (/lead bot hands it back).", "follow")]
 		public static string BOT_LED_GROUP_JOIN_MODE;
+
+		/// <summary>Play with friends (1.2, CompanionBudget): /spawn and /raid companions on the whole server while more than one real player is online.</summary>
+		[ServerProperty("bots", "companion_budget_total", "Play with friends: while more than one real player is online, the most /spawn and /raid companions the whole server may have out together (each player also has companion_budget_per_player). With one player online neither applies, so a /raid 80 (79 companions) works as always. 0 turns the server total off.", 160)]
+		public static int COMPANION_BUDGET_TOTAL;
+
+		/// <summary>Play with friends (1.2, CompanionBudget): one player's share of the companions while more than one real player is online.</summary>
+		[ServerProperty("bots", "companion_budget_per_player", "Play with friends: while more than one real player is online, the most /spawn and /raid companions one player may have out (79 = a full /raid 80). The server total, companion_budget_total, still applies. With one player online this doesn't apply. 0 turns the per-player share off.", 79)]
+		public static int COMPANION_BUDGET_PER_PLAYER;
 
 		/// <summary>Bot-led groups, B3: a realm raid's leader may invite a level-50 player.</summary>
 		[ServerProperty("bots", "bot_raid_invite_player", "Raid leaders: when a dragon or epic dungeon raid forms in your realm and you are level 50, its raid leader (an officer of a raiding guild) may send you a tell and a box, once per raid. Yes puts you in a party that needs your class (one gamebot of your role steps out); you travel to the muster town yourself. A no is final for that raid. /invites off stops these too.", true)]
@@ -2882,6 +2970,12 @@ namespace DOL.GS.ServerProperties
 		/// <summary>The lore's screen-centre atmosphere lines (Living Server 1.2, LoreAtmosphere, docs/LORE.md).</summary>
 		[ServerProperty("bots", "living_atmosphere_lines", "Atmosphere lines: short lines in the middle of the screen when you first enter a dungeon or epic zone that day, step into a boss's lair, a boss changes phase, a dragon wakes, a realm kills a boss for the first time or a raid forms. At most one every 30 seconds, and realm news always comes first.", true)]
 		public static bool LIVING_ATMOSPHERE_LINES;
+
+		[ServerProperty("bots", "epic_armor_counts_bots", "Gamebots (autonomous and companions) count when an epic boss's or epic NPC's armor drops with the number of attackers, at epic_armor_bot_strength_percent of a player: by default each bot takes off half a player's step (0.02 instead of 0.04), and bots alone take off at most half of the full range (an epic boss from 1.6 to 1.0, never to the 0.4 floor). Real players and pets keep their own rule on top, down to 0.4. False is the stock rule: only players and pets count.", true)]
+		public static bool EPIC_ARMOR_COUNTS_BOTS = true;
+
+		[ServerProperty("bots", "epic_armor_bot_strength_percent", "When epic_armor_counts_bots is on: a gamebot's share of a real player's epic armor drop, in percent (0 to 100), which sets both its step (a player's is 0.04) and how much of the armor range bots alone can take off. 50 (the default): 0.02 a bot, an epic boss down to 1.0 at most from bots. 100 counts a bot as a player.", 50)]
+		public static int EPIC_ARMOR_BOT_STRENGTH_PERCENT = 50;
 
 
 

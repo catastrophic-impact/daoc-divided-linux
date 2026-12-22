@@ -21,7 +21,8 @@ namespace DOL.GS.RealmAbilities
         public ModernViper(DbAbility ability, int level) : base(ability, level) { }
         public override int MaxLevel => 5;
         public override int CostForUpgrade(int current) => ModernRealmRanks.ActiveCost(current);
-        public override int GetAmountForLevel(int rank) => ModernRealmRanks.Value(rank, 25, 35, 50, 75, 100);
+        // Live 1.125 (after the 1.114b and 1.121 cuts): 10/20/30/45/60%.
+        public override int GetAmountForLevel(int rank) => ModernRealmRanks.Value(rank, 10, 20, 30, 45, 60);
         public static double PoisonMultiplier(GameLiving owner, bool poison) => poison ? 1 + (owner.GetAbility<ModernViper>()?.Amount ?? 0) * 0.01 : 1;
     }
     public class ModernReflexAttack : XReflexAttackAbility, IModernRealmAbility
@@ -29,7 +30,8 @@ namespace DOL.GS.RealmAbilities
         public ModernReflexAttack(DbAbility ability, int level) : base(ability, level) { }
         public override int MaxLevel => 5;
         public override int CostForUpgrade(int current) => ModernRealmRanks.ActiveCost(current);
-        public override int GetAmountForLevel(int rank) => ModernRealmRanks.Value(rank, 10, 20, 30, 40, 50);
+        // Live 1.125: 6/12/19/26/33%.
+        public override int GetAmountForLevel(int rank) => ModernRealmRanks.Value(rank, 6, 12, 19, 26, 33);
         public static bool Eligible(AttackData hit) => hit.IsMeleeAttack &&
             hit.AttackResult is eAttackResult.HitStyle or eAttackResult.HitUnstyled && hit.Damage + hit.CriticalDamage > 0;
         public static bool ShouldCounter(GameLiving owner, AttackData hit) => owner.IsAlive && Eligible(hit) &&
@@ -67,8 +69,10 @@ namespace DOL.GS.RealmAbilities
     public class ModernJuggernaut : ModernGroupRealmAbility
     {
         public ModernJuggernaut(DbAbility ability, int level) : base(ability, level) { }
+        public override bool LevelGated => true;
         public override int GetReUseDelay(int rank) => 900;
-        public static int Amount(int rank) => ModernRealmRanks.Value(rank, 10, 15, 20, 25, 30);
+        // Live 1.113: 5/10/15/20/25 levels.
+        public static int Amount(int rank) => ModernRealmRanks.Value(rank, 5, 10, 15, 20, 25);
         public static bool HasSummonMastery(GameLiving pet) => SpellHandler.FindEffectOnTarget(pet, "SummonMastery") != null ||
             pet.effectListComponent.GetSpellEffects(eEffect.MasterLevel).Any(effect => !effect.IsEnding && !effect.IsDisabled &&
                 effect.SpellHandler is MasterLevelAbilityHandler { Ability.Path: "Convoker", Ability.Level: 9 });
@@ -80,7 +84,7 @@ namespace DOL.GS.RealmAbilities
             ECSGameEffectFactory.Create(new(pet, 60000, Amount(Level)), static (in i) => new ModernJuggernautEffect(i));
             DisableSkill(living);
         }
-        public override void AddEffectsInfo(IList<string> list) => list.Add("Raises your pet by 10/15/20/25/30 levels for 60 seconds, capped at level 70. Cannot stack with Summon Mastery.");
+        public override void AddEffectsInfo(IList<string> list) => list.Add("Raises your pet by 5/10/15/20/25 levels for 60 seconds, capped at level 70. Cannot stack with Summon Mastery.");
     }
     public class ModernJuggernautEffect : ECSGameAbilityEffect
     {
@@ -107,7 +111,8 @@ namespace DOL.GS.RealmAbilities
     public class ModernStrikePrediction : ModernGroupRealmAbility
     {
         public ModernStrikePrediction(DbAbility ability, int level) : base(ability, level) { }
-        public static int Amount(int rank) => ModernRealmRanks.Value(rank, 5, 7, 10, 15, 20);
+        // daoc.gg: 5/10/15/20/25% (1.108 said 5/7/10/15/20; no later note).
+        public static int Amount(int rank) => ModernRealmRanks.Value(rank, 5, 10, 15, 20, 25);
         public static int MinimumChance(GameLiving living, int normal) => living.effectListComponent == null ? normal : Math.Max(normal,
             (int)(living.effectListComponent.GetAbilityEffects(eEffect.ModernStrikePrediction)
                 .OfType<ModernStrikePredictionEffect>().FirstOrDefault(e => e.IsActive && !e.IsEnding)?.Effectiveness ?? 0) * 10);
@@ -122,7 +127,7 @@ namespace DOL.GS.RealmAbilities
             }
             if (used) DisableSkill(living);
         }
-        public override void AddEffectsInfo(IList<string> list) => list.Add("30-second group minimum evade chance: 5/7/10/15/20%. Does not add to a higher existing evade chance.");
+        public override void AddEffectsInfo(IList<string> list) => list.Add("30-second group minimum evade chance: 5/10/15/20/25%. Does not add to a higher existing evade chance.");
     }
     public class ModernStrikePredictionEffect : ECSGameAbilityEffect
     {

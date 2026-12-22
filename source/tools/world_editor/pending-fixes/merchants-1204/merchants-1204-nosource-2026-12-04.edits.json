@@ -1,0 +1,85 @@
+[
+ {
+  "table": "Mob",
+  "key": "8c4bd84b-5297-4b07-98a4-6b0e324d3e88",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC"
+  },
+  "why": "Hib copy is a glass merchant with no list; Alb/Mid copies are GameNPC. Its ML tokens (Master Level Credits) have no use in our code (no spell, nothing reads them)"
+ },
+ {
+  "table": "Mob",
+  "key": "a5fa551e-c1eb-4afe-a8b4-48b2297bae6e",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC"
+  },
+  "why": "artifact scroll seller; Alb copy is GameNPC, no Mid copy; live 1.126 removed scroll merchants and our artifact design uses no scrolls"
+ },
+ {
+  "table": "Mob",
+  "key": "c3f820cf-66fb-41c1-9ec9-c26264c1f01c",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC"
+  },
+  "why": "as Mnosus"
+ },
+ {
+  "table": "Mob",
+  "key": "91284f96-003d-4a1a-a4ab-2b69773551dd",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": ""
+  },
+  "why": "stable master whose only ticket Lorkhas1_HOV1 exists in no source; no route"
+ },
+ {
+  "table": "NpcTemplate",
+  "where": {
+   "TemplateId": 60165079
+  },
+  "set": {
+   "ClassType": "DOL.GS.GameNPC"
+  },
+  "why": "Quartermaster's Aide: template 60165079 sets the class; throne room 360, no list in any source"
+ },
+ {
+  "table": "NpcTemplate",
+  "where": {
+   "TemplateId": 60165081
+  },
+  "set": {
+   "ClassType": "DOL.GS.GameNPC"
+  },
+  "why": "Quartermaster's Aide: template 60165081 sets the class; throne room 395, no list in any source"
+ },
+ {
+  "table": "NpcTemplate",
+  "where": {
+   "TemplateId": 60165080
+  },
+  "set": {
+   "ClassType": "DOL.GS.GameNPC"
+  },
+  "why": "Quartermaster's Aide: template 60165080 sets the class; throne room 394, no list in any source"
+ },
+ {
+  "table": "NpcTemplate",
+  "where": {
+   "TemplateId": 60161555
+  },
+  "set": {
+   "ClassType": "DOL.GS.GameNPC"
+  },
+  "why": "Grand Merchant Rogert: template 60161555 sets the class; throne room 360; live 1.126 removed Grand Merchants"
+ },
+ {
+  "table": "NpcTemplate",
+  "where": {
+   "TemplateId": 60161553
+  },
+  "set": {
+   "ClassType": "DOL.GS.GameNPC"
+  },
+  "why": "Grand Merchant Adanor: template 60161553 sets the class; throne room 395; live 1.126 removed Grand Merchants"
+ }
+]

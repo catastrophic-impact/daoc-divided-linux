@@ -7,15 +7,15 @@ folder that runs on Linux (including SteamOS / Steam Deck), with a terminal admi
 
 You play with the **original retail 1.130 client**. No game files are included in this project.
 
-> **Status: development. Based on DividedRealms DR-dev-0.1g, "Catacombs and Crafting" (2026-11-11).** The server builds and runs on
-> Linux and its ~8,200 unit tests pass (tests only). The six expansion classes (Vampiir, Bainshee, Heretic, Valkyrie, Warlock, Mauler)
+> **Status: development. Based on DividedRealms DR-dev-0.1p (2026-12-18).** The server builds and runs on
+> Linux and its ~10,000 unit tests pass (tests only). The six expansion classes (Vampiir, Bainshee, Heretic, Valkyrie, Warlock, Mauler)
 > and the battleground bracket bots were played in-game on the stock client with the earlier DR-dev-0.1a build; nothing from 0.1b to
-> 0.1g has been played in-game here yet. Everything else DividedRealms offers is included as it ships upstream and has not been
+> 0.1p has been played in-game here yet. Everything else DividedRealms offers is included as it ships upstream and has not been
 > separately tested here. See [Known gaps](#known-gaps).
 
 ## What is in this version
 
-Everything in DividedRealms DR-dev-0.1g, plus the Linux layer:
+Everything in DividedRealms DR-dev-0.1p, plus the Linux layer:
 
 - **From DividedRealms (see their [changelog](CHANGELOG.md)):** fishing (own rod model, camps, cooking, `/fish`); gamebots that do
   classic quests, craft, and trade crafted gear; guild merit and dues for bots you invite; faster power regeneration; bots with

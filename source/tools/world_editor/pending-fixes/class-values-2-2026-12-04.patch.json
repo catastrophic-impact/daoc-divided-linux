@@ -1,0 +1,96 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-05T03:42:17.278317+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77260",
+   "op": "update",
+   "before": {
+    "Range": 2300
+   },
+   "after": {
+    "Range": 1500
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77262",
+   "op": "update",
+   "before": {
+    "Range": 2300
+   },
+   "after": {
+    "Range": 1500
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77264",
+   "op": "update",
+   "before": {
+    "Range": 2300
+   },
+   "after": {
+    "Range": 1500
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77266",
+   "op": "update",
+   "before": {
+    "Range": 2300
+   },
+   "after": {
+    "Range": 1500
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77268",
+   "op": "update",
+   "before": {
+    "Range": 2300
+   },
+   "after": {
+    "Range": 1500
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77218",
+   "op": "update",
+   "before": {
+    "CastTime": 0.0
+   },
+   "after": {
+    "CastTime": 2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77220",
+   "op": "update",
+   "before": {
+    "CastTime": 0.0
+   },
+   "after": {
+    "CastTime": 2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77751",
+   "op": "update",
+   "before": {
+    "CastTime": 0.0
+   },
+   "after": {
+    "CastTime": 2
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

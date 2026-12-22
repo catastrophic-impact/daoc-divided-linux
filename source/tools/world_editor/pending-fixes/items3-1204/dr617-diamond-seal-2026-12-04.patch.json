@@ -1,0 +1,35 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-05T03:29:20.684817+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ItemTemplate",
+   "key": "cleansed_diamond_seal",
+   "op": "update",
+   "before": {
+    "Realm": 3,
+    "Price": 0
+   },
+   "after": {
+    "Realm": 0,
+    "Price": 4904
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "items3-1204-dr617-seal-1-6",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "fadeb120-b4a0-4b27-8d77-0c483d01064d",
+    "ItemTemplateID": "cleansed_diamond_seal",
+    "PageNumber": 1,
+    "SlotPosition": 6,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "items3-1204-dr617-seal-1-6"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

@@ -1,0 +1,8430 @@
+[
+ {
+  "table": "ItemTemplate",
+  "key": "1_Adamant_Tether_Breaker",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus1": 4,
+   "Bonus3Type": 1,
+   "Bonus3": 22,
+   "Bonus4Type": 13,
+   "Bonus4": 6,
+   "ProcSpellID": 803778,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Apocalypse",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 25,
+   "Bonus3Type": 3,
+   "Bonus3": 25,
+   "Bonus4Type": 201,
+   "Bonus4": 5,
+   "Bonus5Type": 203,
+   "Bonus5": 5,
+   "Bonus6Type": 194,
+   "Bonus6": 5,
+   "Bonus7Type": 148,
+   "Bonus7": 10,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "ProcSpellID": 803825,
+   "ProcSpellID1": 812921,
+   "BonusLevel": 46,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Azure_Arcanium_Bone_Breaker",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus2Type": 41,
+   "ProcSpellID": 803841,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Azure_Arcanium_Crusher",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus2Type": 20,
+   "ProcSpellID": 803826,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Azure_Boots_of_Notes",
+  "set": {
+   "Bonus1Type": 18,
+   "Bonus3Type": 12,
+   "ProcSpellID": 803756,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Azure_Crown_of_Notes",
+  "set": {
+   "Bonus2Type": 16,
+   "Bonus3Type": 15,
+   "ProcSpellID": 803756,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Azure_Duelist_Rapier",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus2Type": 50,
+   "ProcSpellID": 803884,
+   "BonusLevel": 32,
+   "LevelRequirement": 49,
+   "SPD_ABS": 37
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Azure_Eviscerator",
+  "set": {
+   "Bonus1Type": 23,
+   "Bonus1": 4,
+   "Bonus2Type": 50,
+   "Bonus3Type": 49,
+   "Bonus3": 3,
+   "Bonus4Type": 1,
+   "Bonus4": 22,
+   "ProcSpellID": 803829,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Azure_Faithbound_Cudgel",
+  "set": {
+   "Bonus2Type": 6,
+   "Bonus2": 15,
+   "Bonus3Type": 4,
+   "Bonus3": 22,
+   "ProcSpellID": 803788,
+   "BonusLevel": 30,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Azure_Gauntlets_of_Notes",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 40,
+   "Bonus4Type": 13,
+   "Bonus4": 10,
+   "ProcSpellID": 803756,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Azure_Harmonic_Blade",
+  "set": {
+   "ProcSpellID": 803844,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Azure_Hauberk_of_Notes",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 4,
+   "Bonus2Type": 1,
+   "Bonus2": 24,
+   "Bonus3Type": 3,
+   "Bonus3": 24,
+   "Bonus4Type": 201,
+   "Bonus4": 6,
+   "Bonus5Type": 173,
+   "Bonus5": 4,
+   "Bonus6Type": 200,
+   "Bonus6": 4,
+   "Bonus7Type": 199,
+   "Bonus7": 4,
+   "Bonus8Type": 13,
+   "Bonus8": 3,
+   "Bonus9Type": 17,
+   "Bonus9": 3,
+   "Bonus10Type": 19,
+   "Bonus10": 3,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 47,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Azure_Leggings_of_Notes",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 40,
+   "Bonus3Type": 1,
+   "Bonus3": 21,
+   "Bonus4Type": 8,
+   "Bonus4": 27,
+   "ProcSpellID": 803824,
+   "BonusLevel": 30,
+   "LevelRequirement": 49,
+   "Quality": 95
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Azure_Prayerbound_Boots",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 40,
+   "Bonus2Type": 6,
+   "Bonus2": 15,
+   "Bonus3Type": 16,
+   "Bonus3": 10,
+   "Bonus4Type": 14,
+   "Bonus4": 8,
+   "ProcSpellID": 803756,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Azure_Prayerbound_Gloves",
+  "set": {
+   "ProcSpellID": 803756,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Azure_Prayerbound_Pants",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 6,
+   "Bonus2": 15,
+   "Bonus3Type": 11,
+   "Bonus3": 10,
+   "Bonus4Type": 18,
+   "Bonus4": 8,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Azure_Prayerbound_Sleeves",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 4,
+   "Bonus2": 15,
+   "Bonus4Type": 12,
+   "Bonus4": 8,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Azure_Silencer_Fang",
+  "set": {
+   "Bonus1Type": 23,
+   "Bonus1": 5,
+   "Bonus2Type": 44,
+   "Bonus2": 3,
+   "ProcSpellID": 803838,
+   "BonusLevel": 37,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Azure_Sleeves_of_Notes",
+  "set": {
+   "Bonus2Type": 10,
+   "Bonus2": 40,
+   "Bonus4Type": 3,
+   "Bonus4": 27,
+   "ProcSpellID": 803824,
+   "BonusLevel": 30,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Azure_Slicer",
+  "set": {
+   "Bonus2Type": 44,
+   "Bonus3Type": 49,
+   "Bonus3": 4,
+   "Bonus4Type": 1,
+   "Bonus4": 15,
+   "ProcSpellID": 803829,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Bane",
+  "set": {
+   "Bonus1Type": 50,
+   "Bonus1": 6,
+   "Bonus2Type": 10,
+   "Bonus2": 40,
+   "Bonus3Type": 2,
+   "Bonus3": 15,
+   "Bonus4Type": 3,
+   "Bonus4": 15,
+   "ProcSpellID": 803826,
+   "BonusLevel": 37,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Bane_of_Lie",
+  "set": {
+   "Bonus1Type": 44,
+   "Bonus1": 4,
+   "Bonus2Type": 20,
+   "Bonus2": 5,
+   "Bonus3Type": 3,
+   "Bonus3": 22,
+   "SpellID": 803809,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 38,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Banes_Ring",
+  "set": {
+   "Bonus2Type": 3,
+   "Bonus2": 30,
+   "ExtraBonusType": 0,
+   "ExtraBonus": 0,
+   "SpellID": 803807,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 37,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Blackened",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus2Type": 41,
+   "ProcSpellID": 803829,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Blackened_Arcanium_Ravager",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus2Type": 41,
+   "ProcSpellID": 803826,
+   "BonusLevel": 34,
+   "LevelRequirement": 49,
+   "SPD_ABS": 53
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Boots_of_Forebearance",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 48,
+   "Bonus4Type": 3,
+   "Bonus4": 21,
+   "ProcSpellID": 803756,
+   "BonusLevel": 30,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Brazan_Stout_Defender",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus1": 3,
+   "Bonus2Type": 48,
+   "Bonus2": 4,
+   "Bonus3Type": 2,
+   "Bonus4Type": 6,
+   "ProcSpellID": 803824,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Celestial_Warchain_Boots",
+  "set": {
+   "Bonus2Type": 16,
+   "Bonus3Type": 11,
+   "ProcSpellID": 803756,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Celestial_Warchain_Crown",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 40,
+   "Bonus2Type": 15,
+   "Bonus2": 9,
+   "Bonus3Type": 12,
+   "ProcSpellID": 803756,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Celestial_Warchain_Gauntlets",
+  "set": {
+   "ProcSpellID": 803756,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Celestial_Warchain_Hauberk",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus2Type": 156,
+   "Bonus3Type": 202,
+   "Bonus3": 5,
+   "Bonus4Type": 10,
+   "Bonus4": 60,
+   "Bonus5Type": 196,
+   "Bonus5": 6,
+   "Bonus6Type": 198,
+   "Bonus6": 4,
+   "Bonus7Type": 153,
+   "Bonus7": 4,
+   "Bonus8Type": 13,
+   "Bonus8": 3,
+   "Bonus9Type": 17,
+   "Bonus9": 3,
+   "Bonus10Type": 19,
+   "Bonus10": 3,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 47,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Celestial_Warchain_Sleeves",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus2Type": 6,
+   "Bonus2": 15,
+   "ProcSpellID": 803824,
+   "BonusLevel": 30,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Cobalt_Small_Kite_Shield",
+  "set": {
+   "Bonus1Type": 43,
+   "Bonus2Type": 49,
+   "Bonus2": 3,
+   "Bonus3Type": 1,
+   "Bonus3": 15,
+   "Bonus4Type": 13,
+   "ProcSpellID": 803707,
+   "BonusLevel": 39,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "1_Fates_Gavel",
+  "set": {
+   "Bonus2Type": 196,
+   "Bonus2": 6,
+   "Bonus3Type": 3,
+   "Bonus4Type": 6,
+   "Bonus4": 22,
+   "SpellID": 803805,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "ProcSpellID": 0,
+   "CanUseEvery": 90,
+   "BonusLevel": 38,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Dreaded_Frostbound_Fang",
+  "set": {
+   "Bonus1Type": 92,
+   "Bonus1": 4,
+   "Bonus2Type": 40,
+   "Bonus2": 4,
+   "Bonus3Type": 3,
+   "Bonus3": 22,
+   "Bonus4Type": 14,
+   "Bonus4": 6,
+   "ExtraBonusType": 0,
+   "ExtraBonus": 0,
+   "ProcSpellID": 803833,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Eye_of_Fornfrusenen",
+  "set": {
+   "Bonus1Type": 6,
+   "Bonus2Type": 1,
+   "Bonus3Type": 2,
+   "Bonus4Type": 3,
+   "Bonus4": 24,
+   "ExtraBonusType": 0,
+   "ExtraBonus": 0,
+   "SpellID": 803857,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 35,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Fervent_Defenders_Choker",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 25,
+   "Bonus3Type": 16,
+   "Bonus3": 10,
+   "Bonus4Type": 13,
+   "Bonus4": 10,
+   "Bonus5Type": 202,
+   "Bonus5": 6,
+   "ExtraBonusType": 0,
+   "ExtraBonus": 0,
+   "SpellID": 803812,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "SpellID1": 808686,
+   "Charges1": 30,
+   "MaxCharges1": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 49,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Foe_Hammers_Crown",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 19,
+   "Bonus2": 9,
+   "Bonus3Type": 14,
+   "Bonus3": 9,
+   "Bonus4Type": 18,
+   "Bonus4": 7,
+   "ExtraBonusType": 0,
+   "ExtraBonus": 0,
+   "ProcSpellID": 803714,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Foe_Hammers_Leggings",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 24,
+   "Bonus3Type": 4,
+   "Bonus3": 24,
+   "Bonus4Type": 10,
+   "Bonus4": 48,
+   "ExtraBonusType": 0,
+   "ExtraBonus": 0,
+   "ProcSpellID": 803824,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Foe_Hammers_Sleeves",
+  "set": {
+   "Bonus1Type": 43,
+   "Bonus1": 3,
+   "Bonus2Type": 3,
+   "Bonus2": 24,
+   "Bonus3Type": 6,
+   "Bonus3": 24,
+   "Bonus4Type": 10,
+   "Bonus4": 48,
+   "ExtraBonusType": 0,
+   "ExtraBonus": 0,
+   "ProcSpellID": 803824,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Frozen_Griffon_Mantle",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 24,
+   "Bonus2Type": 12,
+   "Bonus3Type": 15,
+   "Bonus3": 9,
+   "Bonus4Type": 14,
+   "Bonus4": 9,
+   "ExtraBonusType": 0,
+   "ExtraBonus": 0,
+   "SpellID": 803808,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 39,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Frozen_Moon_Claw",
+  "set": {
+   "Bonus1Type": 92,
+   "Bonus1": 4,
+   "Bonus3Type": 4,
+   "Bonus3": 22,
+   "Bonus4Type": 10,
+   "Bonus4": 40,
+   "ProcSpellID": 803756,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Guthlac_Great_Shield",
+  "set": {
+   "Bonus1Type": 43,
+   "Bonus3Type": 13,
+   "Bonus4Type": 19,
+   "Bonus4": 6,
+   "ExtraBonusType": 0,
+   "ExtraBonus": 0,
+   "SpellID": 803823,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "SpellID1": 0,
+   "CanUseEvery": 90,
+   "BonusLevel": 40,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Ice_Shadow_Boots",
+  "set": {
+   "Bonus1Type": 31,
+   "Bonus1": 3,
+   "Bonus3Type": 14,
+   "Bonus3": 9,
+   "Bonus4Type": 19,
+   "Bonus4": 7,
+   "ExtraBonusType": 0,
+   "ExtraBonus": 0,
+   "ProcSpellID": 803714,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Ice_Shadow_Crown",
+  "set": {
+   "Bonus1Type": 49,
+   "Bonus1": 3,
+   "Bonus3Type": 2,
+   "Bonus3": 22,
+   "Bonus4Type": 3,
+   "Bonus4": 22,
+   "ExtraBonusType": 0,
+   "ExtraBonus": 0,
+   "ProcSpellID": 803714,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Ice_Shadow_Gloves",
+  "set": {
+   "Bonus1Type": 55,
+   "Bonus1": 3,
+   "Bonus3Type": 1,
+   "Bonus3": 22,
+   "Bonus4Type": 4,
+   "Bonus4": 22,
+   "ExtraBonusType": 0,
+   "ExtraBonus": 0,
+   "ProcSpellID": 803714,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Nokkvis_Mauler",
+  "set": {
+   "Bonus1Type": 53,
+   "Bonus1": 6,
+   "Bonus2Type": 1,
+   "Bonus2": 27,
+   "Bonus3Type": 17,
+   "Bonus3": 7,
+   "ExtraBonusType": 0,
+   "ExtraBonus": 0,
+   "ProcSpellID": 803848,
+   "BonusLevel": 38,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Nokkvis_Vile_Slayer",
+  "set": {
+   "Bonus2Type": 3,
+   "Bonus2": 27,
+   "Bonus3Type": 13,
+   "Bonus3": 7,
+   "ExtraBonusType": 0,
+   "ExtraBonus": 0,
+   "ProcSpellID": 803827,
+   "BonusLevel": 38,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Otryggs_Darkened_Cloak",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 64,
+   "Bonus2Type": 12,
+   "Bonus3Type": 15,
+   "Bonus3": 9,
+   "Bonus4Type": 18,
+   "Bonus4": 9,
+   "ExtraBonusType": 0,
+   "ExtraBonus": 0,
+   "SpellID": 803845,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 39,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Otryggs_Jewel",
+  "set": {
+   "Bonus1Type": 8,
+   "Bonus1": 30,
+   "Bonus2Type": 196,
+   "Bonus2": 6,
+   "Bonus3Type": 3,
+   "Bonus3": 22,
+   "Bonus4Type": 4,
+   "Bonus4": 22,
+   "ExtraBonusType": 0,
+   "ExtraBonus": 0,
+   "SpellID": 803854,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 35,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Ozurs_Skull_Ring",
+  "set": {
+   "Bonus1Type": 196,
+   "Bonus1": 11,
+   "Bonus2Type": 2,
+   "Bonus2": 22,
+   "Bonus3Type": 6,
+   "Bonus3": 22,
+   "Bonus4Type": 10,
+   "Bonus4": 40,
+   "ExtraBonusType": 0,
+   "ExtraBonus": 0,
+   "SpellID": 803868,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 38,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_rwc_bracer",
+  "set": {
+   "Bonus1Type": 12,
+   "Bonus1": 6,
+   "Bonus2Type": 16,
+   "Bonus2": 6,
+   "Bonus3Type": 3,
+   "Bonus3": 9,
+   "Bonus4Type": 1,
+   "Bonus4": 9,
+   "Bonus10Type": 0,
+   "SpellID": 803756,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 20
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Seething_Ember",
+  "set": {
+   "Bonus1Type": 8,
+   "Bonus3Type": 3,
+   "Bonus3": 15,
+   "Bonus4Type": 4,
+   "Bonus4": 22,
+   "ExtraBonusType": 0,
+   "ExtraBonus": 0,
+   "SpellID": 803808,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 28,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Soul_Scarred_Boots",
+  "set": {
+   "Bonus1Type": 6,
+   "Bonus1": 15,
+   "Bonus3Type": 11,
+   "Bonus3": 9,
+   "Bonus4Type": 18,
+   "Bonus4": 7,
+   "ExtraBonusType": 0,
+   "ExtraBonus": 0,
+   "ProcSpellID": 803756,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Soul_Scarred_Gloves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 15,
+   "Bonus2Type": 13,
+   "Bonus3Type": 17,
+   "Bonus3": 9,
+   "Bonus4Type": 19,
+   "Bonus4": 7,
+   "ExtraBonusType": 0,
+   "ExtraBonus": 0,
+   "ProcSpellID": 803756,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Soul_Scarred_Vest",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 4,
+   "Bonus2Type": 3,
+   "Bonus2": 24,
+   "Bonus3Type": 156,
+   "Bonus3": 24,
+   "Bonus4Type": 203,
+   "Bonus4": 6,
+   "Bonus5Type": 198,
+   "Bonus5": 4,
+   "Bonus6Type": 153,
+   "Bonus6": 4,
+   "Bonus7Type": 10,
+   "Bonus7": 50,
+   "Bonus8Type": 13,
+   "Bonus8": 2,
+   "Bonus9Type": 17,
+   "Bonus9": 2,
+   "Bonus10Type": 19,
+   "Bonus10": 2,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 48,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Tuscarian_Clan_Boots",
+  "set": {
+   "ProcSpellID": 803756,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Tuscarian_Clan_Crown",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 40,
+   "Bonus2Type": 1,
+   "Bonus3Type": 3,
+   "Bonus4Type": 2,
+   "Bonus4": 22,
+   "ProcSpellID": 803756,
+   "BonusLevel": 28,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Tuscarian_Clan_Gauntlets",
+  "set": {
+   "Bonus1Type": 55,
+   "Bonus1": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 40,
+   "Bonus3Type": 2,
+   "Bonus3": 21,
+   "Bonus4Type": 3,
+   "Bonus4": 27,
+   "ProcSpellID": 803756,
+   "BonusLevel": 30,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Tuscarian_Clan_Sleeves",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 18,
+   "Bonus3Type": 11,
+   "Bonus3": 7,
+   "Bonus4Type": 18,
+   "Bonus4": 9,
+   "ProcSpellID": 803824,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_tuscarian_discordant_boots",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 40,
+   "Bonus2Type": 2,
+   "Bonus2": 18,
+   "Bonus3Type": 17,
+   "Bonus4Type": 11,
+   "ProcSpellID": 803749,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Tuscarian_Discordant_Crown",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 40,
+   "Bonus2Type": 4,
+   "Bonus2": 18,
+   "Bonus3Type": 15,
+   "Bonus4Type": 14,
+   "ProcSpellID": 803749,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Tuscarian_Discordant_Sleeves",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 8,
+   "Bonus2": 18,
+   "Bonus3Type": 13,
+   "Bonus3": 9,
+   "Bonus4Type": 16,
+   "Bonus4": 9,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Tuscars_Runic_Buckler",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 80,
+   "Bonus2Type": 3,
+   "Bonus2": 15,
+   "Bonus3Type": 2,
+   "Bonus3": 15,
+   "Bonus4Type": 14,
+   "Bonus4": 8,
+   "Bonus5Type": 196,
+   "Bonus5": 5,
+   "Bonus6Type": 195,
+   "Bonus6": 5,
+   "Bonus7Type": 210,
+   "Bonus7": 40,
+   "ExtraBonusType": 0,
+   "ExtraBonus": 0,
+   "SpellID": 808686,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "ProcSpellID1": 803788,
+   "CanUseEvery": 90,
+   "BonusLevel": 48,
+   "LevelRequirement": 50,
+   "SPD_ABS": 30
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Wintery_Seekers_Sleeves",
+  "set": {
+   "Bonus1Type": 168,
+   "Bonus1": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 60,
+   "Bonus3Type": 4,
+   "Bonus3": 22,
+   "Bonus4Type": 2,
+   "Bonus4": 22,
+   "ProcSpellID": 803824,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Wintery_Seekers_Vest",
+  "set": {
+   "Bonus1Type": 49,
+   "Bonus1": 4,
+   "Bonus2Type": 164,
+   "Bonus2": 4,
+   "Bonus3Type": 3,
+   "Bonus3": 25,
+   "Bonus4Type": 202,
+   "Bonus4": 6,
+   "Bonus5Type": 200,
+   "Bonus5": 4,
+   "Bonus6Type": 173,
+   "Bonus6": 4,
+   "Bonus7Type": 198,
+   "Bonus7": 4,
+   "Bonus8Type": 13,
+   "Bonus8": 3,
+   "Bonus9Type": 17,
+   "Bonus9": 3,
+   "Bonus10Type": 19,
+   "Bonus10": 3,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 47,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Aged_Verdant_Defender",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus1": 5,
+   "Bonus2Type": 78,
+   "Bonus2": 1,
+   "Bonus3Type": 7,
+   "Bonus3": 22,
+   "Bonus4Type": 1,
+   "Bonus4": 22,
+   "SpellID": 808686,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "ProcSpellID": 0,
+   "CanUseEvery": 90,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ancient_Spore_Clusters_Cloak",
+  "set": {
+   "SpellID": 803855,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 36,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ancient_Verdant_Staff",
+  "set": {
+   "Bonus1Type": 144,
+   "Bonus1": 50,
+   "Bonus2Type": 142,
+   "Bonus2": 50,
+   "Bonus3Type": 196,
+   "Bonus3": 13,
+   "Bonus4Type": 5,
+   "Bonus4": 33,
+   "SpellID": 803866,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 36,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ancientwitherwoodebark",
+  "set": {
+   "Bonus1Type": 92,
+   "Bonus1": 4,
+   "Bonus2Type": 3,
+   "Bonus3Type": 4,
+   "Bonus3": 15,
+   "ProcSpellID": 803833,
+   "BonusLevel": 28,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Anurigunda's Bracer of Nature",
+  "set": {
+   "Bonus1Type": 79,
+   "Bonus1": 5,
+   "Bonus3Type": 196,
+   "Bonus3": 6,
+   "SpellID": 803786,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 36,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Anurigundas_Belt",
+  "set": {
+   "Bonus2Type": 40,
+   "Bonus2": 5,
+   "Bonus3Type": 10,
+   "Bonus3": 45,
+   "SpellID": 803858,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 35,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Anurigundas_Choker",
+  "set": {
+   "Bonus2Type": 40,
+   "Bonus2": 5,
+   "Bonus3Type": 10,
+   "Bonus3": 45,
+   "SpellID": 803852,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 35,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Arcane Symbiotic Wrap",
+  "set": {
+   "Bonus1Type": 196,
+   "Bonus1": 11,
+   "Bonus2Type": 5,
+   "Bonus3Type": 6,
+   "Bonus3": 30,
+   "SpellID": 803820,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 39,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Aroons_Ancient_Staff",
+  "set": {
+   "Bonus1Type": 136,
+   "Bonus1": 50,
+   "Bonus2Type": 134,
+   "Bonus3Type": 128,
+   "Bonus4Type": 10,
+   "Bonus4": 148,
+   "SpellID": 803735,
+   "Charges": -1,
+   "MaxCharges": -1,
+   "CanUseEvery": 90,
+   "BonusLevel": 37,
+   "LevelRequirement": 50,
+   "DPS_AF": 165,
+   "SPD_ABS": 40
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Aroons_Verdant_Staff",
+  "set": {
+   "Bonus1Type": 144,
+   "Bonus1": 50,
+   "Bonus2Type": 143,
+   "Bonus3Type": 142,
+   "Bonus4Type": 10,
+   "Bonus4": 148,
+   "SpellID": 803728,
+   "Charges": -1,
+   "MaxCharges": -1,
+   "CanUseEvery": 90,
+   "BonusLevel": 37,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Azure Breaker",
+  "set": {
+   "Bonus1Type": 28,
+   "Bonus1": 4,
+   "Bonus2Type": 25,
+   "Bonus2": 4,
+   "Bonus3Type": 1,
+   "Bonus3": 15,
+   "Bonus4Type": 4,
+   "Bonus4": 22,
+   "ProcSpellID": 803841,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Azure Incandescent Gloves",
+  "set": {
+   "ProcSpellID": 803756,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Azure Incandescent Robe",
+  "set": {
+   "Bonus1Type": 90,
+   "Bonus1": 4,
+   "Bonus2Type": 3,
+   "Bonus2": 25,
+   "Bonus3Type": 4,
+   "Bonus3": 25,
+   "Bonus4Type": 210,
+   "Bonus4": 40,
+   "Bonus5Type": 173,
+   "Bonus5": 4,
+   "Bonus6Type": 204,
+   "Bonus6": 5,
+   "Bonus7Type": 198,
+   "Bonus7": 4,
+   "Bonus8Type": 13,
+   "Bonus8": 2,
+   "Bonus9Type": 17,
+   "Bonus9": 2,
+   "Bonus10Type": 19,
+   "Bonus10": 2,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Azure Incandescent Sleeves",
+  "set": {
+   "Bonus1Type": 89,
+   "Bonus1": 3,
+   "Bonus2Type": 40,
+   "Bonus2": 3,
+   "Bonus3Type": 196,
+   "Bonus3": 8,
+   "Bonus4Type": 2,
+   "Bonus4": 27,
+   "ProcSpellID": 803824,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Azure Prayerbound Crown",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus2Type": 2,
+   "Bonus3Type": 17,
+   "Bonus4Type": 19,
+   "ProcSpellID": 803756,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Azure Prayerbound Robe",
+  "set": {
+   "Bonus1Type": 48,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 18,
+   "Bonus3Type": 202,
+   "Bonus3": 6,
+   "Bonus4Type": 173,
+   "Bonus4": 5,
+   "Bonus5Type": 200,
+   "Bonus5": 5,
+   "Bonus6Type": 195,
+   "Bonus6": 10,
+   "Bonus7Type": 148,
+   "Bonus7": 10,
+   "Bonus8Type": 13,
+   "Bonus8": 2,
+   "Bonus9Type": 17,
+   "Bonus9": 2,
+   "Bonus10Type": 19,
+   "Bonus10": 2,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 49,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Azure_Incandescent_Boots",
+  "set": {
+   "Bonus2Type": 17,
+   "Bonus2": 9,
+   "Bonus4Type": 11,
+   "Bonus4": 7,
+   "ProcSpellID": 803756,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Azure_Incandescent_Crown",
+  "set": {
+   "Bonus2Type": 19,
+   "Bonus2": 9,
+   "Bonus3Type": 14,
+   "Bonus3": 8,
+   "Bonus4Type": 18,
+   "Bonus4": 7,
+   "ProcSpellID": 803756,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Balor's_Blood",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus1": 4,
+   "Bonus2Type": 4,
+   "Bonus2": 18,
+   "Bonus3Type": 10,
+   "Bonus3": 32,
+   "Bonus4Type": 17,
+   "Bonus4": 10,
+   "SpellID": 803849,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Band_of_Ice",
+  "set": {
+   "Bonus1Type": 12,
+   "Bonus1": 6,
+   "Bonus2Type": 15,
+   "Bonus4Type": 3,
+   "Bonus4": 13,
+   "Bonus10Type": 0,
+   "BonusLevel": 23,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bedizened_Bracer_of_Discord",
+  "set": {
+   "Bonus1Type": 196,
+   "Bonus1": 7,
+   "Bonus2Type": 3,
+   "Bonus3Type": 2,
+   "Bonus3": 18,
+   "Bonus4Type": 19,
+   "BonusLevel": 30,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bedizened_Bracer_of_Strife",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 15,
+   "Bonus3Type": 40,
+   "Bonus3": 3,
+   "BonusLevel": 23,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Belt_of_Granite_Enhancement",
+  "set": {
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Blackened Arcanium Crescent",
+  "set": {
+   "Bonus1Type": 33,
+   "Bonus1": 4,
+   "Bonus2Type": 40,
+   "Bonus2": 4,
+   "Bonus3Type": 10,
+   "Bonus3": 60,
+   "Bonus4Type": 6,
+   "Bonus4": 15,
+   "ProcSpellID": 803838,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Blackthorn_Pendant",
+  "set": {
+   "Bonus1": 25,
+   "Bonus2Type": 12,
+   "Bonus3Type": 11,
+   "Bonus4Type": 13,
+   "Bonus5Type": 208,
+   "Bonus5": 6,
+   "SpellID": 803874,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "SpellID1": 808686,
+   "Charges1": 30,
+   "MaxCharges1": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 49,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bladed_Crystal_Boots",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 17,
+   "Bonus2": 9,
+   "ProcSpellID": 803714,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bladed_crystal_chestplate",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 4,
+   "Bonus2Type": 3,
+   "Bonus2": 24,
+   "Bonus3Type": 1,
+   "Bonus3": 24,
+   "Bonus4Type": 201,
+   "Bonus4": 6,
+   "Bonus5Type": 173,
+   "Bonus5": 4,
+   "Bonus6Type": 200,
+   "Bonus6": 4,
+   "Bonus7Type": 203,
+   "Bonus7": 6,
+   "Bonus8Type": 13,
+   "Bonus8": 2,
+   "Bonus9Type": 17,
+   "Bonus9": 2,
+   "Bonus10Type": 19,
+   "Bonus10": 2,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 48,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bladed_Crystal_Crown",
+  "set": {
+   "Bonus2Type": 19,
+   "Bonus2": 9,
+   "Bonus3Type": 15,
+   "Bonus3": 8,
+   "Bonus4Type": 18,
+   "Bonus4": 7,
+   "ProcSpellID": 803714,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bladed_crystal_gauntlets",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 13,
+   "Bonus2": 9,
+   "Bonus3Type": 14,
+   "Bonus3": 8,
+   "Bonus4Type": 11,
+   "Bonus4": 7,
+   "ProcSpellID": 803714,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bladed_Crystal_Leggings",
+  "set": {
+   "Bonus2Type": 10,
+   "Bonus2": 40,
+   "Bonus3Type": 2,
+   "Bonus3": 21,
+   "Bonus4Type": 4,
+   "Bonus4": 27,
+   "ProcSpellID": 803824,
+   "BonusLevel": 30,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bloodstained_Silken_Sash",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus1": 15,
+   "Bonus2Type": 13,
+   "Bonus3Type": 17,
+   "Bonus4Type": 19,
+   "Bonus4": 5,
+   "Bonus5Type": 196,
+   "Bonus5": 6,
+   "Bonus6Type": 209,
+   "Bonus6": 3,
+   "Bonus7Type": 148,
+   "Bonus7": 10,
+   "SpellID": 803786,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 36,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bloody_Fang_Greave_of_the_Flaming_Sphere",
+  "set": {
+   "Bonus1Type": 92,
+   "Bonus1": 4,
+   "Bonus2Type": 4,
+   "Bonus2": 15,
+   "Bonus4Type": 18,
+   "Bonus4": 6,
+   "ProcSpellID": 803742,
+   "BonusLevel": 28,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bloody_Moonstone-studded_Axe",
+  "set": {
+   "Bonus3Type": 10,
+   "Bonus3": 40,
+   "Bonus4Type": 18,
+   "Bonus4": 6,
+   "ProcSpellID": 803714,
+   "BonusLevel": 28,
+   "LevelRequirement": 49,
+   "Quality": 95,
+   "DPS_AF": 165,
+   "SPD_ABS": 38
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Book_of_Arcane_Dealings",
+  "set": {
+   "Bonus1Type": 16,
+   "Bonus2Type": 12,
+   "Bonus3Type": 15,
+   "Bonus3": 8,
+   "Bonus4Type": 196,
+   "Bonus4": 6,
+   "BonusLevel": 34,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bow_of_Monstrosities",
+  "set": {
+   "Bonus1Type": 168,
+   "Bonus1": 5,
+   "Bonus2Type": 2,
+   "Bonus2": 18,
+   "ProcSpellID": 803824,
+   "BonusLevel": 38,
+   "LevelRequirement": 49,
+   "DPS_AF": 162,
+   "SPD_ABS": 53,
+   "Level": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bracer of Arcane Commands",
+  "set": {
+   "Charges": -1,
+   "MaxCharges": -1,
+   "Charges1": -1,
+   "MaxCharges1": -1,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bracer_of_Astute_Deduction",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus2Type": 14,
+   "Bonus2": 6,
+   "Bonus3Type": 148,
+   "Bonus3": 10,
+   "Bonus4Type": 10,
+   "Bonus4": 20,
+   "Bonus5Type": 210,
+   "Bonus5": 25,
+   "SpellID": 803820,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 32
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bracer_of_Shattering",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 15,
+   "Bonus2Type": 3,
+   "Bonus2": 15,
+   "Bonus3Type": 18,
+   "Bonus3": 5,
+   "Bonus4Type": 16,
+   "Bonus4": 5,
+   "Bonus5": 3,
+   "Bonus6": 3,
+   "Bonus7": 10,
+   "SpellID": 808686,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 32,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bracer_of_the_Blaze",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus1": 15,
+   "Bonus2Type": 2,
+   "Bonus2": 15,
+   "Bonus3Type": 15,
+   "Bonus3": 5,
+   "Bonus4Type": 14,
+   "Bonus4": 5,
+   "Bonus5Type": 209,
+   "Bonus5": 3,
+   "Bonus6Type": 202,
+   "Bonus6": 3,
+   "Bonus7": 10,
+   "SpellID": 803868,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 32,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Braided Ivy Staff",
+  "set": {
+   "Bonus3Type": 10,
+   "Bonus3": 40,
+   "Bonus4Type": 7,
+   "Bonus4": 22,
+   "ProcSpellID": 803788,
+   "BonusLevel": 28,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Brittlebone Boots",
+  "set": {
+   "Bonus2Type": 18,
+   "Bonus3Type": 19,
+   "Bonus4Type": 14,
+   "Bonus4": 7,
+   "ProcSpellID": 803749,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Brittlebone Crown",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus2Type": 11,
+   "Bonus3Type": 17,
+   "Bonus4Type": 12,
+   "Bonus4": 7,
+   "ProcSpellID": 803749,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Brittlebone Gloves",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 15,
+   "Bonus2Type": 16,
+   "Bonus2": 9,
+   "Bonus3Type": 13,
+   "Bonus4Type": 15,
+   "Bonus4": 7,
+   "ProcSpellID": 803749,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Brittlebone Pants",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 60,
+   "Bonus3Type": 2,
+   "Bonus3": 22,
+   "Bonus4Type": 3,
+   "Bonus4": 22,
+   "ProcSpellID": 803824,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Brittlebone Sleeves",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 60,
+   "Bonus3Type": 6,
+   "Bonus3": 22,
+   "Bonus4Type": 3,
+   "Bonus4": 22,
+   "ProcSpellID": 803824,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Broodmother_Carapace",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus3Type": 3,
+   "Bonus4Type": 4,
+   "ProcSpellID": 803828,
+   "BonusLevel": 35,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Broodmother_Fang",
+  "set": {
+   "Bonus2Type": 11,
+   "Bonus4Type": 17,
+   "ProcSpellID": 803828,
+   "BonusLevel": 40,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cabalist_Staff_of_TabFren",
+  "set": {
+   "Bonus1Type": 129,
+   "Bonus1": 50,
+   "Bonus2Type": 130,
+   "Bonus3Type": 123,
+   "Bonus4Type": 10,
+   "Bonus4": 148,
+   "SpellID": 803714,
+   "Charges": -1,
+   "MaxCharges": -1,
+   "CanUseEvery": 90,
+   "BonusLevel": 37,
+   "LevelRequirement": 50,
+   "SPD_ABS": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cape_of_the_Devout",
+  "set": {
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Captains_Cloak",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 19,
+   "Bonus3Type": 13,
+   "Bonus3": 7,
+   "BonusLevel": 22,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Carved_Ice_Belt",
+  "set": {
+   "Bonus1Type": 196,
+   "Bonus1": 7,
+   "Bonus2Type": 10,
+   "Bonus2": 48,
+   "Bonus3Type": 2,
+   "Bonus3": 18,
+   "Bonus4Type": 19,
+   "Bonus4": 7,
+   "BonusLevel": 30,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cauldron_of_Clarity",
+  "set": {
+   "Bonus1Type": 77,
+   "Bonus1": 4,
+   "Bonus2Type": 7,
+   "Bonus2": 18,
+   "Bonus3Type": 196,
+   "Bonus4Type": 13,
+   "Bonus4": 8,
+   "SpellID": 803820,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Celestial_Warchain_Leggings",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus2Type": 2,
+   "Bonus2": 15,
+   "ProcSpellID": 803824,
+   "BonusLevel": 30,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cinqueda_of_Soulfire",
+  "set": {
+   "Bonus1Type": 46,
+   "Bonus1": 4,
+   "Bonus2Type": 44,
+   "Bonus3Type": 43,
+   "Bonus4Type": 1,
+   "Bonus4": 15,
+   "ProcSpellID": 803778,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cliste_Cleoca",
+  "set": {
+   "Bonus3": 45,
+   "Bonus4Type": 210,
+   "Bonus4": 45,
+   "Bonus5Type": 202,
+   "Bonus5": 3,
+   "Bonus6Type": 204,
+   "Bonus6": 3,
+   "BonusLevel": 33,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cloak_of_Elemental_Buffering",
+  "set": {
+   "Bonus1Type": 12,
+   "Bonus1": 5,
+   "Bonus2Type": 15,
+   "Bonus2": 5,
+   "Bonus3Type": 16,
+   "Bonus3": 5,
+   "Bonus4Type": 14,
+   "Bonus4": 5,
+   "Bonus5Type": 11,
+   "Bonus5": 5,
+   "Bonus6Type": 18,
+   "Bonus6": 5,
+   "Bonus7Type": 10,
+   "Bonus7": 30,
+   "Bonus8Type": 210,
+   "Bonus8": 30,
+   "BonusLevel": 35,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cloak_of_Intrigue",
+  "set": {
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cloak_of_Physical_Buffering",
+  "set": {
+   "Bonus1Type": 11,
+   "Bonus1": 5,
+   "Bonus2Type": 14,
+   "Bonus2": 5,
+   "Bonus3Type": 18,
+   "Bonus3": 5,
+   "Bonus4Type": 17,
+   "Bonus4": 5,
+   "Bonus5Type": 13,
+   "Bonus5": 5,
+   "Bonus6Type": 19,
+   "Bonus6": 5,
+   "Bonus7Type": 10,
+   "Bonus7": 30,
+   "Bonus8Type": 210,
+   "Bonus8": 30,
+   "BonusLevel": 35,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cloak_of_the_Earth",
+  "set": {
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cloak_of_the_Maelstrom",
+  "set": {
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cloak_of_the_Vicious",
+  "set": {
+   "Bonus1": 22,
+   "Bonus2Type": 203,
+   "Bonus2": 3,
+   "Bonus3Type": 12,
+   "Bonus3": 5,
+   "Bonus4Type": 15,
+   "Bonus4": 5,
+   "Bonus5Type": 11,
+   "Bonus5": 5,
+   "Bonus6Type": 10,
+   "Bonus6": 25,
+   "Bonus7Type": 210,
+   "Bonus7": 25,
+   "SpellID": 803839,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 33
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cloak_of_the_Wicked",
+  "set": {
+   "Bonus1": 22,
+   "Bonus2Type": 201,
+   "Bonus2": 3,
+   "Bonus3Type": 16,
+   "Bonus3": 5,
+   "Bonus4Type": 11,
+   "Bonus4": 5,
+   "Bonus5Type": 14,
+   "Bonus5": 5,
+   "Bonus6Type": 10,
+   "Bonus6": 25,
+   "Bonus7": 25,
+   "SpellID": 808686,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 33,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cobalt_Doomwarder",
+  "set": {
+   "Bonus1Type": 45,
+   "Bonus1": 6,
+   "Bonus2Type": 42,
+   "Bonus2": 5,
+   "SpellID": 803823,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "ProcSpellID": 0,
+   "CanUseEvery": 90,
+   "BonusLevel": 39,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Conservators_Bracer",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus2Type": 3,
+   "Bonus3Type": 196,
+   "SpellID": 803796,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 39
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Conservators_Ring",
+  "set": {
+   "Bonus2Type": 156,
+   "Bonus3Type": 196,
+   "SpellID": 803788,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 39
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Corrupt_Primal_Warsword",
+  "set": {
+   "Bonus2Type": 40,
+   "Bonus2": 5,
+   "Bonus3Type": 13,
+   "Bonus4Type": 17,
+   "Bonus4": 6,
+   "ProcSpellID": 803773,
+   "BonusLevel": 40,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Crown_of_Forebearance",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 40,
+   "Bonus2Type": 5,
+   "Bonus2": 15,
+   "Bonus4Type": 19,
+   "Bonus4": 8,
+   "ProcSpellID": 803756,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cured Blackthorn Boots",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 4,
+   "Bonus2": 18,
+   "Bonus4Type": 11,
+   "Bonus4": 9,
+   "ProcSpellID": 803714,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cured Blackthorn Crown",
+  "set": {
+   "Bonus1Type": 49,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 18,
+   "Bonus4Type": 18,
+   "Bonus4": 9,
+   "ProcSpellID": 803714,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cured Blackthorn Gauntlets",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 18,
+   "Bonus3Type": 13,
+   "Bonus4Type": 16,
+   "Bonus4": 9,
+   "ProcSpellID": 803714,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cured Blackthorn Leggings",
+  "set": {
+   "Bonus1Type": 81,
+   "Bonus1": 3,
+   "Bonus2Type": 3,
+   "Bonus2": 21,
+   "Bonus3Type": 10,
+   "Bonus3": 40,
+   "Bonus4Type": 12,
+   "Bonus4": 10,
+   "ProcSpellID": 803824,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cured Blackthorn Sleeves",
+  "set": {
+   "Bonus1Type": 31,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 21,
+   "Bonus3Type": 10,
+   "Bonus3": 40,
+   "Bonus4Type": 15,
+   "Bonus4": 10,
+   "ProcSpellID": 803824,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cured Blackthorn Vest",
+  "set": {
+   "Bonus1Type": 49,
+   "Bonus1": 3,
+   "Bonus2Type": 164,
+   "Bonus2": 3,
+   "Bonus3Type": 10,
+   "Bonus3": 60,
+   "Bonus4Type": 2,
+   "Bonus4": 25,
+   "Bonus5Type": 3,
+   "Bonus5": 25,
+   "Bonus6Type": 173,
+   "Bonus6": 4,
+   "Bonus7Type": 203,
+   "Bonus7": 6,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 46,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Dark_Knight's_Justifier",
+  "set": {
+   "Bonus1Type": 46,
+   "Bonus1": 4,
+   "Bonus2Type": 50,
+   "Bonus2": 4,
+   "Bonus3Type": 43,
+   "Bonus3": 3,
+   "Bonus4Type": 2,
+   "Bonus4": 22,
+   "ProcSpellID": 803826,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Dark_Moonshadow_Impaler",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus1": 3,
+   "Bonus3Type": 2,
+   "Bonus3": 15,
+   "Bonus4Type": 19,
+   "Bonus4": 11,
+   "ProcSpellID": 803832,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Darkened Vine Covered Sickle",
+  "set": {
+   "Bonus1Type": 72,
+   "Bonus1": 4,
+   "Bonus3Type": 81,
+   "Bonus4Type": 17,
+   "Bonus4": 6,
+   "ProcSpellID": 803834,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Darkened_Vine_Dirk",
+  "set": {
+   "Bonus1Type": 74,
+   "Bonus1": 4,
+   "Bonus2Type": 81,
+   "Bonus3Type": 23,
+   "Bonus4Type": 2,
+   "Bonus4": 15,
+   "ProcSpellID": 803822,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Darkened_Vine_Mace",
+  "set": {
+   "Bonus3Type": 16,
+   "Bonus4Type": 11,
+   "ProcSpellID": 803787,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Dealrach_Corcra_Sleagh",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus2": 15,
+   "Bonus3": 15,
+   "Bonus4Type": 201,
+   "Bonus4": 5,
+   "Bonus5Type": 203,
+   "Bonus5": 5,
+   "ProcSpellID": 803834,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Dealrach_Corcra_Speal",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 4,
+   "Bonus2": 15,
+   "Bonus3Type": 3,
+   "Bonus3": 15,
+   "Bonus4Type": 201,
+   "Bonus4": 5,
+   "Bonus5Type": 203,
+   "Bonus5": 5,
+   "ProcSpellID": 803834,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Defiled Sanquine Boots",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus1": 3,
+   "Bonus2Type": 12,
+   "Bonus3Type": 14,
+   "Bonus3": 9,
+   "Bonus4Type": 18,
+   "Bonus4": 7,
+   "ProcSpellID": 803721,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Defiled Sanquine Crown",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus1": 3,
+   "Bonus4Type": 11,
+   "Bonus4": 7,
+   "ProcSpellID": 803721,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Defiled Sanquine Gauntlets",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 21,
+   "Bonus4Type": 2,
+   "Bonus4": 24,
+   "ProcSpellID": 803721,
+   "BonusLevel": 30,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Defiled Sanquine Greaves",
+  "set": {
+   "Bonus1Type": 43,
+   "Bonus1": 3,
+   "Bonus2Type": 164,
+   "Bonus2": 3,
+   "Bonus3Type": 13,
+   "Bonus3": 10,
+   "Bonus4Type": 19,
+   "Bonus4": 8,
+   "ProcSpellID": 803824,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Defiled Sanquine Vambraces",
+  "set": {
+   "Bonus1Type": 24,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 18,
+   "Bonus3Type": 4,
+   "Bonus3": 21,
+   "Bonus4Type": 3,
+   "Bonus4": 24,
+   "ProcSpellID": 803824,
+   "BonusLevel": 30,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Defiled_Cowl",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 31,
+   "Bonus2": 3,
+   "Bonus3Type": 3,
+   "Bonus3": 30,
+   "Bonus4Type": 203,
+   "Bonus4": 10,
+   "Bonus5Type": 10,
+   "Bonus5": 40,
+   "Bonus6Type": 210,
+   "Bonus6": 40,
+   "Bonus7Type": 11,
+   "Bonus7": 1,
+   "Bonus8Type": 15,
+   "Bonus8": 1,
+   "Bonus9Type": 14,
+   "Bonus9": 1,
+   "Bonus10Type": 16,
+   "Bonus10": 1,
+   "SpellID": 803850,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 47,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Defiled_Petulant_Boots",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 48,
+   "Bonus4Type": 3,
+   "Bonus4": 21,
+   "ProcSpellID": 803749,
+   "BonusLevel": 30,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Defiled_Petulant_Crown",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 40,
+   "Bonus2Type": 2,
+   "Bonus2": 15,
+   "Bonus3Type": 17,
+   "Bonus3": 10,
+   "Bonus4Type": 19,
+   "Bonus4": 8,
+   "ProcSpellID": 803749,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Defiled_Petulant_Gloves",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 40,
+   "Bonus2Type": 163,
+   "Bonus2": 3,
+   "Bonus3Type": 19,
+   "Bonus4Type": 13,
+   "ProcSpellID": 803749,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Defiled_Petulant_Pants",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 40,
+   "Bonus3Type": 11,
+   "Bonus3": 10,
+   "Bonus4Type": 18,
+   "Bonus4": 8,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Defiled_Petulant_Robe",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 4,
+   "Bonus2Type": 2,
+   "Bonus2": 24,
+   "Bonus3Type": 3,
+   "Bonus3": 24,
+   "Bonus4Type": 198,
+   "Bonus4": 4,
+   "Bonus5Type": 153,
+   "Bonus5": 4,
+   "Bonus6Type": 10,
+   "Bonus6": 60,
+   "Bonus7Type": 210,
+   "Bonus7": 60,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 47,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Defiled_Petulant_Sleeves",
+  "set": {
+   "Bonus3Type": 13,
+   "Bonus3": 10,
+   "Bonus4Type": 17,
+   "Bonus4": 8,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Defiled_Sanguine_Robe",
+  "set": {
+   "Bonus1Type": 11,
+   "Bonus1": 11,
+   "Bonus2Type": 19,
+   "Bonus2": 11,
+   "Bonus3Type": 2,
+   "Bonus3": 15,
+   "Bonus4Type": 5,
+   "Bonus4": 15,
+   "ProcSpellID": 803826,
+   "BonusLevel": 38,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Defiled_Sanquine_Warplate",
+  "set": {
+   "Bonus1": 3,
+   "Bonus2Type": 164,
+   "Bonus2": 3,
+   "Bonus3Type": 201,
+   "Bonus3": 5,
+   "Bonus4Type": 1,
+   "Bonus4": 24,
+   "Bonus5Type": 4,
+   "Bonus5": 24,
+   "Bonus6Type": 173,
+   "Bonus6": 4,
+   "Bonus7Type": 200,
+   "Bonus7": 4,
+   "Bonus8Type": 17,
+   "Bonus8": 3,
+   "Bonus9Type": 13,
+   "Bonus9": 3,
+   "Bonus10Type": 19,
+   "Bonus10": 3,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 46,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Destinys_Bubble_Breaker",
+  "set": {
+   "Bonus1Type": 48,
+   "Bonus1": 6,
+   "Bonus3Type": 2,
+   "Bonus3": 30,
+   "ProcSpellID": 803826,
+   "BonusLevel": 38,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Diamond_Studded_Mace_Of_Stars",
+  "set": {
+   "Bonus1Type": 42,
+   "Bonus1": 4,
+   "Bonus2Type": 45,
+   "Bonus2": 3,
+   "Bonus3Type": 6,
+   "Bonus3": 15,
+   "ProcSpellID": 803728,
+   "BonusLevel": 28,
+   "LevelRequirement": 49,
+   "SPD_ABS": 34
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Dire_Vine_Choker",
+  "set": {
+   "Bonus1": 25,
+   "Bonus2Type": 18,
+   "Bonus4Type": 13,
+   "Bonus5Type": 202,
+   "Bonus5": 6,
+   "SpellID": 803812,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "SpellID1": 808686,
+   "Charges1": 30,
+   "MaxCharges1": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 49,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "disonant_falchion",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 22,
+   "Bonus2Type": 44,
+   "Bonus3Type": 49,
+   "Bonus3": 4,
+   "ProcSpellID": 803826,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Dragon-shadow Crown",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus1": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 60,
+   "Bonus3Type": 2,
+   "Bonus3": 22,
+   "Bonus4Type": 3,
+   "Bonus4": 22,
+   "ProcSpellID": 803714,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Dragon-shadow Staff",
+  "set": {
+   "Bonus4Type": 6,
+   "ProcSpellID": 803787
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Dragon-shadow_Axe",
+  "set": {
+   "Bonus1Type": 54,
+   "Bonus1": 4,
+   "Bonus2Type": 40,
+   "Bonus4Type": 4,
+   "Bonus4": 15,
+   "ProcSpellID": 803827,
+   "BonusLevel": 34,
+   "LevelRequirement": 49,
+   "SPD_ABS": 37
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Dragon-Shadow_Boots",
+  "set": {
+   "Bonus3Type": 1,
+   "Bonus4Type": 2,
+   "ProcSpellID": 803714,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Dragon-Shadow_Gauntlets",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus1": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 60,
+   "Bonus3Type": 3,
+   "Bonus3": 22,
+   "Bonus4Type": 4,
+   "ProcSpellID": 803714,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Dragon-shadow_Great_Sword",
+  "set": {
+   "Bonus1Type": 52,
+   "Bonus1": 5,
+   "Bonus2Type": 40,
+   "Bonus2": 3,
+   "Bonus3Type": 1,
+   "Bonus3": 15,
+   "Bonus4Type": 15,
+   "Bonus4": 6,
+   "ProcSpellID": 803822,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Dragon-shadow_Hammer",
+  "set": {
+   "Bonus2Type": 40,
+   "Bonus3Type": 43,
+   "Bonus3": 4,
+   "Bonus4Type": 10,
+   "Bonus4": 40,
+   "ProcSpellID": 803833,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Dragon-shadow_Leggings",
+  "set": {
+   "ProcSpellID": 803824,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Dragon-Shadow_Sleeves",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 19,
+   "Bonus2": 9,
+   "ProcSpellID": 803824,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Dragon-Shadow_Sword",
+  "set": {
+   "Bonus1Type": 52,
+   "Bonus1": 4,
+   "Bonus2Type": 40,
+   "Bonus2": 4,
+   "Bonus3Type": 1,
+   "Bonus3": 22,
+   "Bonus4Type": 8,
+   "Bonus4": 15,
+   "ProcSpellID": 803842,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Dragon-shadow_Vest",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 4,
+   "Bonus2Type": 3,
+   "Bonus2": 24,
+   "Bonus3Type": 1,
+   "Bonus3": 24,
+   "Bonus4Type": 10,
+   "Bonus4": 50,
+   "Bonus5Type": 203,
+   "Bonus5": 6,
+   "Bonus6Type": 200,
+   "Bonus6": 4,
+   "Bonus7Type": 173,
+   "Bonus7": 4,
+   "Bonus8Type": 13,
+   "Bonus8": 2,
+   "Bonus9Type": 17,
+   "Bonus9": 2,
+   "Bonus10Type": 19,
+   "Bonus10": 2,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 48,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Dread_Bone_Great_Cleaver",
+  "set": {
+   "Bonus2Type": 8,
+   "Bonus2": 22,
+   "Bonus3Type": 1,
+   "Bonus3": 15,
+   "Bonus4Type": 3,
+   "SpellID": 803885,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 60,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Dread_Bone_Great_Sword",
+  "set": {
+   "Bonus1Type": 52,
+   "Bonus1": 5,
+   "Bonus2Type": 40,
+   "Bonus2": 3,
+   "Bonus3Type": 8,
+   "Bonus3": 15,
+   "Bonus4Type": 3,
+   "Bonus4": 15,
+   "ProcSpellID": 803778,
+   "BonusLevel": 33,
+   "LevelRequirement": 49,
+   "SPD_ABS": 47
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Dried_Moss_Ring",
+  "set": {
+   "Bonus3Type": 17,
+   "Bonus4Type": 13,
+   "BonusLevel": 12,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Duraeks_Cloak_of_the_Embrace",
+  "set": {
+   "Bonus2Type": 40,
+   "Bonus2": 4,
+   "Bonus3Type": 10,
+   "Bonus3": 60,
+   "SpellID": 803853,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 29,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Earthen_Geomancer's_Robe",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 64,
+   "Bonus2Type": 156,
+   "Bonus2": 24,
+   "Bonus3Type": 13,
+   "Bonus4Type": 12,
+   "ProcSpellID": 803735,
+   "BonusLevel": 38,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Easmarachs_Stinger",
+  "set": {
+   "ProcSpellID": 803778,
+   "BonusLevel": 39,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ebon Vanquisher`s Boots",
+  "set": {
+   "ProcSpellID": 803714,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ebon Vanquisher`s Gauntlets",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 48,
+   "Bonus2Type": 1,
+   "Bonus2": 18,
+   "ProcSpellID": 803714,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ebon Vanquisher`s Leggings",
+  "set": {
+   "Bonus2Type": 4,
+   "Bonus2": 15,
+   "Bonus3Type": 15,
+   "Bonus3": 10,
+   "Bonus4Type": 16,
+   "Bonus4": 8,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ebon Vanquisher`s Sleeves",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus2Type": 46,
+   "Bonus3Type": 12,
+   "Bonus3": 10,
+   "Bonus4Type": 11,
+   "Bonus4": 8,
+   "ProcSpellID": 803824,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ebon Vanquishers Crown",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 48,
+   "Bonus4Type": 1,
+   "Bonus4": 21,
+   "ProcSpellID": 803714,
+   "BonusLevel": 30,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ebon Vanquishers Warchain",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 4,
+   "Bonus2Type": 3,
+   "Bonus2": 24,
+   "Bonus3Type": 2,
+   "Bonus3": 24,
+   "Bonus4Type": 202,
+   "Bonus4": 6,
+   "Bonus5Type": 200,
+   "Bonus5": 4,
+   "Bonus6Type": 173,
+   "Bonus6": 4,
+   "Bonus7Type": 198,
+   "Bonus7": 4,
+   "Bonus8Type": 13,
+   "Bonus8": 3,
+   "Bonus9Type": 17,
+   "Bonus9": 3,
+   "Bonus10Type": 19,
+   "Bonus10": 3,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 47,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ebony_crusher",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus1": 4,
+   "Bonus2Type": 25,
+   "Bonus2": 4,
+   "Bonus3Type": 1,
+   "Bonus3": 15,
+   "Bonus4Type": 3,
+   "Bonus4": 22,
+   "ProcSpellID": 803728,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ebony_defiler",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus1": 4,
+   "Bonus2Type": 44,
+   "Bonus3Type": 28,
+   "Bonus3": 3,
+   "Bonus4Type": 1,
+   "Bonus4": 22,
+   "ProcSpellID": 803832,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ebony_Impaler",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus1": 4,
+   "Bonus2Type": 50,
+   "Bonus2": 4,
+   "Bonus3Type": 28,
+   "Bonus3": 3,
+   "Bonus4Type": 1,
+   "Bonus4": 22,
+   "ProcSpellID": 803749,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Eloquent_Chain_Necklace",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus1": 25,
+   "Bonus2Type": 11,
+   "Bonus2": 10,
+   "Bonus3Type": 16,
+   "Bonus4Type": 13,
+   "Bonus5Type": 209,
+   "Bonus5": 6,
+   "SpellID": 803820,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "SpellID1": 808686,
+   "Charges1": 30,
+   "MaxCharges1": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 49,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Encrusted Cave Crystal Boots",
+  "set": {
+   "Bonus2Type": 15,
+   "Bonus2": 9,
+   "Bonus3Type": 12,
+   "Bonus3": 8,
+   "Bonus4Type": 14,
+   "Bonus4": 7,
+   "ProcSpellID": 803714,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Encrusted_Cave_Crystal_Crown",
+  "set": {
+   "ProcSpellID": 803714,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Encrusted_Cave_Crystal_Gauntlets",
+  "set": {
+   "ProcSpellID": 803714,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Encrusted_Cave_Crystal_Jerkin",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus1": 4,
+   "Bonus2Type": 164,
+   "Bonus2": 4,
+   "Bonus3Type": 2,
+   "Bonus3": 24,
+   "Bonus4Type": 3,
+   "Bonus4": 24,
+   "Bonus5Type": 200,
+   "Bonus5": 4,
+   "Bonus6Type": 173,
+   "Bonus6": 4,
+   "Bonus7Type": 203,
+   "Bonus7": 6,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 46,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "encrusted_cave_crystal_leggings",
+  "set": {
+   "ProcSpellID": 803824,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Encrusted_Cave_Crystal_Sleeves",
+  "set": {
+   "Bonus2Type": 81,
+   "Bonus2": 3,
+   "Bonus3Type": 10,
+   "Bonus3": 56,
+   "ProcSpellID": 803824,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Essence Shifted Whip",
+  "set": {
+   "Bonus1Type": 33,
+   "Bonus1": 4,
+   "Bonus2Type": 43,
+   "Bonus2": 4,
+   "Bonus3Type": 6,
+   "Bonus3": 22,
+   "Bonus4Type": 2,
+   "Bonus4": 15,
+   "ProcSpellID": 803832,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Essence_Shifted_Flail",
+  "set": {
+   "Bonus2Type": 43,
+   "Bonus2": 4,
+   "Bonus4Type": 1,
+   "Bonus4": 22,
+   "ProcSpellID": 803714,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Etched_Ice_Bracer",
+  "set": {
+   "Bonus1Type": 196,
+   "Bonus1": 7,
+   "Bonus2Type": 2,
+   "Bonus2": 18,
+   "Bonus3Type": 19,
+   "Bonus3": 6,
+   "BonusLevel": 28,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ethereal Drakescale Bracer",
+  "set": {
+   "SpellID": 803858,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 120,
+   "BonusLevel": 27,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Evil_Eye",
+  "set": {
+   "Bonus1Type": 49,
+   "Bonus1": 4,
+   "Bonus3Type": 10,
+   "Bonus3": 32,
+   "Bonus4Type": 19,
+   "Bonus4": 10,
+   "SpellID": 803858,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Fairich_Sgath_Bracer",
+  "set": {
+   "Bonus3Type": 15,
+   "Bonus3": 6,
+   "Bonus4Type": 12,
+   "Bonus4": 6,
+   "Bonus5Type": 10,
+   "Bonus5": 25,
+   "Bonus6Type": 210,
+   "Bonus6": 25,
+   "Bonus7Type": 202,
+   "Bonus7": 3,
+   "Bonus8Type": 209,
+   "Bonus8": 3,
+   "SpellID": 808686,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 32
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Fatal_Stone",
+  "set": {
+   "Bonus1Type": 5,
+   "Bonus1": 18,
+   "Bonus2Type": 196,
+   "Bonus2": 9,
+   "SpellID": 803820,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Fate Slayer`s Chitin",
+  "set": {
+   "ProcSpellID": 803826,
+   "BonusLevel": 35,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Fate Slayer`s Chitin Leg",
+  "set": {
+   "Bonus1Type": 46,
+   "Bonus1": 5,
+   "Bonus4Type": 6,
+   "Bonus4": 15,
+   "ProcSpellID": 803778,
+   "BonusLevel": 39,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Fate Slayer`s Mandible",
+  "set": {
+   "Bonus1Type": 44,
+   "Bonus1": 7,
+   "Bonus2Type": 4,
+   "Bonus2": 30,
+   "SpellID": 803856,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "ProcSpellID": 0,
+   "CanUseEvery": 90,
+   "BonusLevel": 38,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Fates_Sledge",
+  "set": {
+   "ProcSpellID": 803823,
+   "BonusLevel": 38,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Fiery_Geomancer's_Robe",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 64,
+   "Bonus2Type": 156,
+   "Bonus2": 24,
+   "Bonus3Type": 15,
+   "Bonus3": 9,
+   "Bonus4Type": 19,
+   "ProcSpellID": 803735,
+   "BonusLevel": 38,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Fine_Easmarach_Skin",
+  "set": {
+   "Bonus1Type": 80,
+   "Bonus1": 5,
+   "Bonus2Type": 77,
+   "Bonus2": 4,
+   "Bonus4Type": 8,
+   "Bonus4": 15,
+   "ProcSpellID": 803707,
+   "BonusLevel": 39,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Fiosrach_Bann",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus1": 15,
+   "Bonus2Type": 10,
+   "Bonus2": 40,
+   "Bonus3Type": 210,
+   "Bonus3": 40,
+   "Bonus4Type": 17,
+   "Bonus4": 6,
+   "Bonus5Type": 13,
+   "Bonus5": 6,
+   "Bonus6Type": 19,
+   "Bonus6": 6,
+   "SpellID": 803820,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 33
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Fiosrach_Crios",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus2Type": 209,
+   "Bonus2": 3,
+   "Bonus3Type": 12,
+   "Bonus4Type": 18,
+   "Bonus4": 5,
+   "Bonus5Type": 10,
+   "Bonus5": 25,
+   "Bonus6Type": 210,
+   "Bonus6": 25,
+   "SpellID": 803820,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 29
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Fiosrach_Sgath_Bracer",
+  "set": {
+   "Bonus2Type": 156,
+   "Bonus3Type": 16,
+   "Bonus3": 6,
+   "Bonus4Type": 12,
+   "Bonus4": 6,
+   "Bonus5Type": 10,
+   "Bonus5": 25,
+   "Bonus6Type": 210,
+   "Bonus6": 25,
+   "Bonus7Type": 202,
+   "Bonus7": 3,
+   "Bonus8Type": 209,
+   "Bonus8": 3,
+   "SpellID": 808686,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 32,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Fire_Thorn_Hauberk",
+  "set": {
+   "ProcSpellID": 803783,
+   "BonusLevel": 38,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Fire_Thorn_Vest",
+  "set": {
+   "ProcSpellID": 803783,
+   "BonusLevel": 38,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Flawless_Ring_of_Malice",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 64,
+   "Bonus2Type": 2,
+   "Bonus2": 45,
+   "SpellID": 803841,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 33
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Flurry`s Dancing Blade",
+  "set": {
+   "Bonus1Type": 50,
+   "Bonus1": 6,
+   "Bonus2Type": 10,
+   "Bonus2": 40,
+   "Bonus3Type": 2,
+   "Bonus3": 15,
+   "Bonus4Type": 4,
+   "Bonus4": 15,
+   "ProcSpellID": 803847,
+   "BonusLevel": 37,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Flurrys_Dancing_Defender",
+  "set": {
+   "Bonus2Type": 19,
+   "Bonus3Type": 13,
+   "Bonus4Type": 17,
+   "ProcSpellID": 803838,
+   "BonusLevel": 40,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Foe Hammer's Boots",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 13,
+   "Bonus3Type": 15,
+   "Bonus3": 9,
+   "Bonus4Type": 16,
+   "Bonus4": 7,
+   "ProcSpellID": 803714,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Frozen Blackhearted Sword",
+  "set": {
+   "Bonus1Type": 52,
+   "Bonus1": 4,
+   "Bonus4Type": 1,
+   "Bonus4": 15,
+   "ProcSpellID": 803833,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Frozen_Blackhearted_Hammer",
+  "set": {
+   "Bonus2Type": 196,
+   "Bonus4Type": 13,
+   "ProcSpellID": 803845,
+   "BonusLevel": 36,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Frozen_Tundra_Walker's_Mantle",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus2Type": 1,
+   "Bonus3Type": 15,
+   "Bonus4Type": 12,
+   "SpellID": 803854,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 28
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Galite_Cave_Chitin_Boots",
+  "set": {
+   "Bonus2Type": 12,
+   "Bonus2": 9,
+   "Bonus3Type": 11,
+   "Bonus3": 8,
+   "ProcSpellID": 803749,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "galite_cave_chitin_chestplate",
+  "set": {
+   "Bonus1": 24,
+   "Bonus2Type": 156,
+   "Bonus2": 24,
+   "Bonus3Type": 10,
+   "Bonus3": 60,
+   "Bonus4Type": 153,
+   "Bonus4": 4,
+   "Bonus5Type": 196,
+   "Bonus5": 6,
+   "Bonus6Type": 195,
+   "Bonus6": 6,
+   "Bonus7Type": 202,
+   "Bonus7": 5,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 47,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Galite_Cave_Chitin_Crown",
+  "set": {
+   "ProcSpellID": 803749,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "galite_cave_chitin_gauntlets",
+  "set": {
+   "Bonus2Type": 15,
+   "Bonus2": 9,
+   "Bonus4Type": 13,
+   "Bonus4": 7,
+   "ProcSpellID": 803749,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "galite_cave_chitin_leggings",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus4Type": 3,
+   "Bonus4": 27,
+   "ProcSpellID": 803824,
+   "BonusLevel": 30,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "galite_cave_chitin_sleeves",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus4Type": 1,
+   "Bonus4": 27,
+   "ProcSpellID": 803824,
+   "BonusLevel": 30,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Gem_Covered_Belt",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 36,
+   "Bonus2Type": 13,
+   "Bonus3Type": 17,
+   "Bonus4Type": 19,
+   "Bonus4": 5,
+   "Bonus5Type": 210,
+   "Bonus5": 36,
+   "BonusLevel": 24,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Gem_of_the_Skulking_Assassin",
+  "set": {
+   "Bonus1Type": 23,
+   "Bonus1": 4,
+   "Bonus2Type": 49,
+   "Bonus3": 4,
+   "Bonus4Type": 2,
+   "Bonus4": 22,
+   "Bonus5Type": 202,
+   "Bonus5": 3,
+   "SpellID": 803838,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 39,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "gemofspiritabhorrent",
+  "set": {
+   "BonusLevel": 30,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Giant_Spore_Cluster",
+  "set": {
+   "SpellID": 803819,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 36,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Glacial_Diamond_Ring",
+  "set": {
+   "Bonus1Type": 196,
+   "Bonus1": 8,
+   "Bonus2Type": 2,
+   "Bonus2": 21,
+   "Bonus3Type": 13,
+   "BonusLevel": 29,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Globule Covered Crown",
+  "set": {
+   "Bonus2Type": 16,
+   "Bonus2": 9,
+   "Bonus3Type": 11,
+   "Bonus3": 8,
+   "ProcSpellID": 803749,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Globule Covered Gloves",
+  "set": {
+   "ProcSpellID": 803749,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Globule Covered Pants",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 3,
+   "Bonus2": 15,
+   "Bonus4Type": 5,
+   "Bonus4": 27,
+   "ProcSpellID": 803824,
+   "BonusLevel": 30,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Globule Covered Robe",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 4,
+   "Bonus2Type": 3,
+   "Bonus2": 24,
+   "Bonus3Type": 156,
+   "Bonus3": 24,
+   "Bonus4Type": 10,
+   "Bonus4": 50,
+   "Bonus5Type": 203,
+   "Bonus5": 6,
+   "Bonus6Type": 198,
+   "Bonus6": 4,
+   "Bonus7Type": 153,
+   "Bonus7": 4,
+   "Bonus8Type": 13,
+   "Bonus8": 2,
+   "Bonus9Type": 17,
+   "Bonus9": 2,
+   "Bonus10Type": 19,
+   "Bonus10": 2,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 48,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Globule Covered Sleeves",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus3Type": 196,
+   "Bonus4Type": 3,
+   "Bonus4": 28,
+   "ProcSpellID": 803824,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Globule_Covered_Boots",
+  "set": {
+   "Bonus2Type": 15,
+   "Bonus2": 9,
+   "Bonus3Type": 12,
+   "Bonus3": 8,
+   "ProcSpellID": 803749,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Gloves_of_Forebearance",
+  "set": {
+   "Bonus2Type": 163,
+   "Bonus2": 3,
+   "Bonus3Type": 19,
+   "Bonus3": 10,
+   "Bonus4Type": 13,
+   "Bonus4": 8,
+   "ProcSpellID": 803756,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Great_Cobalt_Doomwarder",
+  "set": {
+   "Bonus1Type": 43,
+   "Bonus1": 6,
+   "Bonus2Type": 40,
+   "Bonus2": 5,
+   "Bonus3Type": 1,
+   "Bonus3": 15,
+   "SpellID": 803823,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "ProcSpellID": 0,
+   "CanUseEvery": 90,
+   "BonusLevel": 39,
+   "LevelRequirement": 50,
+   "SPD_ABS": 30
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Greater_Obstruction_Ring",
+  "set": {
+   "Bonus1Type": 43,
+   "Bonus1": 3,
+   "Bonus2Type": 13,
+   "Bonus3Type": 17,
+   "Bonus3": 5,
+   "Bonus4Type": 19,
+   "Bonus4": 5,
+   "Bonus5Type": 2,
+   "Bonus5": 10,
+   "Bonus6Type": 1,
+   "Bonus6": 10,
+   "Bonus7Type": 202,
+   "Bonus7": 3,
+   "Bonus8Type": 201,
+   "Bonus8": 3,
+   "SpellID": 803851,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 33
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Hurikas_Shadowed_Eye",
+  "set": {
+   "Bonus1Type": 196,
+   "Bonus1": 14,
+   "Bonus2Type": 3,
+   "Bonus2": 18,
+   "SpellID": 803851,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 40,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Hurionthexs_Belt_of_Intellect",
+  "set": {
+   "Bonus2Type": 11,
+   "Bonus3Type": 19,
+   "SpellID": 803869,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 36,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ice-Shadow Leggings",
+  "set": {
+   "Bonus1Type": 49,
+   "Bonus1": 3,
+   "Bonus3Type": 15,
+   "Bonus4Type": 13,
+   "Bonus4": 9,
+   "ProcSpellID": 803824,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ice-Shadow Sleeves",
+  "set": {
+   "Bonus1Type": 23,
+   "Bonus1": 3,
+   "Bonus2Type": 11,
+   "Bonus2": 7,
+   "Bonus3Type": 12,
+   "Bonus4Type": 17,
+   "Bonus4": 9,
+   "ProcSpellID": 803824,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "icy_barbed_moon_claw",
+  "set": {
+   "Bonus1Type": 92,
+   "Bonus1": 4,
+   "Bonus2Type": 40,
+   "Bonus3Type": 2,
+   "Bonus3": 22,
+   "Bonus4Type": 14,
+   "Bonus4": 6,
+   "ProcSpellID": 803827,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Icy_Chain",
+  "set": {
+   "Bonus1Type": 196,
+   "Bonus1": 7,
+   "Bonus2Type": 3,
+   "Bonus3Type": 1,
+   "Bonus3": 18,
+   "Bonus4Type": 17,
+   "BonusLevel": 30,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Icy_Sapphire_Jewel",
+  "set": {
+   "Bonus1Type": 31,
+   "Bonus1": 4,
+   "Bonus2Type": 2,
+   "Bonus3Type": 4,
+   "Bonus3": 15,
+   "Bonus4Type": 13,
+   "Bonus4": 6,
+   "BonusLevel": 28,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Insidious_Golden_Band",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 30,
+   "Bonus2Type": 1,
+   "Bonus2": 18,
+   "Bonus3Type": 17,
+   "Bonus3": 8,
+   "Bonus4Type": 11,
+   "Bonus4": 8,
+   "BonusLevel": 29,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Insidious_Summoner's_Bracelet",
+  "set": {
+   "Bonus1Type": 49,
+   "Bonus1": 5,
+   "Bonus2Type": 40,
+   "Bonus2": 5,
+   "Bonus3Type": 4,
+   "Bonus3": 15,
+   "Bonus4Type": 2,
+   "Bonus4": 16,
+   "BonusLevel": 38,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Insidious_Velvet_Cord",
+  "set": {
+   "Bonus1Type": 6,
+   "Bonus3Type": 3,
+   "BonusLevel": 26,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Jade_Moonshone_Cloak",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 19,
+   "Bonus2Type": 203,
+   "Bonus2": 3,
+   "Bonus3Type": 17,
+   "Bonus3": 6,
+   "Bonus4Type": 13,
+   "Bonus4": 6,
+   "Bonus5Type": 19,
+   "Bonus5": 6,
+   "Bonus6Type": 11,
+   "Bonus6": 6,
+   "Bonus7Type": 16,
+   "Bonus7": 6,
+   "Bonus8Type": 14,
+   "Bonus8": 6,
+   "BonusLevel": 44,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Jaralas_Mug",
+  "set": {
+   "Bonus1Type": 54,
+   "Bonus2Type": 53,
+   "SpellID": 803854,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 23,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Knobled_Great_Hammer",
+  "set": {
+   "ProcSpellID": 803831,
+   "BonusLevel": 39,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Krackenschteins_Cloak",
+  "set": {
+   "Bonus1Type": 88,
+   "Bonus1": 5,
+   "Bonus3Type": 196,
+   "Bonus3": 6,
+   "SpellID": 803869,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 36,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Kraggon_Cloak",
+  "set": {
+   "Bonus1Type": 12,
+   "Bonus1": 8,
+   "Bonus2Type": 11,
+   "Bonus3Type": 2,
+   "Bonus3": 15,
+   "BonusLevel": 25,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Large_War-forged_Shield",
+  "set": {
+   "Bonus1Type": 43,
+   "Bonus1": 4,
+   "Bonus2Type": 40,
+   "Bonus4Type": 1,
+   "Bonus4": 15,
+   "ProcSpellID": 803773,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Legend_Slayer's_Bow",
+  "set": {
+   "Bonus1Type": 168,
+   "Bonus1": 6,
+   "Bonus2Type": 2,
+   "Bonus2": 30,
+   "Bonus3Type": 0,
+   "Bonus3": 0,
+   "Bonus4Type": 0,
+   "Bonus4": 0,
+   "SpellID": 0,
+   "Charges": 0,
+   "MaxCharges": 0,
+   "ProcSpellID": 809626,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Leggings_of_the_Grey_Cow",
+  "set": {
+   "ProcSpellID": 803849,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Leth-bhreac_Stiletto",
+  "set": {
+   "Bonus2Type": 2,
+   "Bonus2": 15,
+   "Bonus3Type": 3,
+   "Bonus3": 15,
+   "Bonus4Type": 1,
+   "Bonus4": 15,
+   "ProcSpellID": 803834,
+   "BonusLevel": 27,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Light Walker's Blade",
+  "set": {
+   "Bonus1Type": 72,
+   "Bonus1": 4,
+   "Bonus4Type": 10,
+   "Bonus4": 40,
+   "ProcSpellID": 803840,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Limb_Carvers_Ring",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 15,
+   "Bonus3Type": 2,
+   "Bonus3": 15,
+   "Bonus4Type": 4,
+   "Bonus4": 15,
+   "Bonus5Type": 201,
+   "Bonus5": 3,
+   "Bonus6Type": 202,
+   "Bonus6": 3,
+   "Bonus7Type": 204,
+   "Bonus7": 3,
+   "SpellID": 803830,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 31
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Livid Deceiver Boots",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus1": 3,
+   "Bonus2Type": 28,
+   "Bonus2": 3,
+   "Bonus3Type": 17,
+   "Bonus3": 10,
+   "Bonus4Type": 19,
+   "Bonus4": 8,
+   "ProcSpellID": 803749,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Livid_Deceiver's_Crown",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 16,
+   "Bonus3Type": 11,
+   "Bonus4Type": 18,
+   "Bonus4": 7,
+   "ProcSpellID": 803749,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Livid_Deceiver's_Gauntlets",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 15,
+   "Bonus2": 9,
+   "Bonus3Type": 12,
+   "Bonus3": 9,
+   "Bonus4Type": 14,
+   "Bonus4": 7,
+   "ProcSpellID": 803749,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Livid_Deceiver's_Sleeves",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 40,
+   "Bonus3Type": 4,
+   "Bonus3": 21,
+   "ProcSpellID": 803824,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Livid_Deceiver's_Warchain",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus1": 4,
+   "Bonus2Type": 164,
+   "Bonus2": 4,
+   "Bonus3Type": 1,
+   "Bonus3": 25,
+   "Bonus4Type": 2,
+   "Bonus4": 25,
+   "Bonus5Type": 200,
+   "Bonus5": 4,
+   "Bonus6Type": 173,
+   "Bonus6": 4,
+   "Bonus7Type": 10,
+   "Bonus7": 40,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "livid_silencer_fang",
+  "set": {
+   "Bonus1Type": 28,
+   "Bonus1": 5,
+   "Bonus2Type": 44,
+   "Bonus2": 3,
+   "Bonus3Type": 1,
+   "Bonus3": 22,
+   "Bonus4Type": 4,
+   "Bonus4": 22,
+   "ProcSpellID": 803838,
+   "BonusLevel": 37,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Long_Claw_of_the_Wulfen",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 4,
+   "Bonus3Type": 1,
+   "Bonus3": 15,
+   "Bonus4Type": 202,
+   "Bonus4": 5,
+   "Bonus5Type": 201,
+   "Bonus5": 5,
+   "ProcSpellID": 803833,
+   "BonusLevel": 33,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lord_of_Niflheim_Staff",
+  "set": {
+   "Bonus1Type": 120,
+   "Bonus1": 50,
+   "Bonus2Type": 121,
+   "Bonus3Type": 137,
+   "Bonus4Type": 10,
+   "Bonus4": 148,
+   "SpellID": 803721,
+   "Charges": -1,
+   "MaxCharges": -1,
+   "ProcSpellID": 0,
+   "CanUseEvery": 90,
+   "BonusLevel": 37,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Luminescent Drakescale Bracer2",
+  "set": {
+   "SpellID": 803857,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 120,
+   "BonusLevel": 27,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Mace_of_the_Under_Forest",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus1": 22,
+   "Bonus2Type": 3,
+   "Bonus3Type": 2,
+   "Bonus3": 22,
+   "Bonus4Type": 196,
+   "Bonus4": 7,
+   "Bonus5Type": 11,
+   "Bonus5": 5,
+   "Bonus6Type": 14,
+   "Bonus6": 5,
+   "Bonus7Type": 18,
+   "Bonus7": 5,
+   "ProcSpellID": 803846,
+   "ProcSpellID1": 812923,
+   "BonusLevel": 44,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Massive_Barbed_Broadhead_Arrow",
+  "set": {
+   "Bonus1Type": 56,
+   "Bonus1": 4,
+   "Bonus2Type": 2,
+   "Bonus3Type": 1,
+   "Bonus3": 21,
+   "ProcSpellID": 803714,
+   "BonusLevel": 32,
+   "LevelRequirement": 49,
+   "DPS_AF": 165,
+   "SPD_ABS": 54
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Medallion_of_Avoidance",
+  "set": {
+   "Bonus1": 25,
+   "Bonus2Type": 15,
+   "Bonus3Type": 14,
+   "Bonus5Type": 204,
+   "Bonus5": 6,
+   "SpellID": 803875,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "SpellID1": 808686,
+   "Charges1": 30,
+   "MaxCharges1": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 49,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Medallion_of_Dark_Beauty",
+  "set": {
+   "Bonus1": 25,
+   "Bonus2Type": 12,
+   "Bonus3Type": 11,
+   "Bonus4Type": 13,
+   "Bonus5Type": 208,
+   "Bonus5": 6,
+   "SpellID": 803874,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "SpellID1": 808686,
+   "Charges1": 30,
+   "MaxCharges1": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 49,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Mischievous_Bracer",
+  "set": {
+   "Bonus1Type": 4,
+   "Bonus2Type": 2,
+   "BonusLevel": 25,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Moonbound Protector",
+  "set": {
+   "Bonus1Type": 42,
+   "Bonus1": 4,
+   "Bonus2Type": 45,
+   "Bonus2": 4,
+   "Bonus3Type": 1,
+   "Bonus3": 22,
+   "Bonus4Type": 6,
+   "Bonus4": 15,
+   "ProcSpellID": 803735,
+   "BonusLevel": 32,
+   "LevelRequirement": 49,
+   "SPD_ABS": 36
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Nature_Walker's_Blade",
+  "set": {
+   "Bonus1Type": 72,
+   "Bonus1": 4,
+   "Bonus2Type": 78,
+   "Bonus3Type": 77,
+   "Bonus4Type": 8,
+   "Bonus4": 15,
+   "ProcSpellID": 803849,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Natures_Blessed_Cudgel",
+  "set": {
+   "Bonus1Type": 77,
+   "Bonus1": 4,
+   "Bonus2Type": 78,
+   "Bonus3Type": 79,
+   "Bonus4Type": 7,
+   "Bonus4": 15,
+   "ProcSpellID": 803834,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Necklace_of_the_Body",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 18,
+   "Bonus2Type": 3,
+   "Bonus2": 18,
+   "Bonus3Type": 2,
+   "Bonus3": 16,
+   "Bonus4Type": 203,
+   "Bonus4": 3,
+   "Bonus5Type": 10,
+   "Bonus5": 40,
+   "Bonus6Type": 210,
+   "Bonus6": 40,
+   "SpellID": 803854,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 31
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Necromancer_Staff_of_TabFren",
+  "set": {
+   "Bonus1Type": 141,
+   "Bonus1": 50,
+   "Bonus2Type": 139,
+   "Bonus3Type": 140,
+   "Bonus4Type": 10,
+   "Bonus4": 148,
+   "SpellID": 803749,
+   "Charges": -1,
+   "MaxCharges": -1,
+   "CanUseEvery": 90,
+   "BonusLevel": 37,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Nesnuirs_Pendant",
+  "set": {
+   "Bonus1Type": 52,
+   "Bonus1": 4,
+   "Bonus3Type": 54,
+   "Bonus3": 3,
+   "SpellID": 803854,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 30,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Olcasgean Root Harp",
+  "set": {
+   "Bonus1": 60,
+   "Bonus2": 8,
+   "Bonus3Type": 15,
+   "Bonus3": 8,
+   "Bonus4Type": 14,
+   "Bonus4": 8,
+   "Bonus5Type": 196,
+   "Bonus5": 7,
+   "Bonus6Type": 199,
+   "Bonus6": 7,
+   "SpellID": 808686,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "SpellID1": 803821,
+   "Charges1": 30,
+   "MaxCharges1": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 49,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Olcasgean_Barbed_Claw",
+  "set": {
+   "Bonus1": 4,
+   "Bonus2Type": 164,
+   "Bonus2": 4,
+   "Bonus3Type": 13,
+   "Bonus4Type": 17,
+   "Bonus5Type": 19,
+   "Bonus5": 6,
+   "Bonus6Type": 194,
+   "Bonus6": 7,
+   "Bonus7Type": 148,
+   "Bonus7": 10,
+   "ProcSpellID": 803840,
+   "ProcSpellID1": 812923,
+   "BonusLevel": 49,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Olcasgean_Moss_Cloak",
+  "set": {
+   "Bonus1": 27,
+   "Bonus2Type": 1,
+   "Bonus2": 27,
+   "Bonus3Type": 194,
+   "Bonus3": 7,
+   "Bonus4Type": 10,
+   "Bonus4": 40,
+   "Bonus5Type": 210,
+   "Bonus5": 40,
+   "Bonus6Type": 11,
+   "Bonus6": 1,
+   "Bonus7Type": 15,
+   "Bonus7": 1,
+   "Bonus8Type": 18,
+   "Bonus8": 1,
+   "Bonus9Type": 16,
+   "Bonus9": 1,
+   "SpellID": 803813,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Olcasgean_Warped_Branch",
+  "set": {
+   "Bonus1Type": 168,
+   "Bonus2Type": 148,
+   "Bonus2": 10,
+   "Bonus3Type": 3,
+   "Bonus3": 24,
+   "Bonus4Type": 2,
+   "Bonus4": 24,
+   "Bonus5Type": 202,
+   "Bonus5": 5,
+   "Bonus6Type": 16,
+   "Bonus6": 5,
+   "Bonus7Type": 11,
+   "Bonus7": 4,
+   "Bonus8Type": 15,
+   "Bonus8": 4,
+   "ProcSpellID": 809625,
+   "ProcSpellID1": 812914,
+   "BonusLevel": 46,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Pants_of_Forebearance",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus2Type": 10,
+   "Bonus2": 40,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Paw_of_the_Wulfen",
+  "set": {
+   "Bonus1Type": 92,
+   "Bonus1": 5,
+   "Bonus3Type": 4,
+   "Bonus3": 15,
+   "Bonus4": 3,
+   "Bonus5": 3,
+   "ProcSpellID": 803833,
+   "BonusLevel": 34,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Pendant_of_Adroitness",
+  "set": {
+   "Bonus1": 25,
+   "Bonus2Type": 15,
+   "Bonus3Type": 14,
+   "Bonus5Type": 204,
+   "Bonus5": 6,
+   "SpellID": 803875,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "SpellID1": 808686,
+   "Charges1": 30,
+   "MaxCharges1": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 49,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Phosphorescent Galite Leggings",
+  "set": {
+   "Bonus1Type": 49,
+   "Bonus1": 3,
+   "Bonus3Type": 2,
+   "Bonus3": 21,
+   "Bonus4Type": 12,
+   "Bonus4": 9,
+   "ProcSpellID": 803824,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "phosphorescent_galite_boots",
+  "set": {
+   "Bonus1Type": 81,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 18,
+   "Bonus3Type": 19,
+   "Bonus4Type": 11,
+   "ProcSpellID": 803721,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "phosphorescent_galite_crown",
+  "set": {
+   "Bonus1Type": 168,
+   "ProcSpellID": 803721,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Phosphorescent_Galite_Gauntlets",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 48,
+   "Bonus4Type": 16,
+   "Bonus4": 9,
+   "Bonus5Type": 0,
+   "ProcSpellID": 803721,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Phosphorescent_Galite_Jerkin",
+  "set": {
+   "Bonus1Type": 168,
+   "Bonus1": 3,
+   "Bonus2Type": 164,
+   "Bonus2": 3,
+   "Bonus3Type": 2,
+   "Bonus3": 27,
+   "Bonus4Type": 3,
+   "Bonus4": 27,
+   "Bonus5Type": 203,
+   "Bonus5": 6,
+   "Bonus6Type": 198,
+   "Bonus6": 4,
+   "Bonus7Type": 173,
+   "Bonus7": 4,
+   "Bonus8Type": 13,
+   "Bonus8": 2,
+   "Bonus9Type": 17,
+   "Bonus9": 2,
+   "Bonus10Type": 19,
+   "Bonus10": 2,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "phosphorescent_galite_sleeves",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 18,
+   "Bonus3Type": 13,
+   "Bonus4Type": 14,
+   "Bonus4": 9,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Pooka_Lords_Mantle",
+  "set": {
+   "Bonus1Type": 12,
+   "Bonus1": 8,
+   "Bonus2Type": 15,
+   "Bonus2": 8,
+   "Bonus3Type": 49,
+   "Bonus3": 2,
+   "Bonus4Type": 4,
+   "Bonus4": 16,
+   "SpellID": 803858,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 28,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Potent_Deathwatcher_Chain",
+  "set": {
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Primal Spore Covered Leggings",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 40,
+   "Bonus2": 3,
+   "Bonus3Type": 10,
+   "Bonus3": 56,
+   "Bonus4Type": 3,
+   "Bonus4": 27,
+   "ProcSpellID": 803824,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Primal Spore Covered Sleeves",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 13,
+   "Bonus2": 9,
+   "Bonus3Type": 17,
+   "Bonus3": 8,
+   "Bonus4Type": 19,
+   "Bonus4": 7,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Primal Watershed Stone",
+  "set": {
+   "Bonus1Type": 89,
+   "Bonus1": 6,
+   "Bonus3Type": 2,
+   "Bonus3": 15,
+   "Bonus4Type": 196,
+   "SpellID": 803819,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 39,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Primal_Corrupt_Warsword",
+  "set": {
+   "Bonus2Type": 19,
+   "Bonus3Type": 13,
+   "Bonus4Type": 17,
+   "ProcSpellID": 803828,
+   "BonusLevel": 40,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Primal_Great_Shard",
+  "set": {
+   "ProcSpellID": 803834,
+   "BonusLevel": 40,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Primal_Great_Sword_of_Fire",
+  "set": {
+   "Bonus1Type": 15,
+   "Bonus2Type": 13,
+   "Bonus3Type": 17,
+   "Bonus4Type": 19,
+   "ProcSpellID": 803778,
+   "BonusLevel": 40,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Primal_Ring_of_Air",
+  "set": {
+   "Bonus1Type": 8,
+   "Bonus2Type": 2,
+   "SpellID": 803721,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 37,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Primal_Ring_of_Earth",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus2Type": 2,
+   "SpellID": 803735,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 37,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Primal_Ring_of_Fire",
+  "set": {
+   "Bonus1Type": 5,
+   "Bonus2Type": 3,
+   "SpellID": 803707,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 37,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Primal_Ring_of_Water",
+  "set": {
+   "Bonus1Type": 7,
+   "Bonus2Type": 3,
+   "SpellID": 803756,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 37,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Primal_Spore_Covered_Boots",
+  "set": {
+   "Bonus1Type": 43,
+   "Bonus1": 3,
+   "Bonus2Type": 16,
+   "Bonus2": 9,
+   "Bonus3Type": 11,
+   "Bonus3": 8,
+   "Bonus4Type": 18,
+   "Bonus4": 7,
+   "ProcSpellID": 803721,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Primal_Spore_Covered_Chestplate",
+  "set": {
+   "Bonus1": 4,
+   "Bonus2": 4,
+   "Bonus3": 40,
+   "Bonus4Type": 3,
+   "Bonus4": 25,
+   "Bonus5Type": 173,
+   "Bonus5": 4,
+   "Bonus6Type": 200,
+   "Bonus6": 4,
+   "Bonus7Type": 201,
+   "Bonus7": 6,
+   "Bonus8Type": 13,
+   "Bonus8": 2,
+   "Bonus9Type": 17,
+   "Bonus9": 2,
+   "Bonus10Type": 19,
+   "Bonus10": 2,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 47,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Primal_Spore_Covered_Crown",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 40,
+   "Bonus2Type": 1,
+   "Bonus2": 18,
+   "Bonus3Type": 2,
+   "Bonus4Type": 4,
+   "Bonus4": 27,
+   "ProcSpellID": 803721,
+   "BonusLevel": 29,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Primal_Spore_Covered_Gauntlets",
+  "set": {
+   "Bonus2Type": 15,
+   "Bonus2": 9,
+   "Bonus3Type": 12,
+   "Bonus3": 8,
+   "ProcSpellID": 803721,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Primal_Water_Crusher",
+  "set": {
+   "Bonus1Type": 73,
+   "Bonus1": 5,
+   "Bonus2Type": 81,
+   "Bonus2": 4,
+   "Bonus3Type": 40,
+   "Bonus4Type": 4,
+   "Bonus4": 15,
+   "ProcSpellID": 803756,
+   "BonusLevel": 39,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Prismatic_Diamond_Ring",
+  "set": {
+   "Bonus1Type": 4,
+   "Bonus1": 18,
+   "Bonus2Type": 1,
+   "Bonus2": 18,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 13,
+   "Bonus4": 7,
+   "BonusLevel": 23,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Prismatic_Opal_Ring",
+  "set": {
+   "Bonus1Type": 196,
+   "Bonus1": 7,
+   "Bonus2Type": 2,
+   "Bonus2": 18,
+   "Bonus3Type": 13,
+   "BonusLevel": 30,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Radiant_Azure_Defender",
+  "set": {
+   "ProcSpellID": 803707,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Rams_Folly",
+  "set": {
+   "Bonus1Type": 165,
+   "Bonus1": 50,
+   "Bonus2Type": 163,
+   "Bonus2": 3,
+   "Bonus3Type": 5,
+   "Bonus3": 34,
+   "Bonus4Type": 2,
+   "Bonus4": 34,
+   "SpellID": 803869,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 34,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Remadun_den_Laerds_Hooded_Mantle",
+  "set": {
+   "Bonus3Type": 196,
+   "Bonus4Type": 0,
+   "Bonus4": 0,
+   "SpellID": 803868,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 37,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "rigid_razorback_boots",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 17,
+   "Bonus2": 9,
+   "Bonus3Type": 12,
+   "Bonus3": 8,
+   "Bonus4Type": 11,
+   "Bonus4": 7,
+   "ProcSpellID": 803756,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "rigid_razorback_crown",
+  "set": {
+   "Bonus1Type": 196,
+   "Bonus1": 8,
+   "Bonus2Type": 19,
+   "Bonus2": 8,
+   "Bonus3Type": 14,
+   "Bonus4": 8,
+   "ProcSpellID": 803756,
+   "BonusLevel": 37,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "rigid_razorback_gauntlets",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 13,
+   "Bonus2": 9,
+   "Bonus4Type": 16,
+   "Bonus4": 7,
+   "ProcSpellID": 803756,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "rigid_razorback_jerkin",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 60,
+   "Bonus2Type": 3,
+   "Bonus2": 24,
+   "Bonus3Type": 2,
+   "Bonus3": 24,
+   "Bonus4Type": 203,
+   "Bonus4": 5,
+   "Bonus5Type": 199,
+   "Bonus5": 5,
+   "Bonus6Type": 153,
+   "Bonus6": 4,
+   "Bonus7Type": 202,
+   "Bonus7": 5,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Rigid_Razorback_Leggings",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 40,
+   "Bonus3Type": 2,
+   "Bonus3": 21,
+   "Bonus4Type": 8,
+   "Bonus4": 27,
+   "ProcSpellID": 803824,
+   "BonusLevel": 30,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Rigid_Razorback_Sleeves",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 40,
+   "Bonus3Type": 1,
+   "Bonus3": 21,
+   "ProcSpellID": 803824,
+   "BonusLevel": 30,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ring_of_Elements",
+  "set": {
+   "Bonus1Type": 5,
+   "Bonus2Type": 3,
+   "SpellID": 803756,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 31
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ring_of_Prey_Skewering",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 16,
+   "Bonus3Type": 4,
+   "Bonus3": 16,
+   "Bonus4Type": 3,
+   "Bonus4": 16,
+   "Bonus5Type": 202,
+   "Bonus5": 3,
+   "Bonus6Type": 204,
+   "Bonus6": 3,
+   "Bonus7Type": 203,
+   "Bonus7": 3,
+   "SpellID": 803830,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 32
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ring_of_Protection",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 7,
+   "Bonus2Type": 3,
+   "Bonus2": 6,
+   "BonusLevel": 18,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ring_of_Pulverizing",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 4,
+   "Bonus2Type": 1,
+   "Bonus2": 15,
+   "Bonus3Type": 204,
+   "Bonus3": 5,
+   "Bonus4Type": 13,
+   "Bonus4": 6,
+   "Bonus5Type": 210,
+   "Bonus5": 45,
+   "SpellID": 803830,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 34
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ring_of_the_Butcher",
+  "set": {
+   "Bonus1Type": 55,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 15,
+   "Bonus3Type": 2,
+   "Bonus3": 15,
+   "Bonus4Type": 4,
+   "Bonus4": 15,
+   "Bonus5Type": 201,
+   "Bonus5": 3,
+   "Bonus6Type": 202,
+   "Bonus6": 3,
+   "Bonus7Type": 204,
+   "Bonus7": 3,
+   "SpellID": 803857,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 31
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ring_of_the_Cleaver",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2": 15,
+   "Bonus3": 15,
+   "Bonus4": 15,
+   "Bonus5Type": 201,
+   "Bonus5": 3,
+   "Bonus6Type": 202,
+   "Bonus6": 3,
+   "Bonus7Type": 204,
+   "Bonus7": 3,
+   "SpellID": 803830,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 31
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ring_of_the_Obsidian",
+  "set": {
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ring_of_the_Pumice",
+  "set": {
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Robe_of_Forebearance",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 4,
+   "Bonus2Type": 2,
+   "Bonus2": 25,
+   "Bonus3Type": 202,
+   "Bonus4Type": 198,
+   "Bonus4": 4,
+   "Bonus5Type": 153,
+   "Bonus5": 4,
+   "Bonus6Type": 10,
+   "Bonus6": 60,
+   "Bonus7Type": 210,
+   "Bonus7": 60,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 48,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "robe_of_wailing_vines",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 4,
+   "Bonus2Type": 3,
+   "Bonus2": 24,
+   "Bonus3Type": 156,
+   "Bonus3": 24,
+   "Bonus4Type": 10,
+   "Bonus4": 50,
+   "Bonus5Type": 198,
+   "Bonus5": 4,
+   "Bonus6Type": 153,
+   "Bonus6": 4,
+   "Bonus7Type": 203,
+   "Bonus7": 6,
+   "Bonus8Type": 13,
+   "Bonus8": 2,
+   "Bonus9Type": 17,
+   "Bonus9": 2,
+   "Bonus10Type": 19,
+   "Bonus10": 2,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 48,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Royal Assassin`s Boots",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 4,
+   "Bonus2": 15,
+   "Bonus3Type": 19,
+   "Bonus3": 10,
+   "Bonus4Type": 12,
+   "Bonus4": 8,
+   "ProcSpellID": 803714,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Royal Assassin`s Crown",
+  "set": {
+   "ProcSpellID": 803714,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Royal Assassin`s Gloves",
+  "set": {
+   "Bonus1Type": 164,
+   "ProcSpellID": 803714
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Royal Assassin`s Leggings",
+  "set": {
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Royal Assassin`s Vest",
+  "set": {
+   "Bonus1Type": 49,
+   "Bonus1": 4,
+   "Bonus2Type": 1,
+   "Bonus2": 22,
+   "Bonus3Type": 3,
+   "Bonus4Type": 201,
+   "Bonus4": 5,
+   "Bonus5Type": 203,
+   "Bonus5": 5,
+   "Bonus6Type": 200,
+   "Bonus6": 4,
+   "Bonus7Type": 173,
+   "Bonus7": 4,
+   "Bonus8Type": 17,
+   "Bonus8": 3,
+   "Bonus9Type": 13,
+   "Bonus9": 3,
+   "Bonus10Type": 19,
+   "Bonus10": 3,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 47,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Royal Assassins Sleeves",
+  "set": {
+   "Bonus2Type": 10,
+   "Bonus2": 40,
+   "Bonus3Type": 13,
+   "Bonus4Type": 17,
+   "Bonus4": 8,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Runed Tuscarian Crown",
+  "set": {
+   "Bonus2Type": 17,
+   "Bonus2": 9,
+   "Bonus4Type": 11,
+   "Bonus4": 7,
+   "ProcSpellID": 803721,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Runed Tuscarian Gloves",
+  "set": {
+   "Bonus3Type": 15,
+   "Bonus4Type": 16,
+   "ProcSpellID": 803721,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Runed Tuscarian Sleeves",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 60,
+   "Bonus3Type": 6,
+   "Bonus3": 22,
+   "Bonus4Type": 3,
+   "Bonus4": 22,
+   "ProcSpellID": 803824,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Runed_Tuscarian_Boots",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 15,
+   "Bonus2Type": 19,
+   "Bonus2": 9,
+   "ProcSpellID": 803721,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Runed_Tuscarian_Pants",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 60,
+   "Bonus3Type": 2,
+   "Bonus3": 22,
+   "Bonus4Type": 3,
+   "Bonus4": 22,
+   "ProcSpellID": 803824,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Runed_Tuscarian_Vest",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 4,
+   "Bonus2Type": 3,
+   "Bonus2": 24,
+   "Bonus3Type": 2,
+   "Bonus3": 24,
+   "Bonus4": 50,
+   "Bonus5Type": 198,
+   "Bonus5": 4,
+   "Bonus6Type": 153,
+   "Bonus6": 4,
+   "Bonus7Type": 202,
+   "Bonus7": 6,
+   "Bonus8Type": 13,
+   "Bonus8": 2,
+   "Bonus9Type": 17,
+   "Bonus9": 2,
+   "Bonus10Type": 19,
+   "Bonus10": 2,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 48,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sable Warlock`s Boots",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 48,
+   "Bonus4Type": 3,
+   "Bonus4": 21,
+   "ProcSpellID": 803714,
+   "BonusLevel": 30,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sable Warlock`s Crown",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 40,
+   "Bonus4Type": 19,
+   "Bonus4": 8,
+   "ProcSpellID": 803714,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sable Warlock`s Gloves",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 40,
+   "Bonus2Type": 163,
+   "Bonus2": 3,
+   "Bonus3Type": 19,
+   "Bonus3": 10,
+   "Bonus4Type": 13,
+   "Bonus4": 8,
+   "ProcSpellID": 803714,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sable Warlock`s Pants",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus2Type": 10,
+   "Bonus2": 40,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sable Warlock`s Robe",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 4,
+   "Bonus2Type": 2,
+   "Bonus2": 24,
+   "Bonus3Type": 202,
+   "Bonus4Type": 198,
+   "Bonus4": 4,
+   "Bonus5Type": 153,
+   "Bonus5": 4,
+   "Bonus6Type": 10,
+   "Bonus6": 60,
+   "Bonus7Type": 210,
+   "Bonus7": 60,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 48,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sable Warlock`s Sleeves",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus2Type": 2,
+   "Bonus2": 15,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sacristan Coward`s Belt",
+  "set": {
+   "SpellID": 803822,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 35,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sacristan_Belt",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus2Type": 3,
+   "SpellID": 803822,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 35,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sanguine Bowyer Boots",
+  "set": {
+   "Bonus2Type": 15,
+   "Bonus3Type": 12,
+   "Bonus3": 9,
+   "Bonus4Type": 14,
+   "Bonus4": 7,
+   "ProcSpellID": 803721,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sanguine Bowyer Crown",
+  "set": {
+   "Bonus2Type": 16,
+   "Bonus3Type": 11,
+   "ProcSpellID": 803721,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sanguine Bowyers Gauntlets",
+  "set": {
+   "ProcSpellID": 803721,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sanguine Bowyers Leggings",
+  "set": {
+   "Bonus1Type": 49,
+   "Bonus1": 3,
+   "Bonus2Type": 43,
+   "Bonus2": 3,
+   "Bonus3Type": 3,
+   "Bonus3": 27,
+   "Bonus4Type": 4,
+   "Bonus4": 21,
+   "ProcSpellID": 803824,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sanguine Bowyers Sleeves",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 168,
+   "Bonus2": 3,
+   "Bonus3Type": 1,
+   "Bonus3": 27,
+   "Bonus4Type": 2,
+   "Bonus4": 21,
+   "ProcSpellID": 803824,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sanguine Bowyers Vest",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2": 24,
+   "Bonus3Type": 1,
+   "Bonus3": 24,
+   "Bonus4Type": 201,
+   "Bonus4": 6,
+   "Bonus5Type": 173,
+   "Bonus5": 5,
+   "Bonus6Type": 10,
+   "Bonus6": 50,
+   "Bonus7Type": 210,
+   "Bonus7": 50,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 46,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sanguine Cowl",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus2Type": 2,
+   "Bonus3Type": 156,
+   "Bonus4Type": 203,
+   "Bonus4": 5,
+   "Bonus5Type": 202,
+   "Bonus5": 5,
+   "Bonus6Type": 11,
+   "Bonus6": 1,
+   "Bonus7Type": 18,
+   "Bonus7": 1,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "SpellID": 803850,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 44,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sanguine Silk Crown",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 40,
+   "Bonus2Type": 5,
+   "Bonus2": 15,
+   "ProcSpellID": 803721,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sanguine Silk Pants",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 40,
+   "Bonus3Type": 11,
+   "Bonus3": 10,
+   "Bonus4Type": 18,
+   "Bonus4": 8,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sanguine_robe",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 80,
+   "Bonus2Type": 3,
+   "Bonus3Type": 2,
+   "Bonus3": 30,
+   "ProcSpellID": 803832,
+   "BonusLevel": 36,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sanguine_silk_Boots",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 48,
+   "Bonus4Type": 3,
+   "Bonus4": 21,
+   "ProcSpellID": 803721,
+   "BonusLevel": 30,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sanguine_Silk_Gloves",
+  "set": {
+   "Bonus2Type": 163,
+   "Bonus2": 3,
+   "Bonus3": 10,
+   "Bonus4Type": 13,
+   "Bonus4": 8,
+   "ProcSpellID": 803721,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sanguine_Silk_Robe",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 4,
+   "Bonus2Type": 2,
+   "Bonus2": 24,
+   "Bonus3Type": 202,
+   "Bonus4Type": 198,
+   "Bonus4": 4,
+   "Bonus5Type": 153,
+   "Bonus5": 4,
+   "Bonus6Type": 10,
+   "Bonus6": 60,
+   "Bonus7Type": 210,
+   "Bonus7": 60,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 48,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sanguine_Silk_Sleeves",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 15,
+   "Bonus2Type": 163,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Seething_Runed_Mace",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus1": 4,
+   "Bonus4Type": 4,
+   "Bonus4": 15,
+   "ProcSpellID": 803832,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shadow_Templar_Medallion",
+  "set": {
+   "Bonus1": 25,
+   "Bonus2Type": 11,
+   "Bonus3Type": 18,
+   "Bonus4Type": 17,
+   "Bonus5Type": 201,
+   "Bonus5": 6,
+   "Bonus6Type": 0,
+   "SpellID": 803816,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "SpellID1": 808686,
+   "Charges1": 30,
+   "MaxCharges1": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 49,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shadow_Walker's_Blade",
+  "set": {
+   "Bonus1Type": 72,
+   "Bonus1": 5,
+   "Bonus2Type": 49,
+   "Bonus2": 3,
+   "Bonus3Type": 1,
+   "Bonus3": 15,
+   "Bonus4Type": 13,
+   "Bonus4": 6,
+   "ProcSpellID": 803846,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shadowed Fatebinder`s Boots",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 48,
+   "Bonus2Type": 2,
+   "Bonus2": 18,
+   "Bonus4Type": 3,
+   "Bonus4": 21,
+   "ProcSpellID": 803714,
+   "BonusLevel": 30,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shadowed Fatebinder`s Crown",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 40,
+   "Bonus2Type": 5,
+   "Bonus2": 15,
+   "ProcSpellID": 803714,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shadowed Fatebinder`s Pants",
+  "set": {
+   "Bonus3Type": 11,
+   "Bonus3": 10,
+   "Bonus4Type": 18,
+   "Bonus4": 8,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shadowed Fatebinder`s Robe",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 22,
+   "Bonus2": 22,
+   "Bonus3Type": 156,
+   "Bonus3": 22,
+   "Bonus4Type": 209,
+   "Bonus4": 6,
+   "Bonus5Type": 202,
+   "Bonus5": 6,
+   "Bonus6Type": 199,
+   "Bonus6": 5,
+   "Bonus7Type": 198,
+   "Bonus7": 5,
+   "Bonus8Type": 13,
+   "Bonus8": 2,
+   "Bonus9Type": 17,
+   "Bonus9": 2,
+   "Bonus10Type": 19,
+   "Bonus10": 2,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 44,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shadowed Fatebinder`s Sleeves",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 5,
+   "Bonus2": 15,
+   "Bonus3Type": 13,
+   "Bonus3": 10,
+   "Bonus4Type": 17,
+   "Bonus4": 8,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shadowed_Blackthorn_Mace",
+  "set": {
+   "ProcSpellID": 803791,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shadowed_Blackthorn_Stiletto",
+  "set": {
+   "Bonus1Type": 74,
+   "Bonus1": 4,
+   "Bonus3Type": 40,
+   "Bonus4Type": 2,
+   "Bonus4": 15,
+   "ProcSpellID": 803749,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "shadowed_vine_covered_mace",
+  "set": {
+   "Bonus1Type": 73,
+   "Bonus1": 5,
+   "Bonus2Type": 43,
+   "Bonus2": 3,
+   "ProcSpellID": 803828,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shield_Of_Constellations",
+  "set": {
+   "Bonus1Type": 43,
+   "Bonus1": 4,
+   "Bonus2Type": 40,
+   "Bonus2": 3,
+   "Bonus3Type": 1,
+   "Bonus3": 15,
+   "Bonus4Type": 10,
+   "Bonus4": 40,
+   "ProcSpellID": 803728,
+   "BonusLevel": 28,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shillelagh_of_Mighty_Blows",
+  "set": {
+   "Bonus3Type": 10,
+   "Bonus3": 40,
+   "Bonus4Type": 11,
+   "Bonus4": 10,
+   "ProcSpellID": 803773,
+   "BonusLevel": 38,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shimmering_Satin_Sash",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 60,
+   "Bonus2Type": 210,
+   "Bonus2": 20,
+   "Bonus3Type": 13,
+   "Bonus3": 8,
+   "Bonus4Type": 17,
+   "Bonus4": 8,
+   "Bonus5Type": 16,
+   "Bonus5": 5,
+   "Bonus6Type": 14,
+   "Bonus6": 5,
+   "Bonus7Type": 196,
+   "Bonus7": 7,
+   "Bonus8Type": 153,
+   "Bonus8": 3,
+   "SpellID": 801584,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "SpellID1": 808760,
+   "Charges1": 30,
+   "MaxCharges1": 30,
+   "CanUseEvery": 600,
+   "BonusLevel": 46
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Skolls_Sunstone_Collar",
+  "set": {
+   "Bonus3Type": 10,
+   "Bonus3": 40,
+   "Bonus4Type": 11,
+   "Bonus4": 6,
+   "SpellID": 803778,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 28,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sleeves_of_Forebearance",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus2Type": 2,
+   "Bonus2": 15,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sleeves_of_Strife",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 60,
+   "Bonus2Type": 13,
+   "Bonus3Type": 17,
+   "Bonus4Type": 19,
+   "Bonus4": 8,
+   "Bonus5Type": 12,
+   "Bonus5": 6,
+   "Bonus6Type": 15,
+   "Bonus6": 6,
+   "ProcSpellID": 801581,
+   "ProcSpellID1": 801582,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Small_War-forged_Shield",
+  "set": {
+   "Bonus1Type": 43,
+   "Bonus1": 5,
+   "Bonus2Type": 49,
+   "Bonus2": 4,
+   "Bonus3Type": 1,
+   "Bonus3": 22,
+   "ProcSpellID": 803707,
+   "BonusLevel": 33,
+   "LevelRequirement": 49,
+   "DPS_AF": 162,
+   "Level": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Snow_Diamond",
+  "set": {
+   "Bonus2Type": 19,
+   "Bonus3Type": 13,
+   "SpellID": 803839,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 120,
+   "BonusLevel": 29,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sorcerer_Staff_of_TabFren",
+  "set": {
+   "Bonus1Type": 129,
+   "Bonus1": 50,
+   "Bonus3Type": 132,
+   "Bonus4Type": 10,
+   "Bonus4": 148,
+   "SpellID": 803735,
+   "Charges": -1,
+   "MaxCharges": -1,
+   "CanUseEvery": 90,
+   "BonusLevel": 37,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Soul-scarred Crown",
+  "set": {
+   "Bonus2Type": 15,
+   "Bonus3Type": 12,
+   "Bonus3": 9,
+   "Bonus4Type": 14,
+   "Bonus4": 7,
+   "ProcSpellID": 803756,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Soul-scarred Sleeves",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 60,
+   "Bonus3Type": 6,
+   "Bonus3": 22,
+   "Bonus4Type": 3,
+   "Bonus4": 22,
+   "ProcSpellID": 803824,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Soul-Scarred_Pants",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 60,
+   "Bonus3Type": 2,
+   "Bonus3": 22,
+   "Bonus4Type": 3,
+   "Bonus4": 22,
+   "ProcSpellID": 803824,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Spear_of_Victory",
+  "set": {
+   "Bonus1Type": 82,
+   "Bonus1": 4,
+   "Bonus2Type": 4,
+   "Bonus2": 18,
+   "ProcSpellID": 803840,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Spectral_Soul_Anchor",
+  "set": {
+   "Bonus1Type": 44,
+   "Bonus1": 5,
+   "Bonus2Type": 49,
+   "Bonus2": 3,
+   "Bonus4Type": 1,
+   "Bonus4": 30,
+   "ProcSpellID": 803791,
+   "BonusLevel": 38,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Spectral_Tether",
+  "set": {
+   "Bonus1Type": 45,
+   "Bonus1": 5,
+   "Bonus2Type": 42,
+   "Bonus2": 4,
+   "Bonus3Type": 30,
+   "SpellID": 803823,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 39,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Spined_Piercer",
+  "set": {
+   "Bonus2Type": 40,
+   "Bonus3Type": 43,
+   "Bonus3": 4,
+   "Bonus4Type": 10,
+   "Bonus4": 40,
+   "ProcSpellID": 803834,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Staff of Fire and Ice",
+  "set": {
+   "Bonus1Type": 124,
+   "Bonus1": 50,
+   "Bonus2Type": 126,
+   "Bonus2": 50,
+   "Bonus3Type": 196,
+   "Bonus3": 13,
+   "Bonus4Type": 5,
+   "Bonus4": 33,
+   "SpellID": 803866,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 36,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Staff_of_Fire_and_Earth",
+  "set": {
+   "Bonus1Type": 124,
+   "Bonus1": 50,
+   "Bonus2Type": 127,
+   "Bonus2": 50,
+   "Bonus3Type": 196,
+   "Bonus3": 13,
+   "Bonus4Type": 5,
+   "Bonus4": 33,
+   "SpellID": 803866,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 36,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Staff_of_Ice_and_Earth",
+  "set": {
+   "Bonus1Type": 126,
+   "Bonus1": 50,
+   "Bonus2Type": 127,
+   "Bonus2": 50,
+   "Bonus3Type": 196,
+   "Bonus3": 13,
+   "Bonus4Type": 5,
+   "Bonus4": 33,
+   "SpellID": 803866,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 36,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Staff_of_Matter_and_Body",
+  "set": {
+   "Bonus1Type": 130,
+   "Bonus1": 50,
+   "Bonus2Type": 129,
+   "Bonus2": 50,
+   "Bonus3Type": 196,
+   "Bonus3": 13,
+   "Bonus4Type": 5,
+   "Bonus4": 33,
+   "SpellID": 803866,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 36,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Staff_of_Mind_and_Body",
+  "set": {
+   "Bonus1Type": 132,
+   "Bonus1": 50,
+   "Bonus2Type": 129,
+   "Bonus2": 50,
+   "Bonus3Type": 196,
+   "Bonus3": 13,
+   "Bonus4Type": 5,
+   "Bonus4": 33,
+   "SpellID": 803866,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 36,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Staff_of_Pain_and_Servitude",
+  "set": {
+   "Bonus1Type": 139,
+   "Bonus1": 50,
+   "Bonus2Type": 141,
+   "Bonus2": 50,
+   "Bonus3Type": 196,
+   "Bonus3": 13,
+   "Bonus4Type": 5,
+   "Bonus4": 33,
+   "SpellID": 803866,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 36,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Staff_of_Sight_and_Servitude",
+  "set": {
+   "Bonus1Type": 140,
+   "Bonus1": 50,
+   "Bonus2Type": 141,
+   "Bonus2": 50,
+   "Bonus3Type": 196,
+   "Bonus3": 13,
+   "Bonus4Type": 5,
+   "Bonus4": 33,
+   "SpellID": 803866,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 36,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Staff_of_Spirit_and_Body",
+  "set": {
+   "Bonus1Type": 123,
+   "Bonus1": 50,
+   "Bonus2Type": 129,
+   "Bonus2": 50,
+   "Bonus3Type": 196,
+   "Bonus3": 13,
+   "Bonus4Type": 5,
+   "Bonus4": 33,
+   "SpellID": 803866,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 36,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Staff_Of_The_Last_Briton_hero",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus2Type": 48,
+   "ProcSpellID": 803728,
+   "BonusLevel": 33,
+   "LevelRequirement": 49,
+   "SPD_ABS": 36
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Staff_of_Wind_and_Ice",
+  "set": {
+   "Bonus1Type": 125,
+   "Bonus1": 50,
+   "Bonus2Type": 126,
+   "Bonus2": 50,
+   "Bonus3Type": 196,
+   "Bonus3": 13,
+   "Bonus4Type": 5,
+   "Bonus4": 33,
+   "SpellID": 803866,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 36,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Stone_Boned_Choker",
+  "set": {
+   "Bonus1": 25,
+   "Bonus2Type": 17,
+   "Bonus3Type": 13,
+   "Bonus5Type": 203,
+   "Bonus5": 6,
+   "SpellID": 803812,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "SpellID1": 808686,
+   "Charges1": 30,
+   "MaxCharges1": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 49,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Stout_Leather_Belt",
+  "set": {
+   "Bonus3Type": 18,
+   "Bonus4Type": 16,
+   "BonusLevel": 22,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Striated Blood Vine Hand",
+  "set": {
+   "ProcSpellID": 803721,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Striated Blood Vine Pants",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 3,
+   "Bonus2": 15,
+   "Bonus4Type": 5,
+   "Bonus4": 27,
+   "ProcSpellID": 803824,
+   "BonusLevel": 30,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Striated Blood Vine Robe",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 4,
+   "Bonus2Type": 3,
+   "Bonus2": 24,
+   "Bonus3Type": 156,
+   "Bonus3": 24,
+   "Bonus4Type": 10,
+   "Bonus4": 50,
+   "Bonus5Type": 198,
+   "Bonus5": 4,
+   "Bonus6Type": 153,
+   "Bonus6": 4,
+   "Bonus7Type": 203,
+   "Bonus7": 6,
+   "Bonus8Type": 13,
+   "Bonus8": 2,
+   "Bonus9Type": 17,
+   "Bonus9": 2,
+   "Bonus10Type": 19,
+   "Bonus10": 2,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 48,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Striated Blood Vine Sleeves",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 5,
+   "Bonus2": 15,
+   "Bonus3Type": 196,
+   "Bonus3": 6,
+   "Bonus4Type": 2,
+   "Bonus4": 30,
+   "ProcSpellID": 803824,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "striated_blood_vine_boots",
+  "set": {
+   "Bonus2Type": 17,
+   "Bonus2": 9,
+   "Bonus4Type": 11,
+   "Bonus4": 7,
+   "ProcSpellID": 803721,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "striated_blood_vine_crown",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 18,
+   "Bonus2Type": 19,
+   "Bonus2": 9,
+   "ProcSpellID": 803721,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sword_of_Nuada",
+  "set": {
+   "Bonus1Type": 72,
+   "Bonus1": 5,
+   "Bonus2Type": 4,
+   "Bonus2": 18,
+   "ProcSpellID": 803834,
+   "BonusLevel": 38,
+   "LevelRequirement": 49,
+   "SPD_ABS": 37
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Symbiotic Wrap",
+  "set": {
+   "Bonus1Type": 196,
+   "Bonus1": 11,
+   "Bonus2Type": 3,
+   "Bonus3Type": 2,
+   "Bonus3": 30,
+   "SpellID": 803812,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 39,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Theurgist_Staff_of_TabFren",
+  "set": {
+   "Bonus1Type": 127,
+   "Bonus1": 50,
+   "Bonus2Type": 126,
+   "Bonus3Type": 125,
+   "Bonus4Type": 10,
+   "Bonus4": 148,
+   "SpellID": 803756,
+   "Charges": -1,
+   "MaxCharges": -1,
+   "CanUseEvery": 90,
+   "BonusLevel": 37,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tome_of_Lichdom",
+  "set": {
+   "Bonus1Type": 196,
+   "SpellID": 803819,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 39,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "transmogrifying_crystal_hammer",
+  "set": {
+   "Bonus1Type": 13,
+   "Bonus1": 9,
+   "Bonus2Type": 16,
+   "Bonus3Type": 14,
+   "Bonus4Type": 1,
+   "Bonus4": 24,
+   "ProcSpellID": 803735,
+   "BonusLevel": 39,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "transmogrifying_jewel",
+  "set": {
+   "SpellID": 803819,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 39,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian Bloodforged Sleeves",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 40,
+   "Bonus2": 3,
+   "Bonus3Type": 4,
+   "Bonus3": 18,
+   "Bonus4Type": 3,
+   "Bonus4": 28,
+   "ProcSpellID": 803824,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian Clan Leggings",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 3,
+   "Bonus2": 15,
+   "Bonus4Type": 14,
+   "Bonus4": 9,
+   "ProcSpellID": 803824,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian Discordant Gloves",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 40,
+   "Bonus2Type": 3,
+   "Bonus2": 18,
+   "Bonus3Type": 19,
+   "Bonus4Type": 18,
+   "ProcSpellID": 803749,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian Discordant Leggings",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus1": 3,
+   "Bonus2Type": 164,
+   "Bonus2": 3,
+   "Bonus3Type": 3,
+   "Bonus3": 21,
+   "Bonus4Type": 12,
+   "Bonus4": 10,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian Monitor Sleeves",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 3,
+   "Bonus2": 18,
+   "Bonus3Type": 14,
+   "Bonus4Type": 19,
+   "Bonus4": 9,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian Oracle Leggings",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 18,
+   "Bonus4Type": 14,
+   "Bonus4": 9,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian Oracle Sleeves",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 3,
+   "Bonus2": 18,
+   "Bonus4Type": 12,
+   "Bonus4": 9,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian_Bloodforged_Boots",
+  "set": {
+   "ProcSpellID": 803721,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian_Bloodforged_Crown",
+  "set": {
+   "Bonus2Type": 19,
+   "Bonus3Type": 14,
+   "Bonus3": 9,
+   "Bonus4Type": 18,
+   "Bonus4": 7,
+   "ProcSpellID": 803721,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian_Bloodforged_Gloves",
+  "set": {
+   "Bonus2Type": 17,
+   "Bonus2": 9,
+   "Bonus4Type": 11,
+   "Bonus4": 7,
+   "ProcSpellID": 803721,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian_Bloodforged_Hauberk",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 4,
+   "Bonus2Type": 3,
+   "Bonus2": 25,
+   "Bonus3Type": 4,
+   "Bonus3": 25,
+   "Bonus4Type": 200,
+   "Bonus4": 4,
+   "Bonus5Type": 173,
+   "Bonus5": 4,
+   "Bonus6Type": 210,
+   "Bonus6": 40,
+   "Bonus7Type": 203,
+   "Bonus7": 6,
+   "Bonus8Type": 13,
+   "Bonus8": 2,
+   "Bonus9Type": 17,
+   "Bonus9": 2,
+   "Bonus10Type": 19,
+   "Bonus10": 2,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 46,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian_Bloodforged_Leggings",
+  "set": {
+   "Bonus3Type": 10,
+   "Bonus3": 40,
+   "Bonus4Type": 2,
+   "Bonus4": 30,
+   "ProcSpellID": 803824,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian_Bonesplitters_Staff",
+  "set": {
+   "Bonus1Type": 138,
+   "Bonus1": 50,
+   "Bonus2Type": 120,
+   "Bonus2": 50,
+   "Bonus3Type": 196,
+   "Bonus3": 13,
+   "Bonus4Type": 6,
+   "Bonus4": 33,
+   "SpellID": 803866,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 60
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian_Bonewalkers_Staff",
+  "set": {
+   "Bonus1Type": 138,
+   "Bonus1": 50,
+   "Bonus2Type": 121,
+   "Bonus2": 50,
+   "Bonus3Type": 196,
+   "Bonus3": 13,
+   "Bonus4Type": 6,
+   "Bonus4": 33,
+   "SpellID": 803866,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 36,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian_Monitor_Boots",
+  "set": {
+   "Bonus1Type": 6,
+   "Bonus1": 15,
+   "Bonus2Type": 10,
+   "Bonus2": 48,
+   "Bonus4Type": 16,
+   "Bonus4": 9,
+   "ProcSpellID": 803756,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian_Monitor_Crown",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 15,
+   "Bonus2Type": 10,
+   "Bonus2": 48,
+   "Bonus3Type": 6,
+   "Bonus3": 24,
+   "Bonus4Type": 18,
+   "Bonus4": 9,
+   "ProcSpellID": 803756,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian_Monitor_Gloves",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 15,
+   "Bonus2Type": 10,
+   "Bonus2": 48,
+   "Bonus3Type": 3,
+   "Bonus3": 24,
+   "ProcSpellID": 803756,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian_Monitor_Leggings",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus3Type": 12,
+   "Bonus3": 8,
+   "Bonus4Type": 17,
+   "Bonus4": 9,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian_Monitor_Vest",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 22,
+   "Bonus2Type": 203,
+   "Bonus2": 5,
+   "Bonus3Type": 10,
+   "Bonus3": 50,
+   "Bonus4Type": 210,
+   "Bonus4": 50,
+   "Bonus5Type": 196,
+   "Bonus5": 6,
+   "Bonus6Type": 199,
+   "Bonus6": 6,
+   "Bonus7Type": 195,
+   "Bonus7": 6,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 47,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian_Nifl-tethered_Staff",
+  "set": {
+   "Bonus1Type": 137,
+   "Bonus1": 50,
+   "Bonus2Type": 120,
+   "Bonus2": 50,
+   "Bonus3Type": 196,
+   "Bonus3": 13,
+   "Bonus4Type": 6,
+   "Bonus4": 33,
+   "SpellID": 803866,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 36,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian_Oracle_Boots",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 15,
+   "Bonus2Type": 10,
+   "Bonus2": 48,
+   "Bonus3Type": 6,
+   "Bonus3": 24,
+   "Bonus4Type": 13,
+   "Bonus4": 9,
+   "ProcSpellID": 803749,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian_Oracle_Crown",
+  "set": {
+   "Bonus1Type": 6,
+   "Bonus1": 15,
+   "Bonus2Type": 10,
+   "Bonus2": 48,
+   "Bonus3Type": 3,
+   "Bonus3": 24,
+   "Bonus4Type": 19,
+   "Bonus4": 9,
+   "ProcSpellID": 803749,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian_Oracle_Gloves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 15,
+   "Bonus2Type": 10,
+   "Bonus2": 48,
+   "Bonus3Type": 2,
+   "Bonus3": 24,
+   "ProcSpellID": 803749,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian_Oracle_Vest",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 22,
+   "Bonus2Type": 203,
+   "Bonus2": 5,
+   "Bonus3Type": 10,
+   "Bonus3": 50,
+   "Bonus4Type": 210,
+   "Bonus4": 50,
+   "Bonus5Type": 199,
+   "Bonus5": 6,
+   "Bonus6Type": 190,
+   "Bonus6": 6,
+   "Bonus7Type": 196,
+   "Bonus7": 6,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 47,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian_Runewalkers_Staff",
+  "set": {
+   "Bonus1Type": 122,
+   "Bonus1": 50,
+   "Bonus2Type": 120,
+   "Bonus2": 50,
+   "Bonus3Type": 196,
+   "Bonus3": 13,
+   "Bonus4Type": 6,
+   "Bonus4": 33,
+   "SpellID": 803866,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 36,
+   "LevelRequirement": 49,
+   "SPD_ABS": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian_Soul-tethering_Staff",
+  "set": {
+   "Bonus1Type": 122,
+   "Bonus1": 50,
+   "Bonus2Type": 121,
+   "Bonus2": 50,
+   "Bonus3Type": 196,
+   "Bonus3": 13,
+   "Bonus4Type": 6,
+   "Bonus4": 33,
+   "SpellID": 803866,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 36,
+   "LevelRequirement": 49,
+   "SPD_ABS": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian_Soul-wrenchers_Staff",
+  "set": {
+   "Bonus1Type": 137,
+   "Bonus1": 50,
+   "Bonus2Type": 121,
+   "Bonus2": 50,
+   "Bonus3Type": 196,
+   "Bonus3": 13,
+   "Bonus4Type": 6,
+   "Bonus4": 33,
+   "SpellID": 803866,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "BonusLevel": 36,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscars_Runic_Grave",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 5,
+   "Bonus2Type": 1,
+   "Bonus2": 15,
+   "Bonus3Type": 2,
+   "Bonus3": 15,
+   "Bonus4Type": 202,
+   "Bonus4": 5,
+   "Bonus5Type": 148,
+   "Bonus5": 10,
+   "Bonus6Type": 10,
+   "Bonus6": 40,
+   "Bonus7Type": 210,
+   "Bonus7": 40,
+   "Bonus8Type": 13,
+   "Bonus8": 9,
+   "Bonus9Type": 17,
+   "Bonus9": 9,
+   "Bonus10Type": 19,
+   "Bonus10": 9,
+   "ProcSpellID": 803775,
+   "ProcSpellID1": 803788,
+   "BonusLevel": 47,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Twinkling_Tiara",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 21,
+   "Bonus3": 50,
+   "Bonus4Type": 210,
+   "Bonus4": 25,
+   "Bonus5Type": 19,
+   "Bonus5": 10,
+   "Bonus6Type": 195,
+   "Bonus6": 5,
+   "Bonus7Type": 153,
+   "Bonus7": 4,
+   "SpellID": 0,
+   "Charges": 0,
+   "MaxCharges": 0,
+   "ProcSpellID": 801581,
+   "ProcSpellID1": 801589,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Uaimhs_Rending_Claw",
+  "set": {
+   "ProcSpellID": 803824,
+   "BonusLevel": 32,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Unearthly_Cowl",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus2Type": 2,
+   "Bonus3Type": 1,
+   "Bonus4Type": 202,
+   "Bonus4": 5,
+   "Bonus5Type": 201,
+   "Bonus5": 5,
+   "Bonus6": 1,
+   "Bonus7Type": 12,
+   "Bonus7": 1,
+   "Bonus8": 1,
+   "Bonus9Type": 16,
+   "Bonus9": 1,
+   "Bonus10Type": 18,
+   "Bonus10": 1,
+   "SpellID": 803793,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 44,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vanquisher",
+  "set": {
+   "Bonus1Type": 30,
+   "Bonus1": 4,
+   "Bonus2Type": 42,
+   "Bonus3Type": 45,
+   "Bonus3": 3,
+   "Bonus4Type": 6,
+   "Bonus4": 22,
+   "ProcSpellID": 803783,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Verdant Protector",
+  "set": {
+   "Bonus1Type": 77,
+   "Bonus1": 5,
+   "Bonus2Type": 79,
+   "Bonus2": 3,
+   "Bonus3Type": 7,
+   "Bonus3": 15,
+   "Bonus4Type": 3,
+   "Bonus4": 15,
+   "SpellID": 803812,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Verdant Staff",
+  "set": {
+   "Bonus1Type": 144,
+   "Bonus1": 50,
+   "Bonus2Type": 143,
+   "Bonus2": 50,
+   "Bonus3Type": 196,
+   "Bonus3": 13,
+   "Bonus4Type": 5,
+   "Bonus4": 33,
+   "SpellID": 803861,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 36,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Verdant_Bladeblocker",
+  "set": {
+   "Bonus3Type": 15,
+   "Bonus4Type": 12,
+   "ProcSpellID": 803834,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Verdant_Mace",
+  "set": {
+   "ProcSpellID": 803840,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Verdant_Ornate_Necklace",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 4,
+   "Bonus2Type": 196,
+   "Bonus2": 6,
+   "Bonus3Type": 2,
+   "Bonus3": 15,
+   "Bonus4Type": 10,
+   "Bonus4": 40,
+   "SpellID": 803850,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 120,
+   "BonusLevel": 29,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Verdant_Scythe",
+  "set": {
+   "Bonus1Type": 90,
+   "Bonus1": 5,
+   "Bonus2Type": 40,
+   "Bonus2": 3,
+   "Bonus3Type": 1,
+   "Bonus3": 15,
+   "Bonus4Type": 2,
+   "Bonus4": 15,
+   "ProcSpellID": 803852,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Verdant_Spear",
+  "set": {
+   "Bonus1Type": 82,
+   "Bonus1": 5,
+   "Bonus2Type": 40,
+   "Bonus2": 3,
+   "Bonus3Type": 1,
+   "Bonus3": 15,
+   "Bonus4Type": 3,
+   "Bonus4": 15,
+   "ProcSpellID": 803778,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vest_of_the_Pack",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 4,
+   "Bonus2Type": 156,
+   "Bonus2": 16,
+   "Bonus3Type": 209,
+   "Bonus3": 5,
+   "Bonus4Type": 10,
+   "Bonus4": 40,
+   "Bonus5Type": 210,
+   "Bonus5": 45,
+   "ProcSpellID": 803824,
+   "BonusLevel": 34,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vial_of_Fetid_Bog_Water",
+  "set": {
+   "Bonus1Type": 11,
+   "Bonus2Type": 18,
+   "Bonus3Type": 16,
+   "BonusLevel": 22,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vigilant Oathbinder Boots",
+  "set": {
+   "Bonus2Type": 15,
+   "Bonus2": 9,
+   "Bonus3Type": 12,
+   "Bonus3": 8,
+   "Bonus4Type": 14,
+   "Bonus4": 7,
+   "ProcSpellID": 803756,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vigilant Oathbinder Greaves",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 43,
+   "Bonus2": 3,
+   "Bonus3Type": 2,
+   "Bonus3": 27,
+   "Bonus4Type": 4,
+   "Bonus4": 21,
+   "ProcSpellID": 803824,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vigilant_Oathbinder's_Crown",
+  "set": {
+   "Bonus2Type": 16,
+   "Bonus2": 9,
+   "Bonus3Type": 11,
+   "Bonus3": 8,
+   "ProcSpellID": 803756,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vigilant_Oathbinder's_Gauntlets",
+  "set": {
+   "ProcSpellID": 803756,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vigilant_Oathbinder's_Vambraces",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 40,
+   "Bonus2": 3,
+   "Bonus3Type": 2,
+   "Bonus3": 27,
+   "Bonus4Type": 1,
+   "Bonus4": 21,
+   "ProcSpellID": 803824,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vine Covered Trident",
+  "set": {
+   "Bonus1Type": 82,
+   "Bonus1": 5,
+   "Bonus2Type": 40,
+   "Bonus2": 3,
+   "Bonus3Type": 3,
+   "Bonus3": 15,
+   "Bonus4Type": 1,
+   "Bonus4": 15,
+   "ProcSpellID": 803834,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vine Wrapped Defender",
+  "set": {
+   "Bonus1Type": 43,
+   "Bonus1": 4,
+   "Bonus4Type": 1,
+   "Bonus4": 22,
+   "ProcSpellID": 803831,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vine_Covered_Boots",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 48,
+   "Bonus3Type": 12,
+   "Bonus3": 9,
+   "ProcSpellID": 803721,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "vine_covered_chestplate",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus3Type": 1,
+   "Bonus3": 24,
+   "Bonus4Type": 202,
+   "Bonus4": 5,
+   "Bonus5Type": 201,
+   "Bonus5": 5,
+   "Bonus6Type": 173,
+   "Bonus6": 5,
+   "Bonus7Type": 10,
+   "Bonus7": 50,
+   "Bonus8Type": 13,
+   "Bonus8": 2,
+   "Bonus9Type": 17,
+   "Bonus9": 2,
+   "Bonus10Type": 19,
+   "Bonus10": 2,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 47,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "vine_covered_crown",
+  "set": {
+   "Bonus1Type": 196,
+   "Bonus1": 7,
+   "Bonus2Type": 10,
+   "Bonus2": 40,
+   "Bonus3Type": 14,
+   "Bonus3": 9,
+   "Bonus4Type": 16,
+   "Bonus4": 9,
+   "ProcSpellID": 803721,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "vine_covered_gauntlets",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus4Type": 18,
+   "Bonus4": 9,
+   "ProcSpellID": 803721,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vine_Covered_Hammer",
+  "set": {
+   "Bonus1Type": 75,
+   "Bonus1": 5,
+   "Bonus2Type": 10,
+   "Bonus2": 40,
+   "Bonus3Type": 5,
+   "Bonus3": 15,
+   "Bonus4Type": 1,
+   "Bonus4": 15,
+   "ProcSpellID": 803834,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "vine_covered_leggings",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 21,
+   "Bonus3Type": 3,
+   "Bonus3": 18,
+   "Bonus4Type": 17,
+   "Bonus4": 9,
+   "ProcSpellID": 803824,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vine_Covered_Scythe",
+  "set": {
+   "Bonus1Type": 90,
+   "Bonus1": 5,
+   "Bonus2Type": 40,
+   "Bonus2": 3,
+   "Bonus3Type": 1,
+   "Bonus4Type": 5,
+   "Bonus4": 15,
+   "ProcSpellID": 803858,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "vine_covered_sleeves",
+  "set": {
+   "Bonus2Type": 2,
+   "Bonus3Type": 4,
+   "Bonus3": 15,
+   "Bonus4Type": 19,
+   "Bonus4": 11,
+   "ProcSpellID": 803824,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vine_Covered_Sword",
+  "set": {
+   "Bonus2Type": 10,
+   "Bonus2": 40,
+   "Bonus4Type": 1,
+   "Bonus4": 15,
+   "ProcSpellID": 803831,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vine_wrapped_bladeblocker",
+  "set": {
+   "ProcSpellID": 803831,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vine_Wrapped_Impaler",
+  "set": {
+   "Bonus1Type": 72,
+   "Bonus1": 4,
+   "Bonus3Type": 4,
+   "Bonus3": 22,
+   "ProcSpellID": 803840,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vine_Wrapped_Piercer",
+  "set": {
+   "ProcSpellID": 803828,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vine_Wrapped_Protector",
+  "set": {
+   "Bonus3Type": 8,
+   "Bonus4Type": 3,
+   "SpellID": 803819,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 33,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vinebound Defender",
+  "set": {
+   "ProcSpellID": 803834,
+   "BonusLevel": 39,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vinebound_Bladeblocker",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 64,
+   "Bonus2Type": 13,
+   "Bonus3Type": 17,
+   "Bonus4Type": 19,
+   "Bonus4": 9,
+   "ProcSpellID": 803824,
+   "BonusLevel": 39,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vinebound_protector",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 64,
+   "Bonus2Type": 12,
+   "Bonus3Type": 15,
+   "Bonus4Type": 14,
+   "Bonus4": 9,
+   "SpellID": 803887,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 39,
+   "LevelRequirement": 49,
+   "SPD_ABS": 30
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Virulent Sporite Gloves",
+  "set": {
+   "ProcSpellID": 803756,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Virulent_Sporite_Boots",
+  "set": {
+   "Bonus2Type": 17,
+   "Bonus2": 9,
+   "Bonus4Type": 11,
+   "Bonus4": 7,
+   "ProcSpellID": 803756,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "virulent_sporite_crown",
+  "set": {
+   "Bonus2Type": 19,
+   "Bonus2": 9,
+   "Bonus3Type": 14,
+   "Bonus3": 8,
+   "Bonus4Type": 18,
+   "Bonus4": 7,
+   "ProcSpellID": 803756,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Virulent_Sporite_Robe",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 4,
+   "Bonus2Type": 3,
+   "Bonus2": 24,
+   "Bonus3Type": 156,
+   "Bonus3": 24,
+   "Bonus4": 50,
+   "Bonus5Type": 198,
+   "Bonus5": 4,
+   "Bonus6Type": 153,
+   "Bonus6": 4,
+   "Bonus7Type": 203,
+   "Bonus7": 6,
+   "Bonus8Type": 13,
+   "Bonus8": 2,
+   "Bonus9Type": 17,
+   "Bonus9": 2,
+   "Bonus10Type": 19,
+   "Bonus10": 2,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 48,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Virulent_Sporite_Sleeves",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 5,
+   "Bonus2": 15,
+   "Bonus3Type": 196,
+   "ProcSpellID": 803824,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "War-forged Battle Shield",
+  "set": {
+   "Bonus1Type": 43,
+   "Bonus1": 4,
+   "Bonus3Type": 10,
+   "Bonus3": 60,
+   "ProcSpellID": 803773,
+   "BonusLevel": 33,
+   "LevelRequirement": 49,
+   "SPD_ABS": 36
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Warlords_Golden_Flail",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 2,
+   "Bonus2": 2,
+   "Bonus3Type": 3,
+   "Bonus3": 30,
+   "Bonus4Type": 203,
+   "Bonus4": 10,
+   "Bonus5Type": 10,
+   "Bonus5": 40,
+   "Bonus6Type": 210,
+   "Bonus6": 40,
+   "Bonus7Type": 194,
+   "Bonus7": 5,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "ProcSpellID": 803850,
+   "ProcSpellID1": 812908,
+   "BonusLevel": 47,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Warlords_Golden_Flayer",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 30,
+   "Bonus3": 30,
+   "Bonus4Type": 210,
+   "Bonus4": 30,
+   "Bonus5Type": 202,
+   "Bonus5": 10,
+   "Bonus6Type": 148,
+   "Bonus6": 5,
+   "Bonus7Type": 194,
+   "Bonus7": 5,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "ProcSpellID": 803778,
+   "ProcSpellID1": 812921,
+   "BonusLevel": 48,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Warlords_Golden_Glaive",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 4,
+   "Bonus2Type": 3,
+   "Bonus2": 22,
+   "Bonus3Type": 1,
+   "Bonus3": 22,
+   "Bonus5Type": 210,
+   "Bonus5": 40,
+   "Bonus6Type": 203,
+   "Bonus6": 5,
+   "Bonus7Type": 201,
+   "Bonus7": 5,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "ProcSpellID": 803838,
+   "ProcSpellID1": 812921,
+   "BonusLevel": 46,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Warlords_Golden_War_Mace",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 5,
+   "Bonus3Type": 4,
+   "Bonus4Type": 1,
+   "Bonus4": 15,
+   "Bonus5Type": 203,
+   "Bonus5": 5,
+   "Bonus6Type": 201,
+   "Bonus6": 5,
+   "Bonus7Type": 194,
+   "Bonus7": 5,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "ProcSpellID": 803884,
+   "ProcSpellID1": 812921,
+   "BonusLevel": 47,
+   "LevelRequirement": 50,
+   "SPD_ABS": 44
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Warshadow_Bracer",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 50,
+   "Bonus3Type": 210,
+   "Bonus3": 50,
+   "Bonus4Type": 17,
+   "Bonus4": 6,
+   "Bonus5Type": 13,
+   "Bonus5": 6,
+   "Bonus6Type": 19,
+   "Bonus6": 6,
+   "Bonus7Type": 11,
+   "Bonus7": 6,
+   "Bonus8Type": 14,
+   "Bonus8": 6,
+   "BonusLevel": 48,
+   "LevelRequirement": 0
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Wenoiak_Jewel",
+  "set": {
+   "Bonus1Type": 32,
+   "Bonus1": 5,
+   "Bonus3Type": 11,
+   "Bonus3": 6,
+   "SpellID": 803867,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 30,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Wenoiaks_Pendant",
+  "set": {
+   "Bonus2Type": 18,
+   "Bonus3Type": 11,
+   "SpellID": 803786,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 30,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Wenoiaks_Ring",
+  "set": {
+   "SpellID": 803867,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 30,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Wind_Blown_Griffon_Mantle",
+  "set": {
+   "SpellID": 803820,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 39,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Wintery_Seekers_Boots",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus4Type": 13,
+   "Bonus4": 9,
+   "ProcSpellID": 803721,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Wintery_Seekers_Crown",
+  "set": {
+   "Bonus2Type": 18,
+   "Bonus3Type": 14,
+   "ProcSpellID": 803721,
+   "BonusLevel": 35,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Wintery_Seekers_Leggings",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 60,
+   "Bonus3Type": 3,
+   "Bonus3": 22,
+   "Bonus4Type": 1,
+   "ProcSpellID": 803824,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Wizard_Staff_of_TabFren",
+  "set": {
+   "Bonus1Type": 127,
+   "Bonus1": 50,
+   "Bonus2Type": 126,
+   "Bonus3Type": 124,
+   "Bonus4Type": 10,
+   "Bonus4": 148,
+   "SpellID": 803707,
+   "Charges": -1,
+   "MaxCharges": -1,
+   "CanUseEvery": 90,
+   "BonusLevel": 37,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Wrathbound_War_Sword",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus1": 4,
+   "Bonus2Type": 44,
+   "Bonus3Type": 43,
+   "Bonus4Type": 1,
+   "Bonus4": 15,
+   "ProcSpellID": 803714,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Writhing Blackthorn Boots",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus2Type": 15,
+   "Bonus2": 9,
+   "Bonus3Type": 12,
+   "Bonus3": 8,
+   "Bonus4Type": 14,
+   "Bonus4": 7,
+   "ProcSpellID": 803714,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Writhing Blackthorn Gloves",
+  "set": {
+   "ProcSpellID": 803714,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Writhing Blackthorn Robe",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 4,
+   "Bonus2Type": 3,
+   "Bonus2": 24,
+   "Bonus3Type": 156,
+   "Bonus3": 24,
+   "Bonus4Type": 10,
+   "Bonus4": 50,
+   "Bonus5Type": 198,
+   "Bonus5": 4,
+   "Bonus6Type": 153,
+   "Bonus6": 4,
+   "Bonus7Type": 203,
+   "Bonus7": 6,
+   "Bonus8Type": 13,
+   "Bonus8": 2,
+   "Bonus9Type": 17,
+   "Bonus9": 2,
+   "Bonus10Type": 19,
+   "Bonus10": 2,
+   "ProcSpellID": 803789,
+   "ProcSpellID1": 803825,
+   "BonusLevel": 48,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Writhing_Blackthorn_Crown",
+  "set": {
+   "Bonus2Type": 16,
+   "Bonus2": 9,
+   "Bonus3Type": 11,
+   "Bonus3": 8,
+   "ProcSpellID": 803714,
+   "BonusLevel": 34,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Writhing_Blackthorn_Sleeves",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus3Type": 196,
+   "Bonus3": 8,
+   "Bonus4Type": 3,
+   "Bonus4": 27,
+   "ProcSpellID": 803824,
+   "BonusLevel": 32,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Writhing_Tether_snapper",
+  "set": {
+   "ProcSpellID": 803834,
+   "BonusLevel": 40,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Wulfen-fur_Trimmed_Cloak",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus1": 22,
+   "Bonus2Type": 209,
+   "Bonus2": 3,
+   "Bonus3Type": 17,
+   "Bonus3": 5,
+   "Bonus4Type": 13,
+   "Bonus4": 5,
+   "Bonus5Type": 19,
+   "Bonus5": 5,
+   "Bonus6Type": 10,
+   "Bonus6": 25,
+   "Bonus7Type": 210,
+   "Bonus7": 25,
+   "SpellID": 803821,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 33,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Wulfen_Mystic_Pendant",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus2Type": 3,
+   "Bonus2": 15,
+   "Bonus3Type": 156,
+   "Bonus4Type": 2,
+   "Bonus5Type": 209,
+   "Bonus5": 3,
+   "Bonus6Type": 203,
+   "Bonus6": 3,
+   "Bonus7Type": 202,
+   "Bonus7": 3,
+   "SpellID": 803868,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "BonusLevel": 31
+  }
+ }
+]

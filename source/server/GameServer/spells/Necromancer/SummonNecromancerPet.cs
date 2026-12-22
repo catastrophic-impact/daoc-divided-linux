@@ -60,7 +60,7 @@ namespace DOL.GS.Spells
 
             if (Caster is GamePlayer && Caster.ControlledBrain != null)
             {
-                MessageToCaster(LanguageMgr.GetTranslation((Caster as GamePlayer).Client, "Summon.CheckBeginCast.AlreadyHaveaPet"), eChatType.CT_SpellResisted);
+                MessageToCaster(LanguageMgr.GetTranslation((Caster as GamePlayer)?.Client, "Summon.CheckBeginCast.AlreadyHaveaPet"), eChatType.CT_SpellResisted);
                 return false;
             }
 
@@ -127,13 +127,13 @@ namespace DOL.GS.Spells
             {
                 List<string> delve = new()
                 {
-                    LanguageMgr.GetTranslation((Caster as GamePlayer).Client, "SummonNecromancerPet.DelveInfo.Function"),
+                    LanguageMgr.GetTranslation((Caster as GamePlayer)?.Client, "SummonNecromancerPet.DelveInfo.Function"),
                     "",
-                    LanguageMgr.GetTranslation((Caster as GamePlayer).Client, "SummonNecromancerPet.DelveInfo.Description"),
+                    LanguageMgr.GetTranslation((Caster as GamePlayer)?.Client, "SummonNecromancerPet.DelveInfo.Description"),
                     "",
-                    LanguageMgr.GetTranslation((Caster as GamePlayer).Client, "SummonNecromancerPet.DelveInfo.Target", Spell.Target),
-                    LanguageMgr.GetTranslation((Caster as GamePlayer).Client, "SummonNecromancerPet.DelveInfo.Power", Math.Abs(Spell.Power)),
-                    LanguageMgr.GetTranslation((Caster as GamePlayer).Client, "SummonNecromancerPet.DelveInfo.CastingTime", (Spell.CastTime / 1000).ToString("0.0## " + LanguageMgr.GetTranslation((Caster as GamePlayer).Client, "SpellHandler.DelveInfo.Sec")))
+                    LanguageMgr.GetTranslation((Caster as GamePlayer)?.Client, "SummonNecromancerPet.DelveInfo.Target", Spell.Target),
+                    LanguageMgr.GetTranslation((Caster as GamePlayer)?.Client, "SummonNecromancerPet.DelveInfo.Power", Math.Abs(Spell.Power)),
+                    LanguageMgr.GetTranslation((Caster as GamePlayer)?.Client, "SummonNecromancerPet.DelveInfo.CastingTime", (Spell.CastTime / 1000).ToString("0.0## " + LanguageMgr.GetTranslation((Caster as GamePlayer)?.Client, "SpellHandler.DelveInfo.Sec")))
                 };
 
                 return delve;

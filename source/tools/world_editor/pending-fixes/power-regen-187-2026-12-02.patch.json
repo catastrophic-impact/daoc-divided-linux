@@ -1,0 +1,19 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-02T19:02:43.771608+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ServerProperty",
+   "key": "mana_regen_amount_modifier",
+   "op": "update",
+   "before": {
+    "Value": "1.5"
+   },
+   "after": {
+    "Value": "2"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

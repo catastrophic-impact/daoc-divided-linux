@@ -1,0 +1,1346 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-13T23:01:51.919488+00:00",
+ "clientWorld": "bb01d5e0ea8847ce322f77ff0f61fa511cdd4b62aee99f583e39db36b54983dc",
+ "changes": [
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79030",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 79030,
+    "ClientEffect": 10621,
+    "Icon": 10621,
+    "Name": "Eagle Strike Effect",
+    "Description": "Reduces the target's movement speed by 75% for 15 seconds.",
+    "Target": "Enemy",
+    "Range": 350,
+    "Power": 0,
+    "CastTime": 0.0,
+    "Damage": 0.0,
+    "DamageType": 14,
+    "Type": "StyleSpeedDecrease",
+    "Duration": 15,
+    "Frequency": 0,
+    "Pulse": 0,
+    "PulsePower": 0,
+    "Radius": 0,
+    "RecastDelay": 0,
+    "ResurrectHealth": 0,
+    "ResurrectMana": 0,
+    "Value": 75.0,
+    "Concentration": 0,
+    "LifeDrainReturn": 0,
+    "AmnesiaChance": 0,
+    "Message1": "Your movement is slowed!",
+    "Message2": "{0} is slowed!",
+    "Message3": "Your movement returns to normal.",
+    "Message4": "{0}'s movement returns to normal.",
+    "InstrumentRequirement": 0,
+    "SpellGroup": 67810,
+    "EffectGroup": 67810,
+    "SubSpellID": 0,
+    "MoveCast": 0,
+    "Uninterruptible": 0,
+    "IsFocus": 0,
+    "SharedTimerGroup": 0,
+    "IsPrimary": 0,
+    "IsSecondary": 0,
+    "AllowBolt": 0,
+    "PackageID": "class-audit-1113",
+    "TooltipId": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Spell_ID": "class-audit-1113-79030"
+   }
+  },
+  {
+   "table": "StyleXSpell",
+   "key": "local-mauler-test-v1-style-60-4010",
+   "op": "update",
+   "before": {
+    "SpellID": 67810
+   },
+   "after": {
+    "SpellID": 79030
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79031",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 79031,
+    "ClientEffect": 10621,
+    "Icon": 10621,
+    "Name": "Wind Taker Effect",
+    "Description": "Reduces the target's movement speed by 50% for 15 seconds.",
+    "Target": "Enemy",
+    "Range": 350,
+    "Power": 0,
+    "CastTime": 0.0,
+    "Damage": 0.0,
+    "DamageType": 14,
+    "Type": "StyleSpeedDecrease",
+    "Duration": 15,
+    "Frequency": 0,
+    "Pulse": 0,
+    "PulsePower": 0,
+    "Radius": 0,
+    "RecastDelay": 0,
+    "ResurrectHealth": 0,
+    "ResurrectMana": 0,
+    "Value": 50.0,
+    "Concentration": 0,
+    "LifeDrainReturn": 0,
+    "AmnesiaChance": 0,
+    "Message1": "Your movement is slowed!",
+    "Message2": "{0} is slowed!",
+    "Message3": "Your movement returns to normal.",
+    "Message4": "{0}'s movement returns to normal.",
+    "InstrumentRequirement": 0,
+    "SpellGroup": 67808,
+    "EffectGroup": 67808,
+    "SubSpellID": 0,
+    "MoveCast": 0,
+    "Uninterruptible": 0,
+    "IsFocus": 0,
+    "SharedTimerGroup": 0,
+    "IsPrimary": 0,
+    "IsSecondary": 0,
+    "AllowBolt": 0,
+    "PackageID": "class-audit-1113",
+    "TooltipId": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Spell_ID": "class-audit-1113-79031"
+   }
+  },
+  {
+   "table": "StyleXSpell",
+   "key": "local-mauler-test-v1-style-60-4008",
+   "op": "update",
+   "before": {
+    "SpellID": 79018
+   },
+   "after": {
+    "SpellID": 79031
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79032",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 79032,
+    "ClientEffect": 10621,
+    "Icon": 10621,
+    "Name": "Cross Effect",
+    "Description": "Reduces the target's movement speed by 60% for 10 seconds.",
+    "Target": "Enemy",
+    "Range": 350,
+    "Power": 0,
+    "CastTime": 0.0,
+    "Damage": 0.0,
+    "DamageType": 14,
+    "Type": "StyleSpeedDecrease",
+    "Duration": 10,
+    "Frequency": 0,
+    "Pulse": 0,
+    "PulsePower": 0,
+    "Radius": 350,
+    "RecastDelay": 0,
+    "ResurrectHealth": 0,
+    "ResurrectMana": 0,
+    "Value": 60.0,
+    "Concentration": 0,
+    "LifeDrainReturn": 0,
+    "AmnesiaChance": 0,
+    "Message1": "Your movement is slowed!",
+    "Message2": "{0} is slowed!",
+    "Message3": "Your movement returns to normal.",
+    "Message4": "{0}'s movement returns to normal.",
+    "InstrumentRequirement": 0,
+    "SpellGroup": 67813,
+    "EffectGroup": 67813,
+    "SubSpellID": 0,
+    "MoveCast": 0,
+    "Uninterruptible": 0,
+    "IsFocus": 0,
+    "SharedTimerGroup": 0,
+    "IsPrimary": 0,
+    "IsSecondary": 0,
+    "AllowBolt": 0,
+    "PackageID": "class-audit-1113",
+    "TooltipId": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Spell_ID": "class-audit-1113-79032"
+   }
+  },
+  {
+   "table": "StyleXSpell",
+   "key": "local-mauler-test-v1-style-60-4013",
+   "op": "update",
+   "before": {
+    "SpellID": 67813
+   },
+   "after": {
+    "SpellID": 79032
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79033",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 79033,
+    "ClientEffect": 2135,
+    "Icon": 2135,
+    "Name": "Hindered",
+    "Description": "Reduces the target's movement speed by 50% for 6 seconds.",
+    "Target": "Enemy",
+    "Range": 500,
+    "Power": 0,
+    "CastTime": 0.0,
+    "Damage": 0.0,
+    "DamageType": 10,
+    "Type": "StyleSpeedDecrease",
+    "Duration": 6,
+    "Frequency": 0,
+    "Pulse": 0,
+    "PulsePower": 0,
+    "Radius": 0,
+    "RecastDelay": 0,
+    "ResurrectHealth": 0,
+    "ResurrectMana": 0,
+    "Value": 50.0,
+    "Concentration": 0,
+    "LifeDrainReturn": 0,
+    "AmnesiaChance": 0,
+    "Message1": "Your movement is slowed!",
+    "Message2": "{0} is slowed!",
+    "Message3": "Your movement returns to normal.",
+    "Message4": "{0}'s movement returns to normal.",
+    "InstrumentRequirement": 0,
+    "SpellGroup": 0,
+    "EffectGroup": 0,
+    "SubSpellID": 0,
+    "MoveCast": 0,
+    "Uninterruptible": 0,
+    "IsFocus": 0,
+    "SharedTimerGroup": 0,
+    "IsPrimary": 0,
+    "IsSecondary": 0,
+    "AllowBolt": 0,
+    "PackageID": "class-audit-1113",
+    "TooltipId": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Spell_ID": "class-audit-1113-79033"
+   }
+  },
+  {
+   "table": "StyleXSpell",
+   "key": "a24f7a7a-832e-4035-ad02-8c2e6dd699a2",
+   "op": "update",
+   "before": {
+    "SpellID": 20608
+   },
+   "after": {
+    "SpellID": 79033
+   }
+  },
+  {
+   "table": "StyleXSpell",
+   "key": "class-audit-1113-own-10-238-20090",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 20090,
+    "ClassID": 10,
+    "StyleID": 238,
+    "Chance": 100,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "StyleXSpell_ID": "class-audit-1113-own-10-238-20090"
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1873,
+   "op": "delete",
+   "before": {
+    "StyleID": 1873,
+    "ID": 4019,
+    "ClassId": 60,
+    "Name": "Rescue",
+    "SpecKeyName": "Mauler Staff",
+    "SpecLevelRequirement": 6,
+    "Icon": 498,
+    "EnduranceCost": 10,
+    "StealthRequirement": 0,
+    "OpeningRequirementType": 0,
+    "OpeningRequirementValue": 0,
+    "AttackResultRequirement": 0,
+    "WeaponTypeRequirement": 28,
+    "GrowthOffset": 0.0,
+    "GrowthRate": 0.8,
+    "BonusToHit": 15,
+    "BonusToDefense": 5,
+    "TwoHandAnimation": 71,
+    "RandomProc": 0,
+    "ArmorHitLocation": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   },
+   "after": {}
+  },
+  {
+   "table": "StyleXSpell",
+   "key": "local-mauler-test-v1-style-60-4019",
+   "op": "delete",
+   "before": {
+    "SpellID": 67819,
+    "ClassID": 60,
+    "StyleID": 4019,
+    "Chance": 100,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "StyleXSpell_ID": "local-mauler-test-v1-style-60-4019"
+   },
+   "after": {}
+  },
+  {
+   "table": "Style",
+   "key": 1882,
+   "op": "delete",
+   "before": {
+    "StyleID": 1882,
+    "ID": 4022,
+    "ClassId": 60,
+    "Name": "Subterfuge",
+    "SpecKeyName": "Mauler Staff",
+    "SpecLevelRequirement": 12,
+    "Icon": 501,
+    "EnduranceCost": 10,
+    "StealthRequirement": 0,
+    "OpeningRequirementType": 0,
+    "OpeningRequirementValue": 0,
+    "AttackResultRequirement": 0,
+    "WeaponTypeRequirement": 28,
+    "GrowthOffset": 0.0,
+    "GrowthRate": 0.0,
+    "BonusToHit": 10,
+    "BonusToDefense": 15,
+    "TwoHandAnimation": 70,
+    "RandomProc": 0,
+    "ArmorHitLocation": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   },
+   "after": {}
+  },
+  {
+   "table": "StyleXSpell",
+   "key": "local-mauler-test-v1-style-60-4022",
+   "op": "delete",
+   "before": {
+    "SpellID": 67822,
+    "ClassID": 60,
+    "StyleID": 4022,
+    "Chance": 100,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "StyleXSpell_ID": "local-mauler-test-v1-style-60-4022"
+   },
+   "after": {}
+  },
+  {
+   "table": "Style",
+   "key": 1888,
+   "op": "delete",
+   "before": {
+    "StyleID": 1888,
+    "ID": 4024,
+    "ClassId": 60,
+    "Name": "Smelting Blow",
+    "SpecKeyName": "Mauler Staff",
+    "SpecLevelRequirement": 18,
+    "Icon": 503,
+    "EnduranceCost": 5,
+    "StealthRequirement": 0,
+    "OpeningRequirementType": 0,
+    "OpeningRequirementValue": 4020,
+    "AttackResultRequirement": 7,
+    "WeaponTypeRequirement": 28,
+    "GrowthOffset": 0.0,
+    "GrowthRate": 0.5,
+    "BonusToHit": 15,
+    "BonusToDefense": 0,
+    "TwoHandAnimation": 71,
+    "RandomProc": 0,
+    "ArmorHitLocation": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   },
+   "after": {}
+  },
+  {
+   "table": "StyleXSpell",
+   "key": "local-mauler-test-v1-style-60-4024",
+   "op": "delete",
+   "before": {
+    "SpellID": 67824,
+    "ClassID": 60,
+    "StyleID": 4024,
+    "Chance": 100,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "StyleXSpell_ID": "local-mauler-test-v1-style-60-4024"
+   },
+   "after": {}
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79319",
+   "op": "update",
+   "before": {
+    "Value": 50.0,
+    "Description": "The target is slowed by 50%."
+   },
+   "after": {
+    "Value": 75,
+    "Description": "The target is slowed by 75%."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79320",
+   "op": "update",
+   "before": {
+    "Value": 50.0,
+    "Description": "The target is slowed by 50%."
+   },
+   "after": {
+    "Value": 60,
+    "Description": "The target is slowed by 60%."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79330",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 79330,
+    "ClientEffect": 2140,
+    "Icon": 2140,
+    "Name": "AF Debuff",
+    "Description": "Decreases the target's armor factor by 90 for 15 seconds.",
+    "Target": "Enemy",
+    "Range": 500,
+    "Power": 0,
+    "CastTime": 0.0,
+    "Damage": 0.0,
+    "DamageType": 10,
+    "Type": "ArmorFactorDebuff",
+    "Duration": 15,
+    "Frequency": 0,
+    "Pulse": 0,
+    "PulsePower": 0,
+    "Radius": 0,
+    "RecastDelay": 0,
+    "ResurrectHealth": 0,
+    "ResurrectMana": 0,
+    "Value": 90,
+    "Concentration": 0,
+    "LifeDrainReturn": 0,
+    "AmnesiaChance": 0,
+    "Message1": "Your armor is weakened!",
+    "Message2": "{0}'s armor is weakened!",
+    "Message3": "Your armor returns to normal.",
+    "Message4": "{0}'s armor returns to normal.",
+    "InstrumentRequirement": 0,
+    "SpellGroup": 0,
+    "EffectGroup": 0,
+    "SubSpellID": 0,
+    "MoveCast": 0,
+    "Uninterruptible": 0,
+    "IsFocus": 0,
+    "SharedTimerGroup": 0,
+    "IsPrimary": 0,
+    "IsSecondary": 0,
+    "AllowBolt": 0,
+    "PackageID": "class-audit-1113",
+    "TooltipId": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Spell_ID": "class-audit-1113-79330"
+   }
+  },
+  {
+   "table": "StyleXSpell",
+   "key": "class-audit-1113-snare50-32-378",
+   "op": "update",
+   "before": {
+    "SpellID": 79311
+   },
+   "after": {
+    "SpellID": 79330
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1874,
+   "op": "delete",
+   "before": {
+    "StyleID": 1874,
+    "ID": 4019,
+    "ClassId": 61,
+    "Name": "Rescue",
+    "SpecKeyName": "Mauler Staff",
+    "SpecLevelRequirement": 6,
+    "Icon": 498,
+    "EnduranceCost": 10,
+    "StealthRequirement": 0,
+    "OpeningRequirementType": 0,
+    "OpeningRequirementValue": 0,
+    "AttackResultRequirement": 0,
+    "WeaponTypeRequirement": 28,
+    "GrowthOffset": 0.0,
+    "GrowthRate": 0.8,
+    "BonusToHit": 15,
+    "BonusToDefense": 5,
+    "TwoHandAnimation": 71,
+    "RandomProc": 0,
+    "ArmorHitLocation": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   },
+   "after": {}
+  },
+  {
+   "table": "Style",
+   "key": 1883,
+   "op": "delete",
+   "before": {
+    "StyleID": 1883,
+    "ID": 4022,
+    "ClassId": 61,
+    "Name": "Subterfuge",
+    "SpecKeyName": "Mauler Staff",
+    "SpecLevelRequirement": 12,
+    "Icon": 501,
+    "EnduranceCost": 10,
+    "StealthRequirement": 0,
+    "OpeningRequirementType": 0,
+    "OpeningRequirementValue": 0,
+    "AttackResultRequirement": 0,
+    "WeaponTypeRequirement": 28,
+    "GrowthOffset": 0.0,
+    "GrowthRate": 0.0,
+    "BonusToHit": 10,
+    "BonusToDefense": 15,
+    "TwoHandAnimation": 70,
+    "RandomProc": 0,
+    "ArmorHitLocation": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   },
+   "after": {}
+  },
+  {
+   "table": "Style",
+   "key": 1889,
+   "op": "delete",
+   "before": {
+    "StyleID": 1889,
+    "ID": 4024,
+    "ClassId": 61,
+    "Name": "Smelting Blow",
+    "SpecKeyName": "Mauler Staff",
+    "SpecLevelRequirement": 18,
+    "Icon": 503,
+    "EnduranceCost": 5,
+    "StealthRequirement": 0,
+    "OpeningRequirementType": 0,
+    "OpeningRequirementValue": 4020,
+    "AttackResultRequirement": 7,
+    "WeaponTypeRequirement": 28,
+    "GrowthOffset": 0.0,
+    "GrowthRate": 0.5,
+    "BonusToHit": 15,
+    "BonusToDefense": 0,
+    "TwoHandAnimation": 71,
+    "RandomProc": 0,
+    "ArmorHitLocation": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   },
+   "after": {}
+  },
+  {
+   "table": "StyleXSpell",
+   "key": "local-mauler-test-v1-style-61-4019",
+   "op": "delete",
+   "before": {
+    "SpellID": 67819,
+    "ClassID": 61,
+    "StyleID": 4019,
+    "Chance": 100,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "StyleXSpell_ID": "local-mauler-test-v1-style-61-4019"
+   },
+   "after": {}
+  },
+  {
+   "table": "StyleXSpell",
+   "key": "local-mauler-test-v1-style-61-4022",
+   "op": "delete",
+   "before": {
+    "SpellID": 67822,
+    "ClassID": 61,
+    "StyleID": 4022,
+    "Chance": 100,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "StyleXSpell_ID": "local-mauler-test-v1-style-61-4022"
+   },
+   "after": {}
+  },
+  {
+   "table": "StyleXSpell",
+   "key": "local-mauler-test-v1-style-61-4024",
+   "op": "delete",
+   "before": {
+    "SpellID": 67824,
+    "ClassID": 61,
+    "StyleID": 4024,
+    "Chance": 100,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "StyleXSpell_ID": "local-mauler-test-v1-style-61-4024"
+   },
+   "after": {}
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79331",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 79331,
+    "ClientEffect": 3919,
+    "Icon": 3919,
+    "Name": "Warding Aid",
+    "Description": "Reduces all damage taken by 2% for 10 seconds.",
+    "Target": "Group",
+    "Range": 1875,
+    "Power": 0,
+    "CastTime": 0,
+    "Damage": 0.0,
+    "DamageType": 0,
+    "Type": "DamageReduction",
+    "Duration": 10,
+    "Frequency": 0,
+    "Pulse": 0,
+    "PulsePower": 0,
+    "Radius": 0,
+    "RecastDelay": 60,
+    "ResurrectHealth": 0,
+    "ResurrectMana": 0,
+    "Value": 2,
+    "Concentration": 0,
+    "LifeDrainReturn": 0,
+    "AmnesiaChance": 0,
+    "Message1": "You are warded from harm.",
+    "Message2": "{0} is warded from harm.",
+    "Message3": "Your ward fades.",
+    "Message4": "{0}'s ward fades.",
+    "InstrumentRequirement": 0,
+    "SpellGroup": 79331,
+    "EffectGroup": 0,
+    "SubSpellID": 0,
+    "MoveCast": 0,
+    "Uninterruptible": 0,
+    "IsFocus": 0,
+    "SharedTimerGroup": 0,
+    "IsPrimary": 0,
+    "IsSecondary": 0,
+    "AllowBolt": 0,
+    "PackageID": "class-audit-1113",
+    "TooltipId": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Spell_ID": "class-audit-1113-79331"
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77714",
+   "op": "update",
+   "before": {
+    "SubSpellID": 0
+   },
+   "after": {
+    "SubSpellID": 79331
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79332",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 79332,
+    "ClientEffect": 3919,
+    "Icon": 3919,
+    "Name": "Warding Favor",
+    "Description": "Reduces all damage taken by 4% for 10 seconds.",
+    "Target": "Group",
+    "Range": 1875,
+    "Power": 0,
+    "CastTime": 0,
+    "Damage": 0.0,
+    "DamageType": 0,
+    "Type": "DamageReduction",
+    "Duration": 10,
+    "Frequency": 0,
+    "Pulse": 0,
+    "PulsePower": 0,
+    "Radius": 0,
+    "RecastDelay": 60,
+    "ResurrectHealth": 0,
+    "ResurrectMana": 0,
+    "Value": 4,
+    "Concentration": 0,
+    "LifeDrainReturn": 0,
+    "AmnesiaChance": 0,
+    "Message1": "You are warded from harm.",
+    "Message2": "{0} is warded from harm.",
+    "Message3": "Your ward fades.",
+    "Message4": "{0}'s ward fades.",
+    "InstrumentRequirement": 0,
+    "SpellGroup": 79331,
+    "EffectGroup": 0,
+    "SubSpellID": 0,
+    "MoveCast": 0,
+    "Uninterruptible": 0,
+    "IsFocus": 0,
+    "SharedTimerGroup": 0,
+    "IsPrimary": 0,
+    "IsSecondary": 0,
+    "AllowBolt": 0,
+    "PackageID": "class-audit-1113",
+    "TooltipId": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Spell_ID": "class-audit-1113-79332"
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77715",
+   "op": "update",
+   "before": {
+    "SubSpellID": 0
+   },
+   "after": {
+    "SubSpellID": 79332
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79333",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 79333,
+    "ClientEffect": 3919,
+    "Icon": 3919,
+    "Name": "Warding Boon",
+    "Description": "Reduces all damage taken by 6% for 10 seconds.",
+    "Target": "Group",
+    "Range": 1875,
+    "Power": 0,
+    "CastTime": 0,
+    "Damage": 0.0,
+    "DamageType": 0,
+    "Type": "DamageReduction",
+    "Duration": 10,
+    "Frequency": 0,
+    "Pulse": 0,
+    "PulsePower": 0,
+    "Radius": 0,
+    "RecastDelay": 60,
+    "ResurrectHealth": 0,
+    "ResurrectMana": 0,
+    "Value": 6,
+    "Concentration": 0,
+    "LifeDrainReturn": 0,
+    "AmnesiaChance": 0,
+    "Message1": "You are warded from harm.",
+    "Message2": "{0} is warded from harm.",
+    "Message3": "Your ward fades.",
+    "Message4": "{0}'s ward fades.",
+    "InstrumentRequirement": 0,
+    "SpellGroup": 79331,
+    "EffectGroup": 0,
+    "SubSpellID": 0,
+    "MoveCast": 0,
+    "Uninterruptible": 0,
+    "IsFocus": 0,
+    "SharedTimerGroup": 0,
+    "IsPrimary": 0,
+    "IsSecondary": 0,
+    "AllowBolt": 0,
+    "PackageID": "class-audit-1113",
+    "TooltipId": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Spell_ID": "class-audit-1113-79333"
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77716",
+   "op": "update",
+   "before": {
+    "SubSpellID": 0
+   },
+   "after": {
+    "SubSpellID": 79333
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79334",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 79334,
+    "ClientEffect": 3919,
+    "Icon": 3919,
+    "Name": "Warding Dispensation",
+    "Description": "Reduces all damage taken by 8% for 10 seconds.",
+    "Target": "Group",
+    "Range": 1875,
+    "Power": 0,
+    "CastTime": 0,
+    "Damage": 0.0,
+    "DamageType": 0,
+    "Type": "DamageReduction",
+    "Duration": 10,
+    "Frequency": 0,
+    "Pulse": 0,
+    "PulsePower": 0,
+    "Radius": 0,
+    "RecastDelay": 60,
+    "ResurrectHealth": 0,
+    "ResurrectMana": 0,
+    "Value": 8,
+    "Concentration": 0,
+    "LifeDrainReturn": 0,
+    "AmnesiaChance": 0,
+    "Message1": "You are warded from harm.",
+    "Message2": "{0} is warded from harm.",
+    "Message3": "Your ward fades.",
+    "Message4": "{0}'s ward fades.",
+    "InstrumentRequirement": 0,
+    "SpellGroup": 79331,
+    "EffectGroup": 0,
+    "SubSpellID": 0,
+    "MoveCast": 0,
+    "Uninterruptible": 0,
+    "IsFocus": 0,
+    "SharedTimerGroup": 0,
+    "IsPrimary": 0,
+    "IsSecondary": 0,
+    "AllowBolt": 0,
+    "PackageID": "class-audit-1113",
+    "TooltipId": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Spell_ID": "class-audit-1113-79334"
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77717",
+   "op": "update",
+   "before": {
+    "SubSpellID": 0
+   },
+   "after": {
+    "SubSpellID": 79334
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79335",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 79335,
+    "ClientEffect": 3919,
+    "Icon": 3919,
+    "Name": "Warding Tribute",
+    "Description": "Reduces all damage taken by 10% for 10 seconds.",
+    "Target": "Group",
+    "Range": 1875,
+    "Power": 0,
+    "CastTime": 0,
+    "Damage": 0.0,
+    "DamageType": 0,
+    "Type": "DamageReduction",
+    "Duration": 10,
+    "Frequency": 0,
+    "Pulse": 0,
+    "PulsePower": 0,
+    "Radius": 0,
+    "RecastDelay": 60,
+    "ResurrectHealth": 0,
+    "ResurrectMana": 0,
+    "Value": 10,
+    "Concentration": 0,
+    "LifeDrainReturn": 0,
+    "AmnesiaChance": 0,
+    "Message1": "You are warded from harm.",
+    "Message2": "{0} is warded from harm.",
+    "Message3": "Your ward fades.",
+    "Message4": "{0}'s ward fades.",
+    "InstrumentRequirement": 0,
+    "SpellGroup": 79331,
+    "EffectGroup": 0,
+    "SubSpellID": 0,
+    "MoveCast": 0,
+    "Uninterruptible": 0,
+    "IsFocus": 0,
+    "SharedTimerGroup": 0,
+    "IsPrimary": 0,
+    "IsSecondary": 0,
+    "AllowBolt": 0,
+    "PackageID": "class-audit-1113",
+    "TooltipId": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Spell_ID": "class-audit-1113-79335"
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77718",
+   "op": "update",
+   "before": {
+    "SubSpellID": 0
+   },
+   "after": {
+    "SubSpellID": 79335
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-vampiir-test-v1-69027",
+   "op": "update",
+   "before": {
+    "Value": 5.0,
+    "ResurrectMana": 0
+   },
+   "after": {
+    "Value": 10,
+    "ResurrectMana": 5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-vampiir-test-v1-69028",
+   "op": "update",
+   "before": {
+    "Value": 10.0,
+    "ResurrectMana": 0
+   },
+   "after": {
+    "Value": 20,
+    "ResurrectMana": 10
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-vampiir-test-v1-69029",
+   "op": "update",
+   "before": {
+    "Value": 15.0,
+    "ResurrectMana": 0
+   },
+   "after": {
+    "Value": 30,
+    "ResurrectMana": 15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-vampiir-test-v1-69030",
+   "op": "update",
+   "before": {
+    "Value": 25.0,
+    "ResurrectMana": 0
+   },
+   "after": {
+    "Value": 50,
+    "ResurrectMana": 25
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-vampiir-test-v1-69031",
+   "op": "update",
+   "before": {
+    "Value": 30.0,
+    "ResurrectMana": 0
+   },
+   "after": {
+    "Value": 60,
+    "ResurrectMana": 30
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79630",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 79630,
+    "ClientEffect": 10621,
+    "Icon": 10621,
+    "Name": "Hindered",
+    "Description": "Reduces the target's movement speed by 75% for 15 seconds.",
+    "Target": "Enemy",
+    "Range": 350,
+    "Power": 0,
+    "CastTime": 0.0,
+    "Damage": 0.0,
+    "DamageType": 14,
+    "Type": "StyleSpeedDecrease",
+    "Duration": 15,
+    "Frequency": 0,
+    "Pulse": 0,
+    "PulsePower": 0,
+    "Radius": 0,
+    "RecastDelay": 0,
+    "ResurrectHealth": 0,
+    "ResurrectMana": 0,
+    "Value": 75,
+    "Concentration": 0,
+    "LifeDrainReturn": 0,
+    "AmnesiaChance": 0,
+    "Message1": "Your movement is slowed!",
+    "Message2": "{0} begins moving more slowly!",
+    "Message3": "You can move normally again.",
+    "Message4": "{0} can move normally again.",
+    "InstrumentRequirement": 0,
+    "SpellGroup": 79630,
+    "EffectGroup": 67810,
+    "SubSpellID": 0,
+    "MoveCast": 0,
+    "Uninterruptible": 0,
+    "IsFocus": 0,
+    "SharedTimerGroup": 0,
+    "IsPrimary": 0,
+    "IsSecondary": 0,
+    "AllowBolt": 0,
+    "PackageID": "class-audit-1113",
+    "TooltipId": 32010,
+    "LastTimeRowUpdated": "2026-11-13 00:00:00",
+    "Spell_ID": "class-audit-1113-79630"
+   }
+  },
+  {
+   "table": "StyleXSpell",
+   "key": "local-mauler-test-v1-style-62-4010",
+   "op": "update",
+   "before": {
+    "SpellID": 67810
+   },
+   "after": {
+    "SpellID": 79630
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79631",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 79631,
+    "ClientEffect": 10621,
+    "Icon": 10621,
+    "Name": "Cross",
+    "Description": "Reduces the target's movement speed by 60% for 10 seconds.",
+    "Target": "Enemy",
+    "Range": 350,
+    "Power": 0,
+    "CastTime": 0.0,
+    "Damage": 0.0,
+    "DamageType": 14,
+    "Type": "StyleSpeedDecrease",
+    "Duration": 10,
+    "Frequency": 0,
+    "Pulse": 0,
+    "PulsePower": 0,
+    "Radius": 350,
+    "RecastDelay": 0,
+    "ResurrectHealth": 0,
+    "ResurrectMana": 0,
+    "Value": 60,
+    "Concentration": 0,
+    "LifeDrainReturn": 0,
+    "AmnesiaChance": 0,
+    "Message1": "Your movement is slowed!",
+    "Message2": "{0} begins moving more slowly!",
+    "Message3": "You can move normally again.",
+    "Message4": "{0} can move normally again.",
+    "InstrumentRequirement": 0,
+    "SpellGroup": 79631,
+    "EffectGroup": 67813,
+    "SubSpellID": 0,
+    "MoveCast": 0,
+    "Uninterruptible": 0,
+    "IsFocus": 0,
+    "SharedTimerGroup": 0,
+    "IsPrimary": 0,
+    "IsSecondary": 0,
+    "AllowBolt": 0,
+    "PackageID": "class-audit-1113",
+    "TooltipId": 32013,
+    "LastTimeRowUpdated": "2026-11-13 00:00:00",
+    "Spell_ID": "class-audit-1113-79631"
+   }
+  },
+  {
+   "table": "StyleXSpell",
+   "key": "local-mauler-test-v1-style-62-4013",
+   "op": "update",
+   "before": {
+    "SpellID": 67813
+   },
+   "after": {
+    "SpellID": 79631
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79615",
+   "op": "update",
+   "before": {
+    "Duration": 10,
+    "Description": "Reduces the target's movement speed by 50% for 10 seconds."
+   },
+   "after": {
+    "Duration": 15,
+    "Description": "Reduces the target's movement speed by 50% for 15 seconds."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77682",
+   "op": "update",
+   "before": {
+    "Duration": 1200
+   },
+   "after": {
+    "Duration": 65535
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77683",
+   "op": "update",
+   "before": {
+    "Duration": 1200
+   },
+   "after": {
+    "Duration": 65535
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1875,
+   "op": "delete",
+   "before": {
+    "StyleID": 1875,
+    "ID": 4019,
+    "ClassId": 62,
+    "Name": "Rescue",
+    "SpecKeyName": "Mauler Staff",
+    "SpecLevelRequirement": 6,
+    "Icon": 498,
+    "EnduranceCost": 10,
+    "StealthRequirement": 0,
+    "OpeningRequirementType": 0,
+    "OpeningRequirementValue": 0,
+    "AttackResultRequirement": 0,
+    "WeaponTypeRequirement": 28,
+    "GrowthOffset": 0.0,
+    "GrowthRate": 0.8,
+    "BonusToHit": 15,
+    "BonusToDefense": 5,
+    "TwoHandAnimation": 498,
+    "RandomProc": 0,
+    "ArmorHitLocation": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   },
+   "after": {}
+  },
+  {
+   "table": "StyleXSpell",
+   "key": "local-mauler-test-v1-style-62-4019",
+   "op": "delete",
+   "before": {
+    "SpellID": 67819,
+    "ClassID": 62,
+    "StyleID": 4019,
+    "Chance": 100,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "StyleXSpell_ID": "local-mauler-test-v1-style-62-4019"
+   },
+   "after": {}
+  },
+  {
+   "table": "Style",
+   "key": 1884,
+   "op": "delete",
+   "before": {
+    "StyleID": 1884,
+    "ID": 4022,
+    "ClassId": 62,
+    "Name": "Subterfuge",
+    "SpecKeyName": "Mauler Staff",
+    "SpecLevelRequirement": 12,
+    "Icon": 501,
+    "EnduranceCost": 10,
+    "StealthRequirement": 0,
+    "OpeningRequirementType": 0,
+    "OpeningRequirementValue": 0,
+    "AttackResultRequirement": 0,
+    "WeaponTypeRequirement": 28,
+    "GrowthOffset": 0.0,
+    "GrowthRate": 0.0,
+    "BonusToHit": 10,
+    "BonusToDefense": 15,
+    "TwoHandAnimation": 501,
+    "RandomProc": 0,
+    "ArmorHitLocation": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   },
+   "after": {}
+  },
+  {
+   "table": "StyleXSpell",
+   "key": "local-mauler-test-v1-style-62-4022",
+   "op": "delete",
+   "before": {
+    "SpellID": 67822,
+    "ClassID": 62,
+    "StyleID": 4022,
+    "Chance": 100,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "StyleXSpell_ID": "local-mauler-test-v1-style-62-4022"
+   },
+   "after": {}
+  },
+  {
+   "table": "Style",
+   "key": 1890,
+   "op": "delete",
+   "before": {
+    "StyleID": 1890,
+    "ID": 4024,
+    "ClassId": 62,
+    "Name": "Smelting Blow",
+    "SpecKeyName": "Mauler Staff",
+    "SpecLevelRequirement": 18,
+    "Icon": 503,
+    "EnduranceCost": 5,
+    "StealthRequirement": 0,
+    "OpeningRequirementType": 0,
+    "OpeningRequirementValue": 4020,
+    "AttackResultRequirement": 7,
+    "WeaponTypeRequirement": 28,
+    "GrowthOffset": 0.0,
+    "GrowthRate": 0.5,
+    "BonusToHit": 15,
+    "BonusToDefense": 0,
+    "TwoHandAnimation": 503,
+    "RandomProc": 0,
+    "ArmorHitLocation": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   },
+   "after": {}
+  },
+  {
+   "table": "StyleXSpell",
+   "key": "local-mauler-test-v1-style-62-4024",
+   "op": "delete",
+   "before": {
+    "SpellID": 67824,
+    "ClassID": 62,
+    "StyleID": 4024,
+    "Chance": 100,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "StyleXSpell_ID": "local-mauler-test-v1-style-62-4024"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Regrowth Warden Spec_CNS1",
+   "op": "delete",
+   "before": {
+    "LineName": "Regrowth Warden Spec",
+    "SpellID": 14382,
+    "Level": 20,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Regrowth Warden Spec_CNS1"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Regrowth Warden Spec_CNS2",
+   "op": "delete",
+   "before": {
+    "LineName": "Regrowth Warden Spec",
+    "SpellID": 14383,
+    "Level": 35,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Regrowth Warden Spec_CNS2"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Regrowth Druid Spec_CNS1",
+   "op": "delete",
+   "before": {
+    "LineName": "Regrowth Druid Spec",
+    "SpellID": 14382,
+    "Level": 20,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Regrowth Druid Spec_CNS1"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Regrowth Druid Spec_CNS2",
+   "op": "delete",
+   "before": {
+    "LineName": "Regrowth Druid Spec",
+    "SpellID": 14383,
+    "Level": 35,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Regrowth Druid Spec_CNS2"
+   },
+   "after": {}
+  },
+  {
+   "table": "Style",
+   "key": 981,
+   "op": "update",
+   "before": {
+    "OpeningRequirementType": 0,
+    "OpeningRequirementValue": 299,
+    "AttackResultRequirement": 7
+   },
+   "after": {
+    "OpeningRequirementType": 2,
+    "OpeningRequirementValue": 0,
+    "AttackResultRequirement": 0
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

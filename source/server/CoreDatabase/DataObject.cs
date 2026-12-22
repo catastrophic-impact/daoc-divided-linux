@@ -12,7 +12,6 @@ namespace DOL.Database
         private DataObject _snapshot;
         private bool _allowAdd = true;
         private bool _allowDelete = true;
-        private DateTime _lastTimeRowUpdated;
         private string _objectId;
         private int? _cachedHash;
 
@@ -55,12 +54,9 @@ namespace DOL.Database
         [Browsable(false)]
         public virtual bool IsDeleted { get; set; }
 
+        // OpenDAoC-Core 19123fffd: reading a dirty row must not change its timestamp.
         [DataElement(AllowDbNull = false, Index = false)]
-        public DateTime LastTimeRowUpdated
-        {
-            get => Dirty ? DateTime.UtcNow : _lastTimeRowUpdated;
-            set => _lastTimeRowUpdated = value;
-        }
+        public DateTime LastTimeRowUpdated { get; set; }
 
         protected DataObject()
         {
@@ -91,36 +87,63 @@ namespace DOL.Database
             if (!saved.IsPersisted || saved.Dirty || saved.IsDeleted) return;
             _snapshot = saved._snapshot ?? (DataObject)saved.MemberwiseClone();
             _snapshot._snapshot = null;
+            // The detached copy was stamped when it was written; only the save path sets this column, so carrying it
+            // over cannot hide an actor change, and the next flush does not rewrite the row for the stamp alone.
+            LastTimeRowUpdated = _snapshot.LastTimeRowUpdated;
+        }
+
+        // Bind parameters from this copy. A live bot may change again while subsequent rows are saved.
+        internal DataObject CaptureUpdate()
+        {
+            return (DataObject)MemberwiseClone();
+        }
+
+        internal void AcceptUpdate(DataObject written, DataTableHandler table)
+        {
+            written._snapshot = null;
+            written.Dirty = false;
+            _snapshot = written;
+            LastTimeRowUpdated = written.LastTimeRowUpdated;
+
+            // Keep a later edit pending for the next flush, relative to the values actually committed.
+            Dirty = false;
+            foreach (ElementBinding binding in table.UpdateElementBindings)
+            {
+                if (!Equals(binding.GetValue(this), binding.GetValue(written)))
+                {
+                    Dirty = true;
+                    break;
+                }
+            }
         }
 
         public List<ElementBinding> GetDirtyBindings(DataTableHandler tableHandler)
         {
             // If there's no snapshot, we can't know what changed.
             if (_snapshot == null)
-                return tableHandler.FieldElementBindings.Where(Predicate).ToList();
+                return tableHandler.UpdateElementBindings.ToList();
 
             List<ElementBinding> dirtyBindings = new();
 
-            // Iterate through all columns that can be part of an UPDATE statement.
-            foreach (ElementBinding binding in tableHandler.FieldElementBindings.Where(bind => bind.PrimaryKey == null && bind.ReadOnly == null))
+            foreach (ElementBinding binding in tableHandler.UpdateElementBindings)
             {
-                if (!Predicate(binding))
+                if (ReferenceEquals(binding, tableHandler.LastUpdatedBinding))
                     continue;
 
                 object currentValue = binding.GetValue(this);
                 object originalValue = binding.GetValue(_snapshot);
 
-                // If the values are not equal, this property is dirty.
-                if (!Equals(currentValue, originalValue))
+                // A reusable item's live and snapshot getters both count down with the clock.
+                // Persist its remaining cooldown even when the two computed values agree.
+                if (!Equals(currentValue, originalValue) ||
+                    (binding.ColumnName == nameof(DbInventoryItem.Cooldown) && this is DbInventoryItem item && item.CanUseEvery > 0))
                     dirtyBindings.Add(binding);
             }
 
-            return dirtyBindings;
+            if (dirtyBindings.Count > 0 && tableHandler.LastUpdatedBinding != null)
+                dirtyBindings.Add(tableHandler.LastUpdatedBinding);
 
-            static bool Predicate(ElementBinding binding)
-            {
-                return binding.PrimaryKey == null && binding.ReadOnly == null;
-            }
+            return dirtyBindings;
         }
 
         public object Clone()

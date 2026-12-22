@@ -1,0 +1,254 @@
+{
+ "zone": "The Ritual Hall",
+ "floor_points": 469,
+ "spots": 81,
+ "spawns": 26,
+ "bosses": [
+  "Aegina",
+  "Omzig"
+ ],
+ "unplaced": [
+  "Keltoi Reborn"
+ ],
+ "deepest_walk": 19284,
+ "spawn_list": [
+  {
+   "name": "Gremlin",
+   "at": [
+    41088,
+    33600,
+    15936
+   ],
+   "walk": 347
+  },
+  {
+   "name": "Gremlin",
+   "at": [
+    41280,
+    33216,
+    15938
+   ],
+   "walk": 755
+  },
+  {
+   "name": "Gremlin",
+   "at": [
+    39936,
+    34176,
+    15968
+   ],
+   "walk": 1192
+  },
+  {
+   "name": "Gremlin",
+   "at": [
+    41280,
+    32256,
+    16001
+   ],
+   "walk": 1773
+  },
+  {
+   "name": "Keltoi Initiate",
+   "at": [
+    41664,
+    32064,
+    16007
+   ],
+   "walk": 2257
+  },
+  {
+   "name": "Keltoi Initiate",
+   "at": [
+    39754,
+    31915,
+    16246
+   ],
+   "walk": 3057
+  },
+  {
+   "name": "Keltoi Initiate",
+   "at": [
+    39360,
+    31680,
+    16266
+   ],
+   "walk": 3558
+  },
+  {
+   "name": "Keltoi Initiate",
+   "at": [
+    39011,
+    31057,
+    16259
+   ],
+   "walk": 5042
+  },
+  {
+   "name": "Keltoi Eremite",
+   "at": [
+    38784,
+    29952,
+    16258
+   ],
+   "walk": 5995
+  },
+  {
+   "name": "Keltoi Eremite",
+   "at": [
+    38400,
+    29376,
+    16272
+   ],
+   "walk": 6988
+  },
+  {
+   "name": "Keltoi Eremite",
+   "at": [
+    38208,
+    30528,
+    16233
+   ],
+   "walk": 8359
+  },
+  {
+   "name": "Keltoi Eremite",
+   "at": [
+    38016,
+    31488,
+    16262
+   ],
+   "walk": 9302
+  },
+  {
+   "name": "Keltoi Visionary",
+   "at": [
+    36864,
+    30912,
+    16261
+   ],
+   "walk": 10064
+  },
+  {
+   "name": "Keltoi Visionary",
+   "at": [
+    37587,
+    32814,
+    16252
+   ],
+   "walk": 10788
+  },
+  {
+   "name": "Keltoi Visionary",
+   "at": [
+    36672,
+    32832,
+    16233
+   ],
+   "walk": 11674
+  },
+  {
+   "name": "Keltoi Visionary",
+   "at": [
+    35904,
+    32832,
+    16270
+   ],
+   "walk": 12445
+  },
+  {
+   "name": "Keltoi Banisher",
+   "at": [
+    34995,
+    32401,
+    16147
+   ],
+   "walk": 13683
+  },
+  {
+   "name": "Keltoi Banisher",
+   "at": [
+    33984,
+    31872,
+    16000
+   ],
+   "walk": 15040
+  },
+  {
+   "name": "Keltoi Banisher",
+   "at": [
+    32832,
+    32064,
+    16000
+   ],
+   "walk": 16121
+  },
+  {
+   "name": "Keltoi Banisher",
+   "at": [
+    32205,
+    31915,
+    16006
+   ],
+   "walk": 16784
+  },
+  {
+   "name": "Keltoi Recluse",
+   "at": [
+    33024,
+    33611,
+    16000
+   ],
+   "walk": 17232
+  },
+  {
+   "name": "Keltoi Recluse",
+   "at": [
+    32640,
+    33792,
+    16066
+   ],
+   "walk": 17582
+  },
+  {
+   "name": "Keltoi Recluse",
+   "at": [
+    33792,
+    34752,
+    16000
+   ],
+   "walk": 17851
+  },
+  {
+   "name": "Keltoi Recluse",
+   "at": [
+    33984,
+    35136,
+    16000
+   ],
+   "walk": 18255
+  },
+  {
+   "name": "Aegina",
+   "boss": true,
+   "level": 26,
+   "at": [
+    31296,
+    34368,
+    15907
+   ],
+   "walk": 19225
+  },
+  {
+   "name": "Omzig",
+   "boss": true,
+   "level": 24,
+   "at": [
+    31488,
+    33792,
+    15899
+   ],
+   "walk": 19284
+  }
+ ]
+}

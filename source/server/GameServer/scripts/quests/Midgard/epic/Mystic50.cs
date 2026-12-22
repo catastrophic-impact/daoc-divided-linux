@@ -120,7 +120,7 @@ namespace DOL.GS.Quests.Midgard
 
 			if (npcs.Length > 0)
 				foreach (GameNPC npc in npcs)
-					if (DOL.GS.Quests.QuestNpcPlacement.IsAt(npc, 100, 802818, 727413))
+					if (DOL.GS.Quests.QuestNpcPlacement.IsAt(npc, 100, 803559, 723329))
 					{
 						Danica = npc;
 						break;

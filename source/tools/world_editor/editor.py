@@ -32,9 +32,18 @@ HERE = Path(__file__).resolve().parent
 FROZEN = getattr(sys, 'frozen', False)          # the packaged WorldWorkshop.exe (app.py)
 TOOLS = HERE.parent
 REPO = TOOLS.parents[1]
-# Run from a git worktree (Source/.claude/worktrees/<name>), the tools still work on the main checkout's installs,
-# build outputs and workspace folders, which are not in Git (setup review 2026-11-06).
-DATA_REPO = REPO.parents[2] if REPO.parent.name == 'worktrees' and REPO.parent.parent.name == '.claude' else REPO
+def data_repo(repo):
+    """Resolve linked worktrees regardless of where the assistant created them."""
+    marker = repo / '.git'
+    if not FROZEN and marker.is_file():
+        prefix, _, path = marker.read_text(encoding='utf-8').strip().partition(':')
+        gitdir = (repo / path.strip()).resolve()
+        if prefix == 'gitdir' and gitdir.parent.name == 'worktrees' and gitdir.parent.parent.name == '.git':
+            return gitdir.parents[2]
+    return repo
+
+
+DATA_REPO = data_repo(REPO)
 WORKSPACE = DATA_REPO.parent
 sys.path.insert(0, str(REPO / 'source/new-client/pipeline'))
 sys.path.insert(0, str(TOOLS))
@@ -61,7 +70,8 @@ KEYS = {'Mob': 'Mob_ID', 'WorldObject': 'WorldObject_ID', 'Door': 'Door_ID', 'Zo
 # Player saves (accounts, characters, inventories, houses, guilds, bots) are never listed.
 DATA_TABLES = {
     'World': ['Mob', 'WorldObject', 'Door', 'Zones', 'Regions', 'Area', 'BindPoint', 'ZonePoint', 'Teleport',
-              'JumpPoint', 'StartupLocation', 'Path', 'PathPoints', 'Keep', 'KeepPosition', 'Relic', 'Battleground'],
+              'JumpPoint', 'StartupLocation', 'Path', 'PathPoints', 'Keep', 'KeepComponent', 'KeepPosition',
+              'KeepHookPoint', 'Relic', 'Battleground'],
     'NPCs': ['NpcTemplate', 'NPCEquipment', 'MobXAmbientBehaviour', 'Faction', 'LinkedFaction'],
     'Items & loot': ['ItemTemplate', 'MerchantItem', 'LootTemplate', 'MobXLootTemplate', 'LootGenerator', 'LootOTD',
                      'MobDropTemplate', 'DropTemplateXItemTemplate', 'StarterEquipment', 'Salvage', 'SalvageYield',
@@ -996,7 +1006,7 @@ class Editor:
         if patch.get('clientWorld') != self.world_fingerprint(fresh=True):
             raise ValueError('Patch uses a different client world. Synchronize the client world or choose the correct profile first.')
 
-    def conflicts(self, con, changes):
+    def conflicts(self, con, changes, *, capture_deletes=False):
         present = self.present_tables(con)
         for c in changes:
             key = self.schema[c['table']]['key']
@@ -1008,10 +1018,18 @@ class Editor:
                     raise ValueError(f'Conflict: {c["table"]} {c["key"]} already exists. Nothing applied.')
             elif row is None or any(row[k] != v for k, v in c['before'].items()):
                 raise ValueError(f'Conflict: {c["table"]} {c["key"]} changed since this edit was prepared. Nothing applied.')
+            elif capture_deletes and c.get('op') == 'delete':
+                # An imported patch can provide only the key or a subset of columns. Store the
+                # exact row under the same write reservation so Undo also restores omitted fields.
+                c['before'] = dict(row)
 
-    def apply(self, patch):
+    def apply(self, patch, *, undo_of=None):
         with self.lock:
             self.check_patch(patch)
+            patch = dict(patch, changes=[dict(c) for c in patch['changes']])
+            patch.pop('undoOf', None)
+            if undo_of:
+                patch['undoOf'] = undo_of
             ensure_closed([self.db.parent.parent / 'server', self.client])
             folder = self.state / 'backups' / (datetime.now().strftime('%Y%m%d-%H%M%S-') + uuid.uuid4().hex[:8])
             folder.mkdir(parents=True)
@@ -1022,11 +1040,13 @@ class Editor:
                     for table in {c['table'] for c in patch['changes']} & set(VIRTUAL_TABLES):
                         for ddl in VIRTUAL_TABLES[table]:
                             con.execute(ddl)
-                    self.conflicts(con, patch['changes'])
+                    self.conflicts(con, patch['changes'], capture_deletes=True)
                     # Hold the write reservation throughout snapshot and edits; other writers cannot race.
                     with closing(connect(self.db)) as src, closing(sqlite3.connect(folder / 'world-before.db')) as dst:
                         src.backup(dst)
                     (folder / 'patch.json').write_text(json.dumps(patch, indent=2), encoding='utf-8')
+                    if undo_of:
+                        (folder / 'undo-of.txt').write_text(undo_of, encoding='utf-8')
                     for c in patch['changes']:
                         table, key, op = c['table'], self.schema[c['table']]['key'], c.get('op', 'update')
                         if op == 'insert':
@@ -1053,12 +1073,22 @@ class Editor:
         folder = self.state / 'backups' / backup_id
         if not (folder / 'applied.txt').is_file():
             raise ValueError('Backup is not an applied editor patch')
-        patch = json.loads((folder / 'patch.json').read_text())
+        patch = json.loads((folder / 'patch.json').read_text(encoding='utf-8'))
         for c in patch['changes']:
+            # Older imported deletes can lack fields. Never synthesize missing data from defaults.
+            if c.get('op') == 'delete' and set(c['before']) != set(self.schema[c['table']]['columns']):
+                key = self.schema[c['table']]['key']
+                if not (folder / 'world-before.db').is_file():
+                    raise ValueError('Incomplete original row. Restore requires this patch’s database snapshot.')
+                with closing(connect(folder / 'world-before.db')) as con:
+                    original = con.execute(f'SELECT * FROM "{c["table"]}" WHERE "{key}"=?', (c['key'],)).fetchone()
+                if original is None or set(original.keys()) != set(self.schema[c['table']]['columns']):
+                    raise ValueError('The original row cannot be recovered from this snapshot.')
+                c['before'] = dict(original)
             c['before'], c['after'] = c['after'], c['before']
             c['op'] = {'insert': 'delete', 'delete': 'insert'}.get(c.get('op'), 'update')
         # Row-wise rollback preserves character progress and unrelated later edits.
-        return self.apply(patch)
+        return self.apply(patch, undo_of=backup_id)
 
     def compare(self, target_id):
         if target_id not in self.targets:
@@ -1115,6 +1145,7 @@ class Handler(BaseHTTPRequestHandler):
                 q = parse_qs(url.query)
                 if url.path == '/api/config':
                     self.send({'database': str(self.editor.db), 'client': str(self.editor.client),
+                               'devHub': not FROZEN and (WORKSPACE / 'DevKit/dr.cmd').is_file(),
                                'targets': self.editor.targets and {k: str(v) for k,v in self.editor.targets.items()},
                                'fields': FIELDS, 'zones': self.editor.zones(), 'schema': self.editor.schema,
                                'layers': {t: l for t, l in LAYERS.items() if t in self.editor.schema},

@@ -238,6 +238,32 @@ public class UT_AutonomousSummonPolicy
         Assert.That(next, Is.Zero);
     }
 
+    // DR-627: /spawn Animists planted nothing (and summoned no pet) in fights inside a town circle, and the main pet,
+    // a normal pet since the owner's rule of 2026-11-12, was refused in towns like a turret.
+    [Test] public void MainPetIsNeverRefusedForATownButTurretsAre()
+    {
+        var bot = Owner();
+        var turret = new Spell(new DbSpell { Type = eSpellType.SummonAnimistFnF.ToString(), Radius = 350, Target = "Self" }, 20);
+        var mobileMain = new Spell(new DbSpell { Type = eSpellType.SummonAnimistPet.ToString(), Target = "Self",
+            DamageType = DOL.GS.Spells.SummonAnimistMainPet.MobilePetDamageType }, 20);
+        var plantedMain = new Spell(new DbSpell { Type = eSpellType.SummonAnimistPet.ToString(), Target = "Self", DamageType = 0 }, 20);
+        Assert.That(BotAnimistPolicy.IsPlantedSummon(turret), Is.True);
+        Assert.That(BotAnimistPolicy.IsPlantedSummon(plantedMain), Is.True);
+        Assert.That(BotAnimistPolicy.IsPlantedSummon(mobileMain), Is.False, "A walking main pet is not planted");
+        bot.CurrentRegion = (Region)RuntimeHelpers.GetUninitializedObject(typeof(CapitalRegion));
+        Assert.That(BotAnimistPolicy.MayPlant(bot, turret), Is.False);
+        Assert.That(BotAnimistPolicy.MayPlant(bot, plantedMain), Is.False);
+        Assert.That(BotAnimistPolicy.MayPlant(bot, mobileMain), Is.True, "Summoned like a Spiritmaster pet, even in a capital");
+        bot.CurrentRegion = null;
+    }
+
+    [TestCase(true, false, false, true, TestName = "Capital: no turret for anyone")]
+    [TestCase(false, true, true, true, TestName = "Gamebot on its own in a town: no turret (idle break)")]
+    [TestCase(false, false, true, false, TestName = "Companion or player-led gamebot in a town fight: plants")]
+    [TestCase(false, true, false, false, TestName = "Gamebot in the field: plants")]
+    public void TurretTownRule(bool capital, bool independentGamebot, bool inTown, bool banned) =>
+        Assert.That(BotAnimistPolicy.TurretsBanned(capital, independentGamebot, () => inTown), Is.EqualTo(banned));
+
     [TestCase("moving")] [TestCase("stable")] [TestCase("return")] [TestCase("sitting")]
     public void TravelAndRestNeverPlantEvenWhenTargetIsHostile(string mode)
     {

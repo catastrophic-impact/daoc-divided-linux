@@ -1,0 +1,388 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-04T22:28:33.837314+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ItemTemplate",
+   "key": "arcanite_fortified_fist_wrap_hib",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 51
+   },
+   "after": {
+    "LevelRequirement": 50
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "arcanite_fortified_hand_wrap_hib",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 51
+   },
+   "after": {
+    "LevelRequirement": 50
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "arcanite_toughened_hand_wrap_hib",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 51
+   },
+   "after": {
+    "LevelRequirement": 50
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "arcanium_fortified_fist_wrap",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 51
+   },
+   "after": {
+    "LevelRequirement": 50
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "arcanium_fortified_fist_wrap_mid",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 51
+   },
+   "after": {
+    "LevelRequirement": 50
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "arcanium_fortified_hand_wrap",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 51
+   },
+   "after": {
+    "LevelRequirement": 50
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "arcanium_fortified_hand_wrap_mid",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 51
+   },
+   "after": {
+    "LevelRequirement": 50
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "arcanium_toughened_hand_wrap",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 51
+   },
+   "after": {
+    "LevelRequirement": 50
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "arcanium_toughened_hand_wrap_mid",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 51
+   },
+   "after": {
+    "LevelRequirement": 50
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv33540",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 59
+   },
+   "after": {
+    "LevelRequirement": 50
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "elm_Bainshee_Staff_of_Shrieking",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "elm_Bainshee_Staff_of_the_Spectre",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "elm_Bainshee_Staff_of_Wailing",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "heartwood_Bainshee_Staff_of_Shrieking",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "heartwood_Bainshee_Staff_of_the_Spectre",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "heartwood_Bainshee_Staff_of_Wailing",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ironwood_Bainshee_Staff_of_Shrieking",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ironwood_Bainshee_Staff_of_the_Spectre",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ironwood_Bainshee_Staff_of_Wailing",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "oaken_Bainshee_Staff_of_Shrieking",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "oaken_Bainshee_Staff_of_the_Spectre",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "oaken_Bainshee_Staff_of_Wailing",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "runewood_Bainshee_Staff_of_Magic",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "runewood_Bainshee_Staff_of_Shrieking",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "runewood_Bainshee_Staff_of_the_Spectre",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "runewood_Bainshee_Staff_of_Wailing",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gatekeeper's_Large_Hammer",
+   "op": "update",
+   "before": {
+    "DPS_AF": 0,
+    "SPD_ABS": 58
+   },
+   "after": {
+    "DPS_AF": 162,
+    "SPD_ABS": 49
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Greater_Drakoran_Longsword",
+   "op": "update",
+   "before": {
+    "SPD_ABS": 0
+   },
+   "after": {
+    "SPD_ABS": 27
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gloves_of_Quickness",
+   "op": "update",
+   "before": {
+    "DPS_AF": 0,
+    "SPD_ABS": 0
+   },
+   "after": {
+    "DPS_AF": 34,
+    "SPD_ABS": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Regal_Wove_Boots",
+   "op": "update",
+   "before": {
+    "DPS_AF": 0
+   },
+   "after": {
+    "DPS_AF": 18
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Macabre_Leather_Leggings",
+   "op": "update",
+   "before": {
+    "DPS_AF": 0,
+    "SPD_ABS": 0
+   },
+   "after": {
+    "DPS_AF": 32,
+    "SPD_ABS": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Silvered_Faded_Silksteel_Sleeves",
+   "op": "update",
+   "before": {
+    "DPS_AF": 0
+   },
+   "after": {
+    "DPS_AF": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv20734",
+   "op": "update",
+   "before": {
+    "DPS_AF": 0
+   },
+   "after": {
+    "DPS_AF": 4
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Old_Noble's_Sleeves",
+   "op": "update",
+   "before": {
+    "Model": 0
+   },
+   "after": {
+    "Model": 425
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

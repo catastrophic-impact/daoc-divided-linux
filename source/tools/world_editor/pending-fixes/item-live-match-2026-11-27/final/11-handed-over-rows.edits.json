@@ -1,0 +1,44 @@
+[
+ {
+  "table": "ItemTemplate",
+  "key": "Chitinous_Joint",
+  "set": {
+   "Item_Type": 33
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_hib_bracer_of_valor_hib",
+  "set": {
+   "Item_Type": 33
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Rhodons_Bane",
+  "set": {
+   "Item_Type": 24
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Miner_Klins_Forgotten_Gem",
+  "set": {
+   "Item_Type": 24
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Chain_of_Cerberus",
+  "set": {
+   "Item_Type": 32
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Crackling_Ebony_Sunderer",
+  "set": {
+   "DPS_AF": 153
+  }
+ }
+]

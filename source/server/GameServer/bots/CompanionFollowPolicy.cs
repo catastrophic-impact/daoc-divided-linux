@@ -52,7 +52,7 @@ namespace DOL.GS
 
         public static bool WaitingForLeaderToStop(GameBot bot)
         {
-            if (!Applies(bot)) return false;
+            if (!Applies(bot) || PartyCamp.Holds(bot)) return false;
             var leader = bot.PlayerGroupLeader;
             return For(bot).Observe(new(leader.X, leader.Y, leader.Z), leader.IsMoving, GameLoop.GameLoopTime);
         }

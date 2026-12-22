@@ -502,7 +502,11 @@ namespace DOL.GS
 
             Stopwatch watch = Stopwatch.StartNew();
 
-            IEnumerable<DbInventoryItem> candidates = GetInitialCandidates(search);
+            // The Market Explorer sells from house consignment merchants only. Realm Exchange listings (owner lots
+            // 65001-65003) have no consignment merchant, so buying one here always failed (DR-161); they are bought
+            // at the Realm Exchange broker, which has its own search (FindExchangeItems).
+            IEnumerable<DbInventoryItem> candidates = GetInitialCandidates(search)
+                .Where(item => item != null && !RealmExchangeBroker.IsExchangeOwnerLot(item.OwnerLot));
             candidates = ApplyFilters(candidates, search);
             List<DbInventoryItem> items = candidates.Take(ServerProperties.Properties.MARKET_SEARCH_LIMIT).ToList();
 

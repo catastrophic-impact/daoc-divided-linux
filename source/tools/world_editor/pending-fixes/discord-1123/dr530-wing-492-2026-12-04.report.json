@@ -1,0 +1,226 @@
+{
+ "zone": "The Shattered Lands",
+ "floor_points": 1172,
+ "spots": 193,
+ "spawns": 22,
+ "bosses": [
+  "Ehrmynoch the Astral",
+  "High Astralist Ehrmynoch"
+ ],
+ "unplaced": [
+  "Ferocious Paragon",
+  "Ferocious Hero",
+  "Ferocious Master Marksman",
+  "Ferocious Bladesong",
+  "Ferocious Mind Weaver",
+  "Ferocious Seraph",
+  "Ferocious Archon",
+  "Ferocious Astralist",
+  "Mad Master Blade"
+ ],
+ "deepest_walk": 12170,
+ "spawn_list": [
+  {
+   "name": "Glashtin Whelp",
+   "at": [
+    30144,
+    39168,
+    18283
+   ],
+   "walk": 307
+  },
+  {
+   "name": "Glashtin Whelp",
+   "at": [
+    29772,
+    38195,
+    18324
+   ],
+   "walk": 1148
+  },
+  {
+   "name": "Glashtin Whelp",
+   "at": [
+    31675,
+    39179,
+    18331
+   ],
+   "walk": 1941
+  },
+  {
+   "name": "Glashtin Whelp",
+   "at": [
+    31981,
+    40173,
+    18333
+   ],
+   "walk": 2860
+  },
+  {
+   "name": "Snaggletooth Scrounger",
+   "at": [
+    28224,
+    40896,
+    18266
+   ],
+   "walk": 3418
+  },
+  {
+   "name": "Snaggletooth Scrounger",
+   "at": [
+    32640,
+    40704,
+    18270
+   ],
+   "walk": 3841
+  },
+  {
+   "name": "Snaggletooth Scrounger",
+   "at": [
+    27954,
+    41799,
+    18305
+   ],
+   "walk": 4388
+  },
+  {
+   "name": "Snaggletooth Scrounger",
+   "at": [
+    33408,
+    41280,
+    18272
+   ],
+   "walk": 4828
+  },
+  {
+   "name": "Surestrike Gargoyle",
+   "at": [
+    32256,
+    35328,
+    18285
+   ],
+   "walk": 5037
+  },
+  {
+   "name": "Surestrike Gargoyle",
+   "at": [
+    30913,
+    42435,
+    18306
+   ],
+   "walk": 5339
+  },
+  {
+   "name": "Surestrike Gargoyle",
+   "at": [
+    33600,
+    39360,
+    18264
+   ],
+   "walk": 5774
+  },
+  {
+   "name": "Surestrike Gargoyle",
+   "at": [
+    26112,
+    38976,
+    18328
+   ],
+   "walk": 6218
+  },
+  {
+   "name": "Ferocious Armigerant",
+   "at": [
+    29490,
+    43098,
+    18324
+   ],
+   "walk": 6579
+  },
+  {
+   "name": "Ferocious Armigerant",
+   "at": [
+    24384,
+    39552,
+    18265
+   ],
+   "walk": 7259
+  },
+  {
+   "name": "Ferocious Armigerant",
+   "at": [
+    24192,
+    39168,
+    18263
+   ],
+   "walk": 7686
+  },
+  {
+   "name": "Ferocious Armigerant",
+   "at": [
+    34895,
+    40131,
+    18356
+   ],
+   "walk": 8379
+  },
+  {
+   "name": "Ferocious Master Ranger",
+   "at": [
+    35712,
+    41088,
+    18307
+   ],
+   "walk": 8787
+  },
+  {
+   "name": "Ferocious Master Ranger",
+   "at": [
+    23424,
+    37056,
+    18273
+   ],
+   "walk": 9511
+  },
+  {
+   "name": "Ferocious Master Ranger",
+   "at": [
+    22937,
+    37101,
+    18324
+   ],
+   "walk": 10033
+  },
+  {
+   "name": "Ferocious Master Ranger",
+   "at": [
+    30249,
+    46547,
+    17623
+   ],
+   "walk": 10570
+  },
+  {
+   "name": "Ehrmynoch the Astral",
+   "boss": true,
+   "level": 58,
+   "at": [
+    30336,
+    48192,
+    17380
+   ],
+   "walk": 11981
+  },
+  {
+   "name": "High Astralist Ehrmynoch",
+   "boss": true,
+   "level": 58,
+   "at": [
+    29376,
+    48384,
+    17386
+   ],
+   "walk": 12170
+  }
+ ]
+}

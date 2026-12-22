@@ -25,7 +25,7 @@ namespace DOL.GS
 
         /// <summary>
         /// Whether a walk is scanned for PvE monsters: every walk of a bot on a PvE objective, and of a bot on an RvR
-        /// objective only its march to a keep (night 2026-11-04: levels 40-49 on frontier tours walked into purple camps).
+        /// objective on a meetup walk or march to a keep (night 2026-11-04: levels 40-49 on frontier tours walked into purple camps).
         /// </summary>
         public static bool ScansFor(bool rvrObjective, bool rvrTravel) => !rvrObjective || rvrTravel;
 

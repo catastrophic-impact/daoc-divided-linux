@@ -227,6 +227,22 @@ public static class AutonomousStableRoutePlanner
             : new RouteDecision(bestFirst, bestTrip, direct, bestHops, bestPrice);
     }
 
+    /// <summary>False means a boarding or landing check needs another turn. Only
+    /// a completed search with no choice should fall back to walking.</summary>
+    public static bool TrySelectRide(ref AutonomousTravelSearch pending, GameBot bot, Vector3 goal,
+        out Choice choice, IReadOnlySet<GameStableMaster> excluded = null, bool boundedMeetupApproach = false,
+        int? portalArrivalRadius = null)
+    {
+        // Keep exact corridor proofs while a nearby group goal moves. Always
+        // score the live goal, including the actual portal landing radius.
+        Vector3 key = pending != null && Vector3.DistanceSquared(pending.Goal, goal) <= 500 * 500
+            ? pending.Goal : goal;
+        return AutonomousTravelSearch.TryChoose(ref pending, bot, key,
+            () => portalArrivalRadius.HasValue
+                ? FindDirectRideToConnectedPortal(bot, goal, portalArrivalRadius.Value, excluded)
+                : FindBest(bot, goal, excluded, boundedMeetupApproach), out choice);
+    }
+
     public static Choice FindBest(GameBot bot, Vector3 goal, IReadOnlySet<GameStableMaster> excludedBoardingMasters = null,
         bool boundedMeetupApproach = false)
     {
@@ -278,22 +294,27 @@ public static class AutonomousStableRoutePlanner
             if (FirstBoardingFailures.WasRecentlyUnreachable(ProbeFor(candidates[index]), nowUtc))
                 (excluded ??= []).Add(index);
 
-        for (int attempt = 0; attempt < Math.Min(AutonomousStableBoardingFailureCache.MaximumNewProbesPerSearch,
-                 candidates.Count); attempt++)
+        // DR-682: if the second walk pauses, replay must still count the first
+        // failed walk against this search. Publish failures only on completion.
+        const int limit = AutonomousStableBoardingFailureCache.MaximumNewProbesPerSearch;
+        Span<AutonomousStableBoardingFailureCache.Probe> failed = stackalloc AutonomousStableBoardingFailureCache.Probe[limit];
+        int failures = 0;
+        Choice choice = null;
+        for (int attempt = 0; attempt < Math.Min(limit, candidates.Count); attempt++)
         {
             RouteDecision? decision = ChooseFirstLeg(
                 bot.X, bot.Y, goal.X, goal.Y, Math.Max(1, (int)bot.MaxSpeed), money, metrics, excluded);
             if (!decision.HasValue)
-                return null;
+                break;
 
             Candidate selected = candidates[decision.Value.FirstLegIndex];
             if (!CanWalkToFirstBoardingLeg(bot, selected.BoardingPoint))
             {
-                FirstBoardingFailures.RememberUnreachable(ProbeFor(selected), nowUtc);
+                failed[failures++] = ProbeFor(selected);
                 (excluded ??= []).Add(decision.Value.FirstLegIndex);
                 continue;
             }
-            return new Choice(
+            choice = new Choice(
                 selected.Master,
                 selected.Ticket,
                 CloneRoute(selected.Route),
@@ -305,8 +326,11 @@ public static class AutonomousStableRoutePlanner
                 decision.Value.PlannedPrice,
                 selected.BoardingPoint,
                 selected.InteractionPoint);
+            break;
         }
-        return null;
+        foreach (var probe in failed[..failures])
+            FirstBoardingFailures.RememberUnreachable(probe, nowUtc);
+        return choice;
     }
 
     /// <summary>
@@ -497,7 +521,7 @@ public static class AutonomousStableRoutePlanner
             if (!NetworkCache.TryGetValue(key, out cache) || cache.ExpiresUtc <= now)
             {
                 cache = new CandidateCache(now + NetworkCacheLifetime,
-                    BuildCandidates(bot.CurrentRegion, bot.Realm).ToArray());
+                    AutonomousTravelSearch.BuildShared(() => BuildCandidates(bot.CurrentRegion, bot.Realm).ToArray()));
                 NetworkCache[key] = cache;
             }
         }

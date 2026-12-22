@@ -153,6 +153,46 @@ namespace DOL.GS
             return Array.Empty<Zone>();
         }
 
+        private static int GoalCell(float coordinate) => (int)coordinate >> 11;
+
+        // A leader's predicted formation slot can change every think. Finish the crossing
+        // already in progress while it still belongs to the same zone-step cache cell.
+        // Corridor proofs themselves always use exact coordinates.
+        public static bool? PlanTravelStep(ref AutonomousTravelSearch pending, Region region, Zone from, Zone to,
+            Vector3 start, Vector3 goal, IPathfindingMgr nav, out AutonomousZoneBoundaryRouting.Step step,
+            out Vector3 plannedGoal, Func<Zone, bool> allowed = null,
+            AutonomousZoneBoundaryRouting.Step? previous = null,
+            [CallerMemberName] string caller = "", [CallerFilePath] string callerFile = "")
+        {
+            if (pending != null && pending.MatchesOrigin(nav, from, start) && to != null && Contains(to, pending.Goal) &&
+                GoalCell(goal.X) == GoalCell(pending.Goal.X) && GoalCell(goal.Y) == GoalCell(pending.Goal.Y))
+                goal = pending.Goal;
+            plannedGoal = goal;
+            AutonomousZoneBoundaryRouting.Step resolved = default;
+            bool? found = AutonomousTravelSearch.Run(ref pending, nav, from, start, goal, Plan);
+
+            bool Plan()
+            {
+                if (!TryNextStep(region, from, to, start, goal, nav, out resolved, allowed, caller, callerFile))
+                    return false;
+                if (previous is not { } last || !AutonomousZoneBoundaryRouting.IsReversal(last, resolved))
+                    return true;
+                // A repeated backtrack: look for a proven alternative for this actor
+                // only. Keep the original result and cycle recovery if there is none.
+                var work = AutonomousTravelSearch.For(nav);
+                work.AvoidReverseOf = last;
+                try
+                {
+                    if (TryNextStepCore(region, from, to, start, goal, nav, out var alternate, allowed))
+                        resolved = alternate;
+                }
+                finally { work.AvoidReverseOf = null; }
+                return true;
+            }
+            step = resolved;
+            return found;
+        }
+
         public static bool TryNextStep(Region region, Zone from, Zone to, Vector3 start, Vector3 goal,
             IPathfindingMgr nav, out AutonomousZoneBoundaryRouting.Step step, Func<Zone, bool> allowed = null,
             [System.Runtime.CompilerServices.CallerMemberName] string caller = "",
@@ -168,11 +208,13 @@ namespace DOL.GS
                 // spot, zone pair, goal area and allowed zones fail the same way for a while.
                 step = default;
                 if (region == null || from == null || to == null) return false;
+                if (AutonomousTravelSearch.For(nav)?.AvoidReverseOf != null)
+                    return TryNextStepCore(region, from, to, start, goal, nav, out step, allowed);
                 int allowedMask = 0;
                 if (allowed != null)
                     foreach (Zone zone in region.Zones) allowedMask = allowedMask * 31 + (allowed(zone) ? zone.ID : 0);
                 var key = (region.ID, from.ID, to.ID, (int)start.X >> 9, (int)start.Y >> 9, (int)start.Z >> 8,
-                    (int)goal.X >> 11, (int)goal.Y >> 11, allowedMask);
+                    GoalCell(goal.X), GoalCell(goal.Y), allowedMask);
                 long now = GameLoop.GameLoopTime;
                 if (FailedSteps.TryGetValue(key, out long until) && now < until) return false;
                 if (SolvedSteps.TryGetValue(key, out var solved) && now < solved.Until &&
@@ -278,7 +320,9 @@ namespace DOL.GS
             // A first border that failed in the seam pass for the same zone chain fails the same way
             // in the full pass (same start, goal, crossings and chain): it is skipped there.
             var failed = new HashSet<string>();
+            _goalOffItsGround = false;
             if (topology.SeamEdges != null && TryRoutes(topology, from, to, start, goal, nav, allowed, true, failed, out step)) return true;
+            if (_goalOffItsGround) { step = default; return false; } // DR-091: see TryRoutes
             return TryRoutes(topology, from, to, start, goal, nav, allowed, false, failed, out step);
         }
 
@@ -305,8 +349,16 @@ namespace DOL.GS
                 else if (grounded.Length >= 2 && grounded.Length <= 32 && TryGetSharedEdge(from, grounded[1], out Edge first))
                 {
                     string chain = string.Join(">", grounded.Select(z => z.ID));
+                    _goalOffItsGround = false;
                     if (nav.HasNavmesh(first.To) && TryEdgeStep(topology, first, grounded, start, goal, nav, out step)) return true;
                     failed.Add(chain);
+                    // DR-091: the goal zone is next and its ground does not reach the goal; any other chain starts by
+                    // turning back across a border.
+                    if (grounded.Length == 2 && _goalOffItsGround)
+                    {
+                        _probeTrace?.Add("  goal is off the ground every crossing reaches: no fallback chain");
+                        return false;
+                    }
                 }
             }
             var excluded = new HashSet<Edge>();
@@ -434,6 +486,7 @@ namespace DOL.GS
                 }
             }
             int preferred = candidates.Count;
+            int listedGoalMisses = 0, listedGoalReaches = 0;
             if (Resolve(edge.At(coordinate, start.Z), out var direct)) candidates.Add(direct);
             candidates.AddRange(Samples(topology, edge, start.Z, nav));
             _probeTrace?.Add($" edge {edge.From.ID}>{edge.To.ID} start={start} seams={preferred} candidates={candidates.Count}");
@@ -451,6 +504,8 @@ namespace DOL.GS
                 // With seam data an unlisted crossing takes the area of the listed point at the same
                 // spot: none means it is not on real ground, and passing through, its ground must
                 // continue along the zone chain. Checked first: data lookups, no corridor proofs.
+                if (AutonomousTravelSearch.For(nav)?.AvoidReverseOf is { } last &&
+                    AutonomousZoneBoundaryRouting.IsReversal(last, candidate)) continue;
                 if (AutonomousSeamCrossingQuarantine.IsQuarantined(topology.RegionId, candidate.Inside))
                 {
                     _probeTrace?.Add($"  {edge.From.ID}>{edge.To.ID} {(listed ? "seam" : "sample")} {candidate.Inside} benched (bots could not reach it)");
@@ -477,8 +532,10 @@ namespace DOL.GS
                     !HasCompleteCorridor(nav, edge.To, candidate.Outside, goal, listed))
                 {
                     _probeTrace?.Add($"  {edge.From.ID}>{edge.To.ID} {(listed ? "seam" : "sample")} {candidate.Outside} no corridor to goal");
+                    if (listed) listedGoalMisses++;
                     continue;
                 }
+                if (listed && Contains(edge.To, goal)) listedGoalReaches++;
                 // Passing through: the far side must also reach a crossing of the next zone on
                 // the way. With every client wall in the meshes a geometrically valid border
                 // sample can sit on a walled-off mountain shelf (Bri Leith and Camelot Hills
@@ -496,8 +553,21 @@ namespace DOL.GS
                 step = candidate;
                 return true;
             }
+            // DR-091: every listed (real-ground) crossing into the goal's zone that the bot can reach ends on ground that
+            // does not reach the goal: the goal itself is off that ground (a roof above an NPC, a muster point inside
+            // keep walls), not the crossing.
+            if (listedGoalMisses > 0 && listedGoalReaches == 0)
+                _goalOffItsGround = true;
             return false;
         }
+
+        /// <summary>
+        /// Set by <see cref="TryEdgeStep"/> when the final leg failed only because no crossing's far side reaches the goal.
+        /// Read by the route search: falling back to another zone chain then only walks the bot back across the border it
+        /// just crossed, and the next zone sends it forward again (DR-091: 60 cycles in 13 h on one rooftop goal above
+        /// the East Svealand armor merchant). Failing at once hands the goal to the normal goal-snap recovery.
+        /// </summary>
+        [ThreadStatic] private static bool _goalOffItsGround;
 
         private static bool Resolve(Edge edge, IPathfindingMgr nav, AutonomousZoneBoundaryRouting.Step raw,
             out AutonomousZoneBoundaryRouting.Step resolved) =>
@@ -683,7 +753,7 @@ namespace DOL.GS
             if (nav is RvrPlanningNavigation work)
                 return work.CompleteCorridor(zone, start, end, () => CalculateCompleteCorridor(nav, zone, start, end));
             if (nav is not LocalPathfindingMgr || zone == null)
-                return CalculateCompleteCorridor(nav, zone, start, end);
+                return HasDirectCorridor(nav, zone, start, end);
             // Detour's search can stop at a dead end on a long walk that first leads away from the
             // goal; the zone road graph (proven short legs) then still finds the real route, and the
             // bot mover follows the same roads (Pathfinder).
@@ -695,22 +765,27 @@ namespace DOL.GS
         {
             // Only the installed provider supplies door/mesh revision tracking.
             // No quantization: even a one-unit position change gets a real query.
-            if (nav is not LocalPathfindingMgr || zone == null)
+            var work = AutonomousTravelSearch.For(nav);
+            var cache = nav is LocalPathfindingMgr && zone != null ? AutonomousCorridorCache.For(zone) : null;
+            if (cache == null && work == null)
                 return CalculateCompleteCorridor(nav, zone, start, end);
-            long revision = NavigationGeometryRevision.Read(zone);
-            var key = new AutonomousCorridorCache.Key(start, end, revision);
-            var cache = AutonomousCorridorCache.For(zone);
-            if (cache.TryGet(key, out bool answer)) return answer;
-            answer = CalculateCompleteCorridor(nav, zone, start, end);
-            if (NavigationGeometryRevision.Read(zone) == revision) cache.Store(key, answer);
+            var key = new AutonomousCorridorCache.Key(start, end, NavigationGeometryRevision.Read(zone));
+            if (work != null && work.TryGet(zone, key, false, out bool answer)) return answer;
+            if (cache == null || !cache.TryGet(key, out answer))
+            {
+                answer = CalculateCompleteCorridor(nav, zone, start, end, work, key);
+                if (cache != null && NavigationGeometryRevision.Read(zone) == key.Revision) cache.Store(key, answer);
+            }
+            work?.Remember(zone, key, false, answer);
             return answer;
         }
 
-        private static bool CalculateCompleteCorridor(IPathfindingMgr nav, Zone zone, Vector3 start, Vector3 end)
+        private static bool CalculateCompleteCorridor(IPathfindingMgr nav, Zone zone, Vector3 start, Vector3 end,
+            AutonomousTravelSearch work = null, AutonomousCorridorCache.Key key = default)
         {
             long profiled = NavQueryProfile.Start();
             using var aiProfile = AiProfile.Scope(AiSystem.RouteCorridor); // AI_PROFILE: measures only
-            try { return CalculateCompleteCorridorCore(nav, zone, start, end, out _); }
+            try { return CalculateCompleteCorridorCore(nav, zone, start, end, out _, work, key); }
             finally { NavQueryProfile.Stop(NavQueryProfile.Kind.Corridor, profiled); }
         }
 
@@ -721,7 +796,8 @@ namespace DOL.GS
         public static float CorridorLength(IPathfindingMgr nav, Zone zone, Vector3 start, Vector3 end) =>
             CalculateCompleteCorridorCore(nav, zone, start, end, out float length) ? length : float.NaN;
 
-        private static bool CalculateCompleteCorridorCore(IPathfindingMgr nav, Zone zone, Vector3 start, Vector3 end, out float length)
+        private static bool CalculateCompleteCorridorCore(IPathfindingMgr nav, Zone zone, Vector3 start, Vector3 end, out float length,
+            AutonomousTravelSearch work = null, AutonomousCorridorCache.Key key = default)
         {
             length = 0;
             WrappedPathfindingNode[] nodes = ArrayPool<WrappedPathfindingNode>.Shared.Rent(512);
@@ -729,9 +805,11 @@ namespace DOL.GS
             {
                 Span<Vector3> visited = stackalloc Vector3[17];
                 visited[0] = start;
-                int visitedCount = 1;
-                for (int segment = 0; segment < 16; segment++)
+                int visitedCount = work?.Resume(zone, key, visited) ?? 1;
+                start = visited[visitedCount - 1];
+                for (int segment = visitedCount - 1; segment < 16; segment++)
                 {
+                    work?.BeforeQuery(zone, key, visited[..visitedCount]);
                     PathfindingResult result = nav.GetPathStraight(zone, start, end, nav.DefaultFilters, nodes);
                     if (result.NodeCount < 1 || result.NodeCount > nodes.Length) return false;
                     Vector3 last = nodes[result.NodeCount - 1].Position;

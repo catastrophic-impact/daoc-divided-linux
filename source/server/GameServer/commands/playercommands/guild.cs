@@ -1276,6 +1276,18 @@ namespace DOL.GS.Commands
 						client.Out.SendGuildLeaveCommand(client.Player, LanguageMgr.GetTranslation(client.Account.Language, "Scripts.Player.Guild.ConfirmLeave", client.Player.Guild.Name));
 						break;
 					}
+					// Your standing in a bot guild and what the next rank needs (AutonomousBotGuildPlayerRanks).
+					case "standing":
+					{
+						if (client.Player.Guild == null)
+						{
+							client.Out.SendMessage(LanguageMgr.GetTranslation(client.Account.Language, "Scripts.Player.Guild.NotMember"), eChatType.CT_System, eChatLoc.CL_SystemWindow);
+							return;
+						}
+						foreach (string line in AutonomousBotGuildPlayerRanks.StandingLines(client.Player))
+							client.Out.SendMessage(line, eChatType.CT_System, eChatLoc.CL_SystemWindow);
+						break;
+					}
 					case "promote":
 					{
 						if (client.Player.Guild == null)
@@ -2911,7 +2923,7 @@ namespace DOL.GS.Commands
 							client.Out.SendMessage(LanguageMgr.GetTranslation(client.Account.Language, "Scripts.Player.Guild.NoPrivileges"), eChatType.CT_System, eChatLoc.CL_SystemWindow);
 							return 1;
 						}
-						client.Player.Guild.GetRankByID(number).Release = reponse;
+						client.Player.Guild.GetRankByID(number).Dues = reponse;
 						client.Out.SendMessage(LanguageMgr.GetTranslation(client.Account.Language, "Scripts.Player.Guild.RankDuesSet", (reponse ? "enabled" : "disabled"), number.ToString()), eChatType.CT_Guild, eChatLoc.CL_SystemWindow);
 					}
 					break;
@@ -2922,7 +2934,7 @@ namespace DOL.GS.Commands
 							client.Out.SendMessage(LanguageMgr.GetTranslation(client.Account.Language, "Scripts.Player.Guild.NoPrivileges"), eChatType.CT_System, eChatLoc.CL_SystemWindow);
 							return 1;
 						}
-						client.Player.Guild.GetRankByID(number).Release = reponse;
+						client.Player.Guild.GetRankByID(number).Withdraw = reponse;
 						client.Out.SendMessage(LanguageMgr.GetTranslation(client.Account.Language, "Scripts.Player.Guild.RankWithdrawSet", (reponse ? "enabled" : "disabled"), number.ToString()), eChatType.CT_Guild, eChatLoc.CL_SystemWindow);
 					}
 					break;

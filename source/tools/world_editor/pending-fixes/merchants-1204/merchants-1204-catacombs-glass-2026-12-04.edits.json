@@ -1,0 +1,151 @@
+[
+ {
+  "table": "NpcTemplate",
+  "where": {
+   "TemplateId": 60158345
+  },
+  "set": {
+   "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+  },
+  "why": "Belazil: template 60158345 sets the class (live aurulite vendor; Allakhazam goods match this glass store tier best)"
+ },
+ {
+  "table": "Mob",
+  "key": "100003981",
+  "set": {
+   "ItemsListTemplateID": "lv_store_aurulite_hib_49"
+  },
+  "why": "live aurulite vendor; Allakhazam goods match this glass store tier best"
+ },
+ {
+  "table": "NpcTemplate",
+  "where": {
+   "TemplateId": 60157854
+  },
+  "set": {
+   "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+  },
+  "why": "Analas: template 60157854 sets the class (live aurulite vendor; Allakhazam goods match this glass store tier best)"
+ },
+ {
+  "table": "Mob",
+  "key": "100004002",
+  "set": {
+   "ItemsListTemplateID": "lv_store_aurulite_hib_10"
+  },
+  "why": "live aurulite vendor; Allakhazam goods match this glass store tier best"
+ },
+ {
+  "table": "NpcTemplate",
+  "where": {
+   "TemplateId": 60159005
+  },
+  "set": {
+   "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+  },
+  "why": "Celora: template 60159005 sets the class (live aurulite vendor; Allakhazam goods match this glass store tier best)"
+ },
+ {
+  "table": "Mob",
+  "key": "100004025",
+  "set": {
+   "ItemsListTemplateID": "lv_store_aurulite_hib_20"
+  },
+  "why": "live aurulite vendor; Allakhazam goods match this glass store tier best"
+ },
+ {
+  "table": "NpcTemplate",
+  "where": {
+   "TemplateId": 60164500
+  },
+  "set": {
+   "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+  },
+  "why": "Nithraz: template 60164500 sets the class (live aurulite vendor; Allakhazam goods match this glass store tier best)"
+ },
+ {
+  "table": "Mob",
+  "key": "100004045",
+  "set": {
+   "ItemsListTemplateID": "lv_store_aurulite_hib_30"
+  },
+  "why": "live aurulite vendor; Allakhazam goods match this glass store tier best"
+ },
+ {
+  "table": "Mob",
+  "key": "100033400",
+  "set": {
+   "ItemsListTemplateID": "lv_store_aurulite_mid_30"
+  },
+  "why": "live aurulite vendor; Allakhazam goods match this glass store tier best"
+ },
+ {
+  "table": "Mob",
+  "key": "100033427",
+  "set": {
+   "ItemsListTemplateID": "lv_store_aurulite_mid_20"
+  },
+  "why": "live aurulite vendor; Allakhazam goods match this glass store tier best"
+ },
+ {
+  "table": "Mob",
+  "key": "100033450",
+  "set": {
+   "ItemsListTemplateID": "lv_store_aurulite_mid_40"
+  },
+  "why": "live aurulite vendor; Allakhazam goods match this glass store tier best"
+ },
+ {
+  "table": "Mob",
+  "key": "100033461",
+  "set": {
+   "ItemsListTemplateID": "lv_store_aurulite_mid_49"
+  },
+  "why": "live aurulite vendor; Allakhazam goods match this glass store tier best"
+ },
+ {
+  "table": "Mob",
+  "key": "99997331",
+  "set": {
+   "ItemsListTemplateID": "lv_store_aurulite_alb_20",
+   "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+  },
+  "why": "live aurulite vendor; Allakhazam goods match this glass store tier best"
+ },
+ {
+  "table": "Mob",
+  "key": "99997347",
+  "set": {
+   "ItemsListTemplateID": "lv_store_aurulite_alb_40",
+   "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+  },
+  "why": "live aurulite vendor; Allakhazam goods match this glass store tier best"
+ },
+ {
+  "table": "Mob",
+  "key": "99997354",
+  "set": {
+   "ItemsListTemplateID": "lv_store_aurulite_alb_49",
+   "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+  },
+  "why": "live aurulite vendor; Allakhazam goods match this glass store tier best"
+ },
+ {
+  "table": "Mob",
+  "key": "99997364",
+  "set": {
+   "ItemsListTemplateID": "lv_store_aurulite_alb_10",
+   "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+  },
+  "why": "live aurulite vendor; Allakhazam goods match this glass store tier best"
+ },
+ {
+  "table": "Mob",
+  "key": "99997387",
+  "set": {
+   "ItemsListTemplateID": "lv_store_aurulite_alb_30",
+   "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+  },
+  "why": "live aurulite vendor; Allakhazam goods match this glass store tier best"
+ }
+]

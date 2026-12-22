@@ -194,6 +194,10 @@ namespace DOL.GS.Spells
         public static void Strike(MasterLevelAbilityHandler h, GameLiving target, double damage, eDamageType type=eDamageType.Energy, int critBonus=0)
         {
             if(target==null || !target.IsAlive) return;
+            // DR-546: a bot's strike never lands a damage type a dungeon rule forbids on the target (cold heals Icelord
+            // Kvasir: 2026-11-25, Stormforged bots' Frost Hook and Winter's Grasp healed him 980 times in one raid).
+            if(h.Caster is GameBot && target is GameNPC forbidding &&
+                EpicEncounterTactics.ForbidsDamage(forbidding, PendragonRules.RoyalDamage(h.Caster, type))) return;
             var spell = new Spell(new DbSpell { SpellID=h.Spell.ID*1000+990,Name=h.Spell.Name,Type="DirectDamage",Target="Enemy",
                 Damage=damage,DamageType=(int)PendragonRules.RoyalDamage(h.Caster, type),ClientEffect=h.Spell.ClientEffect,Icon=h.Spell.Icon },50) { InternalID=h.Spell.InternalID };
             h.Caster.Stealth(false);

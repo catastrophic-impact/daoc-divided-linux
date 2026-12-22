@@ -1,0 +1,165 @@
+{
+ "created": 1501,
+ "created_by_realm": {
+  "Midgard": 86,
+  "Albion": 80,
+  "All": 1229,
+  "Hibernia": 106
+ },
+ "created_by_slot": {
+  "Belt": 209,
+  "Necklace": 162,
+  "Jewel": 326,
+  "Bracer": 195,
+  "Ring": 195,
+  "Cloak": 289,
+  "Mythirian": 125
+ },
+ "created_rough (DAoC.gg/Buddy only)": {
+  "daoc.gg/buddy (not in Herald 1.126)": 69
+ },
+ "non-wearable twins fixed instead": 7,
+ "twins": [
+  {
+   "Id_nb": "cq_ebony_collar_of_the_dead",
+   "name": "Ebony Collar of the Dead",
+   "live_id": 2050,
+   "changed": [
+    "AllowedClasses",
+    "Bonus1",
+    "Bonus1Type",
+    "Bonus2",
+    "Bonus2Type",
+    "Bonus3",
+    "Bonus3Type",
+    "Bonus4",
+    "Bonus4Type",
+    "BonusLevel",
+    "CanDropAsLoot",
+    "IsTradable",
+    "Item_Type",
+    "Level",
+    "Object_Type"
+   ]
+  },
+  {
+   "Id_nb": "cq_ring_av_den_dode",
+   "name": "Ring av Den Dode",
+   "live_id": 2289,
+   "changed": [
+    "Bonus1",
+    "Bonus1Type",
+    "Bonus2",
+    "Bonus2Type",
+    "BonusLevel",
+    "CanDropAsLoot",
+    "Item_Type",
+    "Model",
+    "Name",
+    "Object_Type"
+   ]
+  },
+  {
+   "Id_nb": "cq_cursed_ring",
+   "name": "Cursed Ring",
+   "live_id": 2386,
+   "changed": [
+    "Bonus1",
+    "Bonus1Type",
+    "Bonus2",
+    "Bonus2Type",
+    "Bonus3",
+    "Bonus3Type",
+    "Bonus4",
+    "Bonus4Type",
+    "BonusLevel",
+    "CanDropAsLoot",
+    "IsTradable",
+    "Item_Type",
+    "Model",
+    "Object_Type"
+   ]
+  },
+  {
+   "Id_nb": "cq_embellished_rat_tooth_belt",
+   "name": "Embellished Rat-Tooth Belt",
+   "live_id": 10491,
+   "changed": [
+    "Bonus1",
+    "Bonus1Type",
+    "Bonus2",
+    "Bonus2Type",
+    "Bonus3",
+    "Bonus3Type",
+    "Bonus4",
+    "Bonus4Type",
+    "BonusLevel",
+    "CanDropAsLoot",
+    "IsTradable",
+    "Item_Type",
+    "Level",
+    "Model",
+    "Object_Type"
+   ]
+  },
+  {
+   "Id_nb": "UnholyBracerOfTheDevout",
+   "name": "Unholy Bracer of the Devout",
+   "live_id": 22229,
+   "changed": [
+    "Item_Type",
+    "Level",
+    "Name",
+    "Quality"
+   ]
+  },
+  {
+   "Id_nb": "Cunnart_Gem",
+   "name": "Cunnart Gem",
+   "live_id": 27048,
+   "changed": [
+    "CanDropAsLoot",
+    "IsTradable",
+    "Item_Type",
+    "Model",
+    "Quality"
+   ]
+  },
+  {
+   "Id_nb": "Augmented_Mighty_Mythirian",
+   "name": "Augmented Mighty Mythirian",
+   "live_id": 59458,
+   "changed": [
+    "Item_Type"
+   ]
+  }
+ ],
+ "stat fixes (rows)": 373,
+ "stat fixes by kind (rows)": {
+  "bonuses": 219,
+  "Realm": 142,
+  "charges/uses": 86,
+  "LevelRequirement": 25
+ },
+ "charge count fixes (rows)": 72,
+ "held (unsure, not changed)": 156,
+ "held by reason": {
+  "Atlas orb gear (own system, Atlas stats on purpose)": 129,
+  "Bountycraft product (own system)": 20,
+  "matched by two live versions with different stats (level versions)": 7
+ },
+ "drops: LootOTD rows": 336,
+ "drops: LootTemplate rows": 182,
+ "drops: MobXLootTemplate rows": 82,
+ "drops: monsters": 89,
+ "drops: items newly dropping": 271,
+ "store items (for the stores agent)": 500,
+ "quest items": 166,
+ "drops from unspawned monsters": 893,
+ "mythirian duplicate groups": 32,
+ "mythirian rows removed": 33,
+ "groups left (both referenced)": 0,
+ "art: new rows without a catalog model": 6,
+ "art: existing accessory rows with a broken model": 0,
+ "item spells referenced by new/fixed rows": 138
+}

@@ -1,0 +1,1256 @@
+{
+ "1-champion-weapons": {
+  "rows": 401,
+  "columns_changed": {
+   "LevelRequirement": 401,
+   "BonusLevel": 401
+  },
+  "packages": [
+   [
+    "DR_ChampionWeapons",
+    401
+   ]
+  ],
+  "skipped": {},
+  "left_out_level_gap": [],
+  "samples": [
+   {
+    "Id_nb": "champion_ansuz_bonedancer_staff",
+    "name": "Ansuz Bonedancer Staff",
+    "live_id": 57103,
+    "before": {
+     "LevelRequirement": 0,
+     "BonusLevel": 0
+    },
+    "after": {
+     "LevelRequirement": 50,
+     "BonusLevel": 38
+    }
+   },
+   {
+    "Id_nb": "champion_ansuz_bonedancer_staff_v2",
+    "name": "Ansuz Bonedancer Staff",
+    "live_id": 57103,
+    "before": {
+     "LevelRequirement": 0,
+     "BonusLevel": 0
+    },
+    "after": {
+     "LevelRequirement": 50,
+     "BonusLevel": 38
+    }
+   },
+   {
+    "Id_nb": "champion_ansuz_bonedancer_staff_v3",
+    "name": "Ansuz Bonedancer Staff",
+    "live_id": 57103,
+    "before": {
+     "LevelRequirement": 0,
+     "BonusLevel": 0
+    },
+    "after": {
+     "LevelRequirement": 50,
+     "BonusLevel": 38
+    }
+   },
+   {
+    "Id_nb": "champion_ansuz_healer_hammer_v2",
+    "name": "Ansuz Healer Hammer",
+    "live_id": 57132,
+    "before": {
+     "LevelRequirement": 0,
+     "BonusLevel": 0
+    },
+    "after": {
+     "LevelRequirement": 50,
+     "BonusLevel": 37
+    }
+   },
+   {
+    "Id_nb": "champion_ansuz_healer_hammer_v3",
+    "name": "Ansuz Healer Hammer",
+    "live_id": 57132,
+    "before": {
+     "LevelRequirement": 0,
+     "BonusLevel": 0
+    },
+    "after": {
+     "LevelRequirement": 50,
+     "BonusLevel": 37
+    }
+   },
+   {
+    "Id_nb": "champion_ansuz_healer_two_handed_hammer",
+    "name": "Ansuz Healer Two-handed Hammer",
+    "live_id": 57133,
+    "before": {
+     "LevelRequirement": 0,
+     "BonusLevel": 0
+    },
+    "after": {
+     "LevelRequirement": 50,
+     "BonusLevel": 37
+    }
+   },
+   {
+    "Id_nb": "champion_ansuz_healer_two_handed_hammer_v2",
+    "name": "Ansuz Healer Two-handed Hammer",
+    "live_id": 57133,
+    "before": {
+     "LevelRequirement": 0,
+     "BonusLevel": 0
+    },
+    "after": {
+     "LevelRequirement": 50,
+     "BonusLevel": 37
+    }
+   },
+   {
+    "Id_nb": "champion_ansuz_healer_two_handed_hammer_v3",
+    "name": "Ansuz Healer Two-handed Hammer",
+    "live_id": 57133,
+    "before": {
+     "LevelRequirement": 0,
+     "BonusLevel": 0
+    },
+    "after": {
+     "LevelRequirement": 50,
+     "BonusLevel": 37
+    }
+   },
+   {
+    "Id_nb": "champion_ansuz_runemaster_staff_v2",
+    "name": "Ansuz Runemaster Staff",
+    "live_id": 57101,
+    "before": {
+     "LevelRequirement": 0,
+     "BonusLevel": 0
+    },
+    "after": {
+     "LevelRequirement": 50,
+     "BonusLevel": 37
+    }
+   },
+   {
+    "Id_nb": "champion_ansuz_runemaster_staff_v3",
+    "name": "Ansuz Runemaster Staff",
+    "live_id": 57101,
+    "before": {
+     "LevelRequirement": 0,
+     "BonusLevel": 0
+    },
+    "after": {
+     "LevelRequirement": 50,
+     "BonusLevel": 37
+    }
+   },
+   {
+    "Id_nb": "champion_ansuz_shaman_hammer_v2",
+    "name": "Ansuz Shaman Hammer",
+    "live_id": 57134,
+    "before": {
+     "LevelRequirement": 0,
+     "BonusLevel": 0
+    },
+    "after": {
+     "LevelRequirement": 50,
+     "BonusLevel": 37
+    }
+   },
+   {
+    "Id_nb": "champion_ansuz_shaman_hammer_v3",
+    "name": "Ansuz Shaman Hammer",
+    "live_id": 57134,
+    "before": {
+     "LevelRequirement": 0,
+     "BonusLevel": 0
+    },
+    "after": {
+     "LevelRequirement": 50,
+     "BonusLevel": 37
+    }
+   }
+  ]
+ },
+ "2-tradeable": {
+  "rows": 3883,
+  "columns_changed": {
+   "IsTradable": 3883
+  },
+  "packages": [
+   [
+    "Public_DB",
+    1925
+   ],
+   [
+    "(none)",
+    1540
+   ],
+   [
+    "ClassicQuest",
+    418
+   ]
+  ],
+  "skipped": {},
+  "left_out_level_gap": [],
+  "samples": [
+   {
+    "Id_nb": "1_Ancient_Ebony_Sleeves",
+    "name": "Ancient Ebony Sleeves",
+    "live_id": 11152,
+    "before": {
+     "IsTradable": 0
+    },
+    "after": {
+     "IsTradable": 1
+    }
+   },
+   {
+    "Id_nb": "1_Ancient_Vambraces",
+    "name": "Ancient Vambraces",
+    "live_id": 6104,
+    "before": {
+     "IsTradable": 0
+    },
+    "after": {
+     "IsTradable": 1
+    }
+   },
+   {
+    "Id_nb": "1_Aqueous_Coral_Studded_Arms",
+    "name": "Aqueous Coral Studded Arms",
+    "live_id": 19882,
+    "before": {
+     "IsTradable": 0
+    },
+    "after": {
+     "IsTradable": 1
+    }
+   },
+   {
+    "Id_nb": "1_Aqueous_Sleeves",
+    "name": "Aqueous Sleeves",
+    "live_id": 19870,
+    "before": {
+     "IsTradable": 0
+    },
+    "after": {
+     "IsTradable": 1
+    }
+   },
+   {
+    "Id_nb": "1_Arcanium_Mystic_Cyclops-bone_Sleeves",
+    "name": "Arcanium Mystic Cyclops-bone Sleeves",
+    "live_id": 38129,
+    "before": {
+     "IsTradable": 0
+    },
+    "after": {
+     "IsTradable": 1
+    }
+   },
+   {
+    "Id_nb": "1_Arcanium_Rathell_Chain_Sleeves",
+    "name": "Arcanium Rathell Chain Sleeves",
+    "live_id": 38128,
+    "before": {
+     "IsTradable": 0
+    },
+    "after": {
+     "IsTradable": 1
+    }
+   },
+   {
+    "Id_nb": "1_Arcanium_Sleeves_of_the_Cryth",
+    "name": "Arcanium Sleeves of the Cryth",
+    "live_id": 38127,
+    "before": {
+     "IsTradable": 0
+    },
+    "after": {
+     "IsTradable": 1
+    }
+   },
+   {
+    "Id_nb": "1_Arcanium_Sleeves_of_the_Rebirth",
+    "name": "Arcanium Sleeves of the Rebirth",
+    "live_id": 38130,
+    "before": {
+     "IsTradable": 0
+    },
+    "after": {
+     "IsTradable": 1
+    }
+   },
+   {
+    "Id_nb": "1_Arcanium_Smoldering_Ash_Sleeves",
+    "name": "Arcanium Smoldering Ash Sleeves",
+    "live_id": 31624,
+    "before": {
+     "IsTradable": 0
+    },
+    "after": {
+     "IsTradable": 1
+    }
+   },
+   {
+    "Id_nb": "1_Arcanium_Smoldering_Cinder_Sleeves",
+    "name": "Arcanium Smoldering Cinder Sleeves",
+    "live_id": 31626,
+    "before": {
+     "IsTradable": 0
+    },
+    "after": {
+     "IsTradable": 1
+    }
+   },
+   {
+    "Id_nb": "1_Arcanium_Smoldering_Ember_Sleeves",
+    "name": "Arcanium Smoldering Ember Sleeves",
+    "live_id": 31625,
+    "before": {
+     "IsTradable": 0
+    },
+    "after": {
+     "IsTradable": 1
+    }
+   },
+   {
+    "Id_nb": "1_Arcanium_Sobekhoteps_Sleeves",
+    "name": "Arcanium Sobekhotep's Sleeves",
+    "live_id": 29539,
+    "before": {
+     "IsTradable": 0
+    },
+    "after": {
+     "IsTradable": 1
+    }
+   }
+  ]
+ },
+ "3-atlas-orb-sets": {
+  "rows": 511,
+  "columns_changed": {
+   "BonusLevel": 492,
+   "LevelRequirement": 488,
+   "Bonus2Type": 377,
+   "Bonus1Type": 367,
+   "Bonus3Type": 356,
+   "ProcSpellID": 356,
+   "Bonus4Type": 349,
+   "Bonus1": 334,
+   "Bonus4": 316,
+   "Bonus2": 284,
+   "Bonus3": 267,
+   "Charges": 127,
+   "MaxCharges": 127,
+   "SpellID": 126,
+   "CanUseEvery": 99,
+   "Bonus5": 92,
+   "Bonus5Type": 91,
+   "Bonus6": 74,
+   "Bonus6Type": 73,
+   "Bonus7": 68,
+   "Bonus7Type": 65,
+   "Bonus8": 53,
+   "Bonus8Type": 52,
+   "ProcSpellID1": 46,
+   "Bonus10Type": 45,
+   "Bonus9Type": 44,
+   "Bonus9": 44,
+   "Bonus10": 43,
+   "ExtraBonusType": 21,
+   "ExtraBonus": 21,
+   "SPD_ABS": 20,
+   "SpellID1": 12,
+   "Charges1": 12,
+   "MaxCharges1": 12,
+   "DPS_AF": 5,
+   "Quality": 2,
+   "Level": 2
+  },
+  "packages": [
+   [
+    "atlas_orbs_item",
+    511
+   ]
+  ],
+  "skipped": {
+   "live versions of this item differ (ours may be any of them)": 54,
+   "weapon skill / armor class differs from the live record": 4,
+   "more than 11 bonus lines": 1,
+   "(applied) a live bonus with no server property left out": 1
+  },
+  "left_out_level_gap": [],
+  "samples": [
+   {
+    "Id_nb": "1_Adamant_Tether_Breaker",
+    "name": "Adamant Tether Breaker",
+    "live_id": 21371,
+    "before": {
+     "Bonus1Type": 1,
+     "Bonus1": 22,
+     "Bonus3Type": 13,
+     "Bonus3": 6,
+     "Bonus4Type": 40,
+     "Bonus4": 4,
+     "ProcSpellID": 31129,
+     "BonusLevel": 45,
+     "LevelRequirement": 45
+    },
+    "after": {
+     "Bonus1Type": 40,
+     "Bonus1": 4,
+     "Bonus3Type": 1,
+     "Bonus3": 22,
+     "Bonus4Type": 13,
+     "Bonus4": 6,
+     "ProcSpellID": 803778,
+     "BonusLevel": 33,
+     "LevelRequirement": 49
+    }
+   },
+   {
+    "Id_nb": "1_Apocalypse",
+    "name": "Apocalypse",
+    "live_id": 50054,
+    "before": {
+     "Bonus1Type": 12,
+     "Bonus1": 9,
+     "Bonus2Type": 11,
+     "Bonus2": 9,
+     "Bonus3Type": 15,
+     "Bonus3": 9,
+     "Bonus4Type": 14,
+     "Bonus4": 9,
+     "Bonus5Type": 0,
+     "Bonus5": 0,
+     "Bonus6Type": 0,
+     "Bonus6": 0,
+     "Bonus7Type": 0,
+     "Bonus7": 0,
+     "Bonus8Type": 0,
+     "Bonus8": 0,
+     "Bonus9Type": 0,
+     "Bonus9": 0,
+     "Bonus10Type": 0,
+     "Bonus10": 0,
+     "ProcSpellID": 31147,
+     "ProcSpellID1": 0,
+     "BonusLevel": 45,
+     "LevelRequirement": 45
+    },
+    "after": {
+     "Bonus1Type": 164,
+     "Bonus1": 3,
+     "Bonus2Type": 1,
+     "Bonus2": 25,
+     "Bonus3Type": 3,
+     "Bonus3": 25,
+     "Bonus4Type": 201,
+     "Bonus4": 5,
+     "Bonus5Type": 203,
+     "Bonus5": 5,
+     "Bonus6Type": 194,
+     "Bonus6": 5,
+     "Bonus7Type": 148,
+     "Bonus7": 10,
+     "Bonus8Type": 13,
+     "Bonus8": 1,
+     "Bonus9Type": 17,
+     "Bonus9": 1,
+     "Bonus10Type": 19,
+     "Bonus10": 1,
+     "ProcSpellID": 803825,
+     "ProcSpellID1": 812921,
+     "BonusLevel": 46,
+     "LevelRequirement": 50
+    }
+   },
+   {
+    "Id_nb": "1_Azure_Arcanium_Bone_Breaker",
+    "name": "Azure Arcanium Bone Breaker",
+    "live_id": 21375,
+    "before": {
+     "Bonus1Type": 41,
+     "Bonus2Type": 40,
+     "ProcSpellID": 31152,
+     "BonusLevel": 45,
+     "LevelRequirement": 45
+    },
+    "after": {
+     "Bonus1Type": 40,
+     "Bonus2Type": 41,
+     "ProcSpellID": 803841,
+     "BonusLevel": 34,
+     "LevelRequirement": 49
+    }
+   },
+   {
+    "Id_nb": "1_Azure_Arcanium_Crusher",
+    "name": "Azure Arcanium Crusher",
+    "live_id": 21372,
+    "before": {
+     "Bonus1Type": 20,
+     "Bonus2Type": 40,
+     "ProcSpellID": 31155,
+     "BonusLevel": 45,
+     "LevelRequirement": 45
+    },
+    "after": {
+     "Bonus1Type": 40,
+     "Bonus2Type": 20,
+     "ProcSpellID": 803826,
+     "BonusLevel": 34,
+     "LevelRequirement": 49
+    }
+   },
+   {
+    "Id_nb": "1_Azure_Boots_of_Notes",
+    "name": "Azure Boots of Notes",
+    "live_id": 21304,
+    "before": {
+     "Bonus1Type": 12,
+     "Bonus3Type": 18,
+     "ProcSpellID": 31136,
+     "BonusLevel": 45,
+     "LevelRequirement": 45
+    },
+    "after": {
+     "Bonus1Type": 18,
+     "Bonus3Type": 12,
+     "ProcSpellID": 803756,
+     "BonusLevel": 35,
+     "LevelRequirement": 49
+    }
+   },
+   {
+    "Id_nb": "1_Azure_Crown_of_Notes",
+    "name": "Azure Crown of Notes",
+    "live_id": 21303,
+    "before": {
+     "Bonus2Type": 15,
+     "Bonus3Type": 16,
+     "ProcSpellID": 31136,
+     "BonusLevel": 45,
+     "LevelRequirement": 45
+    },
+    "after": {
+     "Bonus2Type": 16,
+     "Bonus3Type": 15,
+     "ProcSpellID": 803756,
+     "BonusLevel": 35,
+     "LevelRequirement": 49
+    }
+   },
+   {
+    "Id_nb": "1_Azure_Duelist_Rapier",
+    "name": "Azure Duelist Rapier",
+    "live_id": 21356,
+    "before": {
+     "Bonus1Type": 50,
+     "Bonus2Type": 40,
+     "ProcSpellID": 92208,
+     "BonusLevel": 45,
+     "LevelRequirement": 45,
+     "SPD_ABS": 36
+    },
+    "after": {
+     "Bonus1Type": 40,
+     "Bonus2Type": 50,
+     "ProcSpellID": 803884,
+     "BonusLevel": 32,
+     "LevelRequirement": 49,
+     "SPD_ABS": 37
+    }
+   },
+   {
+    "Id_nb": "1_Azure_Eviscerator",
+    "name": "Azure Eviscerator",
+    "live_id": 21362,
+    "before": {
+     "Bonus1Type": 1,
+     "Bonus1": 22,
+     "Bonus2Type": 23,
+     "Bonus3Type": 50,
+     "Bonus3": 4,
+     "Bonus4Type": 49,
+     "Bonus4": 3,
+     "ProcSpellID": 31101,
+     "BonusLevel": 45,
+     "LevelRequirement": 45
+    },
+    "after": {
+     "Bonus1Type": 23,
+     "Bonus1": 4,
+     "Bonus2Type": 50,
+     "Bonus3Type": 49,
+     "Bonus3": 3,
+     "Bonus4Type": 1,
+     "Bonus4": 22,
+     "ProcSpellID": 803829,
+     "BonusLevel": 33,
+     "LevelRequirement": 49
+    }
+   },
+   {
+    "Id_nb": "1_Azure_Faithbound_Cudgel",
+    "name": "Azure Faithbound Cudgel",
+    "live_id": 21378,
+    "before": {
+     "Bonus2Type": 4,
+     "Bonus2": 22,
+     "Bonus3Type": 6,
+     "Bonus3": 15,
+     "ProcSpellID": 31143,
+     "BonusLevel": 45,
+     "LevelRequirement": 45
+    },
+    "after": {
+     "Bonus2Type": 6,
+     "Bonus2": 15,
+     "Bonus3Type": 4,
+     "Bonus3": 22,
+     "ProcSpellID": 803788,
+     "BonusLevel": 30,
+     "LevelRequirement": 49
+    }
+   },
+   {
+    "Id_nb": "1_Azure_Gauntlets_of_Notes",
+    "name": "Azure Gauntlets of Notes",
+    "live_id": 21302,
+    "before": {
+     "Bonus1Type": 10,
+     "Bonus1": 40,
+     "Bonus2Type": 13,
+     "Bonus2": 10,
+     "Bonus4Type": 50,
+     "Bonus4": 3,
+     "ProcSpellID": 31136,
+     "BonusLevel": 45,
+     "LevelRequirement": 45
+    },
+    "after": {
+     "Bonus1Type": 164,
+     "Bonus1": 3,
+     "Bonus2Type": 10,
+     "Bonus2": 40,
+     "Bonus4Type": 13,
+     "Bonus4": 10,
+     "ProcSpellID": 803756,
+     "BonusLevel": 33,
+     "LevelRequirement": 49
+    }
+   },
+   {
+    "Id_nb": "1_Azure_Harmonic_Blade",
+    "name": "Azure Harmonic Blade",
+    "live_id": 21355,
+    "before": {
+     "ProcSpellID": 31121,
+     "BonusLevel": 45,
+     "LevelRequirement": 45
+    },
+    "after": {
+     "ProcSpellID": 803844,
+     "BonusLevel": 33,
+     "LevelRequirement": 49
+    }
+   },
+   {
+    "Id_nb": "1_Azure_Hauberk_of_Notes",
+    "name": "Azure Hauberk of Notes",
+    "live_id": 53933,
+    "before": {
+     "Bonus1Type": 8,
+     "Bonus1": 22,
+     "Bonus2Type": 3,
+     "Bonus2": 22,
+     "Bonus3Type": 35,
+     "Bonus3": 4,
+     "Bonus4Type": 10,
+     "Bonus4": 40,
+     "Bonus5Type": 0,
+     "Bonus5": 0,
+     "Bonus6Type": 0,
+     "Bonus6": 0,
+     "Bonus7Type": 0,
+     "Bonus7": 0,
+     "Bonus8Type": 0,
+     "Bonus8": 0,
+     "Bonus9Type": 0,
+     "Bonus9": 0,
+     "Bonus10Type": 0,
+     "Bonus10": 0,
+     "ProcSpellID": 31145,
+     "ProcSpellID1": 0,
+     "BonusLevel": 45,
+     "LevelRequirement": 45
+    },
+    "after": {
+     "Bonus1Type": 163,
+     "Bonus1": 4,
+     "Bonus2Type": 1,
+     "Bonus2": 24,
+     "Bonus3Type": 3,
+     "Bonus3": 24,
+     "Bonus4Type": 201,
+     "Bonus4": 6,
+     "Bonus5Type": 173,
+     "Bonus5": 4,
+     "Bonus6Type": 200,
+     "Bonus6": 4,
+     "Bonus7Type": 199,
+     "Bonus7": 4,
+     "Bonus8Type": 13,
+     "Bonus8": 3,
+     "Bonus9Type": 17,
+     "Bonus9": 3,
+     "Bonus10Type": 19,
+     "Bonus10": 3,
+     "ProcSpellID": 803789,
+     "ProcSpellID1": 803825,
+     "BonusLevel": 47,
+     "LevelRequirement": 50
+    }
+   }
+  ]
+ },
+ "4-old-versions": {
+  "rows": 401,
+  "columns_changed": {
+   "DPS_AF": 360,
+   "Level": 360,
+   "IsTradable": 303,
+   "Bonus3": 288,
+   "Quality": 284,
+   "Bonus1": 283,
+   "Bonus2": 281,
+   "Bonus3Type": 280,
+   "Bonus2Type": 263,
+   "Bonus1Type": 261,
+   "Bonus4Type": 255,
+   "Bonus4": 250,
+   "SPD_ABS": 105,
+   "Bonus5Type": 77,
+   "Bonus5": 73,
+   "ProcSpellID": 52,
+   "BonusLevel": 25,
+   "Bonus6Type": 23,
+   "Bonus6": 23,
+   "Bonus7Type": 14,
+   "Bonus7": 14,
+   "Bonus8Type": 12,
+   "Bonus8": 12,
+   "Bonus9Type": 11,
+   "Bonus9": 11,
+   "Bonus10Type": 11,
+   "Bonus10": 11,
+   "IsDropable": 9,
+   "SpellID": 8,
+   "Charges": 8,
+   "MaxCharges": 8,
+   "LevelRequirement": 7,
+   "CanUseEvery": 5,
+   "ProcSpellID1": 3
+  },
+  "packages": [
+   [
+    "Public_DB",
+    276
+   ],
+   [
+    "(none)",
+    110
+   ],
+   [
+    "ClassicQuest",
+    13
+   ],
+   [
+    "dolpubdb",
+    1
+   ],
+   [
+    "drmed",
+    1
+   ]
+  ],
+  "skipped": {
+   "weapon skill / armor class differs from the live record": 36,
+   "live versions of this item differ (ours may be any of them)": 21,
+   "live numbers are lower than ours (template record or other version)": 14,
+   "(applied) a live bonus with no server property left out": 8,
+   "already matches": 2,
+   "live version is 10+ levels above every monster that drops it here": 1
+  },
+  "left_out_level_gap": [
+   {
+    "Id_nb": "2_LCRL_Staff",
+    "name": "Cursed Regal Lupine Staff",
+    "our_level": 50,
+    "live_level": 42,
+    "why": "live lower"
+   },
+   {
+    "Id_nb": "2_LRL_Staff",
+    "name": "Regal Lupine Staff",
+    "our_level": 50,
+    "live_level": 42,
+    "why": "live lower"
+   },
+   {
+    "Id_nb": "2_LRoyL_Staff",
+    "name": "Royal Lupine Staff",
+    "our_level": 50,
+    "live_level": 42,
+    "why": "live lower"
+   },
+   {
+    "Id_nb": "2_SRL_Shield",
+    "name": "Regal Lupine Shield",
+    "our_level": 48,
+    "live_level": 42,
+    "why": "live lower"
+   },
+   {
+    "Id_nb": "Balanced_Asterite_Round_Shield",
+    "name": "Balanced Asterite Round Shield",
+    "our_level": 48,
+    "live_level": 39,
+    "why": "live lower"
+   },
+   {
+    "Id_nb": "Cattylong_Talon",
+    "name": "Cattylong Talon",
+    "our_level": 20,
+    "live_level": 16,
+    "why": "live lower"
+   },
+   {
+    "Id_nb": "cq_mid_beryl_bulwark",
+    "name": "Beryl Bulwark",
+    "our_level": 40,
+    "live_level": 35,
+    "why": "live lower"
+   },
+   {
+    "Id_nb": "cq_mid_midnight_defender",
+    "name": "Midnight Defender",
+    "our_level": 40,
+    "live_level": 35,
+    "why": "live lower"
+   },
+   {
+    "Id_nb": "Despoiled_Short_Sword",
+    "name": "Despoiled Short Sword",
+    "our_level": 27,
+    "live_level": 42,
+    "highest_dropper_level": 30
+   },
+   {
+    "Id_nb": "md_gold_stitched_pants_mid",
+    "name": "Gold Stitched Pants",
+    "our_level": 27,
+    "live_level": 15,
+    "why": "live lower"
+   },
+   {
+    "Id_nb": "redcwnshield",
+    "name": "Red Cwn Shield",
+    "our_level": 50,
+    "live_level": 45,
+    "why": "live lower"
+   },
+   {
+    "Id_nb": "Sturdy_Woven_Pants",
+    "name": "Sturdy Woven Pants",
+    "our_level": 13,
+    "live_level": 9,
+    "why": "live lower"
+   },
+   {
+    "Id_nb": "Svart-alfar_Forged_Sword",
+    "name": "Svart-alfar Forged Sword",
+    "our_level": 35,
+    "live_level": 26,
+    "why": "live lower"
+   },
+   {
+    "Id_nb": "toa_kraken_s_lost_tooth_hib",
+    "name": "Kraken's Lost Tooth",
+    "our_level": 51,
+    "live_level": 25,
+    "why": "live lower"
+   },
+   {
+    "Id_nb": "toa_scythe_of_xuthos_hib",
+    "name": "Scythe of Xuthos",
+    "our_level": 51,
+    "live_level": 6,
+    "why": "live lower"
+   }
+  ],
+  "samples": [
+   {
+    "Id_nb": "2_Accursed_Avernal_Protector",
+    "name": "Accursed Avernal Protector",
+    "live_id": 11949,
+    "before": {
+     "DPS_AF": 162,
+     "SPD_ABS": 28,
+     "Level": 41
+    },
+    "after": {
+     "DPS_AF": 141,
+     "SPD_ABS": 25,
+     "Level": 43
+    }
+   },
+   {
+    "Id_nb": "2_Flayed_Hagbui_Jerkin",
+    "name": "Flayed Hagbui Jerkin",
+    "live_id": 14628,
+    "before": {
+     "Bonus1Type": 1,
+     "Bonus1": 6,
+     "Bonus2Type": 4,
+     "Bonus2": 6,
+     "Bonus3Type": 19,
+     "Bonus3": 2,
+     "Bonus4Type": 9,
+     "Bonus4": 24,
+     "Quality": 92,
+     "DPS_AF": 48,
+     "Level": 24
+    },
+    "after": {
+     "Bonus1Type": 164,
+     "Bonus1": 3,
+     "Bonus2Type": 1,
+     "Bonus2": 13,
+     "Bonus3Type": 10,
+     "Bonus3": 10,
+     "Bonus4Type": 17,
+     "Bonus4": 5,
+     "Quality": 100,
+     "DPS_AF": 54,
+     "Level": 27
+    }
+   },
+   {
+    "Id_nb": "2_Flayed_Hagbui_Sleeves",
+    "name": "Flayed Hagbui Sleeves",
+    "live_id": 14626,
+    "before": {
+     "Bonus1Type": 1,
+     "Bonus1": 9,
+     "Bonus2Type": 2,
+     "Bonus2": 9,
+     "Bonus3Type": 4,
+     "Bonus3": 9,
+     "Bonus4Type": 31,
+     "Bonus4": 1,
+     "Quality": 92,
+     "DPS_AF": 48,
+     "Level": 24
+    },
+    "after": {
+     "Bonus1Type": 3,
+     "Bonus1": 13,
+     "Bonus2Type": 10,
+     "Bonus2": 10,
+     "Bonus3Type": 13,
+     "Bonus3": 5,
+     "Bonus4Type": 12,
+     "Bonus4": 5,
+     "Quality": 100,
+     "DPS_AF": 54,
+     "Level": 27
+    }
+   },
+   {
+    "Id_nb": "2_FP_Shield",
+    "name": "Feral Protector",
+    "live_id": 14729,
+    "before": {
+     "Bonus1Type": 43,
+     "Bonus1": 3,
+     "Bonus2Type": 10,
+     "Bonus2": 28,
+     "Bonus3Type": 4,
+     "Bonus3": 12,
+     "Bonus4Type": 0,
+     "Bonus4": 0,
+     "DPS_AF": 117,
+     "Level": 34
+    },
+    "after": {
+     "Bonus1Type": 4,
+     "Bonus1": 16,
+     "Bonus2Type": 204,
+     "Bonus2": 3,
+     "Bonus3Type": 43,
+     "Bonus3": 3,
+     "Bonus4Type": 10,
+     "Bonus4": 32,
+     "DPS_AF": 138,
+     "Level": 42
+    }
+   },
+   {
+    "Id_nb": "2_FW_Boots",
+    "name": "Feral Wulf Boots",
+    "live_id": 14710,
+    "before": {
+     "Bonus1Type": 4,
+     "Bonus1": 13,
+     "Bonus2Type": 2,
+     "Bonus2": 13,
+     "Bonus3Type": 1,
+     "Bonus4Type": 0,
+     "Bonus4": 0,
+     "Bonus5Type": 0,
+     "Bonus5": 0,
+     "Quality": 92,
+     "DPS_AF": 68,
+     "Level": 35
+    },
+    "after": {
+     "Bonus1Type": 1,
+     "Bonus1": 9,
+     "Bonus2Type": 3,
+     "Bonus2": 16,
+     "Bonus3Type": 10,
+     "Bonus4Type": 11,
+     "Bonus4": 6,
+     "Bonus5Type": 14,
+     "Bonus5": 6,
+     "Quality": 100,
+     "DPS_AF": 86,
+     "Level": 43
+    }
+   },
+   {
+    "Id_nb": "2_FW_Cap",
+    "name": "Feral Wulf Cap",
+    "live_id": 14712,
+    "before": {
+     "Bonus1Type": 4,
+     "Bonus1": 13,
+     "Bonus2Type": 2,
+     "Bonus2": 13,
+     "Bonus3Type": 3,
+     "Bonus3": 12,
+     "Bonus4Type": 0,
+     "Bonus4": 0,
+     "Bonus5Type": 0,
+     "Bonus5": 0,
+     "Quality": 92,
+     "DPS_AF": 68,
+     "Level": 35
+    },
+    "after": {
+     "Bonus1Type": 1,
+     "Bonus1": 16,
+     "Bonus2Type": 10,
+     "Bonus2": 25,
+     "Bonus3Type": 4,
+     "Bonus3": 15,
+     "Bonus4Type": 18,
+     "Bonus4": 6,
+     "Bonus5Type": 16,
+     "Bonus5": 6,
+     "Quality": 100,
+     "DPS_AF": 86,
+     "Level": 43
+    }
+   },
+   {
+    "Id_nb": "2_FW_Gloves",
+    "name": "Feral Wulf Gloves",
+    "live_id": 14711,
+    "before": {
+     "Bonus1Type": 3,
+     "Bonus1": 9,
+     "Bonus2Type": 4,
+     "Bonus2": 7,
+     "Bonus3Type": 16,
+     "Bonus3": 7,
+     "Bonus4Type": 0,
+     "Bonus4": 0,
+     "Quality": 92,
+     "DPS_AF": 68,
+     "Level": 35
+    },
+    "after": {
+     "Bonus1Type": 164,
+     "Bonus1": 3,
+     "Bonus2Type": 2,
+     "Bonus2": 16,
+     "Bonus3Type": 4,
+     "Bonus3": 16,
+     "Bonus4Type": 10,
+     "Bonus4": 25,
+     "Quality": 100,
+     "DPS_AF": 86,
+     "Level": 43
+    }
+   },
+   {
+    "Id_nb": "2_FW_Jerkin",
+    "name": "Feral Wulf Jerkin",
+    "live_id": 14707,
+    "before": {
+     "Bonus1Type": 11,
+     "Bonus1": 7,
+     "Bonus2Type": 2,
+     "Bonus2": 9,
+     "Bonus3": 20,
+     "Bonus4Type": 0,
+     "Bonus4": 0,
+     "Quality": 92,
+     "DPS_AF": 68,
+     "Level": 35
+    },
+    "after": {
+     "Bonus1Type": 164,
+     "Bonus1": 3,
+     "Bonus2Type": 1,
+     "Bonus2": 16,
+     "Bonus3": 25,
+     "Bonus4Type": 17,
+     "Bonus4": 6,
+     "Quality": 100,
+     "DPS_AF": 86,
+     "Level": 43
+    }
+   },
+   {
+    "Id_nb": "2_FW_Leggings",
+    "name": "Feral Wulf Leggings",
+    "live_id": 14708,
+    "before": {
+     "Bonus1": 7,
+     "Bonus2": 9,
+     "Bonus3Type": 18,
+     "Bonus3": 5,
+     "Bonus4Type": 14,
+     "Bonus4": 5,
+     "Bonus5Type": 0,
+     "Bonus5": 0,
+     "Quality": 92,
+     "DPS_AF": 68,
+     "Level": 35
+    },
+    "after": {
+     "Bonus1": 9,
+     "Bonus2": 16,
+     "Bonus3Type": 10,
+     "Bonus3": 12,
+     "Bonus4Type": 19,
+     "Bonus4": 6,
+     "Bonus5Type": 15,
+     "Bonus5": 6,
+     "Quality": 100,
+     "DPS_AF": 86,
+     "Level": 43
+    }
+   },
+   {
+    "Id_nb": "2_GD_Shield",
+    "name": "Garou Defender",
+    "live_id": 14730,
+    "before": {
+     "Bonus1Type": 10,
+     "Bonus1": 28,
+     "Bonus2Type": 43,
+     "Bonus3Type": 1,
+     "Bonus3": 12,
+     "Bonus4Type": 0,
+     "Bonus4": 0,
+     "DPS_AF": 117,
+     "Level": 30
+    },
+    "after": {
+     "Bonus1Type": 1,
+     "Bonus1": 16,
+     "Bonus2Type": 201,
+     "Bonus3Type": 43,
+     "Bonus3": 3,
+     "Bonus4Type": 10,
+     "Bonus4": 32,
+     "DPS_AF": 138,
+     "Level": 42
+    }
+   },
+   {
+    "Id_nb": "2_GG_Boots",
+    "name": "Growling Garou Boots",
+    "live_id": 14722,
+    "before": {
+     "Bonus1Type": 4,
+     "Bonus1": 13,
+     "Bonus2Type": 2,
+     "Bonus2": 15,
+     "Bonus3Type": 1,
+     "Bonus3": 13,
+     "Bonus4Type": 0,
+     "Bonus4": 0,
+     "Bonus5Type": 0,
+     "Bonus5": 0,
+     "Quality": 92,
+     "DPS_AF": 74,
+     "Level": 36
+    },
+    "after": {
+     "Bonus1Type": 1,
+     "Bonus1": 9,
+     "Bonus2Type": 3,
+     "Bonus2": 16,
+     "Bonus3Type": 10,
+     "Bonus3": 12,
+     "Bonus4Type": 11,
+     "Bonus4": 6,
+     "Bonus5Type": 14,
+     "Bonus5": 6,
+     "Quality": 100,
+     "DPS_AF": 86,
+     "Level": 43
+    }
+   },
+   {
+    "Id_nb": "2_GG_Coif",
+    "name": "Growling Garou Coif",
+    "live_id": 14724,
+    "before": {
+     "Bonus1Type": 2,
+     "Bonus1": 13,
+     "Bonus2Type": 3,
+     "Bonus2": 13,
+     "Bonus3Type": 6,
+     "Bonus3": 15,
+     "Bonus4Type": 0,
+     "Bonus4": 0,
+     "Quality": 92,
+     "DPS_AF": 74,
+     "Level": 36
+    },
+    "after": {
+     "Bonus1Type": 1,
+     "Bonus1": 16,
+     "Bonus2Type": 10,
+     "Bonus2": 25,
+     "Bonus3Type": 18,
+     "Bonus3": 6,
+     "Bonus4Type": 16,
+     "Bonus4": 6,
+     "Quality": 100,
+     "DPS_AF": 86,
+     "Level": 43
+    }
+   }
+  ]
+ }
+}

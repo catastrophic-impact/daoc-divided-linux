@@ -1,0 +1,408 @@
+[
+ {
+  "table": "DataQuest",
+  "key": "20390",
+  "set": {
+   "FinalRewardItemTemplates": "cq_alb_redoubled_leggings"
+  }
+ },
+ {
+  "table": "DataQuest",
+  "key": "20391",
+  "set": {
+   "FinalRewardItemTemplates": "cq_alb_faithbound_shield"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_mid_beaded_piety",
+  "set": {
+   "AllowedClasses": "26"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_mid_grenlock_blessed_choker",
+  "set": {
+   "AllowedClasses": "28"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "copy": "cq_alb_ring_of_shielding_power",
+  "key": "cq_alb_ring_of_the_stalwart_arm",
+  "set": {
+   "Name": "Ring of the Stalwart Arm",
+   "AllowedClasses": "2",
+   "Bonus1Type": 1,
+   "Bonus1": 16,
+   "Bonus2Type": 2,
+   "Bonus2": 16,
+   "Bonus3Type": 3,
+   "Bonus3": 16,
+   "Bonus4Type": 17,
+   "Bonus4": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "copy": "cq_alb_ring_of_shielding_power",
+  "key": "cq_alb_ring_of_vigilant_defense",
+  "set": {
+   "Name": "Ring of Vigilant Defense",
+   "AllowedClasses": "3",
+   "Bonus1Type": 3,
+   "Bonus1": 16,
+   "Bonus2Type": 2,
+   "Bonus2": 16,
+   "Bonus3Type": 4,
+   "Bonus3": 16,
+   "Bonus4Type": 19,
+   "Bonus4": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "copy": "cq_alb_ring_of_shielding_power",
+  "key": "cq_alb_ring_of_prayers",
+  "set": {
+   "Name": "Ring of Prayers",
+   "AllowedClasses": "10",
+   "Bonus1Type": 48,
+   "Bonus1": 3,
+   "Bonus2Type": 18,
+   "Bonus2": 6,
+   "Bonus3Type": 6,
+   "Bonus3": 15,
+   "Bonus4Type": 2,
+   "Bonus4": 18
+  }
+ },
+ {
+  "table": "DataQuest",
+  "key": "20392",
+  "set": {
+   "FinalRewardItemTemplates": "cq_alb_ring_of_the_stalwart_arm"
+  }
+ },
+ {
+  "table": "DataQuest",
+  "key": "20393",
+  "set": {
+   "FinalRewardItemTemplates": "cq_alb_ring_of_vigilant_defense"
+  }
+ },
+ {
+  "table": "DataQuest",
+  "key": "20394",
+  "set": {
+   "FinalRewardItemTemplates": "cq_alb_ring_of_prayers"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_alb_ring_of_the_sound_diminished",
+  "set": {
+   "AllowedClasses": "9;3;4"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_alb_ring_of_damage_consumption",
+  "set": {
+   "AllowedClasses": "2;1;19;11"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_alb_spider_silken_robe",
+  "set": {
+   "AllowedClasses": "13;8;5;7;12"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_mid_cursed_soothsayer_staff",
+  "set": {
+   "AllowedClasses": "30;29;27;59"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_hib_staff_of_focus",
+  "set": {
+   "AllowedClasses": "40"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_hib_unstoppered_wondrous_potion_hib",
+  "set": {
+   "Realm": 3
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "SorcerorEpicBoots",
+  "set": {
+   "Realm": 1,
+   "AllowedClasses": "8"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "SorcerorEpicHelm",
+  "set": {
+   "Realm": 1,
+   "AllowedClasses": "8"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "SorcerorEpicGloves",
+  "set": {
+   "Realm": 1,
+   "AllowedClasses": "8"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "SorcerorEpicVest",
+  "set": {
+   "Realm": 1,
+   "AllowedClasses": "8"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "SorcerorEpicLegs",
+  "set": {
+   "Realm": 1,
+   "AllowedClasses": "8"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "SorcerorEpicArms",
+  "set": {
+   "Realm": 1,
+   "AllowedClasses": "8"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "HereticEpicBoots",
+  "set": {
+   "Realm": 1,
+   "AllowedClasses": "33"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "HereticEpicHelm",
+  "set": {
+   "Realm": 1,
+   "AllowedClasses": "33"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "HereticEpicGloves",
+  "set": {
+   "Realm": 1,
+   "AllowedClasses": "33"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "HereticEpicVest",
+  "set": {
+   "Realm": 1,
+   "AllowedClasses": "33"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "HereticEpicLegs",
+  "set": {
+   "Realm": 1,
+   "AllowedClasses": "33"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "HereticEpicArms",
+  "set": {
+   "Realm": 1,
+   "AllowedClasses": "33"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "VampiirEpicBoots",
+  "set": {
+   "Realm": 3,
+   "AllowedClasses": "57"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "VampiirEpicHelm",
+  "set": {
+   "Realm": 3,
+   "AllowedClasses": "57"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "VampiirEpicGloves",
+  "set": {
+   "Realm": 3,
+   "AllowedClasses": "57"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "VampiirEpicVest",
+  "set": {
+   "Realm": 3,
+   "AllowedClasses": "57"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "VampiirEpicLegs",
+  "set": {
+   "Realm": 3,
+   "AllowedClasses": "57"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "VampiirEpicArms",
+  "set": {
+   "Realm": 3,
+   "AllowedClasses": "57"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "WarlockEpicBoots",
+  "set": {
+   "Realm": 2,
+   "AllowedClasses": "59"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "WarlockEpicHelm",
+  "set": {
+   "Realm": 2,
+   "AllowedClasses": "59"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "WarlockEpicGloves",
+  "set": {
+   "Realm": 2,
+   "AllowedClasses": "59"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "WarlockEpicVest",
+  "set": {
+   "Realm": 2,
+   "AllowedClasses": "59"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "WarlockEpicLegs",
+  "set": {
+   "Realm": 2,
+   "AllowedClasses": "59"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "WarlockEpicArms",
+  "set": {
+   "Realm": 2,
+   "AllowedClasses": "59"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ValkyrieEpicBoots",
+  "set": {
+   "Realm": 2,
+   "AllowedClasses": "34"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ValkyrieEpicHelm",
+  "set": {
+   "Realm": 2,
+   "AllowedClasses": "34"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ValkyrieEpicGloves",
+  "set": {
+   "Realm": 2,
+   "AllowedClasses": "34"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ValkyrieEpicVest",
+  "set": {
+   "Realm": 2,
+   "AllowedClasses": "34"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ValkyrieEpicLegs",
+  "set": {
+   "Realm": 2,
+   "AllowedClasses": "34"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ValkyrieEpicArms",
+  "set": {
+   "Realm": 2,
+   "AllowedClasses": "34"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "MercenaryEpicVest",
+  "set": {
+   "Realm": 1,
+   "AllowedClasses": "11"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "HunterEpicArms",
+  "set": {
+   "Realm": 2,
+   "AllowedClasses": "25"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "BlademasterEpicHelm",
+  "set": {
+   "Realm": 3,
+   "AllowedClasses": "43"
+  }
+ }
+]

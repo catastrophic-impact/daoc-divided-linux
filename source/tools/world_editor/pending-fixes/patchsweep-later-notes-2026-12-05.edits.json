@@ -1,0 +1,11 @@
+[
+  {"table": "Spell", "where": {"SpellID": 67250}, "set": {"Duration": 30, "RecastDelay": 60}},
+  {"table": "Spell", "where": {"SpellID": 67251}, "set": {"Duration": 30, "RecastDelay": 60}},
+  {"table": "Spell", "where": {"SpellID": 67252}, "set": {"Duration": 30, "RecastDelay": 60}},
+  {"table": "Spell", "where": {"SpellID": 67253}, "set": {"Duration": 30, "RecastDelay": 60}},
+  {"table": "Spell", "where": {"SpellID": 66200}, "set": {"RecastDelay": 12}},
+  {"table": "Spell", "where": {"SpellID": 66201}, "set": {"RecastDelay": 12}},
+  {"table": "Spell", "where": {"SpellID": 66202}, "set": {"RecastDelay": 12}},
+  {"table": "Spell", "where": {"SpellID": 75019}, "set": {"SharedTimerGroup": 75901}},
+  {"table": "Spell", "where": {"SpellID": 77525}, "set": {"Damage": 54.6, "Radius": 0}}
+]

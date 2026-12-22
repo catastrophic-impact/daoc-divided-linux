@@ -41,6 +41,20 @@ public sealed partial class AutonomousWorldBotController
     }
 
     /// <summary>
+    /// DR-545: New Frontiers is entered from the realm's own Old Frontiers region only. A bot in another realm's frontier
+    /// (ported there earlier) rides its porter home first; it used to wait at the porter and give up (14 Albion bots
+    /// called from Midgard's frontier to defend Caer Benowyc, sandbox 2026-12-04).
+    /// </summary>
+    private bool TryNewFrontiersViaHomeFrontier(GameBot bot, CampDestination destination)
+    {
+        ushort home = AutonomousFrontierTransport.HomeFrontier(bot.Realm);
+        if (!AutonomousNewFrontiersPolicy.NeedsHomeFrontierFirst(bot.CurrentRegionID, destination.RegionId, home)) return false;
+        var passage = AutonomousFrontierTransport.Destination(bot.Realm, home);
+        return passage != null && TryFrontierTransport(bot, new("rvr-home-frontier", passage.Location.Name, "frontier",
+            home, passage.Location.X, passage.Location.Y, passage.Location.Z, bot.Level, false, true));
+    }
+
+    /// <summary>
     /// Holds a bot whose porter is not available yet, for AutonomousFrontierTransport.PorterWaitMilliseconds. Then it gives
     /// the RvR goal up through the same release an ended siege uses: a solo bot or its whole warband takes a new goal.
     /// </summary>

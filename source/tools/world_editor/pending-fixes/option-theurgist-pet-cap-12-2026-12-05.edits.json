@@ -1,0 +1,3 @@
+[
+  {"table": "ServerProperty", "where": {"Key": "theurgist_pet_cap"}, "set": {"Value": "12", "Description": "Maximum Theurgist pets out at once; live 1.125 cut 16 to 12. 0 = uncapped (classic 1.65)."}}
+]

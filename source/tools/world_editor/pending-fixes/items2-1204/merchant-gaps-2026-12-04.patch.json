@@ -1,0 +1,134 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-04T23:16:01.549765+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "MerchantItem",
+   "key": "items2-1204-77793019-23",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "77793019",
+    "ItemTemplateID": "dark_blue_cloth_dye3",
+    "PageNumber": 0,
+    "SlotPosition": 23,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "items2-1204-77793019-23"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "items2-1204-lv_store_bp_jewelry_hib-25",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "lv_store_bp_jewelry_hib",
+    "ItemTemplateID": "CloakoftheArchEtheralist",
+    "PageNumber": 0,
+    "SlotPosition": 25,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "items2-1204-lv_store_bp_jewelry_hib-25"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "items2-1204-lv_store_bp_jewelry_hib-26",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "lv_store_bp_jewelry_hib",
+    "ItemTemplateID": "TornCloakofPower",
+    "PageNumber": 0,
+    "SlotPosition": 26,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "items2-1204-lv_store_bp_jewelry_hib-26"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "items2-1204-lv_store_bp_jewelry_hib-27",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "lv_store_bp_jewelry_hib",
+    "ItemTemplateID": "Cloak_of_Thor's_Favored",
+    "PageNumber": 0,
+    "SlotPosition": 27,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "items2-1204-lv_store_bp_jewelry_hib-27"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "items2-1204-lv_store_bp_jewelry_hib-28",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "lv_store_bp_jewelry_hib",
+    "ItemTemplateID": "SpraggonDefendersCloak",
+    "PageNumber": 0,
+    "SlotPosition": 28,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "items2-1204-lv_store_bp_jewelry_hib-28"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "items2-1204-lv_store_bp_jewelry_hib-29",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "lv_store_bp_jewelry_hib",
+    "ItemTemplateID": "TomteDefendersCloak",
+    "PageNumber": 0,
+    "SlotPosition": 29,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "items2-1204-lv_store_bp_jewelry_hib-29"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "items2-1204-lv_store_bp_jewelry_mid-25",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "lv_store_bp_jewelry_mid",
+    "ItemTemplateID": "CloakoftheArchEtheralist",
+    "PageNumber": 0,
+    "SlotPosition": 25,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "items2-1204-lv_store_bp_jewelry_mid-25"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "items2-1204-lv_store_df_blood_hib-24",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "lv_store_df_blood_hib",
+    "ItemTemplateID": "bounty_basalt_buckler_of_oblivion_all",
+    "PageNumber": 0,
+    "SlotPosition": 24,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "items2-1204-lv_store_df_blood_hib-24"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "items2-1204-lv_store_df_blood_hib-25",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "lv_store_df_blood_hib",
+    "ItemTemplateID": "bounty_brimstone_shield_of_chaos_all",
+    "PageNumber": 0,
+    "SlotPosition": 25,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "items2-1204-lv_store_df_blood_hib-25"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

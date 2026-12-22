@@ -126,7 +126,7 @@ public class LostStoneofArawn : BaseQuest
 
         if (npcs.Length > 0)
             foreach (var npc in npcs)
-                if (DOL.GS.Quests.QuestNpcPlacement.IsAt(npc, 51, 30763, 29908))
+                if (DOL.GS.Quests.QuestNpcPlacement.IsAt(npc, 51, 435972, 492370))
                 {
                     Nchever = npc;
                     break;

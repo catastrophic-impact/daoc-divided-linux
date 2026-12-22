@@ -1,0 +1,117 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-05T04:00:12.441240+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Mob",
+   "key": "94f2a080-42ea-4f94-9772-020f745f3a42",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null
+   },
+   "after": {
+    "ItemsListTemplateID": "a2009f2a-082e-454e-a98a-193aa3be76e0"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "1bc7f715-0b8d-4540-8e42-bf73ac590b07",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null
+   },
+   "after": {
+    "ItemsListTemplateID": "54b715ff-c095-443e-9604-d47729d5fedc"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "95c9e1c5-5d66-410e-a2e8-29f58584d6b2",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null
+   },
+   "after": {
+    "ItemsListTemplateID": "6e86f9bb-61ad-4719-9c08-946a15af1804"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "7ddb50c8-e22f-412c-a509-3c880551d836",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null
+   },
+   "after": {
+    "ItemsListTemplateID": "6f00f4bc-d98d-4922-a0a2-03b0a3bcc199"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "c3b37d34-4c7d-4c60-8e36-f1af50679e5f",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null,
+    "ClassType": "DOL.GS.GameNPC"
+   },
+   "after": {
+    "ItemsListTemplateID": "66d29ecc-7306-4b4b-ac1b-f2e341b7d313",
+    "ClassType": "DOL.GS.GameMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "c82247a6-06e7-4d45-ba14-b01ec299961f",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null,
+    "ClassType": "DOL.GS.GameNPC"
+   },
+   "after": {
+    "ItemsListTemplateID": "e7255abd-a4d2-4bba-aeca-9c7c8b6a4184",
+    "ClassType": "DOL.GS.GameMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "aa61a0b3-c045-43bd-8581-3401be065100",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null,
+    "ClassType": "DOL.GS.GameNPC"
+   },
+   "after": {
+    "ItemsListTemplateID": "bbd2c5f0-c6e3-4897-9466-27f11486eaa0",
+    "ClassType": "DOL.GS.GameMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "6543dc67-0b6c-497f-879c-539fcb1abb90",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null,
+    "ClassType": "DOL.GS.GameNPC"
+   },
+   "after": {
+    "ItemsListTemplateID": "MidShields",
+    "ClassType": "DOL.GS.GameMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "a4c27b6f-6dd0-4141-bb66-97af59aa83e7",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null,
+    "ClassType": "DOL.GS.GameNPC"
+   },
+   "after": {
+    "ItemsListTemplateID": "MidLeatherMerchant",
+    "ClassType": "DOL.GS.GameMerchant"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

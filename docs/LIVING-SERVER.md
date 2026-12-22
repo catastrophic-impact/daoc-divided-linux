@@ -39,6 +39,7 @@ stopped; they are used at the next start. The server keys (category `bots`) are:
 | Holiday chatter | `bot_living_holidays` | True (Beta 1.1) |
 | Leeroy in raids | `bot_living_leeroy` | True (Beta 1.1) |
 | Bots remember each other | `bot_group_bonds` | True (server key only; not in the launcher tab yet) |
+| Bots dress up | `bot_cosmetics`, `bot_cosmetics_price_percent` | True, 100 = the game's prices (1.2; server keys only, not in the launcher tab yet) |
 
 **ALL OFF** in the tab switches every part off, along with the other Living Server features.
 
@@ -230,6 +231,22 @@ companion bots and real players are not.
   then when a new party has an old friend in it (40%), and grumbles about a no-show (50%). One line per topic per realm
   every 10 minutes, with up to two reactions. Logs `BOND_TALK`. The Herald doesn't show bonds yet.
 
+### Bots dress up (`bot_cosmetics`)
+Gamebots spend their coin on how they look, not only on gear. Each bot has its own style, the same every time you
+see it: about a fifth never bother, most dye what they wear in one colour, some wear two colours and colour their weapon
+with a weapon luster, and a few show-offs do every weapon. Their colours lean on their realm's
+(Albion reds and blues, Midgard blues and greys, Hibernia greens and purples), and guild members often wear their
+guild's colour.
+
+They buy at a merchant during the town visit they already make between tasks, after selling and buying upgrades,
+and only from coin above what they keep for gear and repairs. They buy the game's own dyes at the game's own prices:
+cloth dye, leather dye or enamel to fit the piece, from 50 copper for a light shade to over 16 gold for royal and black
+ones, and about 196 gold for a weapon luster. Tidy bots take the cheap shades, show-offs the dear ones. Bots buy no
+weapon glows: as in 1.65, a glowing weapon comes from an epic boss, a dragon or a Darkness Falls seal merchant, so a
+bot with one earned it. The Effect Master in the capital is still there for you. New gear comes in its plain colour, so
+they pay to dye it again. Guild emblems on cloaks and shields stay. `bot_cosmetics_price_percent` scales the prices.
+Your own gear and your companions are never touched.
+
 ### Deeds, storylines, spammers, roleplayers and rumours
 - **Deeds and reputation** (`bot_living_deeds`): bots that see you solo a named monster, go on a kill streak, get zerged
   or die to something silly tell /faction and others react. It builds a reputation the realm brings up, and a nickname.
@@ -368,6 +385,92 @@ a bot is busy with is read from its own state instead (see **Duty**).
 - **Checked (this fork):** automated tests only (`UT_RvrPerception`, `UT_RvrPerceptionCalibration`, `UT_RvrPerceptionDuty`,
   `UT_RvrPetCap`). It has not been played yet.
 
+### RvR party tactics (`rvr_bot_party_tactics`)
+
+The setting defaults to on. Roaming autonomous groups call an opening target for up to eight seconds.
+A party member follows it only after spotting it and passing its own combat checks. Immediate personal
+defense and designated relic hunters can take priority. A free caster can open with a separate mesmerize.
+Turning the setting off restores the distributed pick and independent control turn. With **Bot AI diagnostics**
+on, the server also records comparisons in either mode. Population shares are separate.
+
+The caster checks spell readiness, range, visibility, immunity and damage in progress. A targeted area mez
+can replace a single-target nomination when at least two confirmed enemies are in its area and the party
+focus stays clear. An unknown target or a party attack there prevents the area cast. A successful claim
+spares the target during casting. The party respects the matching mez while its other focus remains free.
+The area check happens at cast start and targets can move before it lands.
+
+With `bot_veteran_retreat` also enabled, an outnumbered party at half health or below can withdraw if
+the odds of staying are poor. The bots must be together in the same outdoor zone and have a complete
+walkable route away from their opponents. They run toward one regroup point for up to twelve seconds
+and cannot order a second withdrawal for a minute. Player groups and committed duties take precedence.
+
+The frontier scan contributes at most eight eligible opponents after visibility, notice, reaction delay,
+battleground holds and operator protection. Nearby party members can corroborate a sighting for 15 seconds.
+Repeated reports from one bot count once. A bot can only propose a target on its own current list. The party
+keeps at most 64 contacts. Groups with players or companions, raid reservations and siege duties are excluded.
+
+Look for `RVR_BOT_PARTY_COMPARE` in the server log. Counts start with the server process and accumulate by realm.
+The first observation of each outcome is logged, then a sample at most once a minute while fights occur.
+
+| Fields | How to read them |
+|---|---|
+| `total`, `same`, `different`, `noFocus` | The three outcomes sum to the number of comparisons. Use the latest totals per realm. |
+| `shared`, `openers`, `withdrawals` | Counts with independent reports for the proposed focus, a separate mez target or a withdrawal recommendation. These can overlap. |
+| `region`, `bot`, `actual`, `proposed`, `reports` | Bot database ID, original and suggested target object IDs, and distinct observers. Zero means no proposal. |
+| `active`, `picked` | Whether tactics are enabled and the selected object ID before the last legality check. A previous call may still be in effect. |
+| `opener`, `withdraw`, `allies`, `enemies` | Suggested mez target ID, withdrawal flag and nearby headcounts. Enemies are limited to free players and bots in the shortlist. |
+
+These samples describe initial engagement. An opener or withdrawal suggestion does not establish that a
+spell landed or a party ran. The actual caster validates its attempt, and the group checks health, odds
+and navigation again during combat.
+`RVR_BOT_PARTY_COMPARE_ERROR` indicates a comparison failed and the ordinary decision continued.
+
+Tests cover contact identity and expiry, the ranking rules and isolated parties for all three realms
+(`UT_RvrPartyContacts`, `UT_RvrPartyChoice`, `UT_RvrPartyComparison`). Live matches still need review.
+Adapted from [Living Server 1.2.3](https://github.com/chris4aker/OfflineDAoC-LivingServer/tree/v1.2.3),
+including 8a604af39a, ea01dace82, 9312133112, 5331ac8d70, 2886b49685 and 8f192c8bd9.
+
+### Battlegrounds, reinforcements and raid coordination
+
+Battleground groups use average level and guard strength to judge a closed keep assault. A weaker
+force can fight in the field while it builds up. The rally ignores guards that cannot be fought.
+A lightly defended siege may receive a spare group from another defense when that group fits and
+the original defense can keep its reserve. Relic holders and reactions to player attacks are protected.
+
+Realm raids account for parties still assembling and avoid unsafe positions near waiting encounters.
+A retry advances the stall timer once, including when the raid leaves a transit encounter. After a wipe
+and boss reset a new attempt can establish a fresh health low. `REALM_RAID_STALL_CLOCK` records these
+changes. The existing raid size and scheduling settings still apply.
+
+### Playing with friends: bots and companions (`companion_budget_total`, `companion_budget_per_player`)
+
+Added for 1.2 (owner Chris, 2026-11-08: 1-4 friends in your bot world). How bots behave with more than one real player
+online; joining a friend's server is the hosting half. With one player online nothing here changes.
+- **Who a bot follows (`BotHumanBinding`):** a companion (`/spawn`, `/raid`, a saved `/bot` companion) follows its owner,
+  always: no other player's `/pull`, attack, `/bot pilot` or invite takes it. A gamebot invited into a player's group
+  follows the group's leader: `/makeleader` hands the gamebots to the new leader, and when the leader leaves they follow
+  the new leader (another player only when no player leads). A player who leaves a group another player stays in takes
+  their companions along (a `/spawn` companion vanishes, as it does whenever it leaves its group).
+- **`/pull` and attacks:** a player's `/pull` orders their own companions, plus the gamebots when they lead the group.
+  The leader's tank-gated pull holds only the leader's bots; a friend's attack or `/pull` meanwhile sends the friend's own
+  companions in and leaves the leader's tank gate alone. A friend with no companions near is told who the gamebots follow.
+- **Host-PC only:** `/travel` (it holds the run key in the game window) and `/bot pilot` (it reads the quickbars the game
+  saved in `%APPDATA%`) work only for the game on the PC that runs the server. A friend on another PC is told so and
+  nothing starts.
+- **Companion budget:** while more than one player is online, a new companion needs room in the server's total
+  (`companion_budget_total`, 160) and in the player's own share (`companion_budget_per_player`, 79, a full `/raid 80`).
+  0 turns either off. Companions already out stay out; only new ones are refused, with the numbers. Each companion is a
+  bot thinking at the player-led cadence (a `/raid 80` is about 260 decisions a second), so four full raids would cost
+  more than the rest of the world.
+- **Chat:** the bots' reply cooldowns in `/faction` and `/say` are per player, so one player's line no longer stops the
+  bots answering another for 10-12 seconds. The pause in unprompted `/faction` lines after anyone speaks stays realm-wide
+  (everyone of the realm hears that channel).
+- **Quest credit:** a gamebot's kill credits every player of its group within range once, as a player's kill does; when
+  the leader is dead or away, another player of the group in range is credited instead of nobody.
+- **Bot leaders' invites:** each player has at most one invite box waiting, and a gamebot leader whose box waits for one
+  player's answer invites nobody else meanwhile.
+- **Checked:** automated tests only (`UT_PlayWithFriends`). It has not been played with two people yet.
+
 ## New client (0.36c)
 
 Everything here runs in the server and the launcher, so it works the same with the original client and the Godot
@@ -421,7 +524,7 @@ through the part's own code, lines and logging, in your realm and around you.
 | `/lstest deed <solo, group, streak, ganked, silly, fell>` | A bot near you tells /faction it saw you do that (your reputation counts don't change) |
 | `/lstest holiday <name, off>` | Bots treat today as that holiday until `off` or a restart |
 | `/lstest leeroy` | The next realm raid has a Leeroy (start one with `/lstest raid dragon`) |
-| `/lstest leeroy now` | A raid with a Leeroy that is gathering for its final boss charges at once |
+| `/lstest leeroy now` | A raid with a Leeroy that is gathering for its final boss charges at once (once, within 10 minutes) |
 | `/lstest raid [dragon] [alb, mid, hib]` | A realm's automatic raid (yours unless named) opens now, sized to its free level 50s and its record (at least 40 before sizing; raids from the launcher need 300) |
 
 ## Why a bot said that: /lswhy (every player)

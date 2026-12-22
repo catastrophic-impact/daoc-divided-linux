@@ -11,9 +11,14 @@ namespace DOL.GS
         public const float SharedPostRadius = 600;
 
         public static bool TryResolve(IPathfindingMgr nav, Zone zone, Vector3 center, int slot,
-            IReadOnlyCollection<Vector3> occupied, out Vector3 position)
+            IReadOnlyCollection<Vector3> occupied, out Vector3 position) =>
+            TryResolve(nav, zone, center, slot, occupied, out position, out _, null);
+
+        public static bool TryResolve(IPathfindingMgr nav, Zone zone, Vector3 center, int slot,
+            IReadOnlyCollection<Vector3> occupied, out Vector3 position, out bool dangerOnly, RealmRaidDungeonRoute.PostGuard guard)
         {
             position = default;
+            dangerOnly = false;
             if (slot < 0 || slot >= RealmRaidRecruitmentPolicy.FormationSlots || nav == null || zone == null || !nav.IsAvailable || !nav.HasNavmesh(zone)) return false;
             bool epicInterior = zone.ID is 60 or 160 or 191 or 248 or 249 || AutonomousRealmRaid.IsRaidDungeon(zone.ID);
             // Never a post inside a ground hazard (Orshom's Fire: PC 2026-11-09, the front 200 from it put parties in its 300).
@@ -22,6 +27,16 @@ namespace DOL.GS
                 nav.HasLineOfSight(zone, center, floor, nav.DefaultFilters) &&
                 AutonomousZoneItinerary.HasCompleteCorridor(nav, zone, center, floor) &&
                 AutonomousZoneItinerary.HasCompleteCorridor(nav, zone, floor, center);
+            // If only the guard rules out otherwise reachable posts, queue at the muster itself.
+            // Stop checking blocked posts for reachability after the first proof. No second search.
+            bool blocked = false;
+            bool Accept(Vector3 floor)
+            {
+                if (guard?.Refuses(floor) != true) return Valid(floor);
+                if (!blocked) blocked = Valid(floor);
+                return false;
+            }
+
             for (int attempt = 0; attempt < (epicInterior ? 22 : 6); attempt++)
             {
                 bool compact = attempt >= 6;
@@ -35,7 +50,7 @@ namespace DOL.GS
                 foreach (Vector3 other in occupied)
                     if (Vector3.DistanceSquared(other, floor.Value) < (compact ? 80 * 80 : 120 * 120)) { overlaps = true; break; }
                 if (overlaps) continue;
-                if (!Valid(floor.Value)) continue;
+                if (!Accept(floor.Value)) continue;
                 position = floor.Value;
                 return true;
             }
@@ -47,10 +62,11 @@ namespace DOL.GS
             foreach (Vector3 other in occupied.Where(o => Vector3.DistanceSquared(o, center) <= SharedPostRadius * SharedPostRadius)
                          .OrderBy(o => Vector3.DistanceSquared(o, center)))
             {
-                if (Math.Abs(other.Z - center.Z) > 128 || !Valid(other)) continue;
+                if (Math.Abs(other.Z - center.Z) > 128 || !Accept(other)) continue;
                 position = other;
                 return true;
             }
+            dangerOnly = blocked;
             return false;
         }
     }

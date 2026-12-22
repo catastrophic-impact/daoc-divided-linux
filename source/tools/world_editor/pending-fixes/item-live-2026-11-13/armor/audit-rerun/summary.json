@@ -1,0 +1,2301 @@
+{
+ "world": "opendaoc.sqlite3.db",
+ "live_records_armor_shield": 10071,
+ "artifacts_excluded": 166,
+ "test_room_only_excluded": 485,
+ "live_distinct_versions": 9348,
+ "live_distinct_by_realm": {
+  "Albion": 3342,
+  "Midgard": 2868,
+  "All": 179,
+  "Hibernia": 2959
+ },
+ "matched": 6340,
+ "matched_by_realm": {
+  "Albion": 2317,
+  "Midgard": 1990,
+  "All": 55,
+  "Hibernia": 1978
+ },
+ "missing_total": 3015,
+ "missing_post_1126": 7,
+ "missing_by_realm": {
+  "Albion": 1025,
+  "Hibernia": 981,
+  "Midgard": 878,
+  "All": 131
+ },
+ "missing_by_kind_slot": {
+  "armor | torso": 573,
+  "armor | legs": 475,
+  "armor | arms": 441,
+  "armor | hands": 426,
+  "armor | feet": 416,
+  "armor | helm": 409,
+  "shield | shield": 275
+ },
+ "missing_by_why": {
+  "missing entirely": 2748,
+  "this version missing (name exists at another level/stats, already paired)": 189,
+  "name exists as another type/slot": 56,
+  "exists only on another realm": 15,
+  "post-1.126 live item (DAoC.gg/Buddy only), missing": 7
+ },
+ "missing_by_source": {
+  "store": 2025,
+  "drop: monster we lack": 374,
+  "drop: monster we have": 286,
+  "drop: monster only as NpcTemplate": 193,
+  "quest": 134,
+  "no source listed": 3
+ },
+ "missing_by_era": {
+  "RvR / Battlegrounds": 836,
+  "New player hubs / tutorial": 666,
+  "Trials of Atlantis": 590,
+  "Classic": 313,
+  "Drop, monster location unknown": 183,
+  "Quest": 134,
+  "Store (classic/other)": 98,
+  "Shrouded Isles": 86,
+  "Catacombs / Labyrinth / later": 49,
+  "Darkness Falls": 17,
+  "Gem-tier store sets (era unclear)": 17,
+  "Dragon / Dragonsworn": 13,
+  "Live events": 7,
+  "Epic class armour (store/quest)": 6
+ },
+ "missing_by_band": {
+  "41-50": 664,
+  "51 (ToA/ML material)": 618,
+  "21-30": 523,
+  "31-40": 491,
+  "11-20": 478,
+  "1-10": 241
+ },
+ "missing_by_realm_source": {
+  "Albion | store": 711,
+  "Hibernia | store": 643,
+  "Midgard | store": 583,
+  "Midgard | drop: monster we lack": 136,
+  "Hibernia | drop: monster we lack": 126,
+  "Albion | drop: monster we have": 114,
+  "Albion | drop: monster we lack": 98,
+  "All | store": 88,
+  "Hibernia | drop: monster we have": 86,
+  "Hibernia | drop: monster only as NpcTemplate": 72,
+  "Midgard | drop: monster we have": 71,
+  "Albion | drop: monster only as NpcTemplate": 68,
+  "Hibernia | quest": 54,
+  "Midgard | drop: monster only as NpcTemplate": 48,
+  "Midgard | quest": 40,
+  "Albion | quest": 34,
+  "All | drop: monster we have": 15,
+  "All | drop: monster we lack": 14,
+  "All | quest": 6,
+  "All | drop: monster only as NpcTemplate": 5,
+  "All | no source listed": 3
+ },
+ "missing_by_realm_slot": {
+  "Albion | torso": 251,
+  "Hibernia | torso": 164,
+  "Albion | legs": 162,
+  "Hibernia | legs": 156,
+  "Midgard | legs": 154,
+  "Midgard | torso": 153,
+  "Albion | arms": 152,
+  "Hibernia | arms": 151,
+  "Albion | helm": 145,
+  "Albion | hands": 142,
+  "Hibernia | hands": 141,
+  "Midgard | feet": 139,
+  "Midgard | arms": 137,
+  "Albion | feet": 136,
+  "Hibernia | feet": 133,
+  "Hibernia | helm": 128,
+  "Midgard | hands": 127,
+  "Midgard | helm": 123,
+  "Hibernia | shield": 108,
+  "All | shield": 85,
+  "Midgard | shield": 45,
+  "Albion | shield": 37,
+  "All | hands": 16,
+  "All | helm": 13,
+  "All | feet": 8,
+  "All | torso": 5,
+  "All | legs": 3,
+  "All | arms": 1
+ },
+ "missing_by_realm_band": {
+  "Albion | 41-50": 231,
+  "Hibernia | 51 (ToA/ML material)": 228,
+  "Hibernia | 41-50": 209,
+  "Albion | 21-30": 203,
+  "Midgard | 41-50": 202,
+  "Albion | 11-20": 188,
+  "Midgard | 51 (ToA/ML material)": 182,
+  "Albion | 31-40": 173,
+  "Hibernia | 31-40": 163,
+  "Hibernia | 21-30": 163,
+  "Albion | 51 (ToA/ML material)": 161,
+  "Hibernia | 11-20": 147,
+  "Midgard | 21-30": 140,
+  "Midgard | 31-40": 140,
+  "Midgard | 11-20": 130,
+  "Midgard | 1-10": 84,
+  "Hibernia | 1-10": 71,
+  "Albion | 1-10": 69,
+  "All | 51 (ToA/ML material)": 47,
+  "All | 41-50": 22,
+  "All | 1-10": 17,
+  "All | 21-30": 17,
+  "All | 31-40": 15,
+  "All | 11-20": 13
+ },
+ "missing_by_realm_era": {
+  "Hibernia | RvR / Battlegrounds": 288,
+  "Albion | RvR / Battlegrounds": 286,
+  "Albion | New player hubs / tutorial": 233,
+  "Midgard | RvR / Battlegrounds": 227,
+  "Albion | Trials of Atlantis": 226,
+  "Midgard | New player hubs / tutorial": 215,
+  "Hibernia | New player hubs / tutorial": 200,
+  "Hibernia | Trials of Atlantis": 183,
+  "Midgard | Trials of Atlantis": 181,
+  "Hibernia | Classic": 125,
+  "Albion | Classic": 92,
+  "Midgard | Drop, monster location unknown": 89,
+  "Midgard | Classic": 76,
+  "Albion | Shrouded Isles": 59,
+  "Hibernia | Drop, monster location unknown": 58,
+  "Hibernia | Quest": 54,
+  "Hibernia | Store (classic/other)": 42,
+  "Midgard | Quest": 40,
+  "Albion | Drop, monster location unknown": 36,
+  "All | RvR / Battlegrounds": 35,
+  "Albion | Quest": 34,
+  "All | Store (classic/other)": 24,
+  "All | Classic": 20,
+  "Albion | Store (classic/other)": 20,
+  "Albion | Catacombs / Labyrinth / later": 20,
+  "All | New player hubs / tutorial": 18,
+  "Hibernia | Shrouded Isles": 15,
+  "All | Catacombs / Labyrinth / later": 15,
+  "Albion | Gem-tier store sets (era unclear)": 13,
+  "Midgard | Store (classic/other)": 12,
+  "Midgard | Dragon / Dragonsworn": 11,
+  "Midgard | Shrouded Isles": 11,
+  "Midgard | Catacombs / Labyrinth / later": 9,
+  "Midgard | Darkness Falls": 7,
+  "All | Live events": 7,
+  "All | Quest": 6,
+  "Albion | Darkness Falls": 5,
+  "Hibernia | Catacombs / Labyrinth / later": 5,
+  "Hibernia | Gem-tier store sets (era unclear)": 4,
+  "Hibernia | Darkness Falls": 3,
+  "Hibernia | Epic class armour (store/quest)": 3,
+  "All | Epic class armour (store/quest)": 3,
+  "All | Darkness Falls": 2,
+  "Hibernia | Dragon / Dragonsworn": 1,
+  "All | Shrouded Isles": 1,
+  "Albion | Dragon / Dragonsworn": 1
+ },
+ "missing_by_kind_source": {
+  "armor | store": 1855,
+  "armor | drop: monster we lack": 335,
+  "armor | drop: monster we have": 277,
+  "armor | drop: monster only as NpcTemplate": 190,
+  "shield | store": 170,
+  "armor | quest": 83,
+  "shield | quest": 51,
+  "shield | drop: monster we lack": 39,
+  "shield | drop: monster we have": 9,
+  "shield | drop: monster only as NpcTemplate": 3,
+  "shield | no source listed": 3
+ },
+ "missing_by_set": {
+  "Bounty point \"Hero\" gear": 695,
+  "Battleground / hub quest gear": 679,
+  "ToA Aurulite / Atlantean merchant": 493,
+  "Labyrinth / Minotaur": 99,
+  "ToA named drops (material template)": 83,
+  "Dragonslayer": 33,
+  "Darkness Rising": 24,
+  "Gem-tier store sets (Sapphire/Emerald/Diamond lists)": 17,
+  "Dragon raid drops": 12,
+  "Darkness Falls / Legion": 12,
+  "Epic class armour": 9,
+  "Master Level step armour (ToA)": 7,
+  "post-1.126 live additions": 7,
+  "Catacombs Good/Possessed & Inconnu": 6
+ },
+ "wrong_total": 2123,
+ "wrong_by_severity": {
+  "minor": 1262,
+  "major": 861
+ },
+ "wrong_by_realm": {
+  "Albion | minor": 467,
+  "Midgard | minor": 418,
+  "Hibernia | minor": 368,
+  "Hibernia | major": 301,
+  "Albion | major": 275,
+  "Midgard | major": 266,
+  "All | major": 19,
+  "All | minor": 9
+ },
+ "wrong_by_field": {
+  "level": 1447,
+  "bonuses": 614,
+  "AF": 429,
+  "spells_other_id": 330,
+  "bonus_level": 330,
+  "spells_missing": 282,
+  "speed_x10": 75,
+  "dps_x10": 69,
+  "shield_size": 58,
+  "absorb": 19
+ },
+ "wrong_major_by_slot": {
+  "armor | torso": 203,
+  "shield | shield": 151,
+  "armor | helm": 145,
+  "armor | feet": 94,
+  "armor | hands": 94,
+  "armor | legs": 90,
+  "armor | arms": 84
+ },
+ "unobtainable_total": 665,
+ "matched_unobtainable_but_sibling_version_obtainable": 118,
+ "unobtainable_by_fix": {
+  "monster not spawned": 334,
+  "quest reward: quest needed": 141,
+  "no live source listed": 110,
+  "add to a merchant list": 63,
+  "add loot row: live monster is spawned": 17
+ },
+ "unobtainable_by_realm": {
+  "Albion": 184,
+  "Hibernia": 164,
+  "Midgard": 160,
+  "All": 157
+ },
+ "unobtainable_by_slot": {
+  "armor | torso": 135,
+  "armor | legs": 108,
+  "armor | feet": 97,
+  "armor | hands": 95,
+  "armor | arms": 95,
+  "armor | helm": 79,
+  "shield | shield": 56
+ },
+ "unobtainable_by_band": {
+  "51 (ToA/ML material)": 361,
+  "41-50": 181,
+  "31-40": 54,
+  "11-20": 28,
+  "21-30": 27,
+  "1-10": 14
+ },
+ "unobtainable_by_era": {
+  "Classic": 227,
+  "Quest": 132,
+  "Drop, monster location unknown": 110,
+  "Trials of Atlantis": 78,
+  "Gem-tier store sets (era unclear)": 41,
+  "Catacombs / Labyrinth / later": 35,
+  "Shrouded Isles": 22,
+  "RvR / Battlegrounds": 14,
+  "no source listed": 3,
+  "Darkness Falls": 1,
+  "Dragon / Dragonsworn": 1,
+  "New player hubs / tutorial": 1
+ },
+ "unobtainable_loot_rows_but_mob_not_spawned": 397,
+ "unobtainable_merchant_list_unattached": 134,
+ "world_armor_rows": 14272,
+ "world_armor_rows_without_live_twin": 7932,
+ "world_unmatched_rows_routes": {
+  "obtainable": 6273,
+  "no route": 1634,
+  "custom (Stormforged/Sovereign/Regalia)": 25
+ },
+ "crafted_recipes_armor_shield": 3921,
+ "crafted_by_status": {
+  "Armorcraft | in world": 1687,
+  "Tailoring | in world": 1517,
+  "Bountycraft | in world": 482,
+  "Armorcraft | missing": 133,
+  "Tailoring | missing": 101,
+  "Bountycraft | missing": 1
+ },
+ "crafted_level_differs_from_client_recipe_basic_tiers": 180,
+ "crafted_tier_completeness": {
+  "Albion | Armorcraft | Chain Jester Hats": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | Chain Tarbooshes": {
+   "in world": 9,
+   "missing": 1
+  },
+  "Albion | Armorcraft | Chain Woodsman's Caps": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | Dragonsworn Chain Armor": {
+   "in world": 14
+  },
+  "Albion | Armorcraft | Dragonsworn Plate Armor": {
+   "in world": 8
+  },
+  "Albion | Armorcraft | Dragonsworn Studded Armor": {
+   "in world": 8
+  },
+  "Albion | Armorcraft | Inconnu Crypt Chain": {
+   "missing": 5
+  },
+  "Albion | Armorcraft | Inconnu Crypt Plate": {
+   "missing": 5
+  },
+  "Albion | Armorcraft | Inconnu Crypt Studded": {
+   "missing": 5
+  },
+  "Albion | Armorcraft | Plate Jester Hats": {
+   "in world": 7,
+   "missing": 1
+  },
+  "Albion | Armorcraft | Plate Tarbooshes": {
+   "in world": 8
+  },
+  "Albion | Armorcraft | Plate Woodsman's Caps": {
+   "in world": 8
+  },
+  "Albion | Armorcraft | Sigil Chain Armor": {
+   "in world": 14
+  },
+  "Albion | Armorcraft | Sigil Plate Armor": {
+   "in world": 8,
+   "missing": 2
+  },
+  "Albion | Armorcraft | Sigil Studded Armor": {
+   "in world": 7,
+   "missing": 1
+  },
+  "Albion | Armorcraft | Studded Jester Hats": {
+   "in world": 7
+  },
+  "Albion | Armorcraft | Studded Tarbooshes": {
+   "in world": 6,
+   "missing": 1
+  },
+  "Albion | Armorcraft | Studded Woodsman's Caps": {
+   "in world": 7
+  },
+  "Albion | Armorcraft | boned arms": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | boned boots": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | boned gauntlets": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | boned helm": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | boned legs": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | boned vest": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | breastplate": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | chain boots": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | chain coif": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | chain hauberk": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | chain legs": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | chain mittens": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | chain sleeves": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | fluted breastplate": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | fluted helm": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | fluted plate arms": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | fluted plate boots": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | fluted plate gauntlets": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | fluted plate legs": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | full helm": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | full plate boots": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | full plate breastplate": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | full plate gauntlets": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | full plate greaves": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | full plate helm": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | full plate vambraces": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | improved mail boots": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | improved mail coif": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | improved mail gloves": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | improved mail hauberk": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | improved mail leggings": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | improved mail sleeves": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | lamellar arms": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | lamellar boots": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | lamellar gauntlets": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | lamellar helm": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | lamellar legs": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | lamellar vest": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | mail boots": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | mail coif": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | mail hauberk": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | mail leggings": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | mail mittens": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | mail sleeves": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | plate arms": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | plate boots": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | plate gauntlets": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | plate helm": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | plate legs": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | reinforced lamellar boots": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | reinforced lamellar gauntlets": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | reinforced lamellar helm": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | reinforced lamellar leggings": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | reinforced lamellar sleeves": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | reinforced lamellar vest": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | scaled breastplate": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | scaled plate arms": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | scaled plate boots": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | scaled plate gauntlets": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | scaled plate legs": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | studded arms": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | studded boots": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | studded gauntlets": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | studded helm": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | studded legs": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | studded vest": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | superior light war crown": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | superior plated war crown": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | superior spiked crown": {
+   "in world": 6
+  },
+  "Albion | Bountycraft | Aurulite Boots": {
+   "in world": 10
+  },
+  "Albion | Bountycraft | Aurulite Chestpieces": {
+   "in world": 16
+  },
+  "Albion | Bountycraft | Aurulite Weapons": {
+   "in world": 1
+  },
+  "Albion | Bountycraft | Curse Boots": {
+   "in world": 9
+  },
+  "Albion | Bountycraft | Curse Chestpieces": {
+   "in world": 17
+  },
+  "Albion | Bountycraft | Curse Gloves": {
+   "in world": 25
+  },
+  "Albion | Bountycraft | Curse Leggings": {
+   "in world": 10
+  },
+  "Albion | Bountycraft | Curse Sleeves": {
+   "in world": 15
+  },
+  "Albion | Bountycraft | Darkness Falls Armor": {
+   "in world": 8,
+   "missing": 1
+  },
+  "Albion | Bountycraft | Darkness Falls Weapons2": {
+   "in world": 4
+  },
+  "Albion | Bountycraft | Frozen Chestpieces": {
+   "in world": 16
+  },
+  "Albion | Bountycraft | Frozen Weapons": {
+   "in world": 1
+  },
+  "Albion | Bountycraft | Otherworldly Gloves": {
+   "in world": 13
+  },
+  "Albion | Bountycraft | Otherworldly Helms": {
+   "in world": 15
+  },
+  "Albion | Bountycraft | Pictslayer": {
+   "in world": 4
+  },
+  "Albion | Bountycraft | Seasonal Event Rewards": {
+   "in world": 7
+  },
+  "Albion | Tailoring | Cloth Jester Hats": {
+   "in world": 9
+  },
+  "Albion | Tailoring | Cloth Tarbooshes": {
+   "in world": 8,
+   "missing": 1
+  },
+  "Albion | Tailoring | Cloth Woodsman's Caps": {
+   "in world": 9
+  },
+  "Albion | Tailoring | Dragonsworn Cloth Armor": {
+   "in world": 12,
+   "missing": 2
+  },
+  "Albion | Tailoring | Dragonsworn Leather Armor": {
+   "in world": 11,
+   "missing": 2
+  },
+  "Albion | Tailoring | Dragonsworn Studded Armor": {
+   "in world": 8
+  },
+  "Albion | Tailoring | Inconnu Crypt Cloth": {
+   "missing": 6
+  },
+  "Albion | Tailoring | Inconnu Crypt Leather": {
+   "missing": 5
+  },
+  "Albion | Tailoring | Inconnu Crypt Studded": {
+   "missing": 5
+  },
+  "Albion | Tailoring | Leather Jester Hats": {
+   "in world": 8
+  },
+  "Albion | Tailoring | Leather Tarbooshes": {
+   "in world": 8
+  },
+  "Albion | Tailoring | Leather Woodsman's Caps": {
+   "in world": 8
+  },
+  "Albion | Tailoring | Sigil Cloth Armor": {
+   "in world": 15,
+   "missing": 2
+  },
+  "Albion | Tailoring | Sigil Leather Armor": {
+   "in world": 13
+  },
+  "Albion | Tailoring | Sigil Studded Armor": {
+   "in world": 7,
+   "missing": 1
+  },
+  "Albion | Tailoring | Studded Jester Hats": {
+   "in world": 7
+  },
+  "Albion | Tailoring | Studded Tarbooshes": {
+   "in world": 6,
+   "missing": 1
+  },
+  "Albion | Tailoring | Studded Woodsman's Caps": {
+   "in world": 7
+  },
+  "Albion | Tailoring | boned arms": {
+   "in world": 10
+  },
+  "Albion | Tailoring | boned boots": {
+   "in world": 10
+  },
+  "Albion | Tailoring | boned gauntlets": {
+   "in world": 10
+  },
+  "Albion | Tailoring | boned helm": {
+   "in world": 10
+  },
+  "Albion | Tailoring | boned legs": {
+   "in world": 10
+  },
+  "Albion | Tailoring | boned vest": {
+   "in world": 10
+  },
+  "Albion | Tailoring | cloth arms": {
+   "in world": 10
+  },
+  "Albion | Tailoring | cloth boots": {
+   "in world": 10
+  },
+  "Albion | Tailoring | cloth cap": {
+   "in world": 10
+  },
+  "Albion | Tailoring | cloth gloves": {
+   "in world": 10
+  },
+  "Albion | Tailoring | cloth pants": {
+   "in world": 10
+  },
+  "Albion | Tailoring | cloth vest": {
+   "in world": 10
+  },
+  "Albion | Tailoring | cymric boots": {
+   "in world": 10
+  },
+  "Albion | Tailoring | cymric gloves": {
+   "in world": 10
+  },
+  "Albion | Tailoring | cymric helm": {
+   "in world": 10
+  },
+  "Albion | Tailoring | cymric jerkin": {
+   "in world": 10
+  },
+  "Albion | Tailoring | cymric leggings": {
+   "in world": 10
+  },
+  "Albion | Tailoring | cymric sleeves": {
+   "in world": 10
+  },
+  "Albion | Tailoring | double stitched quilted boots": {
+   "in world": 6
+  },
+  "Albion | Tailoring | double stitched quilted cap": {
+   "in world": 6
+  },
+  "Albion | Tailoring | double stitched quilted gloves": {
+   "in world": 6
+  },
+  "Albion | Tailoring | double stitched quilted pants": {
+   "in world": 6
+  },
+  "Albion | Tailoring | double stitched quilted sleeves": {
+   "in world": 6
+  },
+  "Albion | Tailoring | double stitched quilted vest": {
+   "in world": 6
+  },
+  "Albion | Tailoring | dress robe": {
+   "in world": 10
+  },
+  "Albion | Tailoring | fancy robe": {
+   "in world": 10
+  },
+  "Albion | Tailoring | lamellar arms": {
+   "in world": 10
+  },
+  "Albion | Tailoring | lamellar boots": {
+   "in world": 10
+  },
+  "Albion | Tailoring | lamellar gauntlets": {
+   "in world": 10
+  },
+  "Albion | Tailoring | lamellar helm": {
+   "in world": 10
+  },
+  "Albion | Tailoring | lamellar legs": {
+   "in world": 10
+  },
+  "Albion | Tailoring | lamellar vest": {
+   "in world": 10
+  },
+  "Albion | Tailoring | padded leather boots": {
+   "in world": 6
+  },
+  "Albion | Tailoring | padded leather gloves": {
+   "in world": 6
+  },
+  "Albion | Tailoring | padded leather helm": {
+   "in world": 6
+  },
+  "Albion | Tailoring | padded leather jerkin": {
+   "in world": 6
+  },
+  "Albion | Tailoring | padded leather leggings": {
+   "in world": 6
+  },
+  "Albion | Tailoring | padded leather robe": {
+   "in world": 6
+  },
+  "Albion | Tailoring | padded leather sleeves": {
+   "in world": 6
+  },
+  "Albion | Tailoring | plain robe": {
+   "in world": 10
+  },
+  "Albion | Tailoring | regal quilted robe": {
+   "in world": 6
+  },
+  "Albion | Tailoring | reinforced lamellar boots": {
+   "in world": 6
+  },
+  "Albion | Tailoring | reinforced lamellar gauntlets": {
+   "in world": 6
+  },
+  "Albion | Tailoring | reinforced lamellar helm": {
+   "in world": 6
+  },
+  "Albion | Tailoring | reinforced lamellar leggings": {
+   "in world": 6
+  },
+  "Albion | Tailoring | reinforced lamellar sleeves": {
+   "in world": 6
+  },
+  "Albion | Tailoring | reinforced lamellar vest": {
+   "in world": 6
+  },
+  "Albion | Tailoring | roman boots": {
+   "in world": 10
+  },
+  "Albion | Tailoring | roman gloves": {
+   "in world": 10
+  },
+  "Albion | Tailoring | roman helm": {
+   "in world": 10
+  },
+  "Albion | Tailoring | roman jerkin": {
+   "in world": 10
+  },
+  "Albion | Tailoring | roman leggings": {
+   "in world": 10
+  },
+  "Albion | Tailoring | roman sleeves": {
+   "in world": 10
+  },
+  "Albion | Tailoring | siluric boots": {
+   "in world": 10
+  },
+  "Albion | Tailoring | siluric gloves": {
+   "in world": 10
+  },
+  "Albion | Tailoring | siluric helm": {
+   "in world": 10
+  },
+  "Albion | Tailoring | siluric jerkin": {
+   "in world": 10
+  },
+  "Albion | Tailoring | siluric leggings": {
+   "in world": 10
+  },
+  "Albion | Tailoring | siluric sleeves": {
+   "in world": 10
+  },
+  "Albion | Tailoring | studded arms": {
+   "in world": 10
+  },
+  "Albion | Tailoring | studded boots": {
+   "in world": 10
+  },
+  "Albion | Tailoring | studded gauntlets": {
+   "in world": 10
+  },
+  "Albion | Tailoring | studded helm": {
+   "in world": 10
+  },
+  "Albion | Tailoring | studded legs": {
+   "in world": 10
+  },
+  "Albion | Tailoring | studded vest": {
+   "in world": 10
+  },
+  "Albion | Tailoring | superior quilted crown": {
+   "in world": 6
+  },
+  "Albion | Tailoring | superior quilted steeple hat": {
+   "in world": 6
+  },
+  "Albion | Tailoring | superior spiked crown": {
+   "in world": 6
+  },
+  "Albion | Tailoring | superior suede crown": {
+   "in world": 6
+  },
+  "Hibernia | Armorcraft | Dragonsworn Reinforced Armor": {
+   "in world": 14,
+   "missing": 1
+  },
+  "Hibernia | Armorcraft | Dragonsworn Scale Armor": {
+   "in world": 13
+  },
+  "Hibernia | Armorcraft | Enhanced  Reinforced Armor": {
+   "in world": 14
+  },
+  "Hibernia | Armorcraft | Enhanced  Scale Armor": {
+   "in world": 13
+  },
+  "Hibernia | Armorcraft | Reinforced Antlered Helms": {
+   "missing": 8
+  },
+  "Hibernia | Armorcraft | Reinforced Leaf Hats": {
+   "missing": 8
+  },
+  "Hibernia | Armorcraft | Reinforced Woodsman's Caps": {
+   "missing": 8
+  },
+  "Hibernia | Armorcraft | Scale Antlered Helms": {
+   "missing": 9
+  },
+  "Hibernia | Armorcraft | Scale Leaf Hats": {
+   "missing": 9
+  },
+  "Hibernia | Armorcraft | Scale Woodsman's Caps": {
+   "missing": 9
+  },
+  "Hibernia | Armorcraft | Shar Labyrinth Reinforced": {
+   "missing": 5
+  },
+  "Hibernia | Armorcraft | Shar Labyrinth Scale": {
+   "missing": 5
+  },
+  "Hibernia | Armorcraft | cailiocht boots": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | cailiocht gauntlets": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | cailiocht helm": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | cailiocht leggings": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | cailiocht sleeves": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | cailiocht vest": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | cruanach boots": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | cruanach coif": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | cruanach gloves": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | cruanach hauberk": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | cruanach leggings": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | cruanach sleeves": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | daingean boots": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | daingean coif": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | daingean gloves": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | daingean hauberk": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | daingean leggings": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | daingean sleeves": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | heavy cailiocht boots": {
+   "in world": 6
+  },
+  "Hibernia | Armorcraft | heavy cailiocht gauntlets": {
+   "in world": 6
+  },
+  "Hibernia | Armorcraft | heavy cailiocht helm": {
+   "in world": 6
+  },
+  "Hibernia | Armorcraft | heavy cailiocht leggings": {
+   "in world": 6
+  },
+  "Hibernia | Armorcraft | heavy cailiocht sleeves": {
+   "in world": 6
+  },
+  "Hibernia | Armorcraft | heavy cailiocht vest": {
+   "in world": 6
+  },
+  "Hibernia | Armorcraft | improved osnadurtha boots": {
+   "in world": 6
+  },
+  "Hibernia | Armorcraft | improved osnadurtha cap": {
+   "in world": 6
+  },
+  "Hibernia | Armorcraft | improved osnadurtha gloves": {
+   "in world": 6
+  },
+  "Hibernia | Armorcraft | improved osnadurtha hauberk": {
+   "in world": 6
+  },
+  "Hibernia | Armorcraft | improved osnadurtha leggings": {
+   "in world": 6
+  },
+  "Hibernia | Armorcraft | improved osnadurtha sleeves": {
+   "in world": 6
+  },
+  "Hibernia | Armorcraft | nadurtha boots": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | nadurtha gauntlets": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | nadurtha helm": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | nadurtha leggings": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | nadurtha sleeves": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | nadurtha vest": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | osnadurtha boots": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | osnadurtha coif": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | osnadurtha gloves": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | osnadurtha hauberk": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | osnadurtha leggings": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | osnadurtha sleeves": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | superior encrusted ivy wreath": {
+   "in world": 6
+  },
+  "Hibernia | Armorcraft | superior mistletoe spiked wreath": {
+   "in world": 6
+  },
+  "Hibernia | Armorcraft | tacuil boots": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | tacuil gauntlets": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | tacuil helm": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | tacuil leggings": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | tacuil sleeves": {
+   "in world": 10
+  },
+  "Hibernia | Armorcraft | tacuil vest": {
+   "in world": 10
+  },
+  "Hibernia | Bountycraft | Aurulite Boots": {
+   "in world": 8
+  },
+  "Hibernia | Bountycraft | Aurulite Chestpieces": {
+   "in world": 16
+  },
+  "Hibernia | Bountycraft | Aurulite Weapons": {
+   "in world": 1
+  },
+  "Hibernia | Bountycraft | Curse Boots": {
+   "in world": 4
+  },
+  "Hibernia | Bountycraft | Curse Chestpieces": {
+   "in world": 16
+  },
+  "Hibernia | Bountycraft | Curse Gloves": {
+   "in world": 20
+  },
+  "Hibernia | Bountycraft | Curse Leggings": {
+   "in world": 13
+  },
+  "Hibernia | Bountycraft | Curse Sleeves": {
+   "in world": 15
+  },
+  "Hibernia | Bountycraft | Darkness Falls Armor": {
+   "in world": 9
+  },
+  "Hibernia | Bountycraft | Darkness Falls Weapons2": {
+   "in world": 4
+  },
+  "Hibernia | Bountycraft | Frozen Chestpieces": {
+   "in world": 16
+  },
+  "Hibernia | Bountycraft | Frozen Weapons": {
+   "in world": 1
+  },
+  "Hibernia | Bountycraft | Otherworldly Gloves": {
+   "in world": 12
+  },
+  "Hibernia | Bountycraft | Otherworldly Helms": {
+   "in world": 13
+  },
+  "Hibernia | Bountycraft | Pictslayer": {
+   "in world": 4
+  },
+  "Hibernia | Bountycraft | Seasonal Event Rewards": {
+   "in world": 7
+  },
+  "Hibernia | Tailoring | Cloth Antlered Helms": {
+   "missing": 9
+  },
+  "Hibernia | Tailoring | Cloth Leaf Hats": {
+   "in world": 9
+  },
+  "Hibernia | Tailoring | Cloth Woodsman's Caps": {
+   "in world": 6,
+   "missing": 3
+  },
+  "Hibernia | Tailoring | Dragonsworn Cloth Armor": {
+   "in world": 10,
+   "missing": 4
+  },
+  "Hibernia | Tailoring | Dragonsworn Leather Armor": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | Enhanced Cloth Armor": {
+   "in world": 17
+  },
+  "Hibernia | Tailoring | Enhanced Leather Armor": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | Leather Antlered Helms": {
+   "in world": 6,
+   "missing": 2
+  },
+  "Hibernia | Tailoring | Leather Leaf Hats": {
+   "in world": 8
+  },
+  "Hibernia | Tailoring | Leather Woodsman's Caps": {
+   "missing": 8
+  },
+  "Hibernia | Tailoring | Shar Labyrinth Cloth": {
+   "missing": 6
+  },
+  "Hibernia | Tailoring | Shar Labyrinth Leather": {
+   "missing": 5
+  },
+  "Hibernia | Tailoring | brea boots": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | brea gloves": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | brea helm": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | brea jerkin": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | brea leggings": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | brea sleeves": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | constaic boots": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | constaic gloves": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | constaic helm": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | constaic jerkin": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | constaic leggings": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | constaic sleeves": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | cruaigh boots": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | cruaigh gloves": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | cruaigh helm": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | cruaigh jerkin": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | cruaigh leggings": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | cruaigh sleeves": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | dress robe": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | padded cruaigh boots": {
+   "in world": 6
+  },
+  "Hibernia | Tailoring | padded cruaigh gloves": {
+   "in world": 6
+  },
+  "Hibernia | Tailoring | padded cruaigh helm": {
+   "in world": 6
+  },
+  "Hibernia | Tailoring | padded cruaigh jerkin": {
+   "in world": 6
+  },
+  "Hibernia | Tailoring | padded cruaigh leggings": {
+   "in world": 6
+  },
+  "Hibernia | Tailoring | padded cruaigh sleeves": {
+   "in world": 6
+  },
+  "Hibernia | Tailoring | superior suede wreath": {
+   "in world": 6
+  },
+  "Hibernia | Tailoring | superior woven steeple hat": {
+   "in world": 6
+  },
+  "Hibernia | Tailoring | superior woven wreath": {
+   "in world": 6
+  },
+  "Hibernia | Tailoring | thick regal robe": {
+   "in world": 6
+  },
+  "Hibernia | Tailoring | thick woven boots": {
+   "in world": 6
+  },
+  "Hibernia | Tailoring | thick woven cap": {
+   "in world": 6
+  },
+  "Hibernia | Tailoring | thick woven gloves": {
+   "in world": 6
+  },
+  "Hibernia | Tailoring | thick woven pants": {
+   "in world": 6
+  },
+  "Hibernia | Tailoring | thick woven sleeves": {
+   "in world": 6
+  },
+  "Hibernia | Tailoring | thick woven vest": {
+   "in world": 6
+  },
+  "Hibernia | Tailoring | woven boots": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | woven cap": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | woven gloves": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | woven pants": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | woven sleeves": {
+   "in world": 10
+  },
+  "Hibernia | Tailoring | woven vest": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | Chain Fur-Trimmed Hats": {
+   "missing": 6,
+   "in world": 3
+  },
+  "Midgard | Armorcraft | Chain Winged-Helms": {
+   "missing": 9
+  },
+  "Midgard | Armorcraft | Chain Wolf-Head Helms": {
+   "missing": 9
+  },
+  "Midgard | Armorcraft | Dragonsworn Chain Armor": {
+   "in world": 11,
+   "missing": 2
+  },
+  "Midgard | Armorcraft | Dragonsworn Studded Armor": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | Kobold Undercity Chain": {
+   "missing": 5
+  },
+  "Midgard | Armorcraft | Kobold Undercity Studded": {
+   "missing": 5
+  },
+  "Midgard | Armorcraft | Rune Chain Armor": {
+   "in world": 13
+  },
+  "Midgard | Armorcraft | Rune Studded Armor": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | Studded Fur-Trimmed Hats": {
+   "missing": 6,
+   "in world": 2
+  },
+  "Midgard | Armorcraft | Studded Wolf-Head Helms": {
+   "missing": 8
+  },
+  "Midgard | Armorcraft | heavy starkakedja boots": {
+   "in world": 6
+  },
+  "Midgard | Armorcraft | heavy starkakedja gloves": {
+   "in world": 6
+  },
+  "Midgard | Armorcraft | heavy starkakedja hauberk": {
+   "in world": 6
+  },
+  "Midgard | Armorcraft | heavy starkakedja helm": {
+   "in world": 6
+  },
+  "Midgard | Armorcraft | heavy starkakedja leggings": {
+   "in world": 6
+  },
+  "Midgard | Armorcraft | heavy starkakedja sleeves": {
+   "in world": 6
+  },
+  "Midgard | Armorcraft | heavy starkaskodd boots": {
+   "in world": 6
+  },
+  "Midgard | Armorcraft | heavy starkaskodd gloves": {
+   "in world": 6
+  },
+  "Midgard | Armorcraft | heavy starkaskodd helm": {
+   "in world": 6
+  },
+  "Midgard | Armorcraft | heavy starkaskodd leggings": {
+   "in world": 6
+  },
+  "Midgard | Armorcraft | heavy starkaskodd sleeves": {
+   "in world": 6
+  },
+  "Midgard | Armorcraft | heavy starkaskodd vest": {
+   "in world": 6
+  },
+  "Midgard | Armorcraft | pansarkedja boots": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | pansarkedja gloves": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | pansarkedja hauberk": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | pansarkedja helm": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | pansarkedja leggings": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | pansarkedja sleeves": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | starkakedja boots": {
+   "in world": 9
+  },
+  "Midgard | Armorcraft | starkakedja gloves": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | starkakedja hauberk": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | starkakedja helm": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | starkakedja leggings": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | starkakedja sleeves": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | starkaskodd boots": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | starkaskodd gloves": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | starkaskodd helm": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | starkaskodd jerkin": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | starkaskodd leggings": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | starkaskodd sleeves": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | stelskodd boots": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | stelskodd gloves": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | stelskodd helm": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | stelskodd jerkin": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | stelskodd leggings": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | stelskodd sleeves": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | superior spiked circlet": {
+   "in world": 6
+  },
+  "Midgard | Armorcraft | superior war circlet": {
+   "in world": 6
+  },
+  "Midgard | Armorcraft | svarkedja boots": {
+   "in world": 6
+  },
+  "Midgard | Armorcraft | svarkedja gloves": {
+   "in world": 6
+  },
+  "Midgard | Armorcraft | svarkedja hauberk": {
+   "in world": 6
+  },
+  "Midgard | Armorcraft | svarkedja helm": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | svarkedja leggings": {
+   "in world": 6
+  },
+  "Midgard | Armorcraft | svarkedja sleeves": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | svarskodd boots": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | svarskodd gloves": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | svarskodd helm": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | svarskodd jerkin": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | svarskodd leggings": {
+   "in world": 10
+  },
+  "Midgard | Armorcraft | svarskodd sleeves": {
+   "in world": 10
+  },
+  "Midgard | Bountycraft | Aurulite Boots": {
+   "in world": 8
+  },
+  "Midgard | Bountycraft | Aurulite Chestpieces": {
+   "in world": 15
+  },
+  "Midgard | Bountycraft | Aurulite Weapons": {
+   "in world": 1
+  },
+  "Midgard | Bountycraft | Curse Boots": {
+   "in world": 6
+  },
+  "Midgard | Bountycraft | Curse Chestpieces": {
+   "in world": 15
+  },
+  "Midgard | Bountycraft | Curse Gloves": {
+   "in world": 20
+  },
+  "Midgard | Bountycraft | Curse Leggings": {
+   "in world": 10
+  },
+  "Midgard | Bountycraft | Curse Sleeves": {
+   "in world": 14
+  },
+  "Midgard | Bountycraft | Darkness Falls Armor": {
+   "in world": 8
+  },
+  "Midgard | Bountycraft | Darkness Falls Weapons2": {
+   "in world": 4
+  },
+  "Midgard | Bountycraft | Frozen Chestpieces": {
+   "in world": 15
+  },
+  "Midgard | Bountycraft | Frozen Weapons": {
+   "in world": 1
+  },
+  "Midgard | Bountycraft | Otherworldly Gloves": {
+   "in world": 12
+  },
+  "Midgard | Bountycraft | Otherworldly Helms": {
+   "in world": 11
+  },
+  "Midgard | Bountycraft | Pictslayer": {
+   "in world": 4
+  },
+  "Midgard | Bountycraft | Seasonal Event Rewards": {
+   "in world": 8
+  },
+  "Midgard | Tailoring | Cloth Fur-Trimmed Hats": {
+   "missing": 6,
+   "in world": 3
+  },
+  "Midgard | Tailoring | Cloth Wolf-Head Helms": {
+   "missing": 9
+  },
+  "Midgard | Tailoring | Dragonsworn Cloth Armor": {
+   "in world": 11,
+   "missing": 1
+  },
+  "Midgard | Tailoring | Dragonsworn Leather Armor": {
+   "in world": 7
+  },
+  "Midgard | Tailoring | Kobold Undercity Cloth": {
+   "missing": 5
+  },
+  "Midgard | Tailoring | Kobold Undercity Leather": {
+   "missing": 5
+  },
+  "Midgard | Tailoring | Leather Fur-Trimmed Hats": {
+   "missing": 6,
+   "in world": 1
+  },
+  "Midgard | Tailoring | Leather Wolf-Head Helms": {
+   "missing": 7
+  },
+  "Midgard | Tailoring | Rune Cloth Armor": {
+   "in world": 14
+  },
+  "Midgard | Tailoring | Rune Leather Armor": {
+   "in world": 7
+  },
+  "Midgard | Tailoring | mjuklaedar boots": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | mjuklaedar cap": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | mjuklaedar gloves": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | mjuklaedar jerkin": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | mjuklaedar leggings": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | mjuklaedar sleeves": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | padded boots": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | padded cap": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | padded gloves": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | padded pants": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | padded sleeves": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | padded starklaedar boots": {
+   "in world": 6
+  },
+  "Midgard | Tailoring | padded starklaedar gloves": {
+   "in world": 6
+  },
+  "Midgard | Tailoring | padded starklaedar helm": {
+   "in world": 6
+  },
+  "Midgard | Tailoring | padded starklaedar jerkin": {
+   "in world": 6
+  },
+  "Midgard | Tailoring | padded starklaedar leggings": {
+   "in world": 6
+  },
+  "Midgard | Tailoring | padded starklaedar sleeves": {
+   "in world": 6
+  },
+  "Midgard | Tailoring | padded vest": {
+   "in world": 9
+  },
+  "Midgard | Tailoring | starklaedar boots": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | starklaedar cap": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | starklaedar gloves": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | starklaedar jerkin": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | starklaedar leggings": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | starklaedar sleeves": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | superior padded circlet": {
+   "in world": 6
+  },
+  "Midgard | Tailoring | superior padded steeple hat": {
+   "in world": 2
+  },
+  "Midgard | Tailoring | superior suede circlet": {
+   "in world": 6
+  },
+  "Midgard | Tailoring | svarlaedar boots": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | svarlaedar cap": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | svarlaedar gloves": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | svarlaedar jerkin": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | svarlaedar leggings": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | svarlaedar sleeves": {
+   "in world": 10
+  },
+  "Midgard | Tailoring | thick padded boots": {
+   "in world": 6
+  },
+  "Midgard | Tailoring | thick padded cap": {
+   "in world": 6
+  },
+  "Midgard | Tailoring | thick padded gloves": {
+   "in world": 6
+  },
+  "Midgard | Tailoring | thick padded pants": {
+   "in world": 6
+  },
+  "Midgard | Tailoring | thick padded sleeves": {
+   "in world": 5
+  },
+  "Midgard | Tailoring | thick padded vest": {
+   "in world": 4
+  }
+ },
+ "crafted_missing_by_realm_category": {
+  "Midgard | Armorcraft | Chain Wolf-Head Helms": 9,
+  "Midgard | Armorcraft | Chain Winged-Helms": 9,
+  "Midgard | Tailoring | Cloth Wolf-Head Helms": 9,
+  "Hibernia | Armorcraft | Scale Woodsman's Caps": 9,
+  "Hibernia | Armorcraft | Scale Leaf Hats": 9,
+  "Hibernia | Armorcraft | Scale Antlered Helms": 9,
+  "Hibernia | Tailoring | Cloth Antlered Helms": 9,
+  "Midgard | Armorcraft | Studded Wolf-Head Helms": 8,
+  "Hibernia | Armorcraft | Reinforced Woodsman's Caps": 8,
+  "Hibernia | Armorcraft | Reinforced Leaf Hats": 8,
+  "Hibernia | Armorcraft | Reinforced Antlered Helms": 8,
+  "Hibernia | Tailoring | Leather Woodsman's Caps": 8,
+  "Midgard | Tailoring | Leather Wolf-Head Helms": 7,
+  "Albion | Tailoring | Inconnu Crypt Cloth": 6,
+  "Midgard | Armorcraft | Studded Fur-Trimmed Hats": 6,
+  "Midgard | Armorcraft | Chain Fur-Trimmed Hats": 6,
+  "Midgard | Tailoring | Cloth Fur-Trimmed Hats": 6,
+  "Midgard | Tailoring | Leather Fur-Trimmed Hats": 6,
+  "Hibernia | Tailoring | Shar Labyrinth Cloth": 6,
+  "Albion | Armorcraft | Inconnu Crypt Plate": 5,
+  "Albion | Armorcraft | Inconnu Crypt Chain": 5,
+  "Albion | Armorcraft | Inconnu Crypt Studded": 5,
+  "Albion | Tailoring | Inconnu Crypt Studded": 5,
+  "Albion | Tailoring | Inconnu Crypt Leather": 5,
+  "Midgard | Armorcraft | Kobold Undercity Chain": 5,
+  "Midgard | Armorcraft | Kobold Undercity Studded": 5,
+  "Midgard | Tailoring | Kobold Undercity Leather": 5,
+  "Midgard | Tailoring | Kobold Undercity Cloth": 5,
+  "Hibernia | Armorcraft | Shar Labyrinth Scale": 5,
+  "Hibernia | Armorcraft | Shar Labyrinth Reinforced": 5,
+  "Hibernia | Tailoring | Shar Labyrinth Leather": 5,
+  "Hibernia | Tailoring | Dragonsworn Cloth Armor": 4,
+  "Hibernia | Tailoring | Cloth Woodsman's Caps": 3,
+  "Albion | Armorcraft | Sigil Plate Armor": 2,
+  "Albion | Tailoring | Sigil Cloth Armor": 2,
+  "Albion | Tailoring | Dragonsworn Cloth Armor": 2,
+  "Albion | Tailoring | Dragonsworn Leather Armor": 2,
+  "Midgard | Armorcraft | Dragonsworn Chain Armor": 2,
+  "Hibernia | Tailoring | Leather Antlered Helms": 2,
+  "Albion | Armorcraft | Sigil Studded Armor": 1,
+  "Albion | Armorcraft | Plate Jester Hats": 1,
+  "Albion | Armorcraft | Studded Tarbooshes": 1,
+  "Albion | Armorcraft | Chain Tarbooshes": 1,
+  "Albion | Bountycraft | Darkness Falls Armor": 1,
+  "Albion | Tailoring | Sigil Studded Armor": 1,
+  "Albion | Tailoring | Cloth Tarbooshes": 1,
+  "Albion | Tailoring | Studded Tarbooshes": 1,
+  "Midgard | Tailoring | Dragonsworn Cloth Armor": 1,
+  "Hibernia | Armorcraft | Dragonsworn Reinforced Armor": 1
+ },
+ "sets": {
+  "Battleground / hub quest gear | Albion": {
+   "live": 278,
+   "missing": 241,
+   "have": 37,
+   "have_but_unobtainable": 1
+  },
+  "Battleground / hub quest gear | All": {
+   "live": 18,
+   "missing": 18
+  },
+  "Battleground / hub quest gear | Hibernia": {
+   "live": 200,
+   "missing": 200
+  },
+  "Battleground / hub quest gear | Midgard": {
+   "live": 220,
+   "missing": 220
+  },
+  "Bounty point \"Hero\" gear | Albion": {
+   "live": 240,
+   "missing": 240
+  },
+  "Bounty point \"Hero\" gear | All": {
+   "live": 24,
+   "missing": 24
+  },
+  "Bounty point \"Hero\" gear | Hibernia": {
+   "live": 240,
+   "missing": 240
+  },
+  "Bounty point \"Hero\" gear | Midgard": {
+   "live": 192,
+   "missing": 191,
+   "have": 1,
+   "have_but_unobtainable": 1
+  },
+  "Catacombs Good/Possessed & Inconnu | Albion": {
+   "live": 19,
+   "have": 17,
+   "missing": 2,
+   "have_but_unobtainable": 8
+  },
+  "Catacombs Good/Possessed & Inconnu | Hibernia": {
+   "live": 4,
+   "missing": 4
+  },
+  "Catacombs Good/Possessed & Inconnu | Midgard": {
+   "live": 1,
+   "have": 1,
+   "have_but_unobtainable": 1
+  },
+  "Darkness Falls / Legion | Albion": {
+   "live": 139,
+   "have": 137,
+   "missing": 2
+  },
+  "Darkness Falls / Legion | All": {
+   "live": 11,
+   "have": 9,
+   "missing": 2,
+   "have_but_unobtainable": 1
+  },
+  "Darkness Falls / Legion | Hibernia": {
+   "live": 63,
+   "have": 61,
+   "missing": 2
+  },
+  "Darkness Falls / Legion | Midgard": {
+   "live": 62,
+   "have": 56,
+   "missing": 6
+  },
+  "Darkness Rising | Albion": {
+   "live": 23,
+   "have": 11,
+   "missing": 12
+  },
+  "Darkness Rising | All": {
+   "live": 4,
+   "have": 4
+  },
+  "Darkness Rising | Hibernia": {
+   "live": 45,
+   "have": 38,
+   "missing": 7
+  },
+  "Darkness Rising | Midgard": {
+   "live": 43,
+   "have": 38,
+   "have_but_unobtainable": 2,
+   "missing": 5
+  },
+  "Dragon raid drops | Albion": {
+   "live": 159,
+   "have": 159
+  },
+  "Dragon raid drops | Hibernia": {
+   "live": 125,
+   "have": 124,
+   "have_but_unobtainable": 1,
+   "missing": 1
+  },
+  "Dragon raid drops | Midgard": {
+   "live": 132,
+   "have": 121,
+   "missing": 11
+  },
+  "Dragonslayer | Albion": {
+   "live": 56,
+   "have": 48,
+   "have_but_unobtainable": 48,
+   "missing": 8
+  },
+  "Dragonslayer | Hibernia": {
+   "live": 56,
+   "have": 40,
+   "have_but_unobtainable": 40,
+   "missing": 16
+  },
+  "Dragonslayer | Midgard": {
+   "live": 53,
+   "have": 44,
+   "have_but_unobtainable": 42,
+   "missing": 9
+  },
+  "Dragonsworn | Albion": {
+   "live": 3,
+   "have": 3,
+   "have_but_unobtainable": 3
+  },
+  "Dragonsworn | Hibernia": {
+   "live": 3,
+   "have": 3,
+   "have_but_unobtainable": 3
+  },
+  "Dragonsworn | Midgard": {
+   "live": 3,
+   "have": 3,
+   "have_but_unobtainable": 3
+  },
+  "Epic class armour | Albion": {
+   "live": 113,
+   "missing": 3,
+   "have": 110
+  },
+  "Epic class armour | All": {
+   "live": 8,
+   "have": 5,
+   "missing": 3
+  },
+  "Epic class armour | Hibernia": {
+   "live": 115,
+   "have": 112,
+   "missing": 3
+  },
+  "Epic class armour | Midgard": {
+   "live": 109,
+   "have": 109
+  },
+  "Gem-tier store sets (Sapphire/Emerald/Diamond lists) | Albion": {
+   "live": 169,
+   "have": 156,
+   "have_but_unobtainable": 14,
+   "missing": 13
+  },
+  "Gem-tier store sets (Sapphire/Emerald/Diamond lists) | Hibernia": {
+   "live": 129,
+   "have": 125,
+   "have_but_unobtainable": 8,
+   "missing": 4
+  },
+  "Gem-tier store sets (Sapphire/Emerald/Diamond lists) | Midgard": {
+   "live": 154,
+   "have": 154,
+   "have_but_unobtainable": 19
+  },
+  "Labyrinth / Minotaur | Albion": {
+   "live": 41,
+   "have": 4,
+   "missing": 37,
+   "have_but_unobtainable": 3
+  },
+  "Labyrinth / Minotaur | Hibernia": {
+   "live": 43,
+   "have": 9,
+   "have_but_unobtainable": 3,
+   "missing": 34
+  },
+  "Labyrinth / Minotaur | Midgard": {
+   "live": 31,
+   "missing": 28,
+   "have": 3,
+   "have_but_unobtainable": 3
+  },
+  "Master Level step armour (ToA) | Albion": {
+   "live": 11,
+   "have": 10,
+   "have_but_unobtainable": 10,
+   "missing": 1
+  },
+  "Master Level step armour (ToA) | Hibernia": {
+   "live": 8,
+   "have": 6,
+   "have_but_unobtainable": 6,
+   "missing": 2
+  },
+  "Master Level step armour (ToA) | Midgard": {
+   "live": 8,
+   "missing": 4,
+   "have": 4,
+   "have_but_unobtainable": 4
+  },
+  "Mauler epic | Midgard": {
+   "live": 3,
+   "have": 3
+  },
+  "ToA Aurulite / Atlantean merchant | Albion": {
+   "live": 192,
+   "missing": 192
+  },
+  "ToA Aurulite / Atlantean merchant | Hibernia": {
+   "live": 164,
+   "missing": 148,
+   "have": 16
+  },
+  "ToA Aurulite / Atlantean merchant | Midgard": {
+   "live": 153,
+   "missing": 153
+  },
+  "ToA named drops (material template) | Albion": {
+   "live": 263,
+   "have": 250,
+   "have_but_unobtainable": 28,
+   "missing": 13
+  },
+  "ToA named drops (material template) | Hibernia": {
+   "live": 244,
+   "have": 206,
+   "have_but_unobtainable": 24,
+   "missing": 38
+  },
+  "ToA named drops (material template) | Midgard": {
+   "live": 265,
+   "have": 233,
+   "missing": 32,
+   "have_but_unobtainable": 33
+  }
+ },
+ "artifacts_armor": [
+  {
+   "name": "Alvarus's Leggings",
+   "slot": "Legs",
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1001"
+  },
+  {
+   "name": "Arms of the Winds",
+   "slot": "Arms",
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1002"
+  },
+  {
+   "name": "Aten's Shield",
+   "slot": null,
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1003"
+  },
+  {
+   "name": "Battler",
+   "slot": null,
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1006"
+  },
+  {
+   "name": "Braggart's Bow",
+   "slot": null,
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1010"
+  },
+  {
+   "name": "Bruiser",
+   "slot": null,
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1011"
+  },
+  {
+   "name": "Crocodile's Tooth",
+   "slot": null,
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1015"
+  },
+  {
+   "name": "Crown of Zahur",
+   "slot": "Helm",
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1016"
+  },
+  {
+   "name": "Cycloptic Shield",
+   "slot": null,
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1049"
+  },
+  {
+   "name": "Eirene's Chestpiece",
+   "slot": "Torso",
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1021"
+  },
+  {
+   "name": "Enyalios Boots",
+   "slot": "Feet",
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1022"
+  },
+  {
+   "name": "Flamedancer's Boots",
+   "slot": "Feet",
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1062"
+  },
+  {
+   "name": "Fool's Bow",
+   "slot": null,
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1025"
+  },
+  {
+   "name": "Foppish Sleeves",
+   "slot": "Arms",
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1026"
+  },
+  {
+   "name": "Golden Scarab Vest",
+   "slot": "Torso",
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1030"
+  },
+  {
+   "name": "Guard of Valor",
+   "slot": "Torso",
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1029"
+  },
+  {
+   "name": "Maddening Scalars",
+   "slot": "Hands",
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1036"
+  },
+  {
+   "name": "Magma Battler",
+   "slot": null,
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1006"
+  },
+  {
+   "name": "Magma Bruiser",
+   "slot": null,
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1011"
+  },
+  {
+   "name": "Malice's Axe",
+   "slot": null,
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1037"
+  },
+  {
+   "name": "Malice's Hammer",
+   "slot": null,
+   "realms": "Midgard",
+   "status": "in ours",
+   "our_artifact": "1037"
+  },
+  {
+   "name": "Malice's Mace",
+   "slot": null,
+   "realms": "Albion, Hibernia",
+   "status": "in ours",
+   "our_artifact": "1037"
+  },
+  {
+   "name": "Malice's Magma Axe",
+   "slot": null,
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1037"
+  },
+  {
+   "name": "Malice's Magma Hammer",
+   "slot": null,
+   "realms": "Midgard",
+   "status": "in ours",
+   "our_artifact": "1037"
+  },
+  {
+   "name": "Malice's Magma Mace",
+   "slot": null,
+   "realms": "Albion, Hibernia",
+   "status": "in ours",
+   "our_artifact": "1037"
+  },
+  {
+   "name": "Mariasha's Sharkskin Gloves",
+   "slot": "Hands",
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1048"
+  },
+  {
+   "name": "Nailah's Robe",
+   "slot": "Torso",
+   "realms": "Albion, Hibernia",
+   "status": "in ours",
+   "our_artifact": "1038"
+  },
+  {
+   "name": "Nailah's Vest",
+   "slot": "Torso",
+   "realms": "Midgard",
+   "status": "in ours",
+   "our_artifact": "1038"
+  },
+  {
+   "name": "Scepter of the Meritorious",
+   "slot": null,
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1045"
+  },
+  {
+   "name": "Shield of Khaos",
+   "slot": null,
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1049"
+  },
+  {
+   "name": "Snakecharmer's Greave",
+   "slot": null,
+   "realms": "Midgard",
+   "status": "in ours",
+   "our_artifact": "1050"
+  },
+  {
+   "name": "Snakecharmer's Scythe",
+   "slot": null,
+   "realms": "Hibernia",
+   "status": "in ours",
+   "our_artifact": "1050"
+  },
+  {
+   "name": "Snakecharmer's Whip",
+   "slot": null,
+   "realms": "Albion",
+   "status": "in ours",
+   "our_artifact": "1050"
+  },
+  {
+   "name": "Snakecharmer's Wrap",
+   "slot": null,
+   "realms": "All",
+   "status": "in ours",
+   "our_artifact": "1050"
+  },
+  {
+   "name": "Spear of Kings",
+   "slot": null,
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1053"
+  },
+  {
+   "name": "Staff of the God",
+   "slot": null,
+   "realms": "Albion, All, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1052"
+  },
+  {
+   "name": "Tartaros Gift",
+   "slot": null,
+   "realms": "Albion, All, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1055"
+  },
+  {
+   "name": "The Golden Spear",
+   "slot": null,
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1028"
+  },
+  {
+   "name": "The Winged Helm",
+   "slot": "Helm",
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1058"
+  },
+  {
+   "name": "Traitor's Dagger",
+   "slot": null,
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1056"
+  },
+  {
+   "name": "Traldor's Oracle",
+   "slot": null,
+   "realms": "Albion, All, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1057"
+  },
+  {
+   "name": "Wings Dive",
+   "slot": "Legs",
+   "realms": "Albion, Hibernia, Midgard",
+   "status": "in ours",
+   "our_artifact": "1059"
+  },
+  {
+   "name": "Cyclops Eye",
+   "slot": null,
+   "realms": null,
+   "status": "ours only (no live artifact item of that name)",
+   "our_artifact": "1017"
+  }
+ ]
+}

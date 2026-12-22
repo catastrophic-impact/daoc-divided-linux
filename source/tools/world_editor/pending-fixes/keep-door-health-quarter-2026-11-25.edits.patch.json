@@ -1,0 +1,21 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-25T18:38:50.648548+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ServerProperty",
+   "key": "keep_doors_base_health",
+   "op": "update",
+   "before": {
+    "Value": "200",
+    "Description": "Keep doors base health. Will be multiplied by the keep's base level."
+   },
+   "after": {
+    "Value": "50",
+    "Description": "Keep doors base health. Will be multiplied by the keep's base level. 50 since 2026-11-25 (DR-536): a level 4 New Frontiers gate has 10,000 health instead of 40,000, so a player with companions can break it."
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

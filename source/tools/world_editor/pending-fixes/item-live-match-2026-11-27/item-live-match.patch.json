@@ -1,0 +1,5008 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-28T12:29:39.473401+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ItemTemplate",
+   "key": "1Dragonsworn_Barbed_Whip",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803707
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "1Dragonsworn_Bladed_Whip",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803707
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "1Dragonsworn_Claymore",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803707
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "1Dragonsworn_Crossbow",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803707
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "1Dragonsworn_Dagger",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 803707
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "1Dragonsworn_Flail",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803707
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "1Dragonsworn_Hammer_Alb",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "1Dragonsworn_Kite_Shield_Alb",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803707
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "1Dragonsworn_Long_Bow",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803707
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "1Dragonsworn_Pike",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803707
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "1Dragonsworn_Quarterstaff",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803707
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "1Dragonsworn_Round_Shield_Alb",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803707
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "1Dragonsworn_Shortbow",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803707
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2_jor_jewel",
+   "op": "update",
+   "before": {
+    "SpellID": 2665,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803851,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2_LFDS_1hAxe",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2_sesofr_staff",
+   "op": "update",
+   "before": {
+    "SpellID": 32125,
+    "Charges": 5,
+    "MaxCharges": 5,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803863,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2_sesowc_staff",
+   "op": "update",
+   "before": {
+    "SpellID": 32125,
+    "Charges": 5,
+    "MaxCharges": 5,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803865,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2_solids_ring",
+   "op": "update",
+   "before": {
+    "SpellID": 11221,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803839,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2_TBC_2hHammer",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 803713
+   },
+   "after": {
+    "ProcSpellID": 803772
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2_TC_2hAxe",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 803713
+   },
+   "after": {
+    "ProcSpellID": 803772
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2Dragonsworn_Claw",
+   "op": "update",
+   "before": {
+    "Item_Type": 10,
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "Item_Type": 11,
+    "ProcSpellID": 803756
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2Dragonsworn_Composite_Bow",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803756
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2Dragonsworn_Great_Axe",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803756
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2Dragonsworn_Great_Hammer_Mid",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803756
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2Dragonsworn_Greave",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803756
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2Dragonsworn_Hammer_Mid",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803756
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2Dragonsworn_Hunting_Spear_Mid",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803756
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2Dragonsworn_Kite_Shield_Mid",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803756
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2Dragonsworn_Round_Shield_Mid",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803756
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2Dragonsworn_Short_Sword_Mid",
+   "op": "update",
+   "before": {
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 803756
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2Dragonsworn_Staff_Mid",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803756
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2Dragonsworn_Sword_Mid",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803756
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2Dragonsworn_Tower_Shield_Mid",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803756
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2Dragonsworn_War_Staff_Mid",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803756
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2Dragonsworn_Zweihander",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803756
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "3_Cloth_Cap",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 803788
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "3Dragonsworn_Dagger_Hib",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 816850
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "3Dragonsworn_Hammer_Hib",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "3Dragonsworn_Hunting_Spear_Hib",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 816850
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "3Dragonsworn_Kite_Shield_Hib",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 816850
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "3Dragonsworn_Recurve_Bow",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 816850
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "3Dragonsworn_Round_Shield_Hib",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 816850
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "3Dragonsworn_Scythe",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803721
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "3Dragonsworn_Shortbow_Hib",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 816850
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "3Dragonsworn_Staff_Hib",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 816850
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "3Dragonsworn_Sword_Hib",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 816850
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "3Dragonsworn_Tower_Shield_Hib",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 816850
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "3Dragonsworn_War_Spear",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 816850
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "3Dragonsworn_War_Staff_Hib",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 816850
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Abaddon`s Necklace of Anger",
+   "op": "update",
+   "before": {
+    "SpellID": 31043,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 812203,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Adamant_Tether_Breaker",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32116
+   },
+   "after": {
+    "ProcSpellID": 803778
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Adribard_Sentinels_Dagger",
+   "op": "update",
+   "before": {
+    "Item_Type": 10
+   },
+   "after": {
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Adribard_Sentinels_Mace",
+   "op": "update",
+   "before": {
+    "Item_Type": 10
+   },
+   "after": {
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Adribard_Sentinels_Shortsword",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ancient Vitriolic Fang",
+   "op": "update",
+   "before": {
+    "Item_Type": 10
+   },
+   "after": {
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Anger",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 1,
+    "Bonus1": 12,
+    "Bonus2Type": 2,
+    "Bonus3Type": 4,
+    "Bonus4Type": 12,
+    "Bonus4": 3,
+    "Bonus5Type": 18,
+    "Bonus6Type": 15,
+    "Bonus7Type": 44
+   },
+   "after": {
+    "Bonus1Type": 44,
+    "Bonus1": 3,
+    "Bonus2Type": 1,
+    "Bonus3Type": 2,
+    "Bonus4Type": 4,
+    "Bonus4": 12,
+    "Bonus5Type": 11,
+    "Bonus6Type": 12,
+    "Bonus7Type": 15
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Angled_Fang_of_Norag",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Anguish_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 2,
+    "Bonus1": 18,
+    "Bonus2Type": 4,
+    "Bonus3Type": 164,
+    "Bonus3": 3,
+    "Bonus5Type": 14,
+    "Bonus6Type": 12
+   },
+   "after": {
+    "Bonus1Type": 164,
+    "Bonus1": 3,
+    "Bonus2Type": 1,
+    "Bonus3Type": 4,
+    "Bonus3": 18,
+    "Bonus5Type": 12,
+    "Bonus6Type": 14
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Anguish_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 2,
+    "Bonus1": 12,
+    "Bonus2Type": 4,
+    "Bonus3Type": 164,
+    "Bonus3": 3,
+    "Bonus4Type": 11,
+    "Bonus4": 3,
+    "Bonus5Type": 1,
+    "Bonus5": 12,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus10Type": 155,
+    "Bonus10": 1
+   },
+   "after": {
+    "Bonus1Type": 53,
+    "Bonus1": 3,
+    "Bonus2Type": 1,
+    "Bonus3Type": 2,
+    "Bonus3": 12,
+    "Bonus4Type": 4,
+    "Bonus4": 12,
+    "Bonus5Type": 11,
+    "Bonus5": 3,
+    "Bonus8Type": 155,
+    "Bonus8": 1,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Antipodean_Club",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Apocalypse Bow",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32033
+   },
+   "after": {
+    "ProcSpellID": 809627
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Apocalypse Spaulders",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus2Type": 4,
+    "Bonus4Type": 202
+   },
+   "after": {
+    "Bonus1Type": 4,
+    "Bonus2Type": 3,
+    "Bonus4Type": 203
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Barbed_Tail_Sword",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 1,
+    "Bonus2": 22,
+    "Bonus3Type": 28,
+    "Bonus3": 4,
+    "Bonus4Type": 195,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus2Type": 28,
+    "Bonus2": 4,
+    "Bonus3Type": 1,
+    "Bonus3": 22,
+    "Bonus4Type": 202,
+    "Bonus5Type": 173,
+    "Bonus5": 2,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 803844
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Bishops_Mace_of_the_Chasm",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 1,
+    "Bonus1": 7,
+    "Bonus2Type": 3,
+    "Bonus2": 22,
+    "Bonus3Type": 13,
+    "Bonus4Type": 14,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus1Type": 3,
+    "Bonus1": 22,
+    "Bonus2Type": 148,
+    "Bonus2": 20,
+    "Bonus3Type": 14,
+    "Bonus4Type": 13,
+    "Bonus5Type": 1,
+    "Bonus5": 7,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 803792
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Bishops_Mace_of_the_Depths",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 10,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus2Type": 210,
+    "Bonus5Type": 10,
+    "Bonus5": 80,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 803792
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Bishops_Mace_of_the_Gale",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 12,
+    "Bonus2": 8,
+    "Bonus3Type": 19,
+    "Bonus4Type": 155,
+    "Bonus4": 2,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus2Type": 155,
+    "Bonus2": 2,
+    "Bonus3Type": 12,
+    "Bonus4Type": 19,
+    "Bonus4": 8,
+    "Bonus5Type": 148,
+    "Bonus5": 16,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 803792
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Blade_of_the_Tainted",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 4,
+    "Bonus1": 12,
+    "Bonus2Type": 28,
+    "Bonus2": 5,
+    "Bonus3Type": 10,
+    "Bonus3": 40,
+    "Bonus4Type": 197,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus1Type": 28,
+    "Bonus1": 5,
+    "Bonus2Type": 148,
+    "Bonus2": 12,
+    "Bonus3Type": 4,
+    "Bonus3": 12,
+    "Bonus4Type": 204,
+    "Bonus5Type": 10,
+    "Bonus5": 40,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 803778
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Cinquedea_of_Devastation",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 28,
+    "Bonus1": 4,
+    "Bonus2Type": 1,
+    "Bonus2": 24,
+    "Bonus3Type": 10,
+    "Bonus3": 60,
+    "Bonus4Type": 155,
+    "Bonus4": 2,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus1Type": 1,
+    "Bonus1": 24,
+    "Bonus2Type": 28,
+    "Bonus2": 4,
+    "Bonus3Type": 155,
+    "Bonus3": 2,
+    "Bonus4Type": 10,
+    "Bonus4": 60,
+    "Bonus5Type": 210,
+    "Bonus5": 60,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 803791
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Cinquedea_of_the_Storms_Eye",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 15,
+    "Bonus2Type": 18,
+    "Bonus2": 1,
+    "Bonus3Type": 10,
+    "Bonus3": 40,
+    "Bonus4Type": 14,
+    "Bonus4": 1,
+    "Bonus5Type": 196,
+    "Bonus5": 10,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus1Type": 148,
+    "Bonus1": 20,
+    "Bonus2Type": 203,
+    "Bonus2": 10,
+    "Bonus3Type": 3,
+    "Bonus3": 15,
+    "Bonus4Type": 10,
+    "Bonus4": 40,
+    "Bonus5Type": 18,
+    "Bonus5": 1,
+    "Bonus6Type": 14,
+    "Bonus6": 1,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 803832
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "arcanium_dragonsworn_longswordAlb",
+   "op": "update",
+   "before": {
+    "Hand": 2
+   },
+   "after": {
+    "Hand": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Hammer_of_Silent_Oblivion",
+   "op": "update",
+   "before": {
+    "Bonus3Type": 10,
+    "Bonus3": 48,
+    "Bonus4Type": 199,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus3Type": 195,
+    "Bonus3": 7,
+    "Bonus4Type": 206,
+    "Bonus5Type": 10,
+    "Bonus5": 48,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 803773
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Hammer_of_the_Scaled",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 1,
+    "Bonus2": 33,
+    "Bonus3Type": 155,
+    "Bonus3": 2,
+    "Bonus4Type": 0,
+    "Bonus4": 0,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus2Type": 155,
+    "Bonus2": 2,
+    "Bonus3Type": 173,
+    "Bonus3": 1,
+    "Bonus4Type": 200,
+    "Bonus4": 1,
+    "Bonus5Type": 1,
+    "Bonus5": 33,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 803826
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Hapys_Hammer_of_Dread",
+   "op": "update",
+   "before": {
+    "Hand": 2,
+    "Item_Type": 11
+   },
+   "after": {
+    "Hand": 0,
+    "Item_Type": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Kirkleiss_Helm",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 15,
+    "Bonus3Type": 1,
+    "Bonus3": 16,
+    "Bonus4Type": 12,
+    "Bonus5Type": 14,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus1Type": 1,
+    "Bonus1": 16,
+    "Bonus3Type": 3,
+    "Bonus3": 15,
+    "Bonus4Type": 15,
+    "Bonus5Type": 12,
+    "Bonus6Type": 14,
+    "Bonus6": 6,
+    "ProcSpellID": 803787
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Legs_of_the_Ascendant1",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 2,
+    "Bonus1": 19,
+    "Bonus2Type": 163,
+    "Bonus2": 3,
+    "Bonus3Type": 156,
+    "Bonus3": 19,
+    "Bonus4Type": 190,
+    "Bonus5Type": 201,
+    "Bonus5": 10,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus1Type": 209,
+    "Bonus1": 10,
+    "Bonus2Type": 156,
+    "Bonus2": 19,
+    "Bonus3Type": 163,
+    "Bonus3": 3,
+    "Bonus4Type": 191,
+    "Bonus5Type": 2,
+    "Bonus5": 19,
+    "ProcSpellID": 803787
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Mace_of_Apollo",
+   "op": "update",
+   "before": {
+    "Hand": 2,
+    "Item_Type": 11
+   },
+   "after": {
+    "Hand": 0,
+    "Item_Type": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Mace_of_Blood",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 1,
+    "Bonus2Type": 3,
+    "Bonus4Type": 10,
+    "Bonus4": 40,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus1Type": 3,
+    "Bonus2Type": 1,
+    "Bonus4Type": 173,
+    "Bonus4": 2,
+    "Bonus5Type": 210,
+    "Bonus5": 40,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 803778
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Mace_of_Conflict",
+   "op": "update",
+   "before": {
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 810178
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Mace_of_Devastation",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 13,
+    "Bonus2": 6,
+    "Bonus3Type": 17,
+    "Bonus4Type": 194,
+    "Bonus4": 10,
+    "Bonus5Type": 10,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus2Type": 201,
+    "Bonus2": 10,
+    "Bonus3Type": 13,
+    "Bonus4Type": 17,
+    "Bonus4": 6,
+    "Bonus5Type": 210,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 803791
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Mace_of_the_Pure",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 4,
+    "Bonus2": 15,
+    "Bonus3Type": 10,
+    "Bonus3": 40,
+    "Bonus4Type": 197,
+    "Bonus5Type": 155,
+    "Bonus5": 2,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus2Type": 155,
+    "Bonus2": 2,
+    "Bonus3Type": 4,
+    "Bonus3": 15,
+    "Bonus4Type": 204,
+    "Bonus5Type": 10,
+    "Bonus5": 40,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 803832
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Mace_of_the_Zenith",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 15,
+    "Bonus2Type": 1,
+    "Bonus2": 15,
+    "Bonus3Type": 14,
+    "Bonus3": 1,
+    "Bonus4Type": 18,
+    "Bonus4": 1,
+    "Bonus5Type": 196,
+    "Bonus5": 10,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus1Type": 201,
+    "Bonus1": 10,
+    "Bonus2Type": 203,
+    "Bonus2": 10,
+    "Bonus3Type": 1,
+    "Bonus3": 15,
+    "Bonus4Type": 3,
+    "Bonus4": 15,
+    "Bonus5Type": 18,
+    "Bonus5": 1,
+    "Bonus6Type": 14,
+    "Bonus6": 1,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 803832
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Malisons_Mace",
+   "op": "update",
+   "before": {
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus6Type": 173,
+    "Bonus6": 2,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 803841
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Mysterium_Gantelet1",
+   "op": "update",
+   "before": {
+    "Bonus3Type": 10,
+    "Bonus4Type": 194,
+    "Bonus4": 6,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus3Type": 210,
+    "Bonus4Type": 10,
+    "Bonus4": 48,
+    "Bonus5Type": 201,
+    "Bonus5": 6,
+    "ProcSpellID": 803787
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Reef-Lords_Toothpick",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Salamander_Tail",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Serpentine_Coffin_Hammer",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 19,
+    "Bonus2": 8,
+    "Bonus3Type": 10,
+    "Bonus3": 56,
+    "Bonus4Type": 163,
+    "Bonus4": 3,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "Hand": 2,
+    "Item_Type": 11,
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus2Type": 163,
+    "Bonus2": 3,
+    "Bonus3Type": 195,
+    "Bonus3": 7,
+    "Bonus4Type": 10,
+    "Bonus4": 56,
+    "Bonus5Type": 19,
+    "Bonus5": 8,
+    "Hand": 0,
+    "Item_Type": 10,
+    "SpellID": 803820,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Stone_Bone_Crusher",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 25,
+    "Bonus3Type": 16,
+    "Bonus3": 8,
+    "Bonus5Type": 28,
+    "Bonus5": 3,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus1Type": 28,
+    "Bonus3Type": 25,
+    "Bonus3": 3,
+    "Bonus5Type": 16,
+    "Bonus5": 8,
+    "Bonus6Type": 173,
+    "Bonus6": 2,
+    "Bonus7Type": 155,
+    "Bonus7": 2,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 803773
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Stone_Bone_Impaler",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 50,
+    "Bonus3Type": 40,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus2Type": 40,
+    "Bonus3Type": 50,
+    "Bonus6Type": 173,
+    "Bonus6": 2,
+    "Bonus7Type": 155,
+    "Bonus7": 2,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 803773
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Stone_Bone_Slicer1",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 44,
+    "Bonus2Type": 28,
+    "Bonus3Type": 40,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus1Type": 28,
+    "Bonus2Type": 40,
+    "Bonus3Type": 44,
+    "Bonus6Type": 173,
+    "Bonus6": 2,
+    "Bonus7Type": 155,
+    "Bonus7": 2,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 803773
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Sword_of_Casta",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 12,
+    "Bonus1": 7,
+    "Bonus2Type": 18,
+    "Bonus2": 7,
+    "Bonus3Type": 194,
+    "Bonus4Type": 195,
+    "Bonus4": 8,
+    "Bonus5Type": 155,
+    "Bonus5": 2,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus1Type": 155,
+    "Bonus1": 2,
+    "Bonus2Type": 201,
+    "Bonus2": 8,
+    "Bonus3Type": 202,
+    "Bonus4Type": 18,
+    "Bonus4": 7,
+    "Bonus5Type": 12,
+    "Bonus5": 7,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 803773
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Sword_of_Ruination1",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 13,
+    "Bonus2": 8,
+    "Bonus3Type": 17,
+    "Bonus3": 8,
+    "Bonus4Type": 19,
+    "Bonus4": 7,
+    "Bonus5Type": 155,
+    "Bonus5": 2,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus2Type": 155,
+    "Bonus2": 2,
+    "Bonus3Type": 210,
+    "Bonus3": 40,
+    "Bonus4Type": 13,
+    "Bonus4": 8,
+    "Bonus5Type": 17,
+    "Bonus5": 8,
+    "Bonus6Type": 19,
+    "Bonus6": 7,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 803832
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Trident_of_Casta",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 12,
+    "Bonus1": 8,
+    "Bonus2Type": 18,
+    "Bonus3Type": 195,
+    "Bonus4Type": 194,
+    "Bonus5Type": 155,
+    "Bonus5": 2,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus1Type": 155,
+    "Bonus1": 2,
+    "Bonus2Type": 201,
+    "Bonus3Type": 202,
+    "Bonus4Type": 18,
+    "Bonus5Type": 12,
+    "Bonus5": 8,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 803773
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arcanium_Whip_of_the_Storms_Eye",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 15,
+    "Bonus2Type": 18,
+    "Bonus2": 1,
+    "Bonus3Type": 10,
+    "Bonus3": 40,
+    "Bonus4Type": 14,
+    "Bonus4": 1,
+    "Bonus5Type": 196,
+    "Bonus5": 10,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus1Type": 148,
+    "Bonus1": 20,
+    "Bonus2Type": 203,
+    "Bonus2": 10,
+    "Bonus3Type": 3,
+    "Bonus3": 15,
+    "Bonus4Type": 10,
+    "Bonus4": 40,
+    "Bonus5Type": 18,
+    "Bonus5": 1,
+    "Bonus6Type": 14,
+    "Bonus6": 1,
+    "ProcSpellID": 803832
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Archaic_Granite_Mace",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 31000
+   },
+   "after": {
+    "ProcSpellID": 803787
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Atrocious_Arachnid_Axe",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Atrocious_Arachnid_Bow",
+   "op": "update",
+   "before": {
+    "Type_Damage": 12
+   },
+   "after": {
+    "Type_Damage": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Axe_of_Icy_Death",
+   "op": "update",
+   "before": {
+    "SpellID": 31021,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803808,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Azure_Arcanium_Bone_Breaker",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 5406
+   },
+   "after": {
+    "ProcSpellID": 803841
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Azure_Arcanium_Crusher",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 5269
+   },
+   "after": {
+    "ProcSpellID": 803826
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Azure_Silencer_Fang",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "ProcSpellID": 32170
+   },
+   "after": {
+    "Hand": 2,
+    "ProcSpellID": 803838
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Azure_Slicer",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bane",
+   "op": "update",
+   "before": {
+    "Item_Type": 11
+   },
+   "after": {
+    "Item_Type": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Basalt_Rapier_of_Chaos",
+   "op": "update",
+   "before": {
+    "Hand": 2
+   },
+   "after": {
+    "Hand": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Belt of the Undaunted Champion",
+   "op": "update",
+   "before": {
+    "SpellID": 31043,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 810852,
+    "CanUseEvery": 60
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Belt of the Unyielding Champion",
+   "op": "update",
+   "before": {
+    "SpellID": 31043,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 810852,
+    "CanUseEvery": 60
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Birghirian_Hauberk",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32180
+   },
+   "after": {
+    "ProcSpellID": 803888
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Blood_Spire_Belt",
+   "op": "update",
+   "before": {
+    "SpellID": 803820,
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bow_of_the_Shackled_Soul",
+   "op": "update",
+   "before": {
+    "Type_Damage": 11
+   },
+   "after": {
+    "Type_Damage": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bracer_of_Graceful_Adroitness",
+   "op": "update",
+   "before": {
+    "SpellID": 31017,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803804,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bracer_of_the_Deep",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803851,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Brimstone_Rapier_of_Chaos",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 1,
+    "Bonus3Type": 2,
+    "Bonus3": 18,
+    "Bonus4Type": 11,
+    "Bonus4": 6,
+    "Bonus5Type": 15,
+    "Bonus6Type": 201,
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Bonus2Type": 2,
+    "Bonus3Type": 202,
+    "Bonus3": 6,
+    "Bonus4Type": 1,
+    "Bonus4": 18,
+    "Bonus5Type": 11,
+    "Bonus6Type": 15,
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Brimstone_Short_Sword_of_Anarchy",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Burnt Essence Staff",
+   "op": "update",
+   "before": {
+    "SpellID": 32035,
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "SpellID": 803860,
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "BushwackMace",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Cattyclaw",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Choker of the Doughty",
+   "op": "update",
+   "before": {
+    "SpellID": 31044
+   },
+   "after": {
+    "SpellID": 810177
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ciardhals_Calamitous_Bow",
+   "op": "update",
+   "before": {
+    "Type_Damage": 13
+   },
+   "after": {
+    "Type_Damage": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Conquering_Minstrel_Stone_Breaker",
+   "op": "update",
+   "before": {
+    "Hand": 4
+   },
+   "after": {
+    "Hand": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Conquering_Scout_Dextera_Breaker",
+   "op": "update",
+   "before": {
+    "Hand": 4
+   },
+   "after": {
+    "Hand": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_alb_ariach_s_mace",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_hib_cathbad_s_blade",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_hib_chieftain_s_blade",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_hib_ivy_engraved_falcata",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_hib_lilerbad_s_beads_of_nurturing_growth",
+   "op": "update",
+   "before": {
+    "Item_Type": 24
+   },
+   "after": {
+    "Item_Type": 29
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_hib_manganese_dagger",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_hib_piercer",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_hib_silvered_spellbound_falcata",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_hib_silvered_spellbound_greatsword",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 3539
+   },
+   "after": {
+    "ProcSpellID": 803733
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_mid_fenris_claw",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_mid_kelgor_s_fists",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_mid_kelgor_s_hands",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_mid_njessi_short_tooth_axe",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_mid_serrated_skull_slicer",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Crystal_Shard",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Cythrauls_Dirk",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "darkspire1",
+   "op": "update",
+   "before": {
+    "SpellID": 4913,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803813,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "darkspire28",
+   "op": "update",
+   "before": {
+    "SpellID": 2601,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803834,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "darkspire3",
+   "op": "update",
+   "before": {
+    "SpellID": 1036,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803850,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "darkspire4",
+   "op": "update",
+   "before": {
+    "SpellID": 705,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803834,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dead_Warriors_Pike",
+   "op": "update",
+   "before": {
+    "Type_Damage": 2
+   },
+   "after": {
+    "Type_Damage": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Decaying_Roman_Ring",
+   "op": "update",
+   "before": {
+    "Item_Type": 29
+   },
+   "after": {
+    "Item_Type": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DecoratedRomanDagger",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DecoratedRomanStiletto",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "diamond_mace3",
+   "op": "update",
+   "before": {
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 803728
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dirge of Sheeroe Hills",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 2,
+    "Bonus1": 15,
+    "Bonus2Type": 13,
+    "Bonus2": 1,
+    "Bonus3Type": 17,
+    "Bonus3": 1,
+    "Bonus4Type": 19,
+    "Bonus4": 1,
+    "Bonus5Type": 18,
+    "Bonus5": 1,
+    "Bonus6Type": 14,
+    "Bonus7Type": 195,
+    "Bonus7": 10,
+    "Bonus8Type": 190,
+    "Bonus8": 10,
+    "Bonus9Type": 153,
+    "Bonus9": 4,
+    "Bonus10Type": 202,
+    "Bonus10": 10
+   },
+   "after": {
+    "Bonus1Type": 190,
+    "Bonus1": 10,
+    "Bonus2Type": 195,
+    "Bonus2": 10,
+    "Bonus3Type": 2,
+    "Bonus3": 15,
+    "Bonus4Type": 202,
+    "Bonus4": 10,
+    "Bonus5Type": 148,
+    "Bonus5": 10,
+    "Bonus6Type": 17,
+    "Bonus7Type": 13,
+    "Bonus7": 1,
+    "Bonus8Type": 19,
+    "Bonus8": 1,
+    "Bonus9Type": 18,
+    "Bonus9": 1,
+    "Bonus10Type": 14,
+    "Bonus10": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Champion_Blade",
+   "op": "update",
+   "before": {
+    "Hand": 4
+   },
+   "after": {
+    "Hand": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Champion_Hammer",
+   "op": "update",
+   "before": {
+    "Hand": 4
+   },
+   "after": {
+    "Hand": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Hero_Blade",
+   "op": "update",
+   "before": {
+    "Hand": 4
+   },
+   "after": {
+    "Hand": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Doomcaller",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragon Sinue Wrap",
+   "op": "update",
+   "before": {
+    "Item_Type": 33
+   },
+   "after": {
+    "Item_Type": 32
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonclaw",
+   "op": "update",
+   "before": {
+    "Item_Type": 10,
+    "ProcSpellID1": 812917
+   },
+   "after": {
+    "Item_Type": 11,
+    "ProcSpellID1": 801821
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_osnadurtha_hauberk",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 4,
+    "Bonus2Type": 1,
+    "Bonus3Type": 12,
+    "Bonus3": 5,
+    "Bonus4Type": 15,
+    "Bonus4": 5,
+    "Bonus5Type": 18,
+    "Bonus6Type": 155,
+    "Bonus6": 2,
+    "Bonus7Type": 201,
+    "Bonus8Type": 203,
+    "Bonus8": 5
+   },
+   "after": {
+    "Bonus1Type": 1,
+    "Bonus2Type": 4,
+    "Bonus3Type": 173,
+    "Bonus3": 4,
+    "Bonus4Type": 200,
+    "Bonus4": 4,
+    "Bonus5Type": 15,
+    "Bonus6Type": 12,
+    "Bonus6": 5,
+    "Bonus7Type": 18,
+    "Bonus8Type": 0,
+    "Bonus8": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Seer_Starkakedja_Hauberk",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 18,
+    "Bonus1": 5,
+    "Bonus2Type": 10,
+    "Bonus3Type": 15,
+    "Bonus4Type": 2,
+    "Bonus4": 22,
+    "Bonus5Type": 12,
+    "Bonus6Type": 191,
+    "Bonus6": 2,
+    "Bonus7Type": 209,
+    "Bonus8Type": 202,
+    "Bonus8": 5
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus1": 22,
+    "Bonus2Type": 2,
+    "Bonus3Type": 209,
+    "Bonus4Type": 202,
+    "Bonus4": 5,
+    "Bonus5Type": 15,
+    "Bonus6Type": 12,
+    "Bonus6": 5,
+    "Bonus7Type": 18,
+    "Bonus8Type": 191,
+    "Bonus8": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonsworn Battle Spear",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 10,
+    "Bonus2": 12,
+    "Bonus3Type": 4,
+    "Bonus3": 9,
+    "Type_Damage": 3
+   },
+   "after": {
+    "Bonus1Type": 1,
+    "Bonus1": 12,
+    "Bonus2": 9,
+    "Bonus3Type": 3,
+    "Bonus3": 10,
+    "Type_Damage": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonsworn_fist_wrap_mid",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 10,
+    "Bonus2Type": 2,
+    "Bonus2": 12,
+    "Bonus3Type": 4,
+    "Bonus3": 9,
+    "Bonus5Type": 15
+   },
+   "after": {
+    "Bonus1Type": 2,
+    "Bonus1": 12,
+    "Bonus2Type": 4,
+    "Bonus2": 9,
+    "Bonus3Type": 3,
+    "Bonus3": 10,
+    "Bonus5Type": 12
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonsworn_Staff",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803707
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonsworn_Stiletto",
+   "op": "update",
+   "before": {
+    "Item_Type": 11
+   },
+   "after": {
+    "Item_Type": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonsworn_Tower_Shield",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 70013
+   },
+   "after": {
+    "ProcSpellID": 803707
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Duraeks__Flanged_Mace",
+   "op": "update",
+   "before": {
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 803714
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "empyrean_bonewalkers_staff",
+   "op": "update",
+   "before": {
+    "SpellID": 32032,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803749,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Exceptional_Maligned_Throwing_Daggers",
+   "op": "update",
+   "before": {
+    "Type_Damage": 2
+   },
+   "after": {
+    "Type_Damage": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Exquisite_Infernal_Guarded_Rapier",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32033
+   },
+   "after": {
+    "ProcSpellID": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Exquisite_Infernal_Malison_Hand_Wrap",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Exquisite_Infernal_Malison_Short_Bow",
+   "op": "update",
+   "before": {
+    "Bonus4Type": 0,
+    "Bonus4": 0
+   },
+   "after": {
+    "Bonus4Type": 202,
+    "Bonus4": 6
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Exquisite_Infernal_Malison_Short_Sword",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32034
+   },
+   "after": {
+    "ProcSpellID": 803778
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Farbjodr`s Necklace of Fright",
+   "op": "update",
+   "before": {
+    "SpellID": 31043,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 812203,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Feather Light Granite Gauche",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Feather_Light_Granite_Axe",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Festering_Reflex_Axe",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Fiery_Hound_Tooth",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Flawless_Smoldering_Ember",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 520
+   },
+   "after": {
+    "ProcSpellID": 803856
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Flawless_Spear_of_Malice",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 520
+   },
+   "after": {
+    "ProcSpellID": 803783
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Flawless_Twisted_Evil_Emerald_Scepter",
+   "op": "update",
+   "before": {
+    "SpellID": 1145,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803860,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Fleeting_Souls_Axe",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Flurry`s Dancing Defender",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Foremans_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Frozen_Blackhearted_Shield",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 803822
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gehk_Gouger",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gladiator_Exquisite_Avernal_Malison_Crossbow",
+   "op": "update",
+   "before": {
+    "SpellID": 32124,
+    "Charges": 5,
+    "MaxCharges": 5
+   },
+   "after": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gladiator_Exquisite_Avernal_Malison_Long_Bow",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 809627
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gladiator_Exquisite_Avernal_Malison_Short_Bow",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32030
+   },
+   "after": {
+    "ProcSpellID": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gladiator_Flexible_Slash",
+   "op": "update",
+   "before": {
+    "Type_Damage": 2
+   },
+   "after": {
+    "Type_Damage": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Glimmerstrike Crusher",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "glovesoftheseveredsoul",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 4,
+    "Bonus2": 10,
+    "Bonus3Type": 12,
+    "Bonus4Type": 14,
+    "Bonus4": 3,
+    "Item_Type": 28
+   },
+   "after": {
+    "Bonus2Type": 15,
+    "Bonus2": 3,
+    "Bonus3Type": 14,
+    "Bonus4Type": 4,
+    "Bonus4": 10,
+    "Item_Type": 22
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Goblin_Excavators_Flute",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803818,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 60
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Goblin_Forged_Hammer",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 1,
+    "Bonus2": 9,
+    "Bonus3Type": 2,
+    "Bonus4Type": 184,
+    "Bonus4": 3,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus2Type": 184,
+    "Bonus2": 5,
+    "Bonus3Type": 1,
+    "Bonus4Type": 2,
+    "Bonus4": 9,
+    "Bonus5Type": 186,
+    "Bonus5": 3,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 810937
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gorvos_Ice_Blade",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 44,
+    "Bonus2Type": 9,
+    "Bonus2": 1,
+    "Bonus4Type": 40,
+    "Bonus4": 2,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus1Type": 40,
+    "Bonus2Type": 44,
+    "Bonus2": 2,
+    "Bonus4Type": 196,
+    "Bonus4": 1,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 803754
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gracklar's_Grievous_Axe",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Grannichs_Hammer",
+   "op": "update",
+   "before": {
+    "Hand": 2,
+    "Item_Type": 11
+   },
+   "after": {
+    "Hand": 0,
+    "Item_Type": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Greater_Drakoran_Longsword",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "GroveQueenSteel",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Grrrs_Gossamer_Armguards",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 1,
+    "Bonus1": 9,
+    "Bonus2Type": 3,
+    "Bonus4Type": 164,
+    "Bonus4": 1,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "Item_Type": 28,
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 164,
+    "Bonus1": 1,
+    "Bonus2Type": 1,
+    "Bonus4Type": 3,
+    "Bonus4": 9,
+    "Bonus5Type": 183,
+    "Bonus5": 4,
+    "Item_Type": 22,
+    "SpellID": 810168,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gulaks_Claw",
+   "op": "update",
+   "before": {
+    "Type_Damage": 3
+   },
+   "after": {
+    "Type_Damage": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gwyllgi`s Hide",
+   "op": "update",
+   "before": {
+    "Item_Type": 24
+   },
+   "after": {
+    "Item_Type": 26
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Hammer_of_the_Woebegone_Miner",
+   "op": "update",
+   "before": {
+    "Hand": 2,
+    "Item_Type": 11
+   },
+   "after": {
+    "Hand": 0,
+    "Item_Type": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Harvester_of_Malign_Doom",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Hedge_Chopper",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Hoarde_Hammer",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ice Cleaver of the North",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ilmenite Laced Chain Boots",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 40001
+   },
+   "after": {
+    "ProcSpellID": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "jewelofelementalbinding",
+   "op": "update",
+   "before": {
+    "Item_Type": 35
+   },
+   "after": {
+    "Item_Type": 24
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Juliy's_Blade",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "k109_recruits_mace",
+   "op": "update",
+   "before": {
+    "Item_Type": 10
+   },
+   "after": {
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Keen_Asterite_Axe",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Kobil`s Flawless Fiery Seal",
+   "op": "update",
+   "before": {
+    "SpellID": 32180,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803783,
+    "Charges": 2,
+    "MaxCharges": 2,
+    "CanUseEvery": 60
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Kulgahs_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Lightning",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 31000
+   },
+   "after": {
+    "ProcSpellID": 803787
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Luath_Bracelet",
+   "op": "update",
+   "before": {
+    "SpellID": 31026,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803812,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv11955",
+   "op": "update",
+   "before": {
+    "Type_Damage": 2
+   },
+   "after": {
+    "Type_Damage": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv18161",
+   "op": "update",
+   "before": {
+    "Type_Damage": 2
+   },
+   "after": {
+    "Type_Damage": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv18162",
+   "op": "update",
+   "before": {
+    "Type_Damage": 2
+   },
+   "after": {
+    "Type_Damage": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv21246",
+   "op": "update",
+   "before": {
+    "Type_Damage": 15
+   },
+   "after": {
+    "Type_Damage": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv58101",
+   "op": "update",
+   "before": {
+    "Type_Damage": 15
+   },
+   "after": {
+    "Type_Damage": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Mace_of_Healing_Spirits",
+   "op": "update",
+   "before": {
+    "Hand": 2,
+    "Item_Type": 11,
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Hand": 0,
+    "Item_Type": 10,
+    "SpellID": 803820,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Mace_of_Reanimation",
+   "op": "update",
+   "before": {
+    "Hand": 2,
+    "Item_Type": 11
+   },
+   "after": {
+    "Hand": 0,
+    "Item_Type": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Maleficent_Darkspire_Bracing_Mace",
+   "op": "update",
+   "before": {
+    "Hand": 2,
+    "Item_Type": 11
+   },
+   "after": {
+    "Hand": 0,
+    "Item_Type": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Maleficent_Darkspire_Martial_Mace",
+   "op": "update",
+   "before": {
+    "Hand": 2,
+    "Item_Type": 11
+   },
+   "after": {
+    "Hand": 0,
+    "Item_Type": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Maleficent_Darkspire_Velvet_Boots",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32180
+   },
+   "after": {
+    "ProcSpellID": 803850
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent Darkspire Buckler",
+   "op": "update",
+   "before": {
+    "SpellID": 31008,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803820,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent Darkspire Scaled Armguards",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 803795
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Adroit_Beads",
+   "op": "update",
+   "before": {
+    "SpellID": 31026,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803813,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Barbed_Armguards",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 803795
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Bow",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32034
+   },
+   "after": {
+    "ProcSpellID": 809626
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Dirk",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Scaled_Boots",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 31000
+   },
+   "after": {
+    "ProcSpellID": 803787
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Scaled_Chausses",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 31000
+   },
+   "after": {
+    "ProcSpellID": 803787
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Scaled_Leggings",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 31000
+   },
+   "after": {
+    "ProcSpellID": 803787
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Tempered_Beads",
+   "op": "update",
+   "before": {
+    "SpellID": 31026,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803813,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Velvet_Breeches",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 31000
+   },
+   "after": {
+    "ProcSpellID": 803787
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Velvet_Pants",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 31000
+   },
+   "after": {
+    "ProcSpellID": 803787
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_steinvor_s_sturdy_axe_mid",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 803814
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Moment_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Mouths_Tooth",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Murder_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 4,
+    "Bonus1": 18,
+    "Bonus3Type": 164,
+    "Bonus3": 3,
+    "Bonus7Type": 14,
+    "Bonus10": 5
+   },
+   "after": {
+    "Bonus1Type": 164,
+    "Bonus1": 3,
+    "Bonus3Type": 4,
+    "Bonus3": 18,
+    "Bonus7Type": 15,
+    "Bonus10": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Murderer",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 803746
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Necklace_of_Longevity",
+   "op": "update",
+   "before": {
+    "SpellID": 3117,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803786,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Nights_Edge_Pike",
+   "op": "update",
+   "before": {
+    "Type_Damage": 2
+   },
+   "after": {
+    "Type_Damage": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Noguribandos_Spiked_Mace",
+   "op": "update",
+   "before": {
+    "Hand": 2,
+    "Item_Type": 11
+   },
+   "after": {
+    "Hand": 0,
+    "Item_Type": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Noxious_Fengundar_Jewel",
+   "op": "update",
+   "before": {
+    "SpellID": 31044,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803857,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Noxious_Fengundar_Mantle",
+   "op": "update",
+   "before": {
+    "SpellID": 31001,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 808686,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Old Ghostly Great Falcata",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 31043
+   },
+   "after": {
+    "ProcSpellID": 803843
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Old Smoldering Crimson Bow",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 809627
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Outcast_Half_Orc_Sword",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 1,
+    "Bonus1": 12,
+    "Bonus2Type": 28,
+    "Bonus2": 3,
+    "Bonus3Type": 169,
+    "Bonus3": 4,
+    "Bonus4Type": 194,
+    "Bonus4": 3,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "Hand": 0,
+    "Item_Type": 10,
+    "ProcSpellID": 0
+   },
+   "after": {
+    "Bonus1Type": 28,
+    "Bonus1": 3,
+    "Bonus2Type": 1,
+    "Bonus2": 12,
+    "Bonus3Type": 201,
+    "Bonus3": 3,
+    "Bonus4Type": 169,
+    "Bonus4": 4,
+    "Bonus5Type": 184,
+    "Bonus5": 3,
+    "Hand": 2,
+    "Item_Type": 11,
+    "ProcSpellID": 803772
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Outrage",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 1,
+    "Bonus1": 12,
+    "Bonus2Type": 2,
+    "Bonus3Type": 4,
+    "Bonus4Type": 155,
+    "Bonus4": 1,
+    "Bonus5Type": 12,
+    "Bonus6Type": 11,
+    "Bonus8Type": 0,
+    "Bonus8": 0
+   },
+   "after": {
+    "Bonus1Type": 33,
+    "Bonus1": 3,
+    "Bonus2Type": 1,
+    "Bonus3Type": 2,
+    "Bonus4Type": 4,
+    "Bonus4": 12,
+    "Bonus5Type": 11,
+    "Bonus6Type": 12,
+    "Bonus8Type": 155,
+    "Bonus8": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "pendulumamulet",
+   "op": "update",
+   "before": {
+    "Item_Type": 24
+   },
+   "after": {
+    "Item_Type": 29
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "pictslayer_weighted_staff",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 1,
+    "Bonus2": 21,
+    "Bonus3Type": 2,
+    "Bonus3": 10,
+    "Bonus8Type": 155,
+    "Bonus9Type": 173,
+    "Bonus9": 4
+   },
+   "after": {
+    "Bonus2Type": 2,
+    "Bonus2": 10,
+    "Bonus3Type": 1,
+    "Bonus3": 21,
+    "Bonus8Type": 173,
+    "Bonus9Type": 155,
+    "Bonus9": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Pikeman's_Ring",
+   "op": "update",
+   "before": {
+    "Item_Type": 24
+   },
+   "after": {
+    "Item_Type": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Polished Granite Staff of Mind",
+   "op": "update",
+   "before": {
+    "SpellID": 32035,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803863,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 120
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Polished Granite Staff of Wind",
+   "op": "update",
+   "before": {
+    "SpellID": 32035,
+    "Charges": 3,
+    "MaxCharges": 3,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803862,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 120
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Polished_Granite_Staff_of_Body",
+   "op": "update",
+   "before": {
+    "SpellID": 32035,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803865,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 120
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Polished_Granite_Staff_of_Cold",
+   "op": "update",
+   "before": {
+    "SpellID": 32035,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803866,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 120
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Polished_Granite_Staff_of_Earth",
+   "op": "update",
+   "before": {
+    "SpellID": 32035,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 811989,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 120
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Polished_Granite_Staff_of_Matter",
+   "op": "update",
+   "before": {
+    "SpellID": 32035,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803860,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 120
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Punisher_Lab",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 2,
+    "Bonus1": 12,
+    "Bonus2Type": 4,
+    "Bonus2": 12,
+    "Bonus3Type": 48,
+    "Bonus3": 3,
+    "Bonus4Type": 163,
+    "Bonus4": 3,
+    "Bonus5Type": 155,
+    "Bonus5": 2,
+    "Bonus6Type": 148,
+    "Bonus6": 5,
+    "Bonus7Type": 196,
+    "Bonus7": 5,
+    "Bonus8Type": 202,
+    "Bonus8": 4,
+    "Bonus9Type": 204,
+    "Bonus9": 4,
+    "Bonus10Type": 191,
+    "Bonus10": 2
+   },
+   "after": {
+    "Bonus1Type": 48,
+    "Bonus1": 3,
+    "Bonus2Type": 163,
+    "Bonus2": 1,
+    "Bonus3Type": 2,
+    "Bonus3": 12,
+    "Bonus4Type": 4,
+    "Bonus4": 12,
+    "Bonus5Type": 202,
+    "Bonus5": 4,
+    "Bonus6Type": 204,
+    "Bonus6": 4,
+    "Bonus7Type": 191,
+    "Bonus7": 2,
+    "Bonus8Type": 155,
+    "Bonus8": 2,
+    "Bonus9Type": 196,
+    "Bonus9": 5,
+    "Bonus10Type": 148,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Quixotic_Quarry_Dagger",
+   "op": "update",
+   "before": {
+    "Hand": 2,
+    "Item_Type": 11
+   },
+   "after": {
+    "Hand": 0,
+    "Item_Type": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Rawrs_Mace_of_Raucousness",
+   "op": "update",
+   "before": {
+    "Hand": 2,
+    "Item_Type": 11,
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Hand": 0,
+    "Item_Type": 10,
+    "SpellID": 803818,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "recruits_short_sword",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "redcwnrapier",
+   "op": "update",
+   "before": {
+    "Hand": 11
+   },
+   "after": {
+    "Hand": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Redeemer_Composite_Bow",
+   "op": "update",
+   "before": {
+    "Type_Damage": 13
+   },
+   "after": {
+    "Type_Damage": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Revenge_Lab_Alb",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 11431
+   },
+   "after": {
+    "ProcSpellID": 810180
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Revenge_Lab_Hib",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 11431
+   },
+   "after": {
+    "ProcSpellID": 803841
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Rhodons_Vex",
+   "op": "update",
+   "before": {
+    "Item_Type": 26
+   },
+   "after": {
+    "Item_Type": 24
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ring of the Undaunted Champion",
+   "op": "update",
+   "before": {
+    "SpellID": 32160,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 810850,
+    "CanUseEvery": 60
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ring of the Unyielding Champion",
+   "op": "update",
+   "before": {
+    "SpellID": 32160,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 810850,
+    "CanUseEvery": 60
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sayl`s Savvy Bracer",
+   "op": "update",
+   "before": {
+    "SpellID": 31043,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803853,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ScummySteel",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Demon_Necklace",
+   "op": "update",
+   "before": {
+    "SpellID1": 808686
+   },
+   "after": {
+    "SpellID1": 803403
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Gem",
+   "op": "update",
+   "before": {
+    "SpellID": 803838
+   },
+   "after": {
+    "SpellID": 812201
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Serrated_Lion_Fang",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shadow-slicer",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shadow_Crystal_Great_Mace",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 803713
+   },
+   "after": {
+    "ProcSpellID": 803772
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shadow_Crystal_Great_Sword",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 803713
+   },
+   "after": {
+    "ProcSpellID": 803772
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shimmering_Dagars_Composite_Bow",
+   "op": "update",
+   "before": {
+    "Type_Damage": 13
+   },
+   "after": {
+    "Type_Damage": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shimmering_Elder_Staff_of_Icy_Sundering",
+   "op": "update",
+   "before": {
+    "SpellID": 32035,
+    "Charges": 5,
+    "MaxCharges": 5,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803862,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shimmering_Feather_Light_Granite_Axe",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shimmering_Flawless_Daemon_Fire-forged_Bow",
+   "op": "update",
+   "before": {
+    "Type_Damage": 11
+   },
+   "after": {
+    "Type_Damage": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shimmering_Flawless_Gauntlets_of_Nightfire",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 3114
+   },
+   "after": {
+    "ProcSpellID": 803783
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shimmering_Flawless_Sleeves_of_Nightfire",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 3114
+   },
+   "after": {
+    "ProcSpellID": 803786
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shimmering_Flawless_Smoldering_Ember",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 520
+   },
+   "after": {
+    "ProcSpellID": 803856
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shimmering_Flawless_Twisted_Evil_Jade_Scepter",
+   "op": "update",
+   "before": {
+    "SpellID": 1145,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803864,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shimmering_Flawless_Wretched_Skin_Robe",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 3114
+   },
+   "after": {
+    "ProcSpellID": 803783
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shimmering_Oros_Flawless_Sleeves_of_Balefire",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 520
+   },
+   "after": {
+    "ProcSpellID": 803786
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shimmering_Oros_Flawless_Sleeves_of_Balefire1",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 520
+   },
+   "after": {
+    "ProcSpellID": 803786
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shimmering_Oros_Flawless_Stiletto_of_Night",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 520
+   },
+   "after": {
+    "ProcSpellID": 803773
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shimmering_Raven_Clan_Skewer",
+   "op": "update",
+   "before": {
+    "Type_Damage": 2
+   },
+   "after": {
+    "Type_Damage": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "shimmeringdanaoinnightwatchergloves",
+   "op": "update",
+   "before": {
+    "Item_Type": 28
+   },
+   "after": {
+    "Item_Type": 22
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sibylline_Belt",
+   "op": "update",
+   "before": {
+    "Item_Type": 33
+   },
+   "after": {
+    "Item_Type": 32
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Silver_Blade",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sinister_Alluvion_Club",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sinister_Rocksmasher",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "slash_sword_item",
+   "op": "update",
+   "before": {
+    "Hand": 2
+   },
+   "after": {
+    "Hand": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "SlaverHammer",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sleagh Crios",
+   "op": "update",
+   "before": {
+    "SpellID": 31026,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803812,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Snarg's_Shank",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Soothing_Pendant",
+   "op": "update",
+   "before": {
+    "Item_Type": 24
+   },
+   "after": {
+    "Item_Type": 29
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Soul_Corruption_Broach",
+   "op": "update",
+   "before": {
+    "Item_Type": 24
+   },
+   "after": {
+    "Item_Type": 29
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Soul_Reaver",
+   "op": "update",
+   "before": {
+    "Hand": 0,
+    "Item_Type": 10
+   },
+   "after": {
+    "Hand": 2,
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Soul_Torn_Demon_Mace",
+   "op": "update",
+   "before": {
+    "Hand": 2,
+    "Item_Type": 11
+   },
+   "after": {
+    "Hand": 0,
+    "Item_Type": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Staff_of_Sight_and_Pain",
+   "op": "update",
+   "before": {
+    "SpellID": 32035,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803866,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 60
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Staff_of_Spirit_and_Matter",
+   "op": "update",
+   "before": {
+    "SpellID": 32035,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803866,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 60
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Succor_Lab",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 2,
+    "Bonus1": 18,
+    "Bonus2Type": 4,
+    "Bonus3Type": 48,
+    "Bonus3": 3,
+    "Bonus4Type": 12,
+    "Bonus5Type": 15
+   },
+   "after": {
+    "Bonus1Type": 48,
+    "Bonus1": 3,
+    "Bonus2Type": 2,
+    "Bonus3Type": 4,
+    "Bonus3": 18,
+    "Bonus4Type": 11,
+    "Bonus5Type": 12
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sulphurous_Demon_Belt",
+   "op": "update",
+   "before": {
+    "SpellID": 803838,
+    "SpellID1": 808686
+   },
+   "after": {
+    "SpellID": 812201,
+    "SpellID1": 803403
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sunless_Mace_of_Acuity",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 2,
+    "Bonus2Type": 156,
+    "Bonus3Type": 147,
+    "Bonus4Type": 195,
+    "Bonus5Type": 201,
+    "Hand": 2,
+    "Item_Type": 11,
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus2Type": 2,
+    "Bonus3Type": 209,
+    "Bonus4Type": 202,
+    "Bonus5Type": 147,
+    "Hand": 0,
+    "Item_Type": 10,
+    "SpellID": 803779,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Superior_Accursed_Avernal_Axe",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32004
+   },
+   "after": {
+    "ProcSpellID": 803772
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Superior_Accursed_Avernal_Bladed_Fang_Greave",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32000
+   },
+   "after": {
+    "ProcSpellID": 803771
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Superior_Accursed_Avernal_Bladed_Moon_Fang",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32004
+   },
+   "after": {
+    "ProcSpellID": 803772
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Superior_Accursed_Avernal_Caller",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32004
+   },
+   "after": {
+    "ProcSpellID": 803772
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Superior_Accursed_Avernal_Great_Axe",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32000
+   },
+   "after": {
+    "ProcSpellID": 803771
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Superior_Accursed_Avernal_Great_Hammer2",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32000
+   },
+   "after": {
+    "ProcSpellID": 803771
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Superior_Accursed_Avernal_Great_Sword2",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32000
+   },
+   "after": {
+    "ProcSpellID": 803771
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Superior_Accursed_Avernal_Hammer",
+   "op": "update",
+   "before": {
+    "Item_Type": 10
+   },
+   "after": {
+    "Item_Type": 11
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Superior_Accursed_Avernal_Hammer2",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32004
+   },
+   "after": {
+    "ProcSpellID": 803772
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Superior_Accursed_Avernal_Lucerne_Hammer",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32035
+   },
+   "after": {
+    "ProcSpellID": 803773
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Superior_Accursed_Avernal_Protector2",
+   "op": "update",
+   "before": {
+    "SpellID": 32000,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803771,
+    "CanUseEvery": 60
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Superior_Accursed_Avernal_Spear",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32000
+   },
+   "after": {
+    "ProcSpellID": 803771
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Superior_Accursed_Avernal_Spiked_Axe",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32000
+   },
+   "after": {
+    "ProcSpellID": 803771
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Superior_Accursed_Avernal_Sword",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32004
+   },
+   "after": {
+    "ProcSpellID": 803772
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Superior_Accursed_Avernal_Whisperer",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32000
+   },
+   "after": {
+    "ProcSpellID": 803771
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Superior_Accursed_Dark_Staff",
+   "op": "update",
+   "before": {
+    "SpellID": 32000,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803771,
+    "CanUseEvery": 60
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Superior_Accursed_Demon_Scythe",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32000
+   },
+   "after": {
+    "ProcSpellID": 803828
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Superior_Accursed_Guarded_Rapier",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32000
+   },
+   "after": {
+    "ProcSpellID": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Superior_Accursed_Throwing_Hammers",
+   "op": "update",
+   "before": {
+    "Type_Damage": 2
+   },
+   "after": {
+    "Type_Damage": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Swiftdeath",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 31000
+   },
+   "after": {
+    "ProcSpellID": 803787
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Tainted_Compound_Bow",
+   "op": "update",
+   "before": {
+    "Type_Damage": 13
+   },
+   "after": {
+    "Type_Damage": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Thick_Uaimh_Phantom_Hide",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 31030
+   },
+   "after": {
+    "ProcSpellID": 803792
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "thrust_sword_item",
+   "op": "update",
+   "before": {
+    "Hand": 2
+   },
+   "after": {
+    "Hand": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazShadowbladeHeavyAxe2",
+   "op": "update",
+   "before": {
+    "Item_Type": 11
+   },
+   "after": {
+    "Item_Type": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Torture_Lab_Alb",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32170
+   },
+   "after": {
+    "ProcSpellID": 810180
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Torture_Lab_Hib",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32170
+   },
+   "after": {
+    "ProcSpellID": 803841
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Torture_Lab_Mid",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32170
+   },
+   "after": {
+    "ProcSpellID": 803841
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Treibh_Shaman_Reflex_Hammer",
+   "op": "update",
+   "before": {
+    "Hand": 2,
+    "Item_Type": 11
+   },
+   "after": {
+    "Hand": 0,
+    "Item_Type": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Tusker's_Old_Wound",
+   "op": "update",
+   "before": {
+    "Hand": 4
+   },
+   "after": {
+    "Hand": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Vagn`s Mantle",
+   "op": "update",
+   "before": {
+    "SpellID": 31026,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803812,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Venom_Veil_Dagger",
+   "op": "update",
+   "before": {
+    "Hand": 2,
+    "Item_Type": 11
+   },
+   "after": {
+    "Hand": 0,
+    "Item_Type": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Vexation",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 1,
+    "Bonus1": 12,
+    "Bonus2Type": 2,
+    "Bonus3Type": 4,
+    "Bonus4Type": 155,
+    "Bonus4": 1,
+    "Bonus6Type": 167,
+    "Bonus7Type": 19,
+    "Bonus8Type": 16,
+    "Bonus8": 3,
+    "Hand": 0,
+    "Item_Type": 10,
+    "Type_Damage": 2
+   },
+   "after": {
+    "Bonus1Type": 167,
+    "Bonus1": 3,
+    "Bonus2Type": 1,
+    "Bonus3Type": 2,
+    "Bonus4Type": 4,
+    "Bonus4": 12,
+    "Bonus6Type": 16,
+    "Bonus7Type": 18,
+    "Bonus8Type": 155,
+    "Bonus8": 1,
+    "Hand": 2,
+    "Item_Type": 11,
+    "Type_Damage": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Bow",
+   "op": "update",
+   "before": {
+    "Type_Damage": 11
+   },
+   "after": {
+    "Type_Damage": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Mighty_Ring",
+   "op": "update",
+   "before": {
+    "SpellID": 31022,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803809,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Ringed_Boots",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 32180
+   },
+   "after": {
+    "ProcSpellID": 803783
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Wulfen_Stryka_Bracer",
+   "op": "update",
+   "before": {
+    "SpellID": 31022,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803809,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Xagas_Enshrouded_Staff",
+   "op": "update",
+   "before": {
+    "SpellID": 32035,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803749,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Xagas_Tethered_Staff",
+   "op": "update",
+   "before": {
+    "SpellID": 32032,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803742,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Zenith's_Cleaver_of_Keenness",
+   "op": "update",
+   "before": {
+    "Hand": 0
+   },
+   "after": {
+    "Hand": 2
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

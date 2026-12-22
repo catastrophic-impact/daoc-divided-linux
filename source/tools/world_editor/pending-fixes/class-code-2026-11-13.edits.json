@@ -1,0 +1,70 @@
+[
+ {
+  "table": "Spell",
+  "copy": "local-linked-live-v1-77309",
+  "key": "class-audit-1113-79500",
+  "set": {
+   "SpellID": 79500,
+   "Name": "Tranquility",
+   "Target": "Group",
+   "Range": 0,
+   "Radius": 0,
+   "Value": 25,
+   "Duration": 2,
+   "Power": 0,
+   "CastTime": 0,
+   "RecastDelay": 0,
+   "Description": "Tranquility: 25% less damage taken while the Friar's Tranquility lasts.",
+   "Message1": "Tranquility settles over you.",
+   "Message2": "{0} is calmed by Tranquility.",
+   "Message3": "Your tranquility fades.",
+   "Message4": "{0}'s tranquility fades.",
+   "PackageID": "class-audit-1113"
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-round3-live-v1-77689",
+  "set": {
+   "Type": "FriarTranquility",
+   "Value": 5,
+   "Duration": 15,
+   "Frequency": 10,
+   "Radius": 1500,
+   "SubSpellID": 79500,
+   "Description": "For 15 seconds your group within 1500 units (not you) takes 25% less damage and regains 5% health, power and endurance every second. You must be in a group."
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "2914",
+  "key": "class-audit-1113-79501",
+  "set": {
+   "SpellID": 79501,
+   "Name": "Reanimated Corpse",
+   "Type": "MonsterDoT",
+   "Target": "Enemy",
+   "Range": 0,
+   "Radius": 350,
+   "Damage": 150,
+   "DamageType": 13,
+   "Duration": 0, "Value": 12,
+   "Frequency": 60,
+   "Power": 0,
+   "CastTime": 0,
+   "RecastDelay": 0,
+   "Description": "The reanimated corpse burns enemies within 350 units for 150 heat damage every 6 seconds for 12 seconds.",
+   "PackageID": "class-audit-1113"
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-heretic-test-v1-70060",
+  "set": {
+   "ResurrectHealth": 50,
+   "ResurrectMana": 50,
+   "SubSpellID": 79501,
+   "Description": "Resurrects a dead friend at 50% health and power with no resurrection sickness. The risen body burns enemies within 350 units for 150 heat damage every 6 seconds for 12 seconds."
+  }
+ }
+]

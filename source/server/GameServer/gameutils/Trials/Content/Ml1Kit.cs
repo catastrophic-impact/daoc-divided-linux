@@ -36,7 +36,7 @@ namespace DOL.GS.Trials
         public static int Scaled(TrialRun run, int damage) => (int)(damage * run.DamageScale);
 
         public static void Strike(TrialRun run, GameLiving source, GameLiving target, int damage, eDamageType type) =>
-            target.TakeDamage(source, type, Scaled(run, damage), 0);
+            target.TrialDamage(source, type, Scaled(run, damage));
 
         /// <summary>Area damage on demand, for blasts that do not fit a fixed <see cref="TrialPulse"/>.</summary>
         public static void Burst(TrialRun run, GameLiving source, GameObject center, int radius, int damage, eDamageType type, Func<GameLiving, bool> spared = null)
@@ -100,9 +100,7 @@ namespace DOL.GS.Trials
         /// <summary>Moves the party, standing apart. The temple's gates have no door rows, so chambers are entered this way.</summary>
         public static void MoveParty(TrialRun run, TrialPoint to)
         {
-            List<GameLiving> party = run.Definition.Scope == TrialScope.Solo || run.Leader.Group == null
-                ? new List<GameLiving> { run.Leader }
-                : run.Leader.Group.GetMembersInTheGroup();
+            List<GameLiving> party = TrialParty.Members(run.Leader, run.Definition.Scope).ToList();
 
             for (int i = 0; i < party.Count; i++)
             {

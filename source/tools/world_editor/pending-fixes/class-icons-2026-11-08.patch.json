@@ -1,0 +1,5408 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-08T22:31:25.119784+00:00",
+ "clientWorld": "bb01d5e0ea8847ce322f77ff0f61fa511cdd4b62aee99f583e39db36b54983dc",
+ "changes": [
+  {
+   "table": "Ability",
+   "key": 232,
+   "op": "update",
+   "before": {
+    "IconID": 485
+   },
+   "after": {
+    "IconID": 3037
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 185,
+   "op": "update",
+   "before": {
+    "IconID": 484
+   },
+   "after": {
+    "IconID": 4040
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 277,
+   "op": "update",
+   "before": {
+    "IconID": 4222
+   },
+   "after": {
+    "IconID": 3000
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 285,
+   "op": "update",
+   "before": {
+    "IconID": 4224
+   },
+   "after": {
+    "IconID": 3002
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 295,
+   "op": "update",
+   "before": {
+    "IconID": 4232
+   },
+   "after": {
+    "IconID": 3007
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 242,
+   "op": "update",
+   "before": {
+    "IconID": 4221
+   },
+   "after": {
+    "IconID": 3010
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 241,
+   "op": "update",
+   "before": {
+    "IconID": 4223
+   },
+   "after": {
+    "IconID": 3008
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 297,
+   "op": "update",
+   "before": {
+    "IconID": 4234
+   },
+   "after": {
+    "IconID": 3009
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 294,
+   "op": "update",
+   "before": {
+    "IconID": 4238
+   },
+   "after": {
+    "IconID": 3006
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 293,
+   "op": "update",
+   "before": {
+    "IconID": 4275
+   },
+   "after": {
+    "IconID": 3005
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 320,
+   "op": "update",
+   "before": {
+    "IconID": 4258
+   },
+   "after": {
+    "IconID": 3028
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 317,
+   "op": "update",
+   "before": {
+    "IconID": 4255
+   },
+   "after": {
+    "IconID": 3026
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 315,
+   "op": "update",
+   "before": {
+    "IconID": 4253
+   },
+   "after": {
+    "IconID": 3024
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 321,
+   "op": "update",
+   "before": {
+    "IconID": 4259
+   },
+   "after": {
+    "IconID": 3029
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 287,
+   "op": "update",
+   "before": {
+    "IconID": 4233
+   },
+   "after": {
+    "IconID": 3003
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 312,
+   "op": "update",
+   "before": {
+    "IconID": 4250
+   },
+   "after": {
+    "IconID": 3021
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 345,
+   "op": "update",
+   "before": {
+    "IconID": 4233
+   },
+   "after": {
+    "IconID": 3003
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 338,
+   "op": "update",
+   "before": {
+    "IconID": 4221
+   },
+   "after": {
+    "IconID": 3010
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 98,
+   "op": "update",
+   "before": {
+    "IconID": 400
+   },
+   "after": {
+    "IconID": 3034
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 324,
+   "op": "update",
+   "before": {
+    "IconID": 4262
+   },
+   "after": {
+    "IconID": 3031
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 314,
+   "op": "update",
+   "before": {
+    "IconID": 4252
+   },
+   "after": {
+    "IconID": 3023
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 302,
+   "op": "update",
+   "before": {
+    "IconID": 4242
+   },
+   "after": {
+    "IconID": 3015
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 323,
+   "op": "update",
+   "before": {
+    "IconID": 4261
+   },
+   "after": {
+    "IconID": 3030
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 301,
+   "op": "update",
+   "before": {
+    "IconID": 4241
+   },
+   "after": {
+    "IconID": 3014
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 318,
+   "op": "update",
+   "before": {
+    "IconID": 4256
+   },
+   "after": {
+    "IconID": 3027
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 313,
+   "op": "update",
+   "before": {
+    "IconID": 4251
+   },
+   "after": {
+    "IconID": 3022
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 298,
+   "op": "update",
+   "before": {
+    "IconID": 4277
+   },
+   "after": {
+    "IconID": 3011
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 299,
+   "op": "update",
+   "before": {
+    "IconID": 4283
+   },
+   "after": {
+    "IconID": 3012
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 400,
+   "op": "update",
+   "before": {
+    "IconID": 5445
+   },
+   "after": {
+    "IconID": 1577
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 407,
+   "op": "update",
+   "before": {
+    "IconID": 11008
+   },
+   "after": {
+    "IconID": 988
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 406,
+   "op": "update",
+   "before": {
+    "IconID": 5445
+   },
+   "after": {
+    "IconID": 1577
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 405,
+   "op": "update",
+   "before": {
+    "IconID": 5433
+   },
+   "after": {
+    "IconID": 1117
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 398,
+   "op": "update",
+   "before": {
+    "IconID": 5445
+   },
+   "after": {
+    "IconID": 1577
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 399,
+   "op": "update",
+   "before": {
+    "IconID": 5445
+   },
+   "after": {
+    "IconID": 1577
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 401,
+   "op": "update",
+   "before": {
+    "IconID": 11314
+   },
+   "after": {
+    "IconID": 2358
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 202,
+   "op": "update",
+   "before": {
+    "IconID": 3085
+   },
+   "after": {
+    "IconID": 3045
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 388,
+   "op": "update",
+   "before": {
+    "IconID": 3065
+   },
+   "after": {
+    "IconID": 1844
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 389,
+   "op": "update",
+   "before": {
+    "IconID": 3066
+   },
+   "after": {
+    "IconID": 3088
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 380,
+   "op": "update",
+   "before": {
+    "IconID": 400
+   },
+   "after": {
+    "IconID": 3034
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77545",
+   "op": "update",
+   "before": {
+    "Icon": 1081
+   },
+   "after": {
+    "Icon": 936
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77712",
+   "op": "update",
+   "before": {
+    "Icon": 1021
+   },
+   "after": {
+    "Icon": 15335
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75023",
+   "op": "update",
+   "before": {
+    "Icon": 1371
+   },
+   "after": {
+    "Icon": 14382
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75022",
+   "op": "update",
+   "before": {
+    "Icon": 1371
+   },
+   "after": {
+    "Icon": 14382
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75006",
+   "op": "update",
+   "before": {
+    "Icon": 11304
+   },
+   "after": {
+    "Icon": 1579
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75016",
+   "op": "update",
+   "before": {
+    "Icon": 11306
+   },
+   "after": {
+    "Icon": 1580
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75010",
+   "op": "update",
+   "before": {
+    "Icon": 677
+   },
+   "after": {
+    "Icon": 1583
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77710",
+   "op": "update",
+   "before": {
+    "Icon": 1001
+   },
+   "after": {
+    "Icon": 1587
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77231",
+   "op": "update",
+   "before": {
+    "Icon": 1654
+   },
+   "after": {
+    "Icon": 15338
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77230",
+   "op": "update",
+   "before": {
+    "Icon": 1654
+   },
+   "after": {
+    "Icon": 15337
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77234",
+   "op": "update",
+   "before": {
+    "Icon": 1654
+   },
+   "after": {
+    "Icon": 15341
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77232",
+   "op": "update",
+   "before": {
+    "Icon": 1654
+   },
+   "after": {
+    "Icon": 15339
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75027",
+   "op": "update",
+   "before": {
+    "Icon": 3381
+   },
+   "after": {
+    "Icon": 1696
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75390",
+   "op": "update",
+   "before": {
+    "Icon": 1372
+   },
+   "after": {
+    "Icon": 14379
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75391",
+   "op": "update",
+   "before": {
+    "Icon": 1372
+   },
+   "after": {
+    "Icon": 14381
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75388",
+   "op": "update",
+   "before": {
+    "Icon": 1371
+   },
+   "after": {
+    "Icon": 14378
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75389",
+   "op": "update",
+   "before": {
+    "Icon": 1371
+   },
+   "after": {
+    "Icon": 14380
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77233",
+   "op": "update",
+   "before": {
+    "Icon": 1654
+   },
+   "after": {
+    "Icon": 15340
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-deathknight-test-v1-71159",
+   "op": "update",
+   "before": {
+    "Icon": 9408
+   },
+   "after": {
+    "Icon": 15421
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-deathknight-test-v1-71176",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2140
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75412",
+   "op": "update",
+   "before": {
+    "Icon": 1371
+   },
+   "after": {
+    "Icon": 14382
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75052",
+   "op": "update",
+   "before": {
+    "Icon": 1356
+   },
+   "after": {
+    "Icon": 1404
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75051",
+   "op": "update",
+   "before": {
+    "Icon": 1355
+   },
+   "after": {
+    "Icon": 1403
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77732",
+   "op": "update",
+   "before": {
+    "Icon": 5051
+   },
+   "after": {
+    "Icon": 1726
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77733",
+   "op": "update",
+   "before": {
+    "Icon": 5051
+   },
+   "after": {
+    "Icon": 1727
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77730",
+   "op": "update",
+   "before": {
+    "Icon": 5051
+   },
+   "after": {
+    "Icon": 1723
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77731",
+   "op": "update",
+   "before": {
+    "Icon": 5051
+   },
+   "after": {
+    "Icon": 1725
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77729",
+   "op": "update",
+   "before": {
+    "Icon": 5051
+   },
+   "after": {
+    "Icon": 1722
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75394",
+   "op": "update",
+   "before": {
+    "Icon": 1372
+   },
+   "after": {
+    "Icon": 14379
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75395",
+   "op": "update",
+   "before": {
+    "Icon": 1372
+   },
+   "after": {
+    "Icon": 14381
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75392",
+   "op": "update",
+   "before": {
+    "Icon": 1371
+   },
+   "after": {
+    "Icon": 14378
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75393",
+   "op": "update",
+   "before": {
+    "Icon": 1371
+   },
+   "after": {
+    "Icon": 14380
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "1707",
+   "op": "update",
+   "before": {
+    "Icon": 1708
+   },
+   "after": {
+    "Icon": 1707
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70166",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2132
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70143",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2140
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70153",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2132
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70162",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2135
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70146",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2132
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70147",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2140
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70148",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2132
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70159",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2132
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70154",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2140
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70171",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2132
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70150",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2135
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70076",
+   "op": "update",
+   "before": {
+    "Icon": 14239
+   },
+   "after": {
+    "Icon": 14240
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70075",
+   "op": "update",
+   "before": {
+    "Icon": 14238
+   },
+   "after": {
+    "Icon": 14239
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70074",
+   "op": "update",
+   "before": {
+    "Icon": 14237
+   },
+   "after": {
+    "Icon": 14238
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70169",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2132
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70151",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2135
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70170",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2132
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70164",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2135
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70160",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2140
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75476",
+   "op": "update",
+   "before": {
+    "Icon": 3611
+   },
+   "after": {
+    "Icon": 15052
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77726",
+   "op": "update",
+   "before": {
+    "Icon": 955
+   },
+   "after": {
+    "Icon": 1201
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77727",
+   "op": "update",
+   "before": {
+    "Icon": 955
+   },
+   "after": {
+    "Icon": 1202
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75477",
+   "op": "update",
+   "before": {
+    "Icon": 3612
+   },
+   "after": {
+    "Icon": 15053
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77675",
+   "op": "update",
+   "before": {
+    "Icon": 1021
+   },
+   "after": {
+    "Icon": 15255
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77676",
+   "op": "update",
+   "before": {
+    "Icon": 1021
+   },
+   "after": {
+    "Icon": 15256
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77673",
+   "op": "update",
+   "before": {
+    "Icon": 1021
+   },
+   "after": {
+    "Icon": 15253
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77329",
+   "op": "update",
+   "before": {
+    "Icon": 1031
+   },
+   "after": {
+    "Icon": 15378
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77674",
+   "op": "update",
+   "before": {
+    "Icon": 1021
+   },
+   "after": {
+    "Icon": 15254
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77337",
+   "op": "update",
+   "before": {
+    "Icon": 1031
+   },
+   "after": {
+    "Icon": 15260
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77338",
+   "op": "update",
+   "before": {
+    "Icon": 1031
+   },
+   "after": {
+    "Icon": 15261
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77334",
+   "op": "update",
+   "before": {
+    "Icon": 1031
+   },
+   "after": {
+    "Icon": 15257
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77336",
+   "op": "update",
+   "before": {
+    "Icon": 1031
+   },
+   "after": {
+    "Icon": 15259
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77335",
+   "op": "update",
+   "before": {
+    "Icon": 1031
+   },
+   "after": {
+    "Icon": 15258
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77704",
+   "op": "update",
+   "before": {
+    "Icon": 1081
+   },
+   "after": {
+    "Icon": 14384
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77702",
+   "op": "update",
+   "before": {
+    "Icon": 1081
+   },
+   "after": {
+    "Icon": 1371
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77703",
+   "op": "update",
+   "before": {
+    "Icon": 1081
+   },
+   "after": {
+    "Icon": 1372
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74074",
+   "op": "update",
+   "before": {
+    "Icon": 1009
+   },
+   "after": {
+    "Icon": 1351
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74078",
+   "op": "update",
+   "before": {
+    "Icon": 1009
+   },
+   "after": {
+    "Icon": 1355
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74077",
+   "op": "update",
+   "before": {
+    "Icon": 1009
+   },
+   "after": {
+    "Icon": 1354
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74094",
+   "op": "update",
+   "before": {
+    "Icon": 5442
+   },
+   "after": {
+    "Icon": 1473
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74093",
+   "op": "update",
+   "before": {
+    "Icon": 5442
+   },
+   "after": {
+    "Icon": 1471
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74095",
+   "op": "update",
+   "before": {
+    "Icon": 5442
+   },
+   "after": {
+    "Icon": 1474
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74096",
+   "op": "update",
+   "before": {
+    "Icon": 5442
+   },
+   "after": {
+    "Icon": 1475
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74097",
+   "op": "update",
+   "before": {
+    "Icon": 5442
+   },
+   "after": {
+    "Icon": 1476
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74092",
+   "op": "update",
+   "before": {
+    "Icon": 5442
+   },
+   "after": {
+    "Icon": 1080
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74090",
+   "op": "update",
+   "before": {
+    "Icon": 5442
+   },
+   "after": {
+    "Icon": 1078
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74091",
+   "op": "update",
+   "before": {
+    "Icon": 5442
+   },
+   "after": {
+    "Icon": 1079
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74089",
+   "op": "update",
+   "before": {
+    "Icon": 5442
+   },
+   "after": {
+    "Icon": 1077
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76005",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7449
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76006",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7449
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76007",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7449
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76018",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7424
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76019",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7424
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76020",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7424
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76021",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7424
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76055",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 14990
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76056",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 14990
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76057",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 14990
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76058",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 14990
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76064",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7409
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76065",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7409
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76066",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7409
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76076",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7414
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76077",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7414
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76078",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7414
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76084",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7429
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76085",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7429
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76086",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7429
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76092",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7459
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76093",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7459
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76094",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7459
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76101",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 14995
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76102",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 14995
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76103",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 14995
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76104",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 14995
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76110",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7404
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76111",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7404
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76112",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7404
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76113",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7404
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76354",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7404
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76115",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 15064
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76116",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 15065
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76117",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 15066
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76118",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 15067
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76124",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7454
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76125",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7454
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76126",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7454
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77640",
+   "op": "update",
+   "before": {
+    "Icon": 1081
+   },
+   "after": {
+    "Icon": 1121
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77641",
+   "op": "update",
+   "before": {
+    "Icon": 1081
+   },
+   "after": {
+    "Icon": 1122
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77638",
+   "op": "update",
+   "before": {
+    "Icon": 3608
+   },
+   "after": {
+    "Icon": 7512
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77637",
+   "op": "update",
+   "before": {
+    "Icon": 3608
+   },
+   "after": {
+    "Icon": 7511
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77636",
+   "op": "update",
+   "before": {
+    "Icon": 3608
+   },
+   "after": {
+    "Icon": 7510
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77639",
+   "op": "update",
+   "before": {
+    "Icon": 3608
+   },
+   "after": {
+    "Icon": 7513
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "265",
+   "op": "update",
+   "before": {
+    "Icon": 264
+   },
+   "after": {
+    "Icon": 265
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "90",
+   "op": "update",
+   "before": {
+    "Icon": 89
+   },
+   "after": {
+    "Icon": 90
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-bainshee-test-v1-68113",
+   "op": "update",
+   "before": {
+    "Icon": 13603
+   },
+   "after": {
+    "Icon": 13604
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-bainshee-test-v1-68112",
+   "op": "update",
+   "before": {
+    "Icon": 13602
+   },
+   "after": {
+    "Icon": 13603
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-bainshee-test-v1-68114",
+   "op": "update",
+   "before": {
+    "Icon": 13604
+   },
+   "after": {
+    "Icon": 13605
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-bainshee-test-v1-68072",
+   "op": "update",
+   "before": {
+    "Icon": 13655
+   },
+   "after": {
+    "Icon": 13657
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-bainshee-test-v1-68074",
+   "op": "update",
+   "before": {
+    "Icon": 13659
+   },
+   "after": {
+    "Icon": 13660
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-bainshee-test-v1-68071",
+   "op": "update",
+   "before": {
+    "Icon": 13653
+   },
+   "after": {
+    "Icon": 13655
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-bainshee-test-v1-68073",
+   "op": "update",
+   "before": {
+    "Icon": 13657
+   },
+   "after": {
+    "Icon": 13659
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-bainshee-test-v1-68106",
+   "op": "update",
+   "before": {
+    "Icon": 13702
+   },
+   "after": {
+    "Icon": 13700
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-bainshee-test-v1-68105",
+   "op": "update",
+   "before": {
+    "Icon": 13702
+   },
+   "after": {
+    "Icon": 13699
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-bainshee-test-v1-68102",
+   "op": "update",
+   "before": {
+    "Icon": 13702
+   },
+   "after": {
+    "Icon": 13696
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-bainshee-test-v1-68103",
+   "op": "update",
+   "before": {
+    "Icon": 13702
+   },
+   "after": {
+    "Icon": 13697
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-bainshee-test-v1-68104",
+   "op": "update",
+   "before": {
+    "Icon": 13702
+   },
+   "after": {
+    "Icon": 13698
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-bainshee-test-v1-68101",
+   "op": "update",
+   "before": {
+    "Icon": 13702
+   },
+   "after": {
+    "Icon": 13695
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-bainshee-test-v1-68011",
+   "op": "update",
+   "before": {
+    "Icon": 12040
+   },
+   "after": {
+    "Icon": 13516
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-bainshee-test-v1-68010",
+   "op": "update",
+   "before": {
+    "Icon": 12037
+   },
+   "after": {
+    "Icon": 13515
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75147",
+   "op": "update",
+   "before": {
+    "Icon": 4806
+   },
+   "after": {
+    "Icon": 4862
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75415",
+   "op": "update",
+   "before": {
+    "Icon": 4806
+   },
+   "after": {
+    "Icon": 4862
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75149",
+   "op": "update",
+   "before": {
+    "Icon": 4842
+   },
+   "after": {
+    "Icon": 4864
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75417",
+   "op": "update",
+   "before": {
+    "Icon": 4842
+   },
+   "after": {
+    "Icon": 4864
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75150",
+   "op": "update",
+   "before": {
+    "Icon": 1337
+   },
+   "after": {
+    "Icon": 4865
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75418",
+   "op": "update",
+   "before": {
+    "Icon": 1337
+   },
+   "after": {
+    "Icon": 4865
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75146",
+   "op": "update",
+   "before": {
+    "Icon": 1307
+   },
+   "after": {
+    "Icon": 4861
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75414",
+   "op": "update",
+   "before": {
+    "Icon": 1307
+   },
+   "after": {
+    "Icon": 4861
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77236",
+   "op": "update",
+   "before": {
+    "Icon": 1031
+   },
+   "after": {
+    "Icon": 15352
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77237",
+   "op": "update",
+   "before": {
+    "Icon": 1031
+   },
+   "after": {
+    "Icon": 15353
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77235",
+   "op": "update",
+   "before": {
+    "Icon": 1031
+   },
+   "after": {
+    "Icon": 15351
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77238",
+   "op": "update",
+   "before": {
+    "Icon": 1031
+   },
+   "after": {
+    "Icon": 15354
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77239",
+   "op": "update",
+   "before": {
+    "Icon": 1031
+   },
+   "after": {
+    "Icon": 15355
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77743",
+   "op": "update",
+   "before": {
+    "Icon": 4090
+   },
+   "after": {
+    "Icon": 15289
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "5263",
+   "op": "update",
+   "before": {
+    "Icon": 5263
+   },
+   "after": {
+    "Icon": 15291
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77520",
+   "op": "update",
+   "before": {
+    "Icon": 1001
+   },
+   "after": {
+    "Icon": 15222
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77519",
+   "op": "update",
+   "before": {
+    "Icon": 1001
+   },
+   "after": {
+    "Icon": 15221
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77517",
+   "op": "update",
+   "before": {
+    "Icon": 1001
+   },
+   "after": {
+    "Icon": 15219
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77518",
+   "op": "update",
+   "before": {
+    "Icon": 1001
+   },
+   "after": {
+    "Icon": 15220
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77521",
+   "op": "update",
+   "before": {
+    "Icon": 1001
+   },
+   "after": {
+    "Icon": 15223
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77740",
+   "op": "update",
+   "before": {
+    "Icon": 1021
+   },
+   "after": {
+    "Icon": 15147
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77739",
+   "op": "update",
+   "before": {
+    "Icon": 1021
+   },
+   "after": {
+    "Icon": 15147
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77522",
+   "op": "update",
+   "before": {
+    "Icon": 1560
+   },
+   "after": {
+    "Icon": 15152
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77523",
+   "op": "update",
+   "before": {
+    "Icon": 1560
+   },
+   "after": {
+    "Icon": 15152
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77737",
+   "op": "update",
+   "before": {
+    "Icon": 1001
+   },
+   "after": {
+    "Icon": 15157
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77738",
+   "op": "update",
+   "before": {
+    "Icon": 1001
+   },
+   "after": {
+    "Icon": 15157
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77742",
+   "op": "update",
+   "before": {
+    "Icon": 1081
+   },
+   "after": {
+    "Icon": 15168
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75318",
+   "op": "update",
+   "before": {
+    "Icon": 4226
+   },
+   "after": {
+    "Icon": 14865
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75320",
+   "op": "update",
+   "before": {
+    "Icon": 4209
+   },
+   "after": {
+    "Icon": 14867
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77751",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 7236
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77752",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 7237
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77438",
+   "op": "update",
+   "before": {
+    "Icon": 4088
+   },
+   "after": {
+    "Icon": 15036
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77432",
+   "op": "update",
+   "before": {
+    "Icon": 4088
+   },
+   "after": {
+    "Icon": 15033
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77434",
+   "op": "update",
+   "before": {
+    "Icon": 4088
+   },
+   "after": {
+    "Icon": 15034
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77436",
+   "op": "update",
+   "before": {
+    "Icon": 4088
+   },
+   "after": {
+    "Icon": 15035
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77440",
+   "op": "update",
+   "before": {
+    "Icon": 4088
+   },
+   "after": {
+    "Icon": 15037
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77446",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 15030
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77444",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 15029
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77450",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 15032
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77448",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 15031
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77442",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 15028
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76322",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 15065
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76323",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 15066
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76324",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 15067
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76325",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 15068
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76239",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7449
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76240",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7449
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76241",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7449
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76252",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7424
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76253",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7424
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76254",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7424
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76255",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7424
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76262",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 15000
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76263",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 15000
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76264",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 15000
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76265",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 15000
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76271",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7409
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76272",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7409
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76273",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7409
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76283",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7414
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76284",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7414
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76285",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7414
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76300",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7429
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76301",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7429
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76302",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7429
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76308",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7459
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76309",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7459
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76310",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7459
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76317",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7404
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76318",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7404
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76319",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7404
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76320",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7404
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76331",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7454
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76332",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7454
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76333",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7454
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "20209",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2130
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "f2d03ec5-c449-4502-80ff-e6bfa714faa5",
+   "op": "update",
+   "before": {
+    "Icon": 2140
+   },
+   "after": {
+    "Icon": 2130
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77621",
+   "op": "update",
+   "before": {
+    "Icon": 4088
+   },
+   "after": {
+    "Icon": 15389
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "8e55f6be-3e43-46ef-99c9-792cc79e766f",
+   "op": "update",
+   "before": {
+    "Icon": 13073
+   },
+   "after": {
+    "Icon": 13074
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-vampiir-test-v1-69135",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2135
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-vampiir-test-v1-69141",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2130
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-vampiir-test-v1-69138",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2135
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-vampiir-test-v1-69139",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2130
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-vampiir-test-v1-69143",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2132
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-vampiir-test-v1-69133",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2140
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-vampiir-test-v1-69137",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2140
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-vampiir-test-v1-69136",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2130
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-vampiir-test-v1-69140",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2140
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-vampiir-test-v1-69131",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2130
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-vampiir-test-v1-69144",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2140
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "20203",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2130
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "20207",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2130
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "a6138fe4-6216-4587-8578-08e109e6551f",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2130
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "fd810128-2e87-47a4-a44e-dbfbfe2bb94b",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2130
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "119bde9d-377a-4471-889b-77d242ed6f95",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2130
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "6b2047b2-bb17-4c64-bc1b-7abd3826b776",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2130
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2ebc74dc-b888-41e9-ba28-092f7faa8b59",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2130
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77439",
+   "op": "update",
+   "before": {
+    "Icon": 4088
+   },
+   "after": {
+    "Icon": 15036
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77433",
+   "op": "update",
+   "before": {
+    "Icon": 4088
+   },
+   "after": {
+    "Icon": 15033
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77435",
+   "op": "update",
+   "before": {
+    "Icon": 4088
+   },
+   "after": {
+    "Icon": 15034
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77437",
+   "op": "update",
+   "before": {
+    "Icon": 4088
+   },
+   "after": {
+    "Icon": 15035
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77441",
+   "op": "update",
+   "before": {
+    "Icon": 4088
+   },
+   "after": {
+    "Icon": 15037
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77447",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 15030
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77445",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 15029
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77451",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 15032
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77449",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 15031
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77443",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 15028
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "20205",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2130
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "20210",
+   "op": "update",
+   "before": {
+    "Icon": 0
+   },
+   "after": {
+    "Icon": 2130
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77298",
+   "op": "update",
+   "before": {
+    "Icon": 10031
+   },
+   "after": {
+    "Icon": 10030
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77285",
+   "op": "update",
+   "before": {
+    "Icon": 10069
+   },
+   "after": {
+    "Icon": 10068
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77282",
+   "op": "update",
+   "before": {
+    "Icon": 10069
+   },
+   "after": {
+    "Icon": 10060
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77299",
+   "op": "update",
+   "before": {
+    "Icon": 10031
+   },
+   "after": {
+    "Icon": 10034
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77284",
+   "op": "update",
+   "before": {
+    "Icon": 10069
+   },
+   "after": {
+    "Icon": 10067
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77283",
+   "op": "update",
+   "before": {
+    "Icon": 10069
+   },
+   "after": {
+    "Icon": 10070
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75343",
+   "op": "update",
+   "before": {
+    "Icon": 1371
+   },
+   "after": {
+    "Icon": 14382
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75342",
+   "op": "update",
+   "before": {
+    "Icon": 1371
+   },
+   "after": {
+    "Icon": 14382
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75406",
+   "op": "update",
+   "before": {
+    "Icon": 1372
+   },
+   "after": {
+    "Icon": 14379
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75407",
+   "op": "update",
+   "before": {
+    "Icon": 1372
+   },
+   "after": {
+    "Icon": 14381
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75404",
+   "op": "update",
+   "before": {
+    "Icon": 1371
+   },
+   "after": {
+    "Icon": 14378
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75405",
+   "op": "update",
+   "before": {
+    "Icon": 1371
+   },
+   "after": {
+    "Icon": 14378
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76132",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7449
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76133",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7449
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76134",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7449
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76154",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7424
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76155",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7424
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76156",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7424
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76157",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7424
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76171",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7409
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76172",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7409
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76173",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7409
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76183",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7414
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76184",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7414
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76185",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7414
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76191",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7429
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76192",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7429
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76193",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7429
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76199",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7459
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76200",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7459
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76201",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7459
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76208",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7404
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76209",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7404
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76210",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7404
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76211",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7404
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76217",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 15005
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76218",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 15005
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76219",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 15005
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76220",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 15005
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76222",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 15064
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76223",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 15065
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76224",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 15066
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76225",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 15067
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76231",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7454
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76232",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7454
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76233",
+   "op": "update",
+   "before": {
+    "Icon": 7420
+   },
+   "after": {
+    "Icon": 7454
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77691",
+   "op": "update",
+   "before": {
+    "Icon": 1031
+   },
+   "after": {
+    "Icon": 15227
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77694",
+   "op": "update",
+   "before": {
+    "Icon": 1031
+   },
+   "after": {
+    "Icon": 15230
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77692",
+   "op": "update",
+   "before": {
+    "Icon": 1031
+   },
+   "after": {
+    "Icon": 15228
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77693",
+   "op": "update",
+   "before": {
+    "Icon": 1031
+   },
+   "after": {
+    "Icon": 15229
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77541",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 14967
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77542",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 14968
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77543",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 14969
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77539",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 14965
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77540",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 14966
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77695",
+   "op": "update",
+   "before": {
+    "Icon": 1031
+   },
+   "after": {
+    "Icon": 15231
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77427",
+   "op": "update",
+   "before": {
+    "Icon": 8101
+   },
+   "after": {
+    "Icon": 15040
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77429",
+   "op": "update",
+   "before": {
+    "Icon": 8101
+   },
+   "after": {
+    "Icon": 15041
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77423",
+   "op": "update",
+   "before": {
+    "Icon": 8101
+   },
+   "after": {
+    "Icon": 15038
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77431",
+   "op": "update",
+   "before": {
+    "Icon": 8101
+   },
+   "after": {
+    "Icon": 15042
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77425",
+   "op": "update",
+   "before": {
+    "Icon": 8100
+   },
+   "after": {
+    "Icon": 15039
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77757",
+   "op": "update",
+   "before": {
+    "Icon": 4088
+   },
+   "after": {
+    "Icon": 15375
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75455",
+   "op": "update",
+   "before": {
+    "Icon": 9631
+   },
+   "after": {
+    "Icon": 15356
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75457",
+   "op": "update",
+   "before": {
+    "Icon": 4281
+   },
+   "after": {
+    "Icon": 15358
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75475",
+   "op": "update",
+   "before": {
+    "Icon": 1371
+   },
+   "after": {
+    "Icon": 14382
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75458",
+   "op": "update",
+   "before": {
+    "Icon": 4282
+   },
+   "after": {
+    "Icon": 15359
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75459",
+   "op": "update",
+   "before": {
+    "Icon": 4283
+   },
+   "after": {
+    "Icon": 15360
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77313",
+   "op": "update",
+   "before": {
+    "Icon": 1081
+   },
+   "after": {
+    "Icon": 3296
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77318",
+   "op": "update",
+   "before": {
+    "Icon": 1081
+   },
+   "after": {
+    "Icon": 15091
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77320",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 15362
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77666",
+   "op": "update",
+   "before": {
+    "Icon": 1081
+   },
+   "after": {
+    "Icon": 15119
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77667",
+   "op": "update",
+   "before": {
+    "Icon": 1081
+   },
+   "after": {
+    "Icon": 15120
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77314",
+   "op": "update",
+   "before": {
+    "Icon": 1081
+   },
+   "after": {
+    "Icon": 3297
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77323",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 15093
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77312",
+   "op": "update",
+   "before": {
+    "Icon": 1081
+   },
+   "after": {
+    "Icon": 3295
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77311",
+   "op": "update",
+   "before": {
+    "Icon": 1081
+   },
+   "after": {
+    "Icon": 3294
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75456",
+   "op": "update",
+   "before": {
+    "Icon": 9633
+   },
+   "after": {
+    "Icon": 15357
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77315",
+   "op": "update",
+   "before": {
+    "Icon": 1081
+   },
+   "after": {
+    "Icon": 3298
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77321",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 15363
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77322",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 15364
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77319",
+   "op": "update",
+   "before": {
+    "Icon": 4082
+   },
+   "after": {
+    "Icon": 15361
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74021",
+   "op": "update",
+   "before": {
+    "Icon": 1712
+   },
+   "after": {
+    "Icon": 1714
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74020",
+   "op": "update",
+   "before": {
+    "Icon": 1712
+   },
+   "after": {
+    "Icon": 1713
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74022",
+   "op": "update",
+   "before": {
+    "Icon": 1712
+   },
+   "after": {
+    "Icon": 1715
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77657",
+   "op": "update",
+   "before": {
+    "Icon": 1021
+   },
+   "after": {
+    "Icon": 15349
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77658",
+   "op": "update",
+   "before": {
+    "Icon": 1021
+   },
+   "after": {
+    "Icon": 15350
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77720",
+   "op": "update",
+   "before": {
+    "Icon": 955
+   },
+   "after": {
+    "Icon": 2644
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77721",
+   "op": "update",
+   "before": {
+    "Icon": 955
+   },
+   "after": {
+    "Icon": 2645
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77509",
+   "op": "update",
+   "before": {
+    "Icon": 2874
+   },
+   "after": {
+    "Icon": 15428
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77507",
+   "op": "update",
+   "before": {
+    "Icon": 2874
+   },
+   "after": {
+    "Icon": 15426
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77508",
+   "op": "update",
+   "before": {
+    "Icon": 2874
+   },
+   "after": {
+    "Icon": 15427
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77505",
+   "op": "update",
+   "before": {
+    "Icon": 2874
+   },
+   "after": {
+    "Icon": 15422
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77506",
+   "op": "update",
+   "before": {
+    "Icon": 2874
+   },
+   "after": {
+    "Icon": 15425
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77274",
+   "op": "update",
+   "before": {
+    "Icon": 1031
+   },
+   "after": {
+    "Icon": 15355
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77273",
+   "op": "update",
+   "before": {
+    "Icon": 1031
+   },
+   "after": {
+    "Icon": 15354
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77719",
+   "op": "update",
+   "before": {
+    "Icon": 1021
+   },
+   "after": {
+    "Icon": 15062
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77271",
+   "op": "update",
+   "before": {
+    "Icon": 1031
+   },
+   "after": {
+    "Icon": 15352
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77272",
+   "op": "update",
+   "before": {
+    "Icon": 1031
+   },
+   "after": {
+    "Icon": 15353
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77270",
+   "op": "update",
+   "before": {
+    "Icon": 1031
+   },
+   "after": {
+    "Icon": 15351
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66033",
+   "op": "update",
+   "before": {
+    "Icon": 12004
+   },
+   "after": {
+    "Icon": 12005
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66039",
+   "op": "update",
+   "before": {
+    "Icon": 12010
+   },
+   "after": {
+    "Icon": 12011
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66036",
+   "op": "update",
+   "before": {
+    "Icon": 12007
+   },
+   "after": {
+    "Icon": 12008
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77563",
+   "op": "update",
+   "before": {
+    "Icon": 10069
+   },
+   "after": {
+    "Icon": 12031
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66034",
+   "op": "update",
+   "before": {
+    "Icon": 12005
+   },
+   "after": {
+    "Icon": 12006
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66040",
+   "op": "update",
+   "before": {
+    "Icon": 12011
+   },
+   "after": {
+    "Icon": 12012
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66037",
+   "op": "update",
+   "before": {
+    "Icon": 12008
+   },
+   "after": {
+    "Icon": 12009
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66032",
+   "op": "update",
+   "before": {
+    "Icon": 12003
+   },
+   "after": {
+    "Icon": 12004
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66038",
+   "op": "update",
+   "before": {
+    "Icon": 12009
+   },
+   "after": {
+    "Icon": 12010
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66035",
+   "op": "update",
+   "before": {
+    "Icon": 12006
+   },
+   "after": {
+    "Icon": 12007
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6746,
+   "op": "update",
+   "before": {
+    "Icon": 100
+   },
+   "after": {
+    "Icon": 584
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6745,
+   "op": "update",
+   "before": {
+    "Icon": 86
+   },
+   "after": {
+    "Icon": 552
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6747,
+   "op": "update",
+   "before": {
+    "Icon": 101
+   },
+   "after": {
+    "Icon": 553
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6744,
+   "op": "update",
+   "before": {
+    "Icon": 131
+   },
+   "after": {
+    "Icon": 449
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6748,
+   "op": "update",
+   "before": {
+    "Icon": 221
+   },
+   "after": {
+    "Icon": 563
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6755,
+   "op": "update",
+   "before": {
+    "Icon": 116
+   },
+   "after": {
+    "Icon": 555
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6752,
+   "op": "update",
+   "before": {
+    "Icon": 335
+   },
+   "after": {
+    "Icon": 564
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6757,
+   "op": "update",
+   "before": {
+    "Icon": 131
+   },
+   "after": {
+    "Icon": 449
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6758,
+   "op": "update",
+   "before": {
+    "Icon": 131
+   },
+   "after": {
+    "Icon": 450
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1822,
+   "op": "update",
+   "before": {
+    "Icon": 58
+   },
+   "after": {
+    "Icon": 513
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6759,
+   "op": "update",
+   "before": {
+    "Icon": 116
+   },
+   "after": {
+    "Icon": 555
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6762,
+   "op": "update",
+   "before": {
+    "Icon": 131
+   },
+   "after": {
+    "Icon": 449
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6763,
+   "op": "update",
+   "before": {
+    "Icon": 221
+   },
+   "after": {
+    "Icon": 563
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6765,
+   "op": "update",
+   "before": {
+    "Icon": 131
+   },
+   "after": {
+    "Icon": 449
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6766,
+   "op": "update",
+   "before": {
+    "Icon": 131
+   },
+   "after": {
+    "Icon": 450
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6774,
+   "op": "update",
+   "before": {
+    "Icon": 228
+   },
+   "after": {
+    "Icon": 415
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6771,
+   "op": "update",
+   "before": {
+    "Icon": 101
+   },
+   "after": {
+    "Icon": 553
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6770,
+   "op": "update",
+   "before": {
+    "Icon": 131
+   },
+   "after": {
+    "Icon": 449
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6772,
+   "op": "update",
+   "before": {
+    "Icon": 221
+   },
+   "after": {
+    "Icon": 563
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6775,
+   "op": "update",
+   "before": {
+    "Icon": 355
+   },
+   "after": {
+    "Icon": 554
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6778,
+   "op": "update",
+   "before": {
+    "Icon": 131
+   },
+   "after": {
+    "Icon": 449
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6779,
+   "op": "update",
+   "before": {
+    "Icon": 221
+   },
+   "after": {
+    "Icon": 563
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6782,
+   "op": "update",
+   "before": {
+    "Icon": 131
+   },
+   "after": {
+    "Icon": 449
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6784,
+   "op": "update",
+   "before": {
+    "Icon": 221
+   },
+   "after": {
+    "Icon": 563
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6783,
+   "op": "update",
+   "before": {
+    "Icon": 131
+   },
+   "after": {
+    "Icon": 450
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6787,
+   "op": "update",
+   "before": {
+    "Icon": 320
+   },
+   "after": {
+    "Icon": 559
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6791,
+   "op": "update",
+   "before": {
+    "Icon": 221
+   },
+   "after": {
+    "Icon": 563
+   }
+  },
+  {
+   "table": "Style",
+   "key": 827,
+   "op": "update",
+   "before": {
+    "Icon": 329
+   },
+   "after": {
+    "Icon": 333
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6795,
+   "op": "update",
+   "before": {
+    "Icon": 290,
+    "TwoHandAnimation": 290
+   },
+   "after": {
+    "Icon": 560,
+    "TwoHandAnimation": 560
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6796,
+   "op": "update",
+   "before": {
+    "Icon": 221
+   },
+   "after": {
+    "Icon": 563
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6802,
+   "op": "update",
+   "before": {
+    "Icon": 305,
+    "TwoHandAnimation": 305
+   },
+   "after": {
+    "Icon": 561,
+    "TwoHandAnimation": 561
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6801,
+   "op": "update",
+   "before": {
+    "Icon": 290,
+    "TwoHandAnimation": 290
+   },
+   "after": {
+    "Icon": 560,
+    "TwoHandAnimation": 560
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6803,
+   "op": "update",
+   "before": {
+    "Icon": 221
+   },
+   "after": {
+    "Icon": 563
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1902,
+   "op": "update",
+   "before": {
+    "TwoHandAnimation": 73
+   },
+   "after": {
+    "TwoHandAnimation": 507
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1881,
+   "op": "update",
+   "before": {
+    "TwoHandAnimation": 72
+   },
+   "after": {
+    "TwoHandAnimation": 500
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1899,
+   "op": "update",
+   "before": {
+    "TwoHandAnimation": 73
+   },
+   "after": {
+    "TwoHandAnimation": 506
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1911,
+   "op": "update",
+   "before": {
+    "TwoHandAnimation": 73
+   },
+   "after": {
+    "TwoHandAnimation": 510
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1872,
+   "op": "update",
+   "before": {
+    "TwoHandAnimation": 71
+   },
+   "after": {
+    "TwoHandAnimation": 497
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1908,
+   "op": "update",
+   "before": {
+    "TwoHandAnimation": 73
+   },
+   "after": {
+    "TwoHandAnimation": 509
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1887,
+   "op": "update",
+   "before": {
+    "TwoHandAnimation": 70
+   },
+   "after": {
+    "TwoHandAnimation": 502
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1878,
+   "op": "update",
+   "before": {
+    "TwoHandAnimation": 73
+   },
+   "after": {
+    "TwoHandAnimation": 499
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1875,
+   "op": "update",
+   "before": {
+    "TwoHandAnimation": 71
+   },
+   "after": {
+    "TwoHandAnimation": 498
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1905,
+   "op": "update",
+   "before": {
+    "TwoHandAnimation": 73
+   },
+   "after": {
+    "TwoHandAnimation": 508
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1890,
+   "op": "update",
+   "before": {
+    "TwoHandAnimation": 71
+   },
+   "after": {
+    "TwoHandAnimation": 503
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1869,
+   "op": "update",
+   "before": {
+    "TwoHandAnimation": 73
+   },
+   "after": {
+    "TwoHandAnimation": 496
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1884,
+   "op": "update",
+   "before": {
+    "TwoHandAnimation": 70
+   },
+   "after": {
+    "TwoHandAnimation": 501
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1893,
+   "op": "update",
+   "before": {
+    "TwoHandAnimation": 72
+   },
+   "after": {
+    "TwoHandAnimation": 504
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1866,
+   "op": "update",
+   "before": {
+    "TwoHandAnimation": 70
+   },
+   "after": {
+    "TwoHandAnimation": 495
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1896,
+   "op": "update",
+   "before": {
+    "TwoHandAnimation": 73
+   },
+   "after": {
+    "TwoHandAnimation": 505
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6808,
+   "op": "update",
+   "before": {
+    "Icon": 320
+   },
+   "after": {
+    "Icon": 559
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6805,
+   "op": "update",
+   "before": {
+    "Icon": 335
+   },
+   "after": {
+    "Icon": 564
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1094,
+   "op": "update",
+   "before": {
+    "Icon": 329
+   },
+   "after": {
+    "Icon": 333
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6815,
+   "op": "update",
+   "before": {
+    "Icon": 331
+   },
+   "after": {
+    "Icon": 565
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6813,
+   "op": "update",
+   "before": {
+    "Icon": 320
+   },
+   "after": {
+    "Icon": 559
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1154,
+   "op": "update",
+   "before": {
+    "Icon": 329
+   },
+   "after": {
+    "Icon": 333
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6820,
+   "op": "update",
+   "before": {
+    "Icon": 385,
+    "TwoHandAnimation": 385
+   },
+   "after": {
+    "Icon": 562,
+    "TwoHandAnimation": 562
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6821,
+   "op": "update",
+   "before": {
+    "Icon": 398,
+    "TwoHandAnimation": 398
+   },
+   "after": {
+    "Icon": 582,
+    "TwoHandAnimation": 582
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6841,
+   "op": "update",
+   "before": {
+    "Icon": 221
+   },
+   "after": {
+    "Icon": 415
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6831,
+   "op": "update",
+   "before": {
+    "Icon": 221
+   },
+   "after": {
+    "Icon": 563
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6847,
+   "op": "update",
+   "before": {
+    "Icon": 172
+   },
+   "after": {
+    "Icon": 545
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6843,
+   "op": "update",
+   "before": {
+    "Icon": 191
+   },
+   "after": {
+    "Icon": 557
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6846,
+   "op": "update",
+   "before": {
+    "Icon": 161
+   },
+   "after": {
+    "Icon": 547
+   }
+  },
+  {
+   "table": "Style",
+   "key": 659,
+   "op": "update",
+   "before": {
+    "Icon": 156
+   },
+   "after": {
+    "Icon": 585
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6850,
+   "op": "update",
+   "before": {
+    "Icon": 206
+   },
+   "after": {
+    "Icon": 556
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6855,
+   "op": "update",
+   "before": {
+    "Icon": 172
+   },
+   "after": {
+    "Icon": 545
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6854,
+   "op": "update",
+   "before": {
+    "Icon": 161
+   },
+   "after": {
+    "Icon": 547
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6851,
+   "op": "update",
+   "before": {
+    "Icon": 370
+   },
+   "after": {
+    "Icon": 558
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6859,
+   "op": "update",
+   "before": {
+    "Icon": 191
+   },
+   "after": {
+    "Icon": 557
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6856,
+   "op": "update",
+   "before": {
+    "Icon": 335
+   },
+   "after": {
+    "Icon": 564
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6866,
+   "op": "update",
+   "before": {
+    "Icon": 172
+   },
+   "after": {
+    "Icon": 545
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6867,
+   "op": "update",
+   "before": {
+    "Icon": 175
+   },
+   "after": {
+    "Icon": 580
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6865,
+   "op": "update",
+   "before": {
+    "Icon": 161
+   },
+   "after": {
+    "Icon": 547
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6872,
+   "op": "update",
+   "before": {
+    "Icon": 172
+   },
+   "after": {
+    "Icon": 545
+   }
+  },
+  {
+   "table": "Style",
+   "key": 461,
+   "op": "update",
+   "before": {
+    "Icon": 147
+   },
+   "after": {
+    "Icon": 567
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6870,
+   "op": "update",
+   "before": {
+    "Icon": 184
+   },
+   "after": {
+    "Icon": 566
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6873,
+   "op": "update",
+   "before": {
+    "Icon": 221
+   },
+   "after": {
+    "Icon": 563
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6871,
+   "op": "update",
+   "before": {
+    "Icon": 161
+   },
+   "after": {
+    "Icon": 547
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1814,
+   "op": "update",
+   "before": {
+    "Icon": 221
+   },
+   "after": {
+    "Icon": 417
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1780,
+   "op": "update",
+   "before": {
+    "Icon": 152
+   },
+   "after": {
+    "Icon": 410
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1778,
+   "op": "update",
+   "before": {
+    "Icon": 153
+   },
+   "after": {
+    "Icon": 409
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1782,
+   "op": "update",
+   "before": {
+    "Icon": 152
+   },
+   "after": {
+    "Icon": 411
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1799,
+   "op": "update",
+   "before": {
+    "Icon": 217
+   },
+   "after": {
+    "Icon": 413
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1813,
+   "op": "update",
+   "before": {
+    "Icon": 227
+   },
+   "after": {
+    "Icon": 416
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1802,
+   "op": "update",
+   "before": {
+    "Icon": 221
+   },
+   "after": {
+    "Icon": 563
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1784,
+   "op": "update",
+   "before": {
+    "Icon": 206
+   },
+   "after": {
+    "Icon": 556
+   }
+  },
+  {
+   "table": "Style",
+   "key": 1796,
+   "op": "update",
+   "before": {
+    "Icon": 206
+   },
+   "after": {
+    "Icon": 412
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6878,
+   "op": "update",
+   "before": {
+    "Icon": 172
+   },
+   "after": {
+    "Icon": 545
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6882,
+   "op": "update",
+   "before": {
+    "Icon": 228
+   },
+   "after": {
+    "Icon": 415
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6879,
+   "op": "update",
+   "before": {
+    "Icon": 221
+   },
+   "after": {
+    "Icon": 563
+   }
+  },
+  {
+   "table": "Style",
+   "key": 6877,
+   "op": "update",
+   "before": {
+    "Icon": 161
+   },
+   "after": {
+    "Icon": 547
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

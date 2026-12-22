@@ -1,0 +1,54 @@
+{
+ "world": "C:\\Users\\natex\\Desktop\\DAoC Offline\\Source\\artifacts\\modern-client-test\\runtime\\data\\opendaoc.sqlite3.db",
+ "reference": "C:\\Users\\natex\\Desktop\\DAoC Offline\\Research\\Reference\\reference.sqlite3",
+ "edits": 1137,
+ "by table": {
+  "LootTemplate": 1094,
+  "MobXLootTemplate": 43
+ },
+ "monsters touched": 158,
+ "tables": 131,
+ "LootOTD monsters": 0,
+ "live items newly dropped, by killer realm (realm-0 rows count for all three)": {
+  "Albion": 176,
+  "Hibernia": 178,
+  "Midgard": 169
+ },
+ "LootTemplate rows by item realm reach": {
+  "Hibernia": 389,
+  "Albion": 429,
+  "Midgard": 392
+ },
+ "MobX rows added": {
+  "to the new table": 43
+ },
+ "chance used (monsters)": {
+  "15": 72,
+  "4": 13,
+  "3": 19,
+  "1": 8,
+  "5": 7,
+  "11": 6,
+  "7": 6,
+  "2": 17,
+  "13": 7,
+  "9": 2,
+  "6": 1
+ },
+ "live item / monster pairs": {
+  "live monster not spawned here (out of scope)": 4359,
+  "already dropped by that monster": 71117,
+  "held: ClassicQuest row": 75,
+  "skipped: monster stands in another realm's zone": 394,
+  "held: no item row of ours": 598,
+  "held: live quest reward too": 2
+ },
+ "held": {
+  "# is a ClassicQuest item": 75,
+  "monster spawns only in Albion zones": 231,
+  "monster spawns only in Hibernia zones": 89,
+  "monster spawns only in Midgard zones": 74,
+  "no item row of ours (missing item, out of scope)": 598,
+  "live lists a quest source (dropper may be a quest step)": 2
+ }
+}

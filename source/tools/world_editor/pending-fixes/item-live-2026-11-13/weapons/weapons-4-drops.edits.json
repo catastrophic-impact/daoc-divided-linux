@@ -1,0 +1,3584 @@
+[
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "02864450-a282-51a7-94fc-de8ab02ea099",
+   "MobName": "Onund",
+   "ItemTemplateID": "lv2228",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "8f9c30c4-a43a-5860-acc7-f25307307b5c",
+   "MobName": "Budo",
+   "ItemTemplateID": "lv2712",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f55bde64-77d2-550e-8a80-9833c964fc3b",
+   "MobName": "Valgerd",
+   "ItemTemplateID": "lv2712",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ca9c7291-06a9-56b6-9f4e-fb04fc2bc078",
+   "MobName": "Torfi",
+   "ItemTemplateID": "lv2712",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "057ea7f0-9238-59b4-be37-c331877917b9",
+   "MobName": "Zalerik",
+   "ItemTemplateID": "lv2715",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "aea9aef8-abb1-5189-8f12-a252dc5c41bd",
+   "MobName": "Kalli",
+   "ItemTemplateID": "lv2715",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "005854f2-307b-554e-a134-7b52c6dac988",
+   "MobName": "Roimlia",
+   "ItemTemplateID": "lv2715",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d84ecabd-90c2-5aeb-8731-aab15c35eb7e",
+   "MobName": "Aphriodora",
+   "ItemTemplateID": "lv2716",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c950db3c-84cd-5716-9011-88f06d40c384",
+   "MobName": "Salma",
+   "ItemTemplateID": "lv2716",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "3c77834c-0e1e-5a85-b0d5-0af4910ad571",
+   "MobName": "Vemundr",
+   "ItemTemplateID": "lv2716",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "1cd8c39f-6bd8-57dd-bcb6-bfa71d2a18b8",
+   "MobName": "Saydyn",
+   "ItemTemplateID": "lv2723",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "1fae270a-1b5c-5cfd-b361-269cea297c9d",
+   "MobName": "Thetus",
+   "ItemTemplateID": "lv2816",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "eebbdd85-c83f-5ef9-bd90-d03942c38262",
+   "MobName": "Toli",
+   "ItemTemplateID": "lv2816",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "578c154a-8230-5d5f-81b4-58f39e0e386a",
+   "MobName": "Hrefna",
+   "ItemTemplateID": "lv2816",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "26a00cc5-f444-578c-bd8b-ac0c551e1f2c",
+   "MobName": "Rois",
+   "ItemTemplateID": "lv4777",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "7fcffb1a-3a6d-5852-8042-a0133ce89e44",
+   "MobName": "Rois",
+   "ItemTemplateID": "lv4778",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "5a442837-1640-5678-9d89-dcd9eb4fc04d",
+   "MobName": "Rois",
+   "ItemTemplateID": "lv4779",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "90db416c-da31-5174-95e4-ad70a88a0429",
+   "MobName": "Rois",
+   "ItemTemplateID": "lv4780",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "8e27647b-bd74-51f6-8948-94f47077258d",
+   "MobName": "Rois",
+   "ItemTemplateID": "lv4781",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "8ba54e5f-89f7-5511-9289-03bfddc306d2",
+   "MobName": "Vahn",
+   "ItemTemplateID": "lv5577",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f0d53b4e-f0e5-596a-8523-c4f5c8166127",
+   "MobName": "Eindridi",
+   "ItemTemplateID": "lv5577",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "357b312a-9dbe-5f57-8a44-2765a66f8b5f",
+   "MobName": "Dahn",
+   "ItemTemplateID": "lv5577",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "77088b7c-a76d-57a2-89af-6e505b5684a6",
+   "MobName": "Eindridi",
+   "ItemTemplateID": "cq_mid_njessi_short_tooth_axe",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "2eda6f84-5287-5012-b241-9a072f91a049",
+   "MobName": "Dahn",
+   "ItemTemplateID": "cq_mid_njessi_short_tooth_axe",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "70d6d3d8-55db-5c3d-a322-9c021c09b206",
+   "MobName": "Eindridi",
+   "ItemTemplateID": "cq_mid_njessi_bone_hammer",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "cb6a87bd-c90f-5267-9edb-ee51778a8c94",
+   "MobName": "Vahn",
+   "ItemTemplateID": "cq_mid_njessi_carved_fang",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "03574b81-456c-5b07-afb9-42cbf91c6573",
+   "MobName": "Eindridi",
+   "ItemTemplateID": "cq_mid_njessi_carved_fang",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "eec86772-1748-530b-8dc4-01b7b7fda42b",
+   "MobName": "Dahn",
+   "ItemTemplateID": "cq_mid_njessi_carved_fang",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "dfb59151-b52b-51cc-ac1c-9d2524ac6b3a",
+   "MobName": "Eindridi",
+   "ItemTemplateID": "cq_mid_njessi_crossed_short_tooth_axe",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "3da6fc1f-c5d5-5fdb-be65-19029aeeeaec",
+   "MobName": "Dahn",
+   "ItemTemplateID": "cq_mid_njessi_crossed_short_tooth_axe",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d6a2d6c8-67a5-5a59-8e04-ec12f45794d0",
+   "MobName": "Eindridi",
+   "ItemTemplateID": "cq_mid_njessi_skull_bone_hammer",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d499b741-fb27-5730-868d-abecfd2e18fa",
+   "MobName": "Vahn",
+   "ItemTemplateID": "cq_mid_njessi_short_tooth_spear",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "a1dcb80e-2086-5119-8d46-ecfec099e180",
+   "MobName": "Ota Yrling",
+   "ItemTemplateID": "lv6513",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "007350ab-f3e0-5284-8440-0cff704bb6cc",
+   "MobName": "Nibalk",
+   "ItemTemplateID": "lv6513",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "1df70e44-17df-5c6b-b75d-0104ff0cd2a7",
+   "MobName": "Longbeard",
+   "ItemTemplateID": "lv6513",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "be08dd5b-d840-56b7-a86d-b0f920a9b758",
+   "MobName": "Gazsi",
+   "ItemTemplateID": "lv6513",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "36df3cf1-ede4-529a-9b23-e6f65c3289e1",
+   "MobName": "Ota Yrling",
+   "ItemTemplateID": "lv6516",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c4484fd2-9f38-5eb5-80f3-e6297017cb9f",
+   "MobName": "Nibalk",
+   "ItemTemplateID": "lv6516",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "bca66125-61e3-513c-9cff-a91fcbcee751",
+   "MobName": "Longbeard",
+   "ItemTemplateID": "lv6516",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b0f7fbf7-502f-5c04-9309-c6aa7d2eea2d",
+   "MobName": "Ailionora Parra",
+   "ItemTemplateID": "lv6523",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "1f5d8d98-a98f-50fc-8699-587ef7b3673a",
+   "MobName": "Harper Cadwr",
+   "ItemTemplateID": "lv6610",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c7e99bb0-66aa-5475-9029-7711f3bb2515",
+   "MobName": "Master Vismer",
+   "ItemTemplateID": "lv6730",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f3cae288-9f1d-51a3-a5e7-1e9348e2c802",
+   "MobName": "Rois",
+   "ItemTemplateID": "lv10036",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "5453ef24-67b4-50db-97c0-19f5f6dc8a8f",
+   "MobName": "Tavie",
+   "ItemTemplateID": "lv10047",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "593b3cd8-05b3-5ccf-8894-889fccd62e1c",
+   "MobName": "Glennard",
+   "ItemTemplateID": "cq_hib_glennard_s_light_crafted_staff",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "93beb338-d092-58aa-8489-9e8b46c3832f",
+   "MobName": "Glennard",
+   "ItemTemplateID": "cq_hib_glennard_s_staff_of_mana",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ab0296ef-8d89-5e7f-b0d2-f0a65c2cf0cd",
+   "MobName": "Glennard",
+   "ItemTemplateID": "lv10494",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c5564344-e31f-50f6-b959-18c43d050b76",
+   "MobName": "Glennard",
+   "ItemTemplateID": "lv10495",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "67276c78-fe1b-5983-86d6-abcbab61b012",
+   "MobName": "Glennard",
+   "ItemTemplateID": "lv10496",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "959c5a93-ff8d-57e8-8d65-af023f87a24f",
+   "MobName": "Glennard",
+   "ItemTemplateID": "lv10497",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "269d776a-c1ba-59a7-a2b0-684557917f4a",
+   "MobName": "Glennard",
+   "ItemTemplateID": "lv10498",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ad9c8d52-437c-5e07-9b9e-2aaa730ef600",
+   "MobName": "Braden",
+   "ItemTemplateID": "lv14032",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "904490fc-0da9-55a6-9065-a4e7b127712e",
+   "MobName": "Braden",
+   "ItemTemplateID": "cq_mid_suppressive_staff_of_the_sisters",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "db14bbde-04b4-50d3-8931-e9e6a1be8d94",
+   "MobName": "Braden",
+   "ItemTemplateID": "cq_mid_runic_staff_of_the_sisters",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "644d61f9-1e64-56b2-b776-678e9ead12b7",
+   "MobName": "Braden",
+   "ItemTemplateID": "cq_mid_suppressing_staff_of_the_sisters",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "2537acd4-c44b-5118-985d-e305d981a1e1",
+   "MobName": "Braden",
+   "ItemTemplateID": "lv14037",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "96fbbd5d-4898-56c0-a244-ee5f3086d5b5",
+   "MobName": "Braden",
+   "ItemTemplateID": "cq_mid_boned_staff_of_the_ancestors",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "25a47ca1-b6e3-5b61-b1fb-1bae26856354",
+   "MobName": "Braden",
+   "ItemTemplateID": "cq_mid_boned_staff_of_darkness",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "447ba5ac-8a5a-5434-adb7-54d4c1f5489d",
+   "MobName": "Braden",
+   "ItemTemplateID": "cq_mid_boned_staff_of_suppression",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "9370e885-3776-53a9-a3e7-8ec7d12f859c",
+   "MobName": "Ruairi",
+   "ItemTemplateID": "cq_hib_ivy_engraved_falcata",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "19427a0e-bc48-54dc-a5eb-4a2ae4373201",
+   "MobName": "Ruairi",
+   "ItemTemplateID": "lv14902",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "0aba3f84-7142-5dcf-b855-b4be8f94ea67",
+   "MobName": "Ruairi",
+   "ItemTemplateID": "lv14903",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d2288c7a-7f4f-53c3-b107-a39f834ddd0e",
+   "MobName": "Ruairi",
+   "ItemTemplateID": "cq_hib_ivy_trimmed_rapier",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "5ba1e141-3e90-5a84-85dc-8c67b8aa3534",
+   "MobName": "Jago",
+   "ItemTemplateID": "lv15422",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d9b516e3-983b-52b7-aff7-5f22de54567b",
+   "MobName": "Jago",
+   "ItemTemplateID": "lv15423",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "a59a83fd-48b6-5960-aa6e-6d58b5199011",
+   "MobName": "Kimbrisa",
+   "ItemTemplateID": "lv15446",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "87d93285-03fa-5f23-9c70-a2e9c2d962db",
+   "MobName": "Belamir",
+   "ItemTemplateID": "lv15446",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "8b897f3e-3ad4-5ab1-bcb0-b94087a0b6f3",
+   "MobName": "Tinelas",
+   "ItemTemplateID": "lv15446",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "1a51ba6b-e025-5d00-8d6d-288fbdaa21b7",
+   "MobName": "A'nolasa",
+   "ItemTemplateID": "lv15446",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "30f1f0ec-483e-51e8-99e2-7bc5cd79b291",
+   "MobName": "D'arine",
+   "ItemTemplateID": "lv15446",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "713e84e0-2dd9-5137-807c-0ba8fcbb3ddb",
+   "MobName": "Tarzras",
+   "ItemTemplateID": "lv15446",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "87fb842a-8bff-5450-908e-17edafa8b8d2",
+   "MobName": "L'uar",
+   "ItemTemplateID": "lv15446",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "8282851f-ae08-57fe-97dd-24951849db95",
+   "MobName": "Tathlaunim",
+   "ItemTemplateID": "lv15446",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "dd620214-e30d-5c18-a40a-357fbe88ec8b",
+   "MobName": "Onund",
+   "ItemTemplateID": "lv16586",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "8caabf47-b7e0-56ec-a23b-48bafbc2320c",
+   "MobName": "Vahn",
+   "ItemTemplateID": "lv16587",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "53ecdf2a-ba95-5676-b5c2-eaf7adbefe8b",
+   "MobName": "Vahn",
+   "ItemTemplateID": "lv16588",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "7f1c42e6-7aee-5060-a4ac-31b9394a278d",
+   "MobName": "Kimbrisa",
+   "ItemTemplateID": "lv17222",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c48a7fd7-dc85-5f31-a9a2-de67b7a70a39",
+   "MobName": "Belamir",
+   "ItemTemplateID": "lv17222",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c20eabe0-1b61-5a69-81e6-697605912372",
+   "MobName": "Tinelas",
+   "ItemTemplateID": "lv17222",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "0cb9223c-cbc3-5d07-bfc4-905ab75ceaac",
+   "MobName": "A'nolasa",
+   "ItemTemplateID": "lv17222",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "0539bb06-c141-54b3-8255-0cf6c98f7023",
+   "MobName": "D'arine",
+   "ItemTemplateID": "lv17222",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "dbe61b2e-b1e8-5c04-98c9-9e4650bdea59",
+   "MobName": "Tarzras",
+   "ItemTemplateID": "lv17222",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b2a2f72a-1af6-52ef-8ec1-87fcc305acf1",
+   "MobName": "L'uar",
+   "ItemTemplateID": "lv17222",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ce77f310-dfd0-508e-80e3-c8d3b5cb47a5",
+   "MobName": "Tathlaunim",
+   "ItemTemplateID": "lv17222",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "3f8c9f5f-6c76-536a-83d6-1039a2b8f609",
+   "MobName": "Gazsi",
+   "ItemTemplateID": "lv17288",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "73c52279-663e-59f5-8112-12db0edbcee1",
+   "MobName": "Gazsi",
+   "ItemTemplateID": "lv17289",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "bf243c77-9edb-51a9-9025-dc78e52fa4f3",
+   "MobName": "Gazsi",
+   "ItemTemplateID": "lv17290",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "e8f7d393-4630-5059-9de7-5142e9184b92",
+   "MobName": "Gazsi",
+   "ItemTemplateID": "lv17291",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d0caf621-8b64-5fad-ba71-aab3656231be",
+   "MobName": "Vahn",
+   "ItemTemplateID": "lv19290",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "36c99026-951b-5bb3-a542-7fa92576cffa",
+   "MobName": "Vahn",
+   "ItemTemplateID": "lv19291",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ac5b39e8-1c65-5ca6-b1b0-bf9ff0db07f2",
+   "MobName": "Glennard",
+   "ItemTemplateID": "lv22855",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "2d457f4a-95e2-56b4-9126-b7bbac578bfb",
+   "MobName": "Drav",
+   "ItemTemplateID": "lv24212",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c6c9d8ac-1a86-50b2-a002-3ca159820013",
+   "MobName": "Drav",
+   "ItemTemplateID": "lv24214",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "718d1acc-73db-580c-9a8f-55c1d623d918",
+   "MobName": "Drav",
+   "ItemTemplateID": "lv24219",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ea64eb5e-9d1f-56bc-a7f8-ebbc648b5e69",
+   "MobName": "Lasynn",
+   "ItemTemplateID": "lv26979",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f9f918c7-2018-5450-a066-6830a262ba0f",
+   "MobName": "Roskerla",
+   "ItemTemplateID": "lv26979",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b6872845-db23-52e6-8018-4186c6d313a2",
+   "MobName": "Lasynn",
+   "ItemTemplateID": "lv31522",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f14f10de-1df9-5ea5-b13c-97b96235166f",
+   "MobName": "Roskerla",
+   "ItemTemplateID": "lv31522",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "37fd57d3-2eb1-551c-a26b-e999b44d5bf9",
+   "MobName": "Chief Daewyn",
+   "ItemTemplateID": "lv33086",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "7f05659d-ca0f-5af8-93b9-ee8847717602",
+   "MobName": "Elder Daewyn",
+   "ItemTemplateID": "lv33087",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "bbd368f4-5228-5462-b907-46642be2c8f5",
+   "MobName": "Honayt'rt",
+   "ItemTemplateID": "lv33221",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "85ba393d-410f-5236-aa7a-a0a490f83e9c",
+   "MobName": "Honayt'rt",
+   "ItemTemplateID": "lv33222",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "fc6174a8-6b66-56d4-8ef5-77b11b62627d",
+   "MobName": "Honayt'rt",
+   "ItemTemplateID": "lv33223",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "3323e8d7-70ac-5285-810e-239ff24db124",
+   "MobName": "Honayt'rt",
+   "ItemTemplateID": "lv33224",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "325bcbd2-f111-54d1-92bd-b3d49005eea5",
+   "MobName": "Honayt'rt",
+   "ItemTemplateID": "lv33225",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "6dcdfdb7-17f8-5b27-b4cd-dca1fc44c25d",
+   "MobName": "Gazsi",
+   "ItemTemplateID": "lv33226",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "07671011-6b1a-57bc-9861-c7f562bc4213",
+   "MobName": "Gazsi",
+   "ItemTemplateID": "lv33227",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "bb6d9dfa-0fa2-5bbb-ae4b-2337aa999f2c",
+   "MobName": "Gazsi",
+   "ItemTemplateID": "lv33228",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d985789e-cbad-524e-b0d0-756a721e3248",
+   "MobName": "Honayt'rt",
+   "ItemTemplateID": "lv33233",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b45896c4-ccfe-50d4-b010-414466768a16",
+   "MobName": "Sir Daewyn",
+   "ItemTemplateID": "lv35376",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "2aa7b6b1-b420-5714-a9f2-4232cf98d5fc",
+   "MobName": "Sir Daewyn",
+   "ItemTemplateID": "lv35377",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b012c37b-5591-5a55-b721-8ec47b33ab49",
+   "MobName": "Sir Daewyn",
+   "ItemTemplateID": "lv35378",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "28af4644-113c-5279-a5ce-40a1187cf612",
+   "MobName": "Sir Daewyn",
+   "ItemTemplateID": "lv35379",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "8922d4db-0758-5625-ad96-16264ae4661b",
+   "MobName": "Sir Daewyn",
+   "ItemTemplateID": "lv35380",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c260b2b2-02c1-5e04-bf74-b282d38fea51",
+   "MobName": "Sabina",
+   "ItemTemplateID": "lv35381",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "4ee343c1-011b-5284-85ab-aecd6e901ad7",
+   "MobName": "Elder Daewyn",
+   "ItemTemplateID": "lv35384",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b2e0a044-70ca-5351-b6d2-ebc50fe70529",
+   "MobName": "Elder Daewyn",
+   "ItemTemplateID": "lv35385",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ab6b016e-f454-5cba-802c-7dddb22eaf5e",
+   "MobName": "Elder Daewyn",
+   "ItemTemplateID": "lv35386",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "816aec4a-2d5b-5c1f-b66f-fb0a0528afe8",
+   "MobName": "Elder Daewyn",
+   "ItemTemplateID": "lv35387",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "0ed03191-d62c-52f3-b36b-23aef902009f",
+   "MobName": "Elder Daewyn",
+   "ItemTemplateID": "lv35388",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "88887e29-f514-57c9-94d8-3a6dda2dcde5",
+   "MobName": "Sir Daewyn",
+   "ItemTemplateID": "lv35389",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f73517d6-a1ee-5afa-a5a1-27276adbc0b4",
+   "MobName": "Sir Daewyn",
+   "ItemTemplateID": "lv35390",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "b55cc711-a7fd-5fda-bcd3-842a529fd520",
+   "MobName": "Sir Daewyn",
+   "ItemTemplateID": "lv35391",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f53913d0-f70f-5f7e-8021-80951b76cd89",
+   "MobName": "Chief Daewyn",
+   "ItemTemplateID": "lv35392",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "800669b4-894d-5676-ade6-66783f0e881d",
+   "MobName": "Chief Daewyn",
+   "ItemTemplateID": "lv35393",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "976afba6-245a-5bc6-bcaf-1ce0ce3fdca9",
+   "MobName": "Sabina",
+   "ItemTemplateID": "lv35394",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "3d075b4f-fb75-54da-ad67-d2bccd238045",
+   "MobName": "Sabina",
+   "ItemTemplateID": "lv35395",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ec6583d3-9b70-5129-9bed-537c6e828392",
+   "MobName": "Sabina",
+   "ItemTemplateID": "lv35399",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d5c86d77-201b-555c-b957-2c9561029fd1",
+   "MobName": "Reetta",
+   "ItemTemplateID": "lv35402",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "5f8e0e25-5fcc-5513-b768-d3621df47451",
+   "MobName": "Reetta",
+   "ItemTemplateID": "lv35403",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "102b8561-b189-51f4-923f-5c3a15d1fbea",
+   "MobName": "Reetta",
+   "ItemTemplateID": "lv35404",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "6c9bf0d4-b927-57e5-9123-4c5d57b26e82",
+   "MobName": "Reetta",
+   "ItemTemplateID": "lv35405",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "0dcd0518-e6e0-5cec-af11-b36625032ed8",
+   "MobName": "Reetta",
+   "ItemTemplateID": "lv35406",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "12089bf4-b0d9-574c-b262-8034502681c5",
+   "MobName": "Reetta",
+   "ItemTemplateID": "lv35407",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "26754f41-b6cf-5896-9f9c-9749cbbbbc89",
+   "MobName": "Reetta",
+   "ItemTemplateID": "lv35408",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d662cf47-363c-5751-9681-82c2f6989870",
+   "MobName": "Chief Daewyn",
+   "ItemTemplateID": "lv35411",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ae135bd9-49e4-5d3d-98c3-3cb1fbaeb3f1",
+   "MobName": "Chief Daewyn",
+   "ItemTemplateID": "lv35412",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "5a695bfa-98d7-580b-ab35-b2c2edc5031c",
+   "MobName": "Chief Daewyn",
+   "ItemTemplateID": "lv35413",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "7ea068ea-86c3-5b1d-a55f-cca6d64fbb45",
+   "MobName": "Shibeel",
+   "ItemTemplateID": "lv35414",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "6696c1c9-123d-501a-96ec-b17f0616a93d",
+   "MobName": "Shibeel",
+   "ItemTemplateID": "lv35416",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "e95be2c7-1113-5c3f-bfec-c4c2176bebb5",
+   "MobName": "Shibeel",
+   "ItemTemplateID": "lv35418",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "a024e795-8ef1-5acb-9c68-20fd362851c1",
+   "MobName": "Shibeel",
+   "ItemTemplateID": "lv35419",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "68069275-ee48-5052-9601-6832db55ee1a",
+   "MobName": "Shibeel",
+   "ItemTemplateID": "lv35420",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "d9a1e5fe-7c84-500d-94ae-ae586484cc84",
+   "MobName": "Shibeel",
+   "ItemTemplateID": "lv35421",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "546f5c44-810f-51a8-9ea7-d513a5c3335f",
+   "MobName": "Shibeel",
+   "ItemTemplateID": "lv35422",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "9e41fd75-2093-5c52-b90d-2984a52f2fe4",
+   "MobName": "Sabina",
+   "ItemTemplateID": "lv35423",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "de73a5e4-b8d4-5574-bdf2-97ba2a6d6504",
+   "MobName": "Sabina",
+   "ItemTemplateID": "lv35424",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "58686ada-6806-5562-80ef-585a78c25985",
+   "MobName": "Anrai",
+   "ItemTemplateID": "cq_hib_staff_of_inner_power_void",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "c2b21b8e-eb95-5cdf-af69-cf54268f23cb",
+   "MobName": "Arnkatla",
+   "ItemTemplateID": "lv59564",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "a1218e37-e783-58b3-8036-4f6ee7cb8c42",
+   "MobName": "Arnkatla",
+   "ItemTemplateID": "lv59565",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "15ab3771-b0d1-5ade-9fb2-5430a7257f48",
+   "MobName": "Consul Galirs",
+   "ItemTemplateID": "lv60384",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "3ac3c789-b4ff-5ec6-89f2-75a18e9b15cd",
+   "MobName": "Consul Morgimor",
+   "ItemTemplateID": "lv60384",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "7a302eb4-2a5f-544f-9a27-261431bf56b3",
+   "MobName": "Consul Kailot",
+   "ItemTemplateID": "lv60384",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "eb0ac52d-154d-5ce6-a951-bfb1c671ea93",
+   "MobName": "Consul Lucauy",
+   "ItemTemplateID": "lv60384",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "98e65450-6034-5c19-b035-7b648f04f323",
+   "MobName": "Consul Truy",
+   "ItemTemplateID": "lv60384",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "ac7068c1-9cd4-57f3-ae03-055b176b7da5",
+   "MobName": "Consul Pylos",
+   "ItemTemplateID": "lv60384",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "3594e83c-8647-59e2-a4b9-5a416e097ea6",
+   "MobName": "Sarry",
+   "ItemTemplateID": "lv61461",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "e7b6743e-ef97-55cd-8219-c336a1d7f871",
+   "MobName": "Kelcea",
+   "ItemTemplateID": "lv61461",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "59153eec-6277-59e7-a3ab-b33313f1e46d",
+   "MobName": "Dyri",
+   "ItemTemplateID": "lv61461",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "cb04a04b-d977-57a9-93e1-32372b13c2d8",
+   "MobName": "Idotan",
+   "ItemTemplateID": "lv61462",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "373137e4-bcfc-5dc4-9cbf-177d35c7490c",
+   "MobName": "Veitan",
+   "ItemTemplateID": "lv61462",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "beb9a191-d383-5f72-a27f-f6ab94ac96e8",
+   "MobName": "Skynna",
+   "ItemTemplateID": "lv61462",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "f8c15eac-054d-5836-b46d-b85a1b04fa95",
+   "MobName": "Solgi",
+   "ItemTemplateID": "lv61462",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootOTD",
+  "insert": {
+   "LootOTD_ID": "fea043ce-548b-51b9-8970-00920e4ee65c",
+   "MobName": "Thonnir",
+   "ItemTemplateID": "lv61462",
+   "MinLevel": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "d2bbca46-fcb9-59ba-8132-7b208e2b6001",
+   "TemplateName": "adar llwch gwin",
+   "ItemTemplateID": "lv47695",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "a6159035-a24d-552c-963a-748fcb8deb50",
+   "TemplateName": "ancient syver",
+   "ItemTemplateID": "Ancient Vitriolic Fang",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "6b4a5e62-8517-5d79-8055-a29e65a75d1c",
+   "TemplateName": "andranchos xuthos",
+   "ItemTemplateID": "lv31884",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "7639244f-5aa5-5a66-8bfa-b2a8d997d751",
+   "TemplateName": "arachite greensilk",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "c194b146-025c-5284-9dd3-6e7e0826b30e",
+   "TemplateName": "arachite hatchling",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "266134c9-dea8-5279-bb68-296d5f965823",
+   "TemplateName": "arachite priest",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 11,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "8e763418-a3a2-56b2-91c6-aeb9c40323d2",
+   "TemplateName": "arachite priest",
+   "ItemTemplateID": "lv4428",
+   "Chance": 11,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "4c6afeb6-8600-5619-9635-985f7366c597",
+   "TemplateName": "arachite youngling",
+   "ItemTemplateID": "lv4428",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "5b29ba71-2911-55a5-bb97-4c0743a5008b",
+   "TemplateName": "arakane",
+   "ItemTemplateID": "lv4428",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "3ad9c26c-29d7-56c2-8045-d3583689668a",
+   "TemplateName": "azure coseal",
+   "ItemTemplateID": "Crom_Claidheamh",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "d23db609-5fcb-5668-ac86-07e4cffb9645",
+   "TemplateName": "black rixtas",
+   "ItemTemplateID": "lv20711",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "8d19483d-641f-5979-84f4-4cd720f9fb56",
+   "TemplateName": "brittle skeleton",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "2d3f5daa-fa1a-5b24-9fb4-37c3e2302ce5",
+   "MobName": "brittle skeleton",
+   "LootTemplateName": "brittle skeleton",
+   "DropCount": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "a1ea746d-fce3-5089-b7e5-0c04db23cdcc",
+   "TemplateName": "carrion crawler",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "6677dc5d-26e5-532e-8b30-3e69c58a2f99",
+   "TemplateName": "carrion eater",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "52cff1e9-9bdb-5032-8cb1-4094342df3cb",
+   "TemplateName": "casta",
+   "ItemTemplateID": "lv26146",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "fd473f6f-75b6-58a6-bc74-da10ae7e49a5",
+   "TemplateName": "chaosian",
+   "ItemTemplateID": "2_Anguish",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "ab9617a7-ae4d-5090-b3dd-3d42bd26f59e",
+   "TemplateName": "chaosian",
+   "ItemTemplateID": "Reformation",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "18635411-6345-50aa-8563-fa69ad2aa5f1",
+   "TemplateName": "chaosian",
+   "ItemTemplateID": "Revenge_Lab_Hib",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "9e9b84fe-7e46-5c78-bd49-bd3f2dc0f907",
+   "TemplateName": "charred skeletal commander",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "fd4879a6-627e-5874-9f41-495b9684061d",
+   "TemplateName": "chimera",
+   "ItemTemplateID": "lv37759",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "f2256b9c-8b38-54ad-a4b2-3b60543d1cb5",
+   "TemplateName": "chimera",
+   "ItemTemplateID": "lv37815",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "2c83ee44-fdc9-5a72-b315-a487abcd503e",
+   "TemplateName": "chimera",
+   "ItemTemplateID": "lv37866",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "aa7e6193-71d5-5115-9385-c74d308d067b",
+   "TemplateName": "chthonian crawler",
+   "ItemTemplateID": "2_Anguish",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "7f8c254b-de90-5663-a7b7-89b285ee3d5c",
+   "TemplateName": "chthonian crawler",
+   "ItemTemplateID": "Reformation",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "16c6cf3a-84b0-504b-8cdd-327f4e6f432c",
+   "TemplateName": "chthonian crawler",
+   "ItemTemplateID": "Revenge_Lab_Hib",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "d442a753-aac6-5f15-9a12-f6872c1023e7",
+   "TemplateName": "corpse eater",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "e320f209-514b-530b-b86d-7740a3ce12a6",
+   "MobName": "corpse eater",
+   "LootTemplateName": "corpse eater",
+   "DropCount": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "b9845458-5898-5c1b-a385-586c8f1853c0",
+   "TemplateName": "council nokkvi",
+   "ItemTemplateID": "Nokkvis_Vile_Slayer",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "a29d0514-e740-537a-93f2-13bdd4fc8c8b",
+   "TemplateName": "cui",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "1aeecd8b-6128-5a32-9366-496486ac5a18",
+   "TemplateName": "cyrek",
+   "ItemTemplateID": "lv32364",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "b739776c-0d65-5d68-b184-407ee93dc2eb",
+   "TemplateName": "danin",
+   "ItemTemplateID": "lv41444",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "462f9100-8a0d-5604-9720-2245ff1001ee",
+   "TemplateName": "danin",
+   "ItemTemplateID": "lv41445",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "9daf12ce-9c57-5848-865a-45d6c9de14cf",
+   "TemplateName": "danin",
+   "ItemTemplateID": "lv41448",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "44fbb240-f16c-5d25-8830-f00c3a17bd96",
+   "TemplateName": "decaying norseman",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "5ffe01b7-913d-5ede-8b88-ad581a3055e2",
+   "TemplateName": "dryad blossom",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "49fb9d81-8217-5751-8ce3-5051e8777757",
+   "TemplateName": "dryad greenthumb",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "344f8195-0e72-5e70-b8c2-11b6e2eb4948",
+   "TemplateName": "dverge igniter",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "64875d05-2f67-589a-9863-510ccfe7bba2",
+   "TemplateName": "dverge sparker",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e6403fa7-1d4d-5d24-8450-791de960a2ff",
+   "TemplateName": "essence shredder",
+   "ItemTemplateID": "2_Anguish",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "27e8c1ad-ad54-5ed6-bc45-b60101433912",
+   "TemplateName": "essence shredder",
+   "ItemTemplateID": "Reformation",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "5357d992-2e56-5fa7-8bcf-c63448d66fb3",
+   "TemplateName": "essence shredder",
+   "ItemTemplateID": "Revenge_Lab_Hib",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "4a920683-b4a3-5d20-b650-a1e2e71395be",
+   "TemplateName": "fas",
+   "ItemTemplateID": "lv41444",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "c719634a-8fb0-59c7-808d-69cbf137f11f",
+   "TemplateName": "fas",
+   "ItemTemplateID": "lv41445",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "a4916a1d-3020-5454-9d00-a06492763b66",
+   "TemplateName": "fas",
+   "ItemTemplateID": "lv41448",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "3c1d7ac1-749b-5ad4-978c-5013a1559ba4",
+   "TemplateName": "fire giant lookout",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "558485c9-82a0-59dc-9b61-91fd481c4c50",
+   "MobName": "fire giant lookout",
+   "LootTemplateName": "fire giant lookout",
+   "DropCount": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "26d243f2-644b-5c93-ba4d-8ac6f592f42f",
+   "TemplateName": "fire giant scout",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "ef8a4bf6-8c2d-53da-ad40-d8c3acbedc91",
+   "MobName": "fire giant scout",
+   "LootTemplateName": "fire giant scout",
+   "DropCount": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "b46efde2-ae22-564f-aaeb-2e7988b21068",
+   "TemplateName": "fire phantom",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "7fe94c06-c607-5c34-86b1-3b90bffb663a",
+   "MobName": "fire phantom",
+   "LootTemplateName": "fire phantom",
+   "DropCount": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "26dc4b10-8e2e-539c-9387-31d81694943f",
+   "TemplateName": "ghita",
+   "ItemTemplateID": "lv32491",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e9c950ce-2c87-5330-a9ed-fad58c2285e4",
+   "TemplateName": "gjalpinulva",
+   "ItemTemplateID": "Dragonclaw",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e738d175-6423-5395-bec0-f900609f5fc5",
+   "TemplateName": "glimmer striker",
+   "ItemTemplateID": "Glimmerstrike Crusher",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "5428bf49-defd-50b7-b21d-ccb7fe1b72e0",
+   "TemplateName": "glimmer warshade",
+   "ItemTemplateID": "Glimmerspirit Recurved Bow",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "53050f15-2a47-5892-87a1-c6cb379206ab",
+   "TemplateName": "gokstorm",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "71dbb82c-e217-5c16-96a1-e38954640f4d",
+   "TemplateName": "granite giant stoneshaper",
+   "ItemTemplateID": "Feather Light Granite Gauche",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "b5992218-5e5b-505a-b479-4c3cb6a9d036",
+   "TemplateName": "grilk's bonescraper",
+   "ItemTemplateID": "lv20736",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "d0d13740-e961-5178-ac8d-5cd057b24b71",
+   "MobName": "grilk's bonescraper",
+   "LootTemplateName": "grilk's bonescraper",
+   "DropCount": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "f94bd201-8d21-58ba-9e67-bcb20b7f79d3",
+   "TemplateName": "grilk's footscratcher",
+   "ItemTemplateID": "lv20736",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "c25dc2fb-e6f2-5dee-8e53-05c628fe83da",
+   "MobName": "grilk's footscratcher",
+   "LootTemplateName": "grilk's footscratcher",
+   "DropCount": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "5190e926-7c11-5177-b01b-b30c0ccb559f",
+   "TemplateName": "grilk's ratmaker",
+   "ItemTemplateID": "lv20736",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "29fad0b2-1a76-595d-942c-ffae7dd1266a",
+   "MobName": "grilk's ratmaker",
+   "LootTemplateName": "grilk's ratmaker",
+   "DropCount": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e3328365-29f1-5dc1-903d-2425df17b1c2",
+   "TemplateName": "haglion's minion",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "a57a6c55-65d8-5ac0-8e60-91b0d5bdb409",
+   "MobName": "haglion's minion",
+   "LootTemplateName": "haglion's minion",
+   "DropCount": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e3c0ce66-2344-5d80-b862-276d6ab84e8b",
+   "TemplateName": "haunt",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "3a294db8-ee6e-55ac-8809-ec83ca5623b9",
+   "TemplateName": "hobgoblin pincher",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "6098ebfc-fb06-5191-a18a-23b29009936f",
+   "MobName": "hobgoblin pincher",
+   "LootTemplateName": "hobgoblin pincher",
+   "DropCount": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "313be356-50e4-5977-b78f-7a8ba85900a2",
+   "TemplateName": "hobgoblin prankster",
+   "ItemTemplateID": "lv20719",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "2f70b6bc-7f20-5221-af05-586b201ff55e",
+   "TemplateName": "hobgoblin snagger",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "cb87a431-88f2-5504-8461-88abddee2ad7",
+   "TemplateName": "hunter",
+   "ItemTemplateID": "lv17882",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "d5e31825-f248-500c-8324-9dbb2a77944b",
+   "TemplateName": "hunter",
+   "ItemTemplateID": "lv17883",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "2bfbec74-078d-5f7e-8a9d-8d69219badab",
+   "TemplateName": "icelord skuf",
+   "ItemTemplateID": "Skufs_Cave_Crusher",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "2ac4abb5-2035-5e63-9602-68c21eff9fe8",
+   "TemplateName": "icelord steinvor",
+   "ItemTemplateID": "Steinvors_Frenzied_Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "43e84746-ddd3-5bc3-9428-9d3a47d6eeef",
+   "TemplateName": "icelord steinvor",
+   "ItemTemplateID": "Steinvors_Sturdy_Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "b8e1780f-aa78-5c35-aeff-1f2ee714e8c4",
+   "TemplateName": "icestrider frostweaver",
+   "ItemTemplateID": "lv4921",
+   "Chance": 11,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "10b6067f-5df5-5eb0-984c-9180ad8b84fa",
+   "TemplateName": "icestrider frostweaver",
+   "ItemTemplateID": "lv4922",
+   "Chance": 11,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "3ea508af-1201-58f0-a5c8-5d02a20db40d",
+   "TemplateName": "igo",
+   "ItemTemplateID": "lv41444",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "179ebd22-b8fd-51b3-9023-0c42eb921c21",
+   "TemplateName": "igo",
+   "ItemTemplateID": "lv41445",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "7a679fbe-51bc-5eb3-83bb-0ff44d0044c5",
+   "TemplateName": "igo",
+   "ItemTemplateID": "lv41448",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "15ed37c4-c7c2-5b62-b85b-dc8ba8c76a0f",
+   "TemplateName": "juliy the jester",
+   "ItemTemplateID": "Juliy's_Blade",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "94a19c0c-7410-503a-9175-db780ee43f0a",
+   "TemplateName": "kalph",
+   "ItemTemplateID": "lv41444",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "77ae8b53-1c71-5076-9538-746d7a2025da",
+   "TemplateName": "kalph",
+   "ItemTemplateID": "lv41445",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "89c134cd-df2d-59e8-aa75-60d4414fdb65",
+   "TemplateName": "kalph",
+   "ItemTemplateID": "lv41448",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "081256a5-c5e2-56b8-a06a-e891cecb7fc5",
+   "TemplateName": "lasaer",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "86698949-8f36-52e2-b98d-3785ae466b54",
+   "TemplateName": "lord tholos",
+   "ItemTemplateID": "lv32301",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "17020ee5-f576-54f8-b023-498839e4e027",
+   "TemplateName": "mahr",
+   "ItemTemplateID": "2_Anguish",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "3e3e12d4-c952-588d-8fc4-37be1f86c741",
+   "TemplateName": "mahr",
+   "ItemTemplateID": "Reformation",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "70782613-0ec9-55b1-a8b6-4908eeab8f52",
+   "TemplateName": "mahr",
+   "ItemTemplateID": "Revenge_Lab_Hib",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "ad5c234c-4abe-510b-98bc-b43a60036966",
+   "TemplateName": "medusa",
+   "ItemTemplateID": "Arcanite Adze of the Depths",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "400cadc8-59b7-5127-a6e2-cb44b9181017",
+   "TemplateName": "mephitic ghoul",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "85e76b84-aa5a-5a73-8438-75baae89ccfe",
+   "TemplateName": "merman",
+   "ItemTemplateID": "lv20748",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e0528546-18a7-51bd-9dc4-24b3e641fd3b",
+   "TemplateName": "merrow",
+   "ItemTemplateID": "lv20748",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e37821d8-b243-5139-a886-96356a9da274",
+   "TemplateName": "muir",
+   "ItemTemplateID": "lv20748",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "2f5a9f0d-573b-5f52-9417-f7bd84647b60",
+   "TemplateName": "naburite drinker",
+   "ItemTemplateID": "2_Anguish",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "4f902af8-17a8-5658-a7db-c5090cacca18",
+   "TemplateName": "naburite drinker",
+   "ItemTemplateID": "Reformation",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "44c7366f-9250-5c7b-8a31-68b7f8351747",
+   "TemplateName": "naburite drinker",
+   "ItemTemplateID": "Revenge_Lab_Hib",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "60d1fee7-7186-5d75-9d85-79aadfdbce53",
+   "TemplateName": "nightmare",
+   "ItemTemplateID": "2_Anguish",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e9f38cc2-e291-5b46-8766-22a4e1a875ae",
+   "TemplateName": "nightmare",
+   "ItemTemplateID": "Reformation",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "46c58498-9ada-58f7-9d52-077460ea02cc",
+   "TemplateName": "nightmare",
+   "ItemTemplateID": "Revenge_Lab_Hib",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "0fa3030f-c5ed-5464-8d25-cd9f4673a50e",
+   "TemplateName": "nogoribando",
+   "ItemTemplateID": "Noguribandos_Spiked_Mace",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "ee420744-93b8-58c1-a7ae-6029159d6d55",
+   "TemplateName": "nordic dirge",
+   "ItemTemplateID": "Cursed_Wanderers_Staff",
+   "Chance": 11,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "2ff224a4-144f-5d95-ac0a-f09a02c0e5bd",
+   "TemplateName": "nordic dirge",
+   "ItemTemplateID": "Runed_Wanderers_Staff",
+   "Chance": 11,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "ae3a7f3b-d510-5ef9-af70-200796f9ab05",
+   "TemplateName": "nosdoden",
+   "ItemTemplateID": "Dragonclaw",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e4d2a3ae-10e6-5242-97de-0e0045a5cd36",
+   "TemplateName": "ond",
+   "ItemTemplateID": "lv41444",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "dc7fba97-e6dc-5175-9db5-cd41bafa2e23",
+   "TemplateName": "ond",
+   "ItemTemplateID": "lv41445",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "5437bad0-d376-52c9-9f8f-af0776cbba13",
+   "TemplateName": "ond",
+   "ItemTemplateID": "lv41448",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "0aabf23f-7a0e-5080-9f0b-fe04761970bf",
+   "TemplateName": "plasmatasm",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "2bf6fed2-77af-5d5a-ae69-3000f73fc8bd",
+   "TemplateName": "prince abdin",
+   "ItemTemplateID": "Brimstone_Short_Sword_of_Anarchy",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e8f401c1-a895-53cd-9269-08a34553d1e9",
+   "TemplateName": "prince abdin",
+   "ItemTemplateID": "Brimstone_Short_Sword_of_Chaos",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "70e2987c-df09-5603-83cf-2805c5e621a6",
+   "TemplateName": "prince abdin",
+   "ItemTemplateID": "Shimmering_Balns_Flawless_Fuliginous_Cleaver",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "c4e37b1e-a9ad-5e01-b8c8-53c38e8bd162",
+   "TemplateName": "prince abdin",
+   "ItemTemplateID": "lv47712",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "9704951c-ad51-53d0-92e5-454d5fe6b481",
+   "TemplateName": "prince asmoien",
+   "ItemTemplateID": "Brimstone_Short_Sword_of_Anarchy",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "f702725a-2409-549e-99bd-7197058badb7",
+   "TemplateName": "prince asmoien",
+   "ItemTemplateID": "Brimstone_Short_Sword_of_Chaos",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "a8569091-ba27-582e-aa83-ea0770184fd1",
+   "TemplateName": "prince ba'alorien",
+   "ItemTemplateID": "Brimstone_Short_Sword_of_Anarchy",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "4f96df6c-36eb-5904-8568-e89cc95bc893",
+   "TemplateName": "prince ba'alorien",
+   "ItemTemplateID": "Brimstone_Short_Sword_of_Chaos",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "66647170-5080-5da0-bb6f-e5465b1afb32",
+   "TemplateName": "princess nahemah",
+   "ItemTemplateID": "Brimstone_Short_Sword_of_Anarchy",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "859a036a-55a8-5d33-b8c3-82517b2df282",
+   "TemplateName": "princess nahemah",
+   "ItemTemplateID": "Brimstone_Short_Sword_of_Chaos",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "7ad92d23-6d42-5b55-b375-f2a202d6c74e",
+   "TemplateName": "pyrophantom",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "72dac3a9-9076-59c0-a46f-11914eb1a7b4",
+   "TemplateName": "queen qunilaria",
+   "ItemTemplateID": "Sinister_Rocksmasher",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "4bd36e2d-d3c1-5506-9abf-9ee787ac34ec",
+   "TemplateName": "queen qunilaria",
+   "ItemTemplateID": "lv47673",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "94ac4271-9de2-5835-b371-4bcd4ad011fe",
+   "TemplateName": "ridder",
+   "ItemTemplateID": "lv14756",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "8ab39a09-9deb-5c25-b039-5ff769557bac",
+   "TemplateName": "roaming dirge",
+   "ItemTemplateID": "Runed_Wanderers_Staff",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "c9c5870a-59be-5c54-98f9-c763e1646a00",
+   "TemplateName": "runihura",
+   "ItemTemplateID": "Arcanite Adze of the Depths",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "fef6cea4-fd2c-54eb-bd08-68b95b03bcb2",
+   "TemplateName": "samut",
+   "ItemTemplateID": "lv37759",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "ed0eef42-2265-555b-af3c-7ff2ef0769aa",
+   "TemplateName": "samut",
+   "ItemTemplateID": "lv37815",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "ab0b518c-929a-5515-901d-98ea3a8db623",
+   "TemplateName": "samut",
+   "ItemTemplateID": "lv37866",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "f609ab64-935c-5d7b-a1f9-6f957717c5d3",
+   "TemplateName": "sapherd",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "e50e8e62-90fe-5f0b-8c02-3aa7142bb40f",
+   "MobName": "sapherd",
+   "LootTemplateName": "sapherd",
+   "DropCount": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "b433e257-6389-5b68-a743-5970a7ad8468",
+   "TemplateName": "seared skeleton",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "749e15c4-23ac-5ba2-96db-27449cae1c08",
+   "TemplateName": "shade of gunnar",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "c2295006-c7f0-58e0-b11e-2a0e74c64d51",
+   "TemplateName": "shrieking willow",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "d9c7a3e2-cb34-570b-b68e-525816e524f8",
+   "TemplateName": "smarta",
+   "ItemTemplateID": "lv41444",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "79efff68-8e23-570d-8d06-488928555b8d",
+   "TemplateName": "smarta",
+   "ItemTemplateID": "lv41445",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "02365807-1671-587d-92ae-3da16b1b119c",
+   "TemplateName": "smarta",
+   "ItemTemplateID": "lv41448",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "2778e5d3-d759-5dfa-a9b9-1ab59ce79cfe",
+   "TemplateName": "soul sinker",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "bd712b50-ce9b-5374-882a-0087427296d5",
+   "TemplateName": "strykel",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "717bfc41-e1f7-5a58-8c02-342d869b03d2",
+   "MobName": "strykel",
+   "LootTemplateName": "strykel",
+   "DropCount": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "b20dde9a-48bb-50bc-a2f0-7c1ab1be8e95",
+   "TemplateName": "succubus",
+   "ItemTemplateID": "2_Anguish",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "5a2d08b5-97c8-50d3-ba21-728b2da1a4f6",
+   "TemplateName": "succubus",
+   "ItemTemplateID": "Reformation",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e718bd45-52cc-5bc0-aaa1-063c85c5734e",
+   "TemplateName": "succubus",
+   "ItemTemplateID": "Revenge_Lab_Hib",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "6dc129ab-974c-518f-929a-0edb6ba08c31",
+   "TemplateName": "sutekh",
+   "ItemTemplateID": "lv37759",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "f3b87754-87bf-5640-8140-476c73d630a8",
+   "TemplateName": "sutekh",
+   "ItemTemplateID": "lv37815",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "15eeeab8-dad0-5ce2-a364-752f2b4f1a0a",
+   "TemplateName": "sutekh",
+   "ItemTemplateID": "lv37866",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "fb7875fa-8460-5a2d-a5ca-a11f8d4f2663",
+   "TemplateName": "svartskogsfru",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e6534743-0790-52a6-9cd9-79eb39ce3b12",
+   "TemplateName": "te'bui",
+   "ItemTemplateID": "lv41444",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "31269b65-57ff-5bc3-bf1c-a2248129aa14",
+   "TemplateName": "te'bui",
+   "ItemTemplateID": "lv41445",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "f882d0ad-0ecb-5cdc-99c5-2f0b69a0a27d",
+   "TemplateName": "te'bui",
+   "ItemTemplateID": "lv41448",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "1d4b361f-43a3-5f4f-a48a-f7c9b547db99",
+   "MobName": "te'bui",
+   "LootTemplateName": "te'bui",
+   "DropCount": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "7087b170-546f-501b-88d9-b9721f192a43",
+   "TemplateName": "thasior",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "28fc8223-0f0b-58ef-bf35-0f77534af664",
+   "TemplateName": "tradande",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "bdaa50b0-57c5-5338-926e-57e8050b618b",
+   "TemplateName": "umbrood warrior",
+   "ItemTemplateID": "2_Anguish",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "c5aebd76-39d9-5424-825f-acbeee9bd966",
+   "TemplateName": "umbrood warrior",
+   "ItemTemplateID": "Reformation",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "47c94df8-18ac-5f55-ad75-f728685764f8",
+   "TemplateName": "umbrood warrior",
+   "ItemTemplateID": "Revenge_Lab_Hib",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e3a60474-e1ed-5f34-abd1-d3cf9f0c3703",
+   "TemplateName": "undead explorer",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "d5b0a289-4cc9-5d5b-8c5c-feb66ad99f28",
+   "MobName": "undead explorer",
+   "LootTemplateName": "undead explorer",
+   "DropCount": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "d4bb3cfd-3e01-5b67-821c-1b0a1a47affc",
+   "TemplateName": "undead troll warrior",
+   "ItemTemplateID": "lv41444",
+   "Chance": 7,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e000e967-a34d-546e-9a42-42a6af47c71d",
+   "TemplateName": "undead troll warrior",
+   "ItemTemplateID": "lv41445",
+   "Chance": 7,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "acf3d659-9941-543f-896c-5a65f4297bd1",
+   "TemplateName": "undead troll warrior",
+   "ItemTemplateID": "lv41448",
+   "Chance": 7,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "b4762c3b-98cb-5474-9cc9-bdc0873c2b7a",
+   "TemplateName": "undead woodcarver",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "dd1bf414-c702-5c1c-8b6c-c6dc00470bb3",
+   "MobName": "undead woodcarver",
+   "LootTemplateName": "undead woodcarver",
+   "DropCount": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "61ecc992-a0e3-54c3-b68f-1657b155dfb3",
+   "TemplateName": "vasjus",
+   "ItemTemplateID": "Cursed_Wanderers_Staff",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "fd058b0e-7eef-5360-af89-80cd4249ae4d",
+   "TemplateName": "vasjus",
+   "ItemTemplateID": "Runed_Wanderers_Staff",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "c1b67f7c-84ee-5cc7-b5eb-5f78705139e6",
+   "TemplateName": "vazul",
+   "ItemTemplateID": "lv37759",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "782f5182-e8a0-5d84-8097-b555cab1ccb8",
+   "TemplateName": "vazul",
+   "ItemTemplateID": "lv37815",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "506b332b-23f1-5d6e-9cbc-7c199e750035",
+   "TemplateName": "vazul",
+   "ItemTemplateID": "lv37866",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "175d0920-483d-56f5-b4d8-0ed229171de6",
+   "TemplateName": "vesee",
+   "ItemTemplateID": "Vesses_Hewer",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "e8d6c26f-a3d4-5903-aa9d-0c0be98fc620",
+   "TemplateName": "vindvasen",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "bf0468d8-e05e-5ad9-b430-9da9bce4daa5",
+   "TemplateName": "vixitr",
+   "ItemTemplateID": "lv41444",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "560ace41-96ff-5569-975b-d49a08e96bd9",
+   "TemplateName": "vixitr",
+   "ItemTemplateID": "lv41445",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "8c87aab2-17d9-5b25-a72d-567f5f8c0d84",
+   "TemplateName": "vixitr",
+   "ItemTemplateID": "lv41448",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "cc5b8c00-c66c-5362-8a08-c8efd9f9c22e",
+   "TemplateName": "werewolf",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "1170f85c-2fb3-5094-900a-8d5e607393ce",
+   "TemplateName": "werewolf skulker",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "cbddd5c0-ecdd-59f3-9548-348162273c74",
+   "TemplateName": "wood mephit",
+   "ItemTemplateID": "Rager`s Axe",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "MobXLootTemplate",
+  "insert": {
+   "MobXLootTemplate_ID": "cd393641-8f6f-5026-b208-77855dafdb55",
+   "MobName": "wood mephit",
+   "LootTemplateName": "wood mephit",
+   "DropCount": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "d17d3e71-f822-5534-9ce2-ea5286dd14be",
+   "TemplateName": "yleg",
+   "ItemTemplateID": "lv41444",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "7eff2fd1-2ef4-5c2f-b0d8-7b8fbdc63f53",
+   "TemplateName": "yleg",
+   "ItemTemplateID": "lv41445",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ },
+ {
+  "table": "LootTemplate",
+  "insert": {
+   "LootTemplate_ID": "ffed0d78-207e-5510-9a8c-d6b96ea4f00d",
+   "TemplateName": "yleg",
+   "ItemTemplateID": "lv41448",
+   "Chance": 15,
+   "Count": 1,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00"
+  }
+ }
+]

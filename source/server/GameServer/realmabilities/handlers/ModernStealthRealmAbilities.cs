@@ -46,7 +46,8 @@ namespace DOL.GS.RealmAbilities
         public ModernVanish(DbAbility ability, int level) : base(ability, level) { }
         public override int MaxLevel => 5;
         public override int CostForUpgrade(int current) => ModernRealmRanks.ActiveCost(current);
-        public override int GetReUseDelay(int rank) => 900;
+        // daoc.gg live table: 15/15/10/10/10 minutes.
+        public override int GetReUseDelay(int rank) => ModernRealmRanks.Value(rank, 900, 900, 600, 600, 600);
         public static int Duration(int rank) => ModernRealmRanks.Value(rank, 3, 3, 4, 5, 6);
         public static double Speed(int rank) => rank switch
         {

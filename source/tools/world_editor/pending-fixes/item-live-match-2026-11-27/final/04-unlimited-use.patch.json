@@ -1,0 +1,5209 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-28T13:32:44.134525+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ItemTemplate",
+   "key": "2_Empyrean_Bewitchers_Staff",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "adept_belt_of_the_vigilant",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Adribard_Sentinels_Arch_Mace",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Adribard_Sentinels_Crossbow",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Adribard_Sentinels_Harp",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ansuz_Bonedancer_Staff",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ansuz_Healer_Hammer",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ansuz_Healer_TwoHanded_Hammer",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ansuz_Runemaster_Staff",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ansuz_Shaman_Hammer",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ansuz_Shaman_TwoHanded_Hammer",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ansuz_Spiritmaster_Staff",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ansuz_Warlock_Staff",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Azure`s Folly",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Azures`s Folly",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Basalt_Buckler_of_Oblivion",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Black_Velvet-lined_Armguards",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bracer of Arcane Vigor",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Buckler_of_Crystalline_Mist",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Cloth_Cap_Hib",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Cloth_Cap_Mid",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Conquering_Armsman_Stone_Render",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Conquering_Cleric_Stone_Render",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "curative_sash_of_the_vigilant",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dirge of Sheeroe Hills",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Bard_Blade",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Bard_Hammer",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Champion_Blade",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Champion_Hammer",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Champion_Steel",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Champion_Warblade",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Champion_Warhammer",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Druid_Blade",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Druid_Hammer",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Hero_Blade",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Hero_Hammer",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Hero_Spear",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Hero_Steel",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Hero_Warblade",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Hero_Warhammer",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dochar_Recurve_Bow",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DocharHeroHammer",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DocharHeroSteel",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragon?s_Blood_Boots",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragontooth",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragontooth Bracelet",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Draiocht_Animist_Staff",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Draiocht_Bainshee_Staff",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Draiocht_Eldritch_Staff",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Draiocht_Enchanter_Staff",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Draiocht_Harp",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Draiocht_Mentalist_Staff",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Empyrean_Bewitchers_Staff",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "empyrean_bonewalkers_staff",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv18799",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv18872",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv20689",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv21524",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv37447",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40001",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40002",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40003",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40004",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40006",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40007",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40008",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40009",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40010",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40011",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40012",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40014",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40015",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40016",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40017",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40018",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40019",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40020",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40021",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40022",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40023",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40024",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40025",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40026",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40027",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40028",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40029",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40030",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40031",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40032",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40033",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40034",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40035",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40036",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40037",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40038",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40039",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40040",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40041",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40042",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40043",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40044",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40045",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40046",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40047",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40048",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40049",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40050",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40051",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40052",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40165",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40166",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40167",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv40168",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50086",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50091",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50158",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50203",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50324",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50339",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50370",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50371",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50534",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50539",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50549",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50594",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50603",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50634",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50635",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50676",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50681",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50691",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50736",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50745",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50746",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50776",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50777",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50818",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50823",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50837",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50882",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50891",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50922",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50923",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50967",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50972",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv50986",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51071",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51072",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51113",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51118",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51132",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51177",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51186",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51217",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51218",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51259",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51264",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51278",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51323",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51332",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51333",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51363",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51364",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51405",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51424",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51469",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51478",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51509",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51510",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51551",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51556",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51570",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51615",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51624",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51625",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51655",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51656",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51697",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51702",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51716",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51761",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51770",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51801",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51802",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51843",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51848",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51862",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51973",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51982",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv51983",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52079",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52080",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52193",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52198",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52217",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52262",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52271",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52272",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52302",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52303",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52344",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52349",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52363",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52408",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52417",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52448",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52449",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52490",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52495",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52509",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52516",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52523",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52530",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52537",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52543",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52551",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52558",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52565",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52571",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52579",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52586",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52593",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52599",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52609",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52616",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52623",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52629",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52639",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52646",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52653",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52659",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52669",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52676",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52683",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52689",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52699",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52706",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52713",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52719",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52730",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52737",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv52744",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv60391",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv60945",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv60946",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63390",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63399",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63402",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 60
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63409",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 60,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 900,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63414",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 900
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63420",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63426",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63435",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63441",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 60,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 900,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63442",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 60,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 900,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63448",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 900
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63450",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "CanUseEvery": 60
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 900
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63714",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63715",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63716",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63717",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63718",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63719",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63720",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63721",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63996",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv63997",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64001",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64002",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64003",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64012",
+   "op": "update",
+   "before": {
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64019",
+   "op": "update",
+   "before": {
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64020",
+   "op": "update",
+   "before": {
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64021",
+   "op": "update",
+   "before": {
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64022",
+   "op": "update",
+   "before": {
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64023",
+   "op": "update",
+   "before": {
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64024",
+   "op": "update",
+   "before": {
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64030",
+   "op": "update",
+   "before": {
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64031",
+   "op": "update",
+   "before": {
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64032",
+   "op": "update",
+   "before": {
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64033",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64035",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64036",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64037",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64038",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64039",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64040",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64041",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64051",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64052",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64053",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64057",
+   "op": "update",
+   "before": {
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64062",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64063",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64064",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64069",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64070",
+   "op": "update",
+   "before": {
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64071",
+   "op": "update",
+   "before": {
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64072",
+   "op": "update",
+   "before": {
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64073",
+   "op": "update",
+   "before": {
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64074",
+   "op": "update",
+   "before": {
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64075",
+   "op": "update",
+   "before": {
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64076",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64077",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64080",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64081",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64082",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64083",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64084",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64085",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64086",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64087",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64088",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64089",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64090",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64101",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64102",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64103",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64112",
+   "op": "update",
+   "before": {
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64132",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64133",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64134",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64135",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64171",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64172",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64173",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64174",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64175",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64176",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64449",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64500",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lv64510",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_ancient_indigo_armguards_alb",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_bloodstained_bracer_alb",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_bracer_of_the_fomor_hib",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_dragonforged_bracelet_alb",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_empyrean_runewalkers_staff_mid",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_empyrean_warlock_staff_mid",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_hydra_eyes_bracer_hib",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_myrddraxis_remnant_cloak_hib",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_nosdoden_remnant_cloak_mid",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_rime_encrusted_bone_ring_mid",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_ring_of_the_vaettir_mid",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_semi_ethereal_gloves_hib",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_slime_coated_ring_mid",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_tentacle_ring_mid",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "mighty_belt_of_the_vigilant",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "pictslayer_dirge",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "pictslayer_gnarled_staff",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "pictslayer_runic_hammer",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ring of the Azure",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1,
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Silksteel_Astral_Robe_of_Virulence",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Thurisaz_Compound_Bow",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Thurisaz_Thane_Axe",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Thurisaz_Thane_Hammer",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Thurisaz_Thane_Sword",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Thurisaz_Thane_TwoHanded_Axe",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Thurisaz_Thane_TwoHanded_Hammer",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Thurisaz_Thane_TwoHanded_Sword",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Thurisaz_Warrior_Axe",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Thurisaz_Warrior_Hammer",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Thurisaz_Warrior_Sword",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Thurisaz_Warrior_TwoHanded_Axe",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Thurisaz_Warrior_TwoHanded_Hammer",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Thurisaz_Warrior_TwoHanded_Sword",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazCompoundBow",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ThurisazShadowbladeHeavyAxe2",
+   "op": "update",
+   "before": {
+    "Charges1": 30,
+    "MaxCharges1": 30
+   },
+   "after": {
+    "Charges1": -1,
+    "MaxCharges1": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "toa_xanxicar_remnant_cloak_alb",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Triumphant_Minstrel_Stone_Shaper",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Xagas_Enshrouded_Staff",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Xagas_Tethered_Staff",
+   "op": "update",
+   "before": {
+    "Charges": 30,
+    "MaxCharges": 30
+   },
+   "after": {
+    "Charges": -1,
+    "MaxCharges": -1
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

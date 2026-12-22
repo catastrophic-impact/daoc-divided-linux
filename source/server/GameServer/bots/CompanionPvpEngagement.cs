@@ -36,8 +36,8 @@ namespace DOL.GS
         {
             if (Character(actor) is not GameBot { IsPlayerCompanion: true } bot) return null;
             GamePlayer leader = bot.PlayerGroupLeader ?? bot.Owner;
-            return leader != null && bot.Group != null && bot.Group == leader.Group &&
-                bot.Group.IsInTheGroup(bot) && bot.Group.IsInTheGroup(leader) ? leader : null;
+            return leader != null && bot.Group is Group group && group == leader.Group &&
+                group.IsInTheGroup(bot) && group.IsInTheGroup(leader) ? leader : null;
         }
 
         public static bool Enemy(GamePlayer player, GameLiving target) => player != null &&
@@ -87,7 +87,7 @@ namespace DOL.GS
             GamePlayer leader = Leader(helper);
             GameLiving member = Character(victim);
             GameLiving enemy = attack?.Attacker;
-            if (leader == null || member?.Group != helper.Group || !helper.Group.IsInTheGroup(member) ||
+            if (leader == null || helper.Group is not Group group || member?.Group != group || !group.IsInTheGroup(member) ||
                 victim.CurrentRegionID != helper.CurrentRegionID || !helper.IsWithinRadius(victim, BotBrain.GROUP_DEFENSE_ASSIST_RADIUS) ||
                 attack?.CausesCombat != true || !attack.IsHit || !Live(leader, enemy) ||
                 !GameServer.ServerRules.IsAllowedToAttack(leader, enemy, true)) return false;
@@ -113,6 +113,7 @@ namespace DOL.GS
         {
             GamePlayer leader = Leader(helper);
             if (leader?.IsAlive != true || !PlayerLedPullCoordinator.Available(helper, leader)) return;
+            if (PlayerGroupOrders.SuppressesOwnPick(leader) && PlayerGroupOrders.Obeys(helper, leader)) return;
             State state = States.GetOrCreateValue(leader);
             GameLiving focus;
             lock (state)
@@ -134,8 +135,8 @@ namespace DOL.GS
                 focus = SelectNearby(helper, leader.GetNPCsInRadius(CompanionEngagementMode.DefensiveRadius), BotSiegeRuntime.Visible);
             if (focus == null && FrontierRaidAggro(leader))
                 focus = SelectRoamer(helper, leader.GetNPCsInRadius((ushort)FrontierRaidAggroRadius(defensive)), BotSiegeRuntime.Visible);
-            if (focus == null) return;
-            foreach (GameLiving member in leader.Group.GetMembersInTheGroup())
+            if (focus == null || leader.Group is not Group group || group != helper.Group) return;
+            foreach (GameLiving member in group.GetMembersInTheGroup())
                 if (member is GameBot bot && Leader(bot) == leader && PlayerLedPullCoordinator.Available(bot, leader) &&
                     bot.IsWithinRadius(focus, BotBrain.GROUP_DEFENSE_ASSIST_RADIUS) && CompanionRaidSiege.MayAssist(bot, focus) &&
                     bot.Brain is BotBrain brain)

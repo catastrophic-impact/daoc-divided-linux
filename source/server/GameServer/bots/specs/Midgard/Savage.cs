@@ -164,7 +164,7 @@ namespace DOL.GS
                 slot == eInventorySlot.TwoHandWeapon && item.Item_Type != Slot.TWOHAND ||
                 slot == eInventorySlot.LeftHandWeapon && bot.BotSpec.WeaponOneType != eObjectType.HandToHand ||
                 slot == eInventorySlot.TwoHandWeapon && bot.BotSpec.WeaponOneType == eObjectType.HandToHand ||
-                !BotWeaponStats.HasFunctionalMeleeStats(item) || item.LevelRequirement > bot.Level ||
+                !BotWeaponStats.HasFunctionalMeleeStats(item) || !BotWeaponStats.MeetsLevelRequirement(bot, item) ||
                 checkProficiency && !BotWeaponStats.FitsConfiguredSlot(bot, item, slot))
                 return 0;
 

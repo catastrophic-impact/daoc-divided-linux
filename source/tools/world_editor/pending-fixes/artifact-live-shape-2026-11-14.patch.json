@@ -1,0 +1,67 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-14T12:25:20.004888+00:00",
+ "clientWorld": "bb01d5e0ea8847ce322f77ff0f61fa511cdd4b62aee99f583e39db36b54983dc",
+ "changes": [
+  {
+   "table": "ItemTemplate",
+   "key": "Braggarts_Bow_Alb",
+   "op": "update",
+   "before": {
+    "Bonus6Type": 214
+   },
+   "after": {
+    "Bonus6Type": 215
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Braggarts_Bow_Mid",
+   "op": "update",
+   "before": {
+    "Bonus6Type": 214
+   },
+   "after": {
+    "Bonus6Type": 215
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Braggarts_Bow_Hib",
+   "op": "update",
+   "before": {
+    "Bonus6Type": 214
+   },
+   "after": {
+    "Bonus6Type": 215
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arms_Of_The_Winds_Cloth",
+   "op": "update",
+   "before": {
+    "Bonus6Type": 0,
+    "Bonus6": 0
+   },
+   "after": {
+    "Bonus6Type": 194,
+    "Bonus6": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sharkskin_Gloves_Reinforced",
+   "op": "update",
+   "before": {
+    "Bonus9Type": 0,
+    "Bonus9": 0
+   },
+   "after": {
+    "Bonus9Type": 168,
+    "Bonus9": 5
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

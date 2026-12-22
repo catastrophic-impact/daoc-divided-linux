@@ -1,0 +1,1012 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-14T03:16:01.862855+00:00",
+ "clientWorld": "bb01d5e0ea8847ce322f77ff0f61fa511cdd4b62aee99f583e39db36b54983dc",
+ "changes": [
+  {
+   "table": "ItemTemplate",
+   "key": "2_jor_jewel",
+   "op": "update",
+   "before": {
+    "Charges": 2,
+    "MaxCharges": 2
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "gatekeeperbracerofanarchy",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "gatekeeperbracerofbedlam",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Demon Queen Shroud",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dark Martriarch Pendant",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sulphurous_Fiend_Gem",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Belt",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Belt2",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Belt3",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Cloak",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Demon_Necklace",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sulphurous_Demon_Belt",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Necklace",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Necklace2",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Necklace3",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Gem",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Gem2",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Gem3",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ring of the Champion",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Abaddon`s Necklace of Anger",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Farbjodr`s Necklace of Fright",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_alb_quickening_power",
+   "op": "update",
+   "before": {
+    "Charges": 5,
+    "MaxCharges": 5
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_alb_strengthening_power",
+   "op": "update",
+   "before": {
+    "Charges": 5,
+    "MaxCharges": 5
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Vagn`s Mantle",
+   "op": "update",
+   "before": {
+    "Charges": 5,
+    "MaxCharges": 5
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Eye_of_Fornfrusenen",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sacristan_Cowards_Belt",
+   "op": "update",
+   "before": {
+    "Charges": 3,
+    "MaxCharges": 3
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "LLrons_Ring_of_Shielding",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Noxious_Fengundar_Jewel",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Noxious_Fengundar_Mantle",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sleagh Crios",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Luath_Bracelet",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "darkspire7",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "darkspire10",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Maleficent_Darkspire_Arcane_Cloak",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Arcane_Cloak",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent Darkspire Arcane Cloak",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bracer_of_Graceful_Adroitness",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bracer_of_the_Stout",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Necklace_of_Longevity",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Wulfen_Stryka_Bracer",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Kobil`s Flawless Fiery Seal",
+   "op": "update",
+   "before": {
+    "Charges": 2,
+    "MaxCharges": 2
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Belt of the Forest-Stalker",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sayl`s Savvy Bracer",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "darkspire21",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Maleficent_Darkspire_Mighty_Belt",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Maleficent_Darkspire_Mighty_Cloak",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Maleficent_Darkspire_Mercurial_Ring",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "darkspire15",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Maleficent_Darkspire_Mercurial_Belt",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "darkspire16",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Maleficent_Darkspire_Mercurial_Cloak",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "darkspire9",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "darkspire3",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "darkspire2",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "darkspire1",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Maleficent_Darkspire_Adroit_Beads",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "darkspire4",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Maleficent_Darkspire_Tempered_Ring",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "darkspire27",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "darkspire25",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Maleficent_Darkspire_Tempered_Beads",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "darkspire28",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Mighty_Ring",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Mighty_Belt",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Mighty_Cloak",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Adroit_Beads",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Tempered_Ring",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Mighty_Belt",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Mercurial_Belt",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Adroit_Beads",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Tempered_Beads",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2_solids_ring",
+   "op": "update",
+   "before": {
+    "Charges": 10,
+    "MaxCharges": 10
+   },
+   "after": {
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

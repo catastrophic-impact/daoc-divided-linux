@@ -4,11 +4,14 @@ using System.Linq;
 using System.Text;
 using DOL.GS.PacketHandler;
 using DOL.GS.Styles;
+using DOL.Logging;
 
 namespace DOL.GS.Spells
 {
     public abstract class SpellDelve
     {
+        private static readonly Logger log = LoggerManager.Create(System.Reflection.MethodBase.GetCurrentMethod().DeclaringType);
+
         private static FrozenDictionary<eDamageType, int> _damageTypeToIdMap =
             new Dictionary<eDamageType, int>()
         {
@@ -31,7 +34,8 @@ namespace DOL.GS.Spells
                 .AddElement("Function", "light")
                 .AddElement("Index", unchecked((ushort) spell.InternalID))
                 .AddElement("Name", spell.Name)
-                .AddElementIf(spell.CastTime >= 2000, "cast_timer", spell.CastTime - 2000)
+                // The client shows cast_timer + 2000 ms, and 2.0 s when the field is missing, so casts under 2 s need a negative value.
+                .AddElementIf(spell.CastTime > 0, "cast_timer", spell.CastTime - 2000)
                 .AddElementIf(spell.CastTime == 0, "instant", "1")
                 .AddElement("damage_type", GetMagicTypeId(spell))
                 .AddElement("level", spell.Level)
@@ -150,8 +154,18 @@ namespace DOL.GS.Spells
             StringBuilder builder = new();
             builder.Append($"{spellHandler.ShortDescription}\n\n");
 
-            foreach (string line in subSpellHandler.DelveInfo)
-                builder.Append($"{line}\n");
+            // An effect's icon update builds this text; a sub-spell whose delve throws (DR-661: an ablative cast by an NPC)
+            // must not kick the player to the character screen.
+            try
+            {
+                foreach (string line in subSpellHandler.DelveInfo)
+                    builder.Append($"{line}\n");
+            }
+            catch (System.Exception e)
+            {
+                log.Warn($"Delve of sub-spell {subSpell.ID} ({subSpell.Name}) of spell {spell.ID} failed", e);
+                return spellHandler.ShortDescription;
+            }
 
             return builder.ToString();
         }

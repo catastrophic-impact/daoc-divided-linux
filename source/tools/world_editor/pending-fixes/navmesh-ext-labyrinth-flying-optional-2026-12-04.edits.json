@@ -1,0 +1,98 @@
+[
+ {
+  "table": "Mob",
+  "key": "3a3991a9-68ef-4ad6-9bbe-fd57783a5bff",
+  "set": {
+   "Flags": 32
+  },
+  "why": "ambient chaosian r245 (64305,39866,24435): hovers ~1,000 over the floor at the chaosian ledge (no surface at its height); models 605 Winged Demon / 2151 Red Demon / 644 Succubus (DR-431, optional)"
+ },
+ {
+  "table": "Mob",
+  "key": "4c27364a-86e7-4d19-b6a7-c975e12f9e06",
+  "set": {
+   "Flags": 32
+  },
+  "why": "ambient chaosian r245 (65182,39873,24435): hovers ~1,000 over the floor at the chaosian ledge (no surface at its height); models 605 Winged Demon / 2151 Red Demon / 644 Succubus (DR-431, optional)"
+ },
+ {
+  "table": "Mob",
+  "key": "5b8f1628-62d3-4b5c-9e3b-cdca2928024b",
+  "set": {
+   "Flags": 32
+  },
+  "why": "ambient chaosian r245 (64489,39267,24435): hovers ~1,000 over the floor at the chaosian ledge (no surface at its height); models 605 Winged Demon / 2151 Red Demon / 644 Succubus (DR-431, optional)"
+ },
+ {
+  "table": "Mob",
+  "key": "92a75854-b495-4beb-b952-3f319f8bf9e5",
+  "set": {
+   "Flags": 32
+  },
+  "why": "ambient chaosian r245 (64648,39210,24435): hovers ~1,000 over the floor at the chaosian ledge (no surface at its height); models 605 Winged Demon / 2151 Red Demon / 644 Succubus (DR-431, optional)"
+ },
+ {
+  "table": "Mob",
+  "key": "a1acbdc1-f44c-4042-96d4-6382e224ea87",
+  "set": {
+   "Flags": 32
+  },
+  "why": "ambient chaosian r245 (63737,40645,23237): hovers ~1,000 over the floor at the chaosian ledge (no surface at its height); models 605 Winged Demon / 2151 Red Demon / 644 Succubus (DR-431, optional)"
+ },
+ {
+  "table": "Mob",
+  "key": "ddcb299b-09ce-454a-b67f-6548bb1609e2",
+  "set": {
+   "Flags": 32
+  },
+  "why": "ambient chaosian r245 (64330,39437,24397): hovers ~1,000 over the floor at the chaosian ledge (no surface at its height); models 605 Winged Demon / 2151 Red Demon / 644 Succubus (DR-431, optional)"
+ },
+ {
+  "table": "Mob",
+  "key": "de2aac4e-4359-488e-a9bb-bf323124ef35",
+  "set": {
+   "Flags": 32
+  },
+  "why": "ambient chaosian r245 (65006,40533,23295): hovers ~1,000 over the floor at the chaosian ledge (no surface at its height); models 605 Winged Demon / 2151 Red Demon / 644 Succubus (DR-431, optional)"
+ },
+ {
+  "table": "Mob",
+  "key": "eae9b54e-da19-4f3a-bae0-7406b8b5bdb6",
+  "set": {
+   "Flags": 32
+  },
+  "why": "ambient chaosian r245 (64586,39228,24397): hovers ~1,000 over the floor at the chaosian ledge (no surface at its height); models 605 Winged Demon / 2151 Red Demon / 644 Succubus (DR-431, optional)"
+ },
+ {
+  "table": "Mob",
+  "key": "47399f7e-24c6-4913-b763-3fe64450f62c",
+  "set": {
+   "Flags": 32
+  },
+  "why": "ambient succubus r245 (65178,38243,23238): hovers ~1,000 over the floor at the chaosian ledge (no surface at its height); models 605 Winged Demon / 2151 Red Demon / 644 Succubus (DR-431, optional)"
+ },
+ {
+  "table": "Mob",
+  "key": "acaac2e4-3f5b-4a79-b31a-01b8a7ef948a",
+  "set": {
+   "Flags": 32
+  },
+  "why": "ambient succubus r245 (64320,39449,24397): hovers ~1,000 over the floor at the chaosian ledge (no surface at its height); models 605 Winged Demon / 2151 Red Demon / 644 Succubus (DR-431, optional)"
+ },
+ {
+  "table": "Mob",
+  "key": "51e7d43b-d0a5-4f4d-8327-ffd6c362ebe8",
+  "set": {
+   "Flags": 32
+  },
+  "why": "succubus r245 (65288,39705,24358): hovers ~1,000 over the floor at the chaosian ledge (no surface at its height); models 605 Winged Demon / 2151 Red Demon / 644 Succubus (DR-431, optional)"
+ },
+ {
+  "table": "Mob",
+  "key": "de70fa62-4ff0-4e0c-ad10-3561d011b305",
+  "set": {
+   "Flags": 32
+  },
+  "why": "succubus r245 (65092,39663,24358): hovers ~1,000 over the floor at the chaosian ledge (no surface at its height); models 605 Winged Demon / 2151 Red Demon / 644 Succubus (DR-431, optional)"
+ }
+]

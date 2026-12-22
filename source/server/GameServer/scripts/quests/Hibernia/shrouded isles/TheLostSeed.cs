@@ -140,7 +140,7 @@ namespace DOL.GS.Quests.Hibernia
         npcs = WorldMgr.GetNPCsByName("Emolia", eRealm.Hibernia);
         if (npcs.Length > 0)
             foreach (var npc in npcs)
-                if (DOL.GS.Quests.QuestNpcPlacement.IsAt(npc, 181, 404696, 503469))
+                if (DOL.GS.Quests.QuestNpcPlacement.IsAt(npc, 181, 378864, 421086))
                 {
 	                Emolia = (HiberniaSITeleporter)npc;
                     break;
@@ -174,7 +174,7 @@ namespace DOL.GS.Quests.Hibernia
         npcs = WorldMgr.GetNPCsByName("Jandros", eRealm.Hibernia);
         if (npcs.Length > 0)
 	        foreach (var npc in npcs)
-		        if (DOL.GS.Quests.QuestNpcPlacement.IsAt(npc, 181, 404696, 503469))
+		        if (DOL.GS.Quests.QuestNpcPlacement.IsAt(npc, 181, 310873, 349961))
 		        {
 			        Jandros = npc;
 			        break;

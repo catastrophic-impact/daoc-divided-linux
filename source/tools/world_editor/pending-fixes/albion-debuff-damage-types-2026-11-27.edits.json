@@ -1,0 +1,92 @@
+[
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75027
+  },
+  "set": {
+   "DamageType": 15
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75028
+  },
+  "set": {
+   "DamageType": 15
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75029
+  },
+  "set": {
+   "DamageType": 15
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75030
+  },
+  "set": {
+   "DamageType": 15
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75031
+  },
+  "set": {
+   "DamageType": 15
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 1185
+  },
+  "set": {
+   "DamageType": 15
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75422
+  },
+  "set": {
+   "DamageType": 11
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75423
+  },
+  "set": {
+   "DamageType": 11
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75424
+  },
+  "set": {
+   "DamageType": 11
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75425
+  },
+  "set": {
+   "DamageType": 11
+  }
+ }
+]

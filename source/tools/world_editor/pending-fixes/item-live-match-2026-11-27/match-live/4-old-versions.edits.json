@@ -1,0 +1,6398 @@
+[
+ {
+  "table": "ItemTemplate",
+  "key": "2_Accursed_Avernal_Protector",
+  "set": {
+   "DPS_AF": 141,
+   "SPD_ABS": 25,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Flayed_Hagbui_Jerkin",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 13,
+   "Bonus3Type": 10,
+   "Bonus3": 10,
+   "Bonus4Type": 17,
+   "Bonus4": 5,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Flayed_Hagbui_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 13,
+   "Bonus3": 5,
+   "Bonus4Type": 12,
+   "Bonus4": 5,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_FP_Shield",
+  "set": {
+   "Bonus1Type": 4,
+   "Bonus1": 16,
+   "Bonus2Type": 204,
+   "Bonus2": 3,
+   "Bonus3Type": 43,
+   "Bonus3": 3,
+   "Bonus4Type": 10,
+   "Bonus4": 32,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_FW_Boots",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 9,
+   "Bonus2Type": 3,
+   "Bonus2": 16,
+   "Bonus3Type": 10,
+   "Bonus4Type": 11,
+   "Bonus4": 6,
+   "Bonus5Type": 14,
+   "Bonus5": 6,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_FW_Cap",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 16,
+   "Bonus2Type": 10,
+   "Bonus2": 25,
+   "Bonus3Type": 4,
+   "Bonus3": 15,
+   "Bonus4Type": 18,
+   "Bonus4": 6,
+   "Bonus5Type": 16,
+   "Bonus5": 6,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_FW_Gloves",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 16,
+   "Bonus3Type": 4,
+   "Bonus3": 16,
+   "Bonus4Type": 10,
+   "Bonus4": 25,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_FW_Jerkin",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 16,
+   "Bonus3": 25,
+   "Bonus4Type": 17,
+   "Bonus4": 6,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_FW_Leggings",
+  "set": {
+   "Bonus1": 9,
+   "Bonus2": 16,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 19,
+   "Bonus4": 6,
+   "Bonus5Type": 15,
+   "Bonus5": 6,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_GD_Shield",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 16,
+   "Bonus2Type": 201,
+   "Bonus3Type": 43,
+   "Bonus3": 3,
+   "Bonus4Type": 10,
+   "Bonus4": 32,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_GG_Boots",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 9,
+   "Bonus2Type": 3,
+   "Bonus2": 16,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 11,
+   "Bonus4": 6,
+   "Bonus5Type": 14,
+   "Bonus5": 6,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_GG_Coif",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 16,
+   "Bonus2Type": 10,
+   "Bonus2": 25,
+   "Bonus3Type": 18,
+   "Bonus3": 6,
+   "Bonus4Type": 16,
+   "Bonus4": 6,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_GG_Gloves",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 16,
+   "Bonus3Type": 4,
+   "Bonus3": 16,
+   "Bonus4Type": 10,
+   "Bonus4": 25,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_GG_Hauberk",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 16,
+   "Bonus3": 25,
+   "Bonus4Type": 17,
+   "Bonus4": 6,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_GG_Leggings",
+  "set": {
+   "Bonus1": 9,
+   "Bonus2": 16,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 19,
+   "Bonus4": 6,
+   "Bonus5Type": 15,
+   "Bonus5": 6,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_GG_Sleeves",
+  "set": {
+   "Bonus1": 16,
+   "Bonus2Type": 2,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 13,
+   "Bonus4": 6,
+   "Bonus5Type": 12,
+   "Bonus5": 6,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_GGW_1hHammer",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 12,
+   "Bonus3Type": 4,
+   "Bonus4Type": 6,
+   "Bonus4": 12,
+   "Bonus5Type": 206,
+   "Bonus5": 3,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_GL_1hAxe",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 13,
+   "Bonus2Type": 2,
+   "Bonus2": 16,
+   "Bonus3Type": 202,
+   "Bonus3": 4,
+   "Bonus4Type": 55,
+   "Bonus4": 3,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_GnG_Coif",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus1": 16,
+   "Bonus2Type": 10,
+   "Bonus2": 25,
+   "Bonus3Type": 18,
+   "Bonus3": 6,
+   "Bonus4Type": 16,
+   "Bonus4": 6,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_GS_1hSword",
+  "set": {
+   "Bonus1": 13,
+   "Bonus2Type": 201,
+   "Bonus2": 3,
+   "Bonus3Type": 52,
+   "Bonus3": 4,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_LL_Boots",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 16,
+   "Bonus2Type": 156,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 11,
+   "Bonus4": 6,
+   "Bonus5Type": 14,
+   "Bonus5": 6,
+   "Quality": 100,
+   "DPS_AF": 43,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_LL_Cap",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus1": 16,
+   "Bonus2Type": 10,
+   "Bonus2": 25,
+   "Bonus3Type": 18,
+   "Bonus3": 6,
+   "Bonus4Type": 16,
+   "Bonus4": 6,
+   "Quality": 100,
+   "DPS_AF": 43,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_LL_Gloves",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 16,
+   "Bonus3Type": 10,
+   "Bonus3": 25,
+   "Bonus4Type": 196,
+   "Bonus4": 9,
+   "Quality": 100,
+   "DPS_AF": 43,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_LL_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 16,
+   "Bonus2Type": 2,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 13,
+   "Bonus4": 6,
+   "Bonus5Type": 12,
+   "Bonus5": 6,
+   "Quality": 100,
+   "DPS_AF": 43,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_LL_Vest",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 16,
+   "Bonus3": 25,
+   "Bonus4Type": 17,
+   "Bonus4": 6,
+   "Quality": 100,
+   "DPS_AF": 43,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_LLL_1hSword",
+  "set": {
+   "Quality": 100,
+   "DPS_AF": 138,
+   "SPD_ABS": 37,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_LLP_Leggings",
+  "set": {
+   "Bonus1": 9,
+   "Bonus2": 16,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 19,
+   "Bonus4": 6,
+   "Bonus5Type": 15,
+   "Bonus5": 6,
+   "Quality": 100,
+   "DPS_AF": 43,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_LP_1hAxe",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 13,
+   "Bonus2Type": 201,
+   "Bonus2": 3,
+   "Bonus3Type": 54,
+   "Bonus3": 4,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_SRLH_1hHammer",
+  "set": {
+   "Quality": 100,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_Superior_Accursed_Avernal_Bladeblocker",
+  "set": {
+   "Bonus1Type": 43,
+   "Bonus1": 4,
+   "Bonus2Type": 1,
+   "Bonus2": 12,
+   "Bonus5Type": 201,
+   "Bonus5": 3,
+   "SpellID": 803772,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 60,
+   "DPS_AF": 161,
+   "SPD_ABS": 40,
+   "Level": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_TWRA_Boots",
+  "set": {
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_TWRA_Coif",
+  "set": {
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_TWRA_Gauntlets",
+  "set": {
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_TWRA_Hauberk",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 15,
+   "Bonus2Type": 202,
+   "Bonus2": 4,
+   "Bonus3Type": 10,
+   "Bonus3": 32,
+   "Bonus4Type": 210,
+   "Bonus4": 32,
+   "Bonus5Type": 19,
+   "Bonus5": 4,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_TWRA_Leggings",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 15,
+   "Bonus2Type": 3,
+   "Bonus2": 18,
+   "Bonus3Type": 203,
+   "Bonus3": 4,
+   "Bonus4Type": 17,
+   "Bonus4": 4,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_TWRA_Sleeves",
+  "set": {
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_VH_Bow",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 16,
+   "Bonus2Type": 202,
+   "Bonus2": 3,
+   "Bonus3Type": 168,
+   "Bonus3": 3,
+   "Bonus4Type": 10,
+   "Bonus4": 32,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_VSoC_Staff",
+  "set": {
+   "Bonus1Type": 165,
+   "Bonus1": 35,
+   "Bonus2Type": 6,
+   "Bonus2": 12,
+   "Bonus3Type": 206,
+   "Bonus3": 3,
+   "Bonus4Type": 106,
+   "Bonus4": 4,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "SPD_ABS": 45,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_VSoD_Staff",
+  "set": {
+   "Bonus1Type": 165,
+   "Bonus1": 38,
+   "Bonus2": 15,
+   "Bonus3Type": 206,
+   "Bonus3": 4,
+   "Bonus4Type": 60,
+   "Bonus4": 4,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "SPD_ABS": 45,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_VSoDE_Staff",
+  "set": {
+   "Bonus1Type": 165,
+   "Bonus1": 38,
+   "Bonus2Type": 6,
+   "Bonus2": 15,
+   "Bonus3Type": 206,
+   "Bonus3": 4,
+   "Bonus4Type": 107,
+   "Bonus4": 4,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "SPD_ABS": 45,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_VSoR_Staff",
+  "set": {
+   "Bonus1Type": 165,
+   "Bonus1": 35,
+   "Bonus2": 12,
+   "Bonus3Type": 206,
+   "Bonus3": 3,
+   "Bonus4Type": 62,
+   "Bonus4": 4,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "SPD_ABS": 45,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_VSoSUM_Staff",
+  "set": {
+   "Quality": 100,
+   "DPS_AF": 138,
+   "SPD_ABS": 45,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_VSoSUP_Staff",
+  "set": {
+   "Bonus1Type": 165,
+   "Bonus1": 38,
+   "Bonus2": 15,
+   "Bonus3Type": 206,
+   "Bonus3": 4,
+   "Bonus4Type": 61,
+   "Bonus4": 4,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "SPD_ABS": 45,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_VV_Boots",
+  "set": {
+   "Bonus1": 9,
+   "Bonus2Type": 3,
+   "Bonus2": 16,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 11,
+   "Bonus4": 6,
+   "Bonus5Type": 14,
+   "Bonus5": 6,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_VV_Gloves",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 16,
+   "Bonus3Type": 4,
+   "Bonus3": 16,
+   "Bonus4Type": 10,
+   "Bonus4": 25,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_VV_Helm",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 16,
+   "Bonus2Type": 10,
+   "Bonus2": 25,
+   "Bonus3Type": 18,
+   "Bonus3": 6,
+   "Bonus4Type": 16,
+   "Bonus4": 6,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_VV_Leggings",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 9,
+   "Bonus2Type": 2,
+   "Bonus2": 16,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 19,
+   "Bonus4": 6,
+   "Bonus5Type": 15,
+   "Bonus5": 6,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_VV_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 16,
+   "Bonus2Type": 2,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 13,
+   "Bonus4": 6,
+   "Bonus5Type": 12,
+   "Bonus5": 6,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "2_VV_Vest",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 16,
+   "Bonus3": 25,
+   "Bonus4Type": 17,
+   "Bonus4": 6,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Abandoned_Crustacean_Gauntlets",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 16,
+   "Bonus3": 25,
+   "Bonus4Type": 196,
+   "Bonus4": 8,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Abandoned_Crustacean_Helm",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus1": 16,
+   "Bonus2Type": 10,
+   "Bonus2": 25,
+   "Bonus3Type": 18,
+   "Bonus3": 6,
+   "Bonus4Type": 16,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Abandoned_Crustacean_Vest",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 156,
+   "Bonus2": 16,
+   "Bonus3Type": 10,
+   "Bonus3": 25,
+   "Bonus4Type": 17,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Abandoned_Recurve_Bow",
+  "set": {
+   "Bonus1Type": 168,
+   "Bonus1": 3,
+   "Bonus2": 18,
+   "Bonus3Type": 198,
+   "Bonus3": 2,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 117,
+   "SPD_ABS": 42,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Accursed_Great_Hammer",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 1,
+   "Bonus2Type": 156,
+   "Bonus2": 10,
+   "Bonus3Type": 2,
+   "Bonus3": 6,
+   "Bonus4Type": 254,
+   "Bonus4": 2,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 93,
+   "SPD_ABS": 45,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Adorned_Recurve_Bow",
+  "set": {
+   "Bonus1": 10,
+   "Bonus2Type": 202,
+   "Bonus2": 2,
+   "Bonus3Type": 201,
+   "Bonus3": 2,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 69,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Alb_Tusker_Sword",
+  "set": {
+   "Quality": 100,
+   "DPS_AF": 132,
+   "SPD_ABS": 34
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Antiquated_Crossbow",
+  "set": {
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Arcanium_Cudgel_of_the_Taur",
+  "set": {
+   "Bonus1Type": 155,
+   "Bonus1": 2,
+   "Bonus2Type": 173,
+   "Bonus2": 2,
+   "Bonus3Type": 28,
+   "Bonus3": 4,
+   "Bonus4Type": 201,
+   "Bonus4": 9,
+   "Bonus5Type": 202,
+   "Bonus5": 9,
+   "ProcSpellID": 803832,
+   "IsTradable": 1,
+   "Quality": 99,
+   "SPD_ABS": 36
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Arcanium_Desert_Shadow_Sword",
+  "set": {
+   "Bonus1Type": 200,
+   "Bonus1": 2,
+   "Bonus2Type": 173,
+   "Bonus2": 2,
+   "Bonus3Type": 1,
+   "Bonus3": 24,
+   "Bonus4Type": 201,
+   "Bonus5Type": 16,
+   "Bonus5": 7,
+   "Bonus6Type": 28,
+   "Bonus6": 3,
+   "ProcSpellID": 803773,
+   "IsTradable": 1,
+   "SPD_ABS": 33
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "arcanium_dragonsworn_hammeralb",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 12,
+   "Bonus2Type": 2,
+   "Bonus2": 9,
+   "Bonus3Type": 3,
+   "Bonus3": 10,
+   "Bonus4Type": 164,
+   "Bonus4": 3,
+   "Bonus5Type": 15,
+   "Bonus5": 6,
+   "Bonus6Type": 201,
+   "Bonus6": 6,
+   "ProcSpellID": 803707,
+   "DPS_AF": 162,
+   "SPD_ABS": 33,
+   "Level": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "arcanium_dragonsworn_shortswordalb",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 12,
+   "Bonus2Type": 2,
+   "Bonus2": 9,
+   "Bonus3Type": 3,
+   "Bonus3": 10,
+   "Bonus4Type": 164,
+   "Bonus4": 3,
+   "Bonus5Type": 15,
+   "Bonus5": 6,
+   "Bonus6Type": 201,
+   "Bonus6": 6,
+   "ProcSpellID": 803707,
+   "DPS_AF": 162,
+   "SPD_ABS": 30,
+   "Level": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Arcanium_Hammer_of_Disdain",
+  "set": {
+   "Bonus1Type": 25,
+   "Bonus1": 4,
+   "Bonus2Type": 201,
+   "Bonus2": 7,
+   "Bonus3Type": 203,
+   "Bonus4Type": 173,
+   "Bonus4": 2,
+   "Bonus5Type": 200,
+   "Bonus5": 2,
+   "Bonus6Type": 1,
+   "Bonus6": 21,
+   "ProcSpellID": 803832,
+   "IsTradable": 1,
+   "SPD_ABS": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Arcanium_Hammer_of_the_Sea1",
+  "set": {
+   "Bonus1Type": 195,
+   "Bonus1": 8,
+   "Bonus2Type": 206,
+   "Bonus3Type": 6,
+   "Bonus3": 15,
+   "Bonus4Type": 196,
+   "Bonus4": 5,
+   "ProcSpellID": 803832,
+   "SPD_ABS": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Arcanium_Heavy_Antalya_Truncheon",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus1": 21,
+   "Bonus2Type": 155,
+   "Bonus2": 2,
+   "Bonus3Type": 191,
+   "Bonus4Type": 163,
+   "Bonus4": 3,
+   "Bonus5Type": 148,
+   "Bonus5": 16,
+   "Bonus6Type": 199,
+   "Bonus6": 8,
+   "ProcSpellID": 803792,
+   "IsTradable": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Arcanium_Mace_of_Detonation",
+  "set": {
+   "Bonus1Type": 25,
+   "Bonus1": 3,
+   "Bonus3Type": 3,
+   "Bonus3": 22,
+   "Bonus4Type": 201,
+   "Bonus5Type": 200,
+   "Bonus5": 2,
+   "ProcSpellID": 803728,
+   "IsTradable": 1,
+   "Quality": 100,
+   "SPD_ABS": 37,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Arcanium_Mace_of_Illusions",
+  "set": {
+   "Bonus1Type": 196,
+   "Bonus1": 8,
+   "Bonus2Type": 163,
+   "Bonus2": 3,
+   "Bonus3Type": 209,
+   "Bonus3": 9,
+   "Bonus4Type": 17,
+   "Bonus4": 7,
+   "Bonus5Type": 19,
+   "Bonus5": 6,
+   "Bonus6Type": 173,
+   "Bonus6": 2,
+   "Bonus7Type": 25,
+   "Bonus7": 3,
+   "Bonus8Type": 201,
+   "Bonus8": 9,
+   "ProcSpellID": 803792,
+   "IsTradable": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Arcanium_Mace_of_the_Breeze",
+  "set": {
+   "Bonus1Type": 190,
+   "Bonus1": 10,
+   "Bonus2Type": 195,
+   "Bonus2": 10,
+   "Bonus3Type": 199,
+   "Bonus3": 5,
+   "Bonus4Type": 156,
+   "Bonus4": 15,
+   "Bonus5Type": 18,
+   "Bonus5": 1,
+   "Bonus6Type": 14,
+   "Bonus6": 1,
+   "ProcSpellID": 803832,
+   "IsTradable": 1,
+   "SPD_ABS": 37
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Arcanium_Sea_Rotted_Sword",
+  "set": {
+   "Bonus3Type": 201,
+   "Bonus4Type": 202,
+   "Bonus5Type": 210,
+   "ProcSpellID": 803832,
+   "IsTradable": 1,
+   "SPD_ABS": 33
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Arcanium_Squall_Shadowed_Cinqueda",
+  "set": {
+   "Bonus3Type": 201,
+   "Bonus3": 7,
+   "Bonus4Type": 10,
+   "Bonus4": 36,
+   "Bonus5Type": 148,
+   "Bonus5": 13,
+   "Bonus6Type": 173,
+   "Bonus6": 2,
+   "ProcSpellID": 803791,
+   "IsTradable": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Arcanium_Squall_Shadowed_Mace",
+  "set": {
+   "Bonus1Type": 199,
+   "Bonus1": 6,
+   "Bonus2Type": 195,
+   "Bonus3Type": 156,
+   "Bonus3": 12,
+   "Bonus4Type": 201,
+   "Bonus4": 8,
+   "Bonus5Type": 196,
+   "Bonus5": 4,
+   "Bonus6Type": 211,
+   "Bonus6": 2,
+   "ProcSpellID": 803791,
+   "IsTradable": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Archaic_Granite_Stiletto",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 4,
+   "Bonus3Type": 3,
+   "Bonus3": 15,
+   "ProcSpellID": 803841,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 165,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Archaic_Granite_Warhammer",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus4Type": 3,
+   "Bonus4": 15,
+   "ProcSpellID": 803778,
+   "IsTradable": 1,
+   "Quality": 100,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Balanced_Asterite_Hammer",
+  "set": {
+   "Bonus1Type": 77,
+   "Bonus1": 3,
+   "Bonus2Type": 7,
+   "Bonus2": 22,
+   "Bonus3Type": 207,
+   "Bonus3": 4,
+   "Bonus4Type": 10,
+   "Bonus4": 32,
+   "IsTradable": 1,
+   "Quality": 95,
+   "DPS_AF": 129,
+   "SPD_ABS": 40,
+   "Level": 39
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "BattlewornGladius",
+  "set": {
+   "IsTradable": 1,
+   "IsDropable": 1,
+   "Quality": 99,
+   "DPS_AF": 51,
+   "Level": 13
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "big_shillelagh",
+  "set": {
+   "Quality": 100,
+   "DPS_AF": 93,
+   "SPD_ABS": 45,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Black_Diamond_Staff",
+  "set": {
+   "Bonus1Type": 165,
+   "Bonus1": 50,
+   "Bonus3Type": 156,
+   "Bonus3": 18,
+   "SpellID": 803860,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 165,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Blackthorn_Club",
+  "set": {
+   "DPS_AF": 39,
+   "SPD_ABS": 38,
+   "Level": 9
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Blighted_Chain_Coif",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 18,
+   "Bonus3": 5,
+   "Bonus4Type": 16,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Blighted_Chain_Gloves",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 20,
+   "Bonus3Type": 196,
+   "Bonus3": 5,
+   "Bonus4Type": 0,
+   "Bonus4": 0,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Blighted_Chain_Hauberk",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus2Type": 156,
+   "Bonus2": 13,
+   "Bonus3Type": 10,
+   "Bonus3": 10,
+   "Bonus4Type": 17,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bone-handle_Great_Axe",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 1,
+   "Bonus2": 13,
+   "Bonus3Type": 0,
+   "Bonus3": 0,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 93,
+   "SPD_ABS": 45,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bow_of_the_Decaying_Legions",
+  "set": {
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "SPD_ABS": 48,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bright Sleeves of the Malignant",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 9,
+   "Bonus2Type": 10,
+   "Bonus2": 8,
+   "Bonus3Type": 13,
+   "Bonus3": 3,
+   "Bonus4Type": 12,
+   "Bonus4": 3,
+   "Quality": 97,
+   "DPS_AF": 19,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bright_Brittle-bone_Bow",
+  "set": {
+   "Bonus1Type": 168,
+   "Bonus1": 2,
+   "Bonus2Type": 2,
+   "Bonus2": 15,
+   "Bonus3Type": 202,
+   "Bonus3": 2,
+   "Bonus4Type": 198,
+   "Bonus4": 2,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 69,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bright_Brittle-bone_War_Axe",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 2,
+   "Bonus2Type": 1,
+   "Bonus2": 10,
+   "Bonus3Type": 4,
+   "Bonus3": 10,
+   "Bonus4Type": 201,
+   "Bonus4": 2,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 69,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bright_Cap_of_the_Malignant",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus2Type": 10,
+   "Bonus2": 8,
+   "Bonus3Type": 18,
+   "Bonus3": 3,
+   "Bonus4Type": 16,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 97,
+   "DPS_AF": 19,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bright_Gloves_of_the_Malignant",
+  "set": {
+   "Bonus2Type": 10,
+   "Bonus2": 16,
+   "Bonus3Type": 196,
+   "Bonus3": 3,
+   "IsTradable": 1,
+   "Quality": 97,
+   "DPS_AF": 19,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bright_Malefic_Studded_Boots",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus2Type": 10,
+   "Bonus2": 8,
+   "Bonus3Type": 11,
+   "Bonus3": 3,
+   "Bonus4Type": 14,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bright_Mephitic_Leather_Boots",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 9,
+   "Bonus2Type": 10,
+   "Bonus2": 8,
+   "Bonus3Type": 11,
+   "Bonus3": 3,
+   "Bonus4Type": 14,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bright_Mephitic_Leather_Gloves",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 9,
+   "Bonus2Type": 4,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 16,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bright_Mephitic_Leather_Jerkin",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 2,
+   "Bonus2Type": 1,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 8,
+   "Bonus4Type": 17,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bright_Mephitic_Leather_Leggings",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus2Type": 10,
+   "Bonus2": 8,
+   "Bonus3Type": 19,
+   "Bonus3": 3,
+   "Bonus4Type": 15,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bright_Mephitic_Leather_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 9,
+   "Bonus2Type": 10,
+   "Bonus2": 8,
+   "Bonus3Type": 13,
+   "Bonus3": 3,
+   "Bonus4Type": 12,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bright_Miscreant's_Gloves",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 16,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bright_Miscreant's_Hauberk",
+  "set": {
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bright_Miscreant's_Leggings",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 9,
+   "Bonus2Type": 10,
+   "Bonus2": 8,
+   "Bonus3Type": 19,
+   "Bonus3": 3,
+   "Bonus4Type": 15,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bright_Miscreant's_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 9,
+   "Bonus2Type": 10,
+   "Bonus2": 8,
+   "Bonus3Type": 13,
+   "Bonus3": 3,
+   "Bonus4Type": 12,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bright_Vest_of_the_Malignant",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 2,
+   "Bonus2Type": 156,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 8,
+   "Bonus4Type": 17,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 19,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "BrightForestRunnersBoots",
+  "set": {
+   "Bonus2Type": 2,
+   "Bonus3Type": 4,
+   "Bonus3": 7,
+   "Bonus4Type": 204,
+   "Bonus4": 2,
+   "BonusLevel": 7,
+   "Quality": 99,
+   "Level": 9
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Brilliant Spider Silk Robe",
+  "set": {
+   "Bonus2Type": 205,
+   "Bonus2": 4,
+   "Bonus3Type": 10,
+   "Bonus3": 40,
+   "Bonus4Type": 210,
+   "Bonus4": 40,
+   "Quality": 100,
+   "DPS_AF": 43,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Brilliant_Ageless_Luminary_Cap",
+  "set": {
+   "Bonus1": 15,
+   "Bonus2": 13,
+   "Bonus3Type": 156,
+   "Bonus4Type": 209,
+   "Bonus4": 3,
+   "Bonus5Type": 203,
+   "Bonus5": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 51,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Brilliant_Ageless_Luminary_Pants",
+  "set": {
+   "Bonus3Type": 196,
+   "Bonus3": 5,
+   "Bonus4Type": 203,
+   "Bonus4": 3,
+   "Bonus5Type": 202,
+   "Bonus5": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 51,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Brilliant_Ageless_Luminary_Sleeves",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 16,
+   "Bonus2Type": 1,
+   "Bonus2": 16,
+   "Bonus3Type": 156,
+   "Bonus3": 16,
+   "Bonus4Type": 202,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 51,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Brilliant_Long_Drake_Fang",
+  "set": {
+   "Bonus2Type": 2,
+   "Bonus3Type": 1,
+   "IsTradable": 1,
+   "Quality": 89,
+   "DPS_AF": 132,
+   "Level": 40
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Brilliant_Silk_Gatherer's_Gloves",
+  "set": {
+   "Bonus1Type": 4,
+   "Bonus1": 16,
+   "Bonus2Type": 204,
+   "Bonus2": 4,
+   "Bonus3Type": 23,
+   "Bonus3": 2,
+   "Bonus4Type": 81,
+   "Bonus4": 2,
+   "Bonus5Type": 14,
+   "Bonus5": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Brilliant_Silk_Gatherer's_Jerkin",
+  "set": {
+   "Bonus1": 18,
+   "Bonus2Type": 204,
+   "Bonus2": 4,
+   "Bonus3": 40,
+   "Bonus4Type": 11,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Brilliant_Silken_Threaded_Chitin_Leggings",
+  "set": {
+   "Bonus1": 18,
+   "Bonus2Type": 203,
+   "Bonus2": 4,
+   "Bonus4Type": 12,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Brilliant_Skycaller's_Protector",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus2Type": 43,
+   "Bonus2": 3,
+   "Bonus3Type": 1,
+   "Bonus4Type": 2,
+   "Bonus4": 15,
+   "DPS_AF": 165,
+   "SPD_ABS": 43,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Brilliant_Sludge_Covered_Mace",
+  "set": {
+   "Bonus2": 21,
+   "Bonus3Type": 207,
+   "Bonus3": 4,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Brilliant_Spider_Keeper's_Pants",
+  "set": {
+   "Bonus2Type": 203,
+   "Bonus2": 4,
+   "Bonus3Type": 10,
+   "Bonus3": 36,
+   "Bonus4Type": 210,
+   "Bonus4": 36,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 43,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Brilliant_Spider_Keeper's_Vest",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 10,
+   "Bonus2Type": 5,
+   "Bonus2": 13,
+   "Bonus3Type": 205,
+   "Bonus3": 4,
+   "Bonus4Type": 17,
+   "Bonus4": 5,
+   "Bonus5Type": 19,
+   "Bonus5": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 43,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Brimstone_Shield_of_Chaos",
+  "set": {
+   "Bonus1Type": 173,
+   "Bonus1": 4,
+   "Bonus2Type": 198,
+   "Bonus2": 4,
+   "Bonus3Type": 43,
+   "Bonus3": 5,
+   "Bonus4Type": 202,
+   "Bonus4": 10,
+   "Bonus5Type": 2,
+   "Bonus5": 10,
+   "Bonus6Type": 194,
+   "Bonus6": 5,
+   "Bonus7Type": 11,
+   "Bonus7": 3,
+   "Bonus8Type": 16,
+   "Bonus8": 3,
+   "Bonus9Type": 18,
+   "Bonus9": 3,
+   "Bonus10Type": 148,
+   "Bonus10": 10,
+   "DPS_AF": 168,
+   "SPD_ABS": 32,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Broken_Piston_Fragment",
+  "set": {
+   "ProcSpellID": 803742,
+   "IsTradable": 1,
+   "DPS_AF": 162,
+   "SPD_ABS": 27,
+   "Level": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Brutal_Bearguard",
+  "set": {
+   "Bonus1Type": 170,
+   "Bonus1": 4,
+   "Bonus2Type": 17,
+   "Bonus3Type": 19,
+   "Bonus3": 3,
+   "IsTradable": 1,
+   "DPS_AF": 102,
+   "SPD_ABS": 46,
+   "Level": 30
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Buckler_of_Outcast_Fame",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus1": 12,
+   "Bonus2Type": 3,
+   "Bonus2": 9,
+   "Bonus3Type": 196,
+   "Bonus3": 3,
+   "IsTradable": 1,
+   "DPS_AF": 117,
+   "SPD_ABS": 26,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Carved_Keltoi_Bow",
+  "set": {
+   "Bonus1Type": 168,
+   "Bonus1": 3,
+   "Bonus2": 13,
+   "Bonus3Type": 254,
+   "Bonus3": 2,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 93,
+   "SPD_ABS": 42,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cave_Lurker's_Boots",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 16,
+   "Bonus2Type": 1,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 11,
+   "Bonus4": 6,
+   "Bonus5Type": 14,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cave_Lurker's_Gloves",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2": 16,
+   "Bonus3Type": 4,
+   "Bonus3": 16,
+   "Bonus4Type": 10,
+   "Bonus4": 25,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cave_Lurker's_Helm",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 16,
+   "Bonus2Type": 10,
+   "Bonus2": 25,
+   "Bonus3Type": 18,
+   "Bonus3": 6,
+   "Bonus4Type": 16,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cave_Lurker's_Jerkin",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 16,
+   "Bonus3Type": 10,
+   "Bonus3": 25,
+   "Bonus4Type": 17,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "BonusLevel": 22,
+   "LevelRequirement": 35,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "SPD_ABS": 10,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cave_Lurker's_Leggings",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus2Type": 3,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 19,
+   "Bonus4": 6,
+   "Bonus5Type": 15,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cave_Lurker's_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 13,
+   "Bonus4": 6,
+   "Bonus5Type": 12,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cave_Prowler's_Boots",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 16,
+   "Bonus2Type": 1,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 11,
+   "Bonus4": 6,
+   "Bonus5Type": 14,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cave_Prowler's_Helm",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 16,
+   "Bonus2Type": 10,
+   "Bonus2": 25,
+   "Bonus3Type": 18,
+   "Bonus3": 6,
+   "Bonus4Type": 16,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cave_Prowler's_Leggings",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 16,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 19,
+   "Bonus4": 6,
+   "Bonus5Type": 15,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cave_Prowler's_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 16,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 13,
+   "Bonus4": 6,
+   "Bonus5Type": 12,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cave_Prowler's_Vest",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 16,
+   "Bonus3Type": 10,
+   "Bonus3": 25,
+   "Bonus4Type": 17,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Celestial_Warchain_Hauberk",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus2Type": 156,
+   "Bonus3Type": 202,
+   "Bonus3": 5,
+   "Bonus4Type": 10,
+   "Bonus4": 60,
+   "Bonus5Type": 196,
+   "Bonus5": 6,
+   "Bonus6Type": 198,
+   "Bonus6": 4,
+   "Bonus7Type": 153,
+   "Bonus7": 4,
+   "Bonus8Type": 13,
+   "Bonus8": 3,
+   "Bonus9Type": 17,
+   "Bonus9": 3,
+   "Bonus10Type": 19,
+   "Bonus10": 3,
+   "ProcSpellID": 803789,
+   "IsTradable": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Celestial_Warchain_Sleeves",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 6,
+   "Bonus2": 15,
+   "Bonus3Type": 2,
+   "Bonus3": 27,
+   "Bonus4Type": 4,
+   "Bonus4": 21,
+   "IsTradable": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ceremonial_Black_Dirk",
+  "set": {
+   "Bonus1": 18,
+   "Bonus2": 19,
+   "Bonus3Type": 204,
+   "Bonus3": 4,
+   "Bonus4Type": 15,
+   "Bonus4": 4,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ceremonial_Robe",
+  "set": {
+   "Bonus1": 18,
+   "Bonus2Type": 205,
+   "Bonus2": 4,
+   "Bonus4Type": 13,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 43,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_alb_fiery_impaler",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 40,
+   "Bonus2": 3,
+   "Bonus3Type": 148,
+   "Bonus3": 12,
+   "Bonus4Type": 1,
+   "Bonus4": 22,
+   "Bonus5Type": 4,
+   "Bonus5": 18,
+   "Bonus6Type": 173,
+   "Bonus6": 2,
+   "ProcSpellID": 803832,
+   "IsTradable": 1,
+   "BonusLevel": 34,
+   "LevelRequirement": 49,
+   "DPS_AF": 165,
+   "SPD_ABS": 55,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_hib_blade_ward",
+  "set": {
+   "Bonus2Type": 1,
+   "Bonus2": 9,
+   "Bonus3Type": 17,
+   "Bonus3": 8,
+   "IsTradable": 1,
+   "BonusLevel": 34,
+   "DPS_AF": 141,
+   "SPD_ABS": 45,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_hib_silvered_spellbound_dagger",
+  "set": {
+   "ProcSpellID": 803733,
+   "IsTradable": 1,
+   "BonusLevel": 31,
+   "LevelRequirement": 41,
+   "DPS_AF": 141,
+   "SPD_ABS": 24,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_hib_silvered_spellbound_shield",
+  "set": {
+   "Bonus1Type": 43,
+   "Bonus1": 6,
+   "Bonus2Type": 1,
+   "Bonus2": 9,
+   "IsTradable": 1,
+   "BonusLevel": 34,
+   "DPS_AF": 141,
+   "SPD_ABS": 45,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_mid_barbed_crescent_crown",
+  "set": {
+   "Bonus1": 15,
+   "Bonus2": 15,
+   "Bonus3": 40,
+   "IsTradable": 1,
+   "BonusLevel": 17,
+   "DPS_AF": 60,
+   "Level": 30
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_mid_boots_of_favor",
+  "set": {
+   "Bonus1": 15,
+   "Bonus2": 15,
+   "Bonus3": 20,
+   "IsTradable": 1,
+   "BonusLevel": 14,
+   "DPS_AF": 56,
+   "Level": 28
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_mid_rigid_crescent_crown",
+  "set": {
+   "Bonus1Type": 4,
+   "Bonus1": 15,
+   "Bonus2Type": 2,
+   "Bonus2": 15,
+   "Bonus3": 40,
+   "IsTradable": 1,
+   "BonusLevel": 17,
+   "DPS_AF": 60,
+   "Level": 30
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_mid_spiked_crescent_crown",
+  "set": {
+   "Bonus1": 15,
+   "Bonus2": 15,
+   "Bonus3": 40,
+   "IsTradable": 1,
+   "BonusLevel": 17,
+   "DPS_AF": 60,
+   "Level": 30
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_mid_spirit_staff_spiritmaster",
+  "set": {
+   "Bonus1Type": 120,
+   "Bonus2Type": 121,
+   "Bonus3Type": 137,
+   "Bonus3": 13,
+   "Bonus4Type": 196,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "BonusLevel": 11,
+   "DPS_AF": 51,
+   "Level": 13
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_mid_thick_crescent_crown",
+  "set": {
+   "Bonus1": 15,
+   "Bonus2Type": 196,
+   "Bonus2": 5,
+   "Bonus3Type": 1,
+   "Bonus3": 15,
+   "IsTradable": 1,
+   "BonusLevel": 18,
+   "DPS_AF": 66,
+   "Level": 33
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_mid_tomte_jerkin",
+  "set": {
+   "IsTradable": 1,
+   "BonusLevel": 6,
+   "DPS_AF": 24,
+   "Level": 12
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_mid_willow_wind_bow",
+  "set": {
+   "Bonus1": 25,
+   "Bonus2Type": 0,
+   "Bonus2": 0,
+   "IsTradable": 1,
+   "BonusLevel": 14,
+   "DPS_AF": 84,
+   "Level": 24
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_mid_woven_crescent_crown",
+  "set": {
+   "Bonus1": 15,
+   "Bonus2Type": 196,
+   "Bonus2": 5,
+   "Bonus3Type": 1,
+   "Bonus3": 15,
+   "IsTradable": 1,
+   "BonusLevel": 18,
+   "DPS_AF": 30,
+   "Level": 30
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cuiseag`s Blade",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 1,
+   "DPS_AF": 42,
+   "SPD_ABS": 32
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cursed_Spirit_Spear",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 1,
+   "Bonus2Type": 1,
+   "Bonus2": 10,
+   "Bonus3Type": 4,
+   "Bonus3": 6,
+   "Bonus4Type": 0,
+   "Bonus4": 0,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 93,
+   "SPD_ABS": 42,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Damp_Shell_Flecked_Boots",
+  "set": {
+   "Bonus1": 16,
+   "Bonus2Type": 156,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 11,
+   "Bonus4": 6,
+   "Bonus5Type": 14,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 35,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Damp_Shell_Flecked_Pants",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 16,
+   "Bonus2Type": 3,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 19,
+   "Bonus4": 6,
+   "Bonus5Type": 15,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 35,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Damp_Shell_Flecked_Robe",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 156,
+   "Bonus2": 16,
+   "Bonus3": 25,
+   "Bonus4Type": 17,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 35,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Damp_Shell_Flecked_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 16,
+   "Bonus2Type": 2,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 13,
+   "Bonus4": 6,
+   "Bonus5Type": 12,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 35,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Damp_Shell_Flecked_Vest",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 16,
+   "Bonus3Type": 10,
+   "Bonus3": 25,
+   "Bonus4Type": 17,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 35,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Darkened_Battle_Shield",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 16,
+   "Bonus2Type": 201,
+   "Bonus2": 4,
+   "Bonus3Type": 43,
+   "Bonus3": 3,
+   "Bonus5Type": 13,
+   "Bonus5": 4,
+   "IsTradable": 1,
+   "DPS_AF": 138,
+   "SPD_ABS": 42,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Darkened_Defender",
+  "set": {
+   "Bonus1": 15,
+   "Bonus2Type": 202,
+   "Bonus2": 4,
+   "Bonus3Type": 16,
+   "Bonus4Type": 11,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "DarkPriestStaff",
+  "set": {
+   "IsTradable": 1,
+   "IsDropable": 1,
+   "Quality": 89,
+   "DPS_AF": 51,
+   "Level": 13
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Deathly Cabalist Staff",
+  "set": {
+   "Bonus1Type": 123,
+   "Bonus1": 38,
+   "Bonus2Type": 130,
+   "Bonus3Type": 129,
+   "Bonus4Type": 196,
+   "Bonus4": 10,
+   "ProcSpellID": 803713,
+   "DPS_AF": 147
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Desperate_Demon_Shield",
+  "set": {
+   "IsTradable": 1,
+   "DPS_AF": 117,
+   "SPD_ABS": 38,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Despoiled_Great_Hammer",
+  "set": {
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Despoiled_Lochaber_Axe",
+  "set": {
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Despoiled_Lucerne_Hammer",
+  "set": {
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Despoiled_Two-handed_Sword",
+  "set": {
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "DirkOfTheOtherworld",
+  "set": {
+   "DPS_AF": 72,
+   "SPD_ABS": 23,
+   "Level": 20
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Doom_Sword",
+  "set": {
+   "Bonus3Type": 11,
+   "Bonus3": 8,
+   "Bonus4Type": 2,
+   "Bonus4": 7,
+   "ProcSpellID": 803714,
+   "IsTradable": 1,
+   "Quality": 91,
+   "DPS_AF": 162,
+   "SPD_ABS": 28
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Drakulv_Great_Shield",
+  "set": {
+   "Bonus1Type": 43,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 18,
+   "Bonus3Type": 4,
+   "Bonus3": 16,
+   "Bonus4Type": 201,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "DPS_AF": 165,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Drakulv_Shield",
+  "set": {
+   "Bonus1Type": 43,
+   "Bonus1": 3,
+   "Bonus2Type": 12,
+   "Bonus3Type": 15,
+   "Bonus3": 6,
+   "Bonus4Type": 18,
+   "IsTradable": 1,
+   "DPS_AF": 165,
+   "SPD_ABS": 28,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Driftwood_Staff",
+  "set": {
+   "Bonus1Type": 165,
+   "Bonus1": 25,
+   "Bonus2Type": 191,
+   "Bonus2": 1,
+   "Bonus3Type": 198,
+   "Bonus3": 1,
+   "Bonus4Type": 196,
+   "Bonus4": 4,
+   "Bonus5Type": 211,
+   "Bonus5": 4,
+   "IsTradable": 1,
+   "Quality": 99,
+   "DPS_AF": 75,
+   "Level": 21
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Earth_Crafted_Molded_Boots",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 11,
+   "Bonus3": 5,
+   "Bonus4Type": 14,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Earth_Crafted_Molded_Helm",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 18,
+   "Bonus3": 5,
+   "Bonus4Type": 16,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Earth_Crafted_Molded_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 13,
+   "Bonus3": 5,
+   "Bonus4Type": 12,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Earth_Crafted_Root_Boots",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 11,
+   "Bonus3": 5,
+   "Bonus4Type": 14,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Earth_Crafted_Root_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 13,
+   "Bonus3": 5,
+   "Bonus4Type": 12,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Earth_Crafted_Scale_Boots",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 11,
+   "Bonus3": 5,
+   "Bonus4Type": 14,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Earth_Crafted_Scale_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 13,
+   "Bonus3": 5,
+   "Bonus4Type": 12,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Earth_Crafted_Shield",
+  "set": {
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 10,
+   "Bonus3Type": 0,
+   "Bonus3": 0,
+   "Bonus4Type": 0,
+   "Bonus4": 0,
+   "IsTradable": 1,
+   "DPS_AF": 93,
+   "SPD_ABS": 40,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Endearment Dagger",
+  "set": {
+   "Bonus1Type": 44,
+   "Bonus2Type": 4,
+   "DPS_AF": 63
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Enslaved Spellbinder Cap",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus2Type": 5,
+   "Bonus2": 16,
+   "Bonus3Type": 205,
+   "Bonus3": 3,
+   "Bonus4Type": 13,
+   "Bonus4": 5,
+   "Quality": 100,
+   "DPS_AF": 43,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Exceptional_Maligned_Avernal_Great_Sword2",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 21,
+   "Bonus3Type": 201,
+   "Bonus3": 2,
+   "BonusLevel": 19,
+   "Quality": 98,
+   "DPS_AF": 123
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Exquisite_Avernal_Malison_Hammer",
+  "set": {
+   "Bonus1Type": 28,
+   "Bonus1": 6,
+   "Bonus3Type": 2,
+   "Bonus3": 7,
+   "Bonus4Type": 202,
+   "Bonus4": 6,
+   "ProcSpellID": 803778,
+   "BonusLevel": 35,
+   "Quality": 100,
+   "DPS_AF": 165,
+   "SPD_ABS": 31,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Exquisite_Avernal_Malison_Quarterstaff",
+  "set": {
+   "Bonus1Type": 48,
+   "Bonus1": 6,
+   "Bonus2Type": 4,
+   "Bonus3Type": 2,
+   "Bonus3": 7,
+   "Bonus4Type": 202,
+   "Bonus4": 6,
+   "BonusLevel": 35,
+   "Quality": 100,
+   "DPS_AF": 165,
+   "SPD_ABS": 31,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Faded_Spiderweave_Boots",
+  "set": {
+   "Bonus1": 9,
+   "Bonus2Type": 3,
+   "Bonus2": 16,
+   "Bonus3": 12,
+   "Bonus4Type": 11,
+   "Bonus4": 6,
+   "Bonus5Type": 14,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Faded_Spiderweave_Gauntlets",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 16,
+   "Bonus3Type": 4,
+   "Bonus3": 16,
+   "Bonus4Type": 10,
+   "Bonus4": 25,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Faded_Spiderweave_Helm",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 16,
+   "Bonus2Type": 10,
+   "Bonus2": 25,
+   "Bonus3Type": 18,
+   "Bonus3": 6,
+   "Bonus4Type": 16,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Faded_Spiderweave_Leggings",
+  "set": {
+   "Bonus1": 9,
+   "Bonus2": 16,
+   "Bonus3": 12,
+   "Bonus4Type": 19,
+   "Bonus4": 6,
+   "Bonus5Type": 15,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Faded_Spiderweave_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 16,
+   "Bonus2Type": 2,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 13,
+   "Bonus4": 6,
+   "Bonus5Type": 12,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "FasrifsDismalDay",
+  "set": {
+   "IsTradable": 1,
+   "IsDropable": 1,
+   "Quality": 90,
+   "DPS_AF": 48,
+   "Level": 12
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Fathomless_Deepscale_Boots",
+  "set": {
+   "Bonus1": 16,
+   "Bonus2Type": 1,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 11,
+   "Bonus4": 6,
+   "Bonus5Type": 14,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Fathomless_Deepscale_Leggings",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 16,
+   "Bonus2Type": 3,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 19,
+   "Bonus4": 6,
+   "Bonus5Type": 15,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Fathomless_Deepscale_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 16,
+   "Bonus2Type": 2,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 13,
+   "Bonus4": 6,
+   "Bonus5Type": 12,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Finely_Crafted_Spear",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus2Type": 1,
+   "Bonus2": 10,
+   "Bonus3Type": 4,
+   "Bonus3": 10,
+   "Bonus4Type": 201,
+   "Bonus4": 2,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 69,
+   "SPD_ABS": 57,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "FinelyCraftedCrossbow",
+  "set": {
+   "IsTradable": 1,
+   "IsDropable": 1,
+   "Quality": 99,
+   "DPS_AF": 60,
+   "SPD_ABS": 40,
+   "Level": 16
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Flayed_Hagbui_Boots",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 11,
+   "Bonus3": 5,
+   "Bonus4Type": 14,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Flayed_Hagbui_Gloves",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 13,
+   "Bonus2Type": 4,
+   "Bonus2": 13,
+   "Bonus3Type": 10,
+   "Bonus3": 20,
+   "Bonus4Type": 0,
+   "Bonus4": 0,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Flayed_Hagbui_Helm",
+  "set": {
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 18,
+   "Bonus3": 5,
+   "Bonus4Type": 16,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Flayed_Hagbui_Leggings",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 19,
+   "Bonus3": 5,
+   "Bonus4Type": 15,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Fleeting_Souls_Leggings",
+  "set": {
+   "Bonus3Type": 180,
+   "Bonus3": 3,
+   "Bonus4Type": 0,
+   "Bonus4": 0,
+   "IsTradable": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Fleeting_Souls_Sleeves",
+  "set": {
+   "Bonus3Type": 180,
+   "Bonus3": 3,
+   "Bonus4Type": 0,
+   "Bonus4": 0,
+   "IsTradable": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Gem_Studded_Dagger",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 6,
+   "Bonus2Type": 202,
+   "Bonus2": 2,
+   "Bonus3Type": 44,
+   "Bonus3": 2,
+   "BonusLevel": 8,
+   "Quality": 99,
+   "Level": 10
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Generals_Guard",
+  "set": {
+   "Bonus1Type": 43,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 9,
+   "IsTradable": 1,
+   "DPS_AF": 132,
+   "SPD_ABS": 26,
+   "Level": 40
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ghostly_Blade_of_Vengence",
+  "set": {
+   "Bonus1Type": 28,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 15,
+   "ProcSpellID": 803741,
+   "IsTradable": 1,
+   "DPS_AF": 147,
+   "Level": 45
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Giant_Swath-cutter",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 18,
+   "Bonus2Type": 201,
+   "Bonus2": 4,
+   "Bonus3Type": 75,
+   "Bonus3": 3,
+   "Bonus4Type": 40,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Gladiator_Exquisite_Avernal_Malison_Mace",
+  "set": {
+   "Bonus4Type": 202,
+   "Bonus4": 6,
+   "ProcSpellID": 803778,
+   "IsTradable": 1,
+   "IsDropable": 1,
+   "Quality": 100,
+   "DPS_AF": 165,
+   "SPD_ABS": 35,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "glowingmithrilbuildinghammer",
+  "set": {
+   "Quality": 89,
+   "DPS_AF": 102,
+   "SPD_ABS": 30,
+   "Level": 30
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Goblin-forged_Breastplate",
+  "set": {
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Great_Bone_Heart-finder",
+  "set": {
+   "Bonus1Type": 168,
+   "Bonus2": 18,
+   "Bonus3Type": 198,
+   "Bonus3": 2,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 117,
+   "SPD_ABS": 42,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Hammer_of_Atonement",
+  "set": {
+   "Quality": 99,
+   "DPS_AF": 51,
+   "Level": 13
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Hearthwood_Branch",
+  "set": {
+   "Bonus1": 29,
+   "Bonus2": 29,
+   "Bonus3": 29,
+   "Bonus4": 29,
+   "IsTradable": 1,
+   "DPS_AF": 90,
+   "SPD_ABS": 43,
+   "Level": 26
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Hollowed_Crustacean_Arms",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 16,
+   "Bonus2Type": 2,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 13,
+   "Bonus4": 6,
+   "Bonus5Type": 12,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Hollowed_Crustacean_Carapace",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2": 16,
+   "Bonus3Type": 10,
+   "Bonus3": 25,
+   "Bonus4Type": 17,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Hollowed_Crustacean_Chitin",
+  "set": {
+   "Bonus1": 16,
+   "Bonus2Type": 10,
+   "Bonus2": 25,
+   "Bonus3Type": 18,
+   "Bonus3": 6,
+   "Bonus4Type": 16,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Hollowed_Crustacean_Claws",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 16,
+   "Bonus3Type": 4,
+   "Bonus3": 16,
+   "Bonus4Type": 10,
+   "Bonus4": 25,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Hollowed_Crustacean_Leg-tips",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 16,
+   "Bonus2Type": 1,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 11,
+   "Bonus4": 6,
+   "Bonus5Type": 14,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Holy_Crushed_Breastplate_str",
+  "set": {
+   "Bonus2Type": 3,
+   "Bonus2": 18,
+   "Bonus3Type": 1,
+   "Bonus3": 15,
+   "Bonus5Type": 0,
+   "IsTradable": 1,
+   "DPS_AF": 102,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ice-Shadow_Jerkin",
+  "set": {
+   "Bonus1Type": 167,
+   "Bonus2Type": 49,
+   "Bonus2": 3,
+   "Bonus3Type": 3,
+   "Bonus3": 27,
+   "Bonus4Type": 203,
+   "Bonus4": 6,
+   "Bonus5Type": 200,
+   "Bonus5": 4,
+   "Bonus6Type": 173,
+   "Bonus6": 4,
+   "Bonus7Type": 10,
+   "Bonus7": 50,
+   "Bonus8Type": 13,
+   "Bonus8": 3,
+   "Bonus9Type": 17,
+   "Bonus9": 3,
+   "Bonus10Type": 19,
+   "Bonus10": 3,
+   "ProcSpellID": 803789,
+   "IsTradable": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ice_Forged_Battle_Hammer",
+  "set": {
+   "IsTradable": 1,
+   "DPS_AF": 135,
+   "SPD_ABS": 37,
+   "Level": 41
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Imperial_Great_Shield",
+  "set": {
+   "Bonus1Type": 43,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 13,
+   "Bonus3Type": 0,
+   "Bonus3": 0,
+   "IsTradable": 1,
+   "DPS_AF": 117,
+   "SPD_ABS": 40,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Imperial_Kite_Shield",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 15,
+   "Bonus2Type": 3,
+   "Bonus2": 9,
+   "Bonus3Type": 201,
+   "Bonus3": 3,
+   "Bonus4Type": 12,
+   "Bonus4": 4,
+   "IsTradable": 1,
+   "DPS_AF": 87,
+   "SPD_ABS": 41,
+   "Level": 25
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Imperial_Small_Shield",
+  "set": {
+   "Bonus1Type": 43,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 13,
+   "Bonus3Type": 0,
+   "Bonus3": 0,
+   "IsTradable": 1,
+   "DPS_AF": 117,
+   "SPD_ABS": 32,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Imperial_Sword_of_the_Depths",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 1,
+   "Bonus2": 13,
+   "Bonus3Type": 4,
+   "Bonus3": 10,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 117,
+   "SPD_ABS": 35,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "JoylessAbsolution",
+  "set": {
+   "Bonus1Type": 26,
+   "Bonus1": 1,
+   "Bonus2Type": 4,
+   "Bonus2": 4,
+   "IsTradable": 1,
+   "IsDropable": 1,
+   "Quality": 89,
+   "DPS_AF": 60,
+   "Level": 16
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "King's_Nail",
+  "set": {
+   "Bonus1Type": 50,
+   "Bonus1": 5,
+   "Bonus3Type": 4,
+   "Bonus3": 6,
+   "ProcSpellID": 803707,
+   "DPS_AF": 162,
+   "SPD_ABS": 29
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Kings_Nail",
+  "set": {
+   "Bonus1Type": 50,
+   "Bonus1": 5,
+   "Bonus3Type": 4,
+   "Bonus3": 6,
+   "ProcSpellID": 803707,
+   "IsTradable": 1,
+   "DPS_AF": 162,
+   "SPD_ABS": 29
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lava Forged Sword",
+  "set": {
+   "ProcSpellID": 803707,
+   "DPS_AF": 165,
+   "SPD_ABS": 28,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lava_Forged_Sword",
+  "set": {
+   "Bonus2": 10,
+   "Bonus3": 10,
+   "Bonus4": 3,
+   "ProcSpellID": 803707,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 165,
+   "SPD_ABS": 28,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lavish_Reinforced_Boots",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 9,
+   "Bonus2Type": 10,
+   "Bonus2": 8,
+   "Bonus3Type": 11,
+   "Bonus3": 3,
+   "Bonus4Type": 16,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lavish_Reinforced_Gauntlets",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 9,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 16,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lavish_Reinforced_Helm",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 9,
+   "Bonus2Type": 10,
+   "Bonus2": 8,
+   "Bonus3Type": 18,
+   "Bonus3": 3,
+   "Bonus4Type": 16,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lavish_Reinforced_Leggings",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 9,
+   "Bonus2Type": 10,
+   "Bonus2": 8,
+   "Bonus3Type": 19,
+   "Bonus3": 3,
+   "Bonus4Type": 15,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lavish_Reinforced_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 9,
+   "Bonus2Type": 10,
+   "Bonus2": 8,
+   "Bonus3Type": 13,
+   "Bonus3": 3,
+   "Bonus4Type": 12,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lavish_Reinforced_Vest",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 2,
+   "Bonus2Type": 1,
+   "Bonus2": 9,
+   "Bonus3": 8,
+   "Bonus4Type": 17,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Longsword_of_the_Indomitable",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 1,
+   "Bonus2Type": 1,
+   "Bonus2": 13,
+   "Bonus3Type": 4,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 117,
+   "SPD_ABS": 35,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Luminous_Molten_Magma_Sword",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 15,
+   "Bonus3Type": 1,
+   "Bonus3": 16,
+   "Bonus4Type": 10,
+   "Bonus4": 40,
+   "ProcSpellID": 803706,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 165,
+   "SPD_ABS": 28,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Luminous_Odyllic_Gloves",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus2Type": 163,
+   "Bonus2": 4,
+   "Bonus3Type": 10,
+   "Bonus3": 45,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 51,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Luminous_Regal_Lupine_War_Hammer",
+  "set": {
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "SPD_ABS": 49,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lustrous_Black_Orm_Scaled_Shield",
+  "set": {
+   "Bonus2Type": 15,
+   "Bonus2": 6,
+   "Bonus4Type": 1,
+   "Bonus4": 7,
+   "IsTradable": 1,
+   "DPS_AF": 162,
+   "SPD_ABS": 40,
+   "Level": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lustrous_Crude_Leather_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 13,
+   "Bonus4": 6,
+   "Bonus5Type": 12,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lustrous_Crude_Silk_Boots",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 16,
+   "Bonus2Type": 156,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 11,
+   "Bonus4": 6,
+   "Bonus5Type": 14,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 43,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lustrous_Crude_Silk_Cap",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus1": 16,
+   "Bonus2Type": 10,
+   "Bonus2": 25,
+   "Bonus3": 6,
+   "Bonus4Type": 16,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 43,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lustrous_Crude_Silk_Gloves",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2": 16,
+   "Bonus3Type": 10,
+   "Bonus3": 25,
+   "Bonus4Type": 196,
+   "Bonus4": 9,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 43,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lustrous_Crude_Silk_Vest",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 156,
+   "Bonus2": 16,
+   "Bonus3Type": 10,
+   "Bonus3": 25,
+   "Bonus4Type": 17,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 43,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lustrous_Crude_Spear",
+  "set": {
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lustrous_Enslaved_Gladiator_Coif",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus2Type": 3,
+   "Bonus2": 18,
+   "Bonus3Type": 203,
+   "Bonus3": 3,
+   "Bonus4Type": 82,
+   "Bonus4": 2,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lustrous_Enslaved_Knave_Helm",
+  "set": {
+   "Bonus1Type": 4,
+   "Bonus1": 19,
+   "Bonus2Type": 204,
+   "Bonus2": 3,
+   "Bonus3Type": 49,
+   "Bonus3": 2,
+   "Bonus4Type": 10,
+   "Bonus4": 32,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lustrous_Faded_Spiderweave_Vest",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 16,
+   "Bonus3": 25,
+   "Bonus4Type": 17,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lustrous_Heavy_Bastard_Sword",
+  "set": {
+   "Bonus1": 21,
+   "Bonus3Type": 201,
+   "Bonus3": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lustrous_Heavy_Great_Sword",
+  "set": {
+   "Bonus1": 21,
+   "Bonus2Type": 2,
+   "Bonus3Type": 201,
+   "Bonus3": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lustrous_Thrall's_Ruined_Boots",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 9,
+   "Bonus2Type": 3,
+   "Bonus2": 16,
+   "Bonus3": 12,
+   "Bonus4Type": 11,
+   "Bonus4": 6,
+   "Bonus5Type": 14,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lustrous_Thrall's_Ruined_Coif",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 16,
+   "Bonus2Type": 10,
+   "Bonus2": 25,
+   "Bonus3Type": 18,
+   "Bonus3": 6,
+   "Bonus4Type": 16,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lustrous_Thrall's_Ruined_Gloves",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 16,
+   "Bonus3Type": 4,
+   "Bonus3": 6,
+   "Bonus4Type": 10,
+   "Bonus4": 25,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Lustrous_Thrall's_Ruined_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 16,
+   "Bonus2Type": 2,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 12,
+   "Bonus4Type": 13,
+   "Bonus4": 6,
+   "Bonus5Type": 12,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Mace_of_Spores",
+  "set": {
+   "Bonus2Type": 209,
+   "Bonus2": 4,
+   "Bonus3Type": 196,
+   "Bonus3": 3,
+   "Bonus4Type": 187,
+   "Bonus4": 2,
+   "SpellID": 810913,
+   "Charges": 10,
+   "MaxCharges": 10,
+   "CanUseEvery": 90,
+   "IsTradable": 1,
+   "SPD_ABS": 36,
+   "Level": 45
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Mace_of_the_Spectral",
+  "set": {
+   "Bonus1Type": 25,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 6,
+   "IsTradable": 1,
+   "DPS_AF": 117
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Malefic_Studded_Gloves",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 9,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 16,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Malefic_Studded_Jerkin",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus3Type": 10,
+   "Bonus3": 8,
+   "Bonus4Type": 17,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Malevolent_Darkspire_Mace",
+  "set": {
+   "Bonus3Type": 201,
+   "Bonus3": 6,
+   "Bonus4Type": 4,
+   "Bonus4": 18,
+   "Bonus5Type": 204,
+   "DPS_AF": 165
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Malevolent_Hammer",
+  "set": {
+   "Bonus1Type": 25,
+   "Bonus1": 5,
+   "Bonus2Type": 20,
+   "Bonus3Type": 1,
+   "Bonus3": 6,
+   "ProcSpellID": 803841,
+   "IsTradable": 1,
+   "DPS_AF": 162,
+   "SPD_ABS": 48
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Mephitic_Leather_Helm",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 9,
+   "Bonus2Type": 10,
+   "Bonus2": 8,
+   "Bonus3Type": 18,
+   "Bonus3": 3,
+   "Bonus4Type": 16,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Miscreant's_Helm",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 9,
+   "Bonus2Type": 10,
+   "Bonus2": 8,
+   "Bonus3Type": 18,
+   "Bonus3": 3,
+   "Bonus4Type": 16,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 97,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Mithrian_Longsword",
+  "set": {
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 69,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Moldy_Tombdweller's_Bow",
+  "set": {
+   "Bonus1Type": 168,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 13,
+   "Bonus3Type": 254,
+   "Bonus3": 2,
+   "Bonus4Type": 0,
+   "Bonus4": 0,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 93,
+   "SPD_ABS": 42,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Moldy_Tombdweller_Boots",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 11,
+   "Bonus3": 5,
+   "Bonus4Type": 14,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 27,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Moldy_Tombdweller_Cap",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 18,
+   "Bonus3": 5,
+   "Bonus4Type": 16,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 27,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Moldy_Tombdweller_Pants",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 19,
+   "Bonus3": 5,
+   "Bonus4Type": 15,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 27,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Moldy_Tombdweller_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 13,
+   "Bonus3": 5,
+   "Bonus4Type": 12,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 27,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Moldy_Tombdweller_Vest",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 156,
+   "Bonus2": 13,
+   "Bonus3Type": 10,
+   "Bonus3": 10,
+   "Bonus4Type": 17,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 27,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Mora_Staff_of_Darkness",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 1,
+   "Bonus2Type": 156,
+   "Bonus2": 13,
+   "Bonus3Type": 254,
+   "Bonus3": 2,
+   "Bonus4Type": 0,
+   "Bonus4": 0,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 93,
+   "SPD_ABS": 50,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Noble's_Leather_Boots",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 9,
+   "Bonus2": 8,
+   "Bonus3Type": 11,
+   "Bonus3": 3,
+   "Bonus4Type": 14,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Noble's_Leather_Gloves",
+  "set": {
+   "Bonus1": 9,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 16,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Noble's_Leather_Helm",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 9,
+   "Bonus2Type": 10,
+   "Bonus2": 8,
+   "Bonus3Type": 18,
+   "Bonus3": 3,
+   "Bonus4Type": 16,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Noble's_Leather_Jerkin",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 2,
+   "Bonus2Type": 1,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 8,
+   "Bonus4Type": 17,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Noble's_Leather_Leggings",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 9,
+   "Bonus2Type": 10,
+   "Bonus2": 8,
+   "Bonus3Type": 19,
+   "Bonus3": 3,
+   "Bonus4Type": 15,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Noble's_Leather_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 9,
+   "Bonus2Type": 10,
+   "Bonus2": 8,
+   "Bonus3Type": 13,
+   "Bonus3": 3,
+   "Bonus4Type": 12,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "oaken_recurve_bow3",
+  "set": {
+   "Quality": 99,
+   "DPS_AF": 51,
+   "SPD_ABS": 48,
+   "Level": 13
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ogre_Forged_Quarterstaff",
+  "set": {
+   "IsTradable": 1,
+   "DPS_AF": 78,
+   "Level": 22
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ogre_King's_Decider",
+  "set": {
+   "IsTradable": 1,
+   "DPS_AF": 60,
+   "SPD_ABS": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ogre_Kings_Decider",
+  "set": {
+   "IsTradable": 1,
+   "DPS_AF": 60,
+   "SPD_ABS": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Old Frigid Azure Crusher",
+  "set": {
+   "Bonus2Type": 1,
+   "Bonus2": 22,
+   "Bonus4Type": 17,
+   "Bonus4": 11,
+   "Charges": 0,
+   "MaxCharges": 0,
+   "ProcSpellID": 803846,
+   "DPS_AF": 165,
+   "SPD_ABS": 38,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Orc_Spine_Rapier",
+  "set": {
+   "Bonus1Type": 46,
+   "Bonus1": 1,
+   "Bonus2Type": 2,
+   "Bonus2": 4,
+   "IsTradable": 1,
+   "Quality": 89,
+   "DPS_AF": 96,
+   "Level": 28
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Outcast_Half_Orc_Mace",
+  "set": {
+   "Bonus1Type": 25,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 12,
+   "Bonus3Type": 201,
+   "Bonus4Type": 171,
+   "Bonus5Type": 186,
+   "ProcSpellID": 803727,
+   "IsTradable": 1,
+   "SPD_ABS": 35,
+   "Level": 45
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Pearl_Rapier",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 1,
+   "Bonus2Type": 2,
+   "Bonus2": 13,
+   "Bonus3Type": 4,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 117,
+   "SPD_ABS": 32,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Peligan Blade Cutter",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 1,
+   "Bonus2Type": 1,
+   "Bonus2": 13,
+   "Bonus3Type": 4,
+   "Bonus3": 10,
+   "Bonus4Type": 0,
+   "Bonus4": 0,
+   "ProcSpellID": 803770,
+   "Quality": 100,
+   "DPS_AF": 117,
+   "SPD_ABS": 42,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Pilfered_Traveler's_Mace",
+  "set": {
+   "IsTradable": 1,
+   "DPS_AF": 42,
+   "Level": 10
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "pittedstaffoftheblazinginferno",
+  "set": {
+   "Bonus1Type": 124,
+   "Bonus1": 26,
+   "Bonus2Type": 127,
+   "Bonus2": 17,
+   "Bonus4Type": 196,
+   "Bonus4": 5,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "PittedStaffOfWinter",
+  "set": {
+   "Bonus1Type": 126,
+   "Bonus1": 26,
+   "Bonus2Type": 127,
+   "Bonus2": 17,
+   "Bonus3Type": 125,
+   "Bonus4Type": 196,
+   "Bonus4": 5,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Preserved_Studded_Gauntlets",
+  "set": {
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Princely Elven Rapier",
+  "set": {
+   "Bonus1Type": 23,
+   "Bonus1": 1,
+   "Bonus3Type": 1,
+   "Bonus3": 10,
+   "DPS_AF": 78,
+   "Level": 22
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Princely Elven Spear",
+  "set": {
+   "Bonus1Type": 40,
+   "Bonus1": 1,
+   "Bonus2Type": 82,
+   "Bonus2": 2,
+   "Bonus3Type": 1,
+   "Bonus3": 10,
+   "Bonus4Type": 184,
+   "DPS_AF": 83,
+   "Level": 24
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Putrescent_Helm",
+  "set": {
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 18,
+   "Bonus3": 5,
+   "Bonus4Type": 16,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Putrescent_Leggings",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 19,
+   "Bonus3": 5,
+   "Bonus4Type": 15,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Putrescent_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 13,
+   "Bonus3": 5,
+   "Bonus4Type": 12,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Regal_Woven_Boots",
+  "set": {
+   "Bonus1": 9,
+   "Bonus2Type": 10,
+   "Bonus2": 8,
+   "Bonus3Type": 11,
+   "Bonus3": 3,
+   "Bonus4Type": 14,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 19,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Regal_Woven_Cap",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus1": 9,
+   "Bonus2Type": 10,
+   "Bonus2": 8,
+   "Bonus3Type": 18,
+   "Bonus3": 3,
+   "Bonus4Type": 16,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 19,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Regal_Woven_Gloves",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 9,
+   "Bonus2Type": 10,
+   "Bonus2": 16,
+   "Bonus3Type": 196,
+   "Bonus3": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 19,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Regal_Woven_Pants",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 9,
+   "Bonus2": 8,
+   "Bonus3Type": 19,
+   "Bonus3": 3,
+   "Bonus4Type": 15,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 19,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Regal_Woven_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 9,
+   "Bonus2Type": 10,
+   "Bonus2": 8,
+   "Bonus3Type": 13,
+   "Bonus3": 3,
+   "Bonus4Type": 12,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 19,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Regal_Woven_Vest",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 2,
+   "Bonus2Type": 156,
+   "Bonus2": 9,
+   "Bonus3": 8,
+   "Bonus4Type": 17,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 19,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Remorseless_Lab_Alb",
+  "set": {
+   "Bonus3Type": 191,
+   "Bonus3": 1,
+   "Bonus4Type": 0,
+   "Bonus4": 0,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Rigid_Runed_Spine",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 2,
+   "Bonus2Type": 156,
+   "Bonus2": 10,
+   "Bonus3Type": 2,
+   "Bonus3": 10,
+   "Bonus4Type": 209,
+   "Bonus4": 2,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 69,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Royal_Arcane_Mace",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 22,
+   "Bonus2Type": 18,
+   "Bonus2": 8,
+   "Bonus3Type": 25,
+   "Bonus3": 4,
+   "ProcSpellID": 803721,
+   "IsTradable": 1,
+   "Quality": 95,
+   "SPD_ABS": 34
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Royal_Assassins_Vest",
+  "set": {
+   "Bonus1Type": 49,
+   "Bonus1": 4,
+   "Bonus2Type": 1,
+   "Bonus2": 22,
+   "Bonus3Type": 3,
+   "Bonus4Type": 201,
+   "Bonus4": 5,
+   "Bonus5Type": 203,
+   "Bonus5": 5,
+   "Bonus6Type": 200,
+   "Bonus6": 4,
+   "Bonus7Type": 173,
+   "Bonus7": 4,
+   "Bonus8Type": 17,
+   "Bonus8": 3,
+   "Bonus9Type": 13,
+   "Bonus9": 3,
+   "Bonus10Type": 19,
+   "Bonus10": 3,
+   "ProcSpellID": 803789,
+   "IsTradable": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Rune_Staff_of_the_Indomitable",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 1,
+   "Bonus2Type": 156,
+   "Bonus2": 18,
+   "Bonus3Type": 198,
+   "Bonus3": 2,
+   "Bonus4Type": 0,
+   "Bonus4": 0,
+   "SpellID": 803818,
+   "Charges": 10,
+   "MaxCharges": 10,
+   "CanUseEvery": 60,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 117,
+   "SPD_ABS": 50,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Runed_Clay_Battle-shield",
+  "set": {
+   "IsTradable": 1,
+   "DPS_AF": 150,
+   "SPD_ABS": 40,
+   "Level": 46
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Rusted_Ringmail_Coif",
+  "set": {
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Rusted_Ringmail_Gloves",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 16,
+   "Bonus3Type": 10,
+   "Bonus3": 25,
+   "Bonus4Type": 196,
+   "Bonus4": 8,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Rusted_Ringmail_Hauberk",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 156,
+   "Bonus2": 16,
+   "Bonus3": 12,
+   "Bonus4Type": 17,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sable_Warlocks_Robe",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 4,
+   "Bonus2Type": 2,
+   "Bonus2": 24,
+   "Bonus3Type": 202,
+   "Bonus4Type": 198,
+   "Bonus4": 4,
+   "Bonus5Type": 153,
+   "Bonus5": 4,
+   "Bonus6Type": 10,
+   "Bonus6": 60,
+   "Bonus7Type": 210,
+   "Bonus7": 60,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "ProcSpellID": 803789,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sable_Warlocks_Sleeves",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus2Type": 2,
+   "Bonus2": 15,
+   "IsTradable": 1,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Saeor`s Flawless Searing Scythe",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 64,
+   "Bonus3Type": 1,
+   "Bonus3": 21,
+   "DPS_AF": 162,
+   "Level": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sanguine Bowyer`s Sleeves",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 168,
+   "Bonus2": 3,
+   "Bonus3Type": 1,
+   "Bonus3": 27,
+   "Bonus4Type": 2,
+   "Bonus4": 21,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sanguine Bowyer`s Vest",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 24,
+   "Bonus3Type": 1,
+   "Bonus3": 24,
+   "Bonus4Type": 201,
+   "Bonus4": 6,
+   "Bonus5Type": 173,
+   "Bonus5": 5,
+   "Bonus6Type": 10,
+   "Bonus6": 50,
+   "Bonus7Type": 210,
+   "Bonus7": 50,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "ProcSpellID": 803789,
+   "BonusLevel": 46,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sanguine_Bowyer's_Sleeves",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 168,
+   "Bonus2": 3,
+   "Bonus3Type": 1,
+   "Bonus3": 27,
+   "Bonus4Type": 2,
+   "Bonus4": 21,
+   "IsTradable": 1,
+   "BonusLevel": 31,
+   "LevelRequirement": 49
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sanguine_Bowyer's_Vest",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 24,
+   "Bonus3Type": 1,
+   "Bonus3": 24,
+   "Bonus4Type": 201,
+   "Bonus4": 6,
+   "Bonus5Type": 173,
+   "Bonus5": 5,
+   "Bonus6Type": 10,
+   "Bonus6": 50,
+   "Bonus7Type": 210,
+   "Bonus7": 50,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "ProcSpellID": 803789,
+   "IsTradable": 1,
+   "BonusLevel": 46,
+   "LevelRequirement": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shadow Whisper`s Long Bow",
+  "set": {
+   "Bonus1Type": 168,
+   "Bonus1": 4,
+   "Bonus2Type": 2,
+   "Bonus2": 34,
+   "Bonus3Type": 0,
+   "Bonus3": 0,
+   "Bonus4Type": 0,
+   "Bonus4": 0,
+   "ProcSpellID": 809625
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shadow_Whispers_Bow",
+  "set": {
+   "Bonus1Type": 168,
+   "Bonus1": 4,
+   "Bonus2Type": 2,
+   "Bonus2": 31,
+   "Bonus3Type": 17,
+   "Bonus3": 7,
+   "Bonus4Type": 0,
+   "Bonus4": 0,
+   "Charges": 0,
+   "MaxCharges": 0,
+   "ProcSpellID": 809627,
+   "IsTradable": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shadowed_Fatebinder's_Pants",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus2Type": 2,
+   "Bonus2": 15,
+   "Bonus3Type": 11,
+   "Bonus3": 10,
+   "Bonus4Type": 18,
+   "Bonus4": 8,
+   "IsTradable": 1,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shadowed_Fatebinder's_Robe",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 22,
+   "Bonus2Type": 2,
+   "Bonus2": 22,
+   "Bonus3Type": 156,
+   "Bonus3": 22,
+   "Bonus4Type": 209,
+   "Bonus4": 6,
+   "Bonus5Type": 202,
+   "Bonus5": 6,
+   "Bonus6Type": 199,
+   "Bonus6": 5,
+   "Bonus7Type": 198,
+   "Bonus7": 5,
+   "Bonus8Type": 13,
+   "Bonus8": 2,
+   "Bonus9Type": 17,
+   "Bonus9": 2,
+   "Bonus10Type": 19,
+   "Bonus10": 2,
+   "ProcSpellID": 803789,
+   "IsTradable": 1,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shield_of_Spores",
+  "set": {
+   "IsTradable": 1,
+   "DPS_AF": 147,
+   "SPD_ABS": 30,
+   "Level": 45
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shield_of_the_Indomitable",
+  "set": {
+   "Bonus1": 3,
+   "Bonus2": 13,
+   "Bonus3Type": 0,
+   "Bonus3": 0,
+   "IsTradable": 1,
+   "DPS_AF": 117,
+   "SPD_ABS": 32,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shield_of_the_Plutonian_Follower",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus2Type": 2,
+   "Bonus2": 7,
+   "Bonus3Type": 10,
+   "Bonus3": 24,
+   "IsTradable": 1,
+   "DPS_AF": 66,
+   "SPD_ABS": 30,
+   "Level": 18
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shimmering Baln`s Flawless Sulfuric Slicer",
+  "set": {
+   "DPS_AF": 162,
+   "Level": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shimmering_Facimil",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus2Type": 2,
+   "Bonus2": 15,
+   "Bonus3Type": 4,
+   "Bonus3": 15,
+   "Bonus4Type": 0,
+   "Bonus4": 0,
+   "ProcSpellID": 803721,
+   "Quality": 100,
+   "DPS_AF": 165,
+   "SPD_ABS": 33,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shimmering_Flawless_Rod_of_the_Dark_Soul",
+  "set": {
+   "Bonus2Type": 196,
+   "SpellID": 803866,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90,
+   "IsTradable": 1,
+   "SPD_ABS": 35,
+   "Level": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shimmering_Flawless_Rod_of_the_Soulshade1",
+  "set": {
+   "Bonus2Type": 196,
+   "SpellID": 803866,
+   "SPD_ABS": 35,
+   "Level": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shimmering_Hammer_of_Crushing_Might",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus2Type": 1,
+   "Bonus2": 15,
+   "Bonus3Type": 4,
+   "Bonus3": 15,
+   "Bonus4Type": 40,
+   "Bonus4": 3,
+   "ProcSpellID": 803707,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 165,
+   "SPD_ABS": 43,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shimmering_Lava_Forged_Sword",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus2": 10,
+   "Bonus3": 10,
+   "Bonus4Type": 201,
+   "Bonus4": 3,
+   "ProcSpellID": 803707,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 165,
+   "SPD_ABS": 28,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shimmering_Molten_Magma_Sword",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus2Type": 2,
+   "Bonus3Type": 1,
+   "Bonus3": 16,
+   "ProcSpellID": 803706,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 165,
+   "SPD_ABS": 28,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shimmering_Polished_Hauberk_of_Eldspar",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 40,
+   "Bonus2Type": 1,
+   "Bonus3Type": 4,
+   "Bonus3": 18,
+   "Bonus4Type": 210,
+   "Bonus4": 25,
+   "Quality": 100,
+   "DPS_AF": 102,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shimmering_Stone_Splitter",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 28,
+   "Bonus2": 3,
+   "Bonus3Type": 2,
+   "Bonus3": 18,
+   "Bonus4Type": 202,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 165,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shimmering_Welkin_Sleeves",
+  "set": {
+   "Bonus3": 15,
+   "Bonus4Type": 202,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 102,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shining_Round_Slate_Shield",
+  "set": {
+   "Bonus1Type": 43,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "IsTradable": 1,
+   "DPS_AF": 93,
+   "SPD_ABS": 32,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Shining_Worn_Dark_Shadow_Leggings",
+  "set": {
+   "DPS_AF": 60,
+   "Level": 30
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sight_Blighter",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 1,
+   "Bonus2": 18,
+   "Bonus3Type": 0,
+   "Bonus3": 0,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 117,
+   "SPD_ABS": 45,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Silk_Gatherer's_Boots",
+  "set": {
+   "Bonus1Type": 4,
+   "Bonus1": 16,
+   "Bonus2Type": 204,
+   "Bonus2": 4,
+   "Bonus3Type": 49,
+   "Bonus3": 3,
+   "Bonus4Type": 11,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Silk_Gatherer's_Helm",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 13,
+   "Bonus2Type": 4,
+   "Bonus2": 16,
+   "Bonus3Type": 204,
+   "Bonus3": 4,
+   "Bonus4Type": 49,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Silk_Gatherer's_Leggings",
+  "set": {
+   "Bonus1": 18,
+   "Bonus2Type": 203,
+   "Bonus2": 4,
+   "Bonus3": 40,
+   "Bonus4Type": 16,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Silk_Gatherers_Sleeves",
+  "set": {
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Silken_Threaded_Chitin_Arms",
+  "set": {
+   "Bonus1": 18,
+   "Bonus2Type": 201,
+   "Bonus2": 4,
+   "Bonus3Type": 16,
+   "Bonus4Type": 11,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Silken_Threaded_Chitin_Boots",
+  "set": {
+   "Bonus1": 18,
+   "Bonus2Type": 202,
+   "Bonus3": 6,
+   "Bonus4Type": 12,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Silken_Threaded_Chitin_Helm",
+  "set": {
+   "Bonus1": 15,
+   "Bonus3Type": 8,
+   "Bonus4Type": 202,
+   "Bonus4": 4,
+   "Bonus5Type": 13,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Silken_Threaded_Chitin_Vest",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 15,
+   "Bonus2Type": 4,
+   "Bonus2": 21,
+   "Bonus3Type": 204,
+   "Bonus3": 4,
+   "Bonus4Type": 10,
+   "Bonus4": 32,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Singular_War_Sword",
+  "set": {
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "SPD_ABS": 38,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Skull-bone_Shield",
+  "set": {
+   "Bonus1": 3,
+   "Bonus2": 13,
+   "Bonus3Type": 0,
+   "Bonus3": 0,
+   "IsTradable": 1,
+   "DPS_AF": 117,
+   "SPD_ABS": 40,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Snaebjorn's_Hammer",
+  "set": {
+   "IsTradable": 1,
+   "DPS_AF": 57,
+   "Level": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Snakehead_Axe",
+  "set": {
+   "IsTradable": 1,
+   "DPS_AF": 66,
+   "Level": 18
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Soul_Silencer",
+  "set": {
+   "ProcSpellID": 803703,
+   "Quality": 89,
+   "DPS_AF": 117,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Soulripper",
+  "set": {
+   "Bonus1Type": 50,
+   "Bonus2Type": 4,
+   "ProcSpellID": 803718,
+   "IsTradable": 1,
+   "DPS_AF": 117,
+   "SPD_ABS": 25,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Spear_of_Elder_Pearl",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 1,
+   "Bonus2": 13,
+   "Bonus3Type": 4,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 117,
+   "SPD_ABS": 42,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Spear_of_the_Indomitable",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 1,
+   "Bonus2Type": 1,
+   "Bonus2": 13,
+   "Bonus3Type": 4,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 117,
+   "SPD_ABS": 42,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Spider_Keeper's_Boots",
+  "set": {
+   "Bonus1": 10,
+   "Bonus2": 13,
+   "Bonus3Type": 204,
+   "Bonus4Type": 13,
+   "Bonus4": 5,
+   "Bonus5Type": 18,
+   "Bonus5": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 43,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Spider_Keeper's_Cap",
+  "set": {
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 43,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Spider_Keeper's_Gloves",
+  "set": {
+   "Bonus1": 10,
+   "Bonus2": 13,
+   "Bonus3Type": 205,
+   "Bonus4Type": 19,
+   "Bonus4": 5,
+   "Bonus5Type": 11,
+   "Bonus5": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 43,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Spider_Keeper's_Sleeves",
+  "set": {
+   "Bonus1": 16,
+   "Bonus2": 12,
+   "Bonus3Type": 201,
+   "Bonus3": 3,
+   "Bonus4Type": 10,
+   "Bonus4": 24,
+   "Bonus5Type": 16,
+   "Bonus5": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 43,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "SpinedFishSticker",
+  "set": {
+   "IsTradable": 1,
+   "IsDropable": 1,
+   "BonusLevel": 1,
+   "Quality": 90,
+   "DPS_AF": 33,
+   "Level": 7
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Splendid_Scale_Boots",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 9,
+   "Bonus2Type": 10,
+   "Bonus2": 8,
+   "Bonus3Type": 11,
+   "Bonus3": 3,
+   "Bonus4Type": 14,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Splendid_Scale_Coif",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 9,
+   "Bonus2": 8,
+   "Bonus3Type": 18,
+   "Bonus3": 3,
+   "Bonus4Type": 16,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Splendid_Scale_Hauberk",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 2,
+   "Bonus2Type": 1,
+   "Bonus2": 9,
+   "Bonus3Type": 10,
+   "Bonus3": 8,
+   "Bonus4Type": 17,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Splendid_Scale_Leggings",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 9,
+   "Bonus2": 8,
+   "Bonus3Type": 19,
+   "Bonus3": 3,
+   "Bonus4Type": 15,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Splendid_Scale_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 9,
+   "Bonus2": 8,
+   "Bonus3Type": 13,
+   "Bonus3": 3,
+   "Bonus4Type": 12,
+   "Bonus4": 3,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 38,
+   "Level": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Spraggon_Reflex_Blade",
+  "set": {
+   "IsTradable": 1,
+   "DPS_AF": 108,
+   "Level": 32
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Spraggon_Reflex_Hammer",
+  "set": {
+   "Bonus1Type": 184,
+   "Bonus1": 5,
+   "Bonus2Type": 1,
+   "Bonus2": 10,
+   "Bonus3Type": 186,
+   "Bonus4Type": 73,
+   "Bonus4": 2,
+   "IsTradable": 1,
+   "DPS_AF": 108,
+   "Level": 32
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Spraggon_Reflex_Rapier",
+  "set": {
+   "IsTradable": 1,
+   "BonusLevel": 17,
+   "DPS_AF": 108,
+   "Level": 32
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Squires_Practice_Spear",
+  "set": {
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 129,
+   "Level": 39
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "StaffOfContinualSplinters",
+  "set": {
+   "Bonus1Type": 39,
+   "Bonus1": 1,
+   "Bonus2Type": 4,
+   "Bonus2": 4,
+   "IsTradable": 1,
+   "IsDropable": 1,
+   "Quality": 90,
+   "DPS_AF": 60,
+   "SPD_ABS": 50,
+   "Level": 16
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "StingingGauche",
+  "set": {
+   "IsTradable": 1,
+   "IsDropable": 1,
+   "Quality": 89,
+   "DPS_AF": 51,
+   "Level": 13
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sturdy_Woven_Sleeves",
+  "set": {
+   "Bonus1Type": 156,
+   "Bonus1": 7,
+   "Bonus2Type": 1,
+   "Bonus2": 3,
+   "Bonus3Type": 4,
+   "Bonus3": 3,
+   "Bonus4Type": 209,
+   "Bonus4": 2,
+   "IsTradable": 1,
+   "Quality": 99,
+   "DPS_AF": 12,
+   "Level": 12
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Sword_of_Sorrow",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus2Type": 1,
+   "Bonus2": 19,
+   "Bonus3Type": 2,
+   "Bonus5Type": 204,
+   "Bonus5": 5,
+   "Bonus6Type": 173,
+   "Bonus6": 4,
+   "Bonus7Type": 155,
+   "Bonus7": 4,
+   "ProcSpellID": 801587,
+   "ProcSpellID1": 801589,
+   "IsTradable": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Thrall's_Ruined_Hauberk",
+  "set": {
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Thrall's_Short_Recurve_Bow",
+  "set": {
+   "Bonus1": 27,
+   "Bonus2Type": 202,
+   "Bonus2": 4,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "SPD_ABS": 42,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Thralls_Ruined_Leggings",
+  "set": {
+   "Bonus1": 9,
+   "Bonus2Type": 2,
+   "Bonus2": 16,
+   "Bonus3Type": 10,
+   "Bonus3": 24,
+   "Bonus4Type": 19,
+   "Bonus4": 6,
+   "Bonus5Type": 15,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tidal_Boots",
+  "set": {
+   "Bonus1": 15,
+   "Bonus2": 15,
+   "Bonus3": 6,
+   "IsTradable": 1,
+   "DPS_AF": 60,
+   "Level": 30
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tidal_Coif",
+  "set": {
+   "Bonus1": 15,
+   "Bonus2": 15,
+   "Bonus3Type": 4,
+   "Bonus3": 15,
+   "IsTradable": 1,
+   "DPS_AF": 60,
+   "Level": 30
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tidal_Gloves",
+  "set": {
+   "Bonus1Type": 4,
+   "Bonus1": 15,
+   "Bonus2Type": 1,
+   "Bonus2": 15,
+   "Bonus3": 6,
+   "IsTradable": 1,
+   "DPS_AF": 60,
+   "Level": 30
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tidal_Hauberk",
+  "set": {
+   "Bonus1Type": 10,
+   "Bonus1": 40,
+   "Bonus2Type": 4,
+   "Bonus2": 15,
+   "Bonus3Type": 1,
+   "Bonus3": 15,
+   "IsTradable": 1,
+   "DPS_AF": 60,
+   "Level": 30
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tidal_Leggings",
+  "set": {
+   "Bonus1": 15,
+   "Bonus2": 15,
+   "Bonus3Type": 12,
+   "Bonus3": 6,
+   "IsTradable": 1,
+   "DPS_AF": 60,
+   "Level": 30
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tidal_Sleeves",
+  "set": {
+   "Bonus1": 15,
+   "Bonus2": 40,
+   "Bonus3Type": 3,
+   "Bonus3": 15,
+   "IsTradable": 1,
+   "DPS_AF": 60,
+   "Level": 30
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Trident_of_Night",
+  "set": {
+   "IsTradable": 1,
+   "DPS_AF": 162,
+   "SPD_ABS": 34,
+   "Level": 50
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Tuscarian_Clan_Vest",
+  "set": {
+   "Bonus1Type": 55,
+   "Bonus1": 4,
+   "Bonus2Type": 3,
+   "Bonus2": 24,
+   "Bonus3Type": 4,
+   "Bonus3": 24,
+   "Bonus4Type": 203,
+   "Bonus4": 6,
+   "Bonus5Type": 210,
+   "Bonus5": 50,
+   "Bonus6Type": 173,
+   "Bonus6": 4,
+   "Bonus7Type": 200,
+   "Bonus7": 4,
+   "Bonus8Type": 13,
+   "Bonus8": 2,
+   "Bonus9Type": 17,
+   "Bonus9": 2,
+   "Bonus10Type": 19,
+   "Bonus10": 2,
+   "ProcSpellID": 803789
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Twinkling_Tiara1",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 3,
+   "Bonus2Type": 2,
+   "Bonus2": 21,
+   "Bonus3": 50,
+   "Bonus4Type": 210,
+   "Bonus4": 25,
+   "Bonus5Type": 19,
+   "Bonus5": 10,
+   "Bonus6Type": 195,
+   "Bonus6": 5,
+   "Bonus7Type": 153,
+   "Bonus7": 4,
+   "SpellID": 0,
+   "Charges": 0,
+   "MaxCharges": 0,
+   "ProcSpellID": 801581,
+   "ProcSpellID1": 801589
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Twisted_Coral_Staff",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 1,
+   "Bonus2Type": 156,
+   "Bonus2": 18,
+   "Bonus3Type": 198,
+   "Bonus3": 2,
+   "Bonus4Type": 0,
+   "Bonus4": 0,
+   "SpellID": 803818,
+   "Charges": 10,
+   "MaxCharges": 10,
+   "CanUseEvery": 60,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 117,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ursine_Forged_Scale_Boots",
+  "set": {
+   "Bonus1": 21,
+   "Bonus3Type": 202,
+   "Bonus3": 4,
+   "Bonus4Type": 10,
+   "Bonus4": 24,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ursine_Forged_Scale_Coif",
+  "set": {
+   "Bonus1": 18,
+   "Bonus3Type": 202,
+   "Bonus3": 4,
+   "Bonus4Type": 12,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ursine_Forged_Scale_Hauberk",
+  "set": {
+   "Bonus1": 21,
+   "Bonus3Type": 201,
+   "Bonus3": 4,
+   "Bonus4Type": 10,
+   "Bonus4": 24,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ursine_Forged_Scale_Leggings",
+  "set": {
+   "Bonus2Type": 203,
+   "Bonus2": 4,
+   "Bonus3": 24,
+   "Bonus4Type": 210,
+   "Bonus4": 24,
+   "Bonus5Type": 11,
+   "Bonus5": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Ursine_Thrall's_Coif",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 7,
+   "Bonus3": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 86,
+   "Level": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vae_Inimicus_Lochaber_Axe",
+  "set": {
+   "Bonus1Type": 41,
+   "Bonus2Type": 1,
+   "Bonus2": 18,
+   "Bonus3Type": 44,
+   "Bonus3": 2,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 138,
+   "SPD_ABS": 48,
+   "Level": 42
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vendo_Berzerker_Axe",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 1,
+   "Bonus2Type": 2,
+   "Bonus2": 13,
+   "Bonus3": 10,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 117,
+   "SPD_ABS": 32,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Vindicator's_Boots",
+  "set": {
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Warlord`s Golden Flail",
+  "set": {
+   "Bonus1Type": 163,
+   "Bonus1": 2,
+   "Bonus2": 2,
+   "Bonus3Type": 3,
+   "Bonus3": 30,
+   "Bonus4Type": 203,
+   "Bonus4": 10,
+   "Bonus5Type": 10,
+   "Bonus5": 40,
+   "Bonus6Type": 210,
+   "Bonus6": 40,
+   "Bonus7Type": 194,
+   "Bonus7": 5,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Warlord`s Golden War Mace",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 5,
+   "Bonus3Type": 4,
+   "Bonus4Type": 1,
+   "Bonus4": 15,
+   "Bonus5Type": 203,
+   "Bonus5": 5,
+   "Bonus6Type": 201,
+   "Bonus6": 5,
+   "Bonus7Type": 194,
+   "Bonus7": 5,
+   "Bonus8Type": 13,
+   "Bonus8": 1,
+   "Bonus9Type": 17,
+   "Bonus9": 1,
+   "Bonus10Type": 19,
+   "Bonus10": 1,
+   "ProcSpellID": 803884,
+   "ProcSpellID1": 812921,
+   "SPD_ABS": 44
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Watery_Shell_Flecked_Boots",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 16,
+   "Bonus2": 12,
+   "Bonus3Type": 11,
+   "Bonus3": 6,
+   "Bonus4Type": 14,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Watery_Shell_Flecked_Gloves",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 16,
+   "Bonus2Type": 4,
+   "Bonus2": 16,
+   "Bonus3Type": 10,
+   "Bonus3": 25,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Watery_Shell_Flecked_Helm",
+  "set": {
+   "Bonus1Type": 1,
+   "Bonus1": 16,
+   "Bonus2Type": 10,
+   "Bonus2": 25,
+   "Bonus3Type": 18,
+   "Bonus3": 6,
+   "Bonus4Type": 16,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Watery_Shell_Flecked_Jerkin",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 16,
+   "Bonus3": 25,
+   "Bonus4Type": 17,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Watery_Shell_Flecked_Leggings",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 16,
+   "Bonus2Type": 10,
+   "Bonus2": 12,
+   "Bonus3Type": 19,
+   "Bonus3": 6,
+   "Bonus4Type": 15,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Watery_Shell_Flecked_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 16,
+   "Bonus2Type": 10,
+   "Bonus3Type": 13,
+   "Bonus3": 6,
+   "Bonus4Type": 12,
+   "Bonus4": 6,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 70,
+   "Level": 35
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Waylayer_Hammer",
+  "set": {
+   "IsTradable": 1,
+   "DPS_AF": 90,
+   "SPD_ABS": 39,
+   "Level": 26
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Waylayer_Shillelagh",
+  "set": {
+   "IsTradable": 1,
+   "DPS_AF": 90,
+   "Level": 26
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Welkin_Gauntlets",
+  "set": {
+   "DPS_AF": 102,
+   "Level": 51
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Woeful_Chain_Boots",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 11,
+   "Bonus3": 5,
+   "Bonus4Type": 14,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Woeful_Chain_Hauberk",
+  "set": {
+   "Bonus1Type": 164,
+   "Bonus1": 3,
+   "Bonus2Type": 1,
+   "Bonus2": 13,
+   "Bonus3": 10,
+   "Bonus4Type": 17,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Woeful_Chain_Leggings",
+  "set": {
+   "Bonus1Type": 2,
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 19,
+   "Bonus3": 5,
+   "Bonus4Type": 15,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Woeful_Chain_Sleeves",
+  "set": {
+   "Bonus1Type": 3,
+   "Bonus1": 13,
+   "Bonus2Type": 10,
+   "Bonus2": 10,
+   "Bonus3Type": 13,
+   "Bonus3": 5,
+   "Bonus4Type": 12,
+   "Bonus4": 5,
+   "IsTradable": 1,
+   "Quality": 100,
+   "DPS_AF": 54,
+   "Level": 27
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Worn_Dark_Shadow_Boots",
+  "set": {
+   "IsTradable": 1,
+   "Quality": 89,
+   "DPS_AF": 60,
+   "SPD_ABS": 10,
+   "Level": 30
+  }
+ }
+]

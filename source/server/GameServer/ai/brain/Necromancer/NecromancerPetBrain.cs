@@ -115,6 +115,9 @@ namespace DOL.AI.Brain
 
         public override void Think()
         {
+            if (WarlockPetFearEffect.IsFleeing(Body))
+                return;
+
             DropStuckCommand();
             // The shade issues a servant self-buff while its own route may still
             // be running. Follow movement then restarts the three-second servant

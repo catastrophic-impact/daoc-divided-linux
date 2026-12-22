@@ -13,6 +13,19 @@ namespace DOL.GS
     {
         private static readonly Logger Log = LoggerManager.Create(typeof(AutonomousDeathDiagnostics));
 
+        /// <summary>A bot can die in the gap between frontier zones. GameObject.CurrentAreas assumes a zone exists.</summary>
+        public static string RvrDeathLocation(Region region, Point3D death)
+        {
+            Zone zone = region.GetZone(death.X, death.Y);
+            if (zone == null)
+                return region.Description ?? string.Empty;
+
+            var areas = zone.GetAreasOfSpot(death);
+            return areas.Count > 0 && areas[0] is AbstractArea area and not Area.BindArea
+                ? area.Description
+                : zone.Description ?? string.Empty;
+        }
+
         /// <summary>The killer's kind: a monster, a pet, an enemy bot, a real player or something else.</summary>
         public static string KillerKind(GameObject killer) => killer switch
         {
@@ -94,6 +107,11 @@ namespace DOL.GS
             {
                 AutonomousRepeatDeathSpots.Record(bot.DatabaseID, bot.CurrentRegionID, bot.X, bot.Y, DateTime.UtcNow);
                 AutonomousSharedDeathSpots.Record(bot.DatabaseID, bot.Level, bot.CurrentRegionID, bot.X, bot.Y, DateTime.UtcNow);
+            }
+            if (BattlegroundBrackets.IsBattlegroundRegion(bot.CurrentRegionID))
+            {
+                AutonomousBattlegroundWave.NoteDeath(bot.CurrentRegionID, bot.Realm, killer is DOL.GS.Keeps.GameKeepGuard);
+                AutonomousBattlegroundKeepRally.NoteDeath(bot.CurrentRegionID, bot.Realm, killer is DOL.GS.Keeps.GameKeepGuard);
             }
             if (!Log.IsInfoEnabled || !BotDiagnostics.Enabled)
                 return;

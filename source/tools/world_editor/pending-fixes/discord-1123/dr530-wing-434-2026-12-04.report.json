@@ -1,0 +1,220 @@
+{
+ "zone": "Maze of Tribulation",
+ "floor_points": 1430,
+ "spots": 224,
+ "spawns": 21,
+ "bosses": [
+  "Arch Mage Auros"
+ ],
+ "unplaced": [
+  "Disturbed Possessor",
+  "Disturbed Artificer",
+  "Disturbed Blade Dancer",
+  "Disturbed Gladiator",
+  "Disturbed Prodigy",
+  "Obstinate Mystagogue",
+  "Ferocious Archon",
+  "Ferocious Astralist",
+  "Ferocious Bladesong",
+  "Ferocious Hero",
+  "Ferocious Master Marksman",
+  "Ferocious Mind Weaver",
+  "Ferocious Paragon",
+  "Ferocious Seraph",
+  "Obstinate Consul"
+ ],
+ "deepest_walk": 15662,
+ "spawn_list": [
+  {
+   "name": "Ferocious Armigerant",
+   "at": [
+    32256,
+    32832,
+    21898
+   ],
+   "walk": 303
+  },
+  {
+   "name": "Ferocious Armigerant",
+   "at": [
+    32064,
+    34560,
+    21933
+   ],
+   "walk": 1648
+  },
+  {
+   "name": "Ferocious Armigerant",
+   "at": [
+    30528,
+    35328,
+    21872
+   ],
+   "walk": 3046
+  },
+  {
+   "name": "Ferocious Armigerant",
+   "at": [
+    30144,
+    33984,
+    21876
+   ],
+   "walk": 3766
+  },
+  {
+   "name": "Ferocious Master Ranger",
+   "at": [
+    28992,
+    31104,
+    21886
+   ],
+   "walk": 4453
+  },
+  {
+   "name": "Ferocious Master Ranger",
+   "at": [
+    29353,
+    32959,
+    21915
+   ],
+   "walk": 5103
+  },
+  {
+   "name": "Ferocious Master Ranger",
+   "at": [
+    28992,
+    33216,
+    21891
+   ],
+   "walk": 5638
+  },
+  {
+   "name": "Ferocious Master Ranger",
+   "at": [
+    28224,
+    36288,
+    21958
+   ],
+   "walk": 6283
+  },
+  {
+   "name": "Obstinate Duelist",
+   "at": [
+    28608,
+    37056,
+    21868
+   ],
+   "walk": 7041
+  },
+  {
+   "name": "Obstinate Duelist",
+   "at": [
+    28800,
+    37824,
+    21875
+   ],
+   "walk": 8110
+  },
+  {
+   "name": "Obstinate Duelist",
+   "at": [
+    28224,
+    38784,
+    21880
+   ],
+   "walk": 8768
+  },
+  {
+   "name": "Obstinate Duelist",
+   "at": [
+    26880,
+    38592,
+    21884
+   ],
+   "walk": 9581
+  },
+  {
+   "name": "Obstinate Master Archer",
+   "at": [
+    23808,
+    33024,
+    21873
+   ],
+   "walk": 10553
+  },
+  {
+   "name": "Obstinate Master Archer",
+   "at": [
+    24204,
+    34917,
+    21937
+   ],
+   "walk": 11299
+  },
+  {
+   "name": "Obstinate Master Archer",
+   "at": [
+    22656,
+    33600,
+    21877
+   ],
+   "walk": 11836
+  },
+  {
+   "name": "Obstinate Master Archer",
+   "at": [
+    24576,
+    36096,
+    21865
+   ],
+   "walk": 12270
+  },
+  {
+   "name": "Obstinate Valorant",
+   "at": [
+    22464,
+    31104,
+    21867
+   ],
+   "walk": 13084
+  },
+  {
+   "name": "Obstinate Valorant",
+   "at": [
+    25462,
+    42178,
+    21941
+   ],
+   "walk": 13588
+  },
+  {
+   "name": "Obstinate Valorant",
+   "at": [
+    21312,
+    30912,
+    21865
+   ],
+   "walk": 14120
+  },
+  {
+   "name": "Obstinate Valorant",
+   "at": [
+    22464,
+    29568,
+    21866
+   ],
+   "walk": 14643
+  },
+  {
+   "name": "Arch Mage Auros",
+   "boss": true,
+   "level": 62,
+   "at": [
+    23424,
+    38592,
+    21874
+   ],
+   "walk": 15662
+  }
+ ]
+}

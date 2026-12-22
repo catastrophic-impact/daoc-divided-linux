@@ -25,7 +25,6 @@ namespace DOL.GS
 			GameEventMgr.AddHandler(GamePlayerEvent.GainedRealmPoints, new DOLEventHandler(RealmPointsGain));
 			GameEventMgr.AddHandler(GamePlayerEvent.GainedBountyPoints, new DOLEventHandler(BountyPointsGain));
 			GameEventMgr.AddHandler(GamePlayerEvent.RRLevelUp, new DOLEventHandler(RealmRankUp));
-			GameEventMgr.AddHandler(GamePlayerEvent.RLLevelUp, new DOLEventHandler(RealmRankUp));
 			GameEventMgr.AddHandler(GamePlayerEvent.LevelUp, new DOLEventHandler(LevelUp));
 		}
 
@@ -37,7 +36,6 @@ namespace DOL.GS
 			GameEventMgr.RemoveHandler(GamePlayerEvent.GainedBountyPoints, new DOLEventHandler(BountyPointsGain));
 			// GameEventMgr.RemoveHandler(GamePlayerEvent.GainedExperience, new DOLEventHandler(XPGain));
 			GameEventMgr.RemoveHandler(GamePlayerEvent.RRLevelUp, new DOLEventHandler(RealmRankUp));
-			GameEventMgr.RemoveHandler(GamePlayerEvent.RLLevelUp, new DOLEventHandler(RealmRankUp));
 			GameEventMgr.RemoveHandler(GamePlayerEvent.LevelUp, new DOLEventHandler(LevelUp));
 		}
 
@@ -100,56 +98,28 @@ namespace DOL.GS
 
 		#region RealmRankUp
 
-		public static void RealmRankUp(DOLEvent e, object sender, EventArgs args)
-		{
-			GamePlayer player = sender as GamePlayer;
+        // Realm level 10 is RR2L0, 20 is RR3L0 and so on. Only the first level of a rank earns merit.
+        internal static int MeritForRealmLevel(int realmLevel)
+        {
+            if (realmLevel < 10 || realmLevel % 10 != 0)
+                return 0;
 
-			if (player == null) 
-				return;
+            int rankAboveOne = realmLevel / 10;
+            return 3 * rankAboveOne * rankAboveOne;
+        }
 
-			if (!player.IsEligibleToGiveMeritPoints)
-			{
-				return;
-			}
+        public static void RealmRankUp(DOLEvent e, object sender, EventArgs args)
+        {
+            if (sender is not GamePlayer player || player.Guild is not Guild guild || !player.IsEligibleToGiveMeritPoints)
+                return;
 
-			GainedRealmPointsEventArgs rpsArgs = args as GainedRealmPointsEventArgs;
+            int merit = MeritForRealmLevel(player.RealmLevel);
+            if (merit == 0)
+                return;
 
-			if (player.RealmLevel % 10 == 0)
-			{
-				int newRR = 0;
-				newRR = ((player.RealmLevel / 10) + 1);
-				if (player.Guild != null && player.RealmLevel > 45)
-				{
-					int a = (int)Math.Pow((3 * (newRR - 1)), 2);
-					player.Guild.GainMeritPoints(a);
-					player.Out.SendMessage("Your guild is awarded " + (int)Math.Pow((3 * (newRR - 1)), 2) + " merit points!", eChatType.CT_Important, eChatLoc.CL_SystemWindow);
-				}
-			}
-			else if (player.RealmLevel > 60)
-			{
-				int RRHigh = ((int)Math.Floor(player.RealmLevel * 0.1) + 1);
-				int RRLow = (player.RealmLevel % 10);
-				if (player.Guild != null)
-				{
-					int a = (int)Math.Pow((3 * (RRHigh - 1)), 2);
-					player.Guild.GainMeritPoints(a);
-					player.Out.SendMessage("Your guild is awarded " + (int)Math.Pow((3 * (RRHigh - 1)), 2) + " merit points!", eChatType.CT_Important, eChatLoc.CL_SystemWindow);
-				}
-			}
-			else
-			{
-				if (player.RealmLevel > 10)
-				{
-					if (player.Guild != null)
-					{
-						int RRHigh = ((int)Math.Floor(player.RealmLevel * 0.1) + 1);
-						int a = (int)Math.Pow((3 * (RRHigh - 1)), 2);
-						player.Guild.GainMeritPoints(a);
-						player.Out.SendMessage("Your guild is awarded " + (int)Math.Pow((3 * (RRHigh - 1)), 2) + " merit points!", eChatType.CT_Important, eChatLoc.CL_SystemWindow);
-					}
-				}
-			}
-		}
+            guild.GainMeritPoints(merit);
+            player.Out.SendMessage($"Your guild is awarded {merit} merit points!", eChatType.CT_Important, eChatLoc.CL_SystemWindow);
+        }
 
 		#endregion
 

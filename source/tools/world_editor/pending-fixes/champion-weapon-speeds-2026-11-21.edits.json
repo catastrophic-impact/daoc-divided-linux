@@ -1,0 +1,219 @@
+[
+ {
+  "table": "ItemTemplate",
+  "key": "AnsuzHealerTwohandedHammer",
+  "set": {
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "AnsuzShamanTwohandedHammer",
+  "set": {
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ArmsmanSatagoArchMace",
+  "set": {
+   "SPD_ABS": 56
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "DocharBlademasterBlade",
+  "set": {
+   "SPD_ABS": 40
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "DocharHeroSpear",
+  "set": {
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "FriarSatagoQuarterStaff",
+  "set": {
+   "SPD_ABS": 54
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "InfiltratorLaevusBlade",
+  "set": {
+   "SPD_ABS": 40
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "MercenaryLaevusMace",
+  "set": {
+   "SPD_ABS": 40
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazBerserkerTwohandedAxe",
+  "set": {
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazBerserkerTwohandedHammer",
+  "set": {
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazBerserkerTwohandedSword",
+  "set": {
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazHunterSlashingSpear",
+  "set": {
+   "SPD_ABS": 50,
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazHunterSpear",
+  "set": {
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazHunterTwohandedSword",
+  "set": {
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazSavageAxe",
+  "set": {
+   "SPD_ABS": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazSavageSword",
+  "set": {
+   "SPD_ABS": 43
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazSavageTwohandedAxe",
+  "set": {
+   "SPD_ABS": 55,
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazSavageTwohandedHammer",
+  "set": {
+   "SPD_ABS": 55,
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazSavageTwohandedSword",
+  "set": {
+   "SPD_ABS": 55,
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazShadowbladeHeavyAxe",
+  "set": {
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazShadowbladeHeavySword",
+  "set": {
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazThaneTwohandedAxe",
+  "set": {
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazThaneTwohandedHammer",
+  "set": {
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazThaneTwohandedSword",
+  "set": {
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazValkyrieSlashingSpear",
+  "set": {
+   "SPD_ABS": 45,
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazValkyrieThrustingSpear",
+  "set": {
+   "SPD_ABS": 45,
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazValkyrieTwohandedSword",
+  "set": {
+   "SPD_ABS": 50,
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazWarriorTwohandedAxe",
+  "set": {
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazWarriorTwohandedHammer",
+  "set": {
+   "Hand": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ThurisazWarriorTwohandedSword",
+  "set": {
+   "Hand": 1
+  }
+ }
+]

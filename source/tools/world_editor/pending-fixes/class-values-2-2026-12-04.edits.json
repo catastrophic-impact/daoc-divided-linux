@@ -1,0 +1,74 @@
+[
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 77260
+  },
+  "set": {
+   "Range": 1500
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 77262
+  },
+  "set": {
+   "Range": 1500
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 77264
+  },
+  "set": {
+   "Range": 1500
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 77266
+  },
+  "set": {
+   "Range": 1500
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 77268
+  },
+  "set": {
+   "Range": 1500
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 77218
+  },
+  "set": {
+   "CastTime": 2
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 77220
+  },
+  "set": {
+   "CastTime": 2
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 77751
+  },
+  "set": {
+   "CastTime": 2
+  }
+ }
+]

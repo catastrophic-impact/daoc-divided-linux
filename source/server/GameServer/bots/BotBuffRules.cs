@@ -83,6 +83,9 @@ public static class BotBuffRules
             return BotBuffNeed.Required;
         if (spellType == eSpellType.StrengthBuff)
             return StrengthNeed(cls, isListCaster, level, highestWeaponSpec);
+        // DR-478: attack speed does nothing for a caster's spells: a caster bot gets haste last and gives it back first.
+        if (spellType == eSpellType.CombatSpeedBuff)
+            return isListCaster ? BotBuffNeed.Optional : BotBuffNeed.Required;
         return BotBuffNeed.Required;
     }
 
@@ -182,7 +185,7 @@ public static class BotBuffRules
         bool player = IsRealPlayer(target);
         // Only acuity (everyone) and base strength (bots) depend on the class; skip the lookup otherwise.
         bool classMatters = spell.SpellType == eSpellType.AcuityBuff ||
-                            spell.SpellType == eSpellType.StrengthBuff && !player && !pet;
+                            spell.SpellType is eSpellType.StrengthBuff or eSpellType.CombatSpeedBuff && !player && !pet;
         if (pet || !classMatters)
             return NeedFor(spell.SpellType, player, pet, eCharacterClass.Unknown, false, target.Level, 0);
         ICharacterClass characterClass = target switch

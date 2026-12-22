@@ -329,8 +329,8 @@ public static class AutonomousBotCrafting
                 catalog.MaterialsBySkill[skill] = materials = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
             foreach (Ingredient part in parts)
             {
-                materials.Add(part.Material.Id_nb);
-                catalog.Materials.Add(part.Material.Id_nb);
+                materials.Add(part.Material.Name);
+                catalog.Materials.Add(part.Material.Name);
             }
         }
         foreach (Region region in WorldMgr.GetAllRegions())
@@ -343,10 +343,10 @@ public static class AutonomousBotCrafting
                     continue;
                 foreach (DbItemTemplate item in merchant.TradeItems.GetAllItems().Values.OfType<DbItemTemplate>())
                 {
-                    if (!catalog.Materials.Contains(item.Id_nb))
+                    if (!catalog.Materials.Contains(item.Name))
                         continue;
-                    if (!catalog.Sellers.TryGetValue(item.Id_nb, out List<GameMerchant> sellers))
-                        catalog.Sellers[item.Id_nb] = sellers = new List<GameMerchant>();
+                    if (!catalog.Sellers.TryGetValue(item.Name, out List<GameMerchant> sellers))
+                        catalog.Sellers[item.Name] = sellers = new List<GameMerchant>();
                     sellers.Add(merchant);
                 }
             }
@@ -382,7 +382,7 @@ public static class AutonomousBotCrafting
         (station == "forge" ? EnsureCatalog()?.Forges : EnsureCatalog()?.Lathes) ?? [];
 
     public static IEnumerable<GameMerchant> Sellers(DbItemTemplate material, eRealm realm) =>
-        EnsureCatalog() is Catalog catalog && catalog.Sellers.TryGetValue(material.Id_nb, out List<GameMerchant> sellers)
+        EnsureCatalog() is Catalog catalog && catalog.Sellers.TryGetValue(material.Name, out List<GameMerchant> sellers)
             ? sellers.Where(merchant => merchant.ObjectState == GameObject.eObjectState.Active &&
                                         (merchant.Realm == eRealm.None || merchant.Realm == realm))
             : [];
@@ -397,7 +397,7 @@ public static class AutonomousBotCrafting
         if (catalog == null)
             return true;
         foreach (KeyValuePair<eCraftingSkill, int> skill in ParseSkills(bot.PersistentRecord.SerializedCraftingSkills))
-            if (catalog.MaterialsBySkill.TryGetValue(skill.Key, out HashSet<string> materials) && materials.Contains(item.Id_nb))
+            if (catalog.MaterialsBySkill.TryGetValue(skill.Key, out HashSet<string> materials) && materials.Contains(item.Name))
                 return true;
         return false;
     }
@@ -417,7 +417,7 @@ public static class AutonomousBotCrafting
 
     /// <summary>Whether every material of a recipe is sold for coin by a merchant of this realm.</summary>
     public static bool OnSale(Recipe recipe, eRealm realm) =>
-        EnsureCatalog() is Catalog catalog && (catalog.AllOnSaleForTests || recipe.Ingredients.All(part => catalog.Sellers.TryGetValue(part.Material.Id_nb, out var sellers) &&
+        EnsureCatalog() is Catalog catalog && (catalog.AllOnSaleForTests || recipe.Ingredients.All(part => catalog.Sellers.TryGetValue(part.Material.Name, out var sellers) &&
             sellers.Any(merchant => merchant.Realm == eRealm.None || merchant.Realm == realm)));
 
     /// <summary>Material stacks the bot carries, for the decision to craft.</summary>
@@ -619,7 +619,7 @@ public static class AutonomousBotCrafting
         var catalog = new Catalog { AllOnSaleForTests = allOnSale };
         Recipe[] all = recipes.ToArray();
         catalog.Recipes[skill] = all.ToList();
-        catalog.MaterialsBySkill[skill] = new HashSet<string>(all.SelectMany(recipe => recipe.Ingredients).Select(part => part.Material.Id_nb), StringComparer.OrdinalIgnoreCase);
+        catalog.MaterialsBySkill[skill] = new HashSet<string>(all.SelectMany(recipe => recipe.Ingredients).Select(part => part.Material.Name), StringComparer.OrdinalIgnoreCase);
         catalog.Materials.UnionWith(catalog.MaterialsBySkill[skill]);
         _catalog = catalog;
         Interlocked.Exchange(ref _loading, 1);

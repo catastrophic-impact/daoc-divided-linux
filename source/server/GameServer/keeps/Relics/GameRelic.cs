@@ -296,26 +296,34 @@ namespace DOL.GS
             m_name = template.Name;
             m_model = template.Model;
 
-            DbItemTemplate itemTemplate = new()
-            {
-                Name = Name,
-                Object_Type = (int) eObjectType.Magical,
-                Model = Model,
-                IsDropable = true,
-                IsPickable = false,
-                Level = 99,
-                Quality = 100,
-                Price = 0,
-                PackSize = 1,
-                AllowAdd = false,
-                Weight = 1000,
-                Id_nb = "GameRelic",
-                IsTradable = false,
-                ClassType = "DOL.GS.GameInventoryRelic"
-            };
-
-            _item = GameInventoryItem.Create(itemTemplate);
+            _item = GameInventoryItem.Create(CarriedItemTemplate(Name, Model));
         }
+
+        /// <summary>
+        /// The relic's weight in the carrier's backpack. It was 1000 (100 lb), which left a caster with ordinary strength
+        /// encumbered to a standstill the moment he picked it up (DR-629, a level 50 Healer: max speed 100% -> 0).
+        /// A carried relic now weighs nothing.
+        /// </summary>
+        public const int CarriedWeight = 0;
+
+        /// <summary>The backpack item a carrier holds while the relic is out of its pad.</summary>
+        public static DbItemTemplate CarriedItemTemplate(string name, ushort model) => new()
+        {
+            Name = name,
+            Object_Type = (int) eObjectType.Magical,
+            Model = model,
+            IsDropable = true,
+            IsPickable = false,
+            Level = 99,
+            Quality = 100,
+            Price = 0,
+            PackSize = 1,
+            AllowAdd = false,
+            Weight = CarriedWeight,
+            Id_nb = "GameRelic",
+            IsTradable = false,
+            ClassType = "DOL.GS.GameInventoryRelic"
+        };
 
         public override void SaveIntoDatabase()
         {
@@ -674,6 +682,23 @@ namespace DOL.GS
             CurrentCarrier = null;
             OutputOf(carrier)?.SendUpdateMaxSpeed();
         }
+
+        /// <summary>Live rule: a relic carrier walks home; no teleport takes them (DR-289).</summary>
+        public const string CarrierPortRefusal = "You can't teleport while carrying a relic.";
+
+        /// <summary>
+        /// Same-region moves up to this far (x + y) still go through for a carrier: keep and relic doors, falling-through
+        /// corrections and the movement monitor's step back are short. Every teleporter is much farther.
+        /// </summary>
+        public const int CarrierShortMoveLimit = 2_000;
+
+        /// <summary>
+        /// DR-289: the one place every player teleport passes (GamePlayer.MoveTo) refuses a living carrier, so a port
+        /// path that has no relic check of its own (a scripted teleporter, a quest step, an item) can no longer take the
+        /// carrier away and leave the relic behind. Leaving the region or jumping far is a port; a short step is not. Pure.
+        /// </summary>
+        public static bool BlocksCarrierMove(bool carrying, bool alive, bool changingRegion, int distance) =>
+            carrying && alive && (changingRegion || distance > CarrierShortMoveLimit);
 
         public static bool IsPlayerCarryingRelic(GameLiving player)
         {

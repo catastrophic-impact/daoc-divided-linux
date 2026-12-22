@@ -14,6 +14,7 @@ namespace DOL.GS
 
         private readonly double _tickDurationMs;
         private readonly long _tickDurationTicks;
+        private readonly double _maxTickAdvanceMs;
         private bool _running;
         private Thread _busyWaitThresholdThread;
         private int _estimatedSleepOvershootMs;
@@ -25,12 +26,13 @@ namespace DOL.GS
 
         public GameLoopTickPacerStats Stats { get; private set; }
 
-        public GameLoopTickPacer(double tickDurationMs)
+        public GameLoopTickPacer(double tickDurationMs, double maxTickAdvanceMs = 0)
         {
             if (tickDurationMs <= 0)
                 throw new ArgumentOutOfRangeException(nameof(tickDurationMs), "Tick duration must be a positive value.");
 
             _tickDurationMs = tickDurationMs;
+            _maxTickAdvanceMs = maxTickAdvanceMs;
             _tickDurationTicks = (long) (_tickDurationMs * Stopwatch.Frequency / 1000.0);
         }
 
@@ -89,20 +91,41 @@ namespace DOL.GS
 
             currentTicks = _stopwatch.ElapsedTicks;
 
-            // Drop the missed frames if this tick took longer than intended.
+            // Drop the missed frames if this tick took longer than intended: no extra ticks are run to catch up.
+            // DR-526: the time those frames stood for is still added to the game clock (up to the cap), so a busy server
+            // runs fewer ticks per second but its casts, swings, pulses and durations keep real length.
+            double lateMs = 0;
+
             if (currentTicks - _nextTickDeadlineTicks >= _tickDurationTicks)
+            {
+                lateMs = (currentTicks - _nextTickDeadlineTicks) * 1000.0 / Stopwatch.Frequency;
                 _nextTickDeadlineTicks = currentTicks + _tickDurationTicks;
+            }
             else
                 _nextTickDeadlineTicks += _tickDurationTicks;
 
-            // Game loop time advances by exactly by the target tick duration.
-            _gameLoopTimeMs += _tickDurationMs;
+            _gameLoopTimeMs += TickAdvanceMs(_tickDurationMs, lateMs, _maxTickAdvanceMs);
 
             // Record tick using real elapsed time.
             double _realElapsedTimeMs = _stopwatch.ElapsedTicks * 1000.0 / Stopwatch.Frequency;
             Stats.RecordTick(_realElapsedTimeMs);
 
             return (long) _gameLoopTimeMs;
+        }
+
+        /// <summary>
+        /// How far the game clock moves for one tick. A tick on schedule (or late by less than a tick, which the next deadline
+        /// makes up) moves it one tick length. A tick whose missed frames were dropped moves it by the real time that passed,
+        /// but never more than <paramref name="maxTickAdvanceMs"/>, so a long stall (GC, a debugger, a sleeping PC) cannot
+        /// make every timer in the game fire at once. A cap at or under one tick length gives the old fixed-step clock,
+        /// which runs slow whenever ticks overrun. Pure.
+        /// </summary>
+        public static double TickAdvanceMs(double tickDurationMs, double lateMs, double maxTickAdvanceMs)
+        {
+            if (lateMs <= 0 || maxTickAdvanceMs <= tickDurationMs)
+                return tickDurationMs;
+
+            return Math.Min(tickDurationMs + lateMs, maxTickAdvanceMs);
         }
 
         private void UpdateBusyWaitThreshold()

@@ -1,0 +1,558 @@
+[
+ {
+  "table": "Spell",
+  "key": "local-deathknight-test-v1-71041",
+  "set": {
+   "Target": "Self",
+   "Range": 0,
+   "Radius": 0,
+   "Description": "Increases your critical hit chance with all magic by 1% while it pulses."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-deathknight-test-v1-71042",
+  "set": {
+   "Target": "Self",
+   "Range": 0,
+   "Radius": 0,
+   "Description": "Increases your critical hit chance with all magic by 2% while it pulses."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-deathknight-test-v1-71043",
+  "set": {
+   "Target": "Self",
+   "Range": 0,
+   "Radius": 0,
+   "Description": "Increases your critical hit chance with all magic by 3% while it pulses."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-deathknight-test-v1-71044",
+  "set": {
+   "Target": "Self",
+   "Range": 0,
+   "Radius": 0,
+   "Description": "Increases your critical hit chance with all magic by 4% while it pulses."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-deathknight-test-v1-71045",
+  "set": {
+   "Target": "Self",
+   "Range": 0,
+   "Radius": 0,
+   "Description": "Increases your critical hit chance with all magic by 5% while it pulses."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-deathknight-test-v1-71145",
+  "set": {
+   "Target": "Group"
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-deathknight-test-v1-71159",
+  "set": {
+   "CastTime": 10.0
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-heretic-test-v1-70042",
+  "set": {
+   "Value": 60.0
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-heretic-test-v1-70043",
+  "set": {
+   "Value": 60.0
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-heretic-test-v1-70044",
+  "set": {
+   "Value": 60.0
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-heretic-test-v1-70045",
+  "set": {
+   "Value": 60.0
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-heretic-test-v1-70046",
+  "set": {
+   "Value": 60.0
+  }
+ },
+ {
+  "table": "SpellLine",
+  "insert": {
+   "SpellLineID": 1791,
+   "KeyName": "Infiltrator Stealth Baseline",
+   "Name": "Stealth Baseline",
+   "Spec": "Stealth",
+   "IsBaseLine": 1,
+   "ClassIDHint": 9,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "local-envenom-live-v1-77474",
+  "set": {
+   "LineName": "Infiltrator Stealth Baseline"
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-envenom-live-v1-77474",
+  "set": {
+   "CastTime": 2.0
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67000",
+  "set": {
+   "RecastDelay": 2
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67001",
+  "set": {
+   "RecastDelay": 2
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1151",
+  "set": {
+   "RecastDelay": 5
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1153",
+  "set": {
+   "RecastDelay": 5
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1154",
+  "set": {
+   "RecastDelay": 5
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1155",
+  "set": {
+   "RecastDelay": 5
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1156",
+  "set": {
+   "RecastDelay": 5
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "Instruments_11",
+  "set": {
+   "LineName": "Instruments"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "Instruments_23",
+  "set": {
+   "LineName": "Instruments"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "Instruments_3",
+  "set": {
+   "LineName": "Instruments"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "Instruments_33",
+  "set": {
+   "LineName": "Instruments"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "Instruments_43_2",
+  "set": {
+   "LineName": "Instruments"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "local-hybrid-live-v1-74064",
+  "set": {
+   "LineName": "Instruments"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "local-hybrid-live-v1-74065",
+  "set": {
+   "LineName": "Instruments"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "local-hybrid-live-v1-74066",
+  "set": {
+   "LineName": "Instruments"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "local-hybrid-live-v1-74067",
+  "set": {
+   "LineName": "Instruments"
+  }
+ },
+ {
+  "table": "SpellLine",
+  "delete": 1790
+ },
+ {
+  "table": "Spell",
+  "key": "1084",
+  "set": {
+   "Power": 15
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "105",
+  "set": {
+   "Duration": 45
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "106",
+  "set": {
+   "Duration": 45
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "107",
+  "set": {
+   "Duration": 90
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-linked-live-v1-77288",
+  "set": {
+   "Power": -15
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-linked-live-v1-77290",
+  "set": {
+   "Power": -15
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-linked-live-v1-77218",
+  "set": {
+   "CastTime": 0
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-linked-live-v1-77220",
+  "set": {
+   "CastTime": 0
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-archery-live-v1-76222",
+  "set": {
+   "CastTime": 2.0
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-archery-live-v1-76223",
+  "set": {
+   "CastTime": 2.0
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-archery-live-v1-76224",
+  "set": {
+   "CastTime": 2.0
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-archery-live-v1-76225",
+  "set": {
+   "CastTime": 2.0
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-linked-live-v1-77300",
+  "set": {
+   "Power": 10
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-envenom-live-v1-77476",
+  "set": {
+   "CastTime": 2.0
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-round3-live-v1-77757",
+  "set": {
+   "Duration": 3
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66000",
+  "set": {
+   "RecastDelay": 1
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66001",
+  "set": {
+   "RecastDelay": 1
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66002",
+  "set": {
+   "RecastDelay": 1
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66003",
+  "set": {
+   "RecastDelay": 1
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66004",
+  "set": {
+   "RecastDelay": 1
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66005",
+  "set": {
+   "RecastDelay": 1
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66010",
+  "set": {
+   "RecastDelay": 1
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66011",
+  "set": {
+   "RecastDelay": 1
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66012",
+  "set": {
+   "RecastDelay": 1
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66013",
+  "set": {
+   "RecastDelay": 1
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66014",
+  "set": {
+   "RecastDelay": 1
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66015",
+  "set": {
+   "RecastDelay": 1
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66020",
+  "set": {
+   "RecastDelay": 1
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66021",
+  "set": {
+   "RecastDelay": 1
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66022",
+  "set": {
+   "RecastDelay": 1
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66023",
+  "set": {
+   "RecastDelay": 1
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66024",
+  "set": {
+   "RecastDelay": 1
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66085",
+  "set": {
+   "CastTime": 2.0
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66086",
+  "set": {
+   "CastTime": 2.0
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "ba3b2a2c-b7b1-46a6-96bb-458135f8df2a",
+  "key": "class-audit-1113-79400",
+  "set": {
+   "SpellID": 79400,
+   "Name": "Jolting Staff",
+   "Damage": 50,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "Damages the target for 50 energy damage.",
+   "Message1": "You are hit by Jolting Staff!",
+   "Message2": "{0} is hit by Jolting Staff!",
+   "Message3": "The effect of Jolting Staff fades.",
+   "Message4": "The effect of Jolting Staff fades from {0}."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "local-mauler-test-v1-style-61-4023",
+  "set": {
+   "SpellID": 79400
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-r3-24-154",
+  "insert": {
+   "SpellID": 20090,
+   "ClassID": 24,
+   "StyleID": 154,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 68101
+  },
+  "set": {
+   "Damage": 12.2
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 69088
+  },
+  "set": {
+   "Damage": 5
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-mauler-test-v1-67815",
+  "key": "class-audit-1113-79700",
+  "set": {
+   "SpellID": 79700,
+   "Damage": 145,
+   "SpellGroup": 79700,
+   "PackageID": "class-audit-1113",
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Name": "Phoenix Strike",
+   "Description": "Damages the target for 145.",
+   "Message1": "You are struck by a burst of spirit fire!",
+   "Message2": "{0} is struck by a burst of spirit fire!",
+   "Message3": "The fire fades.",
+   "Message4": "The fire around {0} fades."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "local-mauler-test-v1-style-62-4015",
+  "set": {
+   "SpellID": 79700
+  }
+ }
+]

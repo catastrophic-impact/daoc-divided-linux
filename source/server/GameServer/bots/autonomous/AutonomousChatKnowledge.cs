@@ -12,23 +12,43 @@ namespace DOL.GS;
 /// once, on the first actual player question; spell questions read the player's
 /// own class lines. Nothing runs on an AI tick and no external service is used.
 /// </summary>
-public static class AutonomousChatKnowledge
+public static partial class AutonomousChatKnowledge
 {
     private sealed record Place(string Name, string Area, ushort RegionId, bool IsDungeon, bool IsMonster, byte Level);
 
     private static readonly object IndexSync = new();
     private static IReadOnlyDictionary<string, Place[]> _places;
 
-    public static bool TryAnswer(GamePlayer player, string message, out string answer)
+    public static bool TryAnswer(GamePlayer player, string message, out string answer) =>
+        TryAnswer(player, message, out answer, out _, trackPlace: false);
+
+    internal static bool TryAnswer(GamePlayer player, string message, out string answer, out Spot place, bool trackPlace = true)
     {
         answer = string.Empty;
+        place = null;
         if (player == null || string.IsNullOrWhiteSpace(message))
             return false;
 
         string query = message.Trim();
+        if (AutonomousChatRespec.TryAnswer(player, query, out answer))
+        {
+            if (trackPlace && GameServer.Instance != null && player.CharacterClass?.ID is > 0)
+                place = NearestTrainer(TrainersOf(player.Realm, player.CharacterClass.ID), player.CurrentRegionID, player.X, player.Y);
+            return true;
+        }
+        if (trackPlace && (LooksLikeLocationQuestion(query) || HasPhrase(query, "which way") || HasPhrase(query, "how far")) &&
+            TownAsked(query, player.Realm, Towns()) is { } town)
+        {
+            place = town;
+            answer = Directions(town, player.CurrentRegionID, player.X, player.Y);
+            return true;
+        }
         if (TryExplainTerm(query, out answer))
             return true;
-        if (LooksLikeStableQuestion(query) && TryAnswerStable(player.Realm, query, out answer))
+        // 1.2 (owner, 2026-11-15): "what is atlantis?", "is there anything under camelot?" are answered as rumours only.
+        if (AutonomousBotVoices.Corpus != null && LoreLegends.TryAnswer(AutonomousBotVoices.Corpus, query, player.Realm, Random.Shared, out answer))
+            return true;
+        if (LooksLikeStableQuestion(query) && TryAnswerStable(player.Realm, query, out answer, out place))
             return true;
         if (TryAnswerTicketsInGeneral(query, out answer))
             return true;
@@ -44,7 +64,7 @@ public static class AutonomousChatKnowledge
             return true;
         if (LooksLikeSpellQuestion(query) && TryAnswerSpell(player, query, out answer))
             return true;
-        if (LooksLikeTrainerQuestion(query) && TryAnswerTrainer(player.Realm, query, player.CharacterClass?.ID ?? 0, player, out answer))
+        if (LooksLikeTrainerQuestion(query) && TryAnswerTrainer(player.Realm, query, player.CharacterClass?.ID ?? 0, player, out answer, out place))
             return true;
         if (TryAnswerHowTo(query, out answer))
             return true;
@@ -197,9 +217,9 @@ public static class AutonomousChatKnowledge
         // drew a location answer about an NPC named Ranger; audit 2026-10-18).
         if (AutonomousBotVoices.Enabled && !query.Contains('?'))
             return false;
-        if (LooksLikeStableQuestion(query) && TryAnswerStable(realm, query, out answer))
+        if (LooksLikeStableQuestion(query) && TryAnswerStable(realm, query, out answer, out _))
             return true;
-        if (LooksLikeTrainerQuestion(query) && TryAnswerTrainer(realm, query, 0, null, out answer))
+        if (LooksLikeTrainerQuestion(query) && TryAnswerTrainer(realm, query, 0, null, out answer, out _))
             return true;
         return LooksLikeLocationQuestion(query) && TryAnswerLocation(realm, query, out answer);
     }
@@ -332,7 +352,7 @@ public static class AutonomousChatKnowledge
             className = AllClasses().FirstOrDefault(c => c?.ID == classId)?.Name;
             var trainers = TrainersOf(realm, classId);
             if (trainers.Count > 0)
-                return TrainerText(trainers, className, near, random);
+                return TrainerText(trainers, className, near, random, out _);
         }
         catch
         {
@@ -353,9 +373,10 @@ public static class AutonomousChatKnowledge
         };
     }
 
-    private static bool TryAnswerTrainer(eRealm realm, string query, int askerClassId, GamePlayer asker, out string answer)
+    private static bool TryAnswerTrainer(eRealm realm, string query, int askerClassId, GamePlayer asker, out string answer, out Spot place)
     {
         answer = string.Empty;
+        place = null;
         // The class named in the question, else the asker's own class.
         int classId = 0;
         foreach (ICharacterClass cls in AllClasses())
@@ -376,17 +397,21 @@ public static class AutonomousChatKnowledge
         // only for the asker's own class, which surely trains there (an Albion "where's the druid trainer" stays unanswered).
         if (trainers.Count == 0 && classId != askerClassId)
             return false;
-        answer = trainers.Count == 0 ? GenericTrainerAnswer(realm, name, Random.Shared) : TrainerText(trainers, name, asker, Random.Shared);
+        answer = trainers.Count == 0 ? GenericTrainerAnswer(realm, name, Random.Shared) : TrainerText(trainers, name, asker, Random.Shared, out place);
         return true;
     }
 
+    // Use the same actual trainer for the reply and the directions that can follow it.
+    public static Spot NearestTrainer(IEnumerable<(string Name, string Zone, ushort Region, bool Capital, int X, int Y)> trainers,
+        ushort? region, int x, int y) =>
+        trainers.OrderByDescending(t => t.Region == region)
+            .ThenBy(t => t.Region == region ? Math.Pow(t.X - x, 2) + Math.Pow(t.Y - y, 2) : 0)
+            .ThenByDescending(t => t.Capital).Select(t => new Spot(t.Name, t.Zone, t.Region, t.X, t.Y)).FirstOrDefault();
+
     private static string TrainerText(List<(string Name, string Zone, ushort Region, bool Capital, int X, int Y)> trainers, string name, GameObject asker,
-        Random random)
+        Random random, out Spot place)
     {
-        // The nearest one in the asker's own region, then the capital.
-        var best = trainers.OrderByDescending(t => asker != null && t.Region == asker.CurrentRegionID)
-            .ThenBy(t => asker != null && t.Region == asker.CurrentRegionID ? Math.Pow(t.X - asker.X, 2) + Math.Pow(t.Y - asker.Y, 2) : 0)
-            .ThenByDescending(t => t.Capital).First();
+        Spot best = place = NearestTrainer(trainers, asker?.CurrentRegionID, asker?.X ?? 0, asker?.Y ?? 0);
         string className = name?.ToLowerInvariant() ?? "your class";
         var other = trainers.FirstOrDefault(t => t.Zone != best.Zone);
         // Worded to read right when a voice drops the commas (live test 2026-10-18: "Lieutenant Mhoudi in Campacorentin Forest they
@@ -464,10 +489,8 @@ public static class AutonomousChatKnowledge
 
     #endregion
 
-    private static bool TryAnswerStable(eRealm realm, string query, out string answer)
+    private static IEnumerable<HorseRoute> StableRoutes(eRealm realm)
     {
-        answer = string.Empty;
-        var routes = new List<(string Master, string Area, string Destination)>();
         foreach (Region region in WorldMgr.GetAllRegions().Where(region => region != null &&
                      AutonomousCapnBryGoalCatalog.IsClassicOrShroudedIslesExpansion(region.Expansion) &&
                      RegionIsAccessible(realm, region.ID)))
@@ -487,20 +510,28 @@ public static class AutonomousChatKnowledge
                     while (endpoint?.Next != null && guard++ < 5000)
                         endpoint = endpoint.Next;
                     string endpointArea = endpoint == null ? string.Empty : region.GetZone(endpoint.X, endpoint.Y)?.Description ?? string.Empty;
-                    if (!ContainsPhrase(query, destination) && !ContainsPhrase(query, endpointArea))
+                    if (string.IsNullOrWhiteSpace(destination) || endpoint?.Next != null)
                         continue;
-                    routes.Add((master.Name, master.CurrentZone?.Description ?? region.Description,
-                        string.IsNullOrWhiteSpace(endpointArea) ? destination : endpointArea));
+                    yield return new HorseRoute(new Spot(master.Name, master.CurrentZone?.Description ?? region.Description,
+                        region.ID, master.X, master.Y), destination, endpointArea, endpoint?.X ?? 0, endpoint?.Y ?? 0);
                 }
             }
         }
+    }
 
-        (string Master, string Area, string Destination)[] matches = routes.Distinct().Take(3).ToArray();
-        if (matches.Length == 0)
+    private static bool TryAnswerStable(eRealm realm, string query, out string answer, out Spot place)
+    {
+        answer = string.Empty;
+        place = null;
+        HorseRoute route = StableRoutes(realm)
+            .Where(r => ContainsPhrase(query, r.Ticket) || ContainsPhrase(query, r.EndZone))
+            .OrderByDescending(r => ContainsPhrase(query, r.Ticket)).ThenByDescending(r => r.Ticket.Length).FirstOrDefault();
+        if (route == null)
             return false;
-        string masters = string.Join(" or ", matches.Take(2).Select(route => $"{route.Master} in {route.Area}"));
-        answer = Pick($"for {matches[0].Destination} get a ticket from {masters}", $"{masters} sells tickets to {matches[0].Destination}",
-            $"horse to {matches[0].Destination}: {masters}");
+        place = route.Seller;
+        string master = $"{place.Name} in {place.Zone}";
+        answer = Pick($"for {route.Ticket} get a ticket from {master}", $"{master} sells tickets to {route.Ticket}",
+            $"horse to {route.Ticket}: {master}");
         return true;
     }
 

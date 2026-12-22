@@ -1,0 +1,11 @@
+[
+ {"table": "Spell", "where": {"SpellID": 74074}, "set": {"ClientEffect": 1351}},
+ {"table": "Spell", "where": {"SpellID": 74077}, "set": {"ClientEffect": 1354}},
+ {"table": "Spell", "where": {"SpellID": 74078}, "set": {"ClientEffect": 1355}},
+ {"table": "Spell", "where": {"SpellID": 75027}, "set": {"ClientEffect": 1696}},
+ {"table": "Spell", "where": {"SpellID": 75051}, "set": {"ClientEffect": 1403}},
+ {"table": "Spell", "where": {"SpellID": 77517}, "set": {"ClientEffect": 15219}},
+ {"table": "Spell", "where": {"SpellID": 77753}, "set": {"Icon": 7067, "ClientEffect": 7067}},
+ {"table": "Style", "where": {"StyleID": 6812}, "set": {"Icon": 450}},
+ {"table": "Style", "where": {"StyleID": 6819}, "set": {"Icon": 450}}
+]

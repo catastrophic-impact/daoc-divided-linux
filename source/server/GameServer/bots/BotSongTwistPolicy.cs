@@ -119,6 +119,16 @@ namespace DOL.GS
         public const int TravelAfterMovingMilliseconds = 3_000;  // short steps (a pull, a reposition) are not travel
         public const int StayTravelingMilliseconds = 5_000;      // short stops keep the speed song
 
+        // DR-607: InCombat / aggro / attacking drop for a moment between targets, and each drop sent a Bard or
+        // Minstrel from "stop every song and draw the weapon" back to "instrument out, start every song", over and
+        // over in one fight. The fight posture now holds until combat has been quiet this long.
+        public const int FightPostureHoldMilliseconds = 6_000;
+
+        /// <summary>Whether a performer stays in its weapon-out fight posture: in combat now, or combat seen
+        /// less than <see cref="FightPostureHoldMilliseconds"/> ago (lastCombatSeen 0 = never).</summary>
+        public static bool HoldsFightPosture(bool immediateCombat, long now, long lastCombatSeen) =>
+            immediateCombat || lastCombatSeen > 0 && now - lastCombatSeen < FightPostureHoldMilliseconds;
+
         /// <summary>
         /// The one song a Bard, Minstrel or Skald holds: speed while travelling; in a fight endurance (then power, then
         /// health); standing around, whatever the group is short of (power, health, endurance), else the song already

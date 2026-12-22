@@ -1,0 +1,2565 @@
+{
+ "rows_changed": 39,
+ "rows_already_carrying_it": 152,
+ "changed_by_package": [
+  [
+   "DR live items 2026-11-13 weapons",
+   25
+  ],
+  [
+   "(none)",
+   12
+  ],
+  [
+   "dolpubdb",
+   2
+  ]
+ ],
+ "changed_by_value": [
+  [
+   5,
+   39
+  ]
+ ],
+ "left": {
+  "champion weapon row: another running patch owns it (only spell columns allowed here)": 13,
+  "row stands for live items with and without the worn resist (or 3% and 5%)": 27,
+  "no room: fewer free Bonus1..10 slots than lines to add": 29,
+  "live sources disagree": 1,
+  "custom content or Atlas orb-shop row": 1,
+  "old version / closest-version row (another patch replaces these)": 18
+ },
+ "left_rows": {
+  "champion weapon row: another running patch owns it (only spell columns allowed here)": [
+   {
+    "Id_nb": "champion_dochar_hero_blade",
+    "name": "Dochar Hero Blade",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57486
+    ],
+    "matched_by": [
+     "hibernia: name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "champion_dochar_hero_spear",
+    "name": "Dochar Hero Spear",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57490
+    ],
+    "matched_by": [
+     "hibernia: name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "champion_dochar_hero_warblade",
+    "name": "Dochar Hero Warblade",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57489
+    ],
+    "matched_by": [
+     "hibernia: name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "champion_dochar_hero_warhammer",
+    "name": "Dochar Hero Warhammer",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57488
+    ],
+    "matched_by": [
+     "hibernia: name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "champion_mauler_dochar_fist_wrap",
+    "name": "Mauler Dochar Fist Wrap",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57567
+    ],
+    "matched_by": [
+     "hibernia: name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "champion_mauler_draiocht_war_staff",
+    "name": "Mauler Draiocht War Staff",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57566
+    ],
+    "matched_by": [
+     "hibernia: name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "champion_mauler_fuar_fist_wrap",
+    "name": "Mauler Fuar Fist Wrap",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57568
+    ],
+    "matched_by": [
+     "hibernia: name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "champion_mauler_laevus_fist_wrap",
+    "name": "Mauler Laevus Fist Wrap",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57563
+    ],
+    "matched_by": [
+     "hibernia: name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "champion_mauler_satago_war_staff",
+    "name": "Mauler Satago War Staff",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57561
+    ],
+    "matched_by": [
+     "albion: name, closest of 3 live versions"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "champion_mauler_thurisaz_war_staff",
+    "name": "Mauler Thurisaz War Staff",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57571
+    ],
+    "matched_by": [
+     "midgard: name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "champion_thurisaz_mauler_fist_wrap",
+    "name": "Thurisaz Mauler Fist Wrap",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57572
+    ],
+    "matched_by": [
+     "midgard: name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "champion_thurisaz_mauler_hand_wrap",
+    "name": "Thurisaz Mauler Hand Wrap",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57573
+    ],
+    "matched_by": [
+     "midgard: name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "champion_vampiir_fuar_steel",
+    "name": "Vampiir Fuar Steel",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57457
+    ],
+    "matched_by": [
+     "hibernia: name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   }
+  ],
+  "row stands for live items with and without the worn resist (or 3% and 5%)": [
+   {
+    "Id_nb": "champion_dochar_hero_blade_v3",
+    "name": "Dochar Hero Blade",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57086,
+     57286,
+     57486
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "champion_dochar_hero_hammer_v3",
+    "name": "Dochar Hero Hammer",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57087,
+     57287,
+     57487
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "champion_dochar_hero_spear_v3",
+    "name": "Dochar Hero Spear",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57090,
+     57290,
+     57490
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "champion_dochar_hero_steel_v3",
+    "name": "Dochar Hero Steel",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57085,
+     57285,
+     57485
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "champion_dochar_hero_warblade_v3",
+    "name": "Dochar Hero Warblade",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57089,
+     57289,
+     57489
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "champion_dochar_hero_warhammer_v3",
+    "name": "Dochar Hero Warhammer",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57088,
+     57288,
+     57488
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "champion_mauler_dochar_fist_wrap_v3",
+    "name": "Mauler Dochar Fist Wrap",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57167,
+     57367,
+     57567
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "champion_mauler_draiocht_war_staff_v3",
+    "name": "Mauler Draiocht War Staff",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57166,
+     57366,
+     57566
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "champion_mauler_fuar_fist_wrap_v3",
+    "name": "Mauler Fuar Fist Wrap",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57168,
+     57368,
+     57568
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "champion_mauler_thurisaz_war_staff_v3",
+    "name": "Mauler Thurisaz War Staff",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57171,
+     57371,
+     57571
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "champion_thurisaz_mauler_fist_wrap_v3",
+    "name": "Thurisaz Mauler Fist Wrap",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57172,
+     57372,
+     57572
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "champion_thurisaz_mauler_hand_wrap_v3",
+    "name": "Thurisaz Mauler Hand Wrap",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57173,
+     57373,
+     57573
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "champion_vampiir_fuar_steel_v3",
+    "name": "Vampiir Fuar Steel",
+    "package": "DR_ChampionWeapons",
+    "live": [
+     57057,
+     57257,
+     57457
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "Dochar_Hero_Hammer",
+    "name": "Dochar Hero Hammer",
+    "package": null,
+    "live": [
+     57087,
+     57287,
+     57487
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "Dochar_Hero_Steel",
+    "name": "Dochar Hero Steel",
+    "package": null,
+    "live": [
+     57085,
+     57285,
+     57485
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "Thurisaz_Thane_Axe",
+    "name": "Thurisaz Thane Axe",
+    "package": null,
+    "live": [
+     57142,
+     57342,
+     57542
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "Thurisaz_Thane_Hammer",
+    "name": "Thurisaz Thane Hammer",
+    "package": null,
+    "live": [
+     57146,
+     57346,
+     57546
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "Thurisaz_Thane_Sword",
+    "name": "Thurisaz Thane Sword",
+    "package": null,
+    "live": [
+     57144,
+     57344,
+     57544
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "Thurisaz_Thane_TwoHanded_Axe",
+    "name": "Thurisaz Thane Two-Handed Axe",
+    "package": null,
+    "live": [
+     57143,
+     57343,
+     57543
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "Thurisaz_Thane_TwoHanded_Hammer",
+    "name": "Thurisaz Thane Two-Handed Hammer",
+    "package": null,
+    "live": [
+     57147,
+     57347,
+     57547
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "Thurisaz_Thane_TwoHanded_Sword",
+    "name": "Thurisaz Thane Two-Handed Sword",
+    "package": null,
+    "live": [
+     57145,
+     57345,
+     57545
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "Thurisaz_Warrior_Axe",
+    "name": "Thurisaz Warrior Axe",
+    "package": null,
+    "live": [
+     57152,
+     57352,
+     57552
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "Thurisaz_Warrior_Hammer",
+    "name": "Thurisaz Warrior Hammer",
+    "package": null,
+    "live": [
+     57156,
+     57356,
+     57556
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "Thurisaz_Warrior_Sword",
+    "name": "Thurisaz Warrior Sword",
+    "package": null,
+    "live": [
+     57154,
+     57354,
+     57554
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "Thurisaz_Warrior_TwoHanded_Axe",
+    "name": "Thurisaz Warrior Two-Handed Axe",
+    "package": null,
+    "live": [
+     57153,
+     57353,
+     57553
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "Thurisaz_Warrior_TwoHanded_Hammer",
+    "name": "Thurisaz Warrior Two-Handed Hammer",
+    "package": null,
+    "live": [
+     57157,
+     57357,
+     57557
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   },
+   {
+    "Id_nb": "Thurisaz_Warrior_TwoHanded_Sword",
+    "name": "Thurisaz Warrior Two-Handed Sword",
+    "package": null,
+    "live": [
+     57155,
+     57355,
+     57555
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ]
+   }
+  ],
+  "no room: fewer free Bonus1..10 slots than lines to add": [
+   {
+    "Id_nb": "DocharHeroHammer",
+    "name": "Dochar Hero Hammer",
+    "package": "dolpubdb",
+    "live": [
+     57487
+    ],
+    "matched_by": [
+     "hibernia: name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "DocharHeroSteel",
+    "name": "Dochar Hero Steel",
+    "package": "dolpubdb",
+    "live": [
+     57485
+    ],
+    "matched_by": [
+     "hibernia: name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "lv63714",
+    "name": "Sanctified Stone Ward",
+    "package": "DR live items 2026-11-13 armor",
+    "live": [
+     63714
+    ],
+    "matched_by": [
+     "lv id"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "lv63715",
+    "name": "Hallowed Spell Ward",
+    "package": "DR live items 2026-11-13 armor",
+    "live": [
+     63715
+    ],
+    "matched_by": [
+     "lv id"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "lv63716",
+    "name": "Hallowed Night Ward",
+    "package": "DR live items 2026-11-13 armor",
+    "live": [
+     63716
+    ],
+    "matched_by": [
+     "lv id"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "lv63717",
+    "name": "Hallowed Stone Ward",
+    "package": "DR live items 2026-11-13 armor",
+    "live": [
+     63717
+    ],
+    "matched_by": [
+     "lv id"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "lv63718",
+    "name": "Sanctified Spell Ward",
+    "package": "DR live items 2026-11-13 armor",
+    "live": [
+     63718
+    ],
+    "matched_by": [
+     "lv id"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "lv63719",
+    "name": "Blessed Spell Ward",
+    "package": "DR live items 2026-11-13 armor",
+    "live": [
+     63719
+    ],
+    "matched_by": [
+     "lv id"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "lv63720",
+    "name": "Sanctified Night Ward",
+    "package": "DR live items 2026-11-13 armor",
+    "live": [
+     63720
+    ],
+    "matched_by": [
+     "lv id"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "lv63721",
+    "name": "Blessed Night Ward",
+    "package": "DR live items 2026-11-13 armor",
+    "live": [
+     63721
+    ],
+    "matched_by": [
+     "lv id"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "lv64085",
+    "name": "Conquering Hero Spell Wrecker",
+    "package": "DR live items 2026-11-13 weapons",
+    "live": [
+     64085
+    ],
+    "matched_by": [
+     "lv id"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "lv64086",
+    "name": "Conquering Hero Spell Breaker",
+    "package": "DR live items 2026-11-13 weapons",
+    "live": [
+     64086
+    ],
+    "matched_by": [
+     "lv id"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "lv64087",
+    "name": "Conquering Hero Spell Smasher",
+    "package": "DR live items 2026-11-13 weapons",
+    "live": [
+     64087
+    ],
+    "matched_by": [
+     "lv id"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "lv64088",
+    "name": "Victorious Hero Spell Smasher",
+    "package": "DR live items 2026-11-13 weapons",
+    "live": [
+     64088
+    ],
+    "matched_by": [
+     "lv id"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "lv64089",
+    "name": "Victorious Hero Spell Breaker",
+    "package": "DR live items 2026-11-13 weapons",
+    "live": [
+     64089
+    ],
+    "matched_by": [
+     "lv id"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "lv64150",
+    "name": "Triumphant Valkyrie Night Slayer",
+    "package": "DR live items 2026-11-13 weapons",
+    "live": [
+     64150
+    ],
+    "matched_by": [
+     "lv id"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "lv64151",
+    "name": "Triumphant Valkyrie Night Impaler",
+    "package": "DR live items 2026-11-13 weapons",
+    "live": [
+     64151
+    ],
+    "matched_by": [
+     "lv id"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "Thurisaz_Skald_Axe",
+    "name": "Thurisaz Skald Axe",
+    "package": null,
+    "live": [
+     57138,
+     57338,
+     57538
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "Thurisaz_Skald_Hammer",
+    "name": "Thurisaz Skald Hammer",
+    "package": null,
+    "live": [
+     57140,
+     57340,
+     57540
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "Thurisaz_Skald_Sword",
+    "name": "Thurisaz Skald Sword",
+    "package": null,
+    "live": [
+     57136,
+     57336,
+     57536
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "Thurisaz_Skald_TwoHanded_Axe",
+    "name": "Thurisaz Skald Two-Handed Axe",
+    "package": null,
+    "live": [
+     57139,
+     57339,
+     57539
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "Thurisaz_Skald_TwoHanded_Hammer",
+    "name": "Thurisaz Skald Two-Handed Hammer",
+    "package": null,
+    "live": [
+     57141,
+     57341,
+     57541
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "Thurisaz_Skald_TwoHanded_Sword",
+    "name": "Thurisaz Skald Two-Handed Sword",
+    "package": null,
+    "live": [
+     57137,
+     57337,
+     57537
+    ],
+    "matched_by": [
+     "reference: exact name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "ThurisazSkaldAxe",
+    "name": "Thurisaz Skald Axe",
+    "package": "dolpubdb",
+    "live": [
+     57138
+    ],
+    "matched_by": [
+     "midgard: name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "ThurisazSkaldHammer",
+    "name": "Thurisaz Skald Hammer",
+    "package": "dolpubdb",
+    "live": [
+     57140
+    ],
+    "matched_by": [
+     "midgard: name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "ThurisazSkaldSword",
+    "name": "Thurisaz Skald Sword",
+    "package": "dolpubdb",
+    "live": [
+     57136
+    ],
+    "matched_by": [
+     "midgard: name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "ThurisazSkaldTwohandedAxe",
+    "name": "Thurisaz Skald Two-handed Axe",
+    "package": "dolpubdb",
+    "live": [
+     57139
+    ],
+    "matched_by": [
+     "midgard: name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "ThurisazSkaldTwohandedHammer",
+    "name": "Thurisaz Skald Two-handed Hammer",
+    "package": "dolpubdb",
+    "live": [
+     57141
+    ],
+    "matched_by": [
+     "midgard: name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   },
+   {
+    "Id_nb": "ThurisazSkaldTwohandedSword",
+    "name": "Thurisaz Skald Two-handed Sword",
+    "package": "dolpubdb",
+    "live": [
+     57137
+    ],
+    "matched_by": [
+     "midgard: name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    },
+    "free_slots": 2
+   }
+  ],
+  "live sources disagree": [
+   {
+    "Id_nb": "lvgg35687",
+    "name": "Ghostly Skullstaff",
+    "package": "DR live items 2026-11-13 weapons",
+    "live": [
+     35687
+    ],
+    "matched_by": [
+     "hibernia: lv id"
+    ]
+   }
+  ],
+  "custom content or Atlas orb-shop row": [
+   {
+    "Id_nb": "MaulerDexteraFistWrap",
+    "name": "Mauler Dextera Fist Wrap",
+    "package": "DR_ChampMerchant",
+    "live": [
+     57562
+    ],
+    "matched_by": [
+     "midgard: name"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   }
+  ],
+  "old version / closest-version row (another patch replaces these)": [
+   {
+    "Id_nb": "Paladin_Dexter_Edge",
+    "name": "Paladin Dextera Edge",
+    "package": null,
+    "live": [
+     57244
+    ],
+    "matched_by": [
+     "albion: name, closest of 3 live versions"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "Paladin_Dextera_Blade",
+    "name": "Paladin Dextera Blade",
+    "package": null,
+    "live": [
+     57043
+    ],
+    "matched_by": [
+     "albion: name, closest of 3 live versions"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "Paladin_Dextera_Edge",
+    "name": "Paladin Dextera Edge",
+    "package": null,
+    "live": [
+     57044
+    ],
+    "matched_by": [
+     "albion: name, closest of 3 live versions"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "Paladin_Dextera_Mace",
+    "name": "Paladin Dextera Mace",
+    "package": null,
+    "live": [
+     57042
+    ],
+    "matched_by": [
+     "albion: name, closest of 3 live versions"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "Paladin_Satago_GreatEdge",
+    "name": "Paladin Satago Great-Edge",
+    "package": null,
+    "live": [
+     57046
+    ],
+    "matched_by": [
+     "albion: name, closest of 3 live versions"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "Paladin_Satago_GreatHammer",
+    "name": "Paladin Satago Great-Hammer",
+    "package": null,
+    "live": [
+     57047
+    ],
+    "matched_by": [
+     "albion: name, closest of 3 live versions"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "Paladin_Satago_GreatSword",
+    "name": "Paladin Satago Great-Sword",
+    "package": null,
+    "live": [
+     57245
+    ],
+    "matched_by": [
+     "albion: name, closest of 3 live versions"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "PaladinSatagoGreatSword",
+    "name": "Paladin Satago Great-Sword",
+    "package": "dolpubdb",
+    "live": [
+     57045
+    ],
+    "matched_by": [
+     "albion: name, closest of 3 live versions"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "Reaver_Dextera_Barbed_Chain",
+    "name": "Reaver Dextera Barbed Chain",
+    "package": null,
+    "live": [
+     57031
+    ],
+    "matched_by": [
+     "albion: name, closest of 3 live versions"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "Reaver_Dextera_Blade",
+    "name": "Reaver Dextera Blade",
+    "package": null,
+    "live": [
+     57028
+    ],
+    "matched_by": [
+     "albion: name, closest of 3 live versions"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "Reaver_Dextera_Edge",
+    "name": "Reaver Dextera Edge",
+    "package": null,
+    "live": [
+     57029
+    ],
+    "matched_by": [
+     "albion: name, closest of 3 live versions"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "Reaver_Dextera_Flail",
+    "name": "Reaver Dextera Flail",
+    "package": null,
+    "live": [
+     57032
+    ],
+    "matched_by": [
+     "albion: name, closest of 3 live versions"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "Reaver_Dextera_Mace",
+    "name": "Reaver Dextera Mace",
+    "package": null,
+    "live": [
+     57030
+    ],
+    "matched_by": [
+     "albion: name, closest of 3 live versions"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "ReaverDexteraBarbedChain",
+    "name": "Reaver Dextera Barbed Chain",
+    "package": "dolpubdb",
+    "live": [
+     57231
+    ],
+    "matched_by": [
+     "albion: name, closest of 3 live versions"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "ReaverDexteraEdge",
+    "name": "Reaver Dextera Edge",
+    "package": "dolpubdb",
+    "live": [
+     57229
+    ],
+    "matched_by": [
+     "albion: name, closest of 3 live versions"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "ReaverDexteraFlail",
+    "name": "Reaver Dextera Flail",
+    "package": "dolpubdb",
+    "live": [
+     57232
+    ],
+    "matched_by": [
+     "albion: name, closest of 3 live versions"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "Scout_Dextera_Blade",
+    "name": "Scout Dextera Blade",
+    "package": null,
+    "live": [
+     57013
+    ],
+    "matched_by": [
+     "albion: name, closest of 3 live versions"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   },
+   {
+    "Id_nb": "Scout_Dextera_Edge",
+    "name": "Scout Dextera Edge",
+    "package": null,
+    "live": [
+     57014
+    ],
+    "matched_by": [
+     "albion: name, closest of 3 live versions"
+    ],
+    "live_worn": 5,
+    "live_plain": {},
+    "ours": {
+     "13": 0,
+     "17": 0,
+     "19": 0
+    }
+   }
+  ]
+ },
+ "changed": [
+  {
+   "Id_nb": "Conquering_Heretic_Stone_Render",
+   "name": "Conquering Heretic Stone Render",
+   "package": null,
+   "live": [
+    64025
+   ],
+   "matched_by": [
+    "albion: name"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "Conquering_Scout_Dextera_Breaker",
+   "name": "Conquering Scout Stone Breaker",
+   "package": null,
+   "live": [
+    64013
+   ],
+   "matched_by": [
+    "albion: name"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "Id_nb": "Dochar_Ranger_Blade",
+   "name": "Dochar Ranger Blade",
+   "package": null,
+   "live": [
+    57068
+   ],
+   "matched_by": [
+    "hibernia: name"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "Id_nb": "Dochar_Valewalker_Scythe",
+   "name": "Dochar Valewalker Scythe",
+   "package": null,
+   "live": [
+    57056
+   ],
+   "matched_by": [
+    "hibernia: name"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus6Type": 13,
+    "Bonus6": 5,
+    "Bonus7Type": 17,
+    "Bonus7": 5,
+    "Bonus8Type": 19,
+    "Bonus8": 5
+   }
+  },
+  {
+   "Id_nb": "Dochar_Warden_Blade",
+   "name": "Dochar Warden Blade",
+   "package": null,
+   "live": [
+    57078
+   ],
+   "matched_by": [
+    "hibernia: name"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "Dochar_Warden_Hammer",
+   "name": "Dochar Warden Hammer",
+   "package": null,
+   "live": [
+    57079
+   ],
+   "matched_by": [
+    "hibernia: name"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "lv64004",
+   "name": "Triumphant Mauler Stone Render",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64004
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "lv64005",
+   "name": "Conquering Mauler Stone Render",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64005
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "lv64030",
+   "name": "Conquering Reaver Stone Render",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64030
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "Id_nb": "lv64048",
+   "name": "Prevailing Mauler Stone Render",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64048
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "lv64054",
+   "name": "Triumphant Mauler Spell Smasher",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64054
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "lv64055",
+   "name": "Conquering Mauler Spell Smasher",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64055
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "lv64056",
+   "name": "Prevailing Mauler Spell Smasher",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64056
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "lv64059",
+   "name": "Prevailing Nightshade Spell Wrecker",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64059
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "lv64061",
+   "name": "Prevailing Nightshade Spell Breaker",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64061
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "Id_nb": "lv64065",
+   "name": "Conquering Ranger Spell Wrecker",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64065
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "lv64066",
+   "name": "Prevailing Ranger Spell Wrecker",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64066
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "lv64067",
+   "name": "Conquering Ranger Spell Breaker",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64067
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "Id_nb": "lv64068",
+   "name": "Prevailing Ranger Spell Breaker",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64068
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "Id_nb": "lv64090",
+   "name": "Triumphant Hero Spell Wrecker",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64090
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "lv64091",
+   "name": "Conquering Mauler Night Smasher",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64091
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "lv64092",
+   "name": "Prevailing Mauler Night Smasher",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64092
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "lv64104",
+   "name": "Triumphant Mauler Night Smasher",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64104
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "lv64110",
+   "name": "Conquering Hunter Night Slayer",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64110
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "Id_nb": "lv64111",
+   "name": "Victorious Hunter Night Slayer",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64111
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "Id_nb": "lv64113",
+   "name": "Triumphant Hunter Night Impaler",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64113
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "lv64114",
+   "name": "Triumphant Hunter Night Slayer",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64114
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "lv64115",
+   "name": "Prevailing Berserker Night Cleaver",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64115
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "lv64148",
+   "name": "Conquering Valkyrie Night Slayer",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64148
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "lv64149",
+   "name": "Victorious Valkyrie Night Slayer",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64149
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "lv64159",
+   "name": "Triumphant Valewalker Spell Breaker",
+   "package": "DR live items 2026-11-13 weapons",
+   "live": [
+    64159
+   ],
+   "matched_by": [
+    "lv id"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "Id_nb": "Ranger_Fuar_Blade",
+   "name": "Ranger Fuar Blade",
+   "package": null,
+   "live": [
+    57067
+   ],
+   "matched_by": [
+    "hibernia: name"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "Id_nb": "Thurisaz_Hunter_Sword",
+   "name": "Thurisaz Hunter Sword",
+   "package": null,
+   "live": [
+    57110
+   ],
+   "matched_by": [
+    "midgard: name"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "Id_nb": "Thurisaz_Hunter_TwoHanded_Sword",
+   "name": "Thurisaz Hunter Two-Handed Sword",
+   "package": null,
+   "live": [
+    57111
+   ],
+   "matched_by": [
+    "midgard: name"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus7Type": 13,
+    "Bonus7": 5,
+    "Bonus8Type": 17,
+    "Bonus8": 5,
+    "Bonus9Type": 19,
+    "Bonus9": 5
+   }
+  },
+  {
+   "Id_nb": "ThurisazSavageSlashingGlaiverh",
+   "name": "Thurisaz Savage Slashing Glaive",
+   "package": "dolpubdb",
+   "live": [
+    57130
+   ],
+   "matched_by": [
+    "midgard: name"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "ThurisazSavageThrashingGlaiverh",
+   "name": "Thurisaz Savage Thrashing Glaive",
+   "package": "dolpubdb",
+   "live": [
+    57128,
+    57328
+   ],
+   "matched_by": [
+    "hibernia: name",
+    "midgard: name"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "Triumphant_Heretic_Stone_Breaker",
+   "name": "Triumphant Heretic Stone Breaker",
+   "package": null,
+   "live": [
+    64027
+   ],
+   "matched_by": [
+    "albion: name"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "Triumphant_Heretic_Stone_Render",
+   "name": "Triumphant Heretic Stone Render",
+   "package": null,
+   "live": [
+    64026
+   ],
+   "matched_by": [
+    "albion: name"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus8Type": 13,
+    "Bonus8": 5,
+    "Bonus9Type": 17,
+    "Bonus9": 5,
+    "Bonus10Type": 19,
+    "Bonus10": 5
+   }
+  },
+  {
+   "Id_nb": "Triumphant_Minstrel_Stone_Shaper",
+   "name": "Triumphant Minstrel Stone Shaper",
+   "package": null,
+   "live": [
+    64017
+   ],
+   "matched_by": [
+    "albion: name"
+   ],
+   "live_worn": 5,
+   "live_plain": {},
+   "ours": {
+    "13": 0,
+    "17": 0,
+    "19": 0
+   },
+   "set": {
+    "Bonus6Type": 13,
+    "Bonus6": 5,
+    "Bonus7Type": 17,
+    "Bonus7": 5,
+    "Bonus8Type": 19,
+    "Bonus8": 5
+   }
+  }
+ ]
+}

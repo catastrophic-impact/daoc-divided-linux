@@ -1,0 +1,57 @@
+[
+ {
+  "table": "Ability",
+  "insert": {
+   "AbilityID": 411,
+   "KeyName": "Protection of the Underhill",
+   "Name": "Protection of the Underhill",
+   "InternalID": 3052,
+   "Description": "A 2000-point ablative on you that absorbs 50% of melee and magic damage, for 3 minutes or until used up. Needs a living pet. 10-minute reuse.",
+   "IconID": 3063,
+   "Implementation": "DOL.GS.RealmAbilities.ModernProtectionOfTheUnderhill"
+  }
+ },
+ {
+  "table": "Ability",
+  "insert": {
+   "AbilityID": 412,
+   "KeyName": "Nature's Bellow",
+   "Name": "Nature's Bellow",
+   "InternalID": 3053,
+   "Description": "Every enemy pet within 500 flees in terror for 30 seconds. Cannot be resisted. 5-minute reuse.",
+   "IconID": 2602,
+   "Implementation": "DOL.GS.RealmAbilities.ModernNaturesBellow"
+  }
+ },
+ {
+  "table": "Ability",
+  "where": {
+   "KeyName": "Blissful Ignorance"
+  },
+  "set": {
+   "Description": "Instantly activates all of your trained Savagery abilities without their health cost. 10-minute reuse."
+  }
+ },
+ {
+  "table": "ClassXRealmAbility_Atlas",
+  "key": "modern-rr5-41",
+  "set": {
+   "AbilityKey": "Protection of the Underhill"
+  }
+ },
+ {
+  "table": "ClassXRealmAbility_Atlas",
+  "key": "modern-rr5-46",
+  "set": {
+   "AbilityKey": "Nature's Bellow"
+  }
+ },
+ {
+  "table": "ClassXRealmAbility_Atlas",
+  "insert": {
+   "CharClass": 32,
+   "AbilityKey": "Blissful Ignorance",
+   "ClassXRealmAbility_Atlas_ID": "modern-rr5-32"
+  }
+ }
+]

@@ -14,8 +14,12 @@
     Necromancer and the Death Knight session's classes (Bainshee, Vampiir, Heretic, Valkyrie) are left out.
 All skip pet, summon, proc and storm spells, the custom classes' rows and shared spells the classes disagree on. A
 value changes only while the world still holds the old local one, so a later edit of that spell is left alone.
+Direct damage (dd_scale.DD_TYPES) is rewritten from DD_SCALE (DRIFT) / 0.0992 (DRIFT_V3) to daoc.gg's tenths, live / 10 (DR-031 follow-up
+2026-12-04: the median scale 0.0994 came from stock rows cut to whole numbers, 0.6% low).
 """
+import spell_drift_data
 from spell_drift_data import DRIFT, DRIFT_V3, LEVELS
+from dd_scale import DD_TYPES, to_tenths
 from audit_corrections import UNLINKS
 
 # Level moves for links the audit corrections retire (they run after this step, so a reinstall finds the link gone).
@@ -26,13 +30,19 @@ COLUMNS = {'Power', 'Range', 'Radius', 'Duration', 'RecastDelay', 'Damage', 'Val
 
 def apply(db):
     live = kept = 0
-    for spell_id, column, old, new in DRIFT + DRIFT_V3:
+    # gen_drift2 wrote direct damage at DD_SCALE (0.0994), gen_drift3 at 0.0992.
+    scales = [getattr(spell_drift_data, 'DD_SCALE', 0.1)] * len(DRIFT) + [getattr(spell_drift_data, 'DD_SCALE_V3', 0.0992)] * len(DRIFT_V3)
+    for (spell_id, column, old, new), scale in zip(DRIFT + DRIFT_V3, scales):
         if column not in COLUMNS:
             raise ValueError('Unexpected column ' + column)
         row = db.execute(f'select "{column}" from Spell where SpellID=?', (spell_id,)).fetchone()
         if row is None:
             kept += 1
             continue
+        if column == 'Damage':
+            kind = db.execute('select Type from Spell where SpellID=?', (spell_id,)).fetchone()[0]
+            if kind in DD_TYPES:
+                new = to_tenths(new, scale)
         if row[0] == old:
             db.execute(f'update Spell set "{column}"=? where SpellID=?', (new, spell_id))
             live += 1

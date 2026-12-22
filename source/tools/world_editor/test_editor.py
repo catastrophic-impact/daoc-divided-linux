@@ -242,6 +242,28 @@ class EditorTests(unittest.TestCase):
         self.ed.rollback(result['id'])
         self.assertEqual([r['MerchantItem_ID'] for r in self.ed.rows('MerchantItem')['rows']], ['m-1'])
 
+    def test_partial_delete_import_captures_complete_row_and_undo_lineage(self):
+        change = dict(op='delete', table='Mob', key='Mob-1', before={'Mob_ID':'Mob-1'}, after={})
+        backup = self.ed.apply(self.make_patch([change]))
+        stored = json.loads((Path(backup['backup'])/'patch.json').read_text(encoding='utf-8'))
+        self.assertEqual(stored['changes'][0]['before']['X'], 9000)
+        self.assertEqual(change['before'], {'Mob_ID': 'Mob-1'})
+        with closing(sqlite3.connect(self.db)) as con, con:
+            con.execute('UPDATE PlayerProgress SET Value=99')
+        undo = self.ed.rollback(backup['id'])
+        self.assertEqual(self.value(), 9000)
+        self.assertEqual(self.value('PlayerProgress','Value'), 99)
+        self.assertEqual((Path(undo['backup'])/'undo-of.txt').read_text(), backup['id'])
+        self.assertEqual(json.loads((Path(undo['backup'])/'patch.json').read_text())['undoOf'], backup['id'])
+
+    def test_legacy_partial_delete_restores_from_own_snapshot(self):
+        change = dict(op='delete', table='Mob', key='Mob-1', before={'Mob_ID':'Mob-1'}, after={})
+        p = self.make_patch([change])
+        backup = self.ed.apply(p)
+        (Path(backup['backup'])/'patch.json').write_text(json.dumps(p), encoding='utf-8')
+        self.ed.rollback(backup['id'])
+        self.assertEqual(self.value(), 9000)
+
     def test_insert_conflicts_and_row_rules(self):
         self.make_content_table()
         existing = {'ItemListID':'List','ItemTemplateID':'x','PageNumber':0,'SlotPosition':1,'MerchantItem_ID':'m-1'}
@@ -513,6 +535,33 @@ class EditorTests(unittest.TestCase):
         finally:
             server.shutdown();server.server_close();thread.join()
 
+    def test_launcher_automatically_selects_only_complete_profile(self):
+        from . import launch
+        base = self.root/'artifacts/modern-client-test/runtime'
+        (base/'data').mkdir(parents=True)
+        db = base/'data/opendaoc.sqlite3.db'
+        db.touch()
+        mpk(base/'client-modern/app/zones/zones.mpk', {'zones.dat':b''})
+        with patch.object(launch,'WORKSPACE',self.root), patch.object(launch,'DATA_REPO',self.root), \
+                patch.object(launch,'main') as start, patch('sys.argv',['launch.py']), \
+                patch('builtins.input',side_effect=AssertionError('no prompt needed')):
+            launch.launch()
+            self.assertIn(str(db),start.call_args.args[0])
+
+    def test_cli_replan_ignores_old_parts(self):
+        from . import cli
+        edits = self.root/'moving.edits.json'
+        edits.write_text(json.dumps([{'table':'Mob','key':'Mob-1','set':{'X':'9300'}},
+                                     {'table':'Door','key':'Door-1','set':{'X':'9300'}}]))
+        base = ['--db',str(self.db),'--client',str(self.client),'--state',str(self.root/'state')]
+        split = cli.edits_v2.split
+        with patch.object(cli.edits_v2, 'split', side_effect=lambda changes: split(changes, size=1)):
+            cli.main(base+['plan',str(edits)])
+        cli.main(base+['plan',str(edits)])
+        with self.assertRaisesRegex(SystemExit, 'latest plan'):
+            cli.main(base+['apply',str(self.root/'moving.part1.patch.json')])
+        self.assertEqual(self.value(),9000)
+
     def test_cli_plan_apply_undo(self):
         from . import cli
         edits=self.root/'edits.json'
@@ -522,8 +571,12 @@ class EditorTests(unittest.TestCase):
         base=['--db',str(self.db),'--client',str(self.client),'--state',str(self.root/'state')]
         out=self.root/'fix.patch.json'
         cli.main(base+['plan',str(edits),'--out',str(out)])
+        manifest = json.loads((self.root/'fix.plan.json').read_text())
+        self.assertEqual([part['file'] for part in manifest['patches']], [out.name])
+        with self.assertRaisesRegex(SystemExit, 'patch changed after review'):
+            cli.main(base+['apply',str(out),'--sha256','0'*64])
         self.assertEqual(self.value(),9000)            # plan writes nothing
-        cli.main(base+['apply',str(out)])
+        cli.main(base+['apply',str(out),'--sha256',manifest['patches'][0]['sha256']])
         with closing(sqlite3.connect(self.db)) as con:
             self.assertEqual(con.execute("SELECT X FROM Mob WHERE Mob_ID='Mob-1'").fetchone()[0],9300)
             self.assertEqual(con.execute("SELECT Name, X FROM Mob WHERE Mob_ID='Mob-2'").fetchone(),('Copy',9000))

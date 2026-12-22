@@ -26,6 +26,8 @@ namespace DOL.GS.Trials
             [TrialZone.Pyramid] = new ushort[] { 45, 88, 145 },
             [TrialZone.Volcanus] = new ushort[] { 46, 89, 146 },
             [TrialZone.Aerus] = new ushort[] { 47, 90, 147 },
+            // One region for every realm; Populate places a single starter there.
+            [TrialZone.Celestius] = new ushort[] { 91, 91, 91 },
         };
 
         private static readonly List<TrialStarter> Starters = new();
@@ -76,7 +78,7 @@ namespace DOL.GS.Trials
 
             foreach (TrialDefinition definition in TrialCatalog.All)
             {
-                foreach (ushort regionId in Regions[definition.Zone])
+                foreach (ushort regionId in Regions[definition.Zone].Distinct())
                 {
                     try
                     {
@@ -93,9 +95,12 @@ namespace DOL.GS.Trials
                         }
                         if (definition.ClearRadius > 0)
                         {
-                            foreach (GameNPC nearby in WorldMgr.GetNPCsCloseToSpot(regionId, definition.Anchor.X, definition.Anchor.Y, definition.Anchor.Z, (ushort)definition.ClearRadius))
+                            // DR-025: at GameServerEvent.Started the region owns the world mobs, but ZoneService
+                            // has not yet inserted them into the subzones searched by GetNPCsCloseToSpot.
+                            Point3D anchor = new(definition.Anchor.X, definition.Anchor.Y, definition.Anchor.Z);
+                            foreach (GameNPC nearby in WorldMgr.GetNPCsFromRegion(regionId))
                             {
-                                if (ShouldClear(nearby))
+                                if (anchor.IsWithinRadius(nearby, definition.ClearRadius) && ShouldClear(nearby))
                                     nearby.Delete();
                             }
                         }
@@ -174,11 +179,48 @@ namespace DOL.GS.Trials
         {
             TrialDefinition definition = run.Definition;
             IEnumerable<GamePlayer> players = definition.Scope == TrialScope.Solo ? new[] { run.Leader }
-                : run.Players.Concat(run.Leader.Group?.GetPlayersInTheGroup() ?? Enumerable.Empty<GamePlayer>()).Distinct();
+                : run.PartyPlayers;
 
-            foreach (GamePlayer player in players.Where(player => player.CurrentRegion == run.Starter.CurrentRegion && player.IsWithinRadius(run.Starter, definition.LeashRange)))
-                MasterLevelRules.CompleteTrialStep(player, definition.ML, definition.Step);
+            // Credit the character in play now: a participant who relogged mid-run is a new object (crediting the stale one
+            // writes a step the relogged character never loads); one still logged out earns nothing.
+            foreach (GamePlayer player in players.Select(Online).Where(player => player != null).Distinct().Where(player => MayEarn(player, run)))
+            {
+                if (Earns(run, player))
+                    MasterLevelRules.CompleteTrialStep(player, definition.ML, definition.Step);
+                else
+                    player.Out.SendMessage($"You took part in {definition.Name}, but earn no credit for it this time.", PacketHandler.eChatType.CT_Important, PacketHandler.eChatLoc.CL_SystemWindow);
+            }
         }
+
+        // The step's own live rule (TrialDefinition.Earns). A broken rule must not stop the run from finishing (the
+        // starter would stay busy), so it credits instead.
+        private static bool Earns(TrialRun run, GamePlayer player)
+        {
+            try
+            {
+                return run.Definition.Earns?.Invoke(run, player) != false;
+            }
+            catch (Exception e)
+            {
+                Log.Error($"Trial {run.Definition.Key} credit rule failed", e);
+                return true;
+            }
+        }
+
+        /// <summary>
+        /// Credit goes to party members in range, alive or dead, who have finished the steps the trial needs. The leader is
+        /// checked before a run starts; a helper short of them (a finale with steps 1-9 open) earns nothing, as on live.
+        /// </summary>
+        public static bool MayEarn(GamePlayer player, TrialRun run) =>
+            player.CurrentRegion == run.Starter.CurrentRegion && player.IsWithinRadius(run.Starter, run.Definition.LeashRange) &&
+            MissingSteps(player, run.Definition).Length == 0;
+
+        /// <summary>
+        /// The player's object in the world now. One who relogged mid-run is a new object: crediting the old one wrote the
+        /// step to the database but not to the character in play, so a tenth step never raised the Master Level.
+        /// </summary>
+        private static GamePlayer Online(GamePlayer player) =>
+            player.ObjectState == GameObject.eObjectState.Active ? player : ClientService.Instance.GetPlayerByExactName(player.Name);
 
         public static void Finished(TrialRun run)
         {

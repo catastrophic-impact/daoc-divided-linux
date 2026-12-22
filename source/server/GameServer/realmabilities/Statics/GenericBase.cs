@@ -37,19 +37,64 @@ namespace DOL.GS.RealmAbilities.Statics
             this.Realm = caster.Realm;
             this.AddToWorld();
 		}
-		public override bool AddToWorld() 
-        {
-			new ECSGameTimer(this, new ECSGameTimer.ECSTimerCallback(PulseTimer),1000);
-			GameEventMgr.AddHandler(m_caster, GamePlayerEvent.RemoveFromWorld, new DOLEventHandler(PlayerLeftWorld));
-			return base.AddToWorld();
+		private ECSGameTimer m_pulseTimer;
+		private GamePlayer m_registeredCaster;
+
+		public override bool AddToWorld()
+		{
+			if (!base.AddToWorld())
+				return false;
+
+			try
+			{
+				if (m_caster != null)
+				{
+					GameEventMgr.AddHandler(m_caster, GamePlayerEvent.RemoveFromWorld, PlayerLeftWorld);
+					m_registeredCaster = m_caster;
+				}
+				m_pulseTimer = new ECSGameTimer(this, PulseTimer);
+				m_pulseTimer.Start(1000);
+				return true;
+			}
+			catch
+			{
+				RemoveFromWorld(0);
+				throw;
+			}
 		}
+
+		// Both RemoveFromWorld() and GameStaticItem.Delete() dispatch to this overload.
+		public override bool RemoveFromWorld(int respawnSeconds)
+		{
+			try
+			{
+				return base.RemoveFromWorld(respawnSeconds);
+			}
+			finally
+			{
+				if (ObjectState != eObjectState.Active || CurrentRegion == null)
+				{
+					ECSGameTimer timer = m_pulseTimer;
+					m_pulseTimer = null;
+					timer?.Stop();
+					if (m_registeredCaster != null)
+					{
+						GameEventMgr.RemoveHandler(m_registeredCaster, GamePlayerEvent.RemoveFromWorld, PlayerLeftWorld);
+						m_registeredCaster = null;
+					}
+				}
+			}
+		}
+
 		protected virtual int PulseTimer(ECSGameTimer timer)
-        {
-			if (currentTick >= m_lifeTime || m_caster == null) 
-            {
-				this.RemoveFromWorld();
-				timer.Stop();
-				timer=null;
+		{
+			// A stopped timer may already have been selected for this service tick.
+			if (timer != m_pulseTimer)
+				return 0;
+
+			if (currentTick >= m_lifeTime || m_caster == null || ObjectState != eObjectState.Active)
+			{
+				RemoveFromWorld();
 				return 0;
 			}
 			if (currentTick%m_pulseFrequency==0){

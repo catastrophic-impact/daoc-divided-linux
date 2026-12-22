@@ -88,6 +88,8 @@ public static partial class AutonomousRvrEventLayer
         // march together once enough are there (or at the muster deadline).
         public bool Marching = true;
         public long MusterDeadlineTick;
+        /// <summary>A player's attack: the helpers' column has reached the keep (AllyColumn), so the rest go straight in.</summary>
+        public bool AllyArrived;
         public bool MusterExtended;
         public int MusterExtensions;
         public readonly Dictionary<long, (string Force, long Tick, GameBot Bot, Vector3 Position)> Mustered = new();
@@ -787,7 +789,7 @@ public static partial class AutonomousRvrEventLayer
     }
 
     public sealed record RallyOrder(string TargetId, eRealm Attacker, eRealm Defender, int[] Slots, long RemainingMilliseconds,
-        bool HomeMuster = false);
+        bool HomeMuster = false, bool AllyColumn = false);
 
     // Quicker rallies (owner 2026-10-07: relic rallies took over an hour): 12 minutes to gather, one 5-minute extension.
     public const long HomeMusterMilliseconds = 12 * 60_000;
@@ -814,8 +816,17 @@ public static partial class AutonomousRvrEventLayer
     public static void ReportArmyArrived(string targetId, long nowTick)
     {
         using (AiProfile.Lock(Sync, AiSystem.LockRvrEvents))
+        {
             if (Events.TryGetValue(targetId, out var active) && !active.BattleStarted && MarchedArmy(active))
                 StartBattle(active, nowTick, "the marching army reached the keep and attacks at once; defenders and third-realm reinforcements may respond");
+            else if (active != null && AllyColumn(active) && active.Marching)
+            {
+                active.AllyArrived = true;
+                var log = DOL.Logging.LoggerManager.Create(typeof(AutonomousRvrEventLayer));
+                if (log.IsInfoEnabled) log.Info($"RVR_ALLY_COLUMN_ARRIVED target={active.TargetId} realm={GlobalConstants.RealmToName(active.AttackerRealm)} " +
+                    $"marched={active.MarchedAttackers} assigned={active.Attackers.Values.Sum()} minutes={(nowTick - active.CreatedTick) / 60_000d:0.#}");
+            }
+        }
     }
 
     /// <summary>An army that mustered at home and has been given the march order (the start threshold already met).</summary>
@@ -921,7 +932,9 @@ public static partial class AutonomousRvrEventLayer
         {
             if (string.IsNullOrEmpty(groupId)) return false;
             ActiveEvent attack = Events.Values.FirstOrDefault(active => active.Attackers.ContainsKey(groupId));
-            return attack != null && HomeDefenseTarget(attack, realm, memberCount) != null;
+            if (attack != null) return HomeDefenseTarget(attack, realm, memberCount) != null;
+            ActiveEvent defense = Events.Values.FirstOrDefault(active => active.Defenders.ContainsKey(groupId));
+            return defense != null && OtherDefenseTarget(defense, realm, Math.Max(memberCount, defense.Defenders[groupId])) != null;
         }
     }
 
@@ -932,23 +945,63 @@ public static partial class AutonomousRvrEventLayer
             .FirstOrDefault(active => RealmEventPolicy.BreaksOffToDefend(active.Defenders.Values.Sum(), DefenderCapFor(active),
                 attack.Attackers.Values.Sum(), attack.MarchedAttackers, memberCount));
 
+    // Living Server #854. Only other bot sieges can borrow defenders. The source keeps its
+    // reserve and any mounted relic, and DR's separate player-defense response remains in control.
+    private static ActiveEvent OtherDefenseTarget(ActiveEvent defense, eRealm realm, int memberCount)
+    {
+        if (!SiegeScheduling || defense == null || defense.DefenseReaction || defense.DefenderRealm != realm ||
+            memberCount <= 0 || !RealmEventPolicy.DefenseSendsHelp(MountedRelicsAt(defense.Target))) return null;
+
+        int source = defense.Defenders.Values.Sum(), sourceCap = DefenderCapFor(defense);
+        return Events.Values.Where(active => active != defense && active.DefenderRealm == realm &&
+                !active.DefenseReaction && active.BattleStarted)
+            .OrderBy(active => RealmEventPolicy.DefenseFill(active.Defenders.Values.Sum(), DefenderCapFor(active)))
+            .FirstOrDefault(active => RealmEventPolicy.DefenderBreaksOffToDefend(active.Defenders.Values.Sum(),
+                DefenderCapFor(active), source, sourceCap, memberCount));
+    }
+
+    private static Func<LiveObjective, int> MountedRelicsAt = CountMountedRelicsAt;
+
+    private static int CountMountedRelicsAt(LiveObjective keep)
+    {
+        if (keep == null) return 0;
+        int count = 0;
+        foreach (GameRelic relic in RelicMgr.GetRelics() ?? [])
+            if (relic != null && relic.IsMounted && relic.CurrentRegionID == keep.RegionId &&
+                Math.Abs(relic.X - keep.X) <= AutonomousRelicShrine.PadKeepRadius &&
+                Math.Abs(relic.Y - keep.Y) <= AutonomousRelicShrine.PadKeepRadius)
+                count++;
+        return count;
+    }
+
     private static Plan HomeDefenseBreakOff(Force force, IReadOnlyCollection<LiveObjective> objectives, long nowTick)
     {
         if (!SiegeScheduling || force.AverageLevel < 50) return null;
         ActiveEvent attack = Events.Values.FirstOrDefault(active => active.Attackers.ContainsKey(force.GroupId));
-        if (attack == null) return null;
-        ActiveEvent home = HomeDefenseTarget(attack, force.Realm, force.MemberCount);
+        ActiveEvent source = attack ?? Events.Values.FirstOrDefault(active => active.Defenders.ContainsKey(force.GroupId));
+        if (source == null) return null;
+        ActiveEvent home = attack != null ? HomeDefenseTarget(attack, force.Realm, force.MemberCount)
+            : OtherDefenseTarget(source, force.Realm, Math.Max(force.MemberCount, source.Defenders[force.GroupId]));
         if (home == null || !TryJoin(home.Defenders, force, DefenderCapFor(home))) return null;
-        attack.Attackers.Remove(force.GroupId);
-        attack.Slots.Remove(force.GroupId);
+
+        // Release the source reservation only once the entire force fits at the destination.
+        (attack != null ? source.Attackers : source.Defenders).Remove(force.GroupId);
+        source.Slots.Remove(force.GroupId);
+        foreach (long id in force.MemberIds ?? [])
+        {
+            source.Present.Remove(id);
+            source.DefenseMustered.Remove(id);
+        }
         if (!home.DefenseMustering) BeginDefenseMuster(home, nowTick);
         GoStraightInWhenUnderFire(home, nowTick);
         var log = DOL.Logging.LoggerManager.Create(typeof(AutonomousRvrEventLayer));
         if (log.IsInfoEnabled) log.Info($"RVR_HOME_DEFENSE_BREAKOFF force={force.GroupId} realm={GlobalConstants.RealmToName(force.Realm)} " +
-            $"from={attack.TargetId} to={home.TargetId} size={force.MemberCount} defenders={home.Defenders.Values.Sum()}/{DefenderCapFor(home)} " +
-            $"attackLeft={attack.Attackers.Values.Sum()}");
+            $"from={source.TargetId} to={home.TargetId} size={force.MemberCount} defenders={home.Defenders.Values.Sum()}/{DefenderCapFor(home)} " +
+            (attack != null ? $"attackLeft={attack.Attackers.Values.Sum()}" : $"defenseLeft={source.Defenders.Values.Sum()}"));
         LiveObjective target = objectives.FirstOrDefault(objective => objective.Id == home.TargetId) ?? home.Target;
-        return ToPlan(Intent.DefendEvent, target, true, "Breaking off the attack to defend our own keep under siege.");
+        return ToPlan(Intent.DefendEvent, target, true, attack != null
+            ? "Breaking off the attack to defend our own keep under siege."
+            : "Sending reinforcements from a well-defended keep to another keep under siege.");
     }
 
     private static int DefenseMusterAttendance(ActiveEvent active, long nowTick) => active.DefenseMustered.Values
@@ -1113,7 +1166,8 @@ public static partial class AutonomousRvrEventLayer
     {
         using (AiProfile.Lock(Sync, AiSystem.LockRvrEvents))
         {
-            if (!Events.TryGetValue(targetId, out var active) || active.BattleStarted || !active.Marching || active.Mustered.Count == 0)
+            if (!Events.TryGetValue(targetId, out var active) || active.BattleStarted && !AllyColumn(active) || !active.Marching ||
+                active.Mustered.Count == 0)
                 return null;
             long now = GameLoop.GameLoopTime;
             if (IsLiveArmyMember(active, active.MarchLeader))
@@ -1193,7 +1247,7 @@ public static partial class AutonomousRvrEventLayer
     public static GameBot[] ArmyMembers(string targetId)
     {
         using (AiProfile.Lock(Sync, AiSystem.LockRvrEvents))
-            return Events.TryGetValue(targetId, out var active) && !active.BattleStarted
+            return Events.TryGetValue(targetId, out var active) && (!active.BattleStarted || AllyColumn(active))
                 ? active.Mustered.Values.Select(entry => entry.Bot).Where(bot => IsLiveArmyMember(active, bot)).Distinct().ToArray()
                 : [];
     }
@@ -1224,8 +1278,10 @@ public static partial class AutonomousRvrEventLayer
             if (inPosition) active.Mustered[botId] = (forceId, nowTick, bot, position);
             else active.Mustered.Remove(botId);
             int assigned = active.Attackers.Values.Sum();
-            if (MusterAttendance(active, nowTick) >= (active.Retake ? DefenseWaveSize(assigned) : MarchThreshold(active.RelicKeep, assigned)))
-                GiveMarchOrder(active, nowTick, "enough attackers mustered at the border keep");
+            if (MusterAttendance(active, nowTick) >= (active.DefenseReaction ? AllyWaveSize(ResponseCap(false, active.DefenseScale))
+                    : active.Retake ? DefenseWaveSize(assigned) : MarchThreshold(active.RelicKeep, assigned)))
+                GiveMarchOrder(active, nowTick, active.DefenseReaction ? "the helpers have gathered at the portal outpost"
+                    : "enough attackers mustered at the border keep");
         }
     }
 
@@ -1268,7 +1324,8 @@ public static partial class AutonomousRvrEventLayer
             // 240 Midgard defenders came in a few at a time and 109 died before forming a line). Its defenders get
             // muster orders although the battle is already on; allied helpers and the third realm stay chaotic.
             var active = Events.Values.FirstOrDefault(entry => (!entry.BattleStarted ||
-                    entry.DefenseReaction && realm == entry.DefenderRealm && entry.DefenseMustering && !entry.DefenseMarching) &&
+                    entry.DefenseReaction && realm == entry.DefenderRealm && entry.DefenseMustering && !entry.DefenseMarching ||
+                    AllyColumn(entry) && realm == entry.AttackerRealm) &&
                 Participants(entry, realm).ContainsKey(forceId));
             if (active == null) return null;
             var participants = Participants(active, realm);
@@ -1284,7 +1341,8 @@ public static partial class AutonomousRvrEventLayer
             }
             return new(active.TargetId, active.AttackerRealm, active.DefenderRealm, slots, active.ExpiresTick - nowTick,
                 !active.Marching && realm == active.AttackerRealm ||
-                (SiegeScheduling || active.DefenseReaction) && realm == active.DefenderRealm && active.DefenseMustering && !active.DefenseMarching);
+                (SiegeScheduling || active.DefenseReaction) && realm == active.DefenderRealm && active.DefenseMustering && !active.DefenseMarching,
+                AllyColumn(active) && realm == active.AttackerRealm);
         }
     }
 
@@ -1644,6 +1702,20 @@ public static partial class AutonomousRvrEventLayer
             // road (medallions, frontier teleporter); too few to ever start the battle. A thin muster waits
             // once more, ten minutes, for the army that is genuinely on its way.
             int gathered = active.Mustered.Count;
+            // A player's attack: the helpers march at their deadline with whoever has gathered; the player is already fighting.
+            if (active.DefenseReaction)
+            {
+                // Under half of the helpers called so far are at the outpost (the rest are still on their way to it):
+                // one more muster, then they go.
+                if (gathered * 2 < active.Attackers.Values.Sum() && !active.MusterExtended)
+                {
+                    active.MusterExtended = true;
+                    active.MusterDeadlineTick = nowTick + PlayerAllyMusterMilliseconds;
+                    continue;
+                }
+                GiveMarchOrder(active, nowTick, "helper muster deadline reached; marching with the helpers gathered");
+                continue;
+            }
             bool mayExtend = active.RelicKeep ? active.MusterExtensions < RelicMusterExtensions : !active.MusterExtended;
             if (!active.Retake && mayExtend && gathered < RealmEventPolicy.DynamicStartThreshold(active.RelicKeep, true))
             {
@@ -1861,6 +1933,9 @@ public static partial class AutonomousRvrEventLayer
 
     private static double JoinPriority(ActiveEvent active, Force force)
     {
+        // Free defenders fill the less protected keep first, preserving forced and staged event priorities.
+        if (SiegeScheduling && force.Realm == active.DefenderRealm && !active.DefenseReaction)
+            return 1d - RealmEventPolicy.DefenseFill(active.Defenders.Values.Sum(), DefenderCapFor(active));
         Dictionary<string, int> compatible = force.Realm == active.AttackerRealm ? active.Attackers :
             force.Realm == active.DefenderRealm ? active.Defenders : active.ThirdRealm;
         double compatibleFill = compatible.Values.Sum() / (double)Capacity(active);
@@ -1994,6 +2069,17 @@ public static partial class AutonomousRvrEventLayer
                 .Select(e => new SiegeView(e.TargetId, e.Target.Name, e.AttackerRealm, e.DefenderRealm, e.Target.RegionId, e.Target.X,
                     e.Target.Y, e.BattleStarted, e.Marching, e.RelicKeep, e.AttackObserved || e.DefenseReaction))
                 .ToArray();
+    }
+
+    /// <summary>
+    /// DR-545: every keep event still held (forced and defense events included, whatever their recruitment window), with
+    /// its region, so a warband planning in the other frontier keeps the keep among its objectives and can join.
+    /// </summary>
+    public static (string TargetId, ushort RegionId)[] HeldKeepEvents()
+    {
+        using (AiProfile.Lock(Sync, AiSystem.LockRvrEvents))
+            return Events.Values.Where(e => e.Target != null && !e.Target.IsRelicCarrier)
+                .Select(e => (e.TargetId, e.Target.RegionId)).ToArray();
     }
 
     public static bool IsTargetActive(string targetId, long nowTick)

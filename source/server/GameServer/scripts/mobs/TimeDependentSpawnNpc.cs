@@ -18,8 +18,22 @@ namespace DOL.GS
 
         public override bool AddToWorld()
         {
-            SetOwnBrain(CreateBrain());
+            // The spawn's own brain replaces the one LoadFromDatabase made, which carried the aggression of the
+            // Mob row or its NPC template. Without the hand-over every night and day spawn came up with aggro 0
+            // and stood passive whatever its row said. While hidden the spawn has the PEACE flag.
+            ABrain fresh = CreateBrain();
+            CarryAggro(base.Brain as IOldAggressiveBrain, fresh as IOldAggressiveBrain);
+            SetOwnBrain(fresh);
             return base.AddToWorld();
+        }
+
+        /// <summary>The new brain takes over the old brain's aggro level and range (nothing when either is missing).</summary>
+        public static void CarryAggro(IOldAggressiveBrain from, IOldAggressiveBrain to)
+        {
+            if (from == null || to == null || ReferenceEquals(from, to))
+                return;
+            to.AggroLevel = from.AggroLevel;
+            to.AggroRange = from.AggroRange;
         }
 
         protected virtual ABrain CreateBrain()

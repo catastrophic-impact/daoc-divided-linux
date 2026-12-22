@@ -122,6 +122,33 @@ namespace DOL.UnitTests
         }
 
         [Test]
+        public void PlainLineWithTwoSpellsOnOneLevelGetsAClientLevelForEach()
+        {
+            // DR-550: Spirit Dimming has Shadow Wave and Dull Sight both at 9; the client casts by line + level.
+            var dimming = new SpellLine("Spirit Dimming", "Spirit Dimming", "Darkness", false);
+            var spells = new List<Spell> { Rank(2610, 8), Rank(2614, 9), Rank(2622, 9), Rank(2615, 12), Rank(2700, 50), Rank(2701, 50) };
+            SpellLineMerge.Reset(new[] { ("Spirit Dimming", (IEnumerable<Spell>)spells), ("Mending", new[] { Rank(61, 1), Rank(62, 2) }) });
+            var lines = new List<(SpellLine, List<Skill>)> { (_mending, new List<Skill>()), (dimming, spells.Cast<Skill>().ToList()) };
+
+            var view = StormforgedRules.ClientSpellLines(lines);
+            Assert.That(view.Select(line => line.Item1), Is.EqualTo(new[] { _mending, dimming }));
+            var levels = view[1].Item2.OfType<Spell>().Select(spell => StormforgedRules.ClientLevel(dimming, spell)).ToList();
+            Assert.That(levels, Is.Unique);
+            Assert.That(levels, Is.Ordered);
+            Assert.That(levels.Max(), Is.LessThanOrEqualTo(50));
+            // The first spell of a pair keeps its level (existing hotbar buttons stay valid); the other takes a free one below.
+            Assert.That(StormforgedRules.ClientLevel(dimming, spells[0]), Is.EqualTo(8));
+            Assert.That(StormforgedRules.ClientLevel(dimming, spells[1]), Is.EqualTo(9));
+            Assert.That(StormforgedRules.ClientLevel(dimming, spells[2]), Is.EqualTo(7));
+            Assert.That(StormforgedRules.ClientLevel(dimming, spells[4]), Is.EqualTo(50));
+            Assert.That(StormforgedRules.ClientLevel(dimming, spells[5]), Is.EqualTo(49));
+            foreach (Spell spell in spells)
+                Assert.That(StormforgedRules.ServerLine(lines, dimming, spell), Is.SameAs(dimming));
+            // A line without a clash is left alone.
+            Assert.That(SpellLineMerge.IsMerged(_mending), Is.False);
+        }
+
+        [Test]
         public void ListsWithoutExtraLinesAreUnchanged()
         {
             var lines = new List<(SpellLine, List<Skill>)> { (_mending, new List<Skill>()), (_hexing, _hexes.Cast<Skill>().ToList()) };

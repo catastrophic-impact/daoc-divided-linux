@@ -1,0 +1,5221 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-28T13:32:56.931688+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ansuz_bonedancer_staff",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 38
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ansuz_bonedancer_staff_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 38
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ansuz_bonedancer_staff_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 38
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ansuz_healer_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ansuz_healer_hammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ansuz_healer_two_handed_hammer",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ansuz_healer_two_handed_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ansuz_healer_two_handed_hammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ansuz_runemaster_staff_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ansuz_runemaster_staff_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ansuz_shaman_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ansuz_shaman_hammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ansuz_shaman_two_handed_hammer",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ansuz_shaman_two_handed_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ansuz_shaman_two_handed_hammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ansuz_spiritmaster_staff_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ansuz_spiritmaster_staff_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ansuz_warlock_staff_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ansuz_warlock_staff_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_dextera_blade",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_dextera_blade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_dextera_blade_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_dextera_edge",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_dextera_edge_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_dextera_edge_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_dextera_mace",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_dextera_mace_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_dextera_mace_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_satago_arch_mace",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_satago_arch_mace_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_satago_arch_mace_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_satago_flamberge",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_satago_flamberge_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_satago_flamberge_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_satago_halberd",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_satago_halberd_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_satago_halberd_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_satago_lance",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_satago_lance_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_satago_lance_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_satago_mattock",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_satago_mattock_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_satago_mattock_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_satago_pike",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_satago_pike_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_armsman_satago_pike_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_blademaster_fuar_blade",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_blademaster_fuar_blade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_blademaster_fuar_blade_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_blademaster_fuar_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_blademaster_fuar_hammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_blademaster_fuar_steel",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_blademaster_fuar_steel_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_blademaster_fuar_steel_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_cleric_dextera_mace",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_cleric_dextera_mace_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_cleric_dextera_mace_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_bard_blade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_bard_blade_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_bard_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_bard_hammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_blademaster_blade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_blademaster_blade_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_blademaster_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_blademaster_hammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_blademaster_steel",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_blademaster_steel_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_blademaster_steel_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_champion_blade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_champion_blade_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_champion_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_champion_hammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_champion_steel",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_champion_steel_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_champion_steel_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_champion_warblade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_champion_warblade_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_champion_warhammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_champion_warhammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_druid_blade",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_druid_blade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_druid_blade_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_druid_hammer",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_druid_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_druid_hammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_hero_blade",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_hero_blade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_hero_hammer",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_hero_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_hero_spear",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_hero_spear_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_hero_steel",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_hero_steel_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_hero_warblade",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_hero_warblade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_hero_warhammer",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_hero_warhammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_nightshade_blade",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_nightshade_blade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_nightshade_blade_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_nightshade_steel_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_nightshade_steel_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_ranger_blade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_ranger_blade_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_ranger_steel",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_ranger_steel_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_ranger_steel_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_recurve_bow",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_recurve_bow_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_recurve_bow_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_valewalker_scythe_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_valewalker_scythe_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_warden_blade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_warden_blade_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_warden_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_dochar_warden_hammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_draiocht_animist_staff_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_draiocht_animist_staff_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_draiocht_bainshee_staff",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 36
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_draiocht_bainshee_staff_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 36
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_draiocht_bainshee_staff_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 36
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_draiocht_eldritch_staff_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_draiocht_eldritch_staff_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_draiocht_enchanter_staff",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 36
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_draiocht_enchanter_staff_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 36
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_draiocht_enchanter_staff_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 36
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_draiocht_harp_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_draiocht_harp_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_draiocht_mentalist_staff_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_draiocht_mentalist_staff_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_friar_dextera_mace",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_friar_dextera_mace_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_friar_dextera_mace_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_friar_satago_quarter_staff",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_friar_satago_quarter_staff_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_friar_satago_quarter_staff_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_heretic_dextera_barbed_chain",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_heretic_dextera_barbed_chain_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_heretic_dextera_barbed_chain_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_heretic_dextera_flail",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_heretic_dextera_flail_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_heretic_dextera_flail_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_heretic_dextera_mace",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_heretic_dextera_mace_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_heretic_dextera_mace_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_infiltrator_dextera_blade",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_infiltrator_dextera_blade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_infiltrator_dextera_blade_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_infiltrator_dextera_edge",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_infiltrator_dextera_edge_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_infiltrator_dextera_edge_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_infiltrator_laevus_blade",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_infiltrator_laevus_blade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_infiltrator_laevus_blade_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_infiltrator_laevus_edge",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_infiltrator_laevus_edge_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_infiltrator_laevus_edge_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mauler_dextera_fist_wrap",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mauler_dextera_fist_wrap_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mauler_dextera_fist_wrap_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mauler_dochar_fist_wrap",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mauler_dochar_fist_wrap_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mauler_draiocht_war_staff",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mauler_draiocht_war_staff_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mauler_fuar_fist_wrap",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mauler_fuar_fist_wrap_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mauler_laevus_fist_wrap",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mauler_laevus_fist_wrap_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mauler_satago_war_staff",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mauler_satago_war_staff_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mauler_satago_war_staff_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mauler_thurisaz_war_staff",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mauler_thurisaz_war_staff_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mercenary_dextera_blade",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mercenary_dextera_blade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mercenary_dextera_blade_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mercenary_dextera_edge",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mercenary_dextera_edge_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mercenary_dextera_edge_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mercenary_dextera_mace",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mercenary_dextera_mace_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mercenary_dextera_mace_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mercenary_laevus_blade",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mercenary_laevus_blade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mercenary_laevus_blade_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mercenary_laevus_edge",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mercenary_laevus_edge_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mercenary_laevus_edge_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mercenary_laevus_mace",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mercenary_laevus_mace_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_mercenary_laevus_mace_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_minstrel_dextera_blade",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_minstrel_dextera_blade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_minstrel_dextera_blade_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_minstrel_dextera_edge",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_minstrel_dextera_edge_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_minstrel_dextera_edge_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_nightshade_fuar_blade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_nightshade_fuar_blade_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_nightshade_fuar_steel_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_nightshade_fuar_steel_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_paladin_dextera_blade",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_paladin_dextera_blade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_paladin_dextera_blade_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_paladin_dextera_edge",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_paladin_dextera_edge_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_paladin_dextera_edge_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_paladin_dextera_mace",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_paladin_dextera_mace_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_paladin_dextera_mace_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_paladin_satago_great_edge",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_paladin_satago_great_edge_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_paladin_satago_great_edge_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_paladin_satago_great_hammer",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_paladin_satago_great_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_paladin_satago_great_hammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_paladin_satago_great_sword",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_paladin_satago_great_sword_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_paladin_satago_great_sword_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ranger_fuar_blade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ranger_fuar_blade_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ranger_fuar_steel",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ranger_fuar_steel_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_ranger_fuar_steel_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_reaver_dextera_barbed_chain",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_reaver_dextera_barbed_chain_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_reaver_dextera_barbed_chain_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_reaver_dextera_blade",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_reaver_dextera_blade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_reaver_dextera_blade_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_reaver_dextera_edge",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_reaver_dextera_edge_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_reaver_dextera_edge_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_reaver_dextera_flail",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_reaver_dextera_flail_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_reaver_dextera_flail_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_reaver_dextera_mace",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_reaver_dextera_mace_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_reaver_dextera_mace_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_scout_dextera_blade",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_scout_dextera_blade_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_scout_dextera_blade_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_scout_dextera_bow",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_scout_dextera_bow_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_scout_dextera_bow_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_scout_dextera_edge",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_scout_dextera_edge_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_scout_dextera_edge_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_berserker_axe_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_berserker_axe_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_berserker_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_berserker_hammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_berserker_heavy_axe",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_berserker_heavy_axe_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_berserker_heavy_axe_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_berserker_sword_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_berserker_sword_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_berserker_two_handed_axe",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_berserker_two_handed_axe_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_berserker_two_handed_axe_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_berserker_two_handed_hammer",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_berserker_two_handed_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_berserker_two_handed_hammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_berserker_two_handed_sword",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_berserker_two_handed_sword_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_berserker_two_handed_sword_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_compound_bow",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_compound_bow_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_compound_bow_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_hunter_slashing_spear",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_hunter_slashing_spear_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_hunter_slashing_spear_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_hunter_spear",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_hunter_spear_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_hunter_spear_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_hunter_sword_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_hunter_sword_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_hunter_two_handed_sword_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_hunter_two_handed_sword_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_mauler_fist_wrap",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_mauler_fist_wrap_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_mauler_hand_wrap",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_mauler_hand_wrap_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_axe",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_axe_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_axe_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_hammer",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_hammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_slashing_claw",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_slashing_claw_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_slashing_claw_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_slashing_glaive_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_slashing_glaive_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_sword",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_sword_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_sword_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_thrashing_claw",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_thrashing_claw_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_thrashing_claw_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_thrashing_glaive_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_two_handed_axe",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_two_handed_axe_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_two_handed_axe_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_two_handed_hammer",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_two_handed_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_two_handed_hammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_two_handed_sword",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_two_handed_sword_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_savage_two_handed_sword_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_shadowblade_axe",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_shadowblade_axe_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_shadowblade_axe_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_shadowblade_heavy_axe",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_shadowblade_heavy_axe_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_shadowblade_heavy_axe_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_shadowblade_heavy_sword_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_shadowblade_heavy_sword_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_shadowblade_sword",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_shadowblade_sword_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_shadowblade_sword_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_skald_axe_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_skald_axe_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_skald_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_skald_hammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_skald_sword_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_skald_sword_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_skald_two_handed_axe_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_skald_two_handed_axe_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_skald_two_handed_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_skald_two_handed_hammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_skald_two_handed_sword_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_skald_two_handed_sword_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_thane_axe",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_thane_axe_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_thane_axe_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_thane_hammer",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_thane_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_thane_hammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_thane_sword",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_thane_sword_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_thane_sword_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_thane_two_handed_axe",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_thane_two_handed_axe_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_thane_two_handed_axe_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_thane_two_handed_hammer",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_thane_two_handed_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_thane_two_handed_hammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_thane_two_handed_sword",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_thane_two_handed_sword_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_thane_two_handed_sword_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_valkyrie_slashing_spear",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_valkyrie_slashing_spear_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_valkyrie_slashing_spear_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_valkyrie_sword",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_valkyrie_sword_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_valkyrie_sword_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_valkyrie_thrusting_spear",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_valkyrie_thrusting_spear_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_valkyrie_thrusting_spear_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_valkyrie_two_handed_sword",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_valkyrie_two_handed_sword_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_valkyrie_two_handed_sword_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_warrior_axe",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_warrior_axe_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_warrior_axe_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_warrior_hammer",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_warrior_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_warrior_hammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_warrior_sword",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_warrior_sword_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_warrior_sword_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_warrior_two_handed_axe",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_warrior_two_handed_axe_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_warrior_two_handed_axe_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_warrior_two_handed_hammer",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_warrior_two_handed_hammer_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_warrior_two_handed_hammer_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_warrior_two_handed_sword",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_warrior_two_handed_sword_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_thurisaz_warrior_two_handed_sword_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_upsilon_cabalist_staff",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_upsilon_cabalist_staff_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_upsilon_cabalist_staff_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_upsilon_harp",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 32
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_upsilon_harp_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 32
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_upsilon_harp_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 32
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_upsilon_necromancer_staff",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 36
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_upsilon_necromancer_staff_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 36
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_upsilon_necromancer_staff_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 36
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_upsilon_sorcerer_staff",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 36
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_upsilon_sorcerer_staff_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 36
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_upsilon_sorcerer_staff_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 36
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_upsilon_theurgist_staff",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 36
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_upsilon_theurgist_staff_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 36
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_upsilon_theurgist_staff_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 36
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_upsilon_wizard_staff",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_upsilon_wizard_staff_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_upsilon_wizard_staff_v3",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 37
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_vampiir_fuar_steel",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "champion_vampiir_fuar_steel_v2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0,
+    "BonusLevel": 0
+   },
+   "after": {
+    "LevelRequirement": 50,
+    "BonusLevel": 34
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

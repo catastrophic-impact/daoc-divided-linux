@@ -1,0 +1,133 @@
+[
+ {
+  "table": "SpellLine",
+  "insert": {
+   "SpellLineID": 1794,
+   "KeyName": "Witchcraft Chain",
+   "Name": "Witchcraft Chain",
+   "Spec": "Witchcraft",
+   "IsBaseLine": 0,
+   "ClassIDHint": 0
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Witchcraft",
+   "SpellID": 66200
+  },
+  "set": {
+   "LineName": "Witchcraft Chain"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Witchcraft",
+   "SpellID": 66201
+  },
+  "set": {
+   "LineName": "Witchcraft Chain"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Witchcraft",
+   "SpellID": 66202
+  },
+  "set": {
+   "LineName": "Witchcraft Chain"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Witchcraft",
+   "SpellID": 66203
+  },
+  "set": {
+   "LineName": "Witchcraft Chain"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Witchcraft",
+   "SpellID": 66210
+  },
+  "set": {
+   "LineName": "Witchcraft Chain"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Witchcraft",
+   "SpellID": 66211
+  },
+  "set": {
+   "LineName": "Witchcraft Chain"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Witchcraft",
+   "SpellID": 66212
+  },
+  "set": {
+   "LineName": "Witchcraft Chain"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Witchcraft",
+   "SpellID": 66213
+  },
+  "set": {
+   "LineName": "Witchcraft Chain"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Witchcraft",
+   "SpellID": 66220
+  },
+  "set": {
+   "LineName": "Witchcraft Chain"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Witchcraft",
+   "SpellID": 66221
+  },
+  "set": {
+   "LineName": "Witchcraft Chain"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Witchcraft",
+   "SpellID": 66222
+  },
+  "set": {
+   "LineName": "Witchcraft Chain"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Witchcraft",
+   "SpellID": 66230
+  },
+  "set": {
+   "LineName": "Witchcraft Chain"
+  }
+ }
+]

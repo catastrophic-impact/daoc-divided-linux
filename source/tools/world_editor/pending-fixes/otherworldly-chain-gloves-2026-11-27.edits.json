@@ -1,0 +1,11 @@
+[
+ {"table": "ItemTemplate", "key": "bounty_otherworldly_arcane_gloves_all4", "set": {"Price": 265302}},
+ {"table": "ItemTemplate", "key": "bounty_otherworldly_mighty_gloves_all4", "set": {"Price": 265302}},
+ {"table": "ItemTemplate", "key": "bounty_otherworldly_agile_gloves_all4", "set": {"Price": 265302}},
+ {"table": "MerchantItem", "key": "94773c7c-aa0e-58eb-9c4f-a490381ff029", "set": {"ItemTemplateID": "bounty_otherworldly_arcane_gloves_all4"}},
+ {"table": "MerchantItem", "key": "5a4373bc-8f12-5db1-83f8-95eb0a8c226e", "set": {"ItemTemplateID": "bounty_otherworldly_mighty_gloves_all4"}},
+ {"table": "MerchantItem", "key": "f1bd2680-6e54-5ab1-bffd-7529d87ef9e5", "set": {"ItemTemplateID": "bounty_otherworldly_agile_gloves_all4"}},
+ {"table": "MerchantItem", "key": "1cf44f68-0401-560f-b303-4198506734ff", "set": {"ItemTemplateID": "bounty_otherworldly_arcane_gloves_all4"}},
+ {"table": "MerchantItem", "key": "523bf716-a879-55c4-9471-f0459f29e4c4", "set": {"ItemTemplateID": "bounty_otherworldly_mighty_gloves_all4"}},
+ {"table": "MerchantItem", "key": "426cb6b8-d9e1-5f9b-9104-08a0fbf1d36c", "set": {"ItemTemplateID": "bounty_otherworldly_agile_gloves_all4"}}
+]

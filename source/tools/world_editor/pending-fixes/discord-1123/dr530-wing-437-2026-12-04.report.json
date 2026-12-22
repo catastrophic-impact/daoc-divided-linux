@@ -1,0 +1,250 @@
+{
+ "zone": "Hammerer Hugak's Smithy",
+ "floor_points": 666,
+ "spots": 110,
+ "spawns": 25,
+ "bosses": [
+  "Hammerer Hugak"
+ ],
+ "unplaced": [
+  "Glashtin L'il Gob",
+  "Soft Gargoyle",
+  "Brittle Gargoyle",
+  "Weak Gargoyle",
+  "Glashtin Odolt'gob",
+  "Young Gargoyle",
+  "Aged Gargoyle",
+  "Apprentice Rugot",
+  "Apprentice Skratsk"
+ ],
+ "deepest_walk": 15795,
+ "spawn_list": [
+  {
+   "name": "Glashtin Whelp",
+   "at": [
+    39723,
+    34772,
+    16029
+   ],
+   "walk": 339
+  },
+  {
+   "name": "Glashtin Whelp",
+   "at": [
+    39360,
+    35904,
+    16005
+   ],
+   "walk": 1394
+  },
+  {
+   "name": "Glashtin Whelp",
+   "at": [
+    38592,
+    36480,
+    16390
+   ],
+   "walk": 2574
+  },
+  {
+   "name": "Glashtin Whelp",
+   "at": [
+    38016,
+    35712,
+    16777
+   ],
+   "walk": 3642
+  },
+  {
+   "name": "Glashtin Gob'teen",
+   "at": [
+    37632,
+    34752,
+    16383
+   ],
+   "walk": 5336
+  },
+  {
+   "name": "Glashtin Gob'teen",
+   "at": [
+    38208,
+    33600,
+    16348
+   ],
+   "walk": 5804
+  },
+  {
+   "name": "Glashtin Gob'teen",
+   "at": [
+    36681,
+    35535,
+    16479
+   ],
+   "walk": 6733
+  },
+  {
+   "name": "Glashtin Gob'teen",
+   "at": [
+    35291,
+    34597,
+    16417
+   ],
+   "walk": 7853
+  },
+  {
+   "name": "Glashtin Stikko",
+   "at": [
+    34944,
+    35904,
+    16390
+   ],
+   "walk": 8460
+  },
+  {
+   "name": "Glashtin Stikko",
+   "at": [
+    34752,
+    36480,
+    16201
+   ],
+   "walk": 9082
+  },
+  {
+   "name": "Glashtin Stikko",
+   "at": [
+    34944,
+    33024,
+    16381
+   ],
+   "walk": 9493
+  },
+  {
+   "name": "Glashtin Stikko",
+   "at": [
+    35136,
+    37440,
+    16390
+   ],
+   "walk": 9964
+  },
+  {
+   "name": "Glashtin Mojobo",
+   "at": [
+    33408,
+    36672,
+    15993
+   ],
+   "walk": 10341
+  },
+  {
+   "name": "Glashtin Mojobo",
+   "at": [
+    33119,
+    36188,
+    16111
+   ],
+   "walk": 10668
+  },
+  {
+   "name": "Glashtin Mojobo",
+   "at": [
+    33296,
+    35644,
+    16028
+   ],
+   "walk": 10768
+  },
+  {
+   "name": "Glashtin Mojobo",
+   "at": [
+    34176,
+    31872,
+    16002
+   ],
+   "walk": 11112
+  },
+  {
+   "name": "Glashtin Ozzozzin",
+   "at": [
+    33216,
+    38016,
+    15961
+   ],
+   "walk": 11394
+  },
+  {
+   "name": "Glashtin Ozzozzin",
+   "at": [
+    34760,
+    30902,
+    16351
+   ],
+   "walk": 11657
+  },
+  {
+   "name": "Glashtin Ozzozzin",
+   "at": [
+    33408,
+    31872,
+    15993
+   ],
+   "walk": 11941
+  },
+  {
+   "name": "Glashtin Ozzozzin",
+   "at": [
+    35326,
+    30145,
+    16348
+   ],
+   "walk": 12395
+  },
+  {
+   "name": "Hardened Gargoyle",
+   "at": [
+    33216,
+    33600,
+    15995
+   ],
+   "walk": 12707
+  },
+  {
+   "name": "Hardened Gargoyle",
+   "at": [
+    31872,
+    32064,
+    15994
+   ],
+   "walk": 13446
+  },
+  {
+   "name": "Hardened Gargoyle",
+   "at": [
+    32256,
+    33216,
+    15995
+   ],
+   "walk": 13708
+  },
+  {
+   "name": "Hardened Gargoyle",
+   "at": [
+    31366,
+    33688,
+    16389
+   ],
+   "walk": 14570
+  },
+  {
+   "name": "Hammerer Hugak",
+   "boss": true,
+   "level": 21,
+   "at": [
+    30157,
+    33810,
+    16348
+   ],
+   "walk": 15795
+  }
+ ]
+}

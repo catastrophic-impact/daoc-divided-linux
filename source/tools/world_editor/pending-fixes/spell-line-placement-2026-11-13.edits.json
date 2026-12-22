@@ -1,0 +1,336 @@
+[
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Rebirth (Cleric)",
+   "SpellID": 1371
+  },
+  "set": {
+   "LineName": "Rejuvenation"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Rebirth (Cleric)",
+   "SpellID": 1372
+  },
+  "set": {
+   "LineName": "Rejuvenation"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Healer Mending Spec",
+   "SpellID": 3071
+  },
+  "set": {
+   "LineName": "Mending"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Healer Mending Spec",
+   "SpellID": 3072
+  },
+  "set": {
+   "LineName": "Mending"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Druid Nature Spec",
+   "SpellID": 5262
+  },
+  "set": {
+   "LineName": "Druid Nature Magic"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Druid Nature Spec",
+   "SpellID": 5265
+  },
+  "set": {
+   "LineName": "Druid Nature Magic"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Druid Nature Spec",
+   "SpellID": 5267
+  },
+  "set": {
+   "LineName": "Druid Nature Magic"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Druid Nature Spec",
+   "SpellID": 5269
+  },
+  "set": {
+   "LineName": "Druid Nature Magic"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Druid Nature Spec",
+   "SpellID": 5270
+  },
+  "set": {
+   "LineName": "Druid Nature Magic"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Heretic Enhancement Spec",
+   "SpellID": 70089
+  },
+  "set": {
+   "LineName": "Heretic Enhancement"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Heretic Enhancement Spec",
+   "SpellID": 70090
+  },
+  "set": {
+   "LineName": "Heretic Enhancement"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Regrowth Warden Spec",
+   "SpellID": 4931
+  },
+  "set": {
+   "LineName": "Nurture Warden Spec"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Regrowth Warden Spec",
+   "SpellID": 4932
+  },
+  "set": {
+   "LineName": "Nurture Warden Spec"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Regrowth Warden Spec",
+   "SpellID": 4933
+  },
+  "set": {
+   "LineName": "Nurture Warden Spec"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Regrowth Warden Spec",
+   "SpellID": 4934
+  },
+  "set": {
+   "LineName": "Nurture Warden Spec"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Regrowth Warden Spec",
+   "SpellID": 4935
+  },
+  "set": {
+   "LineName": "Nurture Warden Spec"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Nightshade Stealth",
+   "SpellID": 77463
+  },
+  "set": {
+   "LineName": "Nightshade"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Nightshade Stealth",
+   "SpellID": 77464
+  },
+  "set": {
+   "LineName": "Nightshade"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Nightshade Stealth",
+   "SpellID": 77465
+  },
+  "set": {
+   "LineName": "Nightshade"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Nightshade Stealth",
+   "SpellID": 77466
+  },
+  "set": {
+   "LineName": "Nightshade"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Nightshade Stealth",
+   "SpellID": 77467
+  },
+  "set": {
+   "LineName": "Nightshade"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Nightshade Stealth",
+   "SpellID": 77468
+  },
+  "set": {
+   "LineName": "Nightshade"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Nightshade Stealth",
+   "SpellID": 77469
+  },
+  "set": {
+   "LineName": "Nightshade"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Nightshade Stealth",
+   "SpellID": 77470
+  },
+  "set": {
+   "LineName": "Nightshade"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Nightshade Stealth",
+   "SpellID": 77471
+  },
+  "set": {
+   "LineName": "Nightshade"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Nightshade Stealth",
+   "SpellID": 77478
+  },
+  "set": {
+   "LineName": "Nightshade"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Bone Guardians",
+   "SpellID": 10054
+  },
+  "set": {
+   "LineName": "Bone Army (Summons)"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Bone Guardians",
+   "SpellID": 10056
+  },
+  "set": {
+   "LineName": "Bone Army (Summons)"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Bone Mystics",
+   "SpellID": 10006
+  },
+  "set": {
+   "LineName": "Bone Army (Summons)"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Rebirth_6"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Rebirth_7"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Shaman Mend Spec_6"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Shaman Mend Spec_7"
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-bd-legion-77281",
+   "LineName": "Bone Army (Summons)",
+   "SpellID": 77281,
+   "Level": 40
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-bd-legion-77287",
+   "LineName": "Bone Army (Summons)",
+   "SpellID": 77287,
+   "Level": 45
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Bone Mystics (Totems)",
+   "SpellID": 77287
+  },
+  "set": {
+   "Level": 40
+  }
+ }
+]

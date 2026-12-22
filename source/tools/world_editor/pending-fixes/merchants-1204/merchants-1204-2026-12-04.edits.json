@@ -1,0 +1,159 @@
+[
+ {
+  "table": "Mob",
+  "key": "9aabbc54-e289-4ef6-895d-b3e2147da62a",
+  "set": {
+   "ItemsListTemplateID": "AlbSlashing2"
+  },
+  "why": "Allakhazam goods (Clifton slashing weapons) = AlbSlashing2 29/30; Raemilla beside him sells it"
+ },
+ {
+  "table": "Mob",
+  "key": "e82ccd2a-4c1c-40cb-9139-194b1eb2be04",
+  "set": {
+   "ItemsListTemplateID": "lv_store_faction_alb"
+  },
+  "why": "Allakhazam goods (Grimspound Dragonbane weapons) = lv_store_faction_alb 15/16 (no Arch Mace)"
+ },
+ {
+  "table": "Mob",
+  "key": "100033303",
+  "set": {
+   "ItemsListTemplateID": "MidArrows"
+  },
+  "why": "Allakhazam goods (28 arrows) = MidArrows 28/28"
+ },
+ {
+  "table": "Mob",
+  "key": "100032966",
+  "set": {
+   "ItemsListTemplateID": "SiegeMerchantAlb"
+  },
+  "why": "same NPC in Lion's Den/Abermenai (252/253) sells SiegeMerchant<realm>; Allakhazam: siege tokens"
+ },
+ {
+  "table": "Mob",
+  "key": "100033202",
+  "set": {
+   "ItemsListTemplateID": "SiegeMerchantAlb"
+  },
+  "why": "same NPC in Lion's Den/Abermenai (252/253) sells SiegeMerchant<realm>; Allakhazam: siege tokens"
+ },
+ {
+  "table": "Mob",
+  "key": "100032981",
+  "set": {
+   "ItemsListTemplateID": "SiegeMerchantMid",
+   "ClassType": "DOL.GS.GameMerchant"
+  },
+  "why": "same NPC in Lion's Den/Abermenai (252/253) sells SiegeMerchant<realm>; Allakhazam: siege tokens"
+ },
+ {
+  "table": "Mob",
+  "key": "100032982",
+  "set": {
+   "ItemsListTemplateID": "SiegeMerchantMid",
+   "ClassType": "DOL.GS.GameMerchant"
+  },
+  "why": "same NPC in Lion's Den/Abermenai (252/253) sells SiegeMerchant<realm>; Allakhazam: siege tokens"
+ },
+ {
+  "table": "Mob",
+  "key": "100033000",
+  "set": {
+   "ItemsListTemplateID": "SiegeMerchantHib",
+   "ClassType": "DOL.GS.GameMerchant"
+  },
+  "why": "same NPC in Lion's Den/Abermenai (252/253) sells SiegeMerchant<realm>; Allakhazam: siege tokens"
+ },
+ {
+  "table": "Mob",
+  "key": "c9a83d56-6ce2-4b0d-b879-3c3c59b42aad",
+  "set": {
+   "ClassType": "DOL.GS.GameMerchant"
+  },
+  "why": "already holds the list but is GameNPC; the other 6 Albion and 9 Midgard copies are GameMerchant"
+ },
+ {
+  "table": "Mob",
+  "key": "0f4f4a1d-c1f6-5c59-b62d-242d2f2d4139",
+  "set": {
+   "ClassType": "DOL.GS.GameMerchant"
+  },
+  "why": "already holds the instrument list but is GameNPC (Marlin Thuler, same list, is a merchant via template)"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "deploy_siege_trebuchet3",
+  "set": {
+   "Realm": 3
+  },
+  "why": "Hibernian trebuchet on SiegeMerchantHib flagged Realm 2; its ram/catapult/ballista siblings (...3) are Realm 3"
+ },
+ {
+  "table": "Mob",
+  "key": "1332a00c-8b6e-4ab4-ad8b-bb9d80dba6ed",
+  "set": {
+   "Guild": ""
+  },
+  "why": "DR-527 for Midgard/Albion: live stock was 61 ML encounter items that exist in no source; Hibernia's Sages already lost the title (world 20261123-103003-ea7a09d4)"
+ },
+ {
+  "table": "Mob",
+  "key": "3fce024e-5715-4670-ab27-eae21f3c2daa",
+  "set": {
+   "Guild": ""
+  },
+  "why": "DR-527 for Midgard/Albion: live stock was 61 ML encounter items that exist in no source; Hibernia's Sages already lost the title (world 20261123-103003-ea7a09d4)"
+ },
+ {
+  "table": "Mob",
+  "key": "bc359593-fb68-482b-8333-2fb7c504e51f",
+  "set": {
+   "Guild": ""
+  },
+  "why": "DR-527 for Midgard/Albion: live stock was 61 ML encounter items that exist in no source; Hibernia's Sages already lost the title (world 20261123-103003-ea7a09d4)"
+ },
+ {
+  "table": "Mob",
+  "key": "fc42f60d-864d-4355-90f3-ea551016f372",
+  "set": {
+   "ClassType": "DOL.GS.GameNPC",
+   "ItemsListTemplateID": "",
+   "Guild": ""
+  },
+  "why": "DR-527 for Midgard/Albion: live stock was 61 ML encounter items that exist in no source; Hibernia's Sages already lost the title (world 20261123-103003-ea7a09d4)"
+ },
+ {
+  "table": "Mob",
+  "key": "137a6c1f-fd03-4458-82a3-a4a9f93037f9",
+  "set": {
+   "Guild": ""
+  },
+  "why": "DR-527 for Midgard/Albion: live stock was 61 ML encounter items that exist in no source; Hibernia's Sages already lost the title (world 20261123-103003-ea7a09d4)"
+ },
+ {
+  "table": "Mob",
+  "key": "35d2faa5-666e-4b9d-86d5-0bf92e5e988d",
+  "set": {
+   "Guild": ""
+  },
+  "why": "DR-527 for Midgard/Albion: live stock was 61 ML encounter items that exist in no source; Hibernia's Sages already lost the title (world 20261123-103003-ea7a09d4)"
+ },
+ {
+  "table": "Mob",
+  "key": "6298da21-d9ee-4881-9ec0-0feb061fd2d4",
+  "set": {
+   "Guild": ""
+  },
+  "why": "DR-527 for Midgard/Albion: live stock was 61 ML encounter items that exist in no source; Hibernia's Sages already lost the title (world 20261123-103003-ea7a09d4)"
+ },
+ {
+  "table": "Mob",
+  "key": "e109012a-bb7d-4d94-bca3-e743cc9442d2",
+  "set": {
+   "Guild": ""
+  },
+  "why": "DR-527 for Midgard/Albion: live stock was 61 ML encounter items that exist in no source; Hibernia's Sages already lost the title (world 20261123-103003-ea7a09d4)"
+ }
+]

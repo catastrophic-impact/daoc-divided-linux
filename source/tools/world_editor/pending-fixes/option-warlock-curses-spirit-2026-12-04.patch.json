@@ -1,0 +1,206 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-05T03:42:20.164374+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66031",
+   "op": "update",
+   "before": {
+    "DamageType": 14
+   },
+   "after": {
+    "DamageType": 15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66032",
+   "op": "update",
+   "before": {
+    "DamageType": 14
+   },
+   "after": {
+    "DamageType": 15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66033",
+   "op": "update",
+   "before": {
+    "DamageType": 14
+   },
+   "after": {
+    "DamageType": 15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66034",
+   "op": "update",
+   "before": {
+    "DamageType": 14
+   },
+   "after": {
+    "DamageType": 15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66035",
+   "op": "update",
+   "before": {
+    "DamageType": 14
+   },
+   "after": {
+    "DamageType": 15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66036",
+   "op": "update",
+   "before": {
+    "DamageType": 14
+   },
+   "after": {
+    "DamageType": 15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66037",
+   "op": "update",
+   "before": {
+    "DamageType": 14
+   },
+   "after": {
+    "DamageType": 15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66038",
+   "op": "update",
+   "before": {
+    "DamageType": 14
+   },
+   "after": {
+    "DamageType": 15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66039",
+   "op": "update",
+   "before": {
+    "DamageType": 14
+   },
+   "after": {
+    "DamageType": 15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66045",
+   "op": "update",
+   "before": {
+    "DamageType": 14
+   },
+   "after": {
+    "DamageType": 15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66046",
+   "op": "update",
+   "before": {
+    "DamageType": 14
+   },
+   "after": {
+    "DamageType": 15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66047",
+   "op": "update",
+   "before": {
+    "DamageType": 14
+   },
+   "after": {
+    "DamageType": 15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66048",
+   "op": "update",
+   "before": {
+    "DamageType": 14
+   },
+   "after": {
+    "DamageType": 15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66049",
+   "op": "update",
+   "before": {
+    "DamageType": 14
+   },
+   "after": {
+    "DamageType": 15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66050",
+   "op": "update",
+   "before": {
+    "DamageType": 14
+   },
+   "after": {
+    "DamageType": 15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66051",
+   "op": "update",
+   "before": {
+    "DamageType": 14
+   },
+   "after": {
+    "DamageType": 15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66052",
+   "op": "update",
+   "before": {
+    "DamageType": 14
+   },
+   "after": {
+    "DamageType": 15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66053",
+   "op": "update",
+   "before": {
+    "DamageType": 14
+   },
+   "after": {
+    "DamageType": 15
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

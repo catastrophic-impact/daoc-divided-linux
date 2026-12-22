@@ -1,0 +1,10 @@
+[
+ {"table": "Spell", "where": {"SpellID": 14373}, "set": {"Icon": 14373}},
+ {"table": "Spell", "where": {"SpellID": 14374}, "set": {"Icon": 14374}},
+ {"table": "Spell", "where": {"SpellID": 14375}, "set": {"Icon": 14375}},
+ {"table": "Spell", "where": {"SpellID": 68010}, "set": {"ClientEffect": 13515}},
+ {"table": "Spell", "where": {"SpellID": 68011}, "set": {"ClientEffect": 13516}},
+ {"table": "Spell", "where": {"Icon": 1176, "Type": "Costume"}, "set": {"Icon": 802}},
+ {"table": "Spell", "where": {"SpellID": 31027}, "set": {"Icon": 8078}},
+ {"table": "Spell", "where": {"SpellID": 40029}, "set": {"Icon": 13706}}
+]

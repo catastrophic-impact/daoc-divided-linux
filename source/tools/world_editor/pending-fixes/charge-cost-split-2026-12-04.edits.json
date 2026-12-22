@@ -1,0 +1,52 @@
+[
+ {
+  "table": "Ability",
+  "insert": {
+   "AbilityID": 413,
+   "KeyName": "Modern_ReducedCharge",
+   "Name": "Charge",
+   "InternalID": 3054,
+   "IconID": 3034,
+   "Implementation": "DOL.GS.RealmAbilities.ModernCharge",
+   "Description": "10 seconds of unbreakable speed 3 with immunity to stun, mesmerize, snare and root. Training cost 3/3/3/5/6 (live 1.128c, Reaver and Vampiir)."
+  }
+ },
+ {
+  "table": "Ability",
+  "where": {
+   "KeyName": "Charge"
+  },
+  "set": {
+   "Description": "10 seconds of unbreakable speed 3 with immunity to stun, mesmerize, snare and root. Damage still lands."
+  }
+ },
+ {
+  "table": "ClassXRealmAbility_Atlas",
+  "where": {
+   "CharClass": 19,
+   "AbilityKey": "Charge"
+  },
+  "set": {
+   "AbilityKey": "Modern_ReducedCharge"
+  }
+ },
+ {
+  "table": "ClassXRealmAbility_Atlas",
+  "where": {
+   "CharClass": 58,
+   "AbilityKey": "Charge"
+  },
+  "set": {
+   "AbilityKey": "Modern_ReducedCharge"
+  }
+ },
+ {
+  "table": "Ability",
+  "where": {
+   "KeyName": "Valkyrie_Charge"
+  },
+  "set": {
+   "Description": "10 seconds of Charge, usable without selecting an enemy player."
+  }
+ }
+]

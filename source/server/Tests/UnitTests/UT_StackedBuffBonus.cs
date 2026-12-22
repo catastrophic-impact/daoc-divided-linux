@@ -71,6 +71,9 @@ namespace DOL.UnitTests
             public override int MaxMana => 1000;
             public override int MaxEndurance => 100;
             public override int GetModified(eProperty p) => p == eProperty.SpellRange ? 100 : 0;
+            // DR-518: bots get spec effectiveness like players; spec 26 on a level 50 spec chant is exactly x1.0
+            // (0.75 + 25 * 0.5 / 50), the companion value these tests were written around.
+            public override int GetModifiedSpecLevel(string keyName) => 26;
             public override void StartHealthRegeneration() { }
             public override void StartPowerRegeneration() { }
             public override void StartEnduranceRegeneration() { }
@@ -319,8 +322,8 @@ namespace DOL.UnitTests
 
         // #190, the older gap on the same path: a chain of renewed children keeps the bonus its FIRST child added
         // (Spell.Value * first.Effectiveness), but its LAST child took off Spell.Value * last.Effectiveness. A
-        // GamePlayer's spec scales a spec buff (0.75 to 1.25, SingleStatBuff.CalculateBuffDebuffEffectiveness); an
-        // NPC or a GameBot casts it at 1.0. So the owner's own Crusader's Protection and a companion's handing over
+        // GamePlayer's or GameBot's spec scales a spec buff (0.75 to 1.25, SingleStatBuff.CalculateBuffDebuffEffectiveness;
+        // the test companion has spec 26, so x1.0). So the owner's own Crusader's Protection and a companion's handing over
         // left armor factor off by the difference until a relog. Here the owner (Chants 50 on a level 50 chant:
         // x1.24, 122 AF) and a companion (x1.0, 99 AF) both chant 1037 on the owner.
         [TestCase(true, false, TestName = "AfChantHandOver_OwnerFirst_CompanionRenewsLater")]
@@ -549,6 +552,41 @@ namespace DOL.UnitTests
         }
 
         private static void Field(Type type, object target, string name, object value) => type.GetField(name, Hidden).SetValue(target, value);
+
+        // DR-518: an Augmentation 50 Shaman companion, spec read per line.
+        private sealed class AugmentationBot : GameBot
+        {
+            private AugmentationBot() : base((OfflineWorldBotRecord)null) { }
+            public override ICharacterClass CharacterClass => new ClassShaman();
+            public override byte Level => 50;
+            public override int GetModified(eProperty p) => 0;
+            public override int GetModifiedSpecLevel(string keyName) => keyName == Specs.Augmentation ? 50 : 0;
+        }
+
+        /// <summary>
+        /// DR-518 (Discord 2026-11-24, still 118/138 after adebc55ca): bots cast through the shared "Mob Spells" line,
+        /// whose spec no bot trains, so every bot stat buff came out at the 0.75 floor. The spec is now the line the bot
+        /// learned the spell from: an Augmentation 50 caster gets x1.24 on a level 50 buff, as a player does; a spell the
+        /// bot never learned keeps the NPC x1.0.
+        /// </summary>
+        [Test]
+        public void BotStatBuffUsesTheSpecOfTheLineItLearnedTheSpellFrom()
+        {
+            AugmentationBot bot = Actor<AugmentationBot>();
+            var buff = new Spell(new DbSpell { SpellID = 3011, Name = "Might", Type = "StrengthBuff", Target = "Realm", Value = 50, Duration = 1200 }, 50);
+            var augmentation = new SpellLine(Specs.Augmentation, Specs.Augmentation, Specs.Augmentation, true);
+            var mobLine = new SpellLine(GlobalSpellsLines.Mob_Spells, GlobalSpellsLines.Mob_Spells, "", false);
+
+            double viaOwnLine = BuffEffectiveness(new StrengthBuff(bot, buff, augmentation));
+            Field(typeof(GameBot), bot, "_powerSpellLines", new Dictionary<int, SpellLine>());
+            double unlearned = BuffEffectiveness(new StrengthBuff(bot, buff, mobLine));
+            Field(typeof(GameBot), bot, "_powerSpellLines", new Dictionary<int, SpellLine> { [3011] = augmentation });
+            double learned = BuffEffectiveness(new StrengthBuff(bot, buff, mobLine));
+
+            Assert.That(viaOwnLine, Is.EqualTo(0.75 + 49 * 0.5 / 50).Within(1e-9));
+            Assert.That(learned, Is.EqualTo(viaOwnLine).Within(1e-9), "the dispatch line must not drop a trained bot to x0.75");
+            Assert.That(unlearned, Is.EqualTo(1.0).Within(1e-9));
+        }
 
         private Companion NewCompanion(string name, string casterClass)
         {

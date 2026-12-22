@@ -1,0 +1,2325 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-05T04:00:02.416643+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Mob",
+   "key": "0038b1cd-d8bb-4610-8243-9cf9aa73000a",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": "HibPoison2"
+   },
+   "after": {
+    "ItemsListTemplateID": "dr587-poisons-all-hib"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "7316c6f2-9b8e-4408-b1ab-9b8894bf3cd0",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": "c95ecb0c-fbaa-45d2-a6b2-04954bd045af"
+   },
+   "after": {
+    "ItemsListTemplateID": "dr587-poisons-all-alb"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "a52b0033-a46a-4b43-aded-a01f572d1f8b",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": "c95ecb0c-fbaa-45d2-a6b2-04954bd045af"
+   },
+   "after": {
+    "ItemsListTemplateID": "dr587-poisons-all-mid"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "1cf20b0e-fe08-459b-9671-cb6752c08681",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": "HibPoison2"
+   },
+   "after": {
+    "ItemsListTemplateID": "dr587-poisons-all-hib"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "1ecc83be-0f50-4e1e-a399-e449d42e5209",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": "HibPoison2"
+   },
+   "after": {
+    "ItemsListTemplateID": "dr587-poisons-all-hib"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "cad28cd0-9c52-4e03-b549-88196258a1d2",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": "c95ecb0c-fbaa-45d2-a6b2-04954bd045af"
+   },
+   "after": {
+    "ItemsListTemplateID": "dr587-poisons-all-mid"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "2990675f-a3f3-5a51-b9c7-b2b7c7b1d9b9",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null
+   },
+   "after": {
+    "ItemsListTemplateID": "dr587-poisons-all-mid"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-000",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "minor_lethal_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-000"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-001",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "minor_weakening_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 1,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-001"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-002",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "minor_imbalancing_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 2,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-002"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-003",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "minor_infectious_serum2",
+    "PageNumber": 0,
+    "SlotPosition": 3,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-003"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-004",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "lesser_lethal_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 4,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-004"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-005",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "lesser_weakening_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 5,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-005"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-006",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "lesser_imbalancing_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 6,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-006"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-007",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "lethal_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 7,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-007"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-008",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "major_weakening_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 8,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-008"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-009",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "major_imbalancing_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 9,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-009"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-010",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "major_lethal_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 10,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-010"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-011",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "lesser_infectious_serum2",
+    "PageNumber": 0,
+    "SlotPosition": 11,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-011"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-012",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "greater_weakening_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 12,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-012"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-013",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "greater_imbalancing_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 13,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-013"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-014",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "greater_lethal_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 14,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-014"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-015",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "minor_enervating_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 15,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-015"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-016",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "minor_crippling_poison2",
+    "PageNumber": 1,
+    "SlotPosition": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-016"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-017",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "minor_lethal_venom2",
+    "PageNumber": 1,
+    "SlotPosition": 1,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-017"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-018",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "infectious_serum2",
+    "PageNumber": 1,
+    "SlotPosition": 2,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-018"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-019",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "lesser_crippling_poison2",
+    "PageNumber": 1,
+    "SlotPosition": 3,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-019"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-020",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "lesser_enervating_poison2",
+    "PageNumber": 1,
+    "SlotPosition": 4,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-020"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-021",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "lesser_lethal_venom2",
+    "PageNumber": 1,
+    "SlotPosition": 5,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-021"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-022",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "major_crippling_poison2",
+    "PageNumber": 1,
+    "SlotPosition": 6,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-022"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-023",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "major_lethal_venom2",
+    "PageNumber": 1,
+    "SlotPosition": 7,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-023"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-024",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "major_enervating_poison2",
+    "PageNumber": 1,
+    "SlotPosition": 8,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-024"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-025",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "major_infectious_serum2",
+    "PageNumber": 1,
+    "SlotPosition": 9,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-025"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-026",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "greater_lethal_venom2",
+    "PageNumber": 1,
+    "SlotPosition": 10,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-026"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-027",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "greater_crippling_poison2",
+    "PageNumber": 1,
+    "SlotPosition": 11,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-027"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-028",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "insidious_lethal_venom2",
+    "PageNumber": 1,
+    "SlotPosition": 12,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-028"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-029",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "greater_enervating_poison2",
+    "PageNumber": 1,
+    "SlotPosition": 13,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-029"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-030",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "greater_infectious_serum2",
+    "PageNumber": 1,
+    "SlotPosition": 14,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-030"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-7a8042f4-031",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+    "ItemTemplateID": "lifebane2",
+    "PageNumber": 1,
+    "SlotPosition": 15,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-7a8042f4-031"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-000",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "minor_lethal_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-000"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-001",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "minor_weakening_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 1,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-001"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-002",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "minor_imbalancing_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 2,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-002"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-003",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "minor_infectious_serum2",
+    "PageNumber": 0,
+    "SlotPosition": 3,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-003"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-004",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "lesser_lethal_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 4,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-004"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-005",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "lesser_weakening_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 5,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-005"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-006",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "lesser_imbalancing_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 6,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-006"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-007",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "lethal_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 7,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-007"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-008",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "major_weakening_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 8,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-008"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-009",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "major_imbalancing_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 9,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-009"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-010",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "major_lethal_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 10,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-010"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-011",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "lesser_infectious_serum2",
+    "PageNumber": 0,
+    "SlotPosition": 11,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-011"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-012",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "greater_weakening_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 12,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-012"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-013",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "greater_imbalancing_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 13,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-013"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-014",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "greater_lethal_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 14,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-014"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-015",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "minor_enervating_poison2",
+    "PageNumber": 0,
+    "SlotPosition": 15,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-015"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-016",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "minor_crippling_poison2",
+    "PageNumber": 1,
+    "SlotPosition": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-016"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-017",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "minor_lethal_venom2",
+    "PageNumber": 1,
+    "SlotPosition": 1,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-017"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-018",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "infectious_serum2",
+    "PageNumber": 1,
+    "SlotPosition": 2,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-018"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-019",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "lesser_crippling_poison2",
+    "PageNumber": 1,
+    "SlotPosition": 3,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-019"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-020",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "lesser_enervating_poison2",
+    "PageNumber": 1,
+    "SlotPosition": 4,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-020"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-021",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "lesser_lethal_venom2",
+    "PageNumber": 1,
+    "SlotPosition": 5,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-021"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-022",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "major_crippling_poison2",
+    "PageNumber": 1,
+    "SlotPosition": 6,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-022"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-023",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "major_lethal_venom2",
+    "PageNumber": 1,
+    "SlotPosition": 7,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-023"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-024",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "major_enervating_poison2",
+    "PageNumber": 1,
+    "SlotPosition": 8,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-024"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-025",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "major_infectious_serum2",
+    "PageNumber": 1,
+    "SlotPosition": 9,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-025"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-026",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "greater_lethal_venom2",
+    "PageNumber": 1,
+    "SlotPosition": 10,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-026"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-027",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "greater_crippling_poison2",
+    "PageNumber": 1,
+    "SlotPosition": 11,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-027"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-028",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "insidious_lethal_venom2",
+    "PageNumber": 1,
+    "SlotPosition": 12,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-028"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-029",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "greater_enervating_poison2",
+    "PageNumber": 1,
+    "SlotPosition": 13,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-029"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-030",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "greater_infectious_serum2",
+    "PageNumber": 1,
+    "SlotPosition": 14,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-030"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-ef3624f6-031",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+    "ItemTemplateID": "lifebane2",
+    "PageNumber": 1,
+    "SlotPosition": 15,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-ef3624f6-031"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-000",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "minor_lethal_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-000"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-001",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "minor_weakening_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 1,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-001"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-002",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "minor_imbalancing_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 2,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-002"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-003",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "minor_infectious_serum3",
+    "PageNumber": 0,
+    "SlotPosition": 3,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-003"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-004",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "lesser_lethal_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 4,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-004"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-005",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "lesser_weakening_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 5,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-005"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-006",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "lesser_imbalancing_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 6,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-006"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-007",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "lethal_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 7,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-007"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-008",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "major_weakening_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 8,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-008"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-009",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "major_imbalancing_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 9,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-009"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-010",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "major_lethal_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 10,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-010"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-011",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "lesser_infectious_serum3",
+    "PageNumber": 0,
+    "SlotPosition": 11,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-011"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-012",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "greater_weakening_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 12,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-012"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-013",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "greater_imbalancing_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 13,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-013"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-014",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "greater_lethal_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 14,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-014"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-015",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "minor_enervating_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 15,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-015"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-016",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "minor_crippling_poison3",
+    "PageNumber": 1,
+    "SlotPosition": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-016"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-017",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "minor_lethal_venom3",
+    "PageNumber": 1,
+    "SlotPosition": 1,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-017"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-018",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "infectious_serum3",
+    "PageNumber": 1,
+    "SlotPosition": 2,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-018"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-019",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "lesser_crippling_poison3",
+    "PageNumber": 1,
+    "SlotPosition": 3,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-019"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-020",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "lesser_enervating_poison3",
+    "PageNumber": 1,
+    "SlotPosition": 4,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-020"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-021",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "lesser_lethal_venom3",
+    "PageNumber": 1,
+    "SlotPosition": 5,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-021"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-022",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "major_crippling_poison3",
+    "PageNumber": 1,
+    "SlotPosition": 6,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-022"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-023",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "major_lethal_venom3",
+    "PageNumber": 1,
+    "SlotPosition": 7,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-023"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-024",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "major_enervating_poison3",
+    "PageNumber": 1,
+    "SlotPosition": 8,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-024"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-025",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "major_infectious_serum3",
+    "PageNumber": 1,
+    "SlotPosition": 9,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-025"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-026",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "greater_lethal_venom3",
+    "PageNumber": 1,
+    "SlotPosition": 10,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-026"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-027",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "greater_crippling_poison3",
+    "PageNumber": 1,
+    "SlotPosition": 11,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-027"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-028",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "insidious_lethal_venom3",
+    "PageNumber": 1,
+    "SlotPosition": 12,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-028"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-029",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "greater_enervating_poison3",
+    "PageNumber": 1,
+    "SlotPosition": 13,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-029"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-030",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "greater_infectious_serum3",
+    "PageNumber": 1,
+    "SlotPosition": 14,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-030"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-06970370-031",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "06970370-98d5-4a60-8e1f-e11c780c4313",
+    "ItemTemplateID": "lifebane3",
+    "PageNumber": 1,
+    "SlotPosition": 15,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-06970370-031"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-000",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "minor_lethal_poison",
+    "PageNumber": 0,
+    "SlotPosition": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-000"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-001",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "minor_weakening_poison",
+    "PageNumber": 0,
+    "SlotPosition": 1,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-001"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-002",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "minor_imbalancing_poison",
+    "PageNumber": 0,
+    "SlotPosition": 2,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-002"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-003",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "minor_infectious_serum",
+    "PageNumber": 0,
+    "SlotPosition": 3,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-003"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-004",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "lesser_lethal_poison",
+    "PageNumber": 0,
+    "SlotPosition": 4,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-004"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-005",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "lesser_weakening_poison",
+    "PageNumber": 0,
+    "SlotPosition": 5,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-005"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-006",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "lesser_imbalancing_poison",
+    "PageNumber": 0,
+    "SlotPosition": 6,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-006"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-007",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "lethal_poison",
+    "PageNumber": 0,
+    "SlotPosition": 7,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-007"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-008",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "major_weakening_poison",
+    "PageNumber": 0,
+    "SlotPosition": 8,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-008"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-009",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "major_imbalancing_poison",
+    "PageNumber": 0,
+    "SlotPosition": 9,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-009"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-010",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "major_lethal_poison",
+    "PageNumber": 0,
+    "SlotPosition": 10,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-010"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-011",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "lesser_infectious_serum",
+    "PageNumber": 0,
+    "SlotPosition": 11,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-011"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-012",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "greater_weakening_poison",
+    "PageNumber": 0,
+    "SlotPosition": 12,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-012"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-013",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "greater_imbalancing_poison",
+    "PageNumber": 0,
+    "SlotPosition": 13,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-013"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-014",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "greater_lethal_poison",
+    "PageNumber": 0,
+    "SlotPosition": 14,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-014"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-015",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "minor_enervating_poison",
+    "PageNumber": 0,
+    "SlotPosition": 15,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-015"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-016",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "minor_crippling_poison",
+    "PageNumber": 1,
+    "SlotPosition": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-016"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-017",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "minor_lethal_venom",
+    "PageNumber": 1,
+    "SlotPosition": 1,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-017"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-018",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "infectious_serum",
+    "PageNumber": 1,
+    "SlotPosition": 2,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-018"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-019",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "lesser_crippling_poison",
+    "PageNumber": 1,
+    "SlotPosition": 3,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-019"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-020",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "lesser_enervating_poison",
+    "PageNumber": 1,
+    "SlotPosition": 4,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-020"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-021",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "lesser_lethal_venom",
+    "PageNumber": 1,
+    "SlotPosition": 5,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-021"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-022",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "major_crippling_poison",
+    "PageNumber": 1,
+    "SlotPosition": 6,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-022"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-023",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "major_lethal_venom",
+    "PageNumber": 1,
+    "SlotPosition": 7,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-023"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-024",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "major_enervating_poison",
+    "PageNumber": 1,
+    "SlotPosition": 8,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-024"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-025",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "major_infectious_serum",
+    "PageNumber": 1,
+    "SlotPosition": 9,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-025"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-026",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "greater_lethal_venom",
+    "PageNumber": 1,
+    "SlotPosition": 10,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-026"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-027",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "greater_crippling_poison",
+    "PageNumber": 1,
+    "SlotPosition": 11,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-027"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-028",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "insidious_lethal_venom",
+    "PageNumber": 1,
+    "SlotPosition": 12,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-028"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-029",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "greater_enervating_poison",
+    "PageNumber": 1,
+    "SlotPosition": 13,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-029"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-030",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "greater_infectious_serum",
+    "PageNumber": 1,
+    "SlotPosition": 14,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-030"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-b0f88536-031",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "b0f88536-8bdb-481b-b229-71fc282572e9",
+    "ItemTemplateID": "lifebane",
+    "PageNumber": 1,
+    "SlotPosition": 15,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-b0f88536-031"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-000",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "minor_lethal_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-000"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-001",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "minor_weakening_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 1,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-001"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-002",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "minor_imbalancing_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 2,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-002"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-003",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "minor_infectious_serum3",
+    "PageNumber": 0,
+    "SlotPosition": 3,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-003"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-004",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "lesser_lethal_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 4,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-004"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-005",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "lesser_weakening_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 5,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-005"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-006",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "lesser_imbalancing_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 6,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-006"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-007",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "lethal_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 7,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-007"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-008",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "major_weakening_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 8,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-008"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-009",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "major_imbalancing_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 9,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-009"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-010",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "major_lethal_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 10,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-010"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-011",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "lesser_infectious_serum3",
+    "PageNumber": 0,
+    "SlotPosition": 11,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-011"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-012",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "greater_weakening_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 12,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-012"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-013",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "greater_imbalancing_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 13,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-013"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-014",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "greater_lethal_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 14,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-014"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-015",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "minor_enervating_poison3",
+    "PageNumber": 0,
+    "SlotPosition": 15,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-015"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-016",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "minor_crippling_poison3",
+    "PageNumber": 1,
+    "SlotPosition": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-016"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-017",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "minor_lethal_venom3",
+    "PageNumber": 1,
+    "SlotPosition": 1,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-017"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-018",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "infectious_serum3",
+    "PageNumber": 1,
+    "SlotPosition": 2,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-018"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-019",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "lesser_crippling_poison3",
+    "PageNumber": 1,
+    "SlotPosition": 3,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-019"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-020",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "lesser_enervating_poison3",
+    "PageNumber": 1,
+    "SlotPosition": 4,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-020"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-021",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "lesser_lethal_venom3",
+    "PageNumber": 1,
+    "SlotPosition": 5,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-021"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-022",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "major_crippling_poison3",
+    "PageNumber": 1,
+    "SlotPosition": 6,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-022"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-023",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "major_lethal_venom3",
+    "PageNumber": 1,
+    "SlotPosition": 7,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-023"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-024",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "major_enervating_poison3",
+    "PageNumber": 1,
+    "SlotPosition": 8,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-024"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-025",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "major_infectious_serum3",
+    "PageNumber": 1,
+    "SlotPosition": 9,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-025"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-026",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "greater_lethal_venom3",
+    "PageNumber": 1,
+    "SlotPosition": 10,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-026"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-027",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "greater_crippling_poison3",
+    "PageNumber": 1,
+    "SlotPosition": 11,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-027"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-028",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "insidious_lethal_venom3",
+    "PageNumber": 1,
+    "SlotPosition": 12,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-028"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-029",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "greater_enervating_poison3",
+    "PageNumber": 1,
+    "SlotPosition": 13,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-029"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-030",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "greater_infectious_serum3",
+    "PageNumber": 1,
+    "SlotPosition": 14,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-030"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dr587b-83c49e3d-031",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "83c49e3d-9170-4acf-863c-08474b09398a",
+    "ItemTemplateID": "lifebane3",
+    "PageNumber": 1,
+    "SlotPosition": 15,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dr587b-83c49e3d-031"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

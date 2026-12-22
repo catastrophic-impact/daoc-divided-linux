@@ -62,8 +62,11 @@ namespace DOL.Database
                 connection = CreateConnection(ConnectionString);
                 OpenConnection(connection);
                 using DbTransaction transaction = connection.BeginTransaction();
-                foreach (DataObject row in rows)
+                var updates = new DataObject[rows.Length];
+                for (int i = 0; i < rows.Length; i++)
                 {
+                    DataObject row = rows[i].CaptureUpdate();
+                    updates[i] = row;
                     DataTableHandler table = GetTableHandler(row.GetType());
                     if (table == null)
                         throw new DatabaseException("Atomic save: unregistered row type.");
@@ -82,6 +85,7 @@ namespace DOL.Database
                             throw new DatabaseException("Atomic save: a participating row no longer exists.");
                         continue;
                     }
+                    row.LastTimeRowUpdated = DateTime.UtcNow;
                     string set = string.Join(", ", changed.Select(binding => $"`{binding.ColumnName}` = @{binding.ColumnName}"));
                     command.CommandText = $"UPDATE `{table.TableName}` SET {set} WHERE {where}";
                     FillSQLParameter(changed.Concat(keys).Distinct().Select(binding =>
@@ -91,11 +95,11 @@ namespace DOL.Database
                 }
                 transaction.Commit();
                 committed = true;
-                foreach (DataObject row in rows)
+                for (int i = 0; i < rows.Length; i++)
                 {
-                    row.Dirty = false;
-                    row.TakeSnapshot();
+                    DataObject row = rows[i];
                     DataTableHandler table = GetTableHandler(row.GetType());
+                    row.AcceptUpdate(updates[i], table);
                     if (table.UsesPreCaching && table.PrimaryKey != null)
                         table.SetPreCachedObject(table.PrimaryKey.GetValue(row), row);
                 }
@@ -220,8 +224,11 @@ namespace DOL.Database
                 foreach (var obj in objs.Where(obj => obj.ObjectId == null))
                     obj.ObjectId = IdGenerator.GenerateID();
 
-                // Build Parameters
-                var parameters = objs.Select(obj => columns.Select(col => new QueryParameter(col.ParamName, col.Binding.GetValue(obj), col.Binding.ValueType)));
+                // Only publish the timestamp on the rows that were actually inserted.
+                DateTime insertedAt = DateTime.UtcNow;
+                var parameters = objs.Select(obj => columns.Select(col => new QueryParameter(col.ParamName,
+                    ReferenceEquals(col.Binding, tableHandler.LastUpdatedBinding) ? insertedAt : col.Binding.GetValue(obj),
+                    col.Binding.ValueType)));
 
                 // Primary Key Auto Inc Handler
                 if (usePrimaryAutoInc)
@@ -237,6 +244,7 @@ namespace DOL.Database
                         {
                             DatabaseSetValue(result.DataObject, binding, result.Result);
                             result.DataObject.ObjectId = result.Result.ToString();
+                            result.DataObject.LastTimeRowUpdated = insertedAt;
                             result.DataObject.Dirty = false;
                             result.DataObject.IsPersisted = true;
                             result.DataObject.IsDeleted = false;
@@ -261,6 +269,7 @@ namespace DOL.Database
                     {
                         if (result.Result > 0)
                         {
+                            result.DataObject.LastTimeRowUpdated = insertedAt;
                             result.DataObject.Dirty = false;
                             result.DataObject.IsPersisted = true;
                             result.DataObject.IsDeleted = false;
@@ -293,12 +302,11 @@ namespace DOL.Database
         /// <returns>True if objects were saved successfully; false otherwise</returns>
         protected override IEnumerable<bool> SaveObjectImpl(DataTableHandler tableHandler, IEnumerable<DataObject> dataObjects)
         {
-            List<bool> success = new();
-
-            // Pre-filter to only process objects that have been marked as Dirty.
-            List<DataObject> dataObjectList = dataObjects.Where(obj => obj.Dirty).ToList();
-
-            if (dataObjectList.Count == 0)
+            // Callers already filter dirty rows. Keep indices aligned, including items whose
+            // virtual Dirty getter can change while this save waits for the SQLite writer lock.
+            DataObject[] rows = dataObjects as DataObject[] ?? dataObjects.ToArray();
+            var success = new bool[rows.Length];
+            if (rows.Length == 0)
                 return success;
 
             // Get Primary Key info once. This is used for the WHERE clause on every UPDATE.
@@ -307,35 +315,36 @@ namespace DOL.Database
             if (primaryKeyBindings.Count == 0)
                 throw new DatabaseException($"Table {tableHandler.TableName} has no primary key for saving...");
 
+            // OpenDAoC-Core 4198e9bc4 and b49257e7f. Pending updates become successes only
+            // after commit. A failed batch leaves the original dirty rows and their baselines intact.
+            var pending = new DataObject[rows.Length];
             DbConnection conn = null;
             DbTransaction transaction = null;
-
             try
             {
                 conn = CreateConnection(ConnectionString);
                 OpenConnection(conn);
-
-                // BEGIN/COMMIT would only add two round trips to every single-row save, which is most of them.
-                transaction = dataObjectList.Count > 1 ? conn.BeginTransaction() : null;
-
-                foreach (DataObject dataObject in dataObjectList)
+                transaction = rows.Length > 1 ? conn.BeginTransaction() : null;
+                for (int i = 0; i < rows.Length; i++)
                 {
-                    bool wasSuccessful = false;
+                    if (!rows[i].Dirty)
+                    {
+                        success[i] = true;
+                        continue;
+                    }
 
                     try
                     {
-                        // Get the list of bindings for properties that have actually changed.
+                        DataObject dataObject = rows[i].CaptureUpdate();
                         List<ElementBinding> dirtyBindings = dataObject.GetDirtyBindings(tableHandler);
-
-                        // If nothing changed, just mark it clean and continue.
                         if (dirtyBindings.Count == 0)
                         {
-                            dataObject.Dirty = false;
-                            dataObject.IsPersisted = true;
-                            success.Add(true);
+                            rows[i].AcceptUpdate(dataObject, tableHandler);
+                            success[i] = true;
                             continue;
                         }
 
+                        dataObject.LastTimeRowUpdated = DateTime.UtcNow;
                         // Build the dynamic update statement for this object.
                         string setClause = string.Join(", ", dirtyBindings.Select(b => $"`{b.ColumnName}` = @{b.ColumnName}"));
                         string whereClause = string.Join(" AND ", primaryKeyBindings.Select(b => $"`{b.ColumnName}` = @{b.ColumnName}"));
@@ -352,47 +361,57 @@ namespace DOL.Database
                         FillSQLParameter(dirtyParameters.Concat(primaryParameters), cmd.Parameters);
 
                         if (cmd.ExecuteNonQuery() > 0)
-                        {
-                            dataObject.Dirty = false;
-                            dataObject.TakeSnapshot(); // Important: Take a new snapshot of the now-saved state.
-                            wasSuccessful = true;
-                        }
-                        else
-                        {
-                            if (log.IsErrorEnabled)
-                                log.Error($"Error saving data object (0 rows affected) in table {tableHandler.TableName} Object = {dataObject}");
-
-                            wasSuccessful = false;
-                        }
+                            pending[i] = dataObject;
+                        else if (log.IsErrorEnabled)
+                            log.Error($"Error saving data object (0 rows affected) in table {tableHandler.TableName} Object = {dataObject}");
                     }
                     catch (Exception ex)
                     {
                         if (log.IsErrorEnabled)
-                            log.Error($"Exception while saving data object in table: {tableHandler.TableName}, Object = {dataObject}", ex);
-
-                        wasSuccessful = false;
+                            log.Error($"Exception while saving data object in table: {tableHandler.TableName}, Object = {rows[i]}", ex);
                     }
-
-                    success.Add(wasSuccessful);
                 }
 
                 transaction?.Commit();
             }
             catch (Exception ex)
             {
-                transaction?.Rollback();
-
+                try
+                {
+                    transaction?.Rollback();
+                }
+                catch (Exception rollbackEx)
+                {
+                    if (log.IsErrorEnabled)
+                        log.Error($"Rollback failed for table: {tableHandler.TableName}", rollbackEx);
+                }
                 if (log.IsErrorEnabled)
-                    log.Error($"Catastrophic error during batch save for table: {tableHandler.TableName}. Transaction was rolled back.", ex);
-
-                // Ensure the success list matches the input list count, marking unprocessed as failed.
-                while (success.Count < dataObjectList.Count)
-                    success.Add(false);
+                    log.Error($"Failed to save batch for table: {tableHandler.TableName}.", ex);
+                return success;
             }
             finally
             {
+                transaction?.Dispose();
                 if (conn != null)
                     CloseConnection(conn);
+            }
+
+            for (int i = 0; i < rows.Length; i++)
+            {
+                if (pending[i] == null)
+                    continue;
+
+                success[i] = true;
+                try
+                {
+                    rows[i].AcceptUpdate(pending[i], tableHandler);
+                }
+                catch (Exception ex)
+                {
+                    rows[i].Dirty = true;
+                    if (log.IsErrorEnabled)
+                        log.Error($"Failed to refresh saved state in table: {tableHandler.TableName}, Object = {rows[i]}", ex);
+                }
             }
 
             return success;

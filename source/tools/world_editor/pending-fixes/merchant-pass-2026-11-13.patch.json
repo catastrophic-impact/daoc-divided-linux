@@ -1,0 +1,8459 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-14T03:35:10.866891+00:00",
+ "clientWorld": "bb01d5e0ea8847ce322f77ff0f61fa511cdd4b62aee99f583e39db36b54983dc",
+ "changes": [
+  {
+   "table": "Mob",
+   "key": "ea4ce71d-2352-590d-bfc8-268c0b655491",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.GameMerchant",
+    "TranslationId": null,
+    "Name": "Dragonslayer Armorer",
+    "Suffix": null,
+    "Guild": "Order of Dragonslayers",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 35450,
+    "Y": 28786,
+    "Z": 8256,
+    "Speed": 0,
+    "Heading": 0,
+    "Region": 10,
+    "Model": 5,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 1,
+    "EquipmentTemplateID": null,
+    "ItemsListTemplateID": "AlbionDragonItems",
+    "NPCTemplateID": 0,
+    "Race": 0,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 1,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "DR merchant pass 2026-11-13",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "ea4ce71d-2352-590d-bfc8-268c0b655491"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "555a546e-5072-584a-b6ba-edb378b87987",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.GameMerchant",
+    "TranslationId": null,
+    "Name": "Dragonslayer Weaponsmith",
+    "Suffix": null,
+    "Guild": "Order of Dragonslayers",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 35130,
+    "Y": 28786,
+    "Z": 8256,
+    "Speed": 0,
+    "Heading": 0,
+    "Region": 10,
+    "Model": 6,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 1,
+    "EquipmentTemplateID": null,
+    "ItemsListTemplateID": "AlbionDragonWeapons",
+    "NPCTemplateID": 0,
+    "Race": 0,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 1,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "DR merchant pass 2026-11-13",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "555a546e-5072-584a-b6ba-edb378b87987"
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Lament_Mail_Chausses",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Plate_Greaves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Hard_Leather_Sleeves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Cloth_Sleeves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Mail_Gauntlets",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Hard_Leather_Shoes",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Soft_Leather_Shoes",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Plate_Boots",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Lamellar_Leggings",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Plate_Gauntlets",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Infernal_Cloth_Vest",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Infernal_Cloth_Gloves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Hard_Leather_Tunic",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Hard_Leather_Pants",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Mail_Chausses",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Cloth_Robes_classic",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Arawnite_Mail_Hauberk",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Lamellar_Full_Helm",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Albion_Cloak_of_Magic",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Lamellar_Gauntlets",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Cloth_Gloves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Blessed_Leather_Shoes",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Lamellar_Armguards",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Mail_Armguards",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Plate_Breastplate",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Mail_Full_Helm",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Lament_Mail_Hauberk",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Lamellar_Jerkin_classic",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Plate_Vambraces",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Albion_Cloak_of_Might",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Hard_Leather_Tunic_classic",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Cloth_Breeches",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Holy_Mail_Chausses",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Cloth_Full_Helm",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Holy_Mail_Gauntlets",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Blessed_Leather_Tunic",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Soft_Leather_Tunic",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Lamellar_Jerkin",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Hard_Leather_Full_Helm",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Soft_Leather_Pants",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Blessed_Leather_Tunic_classic",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Lamellar_Boots",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Holy_Mail_Armguards",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Holy_Mail_Boots",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Infernal_Cloth_Breeches",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Arawnite_Mail_Chausses",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Mail_Boots",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Hard_Leather_Gloves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Holy_Mail_Hauberk",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Cloth_Slippers",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Plate_Full_Helm",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Mail_Hauberk",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Blessed_Leather_Sleeves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "MercenaryDragonslayerMace",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerWizardStaff",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ArmsmanDragonslayerMace",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "HereticDragonslayerMace",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "FriarDragonslayerMace",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ScoutDragonslayerEdge",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ReaverDragonslayerBarbedChain",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ArmsmanDragonslayerFlamberge",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "FriarDragonslayerQuarterStaff",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "PaladinDragonslayerGreatEdge",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "PaladinDragonslayerMace",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "InfiltratorDragonslayerLaevusEdge",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "InfiltratorDragonslayerEdge",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerCabalistStaff",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ArmsmanDragonslayerEdge",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "InfiltratorDragonslayerLaevusBlade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "InfiltratorDragonslayerBlade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "MercenaryDragonslayerLaevusBlade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "MercenaryDragonslayerEdge",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ScoutDragonslayerBlade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ReaverDragonslayerBlade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerNecromancerStaff",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ReaverDragonslayerEdge",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerTheurgistStaff",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "MinstrelDragonslayerBlade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ClericDragonslayerMace",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ArmsmanDragonslayerHalberd",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ArmsmanDragonslayerPike",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ReaverDragonslayerMace",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "MercenaryDragonslayerLaevusMace",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "HereticDragonslayerBarbedChain",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "PaladinDragonslayerBlade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ArmsmanDragonslayerLance",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "PaladinDragonslayerEdge",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "PaladinDragonslayerGreatHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ReaverDragonslayerFlail",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "MinstrelDragonslayerHarp",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "MercenaryDragonslayerLaevusEdge",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ScoutDragonslayerBow",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ArmsmanDragonslayerBlade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "1Dragonsworn_Round_Shield_Alb",
+   "op": "update",
+   "before": {
+    "Price": 78732
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "1Dragonsworn_Kite_Shield_Alb",
+   "op": "update",
+   "before": {
+    "Price": 78732
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "free_large_shield",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "MercenaryDragonslayerBlade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ArmsmanDragonslayerArchMace",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerSorcererStaff",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "PaladinDragonslayerGreatSword",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "ArmsmanDragonslayerMattock",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "MinstrelDragonslayerEdge",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "HereticDragonslayerFlail",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "31b1e261-31a7-571b-8479-b0390e38f584",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.GameMerchant",
+    "TranslationId": null,
+    "Name": "Dragonslayer Armorer",
+    "Suffix": null,
+    "Guild": "Order of Dragonslayers",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 35010,
+    "Y": 33902,
+    "Z": 8002,
+    "Speed": 0,
+    "Heading": 0,
+    "Region": 101,
+    "Model": 159,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 2,
+    "EquipmentTemplateID": null,
+    "ItemsListTemplateID": "MidgardDragonItems",
+    "NPCTemplateID": 0,
+    "Race": 0,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 1,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "DR merchant pass 2026-11-13",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "31b1e261-31a7-571b-8479-b0390e38f584"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "da31263f-20d4-5c52-94b1-fc8940b50c58",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.GameMerchant",
+    "TranslationId": null,
+    "Name": "Dragonslayer Weaponsmith",
+    "Suffix": null,
+    "Guild": "Order of Dragonslayers",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 34690,
+    "Y": 33902,
+    "Z": 8002,
+    "Speed": 0,
+    "Heading": 0,
+    "Region": 101,
+    "Model": 162,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 2,
+    "EquipmentTemplateID": null,
+    "ItemsListTemplateID": "MidgardDragonWeapons",
+    "NPCTemplateID": 0,
+    "Race": 0,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 1,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "DR merchant pass 2026-11-13",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "da31263f-20d4-5c52-94b1-fc8940b50c58"
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Seer_Starkakedja_Full_Helm",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Starklaedar_Full_Helm",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Padded_Robes",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Shadow_Starklaedar_Pants",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Hard_Starklaedar_Gloves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Storm_Starkakedja_Gloves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Savage_Starkaskodd_Jerkin",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Feral_Starkaskodd_Legs",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Feral_Starkaskodd_Full_Helm",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Feral_Starkaskodd_Arms",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Starkakedja_Hauberk",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Seer_Starkakedja_Hauberk",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Shadow_Starklaedar_Tunic",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Hard_Starklaedar_Sleeves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Padded_Robes_classic",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Shadow_Starklaedar_Helm",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Bragi_Starkakedja_Hauberk",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Odin_Starkakedja_Chausses",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Seer_Starkakedja_Boots",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Padded_Gloves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Soft_Starklaedar_Shoes",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Starkakedja_Boots",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Feral_Starkaskodd_Gloves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Padded_Breeches_Mid",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Starkakedja_Full_Helm",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Starkaskodd_Leggings",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Hard_Starklaedar_Pants",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Padded_Slippers",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Seer_Starkakedja_Chausses",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Feral_Starkaskodd_Jerkin",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Starkaskodd_Full_Helm",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Feral_Starkaskodd_Boots",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Padded_Sleeves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Shadow_Starklaedar_Gloves",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Starkaskodd_Boots",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Seer_Starkakedja_Gloves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Hard_Starklaedar_Tunic_classic",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Padded_Full_Helm",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Feral_Starkaskodd_Jerkin_classic",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Starkaskodd_Armguards",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Starkaskodd_Gauntlets",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Midgard_Cloak_of_Magic",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Starkakedja_Chausses",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Shadow_Starklaedar_Sleeves",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Odin_Starkakedja_Hauberk",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Starkakedja_Armguards",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Seer_Starkakedja_Arms",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Seer_Starkakedja_Hauberk_classic",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Midgard_Cloak_of_Might",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Starkaskodd_Jerkin",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerSkaldTwohandedHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerThaneSword",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerSavageSlashingGlaivelh",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerWarriorTwohandedHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerSavageThrashingGlaivelh",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerHunterSword",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerHunterSpear",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerHunterSlashingSpear",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerHunterTwohandedSword",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerBerserkerAxelh",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerSkaldSword",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerSavageSlashingGlaiverh",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerSavageHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerShamanHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerRunemasterStaff",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerWarlockStaff",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerBonedancerStaff",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerSkaldTwohandedSword",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerSkaldAxe",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerThaneAxe",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerSpiritmasterStaff",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerSavageAxe",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerValkyrieSword",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerShadowbladeSword",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerShadowbladeHeavyAxe",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerBerserkerHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerBerserkerTwohandedAxe",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerBerserkerSword",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerValkyrieThrustingSpear",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerThaneTwohandedAxe",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerShadowbladeHeavyAxe2",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerHealerTwohandedHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerThaneTwohandedHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerThaneHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerSavageTwohandedHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerSkaldTwohandedAxe",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerWarriorHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerSavageTwohandedAxe",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerWarriorTwohandedAxe",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerHealerHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerSavageThrashingGlaiverh",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerSavageSword",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerWarriorAxe",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerBerserkerAxerh",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerShadowbladeAxe",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerSavageTwohandedSword",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerWarriorTwohandedSword",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerWarriorSword",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerBerserkerTwohandedHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerSkaldHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerBerserkerTwohandedSword",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerCompoundBow",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2Dragonsworn_Tower_Shield_Mid",
+   "op": "update",
+   "before": {
+    "Price": 78732
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerThaneTwohandedSword",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2Dragonsworn_Kite_Shield_Mid",
+   "op": "update",
+   "before": {
+    "Price": 78732
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2Dragonsworn_Round_Shield_Mid",
+   "op": "update",
+   "before": {
+    "Price": 78732
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerShadowbladeHeavySword",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerValkyrieSlashingSpear",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerValkyrieTwohandedSword",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerShamanTwohandedHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "531570ef-afc7-55a5-9f57-f5776c66a2bf",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.GameMerchant",
+    "TranslationId": null,
+    "Name": "Dragonslayer Armorer",
+    "Suffix": null,
+    "Guild": "Order of Dragonslayers",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 31417,
+    "Y": 33186,
+    "Z": 7968,
+    "Speed": 0,
+    "Heading": 0,
+    "Region": 201,
+    "Model": 357,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 3,
+    "EquipmentTemplateID": null,
+    "ItemsListTemplateID": "HiberniaDragonItems",
+    "NPCTemplateID": 0,
+    "Race": 0,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 1,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "DR merchant pass 2026-11-13",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "531570ef-afc7-55a5-9f57-f5776c66a2bf"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "cf1eafcf-22a2-5836-96cf-c45c4bf7eddb",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.GameMerchant",
+    "TranslationId": null,
+    "Name": "Dragonslayer Weaponsmith",
+    "Suffix": null,
+    "Guild": "Order of Dragonslayers",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 31097,
+    "Y": 33186,
+    "Z": 7968,
+    "Speed": 0,
+    "Heading": 0,
+    "Region": 201,
+    "Model": 385,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 3,
+    "EquipmentTemplateID": null,
+    "ItemsListTemplateID": "HiberniaDragonWeapons",
+    "NPCTemplateID": 0,
+    "Race": 0,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 1,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "DR merchant pass 2026-11-13",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "cf1eafcf-22a2-5836-96cf-c45c4bf7eddb"
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_soft_cruaigh_tunic",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Dirge_Cailiocht_Boots",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_moss_woven_gloves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Woven_Robe_classic",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_soft_cruaigh_shoes",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Woven_Full_Helm",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_cailiocht_full_helm",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Woven_Robe",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Dirge_Cailiocht_Arms",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_regrown_osnadurtha_legs",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Woven_Slippers",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_osnadurtha_chausses",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Dirge_Cailiocht_Jerkin_classic",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_nature_cailiocht_arms",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_shadowy_cruaigh_pants",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_holy_osnadurtha_legs",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_cruaigh_full_helm",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Hibernian_Cloak_of_Might",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Woven_Gloves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_osnadurtha_full_helm",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_defiant_osnadurtha_vest",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Dirge_Cailiocht_Full_Helm",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_moss_woven_vest",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Dirge_Cailiocht_Gloves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_nature_cailiocht_gloves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Holy_Osnadurtha_Hauberk_classic",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_osnadurtha_vambraces",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_nature_cailiocht_boots",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_nature_cailiocht_jerkin",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_cruaigh_sleeves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_cruaigh_gloves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_holy_osnadurtha_boots",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Cruaig_Shoes",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_holy_osnadurtha_full_helm",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Nature_Cailiocht_Jerkin_classic",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Hibernian_Cloak_of_Magic",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Osnadurtha_Hauberk_classic",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_regrown_osnadurtha_vest",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_holy_osnadurtha_gloves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_holy_osnadurtha_hauberk",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Padded_Breeches_Hib",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Dirge_Cailiocht_Jerkin",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_osnadurtha_hauberk",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Dirge_Cailiocht_Legs",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_osnadurtha_boots",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonslayer_Woven_Sleeves",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_moss_padded_pants",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_osnadurtha_gauntlets",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonslayer_holy_osnadurtha_arms",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "RangerDragonslayerFuarSteel",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerHeroWarblade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "3Dragonsworn_Round_Shield_Hib",
+   "op": "update",
+   "before": {
+    "Price": 78732
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerHeroSpear",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerDruidHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "NightshadeDragonslayerFuarSteel",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerWardenBlade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "VampiirDragonslayerFuarSteel",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "BlademasterDragonslayerFuarSteel",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerNightshadeBlade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerBlademasterBlade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerAnimistStaff",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "NightshadeDragonslayerFuarBlade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "BlademasterDragonslayerFuarHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerBardHarp",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerBlademasterHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerEldritchStaff",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerHeroSteel",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerValewalkerScythe",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerHeroBlade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerRangerSteel",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerBardHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerNightshadeSteel",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerChampionBlade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerChampionWarblade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerWardenHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerRecurveBow",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerHeroWarhammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerDruidBlade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerHeroHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerChampionSteel",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "RangerDragonslayerFuarBlade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerChampionWarhammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerMentalistStaff",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerBainsheeStaff",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerEnchanterStaff",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "3Dragonsworn_Kite_Shield_Hib",
+   "op": "update",
+   "before": {
+    "Price": 78732
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "3Dragonsworn_Tower_Shield_Hib",
+   "op": "update",
+   "before": {
+    "Price": 78732
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerBlademasterSteel",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerBardBlade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerChampionHammer",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DragonslayerRangerBlade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "BlademasterDragonslayerFuarBlade",
+   "op": "update",
+   "before": {
+    "Price": 2500
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "99f6196c-4798-5cff-89a5-fdebea39b05a",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.GameMerchant",
+    "TranslationId": null,
+    "Name": "Trishy",
+    "Suffix": null,
+    "Guild": "Order of Dragonslayers",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 35290,
+    "Y": 28786,
+    "Z": 8256,
+    "Speed": 0,
+    "Heading": 0,
+    "Region": 10,
+    "Model": 10,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 1,
+    "EquipmentTemplateID": null,
+    "ItemsListTemplateID": "Trishy",
+    "NPCTemplateID": 0,
+    "Race": 0,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 1,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "DR merchant pass 2026-11-13",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "99f6196c-4798-5cff-89a5-fdebea39b05a"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "1e0b2cce-90d1-54c7-8a79-eb16c7eb3769",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.GameMerchant",
+    "TranslationId": null,
+    "Name": "Brohd",
+    "Suffix": null,
+    "Guild": "Order of Dragonslayers",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 34850,
+    "Y": 33902,
+    "Z": 8002,
+    "Speed": 0,
+    "Heading": 0,
+    "Region": 101,
+    "Model": 165,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 2,
+    "EquipmentTemplateID": null,
+    "ItemsListTemplateID": "Brohd",
+    "NPCTemplateID": 0,
+    "Race": 0,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 1,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "DR merchant pass 2026-11-13",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "1e0b2cce-90d1-54c7-8a79-eb16c7eb3769"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "71c36ec3-11a8-5dae-be8b-a279b1791a3e",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Trishy",
+    "ItemTemplateID": "Golestandts_Fire",
+    "PageNumber": 3,
+    "SlotPosition": 2,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "71c36ec3-11a8-5dae-be8b-a279b1791a3e"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "40dbb548-9c66-5377-8bce-b25637fa69d1",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Trishy",
+    "ItemTemplateID": "Ensorcelled_Staff_of_Severity",
+    "PageNumber": 3,
+    "SlotPosition": 3,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "40dbb548-9c66-5377-8bce-b25637fa69d1"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "e0846fe6-40af-5708-8e93-b21c5290919f",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Trishy",
+    "ItemTemplateID": "Fallen_Soldiers_Rage",
+    "PageNumber": 3,
+    "SlotPosition": 4,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "e0846fe6-40af-5708-8e93-b21c5290919f"
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ancient_Indigo_Mail",
+   "op": "update",
+   "before": {
+    "Price": 450
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Band of Ircon",
+   "op": "update",
+   "before": {
+    "Price": 350
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Band_of_Eldspar",
+   "op": "update",
+   "before": {
+    "Price": 250
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Band_of_Ilmenite",
+   "op": "update",
+   "before": {
+    "Price": 250
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Charred Dragonscale Chain Boots",
+   "op": "update",
+   "before": {
+    "Price": 250
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Cloth_Cap_Alb",
+   "op": "update",
+   "before": {
+    "Price": 450
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonscale_Buckler",
+   "op": "update",
+   "before": {
+    "Price": 150
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragon_Knights_Flame",
+   "op": "update",
+   "before": {
+    "Price": 250
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ensorcelled Robes of Severity",
+   "op": "update",
+   "before": {
+    "Price": 450
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ensorcelled Staff of Severity",
+   "op": "update",
+   "before": {
+    "Price": 350
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Flamecrusher_Gauntlets",
+   "op": "update",
+   "before": {
+    "Price": 150
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Golestandts_Tooth",
+   "op": "update",
+   "before": {
+    "Price": 250
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Golestandt`s Fire",
+   "op": "update",
+   "before": {
+    "Price": 350
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Lament_of_Dartmoor",
+   "op": "update",
+   "before": {
+    "Price": 250
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Magma_Imbued_Cloak",
+   "op": "update",
+   "before": {
+    "Price": 475
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Opposition_Pin",
+   "op": "update",
+   "before": {
+    "Price": 250
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ring of the Granite",
+   "op": "update",
+   "before": {
+    "Price": 150
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ring_of_Granite_Enhancement",
+   "op": "update",
+   "before": {
+    "Price": 450
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_War_Hammer",
+   "op": "update",
+   "before": {
+    "Price": 250
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Soot_Covered_Vest",
+   "op": "update",
+   "before": {
+    "Price": 250
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Staff_of_Flamestrike",
+   "op": "update",
+   "before": {
+    "Price": 250
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Stonewatch_Bracer",
+   "op": "update",
+   "before": {
+    "Price": 475
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Stonewatch_Pin",
+   "op": "update",
+   "before": {
+    "Price": 150
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Golestandts_Fire",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ensorcelled_Staff_of_Severity",
+   "op": "update",
+   "before": {
+    "Price": 75438
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Fallen_Soldiers_Rage",
+   "op": "update",
+   "before": {
+    "Price": 75438
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bloodbound_Totem",
+   "op": "update",
+   "before": {
+    "Price": 350
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bloodfrost Battle Spear",
+   "op": "update",
+   "before": {
+    "Price": 250
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Cloak_of_the_Bloodwolf",
+   "op": "update",
+   "before": {
+    "Price": 150
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Cloth_Cap_Mid",
+   "op": "update",
+   "before": {
+    "Price": 500
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragonclaw",
+   "op": "update",
+   "before": {
+    "Price": 350
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragontooth",
+   "op": "update",
+   "before": {
+    "Price": 500
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Flame_Wrought_Cloak",
+   "op": "update",
+   "before": {
+    "Price": 475
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Frigid Soul Crusher",
+   "op": "update",
+   "before": {
+    "Price": 250
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Frigid Soul Quencher",
+   "op": "update",
+   "before": {
+    "Price": 250
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Frigid Swathe Cutter",
+   "op": "update",
+   "before": {
+    "Price": 250
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Frozen Dragonscale Chain Boots",
+   "op": "update",
+   "before": {
+    "Price": 250
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gjalpinulva`s Claw",
+   "op": "update",
+   "before": {
+    "Price": 250
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gjalpinulva`s Frost",
+   "op": "update",
+   "before": {
+    "Price": 350
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Icebreaker Gauntlets",
+   "op": "update",
+   "before": {
+    "Price": 150
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Luminescent_Diamond_Necklace",
+   "op": "update",
+   "before": {
+    "Price": 475
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ring_of_the_Mindwall",
+   "op": "update",
+   "before": {
+    "Price": 250
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Royal Dragonslayer`s Gloves",
+   "op": "update",
+   "before": {
+    "Price": 150
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Staff of the Icesplinter",
+   "op": "update",
+   "before": {
+    "Price": 250
+   },
+   "after": {
+    "Price": 1500000
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "Brohd_respec_full",
+   "op": "delete",
+   "before": {
+    "ItemListID": "Brohd",
+    "ItemTemplateID": "respec_full",
+    "PageNumber": 3,
+    "SlotPosition": 1,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "Brohd_respec_full"
+   },
+   "after": {}
+  },
+  {
+   "table": "MerchantItem",
+   "key": "Trishy_respec_full",
+   "op": "delete",
+   "before": {
+    "ItemListID": "Trishy",
+    "ItemTemplateID": "respec_full",
+    "PageNumber": 3,
+    "SlotPosition": 1,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "Trishy_respec_full"
+   },
+   "after": {}
+  },
+  {
+   "table": "Mob",
+   "key": "e64adead-4f9b-5067-9e48-15beeb455692",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.GameBountyMerchant",
+    "TranslationId": null,
+    "Name": "Champion Weaponsmith",
+    "Suffix": null,
+    "Guild": "Bounty Point Merchant",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 32095,
+    "Y": 27757,
+    "Z": 8000,
+    "Speed": 0,
+    "Heading": 0,
+    "Region": 10,
+    "Model": 5,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 1,
+    "EquipmentTemplateID": null,
+    "ItemsListTemplateID": "AlbChampWeapons",
+    "NPCTemplateID": 0,
+    "Race": 0,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 1,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "DR merchant pass 2026-11-13",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "e64adead-4f9b-5067-9e48-15beeb455692"
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "UpsilonHarp",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 2500
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "94c61e40-bb58-57cf-92c8-87b2ff1ecfe5",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.GameBountyMerchant",
+    "TranslationId": null,
+    "Name": "Champion Weaponsmith",
+    "Suffix": null,
+    "Guild": "Bounty Point Merchant",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 31342,
+    "Y": 27479,
+    "Z": 8819,
+    "Speed": 0,
+    "Heading": 0,
+    "Region": 101,
+    "Model": 159,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 2,
+    "EquipmentTemplateID": null,
+    "ItemsListTemplateID": "MidChampWeapons",
+    "NPCTemplateID": 0,
+    "Race": 0,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 1,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "DR merchant pass 2026-11-13",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "94c61e40-bb58-57cf-92c8-87b2ff1ecfe5"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "81c3924a-6335-514f-b43e-7c313e2da54e",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.GameBountyMerchant",
+    "TranslationId": null,
+    "Name": "Champion Weaponsmith",
+    "Suffix": null,
+    "Guild": "Bounty Point Merchant",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 33676,
+    "Y": 37331,
+    "Z": 8024,
+    "Speed": 0,
+    "Heading": 0,
+    "Region": 201,
+    "Model": 357,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 3,
+    "EquipmentTemplateID": null,
+    "ItemsListTemplateID": "HibChampWeapons",
+    "NPCTemplateID": 0,
+    "Race": 0,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 1,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "DR merchant pass 2026-11-13",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "81c3924a-6335-514f-b43e-7c313e2da54e"
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "RangerFuarBlade",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 2500
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "DocharRecurveBow",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 2500
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "RangerFuarSteel",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 2500
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "c807d64a-318a-55c8-9383-1c50f01cd01d",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.GameMerchant",
+    "TranslationId": null,
+    "Name": "Labyrinth Relic Trader",
+    "Suffix": null,
+    "Guild": "Labyrinth Weapons",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 35290,
+    "Y": 28946,
+    "Z": 8256,
+    "Speed": 0,
+    "Heading": 0,
+    "Region": 10,
+    "Model": 6,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 1,
+    "EquipmentTemplateID": null,
+    "ItemsListTemplateID": "AlbLabWeaps",
+    "NPCTemplateID": 0,
+    "Race": 0,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 1,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "DR merchant pass 2026-11-13",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "c807d64a-318a-55c8-9383-1c50f01cd01d"
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Murder_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Fear_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Revenge_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Technomancer_Pick_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Eouss_Crossbow_Lab",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Aegbarol_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Eouss_Short_Lab",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Anger_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Outrage_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Mnevis_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 5000
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Torture_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Anguish_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Nok_Lab",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Technomancer_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Spite_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Perfected_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Punisher_Lab",
+   "op": "update",
+   "before": {
+    "Price": 180112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Crusher_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "War_Spear_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Buckler_Aegis_Lab",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Infused_Guard_Lab",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Noks_Lab",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Indignation_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Aolmos_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Reformation_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Remorseless_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ifocezases_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 5000
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Pelgars_Lab",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dark_Guard_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Domos_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Kulgahs_Rod_Lab",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Protector_Lab",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Disenchanted_Lab",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Buckler_Lab",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Swines_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Indy_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Foremans_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Aegis_Lab",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Saztsohs_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Smash_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Iapetuss_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Uruo_Lab",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Danger_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Moment_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 112050
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Martello_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 180112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Hate_Lab_Alb",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Succor_Lab",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "a1fa7858-df1f-5352-8728-4854e32523f1",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.GameMerchant",
+    "TranslationId": null,
+    "Name": "Labyrinth Relic Trader",
+    "Suffix": null,
+    "Guild": "Labyrinth Weapons",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 34850,
+    "Y": 34062,
+    "Z": 8002,
+    "Speed": 0,
+    "Heading": 0,
+    "Region": 101,
+    "Model": 224,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 2,
+    "EquipmentTemplateID": null,
+    "ItemsListTemplateID": "MidLabWeaps",
+    "NPCTemplateID": 0,
+    "Race": 0,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 1,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "DR merchant pass 2026-11-13",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "a1fa7858-df1f-5352-8728-4854e32523f1"
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Aegbarol_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Hatred_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Murder_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Iapetuss_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Kulgahs_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "The_One_Lab",
+   "op": "update",
+   "before": {
+    "Price": 66
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Crusher_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Technomancer_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Perfected_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Domos_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Eouss_Composite_Lab",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Anguish_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Aolmos_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dark_Guard_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Anger_LeftAxe_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 5000
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "War_Spear_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Fear_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Revenge_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Technomancer_Great_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Foremans_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Anger_Axe_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 5000
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Moment_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 112050
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Spite_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Smash_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Torture_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Mnevis_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 5000
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Outrage_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Remorseless_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Indy_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Danger_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Martello_Lab_Mid",
+   "op": "update",
+   "before": {
+    "Price": 180112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "854ef2b6-72db-5472-8b6a-c4b39968ebc0",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.GameMerchant",
+    "TranslationId": null,
+    "Name": "Labyrinth Relic Trader",
+    "Suffix": null,
+    "Guild": "Labyrinth Weapons",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 31257,
+    "Y": 33346,
+    "Z": 7968,
+    "Speed": 0,
+    "Heading": 0,
+    "Region": 201,
+    "Model": 389,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 3,
+    "EquipmentTemplateID": null,
+    "ItemsListTemplateID": "HibLabWeaps",
+    "NPCTemplateID": 0,
+    "Race": 0,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 1,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "DR merchant pass 2026-11-13",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "854ef2b6-72db-5472-8b6a-c4b39968ebc0"
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Technomancer_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Anger_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Moment_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 112050
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Fear_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Anguish_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Spite_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Smash_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Saztsohs_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Mnevis_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 5000
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Torture_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Crusher_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Iapetuss_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Aegbarol_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Remorseless_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Technomancer_Scythe_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Eouss_Recurved_Lab",
+   "op": "update",
+   "before": {
+    "Price": 5000
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Danger_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Kulgahs_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dark_Guard_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Hatred_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Murder_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Perfected_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Foremans_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Domos_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "War_Spear_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Outrage_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 80112
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Aolmos_Lab_Hib",
+   "op": "update",
+   "before": {
+    "Price": 193168
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "d2d715ef-01a3-54f9-849f-12a9a740f112",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Pyroclasmic_Rapier",
+    "PageNumber": 0,
+    "SlotPosition": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "d2d715ef-01a3-54f9-849f-12a9a740f112"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "e42ceea2-b6d5-55f8-bc17-0f3dd804a8fb",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Pyroclasmic_Falchion",
+    "PageNumber": 0,
+    "SlotPosition": 1,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "e42ceea2-b6d5-55f8-bc17-0f3dd804a8fb"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "315bacd9-65f1-5e12-a2ea-b2e4f8249c57",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Pyroclasmic_Stiletto",
+    "PageNumber": 0,
+    "SlotPosition": 2,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "315bacd9-65f1-5e12-a2ea-b2e4f8249c57"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "3fbca5de-dedc-5e48-9374-67fd00212bda",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Pyroclasmic_Pick_Flail",
+    "PageNumber": 0,
+    "SlotPosition": 3,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "3fbca5de-dedc-5e48-9374-67fd00212bda"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "0e585ea0-53c1-5065-a770-66d109eefa4e",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Pyroclasmic_Coffin_Mace",
+    "PageNumber": 0,
+    "SlotPosition": 4,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "0e585ea0-53c1-5065-a770-66d109eefa4e"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "69ad1bef-75d8-5571-bd27-193229b8d9b9",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Pyroclasmic_Bishops_Mace",
+    "PageNumber": 0,
+    "SlotPosition": 5,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "69ad1bef-75d8-5571-bd27-193229b8d9b9"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "b86731ca-7381-5f0c-b337-45e0b7019d44",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "pyroclasmic_spiked_flail",
+    "PageNumber": 0,
+    "SlotPosition": 6,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "b86731ca-7381-5f0c-b337-45e0b7019d44"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "1892ab5f-f433-50a0-8c2b-d4a96bcad447",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "pyroclasmic_glaive",
+    "PageNumber": 0,
+    "SlotPosition": 7,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "1892ab5f-f433-50a0-8c2b-d4a96bcad447"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "c28a9de8-9e26-5550-854a-b25f98aa6428",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Pyroclasmic_War_Pick",
+    "PageNumber": 0,
+    "SlotPosition": 8,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "c28a9de8-9e26-5550-854a-b25f98aa6428"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "a729671f-8341-5927-891e-8b6b09f22dd9",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "pyroclasmic_great_sword",
+    "PageNumber": 0,
+    "SlotPosition": 9,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "a729671f-8341-5927-891e-8b6b09f22dd9"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "b7d849a2-ab25-51ed-a2ad-3a817a5a8909",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "pyroclasmic_magus_staff",
+    "PageNumber": 0,
+    "SlotPosition": 10,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "b7d849a2-ab25-51ed-a2ad-3a817a5a8909"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "b3686a20-6733-5efb-836e-7bb83f4888f2",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Pyroclasmic_Great_Hammer",
+    "PageNumber": 0,
+    "SlotPosition": 11,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "b3686a20-6733-5efb-836e-7bb83f4888f2"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "4d616503-2e38-5808-9644-5e1c04d68ce8",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Pyroclasmic_Quarterstaff",
+    "PageNumber": 0,
+    "SlotPosition": 12,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "4d616503-2e38-5808-9644-5e1c04d68ce8"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "c54644b4-a11e-5cab-944a-af8a6386471c",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Pyroclasmic_Military_Fork",
+    "PageNumber": 0,
+    "SlotPosition": 13,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "c54644b4-a11e-5cab-944a-af8a6386471c"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "0de7de77-1173-58e1-a037-7c13d557fc3b",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Pyroclasmic_Lucerne_Hammer",
+    "PageNumber": 0,
+    "SlotPosition": 14,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "0de7de77-1173-58e1-a037-7c13d557fc3b"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "5a5911a6-e89b-5389-8ecc-9c6477d83a79",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "pyroclasmic_long_bow",
+    "PageNumber": 0,
+    "SlotPosition": 15,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "5a5911a6-e89b-5389-8ecc-9c6477d83a79"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "0fd28799-3494-5204-a486-87e14de58966",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Lithic_Rapier",
+    "PageNumber": 0,
+    "SlotPosition": 16,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "0fd28799-3494-5204-a486-87e14de58966"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "aa173adb-8918-55c9-a304-6b7e536f4979",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Lithic_Falchion",
+    "PageNumber": 0,
+    "SlotPosition": 17,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "aa173adb-8918-55c9-a304-6b7e536f4979"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "4586ec1a-c8ea-55f4-a1ef-93d2b91d69b8",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Lithic_Stiletto",
+    "PageNumber": 0,
+    "SlotPosition": 18,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "4586ec1a-c8ea-55f4-a1ef-93d2b91d69b8"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "a1f52671-e141-5ce5-9b36-f6db05d3cab2",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Lithic_Pick_Flail",
+    "PageNumber": 0,
+    "SlotPosition": 19,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "a1f52671-e141-5ce5-9b36-f6db05d3cab2"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "d5a58e7a-4bb3-5ba2-b630-0a1ba33c157f",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Lithic_Short_Sword",
+    "PageNumber": 0,
+    "SlotPosition": 20,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "d5a58e7a-4bb3-5ba2-b630-0a1ba33c157f"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "b2ef34ef-73aa-526c-a696-7ba47333f180",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Lithic_Coffin_Mace",
+    "PageNumber": 0,
+    "SlotPosition": 21,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "b2ef34ef-73aa-526c-a696-7ba47333f180"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "c32f5c4d-4896-5266-b853-b7d18f21d6dd",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Lithic_Bishops_Mace",
+    "PageNumber": 0,
+    "SlotPosition": 22,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "c32f5c4d-4896-5266-b853-b7d18f21d6dd"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "49468f82-d0d7-57c7-b59e-dd27cefc8a2b",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "lithic_spiked_flail",
+    "PageNumber": 0,
+    "SlotPosition": 23,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "49468f82-d0d7-57c7-b59e-dd27cefc8a2b"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "3a755e7d-a077-5169-9500-992316e13d12",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "lithic_glaive",
+    "PageNumber": 0,
+    "SlotPosition": 24,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "3a755e7d-a077-5169-9500-992316e13d12"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "655c45a8-ac91-5015-ae83-29cd8d0fc8df",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Lithic_War_Pick",
+    "PageNumber": 0,
+    "SlotPosition": 25,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "655c45a8-ac91-5015-ae83-29cd8d0fc8df"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "a5d30dff-9d8c-5ea0-8ad2-deb775450589",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "lithic_great_sword",
+    "PageNumber": 0,
+    "SlotPosition": 26,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "a5d30dff-9d8c-5ea0-8ad2-deb775450589"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "e8ca77a7-184d-5fe8-9087-61a6b6cde7b2",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "lithic_magus_staff",
+    "PageNumber": 0,
+    "SlotPosition": 27,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "e8ca77a7-184d-5fe8-9087-61a6b6cde7b2"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "de80b989-97ee-5a9d-af39-adeda744a1ab",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Lithic_Great_Hammer",
+    "PageNumber": 0,
+    "SlotPosition": 28,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "de80b989-97ee-5a9d-af39-adeda744a1ab"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "5461572a-82f2-509f-8464-bd40d2c9abfa",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Lithic_Quarterstaff",
+    "PageNumber": 0,
+    "SlotPosition": 29,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "5461572a-82f2-509f-8464-bd40d2c9abfa"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "79044c13-dc92-57c9-bc4b-81b422b9637d",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Lithic_Military_Fork",
+    "PageNumber": 1,
+    "SlotPosition": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "79044c13-dc92-57c9-bc4b-81b422b9637d"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "2ce8580d-f051-5ced-b687-40f9f2448a8f",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "Lithic_Lucerne_Hammer",
+    "PageNumber": 1,
+    "SlotPosition": 1,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "2ce8580d-f051-5ced-b687-40f9f2448a8f"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "021f2bad-a1a4-55a7-ad89-dd59aed8ba52",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Alb",
+    "ItemTemplateID": "lithic_long_bow",
+    "PageNumber": 1,
+    "SlotPosition": 2,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "021f2bad-a1a4-55a7-ad89-dd59aed8ba52"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "ac9cda87-3519-5bc3-88e4-2c9b05076918",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.GameMerchant",
+    "TranslationId": null,
+    "Name": "Legendary Weaponsmith",
+    "Suffix": null,
+    "Guild": "Legendary Weapons",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 35290,
+    "Y": 28626,
+    "Z": 8256,
+    "Speed": 0,
+    "Heading": 0,
+    "Region": 10,
+    "Model": 7,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 1,
+    "EquipmentTemplateID": null,
+    "ItemsListTemplateID": "LegendaryWeapons_Alb",
+    "NPCTemplateID": 0,
+    "Race": 0,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 1,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "DR merchant pass 2026-11-13",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "ac9cda87-3519-5bc3-88e4-2c9b05076918"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "4ef8d843-1cf0-5857-8f1b-95678b3fc114",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "Pyroclasmic_Longsword",
+    "PageNumber": 0,
+    "SlotPosition": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "4ef8d843-1cf0-5857-8f1b-95678b3fc114"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "6c26837d-00ab-5926-a2af-519fe52f81f3",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "pyroclasmic_war_hammer",
+    "PageNumber": 0,
+    "SlotPosition": 1,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "6c26837d-00ab-5926-a2af-519fe52f81f3"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "839dd15c-d7c3-5bd0-aa44-ec95c57a6d1a",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "Pyroclasmic_Double_Bladed_Axe",
+    "PageNumber": 0,
+    "SlotPosition": 2,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "839dd15c-d7c3-5bd0-aa44-ec95c57a6d1a"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "c1d14b4e-e088-5f75-9f1c-1b50e2950408",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "pyroclasmic_war_axe",
+    "PageNumber": 0,
+    "SlotPosition": 3,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "c1d14b4e-e088-5f75-9f1c-1b50e2950408"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "5aa32083-43d1-5151-ab3a-731b161d1166",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "pyroclasmic_moon_claw",
+    "PageNumber": 0,
+    "SlotPosition": 4,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "5aa32083-43d1-5151-ab3a-731b161d1166"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "937137cf-d1d3-53dc-85e1-7a52f4632806",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "Pyroclasmic_Short_Sword",
+    "PageNumber": 0,
+    "SlotPosition": 5,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "937137cf-d1d3-53dc-85e1-7a52f4632806"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dbed4bc1-cc94-56f0-9ebc-ab6022e8a69b",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "pyroclasmic_fang_greave",
+    "PageNumber": 0,
+    "SlotPosition": 6,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dbed4bc1-cc94-56f0-9ebc-ab6022e8a69b"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "8443b60c-6a94-5df5-8df4-47b6276e9e41",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "pyroclasmic_battleaxe",
+    "PageNumber": 0,
+    "SlotPosition": 7,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "8443b60c-6a94-5df5-8df4-47b6276e9e41"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "c6d5c21e-3651-5ab7-afcb-c24911c084dd",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "pyroclasmic_great_club",
+    "PageNumber": 0,
+    "SlotPosition": 8,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "c6d5c21e-3651-5ab7-afcb-c24911c084dd"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "7f41a429-ab74-554a-b513-32a02facac7d",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "Pyroclasmic_Great_Sword3",
+    "PageNumber": 0,
+    "SlotPosition": 9,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "7f41a429-ab74-554a-b513-32a02facac7d"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "908e132f-685b-5f50-a885-f0319cbbdf30",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "Pyroclasmic_Magus_Staff3",
+    "PageNumber": 0,
+    "SlotPosition": 10,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "908e132f-685b-5f50-a885-f0319cbbdf30"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "96d01a2b-7343-5f12-8762-8612d4fc2e3b",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "pyroclasmic_hooked_spear",
+    "PageNumber": 0,
+    "SlotPosition": 11,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "96d01a2b-7343-5f12-8762-8612d4fc2e3b"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "b17a7424-eaf5-52ee-9e68-6fc6187a790f",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "pyroclasmic_composite_bow",
+    "PageNumber": 0,
+    "SlotPosition": 12,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "b17a7424-eaf5-52ee-9e68-6fc6187a790f"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "2e7288ab-b17a-501f-898e-998322f7755a",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "lithic_double_bladed_axe",
+    "PageNumber": 0,
+    "SlotPosition": 13,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "2e7288ab-b17a-501f-898e-998322f7755a"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "7ae1b50a-600a-5f22-a7cb-cd2e1aa9975c",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "lithic_war_axe",
+    "PageNumber": 0,
+    "SlotPosition": 14,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "7ae1b50a-600a-5f22-a7cb-cd2e1aa9975c"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "d9f66c8b-1283-5ebb-9caf-4427072741a0",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "Lithic_Longsword",
+    "PageNumber": 0,
+    "SlotPosition": 15,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "d9f66c8b-1283-5ebb-9caf-4427072741a0"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "df767248-77bf-5ae3-a540-e4a6a6abb351",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "lithic_moon_claw",
+    "PageNumber": 0,
+    "SlotPosition": 16,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "df767248-77bf-5ae3-a540-e4a6a6abb351"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "99e0c26d-6f12-5b45-8290-2c39d5906b18",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "Lithic_War_Hammer",
+    "PageNumber": 0,
+    "SlotPosition": 17,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "99e0c26d-6f12-5b45-8290-2c39d5906b18"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "228cdf70-9dac-5e1a-8e7d-38dde18673d9",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "lithic_fang_greave",
+    "PageNumber": 0,
+    "SlotPosition": 18,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "228cdf70-9dac-5e1a-8e7d-38dde18673d9"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "589681ac-681b-5224-9362-5a1f084af99c",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "lithic_battleaxe",
+    "PageNumber": 0,
+    "SlotPosition": 19,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "589681ac-681b-5224-9362-5a1f084af99c"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "900a68f6-8fca-56c3-81b9-33dd262831f5",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "lithic_great_club",
+    "PageNumber": 0,
+    "SlotPosition": 20,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "900a68f6-8fca-56c3-81b9-33dd262831f5"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "ac1cc012-3e0c-5086-80dc-d1b29e95282a",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "Lithic_Great_Sword3",
+    "PageNumber": 0,
+    "SlotPosition": 21,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "ac1cc012-3e0c-5086-80dc-d1b29e95282a"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "a705b492-21c2-5e2c-b86b-cc551c19c676",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "lithic_hooked_spear",
+    "PageNumber": 0,
+    "SlotPosition": 22,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "a705b492-21c2-5e2c-b86b-cc551c19c676"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "1da9c274-3e18-50a1-a95d-75c18e0ef469",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "Lithic_Magus_Staff3",
+    "PageNumber": 0,
+    "SlotPosition": 23,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "1da9c274-3e18-50a1-a95d-75c18e0ef469"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "9e82913c-4283-596f-b129-cf995b4f0d2b",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Mid",
+    "ItemTemplateID": "lithic_composite_bow",
+    "PageNumber": 0,
+    "SlotPosition": 24,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "9e82913c-4283-596f-b129-cf995b4f0d2b"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "f1646955-fa1e-50f0-b3f2-6281dfa0e3fe",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.GameMerchant",
+    "TranslationId": null,
+    "Name": "Legendary Weaponsmith",
+    "Suffix": null,
+    "Guild": "Legendary Weapons",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 34850,
+    "Y": 33742,
+    "Z": 8002,
+    "Speed": 0,
+    "Heading": 0,
+    "Region": 101,
+    "Model": 167,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 2,
+    "EquipmentTemplateID": null,
+    "ItemsListTemplateID": "LegendaryWeapons_Mid",
+    "NPCTemplateID": 0,
+    "Race": 0,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 1,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "DR merchant pass 2026-11-13",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "f1646955-fa1e-50f0-b3f2-6281dfa0e3fe"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "29cf06bc-4b3a-5b88-b462-f1ee1a96c8b0",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "Pyroclasmic_Long_Sword",
+    "PageNumber": 0,
+    "SlotPosition": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "29cf06bc-4b3a-5b88-b462-f1ee1a96c8b0"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "be7c3729-7c62-59ce-995d-a00d9e16ef44",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "Pyroclasmic_Adze",
+    "PageNumber": 0,
+    "SlotPosition": 1,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "be7c3729-7c62-59ce-995d-a00d9e16ef44"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "59bccc37-ea52-582e-ac6e-4a1d5b895446",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "Pyroclasmic_Hammer",
+    "PageNumber": 0,
+    "SlotPosition": 2,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "59bccc37-ea52-582e-ac6e-4a1d5b895446"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "9cc9acf5-f74a-5b5a-859f-3dc87cafa309",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "pyroclasmic_war_adze",
+    "PageNumber": 0,
+    "SlotPosition": 3,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "9cc9acf5-f74a-5b5a-859f-3dc87cafa309"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "018f0049-1753-5955-af5b-0e92821999ba",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "Pyroclasmic_Dire_Hammer",
+    "PageNumber": 0,
+    "SlotPosition": 4,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "018f0049-1753-5955-af5b-0e92821999ba"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "2fe298cd-ee90-5984-9288-2b103bff2c27",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "Pyroclasmic_Short_Sword2",
+    "PageNumber": 0,
+    "SlotPosition": 5,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "2fe298cd-ee90-5984-9288-2b103bff2c27"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "32827db9-5458-5ab7-986e-7edc767f07ec",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "pyroclasmic_war_scythe",
+    "PageNumber": 0,
+    "SlotPosition": 6,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "32827db9-5458-5ab7-986e-7edc767f07ec"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "34d789b3-63d7-5e00-a305-948ff94a2534",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "Pyroclasmic_Great_Sword2",
+    "PageNumber": 0,
+    "SlotPosition": 7,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "34d789b3-63d7-5e00-a305-948ff94a2534"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "038ad81a-e67d-5857-acd5-a32cf873e59e",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "Pyroclasmic_Magus_Staff2",
+    "PageNumber": 0,
+    "SlotPosition": 8,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "038ad81a-e67d-5857-acd5-a32cf873e59e"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "1abeebf6-035d-5f67-9f3e-c5550f4132de",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "pyroclasmic_battle_spear",
+    "PageNumber": 0,
+    "SlotPosition": 9,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "1abeebf6-035d-5f67-9f3e-c5550f4132de"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "d35e220c-0c82-5e4d-a0b0-ee2f9c1d37d5",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "Pyroclasmic_Great_Hammer2",
+    "PageNumber": 0,
+    "SlotPosition": 10,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "d35e220c-0c82-5e4d-a0b0-ee2f9c1d37d5"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "cf13b7a2-b35b-53d4-9c49-06069049ed78",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "pyroclasmic_recurve_bow",
+    "PageNumber": 0,
+    "SlotPosition": 11,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "cf13b7a2-b35b-53d4-9c49-06069049ed78"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "3193e0c0-3b92-5146-a915-ebfe9a166957",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "Lithic_Adze",
+    "PageNumber": 0,
+    "SlotPosition": 12,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "3193e0c0-3b92-5146-a915-ebfe9a166957"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "8daab86a-d0c6-5372-b8d6-48312e5dbfa3",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "Lithic_Hammer",
+    "PageNumber": 0,
+    "SlotPosition": 13,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "8daab86a-d0c6-5372-b8d6-48312e5dbfa3"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "57b7df99-94fe-5262-ad2b-cbf3ae5d6c52",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "Lithic_Long_Sword",
+    "PageNumber": 0,
+    "SlotPosition": 14,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "57b7df99-94fe-5262-ad2b-cbf3ae5d6c52"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "ef63a8ba-2ccc-5eae-984d-471622e518b3",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "lithic_dire_hammer",
+    "PageNumber": 0,
+    "SlotPosition": 15,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "ef63a8ba-2ccc-5eae-984d-471622e518b3"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "d5d55113-269d-5379-a638-3c099785e21f",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "Lithic_Short_Sword2",
+    "PageNumber": 0,
+    "SlotPosition": 16,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "d5d55113-269d-5379-a638-3c099785e21f"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "d1511f12-cf50-59cb-b3a7-728840c19fe7",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "Lithic_War_Adze",
+    "PageNumber": 0,
+    "SlotPosition": 17,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "d1511f12-cf50-59cb-b3a7-728840c19fe7"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "ed470912-0a6c-5aed-a687-281b33db0812",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "lithic_war_scythe",
+    "PageNumber": 0,
+    "SlotPosition": 18,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "ed470912-0a6c-5aed-a687-281b33db0812"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "5a4ae302-cd35-5669-b464-af4cfffaf054",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "lithic_battle_spear",
+    "PageNumber": 0,
+    "SlotPosition": 19,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "5a4ae302-cd35-5669-b464-af4cfffaf054"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "51823211-c6c0-5e2a-a39d-2427bcd5131e",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "Lithic_Great_Sword2",
+    "PageNumber": 0,
+    "SlotPosition": 20,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "51823211-c6c0-5e2a-a39d-2427bcd5131e"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "6592ad31-9b74-5b45-9ad9-42d6b77311b8",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "Lithic_Magus_Staff2",
+    "PageNumber": 0,
+    "SlotPosition": 21,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "6592ad31-9b74-5b45-9ad9-42d6b77311b8"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "537dadd7-2b16-5e95-b60f-4a6169efaad1",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "Lithic_Great_Hammer2",
+    "PageNumber": 0,
+    "SlotPosition": 22,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "537dadd7-2b16-5e95-b60f-4a6169efaad1"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "ad65929a-ddb7-5beb-abc1-429796f2db11",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "LegendaryWeapons_Hib",
+    "ItemTemplateID": "lithic_recurve_bow",
+    "PageNumber": 0,
+    "SlotPosition": 23,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "ad65929a-ddb7-5beb-abc1-429796f2db11"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "ed9c3418-f522-54ff-8db6-0de25013c340",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.GameMerchant",
+    "TranslationId": null,
+    "Name": "Legendary Weaponsmith",
+    "Suffix": null,
+    "Guild": "Legendary Weapons",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 31257,
+    "Y": 33026,
+    "Z": 7968,
+    "Speed": 0,
+    "Heading": 0,
+    "Region": 201,
+    "Model": 382,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 3,
+    "EquipmentTemplateID": null,
+    "ItemsListTemplateID": "LegendaryWeapons_Hib",
+    "NPCTemplateID": 0,
+    "Race": 0,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 1,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "DR merchant pass 2026-11-13",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "ed9c3418-f522-54ff-8db6-0de25013c340"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "1ce7d64c-8805-5dc8-86b2-2af2dad8d1e3",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.GameMerchant",
+    "TranslationId": null,
+    "Name": "Overseer Aldwyn",
+    "Suffix": null,
+    "Guild": "Pictslayer Merchant",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 35405,
+    "Y": 28901,
+    "Z": 8256,
+    "Speed": 0,
+    "Heading": 0,
+    "Region": 10,
+    "Model": 8,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 1,
+    "EquipmentTemplateID": null,
+    "ItemsListTemplateID": "Pictslayer_Alb",
+    "NPCTemplateID": 0,
+    "Race": 0,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 1,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "DR merchant pass 2026-11-13",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "1ce7d64c-8805-5dc8-86b2-2af2dad8d1e3"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "ce6a0009-1f08-535f-948a-7bffc5ca87aa",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.GameMerchant",
+    "TranslationId": null,
+    "Name": "Overseer Feredach",
+    "Suffix": null,
+    "Guild": "Pictslayer Merchant",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 29612,
+    "Y": 27743,
+    "Z": 8839,
+    "Speed": 0,
+    "Heading": 0,
+    "Region": 101,
+    "Model": 165,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 2,
+    "EquipmentTemplateID": null,
+    "ItemsListTemplateID": "Pictslayer_Mid",
+    "NPCTemplateID": 0,
+    "Race": 0,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 1,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "DR merchant pass 2026-11-13",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "ce6a0009-1f08-535f-948a-7bffc5ca87aa"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "d935fded-3b77-5449-9b9e-70fbdc8139f4",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.GameMerchant",
+    "TranslationId": null,
+    "Name": "Overseer Muircholaich",
+    "Suffix": null,
+    "Guild": "Pictslayer Merchant",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 31257,
+    "Y": 33186,
+    "Z": 7968,
+    "Speed": 0,
+    "Heading": 0,
+    "Region": 201,
+    "Model": 385,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 3,
+    "EquipmentTemplateID": null,
+    "ItemsListTemplateID": "Pictslayer_Hib",
+    "NPCTemplateID": 0,
+    "Race": 0,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 1,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "DR merchant pass 2026-11-13",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "d935fded-3b77-5449-9b9e-70fbdc8139f4"
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "pictslayer_pike",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "pictslayer_flail",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "adept_belt_of_the_vigilant",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "pictslayer_blade_alb",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "pictslayer_quarterstaff",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "pictslayer_defender",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "mighty_belt_of_the_vigilant",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "curative_sash_of_the_vigilant",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "arcane_sash_of_the_vigilant",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "pictslayer_claw_greave",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "pictslayer_spear",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "pictslayer_great_hammer",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "pictslayer_composite_bow",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "pictslayer_scythe",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "pictslayer_recurve_bow",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "c55e90e5-647f-53e2-9312-fafb47afd69f",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ClassType": "DOL.GS.GameMerchant",
+    "TranslationId": null,
+    "Name": "Apothecary Siofra",
+    "Suffix": null,
+    "Guild": "Potions",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "X": 32445,
+    "Y": 34910,
+    "Z": 7736,
+    "Speed": 0,
+    "Heading": 0,
+    "Region": 201,
+    "Model": 357,
+    "Size": 50,
+    "Strength": 30,
+    "Constitution": 30,
+    "Dexterity": 30,
+    "Quickness": 30,
+    "Intelligence": 30,
+    "Piety": 30,
+    "Empathy": 30,
+    "Charisma": 30,
+    "Level": 50,
+    "Realm": 3,
+    "EquipmentTemplateID": null,
+    "ItemsListTemplateID": "SpecialPotions",
+    "NPCTemplateID": 0,
+    "Race": 0,
+    "Flags": 16,
+    "AggroLevel": 0,
+    "AggroRange": 0,
+    "MeleeDamageType": 1,
+    "RespawnInterval": 0,
+    "FactionID": 0,
+    "BodyType": 0,
+    "HouseNumber": 0,
+    "Brain": null,
+    "PathID": null,
+    "OwnerID": "",
+    "RoamingRange": 0,
+    "IsCloakHoodUp": 0,
+    "Gender": 0,
+    "PackageID": "DR merchant pass 2026-11-13",
+    "VisibleWeaponSlots": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Mob_ID": "c55e90e5-647f-53e2-9312-fafb47afd69f"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "00ce700d-5ab8-5bcf-8f9c-a5dc65463d41",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Augmented_Adroit_Mythirian",
+    "PageNumber": 1,
+    "SlotPosition": 22,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "00ce700d-5ab8-5bcf-8f9c-a5dc65463d41"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "9060bcf5-7b45-5091-aa56-91c9b46d9de9",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Augmented_Insightful_Mythirian",
+    "PageNumber": 1,
+    "SlotPosition": 23,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "9060bcf5-7b45-5091-aa56-91c9b46d9de9"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "7c0b4e98-9e74-5ddb-b5d3-e6c8fba86169",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Augmented_Speedy_Mythirian",
+    "PageNumber": 1,
+    "SlotPosition": 24,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "7c0b4e98-9e74-5ddb-b5d3-e6c8fba86169"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "c6c6d59a-8f4f-5e3a-9b16-077bc5fc04f7",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Augmented_Tempered_Mythirian",
+    "PageNumber": 1,
+    "SlotPosition": 25,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "c6c6d59a-8f4f-5e3a-9b16-077bc5fc04f7"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "57ea51f1-b26c-5584-adb3-28f393b2bf5f",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Average_Alightment_Mythirian",
+    "PageNumber": 1,
+    "SlotPosition": 26,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "57ea51f1-b26c-5584-adb3-28f393b2bf5f"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "6bf86143-5b93-51bc-a7d3-9d9956164c09",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Average_Barricading_Mythirian",
+    "PageNumber": 1,
+    "SlotPosition": 27,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "6bf86143-5b93-51bc-a7d3-9d9956164c09"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "cbe87fde-45d1-5e4e-92f7-8b3420243700",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Average_Beleaguered_Mitigation_Mythirian",
+    "PageNumber": 1,
+    "SlotPosition": 28,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "cbe87fde-45d1-5e4e-92f7-8b3420243700"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "b39d5ef5-b67e-5ba2-bff5-18e8984b1ebe",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Average_Discumbering_Mythirian",
+    "PageNumber": 1,
+    "SlotPosition": 29,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "b39d5ef5-b67e-5ba2-bff5-18e8984b1ebe"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "c36cd081-489c-51e4-a00c-31c9acdeeb4b",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Average_Focal_Mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "c36cd081-489c-51e4-a00c-31c9acdeeb4b"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "783209c7-c925-5c9f-a924-217be025c8f6",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Average_Guerdon_Mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 1,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "783209c7-c925-5c9f-a924-217be025c8f6"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "fa205aee-18e8-55f2-a104-270dc6882416",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Average_Irrepressible_Mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 2,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "fa205aee-18e8-55f2-a104-270dc6882416"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "c7faa01d-6b6b-597d-b46c-93452b677bf3",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Average_Mythirian_of_Transmigration",
+    "PageNumber": 2,
+    "SlotPosition": 3,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "c7faa01d-6b6b-597d-b46c-93452b677bf3"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "88891a7a-70ae-554d-bb69-f7891d34fd29",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Average_Onslaught_Mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 4,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "88891a7a-70ae-554d-bb69-f7891d34fd29"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "8db9f044-39fd-5417-801f-989af353f9f0",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Average_Opulence_Mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 5,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "8db9f044-39fd-5417-801f-989af353f9f0"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "b0c816ab-ac6b-5ceb-8a6a-3c596d9de131",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Average_Scathing_Mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 6,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "b0c816ab-ac6b-5ceb-8a6a-3c596d9de131"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "7aa13135-45a5-51db-ab9c-b00d86d0d78c",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Bolstering_Adroit_Mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 7,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "7aa13135-45a5-51db-ab9c-b00d86d0d78c"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "6465648b-e167-547c-84ad-69d6e83ab9db",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Bolstering_Insightful_Mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 8,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "6465648b-e167-547c-84ad-69d6e83ab9db"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "dd25a699-060b-5afd-9905-88a265ff1cdc",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Bolstering_Mighty_Mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 9,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "dd25a699-060b-5afd-9905-88a265ff1cdc"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "bbb66e77-40d3-53e9-8843-5fc28bd41b6b",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Bolstering_Speedy_Mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 10,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "bbb66e77-40d3-53e9-8843-5fc28bd41b6b"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "c431d14b-0fff-56b8-884c-1bc774a676f7",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Bolstering_Tempered_Mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 11,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "c431d14b-0fff-56b8-884c-1bc774a676f7"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "60006145-12ea-5e16-bb55-b2059495e970",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "dragon_armor_mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 12,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "60006145-12ea-5e16-bb55-b2059495e970"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "e64c157f-6aa1-52d1-83b0-e7ab3597bc5a",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "dragon_focus_mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 13,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "e64c157f-6aa1-52d1-83b0-e7ab3597bc5a"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "816b1592-967b-5630-8c8b-9605fd413a0f",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "dragon_hoard_mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 14,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "816b1592-967b-5630-8c8b-9605fd413a0f"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "44952fb0-d073-5e3f-83e4-ea9c24aab9db",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "dragon_intellect_mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 15,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "44952fb0-d073-5e3f-83e4-ea9c24aab9db"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "f5234e2e-9920-54a4-824f-2d9de547f120",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "dragon_power_mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 16,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "f5234e2e-9920-54a4-824f-2d9de547f120"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "41d66aab-d3b6-5d4f-adac-3b15800f551a",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "dragon_strength_mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 17,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "41d66aab-d3b6-5d4f-adac-3b15800f551a"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "68de957f-6235-57cc-8b29-87f2bb8a82b0",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "dragon_will_mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 18,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "68de957f-6235-57cc-8b29-87f2bb8a82b0"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "f67ccf47-7ff4-5a6e-af60-d917783c8686",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Greater_Alightment_Mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 19,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "f67ccf47-7ff4-5a6e-af60-d917783c8686"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "182b4e1c-8e9a-5a88-bfd8-309cd3993665",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Greater_Barricading_Mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 20,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "182b4e1c-8e9a-5a88-bfd8-309cd3993665"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "b5478a97-54ed-5ee3-9857-0befd1cfed55",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Greater_Beleaguered_Mitigation_Mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 21,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "b5478a97-54ed-5ee3-9857-0befd1cfed55"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "a0c2ceb8-1698-581a-8c1f-3a75e314ba1e",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Greater_Discumbering_Mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 22,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "a0c2ceb8-1698-581a-8c1f-3a75e314ba1e"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "9b938ae4-f90c-5cdb-ac52-4c16a49048f1",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Greater_Focal_Mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 23,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "9b938ae4-f90c-5cdb-ac52-4c16a49048f1"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "f75f581c-5347-5165-a040-bbbdd0a7cde5",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Greater_Guerdon_Mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 24,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "f75f581c-5347-5165-a040-bbbdd0a7cde5"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "f69ebf19-6fbb-5870-94ef-1d7a7efe79d1",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Greater_Irrepressible_Mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 25,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "f69ebf19-6fbb-5870-94ef-1d7a7efe79d1"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "e06ea0bc-cc5e-5e91-adcb-63af3955e251",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Greater_Mythirian_of_Transmigration",
+    "PageNumber": 2,
+    "SlotPosition": 26,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "e06ea0bc-cc5e-5e91-adcb-63af3955e251"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "287c1412-d6fd-5c9a-84e1-3bbb0376f3a6",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Greater_Onslaught_Mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 27,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "287c1412-d6fd-5c9a-84e1-3bbb0376f3a6"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "55a31485-ac90-5332-bdfb-a345170b0df6",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Greater_Opulence_Mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 28,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "55a31485-ac90-5332-bdfb-a345170b0df6"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "b7cfb333-295f-5a15-b830-b36d08ef62b3",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Greater_Protection_Mythirian",
+    "PageNumber": 2,
+    "SlotPosition": 29,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "b7cfb333-295f-5a15-b830-b36d08ef62b3"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "c6cf882c-6838-5084-9104-5fc881f52b3e",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Greater_Scathing_Mythirian",
+    "PageNumber": 3,
+    "SlotPosition": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "c6cf882c-6838-5084-9104-5fc881f52b3e"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "1f5943af-e2ff-5deb-96d3-75574dfd1c3b",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Lesser_Alightment_Mythirian",
+    "PageNumber": 3,
+    "SlotPosition": 1,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "1f5943af-e2ff-5deb-96d3-75574dfd1c3b"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "46f80594-4407-535e-ac42-28f6f945022c",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Lesser_Barricading_Mythirian",
+    "PageNumber": 3,
+    "SlotPosition": 2,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "46f80594-4407-535e-ac42-28f6f945022c"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "81f972bc-5070-5202-a265-40d40f840567",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Lesser_Beleaguered_Mitigation_Mythirian",
+    "PageNumber": 3,
+    "SlotPosition": 3,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "81f972bc-5070-5202-a265-40d40f840567"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "c3738c14-c25e-5fe8-8ff2-f403415fefb1",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Lesser_Discumbering_Mythirian",
+    "PageNumber": 3,
+    "SlotPosition": 4,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "c3738c14-c25e-5fe8-8ff2-f403415fefb1"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "5c2381af-5033-5300-a5c0-f27dd3acfb3c",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Lesser_Focal_Mythirian",
+    "PageNumber": 3,
+    "SlotPosition": 5,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "5c2381af-5033-5300-a5c0-f27dd3acfb3c"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "851c93f5-4998-5c15-80a6-b8ae9bafe0cf",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Lesser_Guerdon_Mythirian",
+    "PageNumber": 3,
+    "SlotPosition": 6,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "851c93f5-4998-5c15-80a6-b8ae9bafe0cf"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "aa3b655b-9526-5a20-bb3a-88e000312866",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Lesser_Irrepressible_Mythirian",
+    "PageNumber": 3,
+    "SlotPosition": 7,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "aa3b655b-9526-5a20-bb3a-88e000312866"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "ab9c5b3c-da3c-5fce-96db-746a77d3ec4d",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Lesser_Mythirian_of_Transmigration",
+    "PageNumber": 3,
+    "SlotPosition": 8,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "ab9c5b3c-da3c-5fce-96db-746a77d3ec4d"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "544df4ea-56ae-532e-ad4f-39201769d572",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Lesser_Onslaught_Mythirian",
+    "PageNumber": 3,
+    "SlotPosition": 9,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "544df4ea-56ae-532e-ad4f-39201769d572"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "94d33d77-0835-59b3-9f96-6550881f7cdf",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Lesser_Opulence_Mythirian",
+    "PageNumber": 3,
+    "SlotPosition": 10,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "94d33d77-0835-59b3-9f96-6550881f7cdf"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "2874fe20-7f8a-5ba4-9b37-4c4bd11ba969",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Lesser_Scathing_Mythirian",
+    "PageNumber": 3,
+    "SlotPosition": 11,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "2874fe20-7f8a-5ba4-9b37-4c4bd11ba969"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "c0af2481-f96a-5e03-a4ee-f56790933e1f",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Mythirian_of_Ektaktos",
+    "PageNumber": 3,
+    "SlotPosition": 12,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "c0af2481-f96a-5e03-a4ee-f56790933e1f"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "5a92f9b8-68e2-5940-93db-32422a936e90",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Protectors_Bluntbender_Mythirian",
+    "PageNumber": 3,
+    "SlotPosition": 13,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "5a92f9b8-68e2-5940-93db-32422a936e90"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "75b9f999-5838-53fc-8496-8c7d1a4f7087",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Protectors_Energybender_Mythirian",
+    "PageNumber": 3,
+    "SlotPosition": 14,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "75b9f999-5838-53fc-8496-8c7d1a4f7087"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "126fac07-fd6c-5dfd-84d8-2748a4cd450b",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Protectors_Thrustbender_Mythirian",
+    "PageNumber": 3,
+    "SlotPosition": 15,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "126fac07-fd6c-5dfd-84d8-2748a4cd450b"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "d0d63b5e-267e-52ba-908a-f385bc6dc845",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Reinforcing_Bluntbender_Mythirian",
+    "PageNumber": 3,
+    "SlotPosition": 16,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "d0d63b5e-267e-52ba-908a-f385bc6dc845"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "139294b4-c0c6-56a8-9276-8ecb28db9c70",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Reinforcing_Energybender_Mythirian",
+    "PageNumber": 3,
+    "SlotPosition": 17,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "139294b4-c0c6-56a8-9276-8ecb28db9c70"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "01e41ff2-8d73-5b8f-af81-5d308bc0f34d",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "ItemListID": "Mythirians",
+    "ItemTemplateID": "Reinforcing_Thrustbender_Mythirian",
+    "PageNumber": 3,
+    "SlotPosition": 18,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "MerchantItem_ID": "01e41ff2-8d73-5b8f-af81-5d308bc0f34d"
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragon_armor_mythirian",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragon_focus_mythirian",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragon_hoard_mythirian",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragon_intellect_mythirian",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragon_power_mythirian",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragon_strength_mythirian",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragon_will_mythirian",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 1000000
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

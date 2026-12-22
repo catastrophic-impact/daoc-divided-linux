@@ -1,0 +1,277 @@
+[
+ {
+  "table": "ItemTemplate",
+  "key": "arcanite_fortified_fist_wrap_hib",
+  "set": {
+   "LevelRequirement": 50
+  },
+  "_why": "LevelRequirement 51 > 50: unusable at the level cap"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "arcanite_fortified_hand_wrap_hib",
+  "set": {
+   "LevelRequirement": 50
+  },
+  "_why": "LevelRequirement 51 > 50: unusable at the level cap"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "arcanite_toughened_hand_wrap_hib",
+  "set": {
+   "LevelRequirement": 50
+  },
+  "_why": "LevelRequirement 51 > 50: unusable at the level cap"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "arcanium_fortified_fist_wrap",
+  "set": {
+   "LevelRequirement": 50
+  },
+  "_why": "LevelRequirement 51 > 50: unusable at the level cap"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "arcanium_fortified_fist_wrap_mid",
+  "set": {
+   "LevelRequirement": 50
+  },
+  "_why": "LevelRequirement 51 > 50: unusable at the level cap"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "arcanium_fortified_hand_wrap",
+  "set": {
+   "LevelRequirement": 50
+  },
+  "_why": "LevelRequirement 51 > 50: unusable at the level cap"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "arcanium_fortified_hand_wrap_mid",
+  "set": {
+   "LevelRequirement": 50
+  },
+  "_why": "LevelRequirement 51 > 50: unusable at the level cap"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "arcanium_toughened_hand_wrap",
+  "set": {
+   "LevelRequirement": 50
+  },
+  "_why": "LevelRequirement 51 > 50: unusable at the level cap"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "arcanium_toughened_hand_wrap_mid",
+  "set": {
+   "LevelRequirement": 50
+  },
+  "_why": "LevelRequirement 51 > 50: unusable at the level cap"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv33540",
+  "set": {
+   "LevelRequirement": 50
+  },
+  "_why": "LevelRequirement 59 > 50: unusable at the level cap"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "elm_Bainshee_Staff_of_Shrieking",
+  "set": {
+   "Realm": 3
+  },
+  "_why": "Bainshee staff on Hibernian list 77793006 stored as Midgard"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "elm_Bainshee_Staff_of_the_Spectre",
+  "set": {
+   "Realm": 3
+  },
+  "_why": "Bainshee staff on Hibernian list 77793006 stored as Midgard"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "elm_Bainshee_Staff_of_Wailing",
+  "set": {
+   "Realm": 3
+  },
+  "_why": "Bainshee staff on Hibernian list 77793006 stored as Midgard"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "heartwood_Bainshee_Staff_of_Shrieking",
+  "set": {
+   "Realm": 3
+  },
+  "_why": "Bainshee staff on Hibernian list 77793006 stored as Midgard"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "heartwood_Bainshee_Staff_of_the_Spectre",
+  "set": {
+   "Realm": 3
+  },
+  "_why": "Bainshee staff on Hibernian list 77793006 stored as Midgard"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "heartwood_Bainshee_Staff_of_Wailing",
+  "set": {
+   "Realm": 3
+  },
+  "_why": "Bainshee staff on Hibernian list 77793006 stored as Midgard"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ironwood_Bainshee_Staff_of_Shrieking",
+  "set": {
+   "Realm": 3
+  },
+  "_why": "Bainshee staff on Hibernian list 77793006 stored as Midgard"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ironwood_Bainshee_Staff_of_the_Spectre",
+  "set": {
+   "Realm": 3
+  },
+  "_why": "Bainshee staff on Hibernian list 77793006 stored as Midgard"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "ironwood_Bainshee_Staff_of_Wailing",
+  "set": {
+   "Realm": 3
+  },
+  "_why": "Bainshee staff on Hibernian list 77793006 stored as Midgard"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "oaken_Bainshee_Staff_of_Shrieking",
+  "set": {
+   "Realm": 3
+  },
+  "_why": "Bainshee staff on Hibernian list 77793006 stored as Midgard"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "oaken_Bainshee_Staff_of_the_Spectre",
+  "set": {
+   "Realm": 3
+  },
+  "_why": "Bainshee staff on Hibernian list 77793006 stored as Midgard"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "oaken_Bainshee_Staff_of_Wailing",
+  "set": {
+   "Realm": 3
+  },
+  "_why": "Bainshee staff on Hibernian list 77793006 stored as Midgard"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "runewood_Bainshee_Staff_of_Magic",
+  "set": {
+   "Realm": 3
+  },
+  "_why": "Bainshee staff on Hibernian list 77793006 stored as Midgard"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "runewood_Bainshee_Staff_of_Shrieking",
+  "set": {
+   "Realm": 3
+  },
+  "_why": "Bainshee staff on Hibernian list 77793006 stored as Midgard"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "runewood_Bainshee_Staff_of_the_Spectre",
+  "set": {
+   "Realm": 3
+  },
+  "_why": "Bainshee staff on Hibernian list 77793006 stored as Midgard"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "runewood_Bainshee_Staff_of_Wailing",
+  "set": {
+   "Realm": 3
+  },
+  "_why": "Bainshee staff on Hibernian list 77793006 stored as Midgard"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Gatekeeper's_Large_Hammer",
+  "set": {
+   "DPS_AF": 162,
+   "SPD_ABS": 49
+  },
+  "_why": "dropped item with zero stat/model (was DPS_AF 0, SPD_ABS 58, Model 320)"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Greater_Drakoran_Longsword",
+  "set": {
+   "SPD_ABS": 27
+  },
+  "_why": "dropped item with zero stat/model (was DPS_AF 75, SPD_ABS 0, Model 310)"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Gloves_of_Quickness",
+  "set": {
+   "DPS_AF": 34,
+   "SPD_ABS": 10
+  },
+  "_why": "dropped item with zero stat/model (was DPS_AF 0, SPD_ABS 0, Model 39)"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Regal_Wove_Boots",
+  "set": {
+   "DPS_AF": 18
+  },
+  "_why": "dropped item with zero stat/model (was DPS_AF 0, SPD_ABS 0, Model 382)"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Macabre_Leather_Leggings",
+  "set": {
+   "DPS_AF": 32,
+   "SPD_ABS": 10
+  },
+  "_why": "dropped item with zero stat/model (was DPS_AF 0, SPD_ABS 0, Model 32)"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Silvered_Faded_Silksteel_Sleeves",
+  "set": {
+   "DPS_AF": 37
+  },
+  "_why": "dropped item with zero stat/model (was DPS_AF 0, SPD_ABS 0, Model 247)"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv20734",
+  "set": {
+   "DPS_AF": 4
+  },
+  "_why": "dropped item with zero stat/model (was DPS_AF 0, SPD_ABS 0, Model 540)"
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Old_Noble's_Sleeves",
+  "set": {
+   "Model": 425
+  },
+  "_why": "dropped item with zero stat/model (was DPS_AF 22, SPD_ABS 19, Model 0)"
+ }
+]

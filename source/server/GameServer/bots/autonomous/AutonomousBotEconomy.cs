@@ -174,7 +174,7 @@ namespace DOL.GS;
         if (equipSlot != eInventorySlot.Invalid)
         {
             DbInventoryItem equipped = bot.Inventory.GetItem(equipSlot);
-            int improvement = EquipmentValue(item) - EquipmentValue(equipped);
+            int improvement = EquipmentGain(bot, item, equipped);
             if (bot.CharacterClass?.ID == (int)eCharacterClass.Savage &&
                 BotWeaponStats.IsMeleeWeapon((eObjectType)item.Object_Type))
             {
@@ -209,6 +209,26 @@ namespace DOL.GS;
         return Math.Max(1, item.Level) * 10 + Math.Max(1, item.Quality) + Math.Max(0, item.DPS_AF) * 2 + utility * 3;
     }
 
+        /// <summary>
+        /// What the item is worth to this bot in the slot now holding <paramref name="occupant"/> (BotGearValue: bonuses
+        /// weighed by class and build, points past the item caps barely count). The bot-blind
+        /// <see cref="EquipmentValue(DbInventoryItem)"/> stays for market prices and vendor order.
+        /// </summary>
+        public static int EquipmentValue(GameBot bot, DbInventoryItem item, DbInventoryItem occupant) =>
+            bot == null ? EquipmentValue(item) : BotGearValue.Value(BotGearValue.Profile.For(bot), item, occupant);
+
+        /// <summary>The worn piece's own worth in its slot, measured like a candidate for that slot.</summary>
+        public static int EquippedValue(GameBot bot, DbInventoryItem worn) => EquipmentValue(bot, worn, worn);
+
+        /// <summary>How much better the item is for this bot than what it would replace (positive is better).</summary>
+        public static int EquipmentGain(GameBot bot, DbInventoryItem item, DbInventoryItem replaced)
+        {
+            if (bot == null)
+                return EquipmentValue(item) - EquipmentValue(replaced);
+            BotGearValue.Profile profile = BotGearValue.Profile.For(bot);
+            return BotGearValue.Value(profile, item, replaced) - BotGearValue.Value(profile, replaced, replaced);
+        }
+
         public static bool IsPlayerListing(string ownerId) =>
             !string.IsNullOrWhiteSpace(ownerId) && !TryParseOwnerId(ownerId, out _);
 
@@ -219,21 +239,21 @@ namespace DOL.GS;
         /// </summary>
         public static bool TryGetEquipmentUpgrade(GameBot bot, DbInventoryItem item, out eInventorySlot equipSlot)
         {
+            BotGearValue.Profile profile = null;
+            return TryUpgradeInScan(bot, item, out equipSlot, ref profile);
+        }
+
+        // One synchronous inventory or vendor scan uses a single view of the
+        // worn bonuses. Never retain it across a purchase, equip or later turn.
+        private static bool TryUpgradeInScan(GameBot bot, DbInventoryItem item, out eInventorySlot equipSlot,
+            ref BotGearValue.Profile profile)
+        {
             equipSlot = eInventorySlot.Invalid;
             // A piece made for another bot's order is the buyer's, never its maker's upgrade.
-            if (bot?.Inventory == null || item?.Template == null || AutonomousBotCraftOrders.IsHeldForOrder(item) ||
-                (eObjectType)item.Object_Type == eObjectType.GenericItem || item.LevelRequirement > bot.Level ||
-                !BotWeaponStats.HasFunctionalMeleeStats(item) ||
-                (BotWeaponStats.IsMeleeWeapon((eObjectType)item.Object_Type) &&
-                 (!BotWeaponStats.IsConfiguredMeleeWeapon(bot, item.Template) ||
-                  !BotWeaponStats.HasConfiguredWeaponProficiency(bot, item.Template))) ||
-                (BotRangedCombat.IsRangedWeaponType((eObjectType)item.Object_Type) && !BotRangedCombat.IsUsableWeapon(item)) ||
-                ((eObjectType)item.Object_Type == eObjectType.Shield && !BotWeaponStats.ShieldFitsBuild(bot)) ||
-                (!BotWeaponStats.IsMeleeWeapon((eObjectType)item.Object_Type) &&
-                 !GameServer.ServerRules.CheckAbilityToUseItem(bot, item.Template)))
+            if (bot?.Inventory == null || !CanUseEquipment(bot, item) || AutonomousBotCraftOrders.IsHeldForOrder(item))
                 return false;
 
-            equipSlot = ResolveEquipmentSlot(bot, item);
+            equipSlot = ResolveSlotInScan(bot, item, ref profile);
             if (equipSlot == eInventorySlot.Invalid)
                 return false;
 
@@ -243,9 +263,29 @@ namespace DOL.GS;
             if (bot.CharacterClass?.ID == (int)eCharacterClass.Savage &&
                 BotWeaponStats.IsMeleeWeapon((eObjectType)item.Object_Type))
                 return SavageBotWeaponPolicy.IsUpgrade(bot, item, equipSlot);
-            int improvement = EquipmentValue(item) - EquipmentValue(equipped);
-            return equipped == null || improvement > MinimumEquipmentUpgrade;
+            if (equipped == null) return true;
+            profile ??= BotGearValue.Profile.For(bot);
+            return BotGearValue.Value(profile, item, equipped) - BotGearValue.Value(profile, equipped, equipped)
+                > MinimumEquipmentUpgrade;
         }
+
+        /// <summary>
+        /// Whether this bot may wear or wield the item at all: its level requirement, real weapon stats, the build's
+        /// configured weapon and proficiency, a usable ranged weapon, and the server's own class/realm/armour rules.
+        /// Shared by every upgrade path and by the starter gear (AutonomousStarterGear), so none can give a bot an item
+        /// the others would refuse.
+        /// </summary>
+        public static bool CanUseEquipment(GameBot bot, DbInventoryItem item) =>
+            bot != null && item?.Template != null &&
+            (eObjectType)item.Object_Type != eObjectType.GenericItem && item.LevelRequirement <= bot.Level &&
+            BotWeaponStats.HasFunctionalMeleeStats(item) &&
+            !(BotWeaponStats.IsMeleeWeapon((eObjectType)item.Object_Type) &&
+              (!BotWeaponStats.IsConfiguredMeleeWeapon(bot, item.Template) ||
+               !BotWeaponStats.HasConfiguredWeaponProficiency(bot, item.Template))) &&
+            !(BotRangedCombat.IsRangedWeaponType((eObjectType)item.Object_Type) && !BotRangedCombat.IsUsableWeapon(item)) &&
+            !((eObjectType)item.Object_Type == eObjectType.Shield && !BotWeaponStats.ShieldFitsBuild(bot)) &&
+            !(!BotWeaponStats.IsMeleeWeapon((eObjectType)item.Object_Type) &&
+              !GameServer.ServerRules.CheckAbilityToUseItem(bot, item.Template));
 
         /// <summary>
         /// Compares against what the move actually displaces (the idea behind the
@@ -324,7 +364,7 @@ namespace DOL.GS;
                 Log.Info($"AUTONOMOUS_EQUIPMENT_UPGRADE bot=\"{bot.Name}\" id={bot.DatabaseID} level={bot.Level} " +
                     $"class=\"{bot.ClassName}\" source={source} slot={slot} item=\"{item.Name}\" " +
                     $"itemId=\"{item.ObjectId}\" replaced=\"{replaced?.Name ?? "empty"}\" " +
-                    $"oldValue={EquipmentValue(replaced)} newValue={EquipmentValue(item)}");
+                    $"oldValue={EquipmentValue(bot, replaced, item)} newValue={EquipmentValue(bot, item, item)}");
             }
             catch { }
         }
@@ -385,11 +425,72 @@ namespace DOL.GS;
             if (!IsBackpackFull(bot) && FindBestUsefulExchangePurchase(bot) != null)
                 return eWorldServiceKind.RealmExchange;
 
+            // DR-044: a bot with coin and bare armor slots (the launcher's "+ Lv.25" bots start with 50 gold and no armor)
+            // goes shopping, after any Realm Exchange upgrade. It used to reach a merchant only to sell loot, so a new
+            // level 25 never spent its gold.
+            if (!IsBackpackFull(bot) && WantsGearShopping(bot))
+                return eWorldServiceKind.Vendor;
+
             // In Darkness Falls, seals the bot has looted buy its realm's seal gear, or seal items to sell (owner 2026-10-30).
             return !IsBackpackFull(bot) && HasSealPurchase(bot) ? eWorldServiceKind.SealMerchant : null;
         }
 
         public const int NearlyFullFreeSlots = 6;
+
+        /// <summary>DR-044: the least coin (1 gold) that sends a bot with bare armor slots to a merchant to shop.</summary>
+        public const long GearShoppingMinimumCopper = 10_000;
+        public const int GearShoppingMinimumLevel = 5;
+        public const int GearShoppingEmptyArmorSlots = 2;
+        /// <summary>After a shopping visit that bought nothing (or found no merchant), the bot waits this long.</summary>
+        public const long GearShoppingCooldownMilliseconds = 30 * 60_000;
+        private static readonly ConcurrentDictionary<long, long> GearShoppingCooldownUntil = new();
+
+        private static readonly eInventorySlot[] ArmorSlots =
+        [
+            eInventorySlot.HeadArmor, eInventorySlot.HandsArmor, eInventorySlot.FeetArmor,
+            eInventorySlot.TorsoArmor, eInventorySlot.LegsArmor, eInventorySlot.ArmsArmor,
+        ];
+
+        /// <summary>Whether a bot should walk to a merchant to buy gear. Pure.</summary>
+        public static bool WantsGearShopping(int level, int emptyArmorSlots, bool noWeapon, long coin, bool onCooldown) =>
+            !onCooldown && level >= GearShoppingMinimumLevel && coin >= GearShoppingMinimumCopper &&
+            (emptyArmorSlots >= GearShoppingEmptyArmorSlots || noWeapon);
+
+        public static bool WantsGearShopping(GameBot bot)
+        {
+            if (bot?.IsAutonomousWorldBot != true || bot.IsTemporaryGroupHelper || bot.Inventory == null)
+                return false;
+            bool onCooldown = GearShoppingCooldownUntil.TryGetValue(bot.DatabaseID, out long until) && GameLoop.GameLoopTime < until;
+            if (onCooldown) return false;
+            int empty = ArmorSlots.Count(slot => bot.Inventory.GetItem(slot) == null);
+            bool noWeapon = bot.Inventory.GetItem(eInventorySlot.RightHandWeapon) == null &&
+                            bot.Inventory.GetItem(eInventorySlot.TwoHandWeapon) == null &&
+                            bot.Inventory.GetItem(eInventorySlot.DistanceWeapon) == null;
+            return WantsGearShopping(bot.Level, empty, noWeapon, GetMoney(bot.DatabaseID), false);
+        }
+
+        /// <summary>Ends a shopping wish for a while: the visit bought nothing, or no merchant sells an affordable upgrade.</summary>
+        public static void EndGearShopping(GameBot bot)
+        {
+            if (bot == null) return;
+            GearShoppingCooldownUntil[bot.DatabaseID] = GameLoop.GameLoopTime + GearShoppingCooldownMilliseconds;
+            ForgetCachedDecision(bot.DatabaseID);
+        }
+
+        /// <summary>Whether this merchant sells an equipment upgrade the bot can pay for now.</summary>
+        public static bool HasAffordableVendorUpgrade(GameBot bot, GameMerchant merchant)
+        {
+            if (bot?.Inventory == null || !SellsForCoin(merchant) || merchant?.TradeItems == null) return false;
+            long coin = GetMoney(bot.DatabaseID);
+            BotGearValue.Profile profile = null;
+            foreach (DbItemTemplate template in merchant.TradeItems.GetAllItems().Values.OfType<DbItemTemplate>())
+            {
+                if (template.Price <= 0 || template.Price > coin) continue;
+                DbInventoryItem item = GameInventoryItem.Create(template);
+                if (item != null && TryUpgradeInScan(bot, item, out _, ref profile)) return true;
+            }
+            return false;
+        }
 
         /// <summary>
         /// Used only at a natural task boundary (never mid-grind): with this few
@@ -475,6 +576,7 @@ namespace DOL.GS;
                 return retained;
 
             Dictionary<(int Kind, int Type, int Shape), DbInventoryItem> bestByRole = new();
+            BotGearValue.Profile spareProfile = null;
             foreach (DbInventoryItem item in bot.Inventory.AllItems)
             {
                 if (item == null || item.OwnerLot != 0 ||
@@ -503,8 +605,10 @@ namespace DOL.GS;
                     continue;
 
                 if (!bestByRole.TryGetValue(role, out DbInventoryItem incumbent) ||
-                    EquipmentValue(item) > EquipmentValue(incumbent) ||
-                    EquipmentValue(item) == EquipmentValue(incumbent) && item.SlotPosition < incumbent.SlotPosition)
+                    BotGearValue.Value(spareProfile ??= BotGearValue.Profile.For(bot), item, null) >
+                    BotGearValue.Value(spareProfile, incumbent, null) ||
+                    BotGearValue.Value(spareProfile, item, null) == BotGearValue.Value(spareProfile, incumbent, null) &&
+                    item.SlotPosition < incumbent.SlotPosition)
                     bestByRole[role] = item;
             }
 
@@ -514,6 +618,12 @@ namespace DOL.GS;
         }
 
     private static eInventorySlot ResolveEquipmentSlot(GameBot bot, DbInventoryItem item)
+    {
+        BotGearValue.Profile profile = null;
+        return ResolveSlotInScan(bot, item, ref profile);
+    }
+
+    private static eInventorySlot ResolveSlotInScan(GameBot bot, DbInventoryItem item, ref BotGearValue.Profile profile)
     {
         eInventorySlot requested = (eInventorySlot)item.Item_Type;
         if (BotWeaponStats.IsMeleeWeapon((eObjectType)item.Object_Type))
@@ -536,15 +646,15 @@ namespace DOL.GS;
             if (!BotWeaponStats.FitsConfiguredSlot(bot, item, requested)) return eInventorySlot.Invalid;
         }
         if (requested is eInventorySlot.LeftRing or eInventorySlot.RightRing)
-            return WorseSlot(bot, eInventorySlot.LeftRing, eInventorySlot.RightRing);
+            return WorseSlot(bot, eInventorySlot.LeftRing, eInventorySlot.RightRing, ref profile);
         if (requested is eInventorySlot.LeftBracer or eInventorySlot.RightBracer)
-            return WorseSlot(bot, eInventorySlot.LeftBracer, eInventorySlot.RightBracer);
+            return WorseSlot(bot, eInventorySlot.LeftBracer, eInventorySlot.RightBracer, ref profile);
         return requested is >= eInventorySlot.MinEquipable and <= eInventorySlot.MaxEquipable
             ? requested
             : eInventorySlot.Invalid;
     }
 
-        private static eInventorySlot WorseSlot(GameBot bot, eInventorySlot first, eInventorySlot second)
+        private static eInventorySlot WorseSlot(GameBot bot, eInventorySlot first, eInventorySlot second, ref BotGearValue.Profile profile)
     {
         DbInventoryItem firstItem = bot.Inventory.GetItem(first);
         DbInventoryItem secondItem = bot.Inventory.GetItem(second);
@@ -552,7 +662,8 @@ namespace DOL.GS;
             return first;
         if (secondItem == null)
             return second;
-        return EquipmentValue(firstItem) <= EquipmentValue(secondItem) ? first : second;
+        profile ??= BotGearValue.Profile.For(bot);
+        return BotGearValue.Value(profile, firstItem, firstItem) <= BotGearValue.Value(profile, secondItem, secondItem) ? first : second;
     }
 
         public static ListingCandidate FindValuableListingCandidate(GameBot bot)
@@ -568,6 +679,7 @@ namespace DOL.GS;
             if (!ownWorkSpace)
                 return null;
             HashSet<DbInventoryItem> operationalLoadout = FindOperationalLoadoutItems(bot);
+            BotGearValue.Profile profile = null;
             return bot.Inventory.AllItems
             .Where(item => item != null && item.IsTradable && !string.IsNullOrWhiteSpace(item.Name) &&
                            item.OwnerLot == 0 && item.SlotPosition >= (int)eInventorySlot.FirstBackpack &&
@@ -576,7 +688,7 @@ namespace DOL.GS;
                            !AutonomousBotQuests.IsHeldForQuest(bot, item) &&
                            !AutonomousBotCraftOrders.IsHeldForOrder(item) &&
                            (space || AutonomousBotCrafting.IsOwnWork(bot, item)) &&
-                           !TryGetEquipmentUpgrade(bot, item, out _))
+                           !TryUpgradeInScan(bot, item, out _, ref profile))
             .Select(item => new ListingCandidate(item, RecommendListingPrice(item)))
             .Where(candidate => WorthListing(candidate.Item, candidate.PriceCopper) &&
                                 !RealmExchangeSaturation.IsSaturated(bot.Realm, candidate.Item))
@@ -593,12 +705,13 @@ namespace DOL.GS;
                 return null;
 
             bool canList = HasListingSpace(bot);
+            BotGearValue.Profile profile = null;
             HashSet<DbInventoryItem> operationalLoadout = FindOperationalLoadoutItems(bot);
             return bot.Inventory.AllItems
                 .Where(item => item != null && item.IsDropable && item.OwnerLot == 0 &&
                                item.SlotPosition >= (int)eInventorySlot.FirstBackpack &&
                                item.SlotPosition <= (int)eInventorySlot.LastBackpack)
-                .Where(item => !IsProtectedFromVendor(bot, item, canList, operationalLoadout))
+                .Where(item => !ProtectedInScan(bot, item, canList, operationalLoadout, ref profile))
                 .Where(item => CalculateStandardVendorSaleCopper(item) > 0)
                 .OrderBy(item => EquipmentValue(item))
                 .ThenBy(item => item.Price)
@@ -608,10 +721,17 @@ namespace DOL.GS;
         private static bool IsProtectedFromVendor(GameBot bot, DbInventoryItem item,
             bool canList, HashSet<DbInventoryItem> operationalLoadout)
         {
+            BotGearValue.Profile profile = null;
+            return ProtectedInScan(bot, item, canList, operationalLoadout, ref profile);
+        }
+
+        private static bool ProtectedInScan(GameBot bot, DbInventoryItem item, bool canList,
+            HashSet<DbInventoryItem> operationalLoadout, ref BotGearValue.Profile profile)
+        {
             if (item is GameInventoryRelic || BotSiegeRuntime.IsSupply(item.Id_nb) ||
                 operationalLoadout.Contains(item))
                 return true;
-            if (TryGetEquipmentUpgrade(bot, item, out _))
+            if (TryUpgradeInScan(bot, item, out _, ref profile))
                 return true;
             if (item.Count > 0 && AutonomousBotCrafting.IsMaterialFor(bot, item))
                 return true;
@@ -724,11 +844,12 @@ namespace DOL.GS;
             // Only what the bot can pay for: the best upgrade overall was chosen first and, when it cost more than the
             // bot had, nothing was bought although cheaper upgrades were on the same list (run 1c, 2026-10-30).
             long coin = GetMoney(bot.DatabaseID);
+            BotGearValue.Profile profile = null;
             DbInventoryItem[] upgrades = merchant.TradeItems.GetAllItems().Values
                 .OfType<DbItemTemplate>()
                 .Where(template => template.Price > 0 && template.Price <= coin)
                 .Select(GameInventoryItem.Create)
-                .Where(item => item != null && TryGetEquipmentUpgrade(bot, item, out _))
+                .Where(item => item != null && TryUpgradeInScan(bot, item, out _, ref profile))
                 .OrderByDescending(EquipmentValue)
                 .ToArray();
             DbInventoryItem selected = upgrades.FirstOrDefault();
@@ -801,9 +922,9 @@ namespace DOL.GS;
             DbInventoryItem item = GameInventoryItem.Create(template);
             if (item == null)
                 continue;
-            if (TryGetEquipmentUpgrade(bot, item, out _))
+            if (TryGetEquipmentUpgrade(bot, item, out eInventorySlot sealSlot))
             {
-                int value = EquipmentValue(item);
+                int value = EquipmentGain(bot, item, bot.Inventory.GetItem(sealSlot));
                 if (value > upgradeValue)
                 {
                     upgrade = template;

@@ -1,0 +1,9620 @@
+[
+ {
+  "Id_nb": "lv2645",
+  "name": "Commanding Tower Shield",
+  "realm": "Albion",
+  "live_id": 2645,
+  "quests": [
+   "Commanding Shield Proxy (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv2646",
+  "name": "Commanding Tower Shield",
+  "realm": "Midgard",
+  "live_id": 2646,
+  "quests": [
+   "Commanding Shield Proxy (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv2647",
+  "name": "Commanding Tower Shield",
+  "realm": "Hibernia",
+  "live_id": 2647,
+  "quests": [
+   "Commanding Shield Proxy (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv7524",
+  "name": "standard round shield",
+  "realm": "All",
+  "live_id": 7524,
+  "quests": [
+   "[Journey] Healer Specializations",
+   "[Journey] Shaman Specializations",
+   "[Journey] Skald Specializations",
+   "[Journey] Thane Specializations",
+   "[Journey] Valkyrie Specializations",
+   "[Journey] Warrior Specializations"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv15806",
+  "name": "Otherworldly Arcane Gloves",
+  "realm": "All",
+  "live_id": 15806,
+  "quests": [
+   "[Jotun] Obvious Allies",
+   "[Siabra] Obvious Allies",
+   "[Spirits] Obvious Allies"
+  ],
+  "also_in_stores": [
+   "Alb_Merch_Otherworldly_gloves",
+   "Hib_Merch_Otherworldly_gloves",
+   "Mid_Merch_Otherworldly_gloves"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv15933",
+  "name": "Otherworldly Arcane Gloves",
+  "realm": "All",
+  "live_id": 15933,
+  "quests": [
+   "[Jotun] Obvious Allies",
+   "[Siabra] Obvious Allies",
+   "[Spirits] Obvious Allies"
+  ],
+  "also_in_stores": [
+   "Alb_Merch_Otherworldly_gloves",
+   "Hib_Merch_Otherworldly_gloves",
+   "Mid_Merch_Otherworldly_gloves"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv16003",
+  "name": "Otherworldly Arcane Gloves",
+  "realm": "All",
+  "live_id": 16003,
+  "quests": [
+   "[Jotun] Obvious Allies",
+   "[Siabra] Obvious Allies",
+   "[Spirits] Obvious Allies"
+  ],
+  "also_in_stores": [
+   "Alb_Merch_Otherworldly_gloves",
+   "Mid_Merch_Otherworldly_gloves"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv15807",
+  "name": "Otherworldly Agile Gloves",
+  "realm": "All",
+  "live_id": 15807,
+  "quests": [
+   "[Jotun] Obvious Allies",
+   "[Siabra] Obvious Allies",
+   "[Spirits] Obvious Allies"
+  ],
+  "also_in_stores": [
+   "Alb_Merch_Otherworldly_gloves",
+   "Hib_Merch_Otherworldly_gloves",
+   "Mid_Merch_Otherworldly_gloves"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv15934",
+  "name": "Otherworldly Agile Gloves",
+  "realm": "All",
+  "live_id": 15934,
+  "quests": [
+   "[Jotun] Obvious Allies",
+   "[Siabra] Obvious Allies",
+   "[Spirits] Obvious Allies"
+  ],
+  "also_in_stores": [
+   "Alb_Merch_Otherworldly_gloves",
+   "Hib_Merch_Otherworldly_gloves",
+   "Mid_Merch_Otherworldly_gloves"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv16005",
+  "name": "Otherworldly Agile Gloves",
+  "realm": "All",
+  "live_id": 16005,
+  "quests": [
+   "[Jotun] Obvious Allies",
+   "[Siabra] Obvious Allies",
+   "[Spirits] Obvious Allies"
+  ],
+  "also_in_stores": [
+   "Alb_Merch_Otherworldly_gloves",
+   "Mid_Merch_Otherworldly_gloves"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv15908",
+  "name": "Otherworldly Mighty Gloves",
+  "realm": "All",
+  "live_id": 15908,
+  "quests": [
+   "[Jotun] Obvious Allies",
+   "[Siabra] Obvious Allies",
+   "[Spirits] Obvious Allies"
+  ],
+  "also_in_stores": [
+   "Alb_Merch_Otherworldly_gloves",
+   "Hib_Merch_Otherworldly_gloves",
+   "Mid_Merch_Otherworldly_gloves"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv15909",
+  "name": "Otherworldly Mighty Gloves",
+  "realm": "All",
+  "live_id": 15909,
+  "quests": [
+   "[Jotun] Obvious Allies",
+   "[Siabra] Obvious Allies",
+   "[Spirits] Obvious Allies"
+  ],
+  "also_in_stores": [
+   "Alb_Merch_Otherworldly_gloves",
+   "Hib_Merch_Otherworldly_gloves",
+   "Mid_Merch_Otherworldly_gloves"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv16004",
+  "name": "Otherworldly Mighty Gloves",
+  "realm": "All",
+  "live_id": 16004,
+  "quests": [
+   "[Jotun] Obvious Allies",
+   "[Siabra] Obvious Allies",
+   "[Spirits] Obvious Allies"
+  ],
+  "also_in_stores": [
+   "Alb_Merch_Otherworldly_gloves",
+   "Mid_Merch_Otherworldly_gloves"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv16169",
+  "name": "Otherworldly Mighty Gloves",
+  "realm": "All",
+  "live_id": 16169,
+  "quests": [
+   "[Jotun] Obvious Allies",
+   "[Siabra] Obvious Allies",
+   "[Spirits] Obvious Allies"
+  ],
+  "also_in_stores": [
+   "Alb_Merch_Otherworldly_gloves"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17047",
+  "name": "Otherworldly Arcane Orbital",
+  "realm": "All",
+  "live_id": 17047,
+  "quests": [
+   "[Jotun] A Fitting End",
+   "[Jotun] The Mysterious Figure",
+   "[Siabra] A Fitting End",
+   "[Siabra] The Mysterious Figure",
+   "[Spirits] A Fitting End",
+   "[Spirits] The Mysterious Figure"
+  ],
+  "also_in_stores": [
+   "Alb_Merch_Otherworldly_armor",
+   "Hib_Merch_Otherworldly_armor",
+   "Mid_Merch_Otherworldly_armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17048",
+  "name": "Otherworldly Adept Orbital",
+  "realm": "All",
+  "live_id": 17048,
+  "quests": [
+   "[Jotun] A Fitting End",
+   "[Jotun] The Mysterious Figure",
+   "[Siabra] A Fitting End",
+   "[Siabra] The Mysterious Figure",
+   "[Spirits] A Fitting End",
+   "[Spirits] The Mysterious Figure"
+  ],
+  "also_in_stores": [
+   "Alb_Merch_Otherworldly_armor",
+   "Hib_Merch_Otherworldly_armor",
+   "Mid_Merch_Otherworldly_armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17068",
+  "name": "Otherworldly Curative Sunburst",
+  "realm": "All",
+  "live_id": 17068,
+  "quests": [
+   "[Jotun] A Fitting End",
+   "[Jotun] The Mysterious Figure",
+   "[Siabra] A Fitting End",
+   "[Siabra] The Mysterious Figure",
+   "[Spirits] A Fitting End",
+   "[Spirits] The Mysterious Figure"
+  ],
+  "also_in_stores": [
+   "Alb_Merch_Otherworldly_armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17069",
+  "name": "Otherworldly Curative Sunburst",
+  "realm": "All",
+  "live_id": 17069,
+  "quests": [
+   "[Jotun] A Fitting End",
+   "[Jotun] The Mysterious Figure",
+   "[Siabra] A Fitting End",
+   "[Siabra] The Mysterious Figure",
+   "[Spirits] A Fitting End",
+   "[Spirits] The Mysterious Figure"
+  ],
+  "also_in_stores": [
+   "Hib_Merch_Otherworldly_armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17070",
+  "name": "Recruit's Plate Hauberk",
+  "realm": "Albion",
+  "live_id": 17070,
+  "quests": [
+   "Learning Waypoints (1)",
+   "My Brothers' Keeper",
+   "[Journey] Black Bear Threat"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17071",
+  "name": "Recruit's Plate Leggings",
+  "realm": "Albion",
+  "live_id": 17071,
+  "quests": [
+   "The Matriarch (1)",
+   "Trejure Map",
+   "[Journey] In Defense of Holtham"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17072",
+  "name": "Recruit's Plate Helm",
+  "realm": "Albion",
+  "live_id": 17072,
+  "quests": [
+   "A Crabby Nuisance (1)",
+   "Bear Hunter",
+   "[Journey] Getting Rid of the Norse"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17073",
+  "name": "Recruit's Plate Gauntlets",
+  "realm": "Albion",
+  "live_id": 17073,
+  "quests": [
+   "Dive, Dive! (1)",
+   "Reclaiming Caer Stamford",
+   "Spellcrafting - It's Magic You Can Keep!",
+   "[Journey] Dispatch the Commander"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17074",
+  "name": "Recruit's Plate Boots",
+  "realm": "Albion",
+  "live_id": 17074,
+  "quests": [
+   "Quell the Invasion (1)",
+   "Your Mission, Should You Choose to Accept It...",
+   "[Journey] Blackfang"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17075",
+  "name": "Recruit's Plate Sleeves",
+  "realm": "Albion",
+  "live_id": 17075,
+  "quests": [
+   "The Bear Necessities",
+   "Waste Not, Want Not (1)",
+   "[Journey] Invaders from Afar"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17080",
+  "name": "Otherworldly Adept Flame",
+  "realm": "All",
+  "live_id": 17080,
+  "quests": [
+   "[Jotun] A Fitting End",
+   "[Jotun] The Mysterious Figure",
+   "[Siabra] A Fitting End",
+   "[Siabra] The Mysterious Figure",
+   "[Spirits] A Fitting End",
+   "[Spirits] The Mysterious Figure"
+  ],
+  "also_in_stores": [
+   "Alb_Merch_Otherworldly_armor",
+   "Hib_Merch_Otherworldly_armor",
+   "Mid_Merch_Otherworldly_armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17084",
+  "name": "Otherworldly Mighty Eyes",
+  "realm": "Albion",
+  "live_id": 17084,
+  "quests": [
+   "[Jotun] A Fitting End",
+   "[Jotun] The Mysterious Figure",
+   "[Siabra] A Fitting End",
+   "[Siabra] The Mysterious Figure",
+   "[Spirits] A Fitting End",
+   "[Spirits] The Mysterious Figure"
+  ],
+  "also_in_stores": [
+   "Alb_Merch_Otherworldly_armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17086",
+  "name": "Otherworldly Mighty Eyes",
+  "realm": "Albion",
+  "live_id": 17086,
+  "quests": [
+   "[Jotun] A Fitting End",
+   "[Jotun] The Mysterious Figure",
+   "[Siabra] A Fitting End",
+   "[Siabra] The Mysterious Figure",
+   "[Spirits] A Fitting End",
+   "[Spirits] The Mysterious Figure"
+  ],
+  "also_in_stores": [
+   "Alb_Merch_Otherworldly_armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17087",
+  "name": "Otherworldly Mighty Eyes",
+  "realm": "Albion",
+  "live_id": 17087,
+  "quests": [
+   "[Jotun] A Fitting End",
+   "[Jotun] The Mysterious Figure",
+   "[Siabra] A Fitting End",
+   "[Siabra] The Mysterious Figure",
+   "[Spirits] A Fitting End",
+   "[Spirits] The Mysterious Figure"
+  ],
+  "also_in_stores": [
+   "Alb_Merch_Otherworldly_armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17088",
+  "name": "Otherworldly Mighty Eyes",
+  "realm": "Midgard",
+  "live_id": 17088,
+  "quests": [
+   "[Jotun] A Fitting End",
+   "[Jotun] The Mysterious Figure",
+   "[Siabra] A Fitting End",
+   "[Siabra] The Mysterious Figure",
+   "[Spirits] A Fitting End",
+   "[Spirits] The Mysterious Figure"
+  ],
+  "also_in_stores": [
+   "Mid_Merch_Otherworldly_armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17089",
+  "name": "Otherworldly Mighty Eyes",
+  "realm": "Midgard",
+  "live_id": 17089,
+  "quests": [
+   "[Jotun] A Fitting End",
+   "[Jotun] The Mysterious Figure",
+   "[Siabra] A Fitting End",
+   "[Siabra] The Mysterious Figure",
+   "[Spirits] A Fitting End",
+   "[Spirits] The Mysterious Figure"
+  ],
+  "also_in_stores": [
+   "Mid_Merch_Otherworldly_armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17090",
+  "name": "Otherworldly Mighty Eyes",
+  "realm": "Midgard",
+  "live_id": 17090,
+  "quests": [
+   "[Jotun] A Fitting End",
+   "[Jotun] The Mysterious Figure",
+   "[Siabra] A Fitting End",
+   "[Siabra] The Mysterious Figure",
+   "[Spirits] A Fitting End",
+   "[Spirits] The Mysterious Figure"
+  ],
+  "also_in_stores": [
+   "Mid_Merch_Otherworldly_armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17091",
+  "name": "Otherworldly Mighty Eyes",
+  "realm": "Hibernia",
+  "live_id": 17091,
+  "quests": [
+   "[Jotun] A Fitting End",
+   "[Jotun] The Mysterious Figure",
+   "[Siabra] A Fitting End",
+   "[Siabra] The Mysterious Figure",
+   "[Spirits] A Fitting End",
+   "[Spirits] The Mysterious Figure"
+  ],
+  "also_in_stores": [
+   "Hib_Merch_Otherworldly_armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17092",
+  "name": "Otherworldly Mighty Eyes",
+  "realm": "Hibernia",
+  "live_id": 17092,
+  "quests": [
+   "[Jotun] A Fitting End",
+   "[Jotun] The Mysterious Figure",
+   "[Siabra] A Fitting End",
+   "[Siabra] The Mysterious Figure",
+   "[Spirits] A Fitting End",
+   "[Spirits] The Mysterious Figure"
+  ],
+  "also_in_stores": [
+   "Hib_Merch_Otherworldly_armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17093",
+  "name": "Otherworldly Mighty Eyes",
+  "realm": "Hibernia",
+  "live_id": 17093,
+  "quests": [
+   "[Jotun] A Fitting End",
+   "[Jotun] The Mysterious Figure",
+   "[Siabra] A Fitting End",
+   "[Siabra] The Mysterious Figure",
+   "[Spirits] A Fitting End",
+   "[Spirits] The Mysterious Figure"
+  ],
+  "also_in_stores": [
+   "Hib_Merch_Otherworldly_armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv20000",
+  "name": "Otherworldly Mighty Eyes",
+  "realm": "All",
+  "live_id": 20000,
+  "quests": [
+   "[Jotun] A Fitting End",
+   "[Jotun] The Mysterious Figure",
+   "[Siabra] A Fitting End",
+   "[Siabra] The Mysterious Figure",
+   "[Spirits] A Fitting End",
+   "[Spirits] The Mysterious Figure"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv22212",
+  "name": "Otherworldly Mighty Eyes",
+  "realm": "Hibernia",
+  "live_id": 22212,
+  "quests": [
+   "[Jotun] A Fitting End",
+   "[Jotun] The Mysterious Figure",
+   "[Siabra] A Fitting End",
+   "[Siabra] The Mysterious Figure",
+   "[Spirits] A Fitting End",
+   "[Spirits] The Mysterious Figure"
+  ],
+  "also_in_stores": [
+   "Hib_Merch_Otherworldly_armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv22213",
+  "name": "Otherworldly Mighty Eyes",
+  "realm": "Albion",
+  "live_id": 22213,
+  "quests": [
+   "[Jotun] A Fitting End",
+   "[Jotun] The Mysterious Figure",
+   "[Siabra] A Fitting End",
+   "[Siabra] The Mysterious Figure",
+   "[Spirits] A Fitting End",
+   "[Spirits] The Mysterious Figure"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv37126",
+  "name": "Old Quilted Cloth Pants",
+  "realm": "All",
+  "live_id": 37126,
+  "quests": [
+   "Humberton's Small Problem"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv37128",
+  "name": "Old Siluric Leggings",
+  "realm": "All",
+  "live_id": 37128,
+  "quests": [
+   "Humberton's Small Problem"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv37130",
+  "name": "Old Lamellar Legs",
+  "realm": "All",
+  "live_id": 37130,
+  "quests": [
+   "Humberton's Small Problem"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63585",
+  "name": "Recruit's Studded Vest",
+  "realm": "Albion",
+  "live_id": 63585,
+  "quests": [
+   "Learning Waypoints (1)",
+   "My Brothers' Keeper",
+   "[Journey] Black Bear Threat"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39409",
+  "name": "Recruit's Padded Boots",
+  "realm": "Midgard",
+  "live_id": 39409,
+  "quests": [
+   "About Demons' Breach (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63555",
+  "name": "Recruit's Padded Boots",
+  "realm": "Midgard",
+  "live_id": 63555,
+  "quests": [
+   "Quell the Invasion (2)",
+   "The Face of Chaos",
+   "[Journey] Blackfang"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39410",
+  "name": "Recruit's Hardy Starklaedar Boots",
+  "realm": "Midgard",
+  "live_id": 39410,
+  "quests": [
+   "About Demons' Breach (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39411",
+  "name": "Recruit's Hardy Starklaedar Leggings",
+  "realm": "Midgard",
+  "live_id": 39411,
+  "quests": [
+   "Send the Vendo Packing! (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39412",
+  "name": "Recruit's Padded Pants",
+  "realm": "Midgard",
+  "live_id": 39412,
+  "quests": [
+   "Send the Vendo Packing! (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39413",
+  "name": "Recruit's Starklaedar Sleeves",
+  "realm": "Midgard",
+  "live_id": 39413,
+  "quests": [
+   "Calling the Vale Council (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39414",
+  "name": "Recruit's Padded Sleeves",
+  "realm": "Midgard",
+  "live_id": 39414,
+  "quests": [
+   "Calling the Vale Council (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63567",
+  "name": "Recruit's Padded Sleeves",
+  "realm": "Midgard",
+  "live_id": 63567,
+  "quests": [
+   "Bearing the Winter",
+   "Waste Not, Want Not (2)",
+   "[Journey] Invaders from the South"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39415",
+  "name": "Recruit's Hardy Starklaedar Gloves",
+  "realm": "Midgard",
+  "live_id": 39415,
+  "quests": [
+   "It's a Sign (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39416",
+  "name": "Recruit's Padded Gloves",
+  "realm": "Midgard",
+  "live_id": 39416,
+  "quests": [
+   "It's a Sign (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv59919",
+  "name": "Recruit's Padded Gloves",
+  "realm": "Midgard",
+  "live_id": 59919,
+  "quests": [
+   "Dive, Dive! (2)",
+   "Spellcrafting - The Clothes Make the Troll",
+   "[Journey] Off with Their Heads"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39417",
+  "name": "Recruit's Spry Starklaedar Jerkin",
+  "realm": "Midgard",
+  "live_id": 39417,
+  "quests": [
+   "Tracks in the Snow (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39418",
+  "name": "Recruit's Padded Vest",
+  "realm": "Midgard",
+  "live_id": 39418,
+  "quests": [
+   "Tracks in the Snow (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv41920",
+  "name": "Recruit's Round Shield",
+  "realm": "Albion",
+  "live_id": 41920,
+  "quests": [
+   "So This is Cotswold (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv41978",
+  "name": "Recruit's Round Shield",
+  "realm": "Midgard",
+  "live_id": 41978,
+  "quests": [
+   "The State of Mularn (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39429",
+  "name": "Recruit's Burly Cruaigh Boots",
+  "realm": "Hibernia",
+  "live_id": 39429,
+  "quests": [
+   "Youth Gone Wild (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39430",
+  "name": "Recruit's Empathic Cruaigh Boots",
+  "realm": "Hibernia",
+  "live_id": 39430,
+  "quests": [
+   "Youth Gone Wild (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39431",
+  "name": "Recruit's Woven Boots",
+  "realm": "Hibernia",
+  "live_id": 39431,
+  "quests": [
+   "Youth Gone Wild (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63559",
+  "name": "Recruit's Woven Boots",
+  "realm": "Hibernia",
+  "live_id": 63559,
+  "quests": [
+   "Ending the Deadlock",
+   "Quell the invasion (3)",
+   "[Journey] Blackfang"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39432",
+  "name": "Recruit's Cailiocht Leggings",
+  "realm": "Hibernia",
+  "live_id": 39432,
+  "quests": [
+   "Taking The Pawns (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39433",
+  "name": "Recruit's Cruaigh Leggings",
+  "realm": "Hibernia",
+  "live_id": 39433,
+  "quests": [
+   "Taking The Pawns (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39435",
+  "name": "Recruit's Woven Pants",
+  "realm": "Hibernia",
+  "live_id": 39435,
+  "quests": [
+   "Taking The Pawns (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39436",
+  "name": "Recruit's Cailiocht Sleeves",
+  "realm": "Hibernia",
+  "live_id": 39436,
+  "quests": [
+   "Siabra Influences (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39437",
+  "name": "Recruit's Cruaigh Sleeves",
+  "realm": "Hibernia",
+  "live_id": 39437,
+  "quests": [
+   "Siabra Influences (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39439",
+  "name": "Recruit's Woven Sleeves",
+  "realm": "Hibernia",
+  "live_id": 39439,
+  "quests": [
+   "Siabra Influences (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63571",
+  "name": "Recruit's Woven Sleeves",
+  "realm": "Hibernia",
+  "live_id": 63571,
+  "quests": [
+   "A Run for Hides",
+   "Waste not, Want not (3)",
+   "[Journey] Invaders from Afar"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39440",
+  "name": "Recruit's Cailiocht Gauntlets",
+  "realm": "Hibernia",
+  "live_id": 39440,
+  "quests": [
+   "Trapping a Trapper (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39441",
+  "name": "Recruit's Empathic Cruaigh Gloves",
+  "realm": "Hibernia",
+  "live_id": 39441,
+  "quests": [
+   "Trapping a Trapper (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39442",
+  "name": "Recruit's Burly Cruaigh Gloves",
+  "realm": "Hibernia",
+  "live_id": 39442,
+  "quests": [
+   "Trapping a Trapper (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39443",
+  "name": "Recruit's Woven Gloves",
+  "realm": "Hibernia",
+  "live_id": 39443,
+  "quests": [
+   "Trapping a Trapper (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv59923",
+  "name": "Recruit's Woven Gloves",
+  "realm": "Hibernia",
+  "live_id": 59923,
+  "quests": [
+   "Dive, Dive! (3)",
+   "Spellcrafting - It's Magically Imbuing!",
+   "[Journey] Dispatch the Commander"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39450",
+  "name": "Recruit's Cailiocht Helm",
+  "realm": "Hibernia",
+  "live_id": 39450,
+  "quests": [
+   "Influencing the Innocent (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39451",
+  "name": "Recruit's Empathic Cruaigh Helm",
+  "realm": "Hibernia",
+  "live_id": 39451,
+  "quests": [
+   "Influencing the Innocent (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39452",
+  "name": "Recruit's Burly Cruaigh Helm",
+  "realm": "Hibernia",
+  "live_id": 39452,
+  "quests": [
+   "Influencing the Innocent (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39453",
+  "name": "Recruit's Woven Cap",
+  "realm": "Hibernia",
+  "live_id": 39453,
+  "quests": [
+   "Influencing the Innocent (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv59911",
+  "name": "Recruit's Woven Cap",
+  "realm": "Hibernia",
+  "live_id": 59911,
+  "quests": [
+   "A Crabby Nuisance (3)",
+   "Venting Spleen",
+   "[Journey] Annihilating Albion"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39490",
+  "name": "Recruit's Quilted Gloves of Insight",
+  "realm": "Albion",
+  "live_id": 39490,
+  "quests": [
+   "Evil Calls to Evil (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39491",
+  "name": "Recruit's Leather Gauntlets of Speed",
+  "realm": "Albion",
+  "live_id": 39491,
+  "quests": [
+   "Evil Calls to Evil (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39492",
+  "name": "Recruit's Leather Gauntlets of Faith",
+  "realm": "Albion",
+  "live_id": 39492,
+  "quests": [
+   "Evil Calls to Evil (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39495",
+  "name": "Recruit's Hardy Starklaedar Jerkin",
+  "realm": "Midgard",
+  "live_id": 39495,
+  "quests": [
+   "Tracks in the Snow (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39496",
+  "name": "Recruit's Wise Starklaedar Gloves",
+  "realm": "Midgard",
+  "live_id": 39496,
+  "quests": [
+   "It's a Sign (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39499",
+  "name": "Recruit's Wise Starklaedar Boots",
+  "realm": "Midgard",
+  "live_id": 39499,
+  "quests": [
+   "About Demons' Breach (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63550",
+  "name": "Recruit's Leather Boots",
+  "realm": "Albion",
+  "live_id": 63550,
+  "quests": [
+   "Quell the Invasion (1)",
+   "Your Mission, Should You Choose to Accept It...",
+   "[Journey] Blackfang"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63554",
+  "name": "Recruit's Leather Boots",
+  "realm": "Midgard",
+  "live_id": 63554,
+  "quests": [
+   "Quell the Invasion (2)",
+   "The Face of Chaos",
+   "[Journey] Blackfang"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63558",
+  "name": "Recruit's Leather Boots",
+  "realm": "Hibernia",
+  "live_id": 63558,
+  "quests": [
+   "Ending the Deadlock",
+   "Quell the invasion (3)",
+   "[Journey] Blackfang"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63549",
+  "name": "Recruit's Studded Boots",
+  "realm": "Albion",
+  "live_id": 63549,
+  "quests": [
+   "Quell the Invasion (1)",
+   "Your Mission, Should You Choose to Accept It...",
+   "[Journey] Blackfang"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63553",
+  "name": "Recruit's Studded Boots",
+  "realm": "Midgard",
+  "live_id": 63553,
+  "quests": [
+   "Quell the Invasion (2)",
+   "The Face of Chaos",
+   "[Journey] Blackfang"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63590",
+  "name": "Recruit's Leather Jerkin",
+  "realm": "Midgard",
+  "live_id": 63590,
+  "quests": [
+   "Learning Waypoints (2)",
+   "Roll the Bones",
+   "[Journey] Wild Boar Threat"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv41972",
+  "name": "Recruit's Studded Gauntlets of Brawn",
+  "realm": "Albion",
+  "live_id": 41972,
+  "quests": [
+   "Evil Calls to Evil (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv41993",
+  "name": "Recruit's Studded Gloves",
+  "realm": "Midgard",
+  "live_id": 41993,
+  "quests": [
+   "It's a Sign (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv59913",
+  "name": "Recruit's Studded Gloves",
+  "realm": "Albion",
+  "live_id": 59913,
+  "quests": [
+   "Dive, Dive! (1)",
+   "Reclaiming Caer Stamford",
+   "Spellcrafting - It's Magic You Can Keep!",
+   "[Journey] Dispatch the Commander"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv59917",
+  "name": "Recruit's Studded Gloves",
+  "realm": "Midgard",
+  "live_id": 59917,
+  "quests": [
+   "Dive, Dive! (2)",
+   "Spellcrafting - The Clothes Make the Troll",
+   "[Journey] Off with Their Heads"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49984",
+  "name": "Lost Crypt Britches",
+  "realm": "Hibernia",
+  "live_id": 49984,
+  "quests": [
+   "Lost in Oblivion (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49985",
+  "name": "Lost Crypt Leggings",
+  "realm": "Hibernia",
+  "live_id": 49985,
+  "quests": [
+   "Lost in Oblivion (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49986",
+  "name": "Lost Crypt Flecked Leggings",
+  "realm": "Hibernia",
+  "live_id": 49986,
+  "quests": [
+   "Lost in Oblivion (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49987",
+  "name": "Lost Crypt Scale Leggings",
+  "realm": "Hibernia",
+  "live_id": 49987,
+  "quests": [
+   "Lost in Oblivion (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49992",
+  "name": "Lost Britches of Nyttheim",
+  "realm": "Albion",
+  "live_id": 49992,
+  "quests": [
+   "Lost in the Dark"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49993",
+  "name": "Lost Leggings of Nyttheim",
+  "realm": "Albion",
+  "live_id": 49993,
+  "quests": [
+   "Lost in the Dark"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49994",
+  "name": "Lost Studded Leggings of Nyttheim",
+  "realm": "Albion",
+  "live_id": 49994,
+  "quests": [
+   "Lost in the Dark"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49995",
+  "name": "Lost Chain Leggings of Nyttheim",
+  "realm": "Albion",
+  "live_id": 49995,
+  "quests": [
+   "Lost in the Dark"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49996",
+  "name": "Lost Greaves of Nyttheim",
+  "realm": "Albion",
+  "live_id": 49996,
+  "quests": [
+   "Lost in the Dark"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50165",
+  "name": "Ulfwych Guardian's Robe",
+  "realm": "Albion",
+  "live_id": 50165,
+  "quests": [
+   "[Ulfwych] Hunting the Elder Fellwood"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50166",
+  "name": "Ulfwych Guardian's Sleeves",
+  "realm": "Albion",
+  "live_id": 50166,
+  "quests": [
+   "[Ulfwych] Hunting Urfgrat the Green"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50172",
+  "name": "Ulfwych Guardian's Sleeves",
+  "realm": "Albion",
+  "live_id": 50172,
+  "quests": [
+   "[Ulfwych] Hunting Urfgrat the Green"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50178",
+  "name": "Ulfwych Guardian's Sleeves",
+  "realm": "Albion",
+  "live_id": 50178,
+  "quests": [
+   "[Ulfwych] Hunting Urfgrat the Green"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50184",
+  "name": "Ulfwych Guardian's Sleeves",
+  "realm": "Albion",
+  "live_id": 50184,
+  "quests": [
+   "[Ulfwych] Hunting Urfgrat the Green"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50190",
+  "name": "Ulfwych Guardian's Sleeves",
+  "realm": "Albion",
+  "live_id": 50190,
+  "quests": [
+   "[Ulfwych] Hunting Urfgrat the Green"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50167",
+  "name": "Ulfwych Guardian's Leggings",
+  "realm": "Albion",
+  "live_id": 50167,
+  "quests": [
+   "[Ulfwych] Hunting the Arachnids"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50173",
+  "name": "Ulfwych Guardian's Leggings",
+  "realm": "Albion",
+  "live_id": 50173,
+  "quests": [
+   "[Ulfwych] Hunting the Arachnids"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50179",
+  "name": "Ulfwych Guardian's Leggings",
+  "realm": "Albion",
+  "live_id": 50179,
+  "quests": [
+   "[Ulfwych] Hunting the Arachnids"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50168",
+  "name": "Ulfwych Guardian's Cap",
+  "realm": "Albion",
+  "live_id": 50168,
+  "quests": [
+   "[Ulfwych] Ciraron Webweaver"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50169",
+  "name": "Ulfwych Guardian's Gloves",
+  "realm": "Albion",
+  "live_id": 50169,
+  "quests": [
+   "[Ulfwych] Preemptive Strike"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50175",
+  "name": "Ulfwych Guardian's Gloves",
+  "realm": "Albion",
+  "live_id": 50175,
+  "quests": [
+   "[Ulfwych] Preemptive Strike"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50181",
+  "name": "Ulfwych Guardian's Gloves",
+  "realm": "Albion",
+  "live_id": 50181,
+  "quests": [
+   "[Ulfwych] Preemptive Strike"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50187",
+  "name": "Ulfwych Guardian's Gloves",
+  "realm": "Albion",
+  "live_id": 50187,
+  "quests": [
+   "[Ulfwych] Preemptive Strike"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50193",
+  "name": "Ulfwych Guardian's Gloves",
+  "realm": "Albion",
+  "live_id": 50193,
+  "quests": [
+   "[Ulfwych] Preemptive Strike"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50170",
+  "name": "Ulfwych Guardian's Boots",
+  "realm": "Albion",
+  "live_id": 50170,
+  "quests": [
+   "[Ulfwych] Wood Ogre Rumors"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50176",
+  "name": "Ulfwych Guardian's Boots",
+  "realm": "Albion",
+  "live_id": 50176,
+  "quests": [
+   "[Ulfwych] Wood Ogre Rumors"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50182",
+  "name": "Ulfwych Guardian's Boots",
+  "realm": "Albion",
+  "live_id": 50182,
+  "quests": [
+   "[Ulfwych] Wood Ogre Rumors"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50188",
+  "name": "Ulfwych Guardian's Boots",
+  "realm": "Albion",
+  "live_id": 50188,
+  "quests": [
+   "[Ulfwych] Wood Ogre Rumors"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50171",
+  "name": "Ulfwych Guardian's Tunic",
+  "realm": "Albion",
+  "live_id": 50171,
+  "quests": [
+   "[Ulfwych] Hunting the Elder Fellwood"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50177",
+  "name": "Ulfwych Guardian's Tunic",
+  "realm": "Albion",
+  "live_id": 50177,
+  "quests": [
+   "[Ulfwych] Hunting the Elder Fellwood"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50174",
+  "name": "Ulfwych Guardian's Helmet",
+  "realm": "Albion",
+  "live_id": 50174,
+  "quests": [
+   "[Ulfwych] Ciraron Webweaver"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50180",
+  "name": "Ulfwych Guardian's Helmet",
+  "realm": "Albion",
+  "live_id": 50180,
+  "quests": [
+   "[Ulfwych] Ciraron Webweaver"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50183",
+  "name": "Ulfwych Guardian's Chestpiece",
+  "realm": "Albion",
+  "live_id": 50183,
+  "quests": [
+   "[Ulfwych] Hunting the Elder Fellwood"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50185",
+  "name": "Ulfwych Guardian's Chausses",
+  "realm": "Albion",
+  "live_id": 50185,
+  "quests": [
+   "[Ulfwych] Hunting the Arachnids"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50191",
+  "name": "Ulfwych Guardian's Chausses",
+  "realm": "Albion",
+  "live_id": 50191,
+  "quests": [
+   "[Ulfwych] Hunting the Arachnids"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50186",
+  "name": "Ulfwych Guardian's Helm",
+  "realm": "Albion",
+  "live_id": 50186,
+  "quests": [
+   "[Ulfwych] Ciraron Webweaver"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50192",
+  "name": "Ulfwych Guardian's Helm",
+  "realm": "Albion",
+  "live_id": 50192,
+  "quests": [
+   "[Ulfwych] Ciraron Webweaver"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50189",
+  "name": "Ulfwych Guardian's Chestplate",
+  "realm": "Albion",
+  "live_id": 50189,
+  "quests": [
+   "[Ulfwych] Hunting the Elder Fellwood"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50194",
+  "name": "Ulfwych Guardian's Greaves",
+  "realm": "Albion",
+  "live_id": 50194,
+  "quests": [
+   "[Ulfwych] Wood Ogre Rumors"
+  ],
+  "also_in_stores": [
+   "ALB4 - Hub3 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50341",
+  "name": "Audliten Guardian's Tunic",
+  "realm": "Midgard",
+  "live_id": 50341,
+  "quests": [
+   "[Audliten] Aquatic Threat"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50347",
+  "name": "Audliten Guardian's Tunic",
+  "realm": "Midgard",
+  "live_id": 50347,
+  "quests": [
+   "[Audliten] Aquatic Threat"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50353",
+  "name": "Audliten Guardian's Tunic",
+  "realm": "Midgard",
+  "live_id": 50353,
+  "quests": [
+   "[Audliten] Aquatic Threat"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50342",
+  "name": "Audliten Guardian's Sleeves",
+  "realm": "Midgard",
+  "live_id": 50342,
+  "quests": [
+   "[Audliten] Copious Striders"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50348",
+  "name": "Audliten Guardian's Sleeves",
+  "realm": "Midgard",
+  "live_id": 50348,
+  "quests": [
+   "[Audliten] Copious Striders"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50354",
+  "name": "Audliten Guardian's Sleeves",
+  "realm": "Midgard",
+  "live_id": 50354,
+  "quests": [
+   "[Audliten] Copious Striders"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50360",
+  "name": "Audliten Guardian's Sleeves",
+  "realm": "Midgard",
+  "live_id": 50360,
+  "quests": [
+   "[Audliten] Copious Striders"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50343",
+  "name": "Audliten Guardian's Leggings",
+  "realm": "Midgard",
+  "live_id": 50343,
+  "quests": [
+   "[Audliten] Teaching Them a Lesson"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50349",
+  "name": "Audliten Guardian's Leggings",
+  "realm": "Midgard",
+  "live_id": 50349,
+  "quests": [
+   "[Audliten] Teaching Them a Lesson"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50355",
+  "name": "Audliten Guardian's Leggings",
+  "realm": "Midgard",
+  "live_id": 50355,
+  "quests": [
+   "[Audliten] Teaching Them a Lesson"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50344",
+  "name": "Audliten Guardian's Cap",
+  "realm": "Midgard",
+  "live_id": 50344,
+  "quests": [
+   "[Audliten] Needful Things"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50345",
+  "name": "Audliten Guardian's Gloves",
+  "realm": "Midgard",
+  "live_id": 50345,
+  "quests": [
+   "[Audliten] Hunter's Companion"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50351",
+  "name": "Audliten Guardian's Gloves",
+  "realm": "Midgard",
+  "live_id": 50351,
+  "quests": [
+   "[Audliten] Hunter's Companion"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50357",
+  "name": "Audliten Guardian's Gloves",
+  "realm": "Midgard",
+  "live_id": 50357,
+  "quests": [
+   "[Audliten] Hunter's Companion"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50363",
+  "name": "Audliten Guardian's Gloves",
+  "realm": "Midgard",
+  "live_id": 50363,
+  "quests": [
+   "[Audliten] Hunter's Companion"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50346",
+  "name": "Audliten Guardian's Boots",
+  "realm": "Midgard",
+  "live_id": 50346,
+  "quests": [
+   "[Audliten] Raiding the Raiders"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50352",
+  "name": "Audliten Guardian's Boots",
+  "realm": "Midgard",
+  "live_id": 50352,
+  "quests": [
+   "[Audliten] Raiding the Raiders"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50358",
+  "name": "Audliten Guardian's Boots",
+  "realm": "Midgard",
+  "live_id": 50358,
+  "quests": [
+   "[Audliten] Raiding the Raiders"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50364",
+  "name": "Audliten Guardian's Boots",
+  "realm": "Midgard",
+  "live_id": 50364,
+  "quests": [
+   "[Audliten] Raiding the Raiders"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50350",
+  "name": "Audliten Guardian's Helmet",
+  "realm": "Midgard",
+  "live_id": 50350,
+  "quests": [
+   "[Audliten] Needful Things"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50356",
+  "name": "Audliten Guardian's Helmet",
+  "realm": "Midgard",
+  "live_id": 50356,
+  "quests": [
+   "[Audliten] Needful Things"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50359",
+  "name": "Audliten Guardian's Chestpiece",
+  "realm": "Midgard",
+  "live_id": 50359,
+  "quests": [
+   "[Audliten] Aquatic Threat"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50361",
+  "name": "Audliten Guardian's Chausses",
+  "realm": "Midgard",
+  "live_id": 50361,
+  "quests": [
+   "[Audliten] Teaching Them a Lesson"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50362",
+  "name": "Audliten Guardian's Helm",
+  "realm": "Midgard",
+  "live_id": 50362,
+  "quests": [
+   "[Audliten] Needful Things"
+  ],
+  "also_in_stores": [
+   "MID4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50378",
+  "name": "Ardagh Guardian's Robe",
+  "realm": "Hibernia",
+  "live_id": 50378,
+  "quests": [
+   "[Ardagh] Raiding the Raiders"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50379",
+  "name": "Ardagh Guardian's Sleeves",
+  "realm": "Hibernia",
+  "live_id": 50379,
+  "quests": [
+   "[Ardagh] Liquidate the Lizards"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50385",
+  "name": "Ardagh Guardian's Sleeves",
+  "realm": "Hibernia",
+  "live_id": 50385,
+  "quests": [
+   "[Ardagh] Liquidate the Lizards"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50391",
+  "name": "Ardagh Guardian's Sleeves",
+  "realm": "Hibernia",
+  "live_id": 50391,
+  "quests": [
+   "[Ardagh] Liquidate the Lizards"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50519",
+  "name": "Ardagh Guardian's Sleeves",
+  "realm": "Hibernia",
+  "live_id": 50519,
+  "quests": [
+   "[Ardagh] Liquidate the Lizards"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50380",
+  "name": "Ardagh Guardian's Leggings",
+  "realm": "Hibernia",
+  "live_id": 50380,
+  "quests": [
+   "[Ardagh] Woods of my Youth"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50386",
+  "name": "Ardagh Guardian's Leggings",
+  "realm": "Hibernia",
+  "live_id": 50386,
+  "quests": [
+   "[Ardagh] Woods of my Youth"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50392",
+  "name": "Ardagh Guardian's Leggings",
+  "realm": "Hibernia",
+  "live_id": 50392,
+  "quests": [
+   "[Ardagh] Woods of my Youth"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50381",
+  "name": "Ardagh Guardian's Cap",
+  "realm": "Hibernia",
+  "live_id": 50381,
+  "quests": [
+   "[Ardagh] Glom's Gloom"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50382",
+  "name": "Ardagh Guardian's Gloves",
+  "realm": "Hibernia",
+  "live_id": 50382,
+  "quests": [
+   "[Ardagh] Battlegrounds: Return to Thidranki (3)",
+   "[Ardagh] Battlegrounds: Veiled Threat"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50388",
+  "name": "Ardagh Guardian's Gloves",
+  "realm": "Hibernia",
+  "live_id": 50388,
+  "quests": [
+   "[Ardagh] Battlegrounds: Return to Thidranki (3)",
+   "[Ardagh] Battlegrounds: Veiled Threat"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50516",
+  "name": "Ardagh Guardian's Gloves",
+  "realm": "Hibernia",
+  "live_id": 50516,
+  "quests": [
+   "[Ardagh] Battlegrounds: Return to Thidranki (3)",
+   "[Ardagh] Battlegrounds: Veiled Threat"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50522",
+  "name": "Ardagh Guardian's Gloves",
+  "realm": "Hibernia",
+  "live_id": 50522,
+  "quests": [
+   "[Ardagh] Battlegrounds: Return to Thidranki (3)",
+   "[Ardagh] Battlegrounds: Veiled Threat"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50383",
+  "name": "Ardagh Guardian's Boots",
+  "realm": "Hibernia",
+  "live_id": 50383,
+  "quests": [
+   "[Ardagh] Shipwrecked!"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50389",
+  "name": "Ardagh Guardian's Boots",
+  "realm": "Hibernia",
+  "live_id": 50389,
+  "quests": [
+   "[Ardagh] Shipwrecked!"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50517",
+  "name": "Ardagh Guardian's Boots",
+  "realm": "Hibernia",
+  "live_id": 50517,
+  "quests": [
+   "[Ardagh] Shipwrecked!"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50523",
+  "name": "Ardagh Guardian's Boots",
+  "realm": "Hibernia",
+  "live_id": 50523,
+  "quests": [
+   "[Ardagh] Shipwrecked!"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50384",
+  "name": "Ardagh Guardian's Tunic",
+  "realm": "Hibernia",
+  "live_id": 50384,
+  "quests": [
+   "[Ardagh] Raiding the Raiders"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50390",
+  "name": "Ardagh Guardian's Tunic",
+  "realm": "Hibernia",
+  "live_id": 50390,
+  "quests": [
+   "[Ardagh] Raiding the Raiders"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50387",
+  "name": "Ardagh Guardian's Helmet",
+  "realm": "Hibernia",
+  "live_id": 50387,
+  "quests": [
+   "[Ardagh] Glom's Gloom"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50393",
+  "name": "Ardagh Guardian's Helmet",
+  "realm": "Hibernia",
+  "live_id": 50393,
+  "quests": [
+   "[Ardagh] Glom's Gloom"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50518",
+  "name": "Ardagh Guardian's Chestpiece",
+  "realm": "Hibernia",
+  "live_id": 50518,
+  "quests": [
+   "[Ardagh] Raiding the Raiders"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50520",
+  "name": "Ardagh Guardian's Chausses",
+  "realm": "Hibernia",
+  "live_id": 50520,
+  "quests": [
+   "[Ardagh] Woods of my Youth"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50521",
+  "name": "Ardagh Guardian's Helm",
+  "realm": "Hibernia",
+  "live_id": 50521,
+  "quests": [
+   "[Ardagh] Glom's Gloom"
+  ],
+  "also_in_stores": [
+   "HIB4 - Hub3 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50698",
+  "name": "Station Champion's Robe",
+  "realm": "Albion",
+  "live_id": 50698,
+  "quests": [
+   "[Lethantis] Simulacrum's Anger"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50699",
+  "name": "Station Champion's Sleeves",
+  "realm": "Albion",
+  "live_id": 50699,
+  "quests": [
+   "[Lethantis] Large and in Charge"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50705",
+  "name": "Station Champion's Sleeves",
+  "realm": "Albion",
+  "live_id": 50705,
+  "quests": [
+   "[Lethantis] Large and in Charge"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50711",
+  "name": "Station Champion's Sleeves",
+  "realm": "Albion",
+  "live_id": 50711,
+  "quests": [
+   "[Lethantis] Large and in Charge"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50717",
+  "name": "Station Champion's Sleeves",
+  "realm": "Albion",
+  "live_id": 50717,
+  "quests": [
+   "[Lethantis] Large and in Charge"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50723",
+  "name": "Station Champion's Sleeves",
+  "realm": "Albion",
+  "live_id": 50723,
+  "quests": [
+   "[Lethantis] Large and in Charge"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50700",
+  "name": "Station Champion's Leggings",
+  "realm": "Albion",
+  "live_id": 50700,
+  "quests": [
+   "[Lethantis] Simulacrum's Rage"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50706",
+  "name": "Station Champion's Leggings",
+  "realm": "Albion",
+  "live_id": 50706,
+  "quests": [
+   "[Lethantis] Simulacrum's Rage"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50712",
+  "name": "Station Champion's Leggings",
+  "realm": "Albion",
+  "live_id": 50712,
+  "quests": [
+   "[Lethantis] Simulacrum's Rage"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50701",
+  "name": "Station Champion's Cap",
+  "realm": "Albion",
+  "live_id": 50701,
+  "quests": [
+   "[Lethantis] Wild Stew"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50702",
+  "name": "Station Champion's Gloves",
+  "realm": "Albion",
+  "live_id": 50702,
+  "quests": [
+   "[Lethantis] Olorustos' End"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50708",
+  "name": "Station Champion's Gloves",
+  "realm": "Albion",
+  "live_id": 50708,
+  "quests": [
+   "[Lethantis] Olorustos' End"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50714",
+  "name": "Station Champion's Gloves",
+  "realm": "Albion",
+  "live_id": 50714,
+  "quests": [
+   "[Lethantis] Olorustos' End"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50720",
+  "name": "Station Champion's Gloves",
+  "realm": "Albion",
+  "live_id": 50720,
+  "quests": [
+   "[Lethantis] Olorustos' End"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50726",
+  "name": "Station Champion's Gloves",
+  "realm": "Albion",
+  "live_id": 50726,
+  "quests": [
+   "[Lethantis] Olorustos' End"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50703",
+  "name": "Station Champion's Boots",
+  "realm": "Albion",
+  "live_id": 50703,
+  "quests": [
+   "[Lethantis] A Guard's Dream"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50709",
+  "name": "Station Champion's Boots",
+  "realm": "Albion",
+  "live_id": 50709,
+  "quests": [
+   "[Lethantis] A Guard's Dream"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50715",
+  "name": "Station Champion's Boots",
+  "realm": "Albion",
+  "live_id": 50715,
+  "quests": [
+   "[Lethantis] A Guard's Dream"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50721",
+  "name": "Station Champion's Boots",
+  "realm": "Albion",
+  "live_id": 50721,
+  "quests": [
+   "[Lethantis] A Guard's Dream"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50704",
+  "name": "Station Champion's Tunic",
+  "realm": "Albion",
+  "live_id": 50704,
+  "quests": [
+   "[Lethantis] Simulacrum's Anger"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50710",
+  "name": "Station Champion's Tunic",
+  "realm": "Albion",
+  "live_id": 50710,
+  "quests": [
+   "[Lethantis] Simulacrum's Anger"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50707",
+  "name": "Station Champion's Helmet",
+  "realm": "Albion",
+  "live_id": 50707,
+  "quests": [
+   "[Lethantis] Wild Stew"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50713",
+  "name": "Station Champion's Helmet",
+  "realm": "Albion",
+  "live_id": 50713,
+  "quests": [
+   "[Lethantis] Wild Stew"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50716",
+  "name": "Station Champion's Chestpiece",
+  "realm": "Albion",
+  "live_id": 50716,
+  "quests": [
+   "[Lethantis] Simulacrum's Anger"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50718",
+  "name": "Station Champion's Chausses",
+  "realm": "Albion",
+  "live_id": 50718,
+  "quests": [
+   "[Lethantis] Simulacrum's Rage"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50724",
+  "name": "Station Champion's Chausses",
+  "realm": "Albion",
+  "live_id": 50724,
+  "quests": [
+   "[Lethantis] Simulacrum's Rage"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50719",
+  "name": "Station Champion's Helm",
+  "realm": "Albion",
+  "live_id": 50719,
+  "quests": [
+   "[Lethantis] Wild Stew"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50725",
+  "name": "Station Champion's Helm",
+  "realm": "Albion",
+  "live_id": 50725,
+  "quests": [
+   "[Lethantis] Wild Stew"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50722",
+  "name": "Station Champion's Chestplate",
+  "realm": "Albion",
+  "live_id": 50722,
+  "quests": [
+   "[Lethantis] Simulacrum's Anger"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50727",
+  "name": "Station Champion's Greaves",
+  "realm": "Albion",
+  "live_id": 50727,
+  "quests": [
+   "[Lethantis] A Guard's Dream"
+  ],
+  "also_in_stores": [
+   "ALB5 - Hub 4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50747",
+  "name": "Huginfel Champion's Tunic",
+  "realm": "Midgard",
+  "live_id": 50747,
+  "quests": [
+   "[Huginfel] Thora's Winter Stew"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50753",
+  "name": "Huginfel Champion's Tunic",
+  "realm": "Midgard",
+  "live_id": 50753,
+  "quests": [
+   "[Huginfel] Thora's Winter Stew"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50759",
+  "name": "Huginfel Champion's Tunic",
+  "realm": "Midgard",
+  "live_id": 50759,
+  "quests": [
+   "[Huginfel] Thora's Winter Stew"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50748",
+  "name": "Huginfel Champion's Sleeves",
+  "realm": "Midgard",
+  "live_id": 50748,
+  "quests": [
+   "[Huginfel] The Hunter Becomes the Prey"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50754",
+  "name": "Huginfel Champion's Sleeves",
+  "realm": "Midgard",
+  "live_id": 50754,
+  "quests": [
+   "[Huginfel] The Hunter Becomes the Prey"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50760",
+  "name": "Huginfel Champion's Sleeves",
+  "realm": "Midgard",
+  "live_id": 50760,
+  "quests": [
+   "[Huginfel] The Hunter Becomes the Prey"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50766",
+  "name": "Huginfel Champion's Sleeves",
+  "realm": "Midgard",
+  "live_id": 50766,
+  "quests": [
+   "[Huginfel] The Hunter Becomes the Prey"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50749",
+  "name": "Huginfel Champion's Leggings",
+  "realm": "Midgard",
+  "live_id": 50749,
+  "quests": [
+   "[Huginfel] Hook, Line, and Snakes?"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50755",
+  "name": "Huginfel Champion's Leggings",
+  "realm": "Midgard",
+  "live_id": 50755,
+  "quests": [
+   "[Huginfel] Hook, Line, and Snakes?"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50761",
+  "name": "Huginfel Champion's Leggings",
+  "realm": "Midgard",
+  "live_id": 50761,
+  "quests": [
+   "[Huginfel] Hook, Line, and Snakes?"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50750",
+  "name": "Huginfel Champion's Cap",
+  "realm": "Midgard",
+  "live_id": 50750,
+  "quests": [
+   "[Huginfel] Missing Livestock"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50751",
+  "name": "Huginfel Champion's Gloves",
+  "realm": "Midgard",
+  "live_id": 50751,
+  "quests": [
+   "[Huginfel] Striking Back"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50757",
+  "name": "Huginfel Champion's Gloves",
+  "realm": "Midgard",
+  "live_id": 50757,
+  "quests": [
+   "[Huginfel] Striking Back"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50763",
+  "name": "Huginfel Champion's Gloves",
+  "realm": "Midgard",
+  "live_id": 50763,
+  "quests": [
+   "[Huginfel] Striking Back"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50769",
+  "name": "Huginfel Champion's Gloves",
+  "realm": "Midgard",
+  "live_id": 50769,
+  "quests": [
+   "[Huginfel] Striking Back"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50752",
+  "name": "Huginfel Champion's Boots",
+  "realm": "Midgard",
+  "live_id": 50752,
+  "quests": [
+   "[Huginfel] A Glamorous Death"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50758",
+  "name": "Huginfel Champion's Boots",
+  "realm": "Midgard",
+  "live_id": 50758,
+  "quests": [
+   "[Huginfel] A Glamorous Death"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50764",
+  "name": "Huginfel Champion's Boots",
+  "realm": "Midgard",
+  "live_id": 50764,
+  "quests": [
+   "[Huginfel] A Glamorous Death"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50770",
+  "name": "Huginfel Champion's Boots",
+  "realm": "Midgard",
+  "live_id": 50770,
+  "quests": [
+   "[Huginfel] A Glamorous Death"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50756",
+  "name": "Huginfel Champion's Helmet",
+  "realm": "Midgard",
+  "live_id": 50756,
+  "quests": [
+   "[Huginfel] Missing Livestock"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50762",
+  "name": "Huginfel Champion's Helmet",
+  "realm": "Midgard",
+  "live_id": 50762,
+  "quests": [
+   "[Huginfel] Missing Livestock"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50765",
+  "name": "Huginfel Champion's Chestpiece",
+  "realm": "Midgard",
+  "live_id": 50765,
+  "quests": [
+   "[Huginfel] Thora's Winter Stew"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50767",
+  "name": "Huginfel Champion's Chausses",
+  "realm": "Midgard",
+  "live_id": 50767,
+  "quests": [
+   "[Huginfel] Hook, Line, and Snakes?"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50768",
+  "name": "Huginfel Champion's Helm",
+  "realm": "Midgard",
+  "live_id": 50768,
+  "quests": [
+   "[Huginfel] Missing Livestock"
+  ],
+  "also_in_stores": [
+   "MID5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50784",
+  "name": "Howth Champion's Robe",
+  "realm": "Hibernia",
+  "live_id": 50784,
+  "quests": [
+   "[Howth] I'm Terribly Sorry to Badger You"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50785",
+  "name": "Howth Champion's Sleeves",
+  "realm": "Hibernia",
+  "live_id": 50785,
+  "quests": [
+   "[Howth] Extinguishing Evil"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50791",
+  "name": "Howth Champion's Sleeves",
+  "realm": "Hibernia",
+  "live_id": 50791,
+  "quests": [
+   "[Howth] Extinguishing Evil"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50797",
+  "name": "Howth Champion's Sleeves",
+  "realm": "Hibernia",
+  "live_id": 50797,
+  "quests": [
+   "[Howth] Extinguishing Evil"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50803",
+  "name": "Howth Champion's Sleeves",
+  "realm": "Hibernia",
+  "live_id": 50803,
+  "quests": [
+   "[Howth] Extinguishing Evil"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50786",
+  "name": "Howth Champion's Leggings",
+  "realm": "Hibernia",
+  "live_id": 50786,
+  "quests": [
+   "[Howth] A Bolstered Defense"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50792",
+  "name": "Howth Champion's Leggings",
+  "realm": "Hibernia",
+  "live_id": 50792,
+  "quests": [
+   "[Howth] A Bolstered Defense"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50798",
+  "name": "Howth Champion's Leggings",
+  "realm": "Hibernia",
+  "live_id": 50798,
+  "quests": [
+   "[Howth] A Bolstered Defense"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50787",
+  "name": "Howth Champion's Cap",
+  "realm": "Hibernia",
+  "live_id": 50787,
+  "quests": [
+   "[Howth] I Miss My Mido"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50788",
+  "name": "Howth Champion's Gloves",
+  "realm": "Hibernia",
+  "live_id": 50788,
+  "quests": [
+   "[Howth] Minor Threat"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50794",
+  "name": "Howth Champion's Gloves",
+  "realm": "Hibernia",
+  "live_id": 50794,
+  "quests": [
+   "[Howth] Minor Threat"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50800",
+  "name": "Howth Champion's Gloves",
+  "realm": "Hibernia",
+  "live_id": 50800,
+  "quests": [
+   "[Howth] Minor Threat"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50806",
+  "name": "Howth Champion's Gloves",
+  "realm": "Hibernia",
+  "live_id": 50806,
+  "quests": [
+   "[Howth] Minor Threat"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50789",
+  "name": "Howth Champion's Boots",
+  "realm": "Hibernia",
+  "live_id": 50789,
+  "quests": [
+   "[Howth] The Lucradan Hoard"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50795",
+  "name": "Howth Champion's Boots",
+  "realm": "Hibernia",
+  "live_id": 50795,
+  "quests": [
+   "[Howth] The Lucradan Hoard"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50801",
+  "name": "Howth Champion's Boots",
+  "realm": "Hibernia",
+  "live_id": 50801,
+  "quests": [
+   "[Howth] The Lucradan Hoard"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50807",
+  "name": "Howth Champion's Boots",
+  "realm": "Hibernia",
+  "live_id": 50807,
+  "quests": [
+   "[Howth] The Lucradan Hoard"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50790",
+  "name": "Howth Champion's Tunic",
+  "realm": "Hibernia",
+  "live_id": 50790,
+  "quests": [
+   "[Howth] I'm Terribly Sorry to Badger You"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50796",
+  "name": "Howth Champion's Tunic",
+  "realm": "Hibernia",
+  "live_id": 50796,
+  "quests": [
+   "[Howth] I'm Terribly Sorry to Badger You"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50793",
+  "name": "Howth Champion's Helmet",
+  "realm": "Hibernia",
+  "live_id": 50793,
+  "quests": [
+   "[Howth] I Miss My Mido"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50799",
+  "name": "Howth Champion's Helmet",
+  "realm": "Hibernia",
+  "live_id": 50799,
+  "quests": [
+   "[Howth] I Miss My Mido"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50802",
+  "name": "Howth Champion's Chestpiece",
+  "realm": "Hibernia",
+  "live_id": 50802,
+  "quests": [
+   "[Howth] I'm Terribly Sorry to Badger You"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50804",
+  "name": "Howth Champion's Chausses",
+  "realm": "Hibernia",
+  "live_id": 50804,
+  "quests": [
+   "[Howth] A Bolstered Defense"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50805",
+  "name": "Howth Champion's Helm",
+  "realm": "Hibernia",
+  "live_id": 50805,
+  "quests": [
+   "[Howth] I Miss My Mido"
+  ],
+  "also_in_stores": [
+   "HIB5 - Hub4 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51042",
+  "name": "Fort Atla Sentinel's Tunic",
+  "realm": "Midgard",
+  "live_id": 51042,
+  "quests": [
+   "[Fort Atla] Uninvited Guests"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51048",
+  "name": "Fort Atla Sentinel's Tunic",
+  "realm": "Midgard",
+  "live_id": 51048,
+  "quests": [
+   "[Fort Atla] Uninvited Guests"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51054",
+  "name": "Fort Atla Sentinel's Tunic",
+  "realm": "Midgard",
+  "live_id": 51054,
+  "quests": [
+   "[Fort Atla] Uninvited Guests"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51043",
+  "name": "Fort Atla Sentinel's Sleeves",
+  "realm": "Midgard",
+  "live_id": 51043,
+  "quests": [
+   "[Fort Atla] Battlegrounds: Assassin Within Our Ranks"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51049",
+  "name": "Fort Atla Sentinel's Sleeves",
+  "realm": "Midgard",
+  "live_id": 51049,
+  "quests": [
+   "[Fort Atla] Battlegrounds: Assassin Within Our Ranks"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51055",
+  "name": "Fort Atla Sentinel's Sleeves",
+  "realm": "Midgard",
+  "live_id": 51055,
+  "quests": [
+   "[Fort Atla] Battlegrounds: Assassin Within Our Ranks"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51061",
+  "name": "Fort Atla Sentinel's Sleeves",
+  "realm": "Midgard",
+  "live_id": 51061,
+  "quests": [
+   "[Fort Atla] Battlegrounds: Assassin Within Our Ranks"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51044",
+  "name": "Fort Atla Sentinel's Leggings",
+  "realm": "Midgard",
+  "live_id": 51044,
+  "quests": [
+   "[Fort Atla] A Good Night's Rest"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51050",
+  "name": "Fort Atla Sentinel's Leggings",
+  "realm": "Midgard",
+  "live_id": 51050,
+  "quests": [
+   "[Fort Atla] A Good Night's Rest"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51056",
+  "name": "Fort Atla Sentinel's Leggings",
+  "realm": "Midgard",
+  "live_id": 51056,
+  "quests": [
+   "[Fort Atla] A Good Night's Rest"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51045",
+  "name": "Fort Atla Sentinel's Cap",
+  "realm": "Midgard",
+  "live_id": 51045,
+  "quests": [
+   "[Fort Atla] Eye of the Beholder"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51046",
+  "name": "Fort Atla Sentinel's Gloves",
+  "realm": "Midgard",
+  "live_id": 51046,
+  "quests": [
+   "[Fort Atla] Sharktooth"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51052",
+  "name": "Fort Atla Sentinel's Gloves",
+  "realm": "Midgard",
+  "live_id": 51052,
+  "quests": [
+   "[Fort Atla] Sharktooth"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51058",
+  "name": "Fort Atla Sentinel's Gloves",
+  "realm": "Midgard",
+  "live_id": 51058,
+  "quests": [
+   "[Fort Atla] Sharktooth"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51064",
+  "name": "Fort Atla Sentinel's Gloves",
+  "realm": "Midgard",
+  "live_id": 51064,
+  "quests": [
+   "[Fort Atla] Sharktooth"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51047",
+  "name": "Fort Atla Sentinel's Boots",
+  "realm": "Midgard",
+  "live_id": 51047,
+  "quests": [
+   "[Fort Atla] A Foreign Affair"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51053",
+  "name": "Fort Atla Sentinel's Boots",
+  "realm": "Midgard",
+  "live_id": 51053,
+  "quests": [
+   "[Fort Atla] A Foreign Affair"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51059",
+  "name": "Fort Atla Sentinel's Boots",
+  "realm": "Midgard",
+  "live_id": 51059,
+  "quests": [
+   "[Fort Atla] A Foreign Affair"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51065",
+  "name": "Fort Atla Sentinel's Boots",
+  "realm": "Midgard",
+  "live_id": 51065,
+  "quests": [
+   "[Fort Atla] A Foreign Affair"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51051",
+  "name": "Fort Atla Sentinel's Helmet",
+  "realm": "Midgard",
+  "live_id": 51051,
+  "quests": [
+   "[Fort Atla] Eye of the Beholder"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51057",
+  "name": "Fort Atla Sentinel's Helmet",
+  "realm": "Midgard",
+  "live_id": 51057,
+  "quests": [
+   "[Fort Atla] Eye of the Beholder"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51060",
+  "name": "Fort Atla Sentinel's Chestpiece",
+  "realm": "Midgard",
+  "live_id": 51060,
+  "quests": [
+   "[Fort Atla] Uninvited Guests"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51062",
+  "name": "Fort Atla Sentinel's Chausses",
+  "realm": "Midgard",
+  "live_id": 51062,
+  "quests": [
+   "[Fort Atla] A Good Night's Rest"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51063",
+  "name": "Fort Atla Sentinel's Helm",
+  "realm": "Midgard",
+  "live_id": 51063,
+  "quests": [
+   "[Fort Atla] Eye of the Beholder"
+  ],
+  "also_in_stores": [
+   "MID6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51079",
+  "name": "Connla Sentinel's Robe",
+  "realm": "Hibernia",
+  "live_id": 51079,
+  "quests": [
+   "[Connla] The Road to Daigean"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51080",
+  "name": "Connla Sentinel's Sleeves",
+  "realm": "Hibernia",
+  "live_id": 51080,
+  "quests": [
+   "[Connla] A Privateer's Legacy"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51086",
+  "name": "Connla Sentinel's Sleeves",
+  "realm": "Hibernia",
+  "live_id": 51086,
+  "quests": [
+   "[Connla] A Privateer's Legacy"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51092",
+  "name": "Connla Sentinel's Sleeves",
+  "realm": "Hibernia",
+  "live_id": 51092,
+  "quests": [
+   "[Connla] A Privateer's Legacy"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51098",
+  "name": "Connla Sentinel's Sleeves",
+  "realm": "Hibernia",
+  "live_id": 51098,
+  "quests": [
+   "[Connla] A Privateer's Legacy"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51081",
+  "name": "Connla Sentinel's Leggings",
+  "realm": "Hibernia",
+  "live_id": 51081,
+  "quests": [
+   "[Connla] Estuary Seaweed"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51087",
+  "name": "Connla Sentinel's Leggings",
+  "realm": "Hibernia",
+  "live_id": 51087,
+  "quests": [
+   "[Connla] Estuary Seaweed"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51093",
+  "name": "Connla Sentinel's Leggings",
+  "realm": "Hibernia",
+  "live_id": 51093,
+  "quests": [
+   "[Connla] Estuary Seaweed"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51082",
+  "name": "Connla Sentinel's Cap",
+  "realm": "Hibernia",
+  "live_id": 51082,
+  "quests": [
+   "[Connla] Murrough's Malady"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51083",
+  "name": "Connla Sentinel's Gloves",
+  "realm": "Hibernia",
+  "live_id": 51083,
+  "quests": [
+   "[Connla] The Devil's Mother"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51089",
+  "name": "Connla Sentinel's Gloves",
+  "realm": "Hibernia",
+  "live_id": 51089,
+  "quests": [
+   "[Connla] The Devil's Mother"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51095",
+  "name": "Connla Sentinel's Gloves",
+  "realm": "Hibernia",
+  "live_id": 51095,
+  "quests": [
+   "[Connla] The Devil's Mother"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51101",
+  "name": "Connla Sentinel's Gloves",
+  "realm": "Hibernia",
+  "live_id": 51101,
+  "quests": [
+   "[Connla] The Devil's Mother"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51084",
+  "name": "Connla Sentinel's Boots",
+  "realm": "Hibernia",
+  "live_id": 51084,
+  "quests": [
+   "[Connla] Blood of the Foul"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51090",
+  "name": "Connla Sentinel's Boots",
+  "realm": "Hibernia",
+  "live_id": 51090,
+  "quests": [
+   "[Connla] Blood of the Foul"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51096",
+  "name": "Connla Sentinel's Boots",
+  "realm": "Hibernia",
+  "live_id": 51096,
+  "quests": [
+   "[Connla] Blood of the Foul"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51102",
+  "name": "Connla Sentinel's Boots",
+  "realm": "Hibernia",
+  "live_id": 51102,
+  "quests": [
+   "[Connla] Blood of the Foul"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51085",
+  "name": "Connla Sentinel's Tunic",
+  "realm": "Hibernia",
+  "live_id": 51085,
+  "quests": [
+   "[Connla] The Road to Daigean"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51091",
+  "name": "Connla Sentinel's Tunic",
+  "realm": "Hibernia",
+  "live_id": 51091,
+  "quests": [
+   "[Connla] The Road to Daigean"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51088",
+  "name": "Connla Sentinel's Helmet",
+  "realm": "Hibernia",
+  "live_id": 51088,
+  "quests": [
+   "[Connla] Murrough's Malady"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51094",
+  "name": "Connla Sentinel's Helmet",
+  "realm": "Hibernia",
+  "live_id": 51094,
+  "quests": [
+   "[Connla] Murrough's Malady"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51097",
+  "name": "Connla Sentinel's Chestpiece",
+  "realm": "Hibernia",
+  "live_id": 51097,
+  "quests": [
+   "[Connla] The Road to Daigean"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51099",
+  "name": "Connla Sentinel's Chausses",
+  "realm": "Hibernia",
+  "live_id": 51099,
+  "quests": [
+   "[Connla] Estuary Seaweed"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv51100",
+  "name": "Connla Sentinel's Helm",
+  "realm": "Hibernia",
+  "live_id": 51100,
+  "quests": [
+   "[Connla] Murrough's Malady"
+  ],
+  "also_in_stores": [
+   "HIB6 - Hub5 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv59904",
+  "name": "Recruit's Chain Coif",
+  "realm": "Midgard",
+  "live_id": 59904,
+  "quests": [
+   "A Crabby Nuisance (2)",
+   "Back Scratching",
+   "[Journey] Eliminating the Celts"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63596",
+  "name": "Recruit's Chain Coif",
+  "realm": "Albion",
+  "live_id": 63596,
+  "quests": [
+   "A Crabby Nuisance (1)",
+   "Bear Hunter",
+   "[Journey] Getting Rid of the Norse"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63597",
+  "name": "Recruit's Studded Helm",
+  "realm": "Albion",
+  "live_id": 63597,
+  "quests": [
+   "A Crabby Nuisance (1)",
+   "Bear Hunter",
+   "[Journey] Getting Rid of the Norse"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv59906",
+  "name": "Recruit's Leather Helm",
+  "realm": "Midgard",
+  "live_id": 59906,
+  "quests": [
+   "A Crabby Nuisance (2)",
+   "Back Scratching",
+   "[Journey] Eliminating the Celts"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv59910",
+  "name": "Recruit's Leather Helm",
+  "realm": "Hibernia",
+  "live_id": 59910,
+  "quests": [
+   "A Crabby Nuisance (3)",
+   "Venting Spleen",
+   "[Journey] Annihilating Albion"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63598",
+  "name": "Recruit's Leather Helm",
+  "realm": "Albion",
+  "live_id": 63598,
+  "quests": [
+   "A Crabby Nuisance (1)",
+   "Bear Hunter",
+   "[Journey] Getting Rid of the Norse"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv59907",
+  "name": "Recruit's Padded Cap",
+  "realm": "Midgard",
+  "live_id": 59907,
+  "quests": [
+   "A Crabby Nuisance (2)",
+   "Back Scratching",
+   "[Journey] Eliminating the Celts"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv59908",
+  "name": "Recruit's Scale Helm",
+  "realm": "Hibernia",
+  "live_id": 59908,
+  "quests": [
+   "A Crabby Nuisance (3)",
+   "Venting Spleen",
+   "[Journey] Annihilating Albion"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv59909",
+  "name": "Recruit's Reinforced Helm",
+  "realm": "Hibernia",
+  "live_id": 59909,
+  "quests": [
+   "A Crabby Nuisance (3)",
+   "Venting Spleen",
+   "[Journey] Annihilating Albion"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv59912",
+  "name": "Recruit's Chain Gloves",
+  "realm": "Albion",
+  "live_id": 59912,
+  "quests": [
+   "Dive, Dive! (1)",
+   "Reclaiming Caer Stamford",
+   "Spellcrafting - It's Magic You Can Keep!",
+   "[Journey] Dispatch the Commander"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv59916",
+  "name": "Recruit's Chain Gloves",
+  "realm": "Midgard",
+  "live_id": 59916,
+  "quests": [
+   "Dive, Dive! (2)",
+   "Spellcrafting - The Clothes Make the Troll",
+   "[Journey] Off with Their Heads"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv59914",
+  "name": "Recruit's Leather Gloves",
+  "realm": "Albion",
+  "live_id": 59914,
+  "quests": [
+   "Dive, Dive! (1)",
+   "Reclaiming Caer Stamford",
+   "Spellcrafting - It's Magic You Can Keep!",
+   "[Journey] Dispatch the Commander"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv59918",
+  "name": "Recruit's Leather Gloves",
+  "realm": "Midgard",
+  "live_id": 59918,
+  "quests": [
+   "Dive, Dive! (2)",
+   "Spellcrafting - The Clothes Make the Troll",
+   "[Journey] Off with Their Heads"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv59922",
+  "name": "Recruit's Leather Gloves",
+  "realm": "Hibernia",
+  "live_id": 59922,
+  "quests": [
+   "Dive, Dive! (3)",
+   "Spellcrafting - It's Magically Imbuing!",
+   "[Journey] Dispatch the Commander"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv59920",
+  "name": "Recruit's Scale Gloves",
+  "realm": "Hibernia",
+  "live_id": 59920,
+  "quests": [
+   "Dive, Dive! (3)",
+   "Spellcrafting - It's Magically Imbuing!",
+   "[Journey] Dispatch the Commander"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv59921",
+  "name": "Recruit's Reinforced Gauntlets",
+  "realm": "Hibernia",
+  "live_id": 59921,
+  "quests": [
+   "Dive, Dive! (3)",
+   "Spellcrafting - It's Magically Imbuing!",
+   "[Journey] Dispatch the Commander"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv60088",
+  "name": "Bearhide Circlet",
+  "realm": "Albion",
+  "live_id": 60088,
+  "quests": [
+   "Andrew's Payment"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62370",
+  "name": "Cotswold Defender's Robe",
+  "realm": "Albion",
+  "live_id": 62370,
+  "quests": [
+   "[Cotswold] When Blood Speaks"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62371",
+  "name": "Cotswold Defender's Sleeves",
+  "realm": "Albion",
+  "live_id": 62371,
+  "quests": [
+   "[Cotswold] Ygwrch Gyrg"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62377",
+  "name": "Cotswold Defender's Sleeves",
+  "realm": "Albion",
+  "live_id": 62377,
+  "quests": [
+   "[Cotswold] Ygwrch Gyrg"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62383",
+  "name": "Cotswold Defender's Sleeves",
+  "realm": "Albion",
+  "live_id": 62383,
+  "quests": [
+   "[Cotswold] Ygwrch Gyrg"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62389",
+  "name": "Cotswold Defender's Sleeves",
+  "realm": "Albion",
+  "live_id": 62389,
+  "quests": [
+   "[Cotswold] Ygwrch Gyrg"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62395",
+  "name": "Cotswold Defender's Sleeves",
+  "realm": "Albion",
+  "live_id": 62395,
+  "quests": [
+   "[Cotswold] Ygwrch Gyrg"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62372",
+  "name": "Cotswold Defender's Leggings",
+  "realm": "Albion",
+  "live_id": 62372,
+  "quests": [
+   "[Cotswold] Banner Grab",
+   "[Cotswold] Vice",
+   "[Cotswold] Virtue"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62378",
+  "name": "Cotswold Defender's Leggings",
+  "realm": "Albion",
+  "live_id": 62378,
+  "quests": [
+   "[Cotswold] Banner Grab",
+   "[Cotswold] Vice",
+   "[Cotswold] Virtue"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62384",
+  "name": "Cotswold Defender's Leggings",
+  "realm": "Albion",
+  "live_id": 62384,
+  "quests": [
+   "[Cotswold] Banner Grab",
+   "[Cotswold] Vice",
+   "[Cotswold] Virtue"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62373",
+  "name": "Cotswold Defender's Cap",
+  "realm": "Albion",
+  "live_id": 62373,
+  "quests": [
+   "[Cotswold] Ending Recruitment"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62374",
+  "name": "Cotswold Defender's Gloves",
+  "realm": "Albion",
+  "live_id": 62374,
+  "quests": [
+   "[Cotswold] Can You Dig It?"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62380",
+  "name": "Cotswold Defender's Gloves",
+  "realm": "Albion",
+  "live_id": 62380,
+  "quests": [
+   "[Cotswold] Can You Dig It?"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62386",
+  "name": "Cotswold Defender's Gloves",
+  "realm": "Albion",
+  "live_id": 62386,
+  "quests": [
+   "[Cotswold] Can You Dig It?"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62392",
+  "name": "Cotswold Defender's Gloves",
+  "realm": "Albion",
+  "live_id": 62392,
+  "quests": [
+   "[Cotswold] Can You Dig It?"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62398",
+  "name": "Cotswold Defender's Gloves",
+  "realm": "Albion",
+  "live_id": 62398,
+  "quests": [
+   "[Cotswold] Can You Dig It?"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62375",
+  "name": "Cotswold Defender's Boots",
+  "realm": "Albion",
+  "live_id": 62375,
+  "quests": [
+   "[Cotswold] Star Fall"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62381",
+  "name": "Cotswold Defender's Boots",
+  "realm": "Albion",
+  "live_id": 62381,
+  "quests": [
+   "[Cotswold] Star Fall"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62387",
+  "name": "Cotswold Defender's Boots",
+  "realm": "Albion",
+  "live_id": 62387,
+  "quests": [
+   "[Cotswold] Star Fall"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62393",
+  "name": "Cotswold Defender's Boots",
+  "realm": "Albion",
+  "live_id": 62393,
+  "quests": [
+   "[Cotswold] Star Fall"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62376",
+  "name": "Cotswold Defender's Tunic",
+  "realm": "Albion",
+  "live_id": 62376,
+  "quests": [
+   "[Cotswold] When Blood Speaks"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62382",
+  "name": "Cotswold Defender's Tunic",
+  "realm": "Albion",
+  "live_id": 62382,
+  "quests": [
+   "[Cotswold] When Blood Speaks"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62379",
+  "name": "Cotswold Defender's Helmet",
+  "realm": "Albion",
+  "live_id": 62379,
+  "quests": [
+   "[Cotswold] Ending Recruitment"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62385",
+  "name": "Cotswold Defender's Helmet",
+  "realm": "Albion",
+  "live_id": 62385,
+  "quests": [
+   "[Cotswold] Ending Recruitment"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62388",
+  "name": "Cotswold Defender's Chestpiece",
+  "realm": "Albion",
+  "live_id": 62388,
+  "quests": [
+   "[Cotswold] When Blood Speaks"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62390",
+  "name": "Cotswold Defender's Chausses",
+  "realm": "Albion",
+  "live_id": 62390,
+  "quests": [
+   "[Cotswold] Banner Grab",
+   "[Cotswold] Vice",
+   "[Cotswold] Virtue"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62396",
+  "name": "Cotswold Defender's Chausses",
+  "realm": "Albion",
+  "live_id": 62396,
+  "quests": [
+   "[Cotswold] Banner Grab",
+   "[Cotswold] Vice",
+   "[Cotswold] Virtue"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62391",
+  "name": "Cotswold Defender's Helm",
+  "realm": "Albion",
+  "live_id": 62391,
+  "quests": [
+   "[Cotswold] Ending Recruitment"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62397",
+  "name": "Cotswold Defender's Helm",
+  "realm": "Albion",
+  "live_id": 62397,
+  "quests": [
+   "[Cotswold] Ending Recruitment"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62394",
+  "name": "Cotswold Defender's Chestplate",
+  "realm": "Albion",
+  "live_id": 62394,
+  "quests": [
+   "[Cotswold] When Blood Speaks"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62399",
+  "name": "Cotswold Defender's Greaves",
+  "realm": "Albion",
+  "live_id": 62399,
+  "quests": [
+   "[Cotswold] Star Fall"
+  ],
+  "also_in_stores": [
+   "ALB Hub2 - Hub1 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62481",
+  "name": "Mularn Defender's Tunic",
+  "realm": "Midgard",
+  "live_id": 62481,
+  "quests": [
+   "[Mularn] Uncovering the Threat"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62487",
+  "name": "Mularn Defender's Tunic",
+  "realm": "Midgard",
+  "live_id": 62487,
+  "quests": [
+   "[Mularn] Uncovering the Threat"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62493",
+  "name": "Mularn Defender's Tunic",
+  "realm": "Midgard",
+  "live_id": 62493,
+  "quests": [
+   "[Mularn] Uncovering the Threat"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62482",
+  "name": "Mularn Defender's Sleeves",
+  "realm": "Midgard",
+  "live_id": 62482,
+  "quests": [
+   "[Mularn] Vendo Matic"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62488",
+  "name": "Mularn Defender's Sleeves",
+  "realm": "Midgard",
+  "live_id": 62488,
+  "quests": [
+   "[Mularn] Vendo Matic"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62494",
+  "name": "Mularn Defender's Sleeves",
+  "realm": "Midgard",
+  "live_id": 62494,
+  "quests": [
+   "[Mularn] Vendo Matic"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62536",
+  "name": "Mularn Defender's Sleeves",
+  "realm": "Midgard",
+  "live_id": 62536,
+  "quests": [
+   "[Mularn] Vendo Matic"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62483",
+  "name": "Mularn Defender's Leggings",
+  "realm": "Midgard",
+  "live_id": 62483,
+  "quests": [
+   "[Mularn] Saving One's Integrity",
+   "[Mularn] The Price of Infamy"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62489",
+  "name": "Mularn Defender's Leggings",
+  "realm": "Midgard",
+  "live_id": 62489,
+  "quests": [
+   "[Mularn] Saving One's Integrity",
+   "[Mularn] The Price of Infamy"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62495",
+  "name": "Mularn Defender's Leggings",
+  "realm": "Midgard",
+  "live_id": 62495,
+  "quests": [
+   "[Mularn] Saving One's Integrity",
+   "[Mularn] The Price of Infamy"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62484",
+  "name": "Mularn Defender's Cap",
+  "realm": "Midgard",
+  "live_id": 62484,
+  "quests": [
+   "[Mularn] Not My Stein!"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62485",
+  "name": "Mularn Defender's Gloves",
+  "realm": "Midgard",
+  "live_id": 62485,
+  "quests": [
+   "[Mularn] Vendo Matic"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62491",
+  "name": "Mularn Defender's Gloves",
+  "realm": "Midgard",
+  "live_id": 62491,
+  "quests": [
+   "[Mularn] Vendo Matic"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62497",
+  "name": "Mularn Defender's Gloves",
+  "realm": "Midgard",
+  "live_id": 62497,
+  "quests": [
+   "[Mularn] Vendo Matic"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62604",
+  "name": "Mularn Defender's Gloves",
+  "realm": "Midgard",
+  "live_id": 62604,
+  "quests": [
+   "[Mularn] Vendo Matic"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62486",
+  "name": "Mularn Defender's Boots",
+  "realm": "Midgard",
+  "live_id": 62486,
+  "quests": [
+   "[Mularn] In Defense of Mularn"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62492",
+  "name": "Mularn Defender's Boots",
+  "realm": "Midgard",
+  "live_id": 62492,
+  "quests": [
+   "[Mularn] In Defense of Mularn"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62498",
+  "name": "Mularn Defender's Boots",
+  "realm": "Midgard",
+  "live_id": 62498,
+  "quests": [
+   "[Mularn] In Defense of Mularn"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62686",
+  "name": "Mularn Defender's Boots",
+  "realm": "Midgard",
+  "live_id": 62686,
+  "quests": [
+   "[Mularn] In Defense of Mularn"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62490",
+  "name": "Mularn Defender's Helmet",
+  "realm": "Midgard",
+  "live_id": 62490,
+  "quests": [
+   "[Mularn] Not My Stein!"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62496",
+  "name": "Mularn Defender's Helmet",
+  "realm": "Midgard",
+  "live_id": 62496,
+  "quests": [
+   "[Mularn] Not My Stein!"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62535",
+  "name": "Mularn Defender's Chestpiece",
+  "realm": "Midgard",
+  "live_id": 62535,
+  "quests": [
+   "[Mularn] Uncovering the Threat"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62537",
+  "name": "Mularn Defender's Chausses",
+  "realm": "Midgard",
+  "live_id": 62537,
+  "quests": [
+   "[Mularn] Saving One's Integrity",
+   "[Mularn] The Price of Infamy"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62538",
+  "name": "Mularn Defender's Helm",
+  "realm": "Midgard",
+  "live_id": 62538,
+  "quests": [
+   "[Mularn] Not My Stein!"
+  ],
+  "also_in_stores": [
+   "MID2 - Hub1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62699",
+  "name": "Mag Mell Defender's Robe",
+  "realm": "Hibernia",
+  "live_id": 62699,
+  "quests": [
+   "[Mag Mell] Trapping a Trapper"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62772",
+  "name": "Mag Mell Defender's Sleeves",
+  "realm": "Hibernia",
+  "live_id": 62772,
+  "quests": [
+   "[Mag Mell] Stones of Power"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62778",
+  "name": "Mag Mell Defender's Sleeves",
+  "realm": "Hibernia",
+  "live_id": 62778,
+  "quests": [
+   "[Mag Mell] Stones of Power"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62784",
+  "name": "Mag Mell Defender's Sleeves",
+  "realm": "Hibernia",
+  "live_id": 62784,
+  "quests": [
+   "[Mag Mell] Stones of Power"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62790",
+  "name": "Mag Mell Defender's Sleeves",
+  "realm": "Hibernia",
+  "live_id": 62790,
+  "quests": [
+   "[Mag Mell] Stones of Power"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62773",
+  "name": "Mag Mell Defender's Leggings",
+  "realm": "Hibernia",
+  "live_id": 62773,
+  "quests": [
+   "[Mag Mell] Loyal Subjects",
+   "[Mag Mell] Steal Away Before the Dawn",
+   "[Mag Mell] Way of the Thief"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62779",
+  "name": "Mag Mell Defender's Leggings",
+  "realm": "Hibernia",
+  "live_id": 62779,
+  "quests": [
+   "[Mag Mell] Loyal Subjects",
+   "[Mag Mell] Steal Away Before the Dawn",
+   "[Mag Mell] Way of the Thief"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62785",
+  "name": "Mag Mell Defender's Leggings",
+  "realm": "Hibernia",
+  "live_id": 62785,
+  "quests": [
+   "[Mag Mell] Loyal Subjects",
+   "[Mag Mell] Steal Away Before the Dawn",
+   "[Mag Mell] Way of the Thief"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62774",
+  "name": "Mag Mell Defender's Cap",
+  "realm": "Hibernia",
+  "live_id": 62774,
+  "quests": [
+   "Josson's Research",
+   "[Mag Mell] Magical Backlash (3)"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62775",
+  "name": "Mag Mell Defender's Gloves",
+  "realm": "Hibernia",
+  "live_id": 62775,
+  "quests": [
+   "Essence of the Undead (3)",
+   "[Mag Mell] A Pawn for a King"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62781",
+  "name": "Mag Mell Defender's Gloves",
+  "realm": "Hibernia",
+  "live_id": 62781,
+  "quests": [
+   "Essence of the Undead (3)",
+   "[Mag Mell] A Pawn for a King"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62787",
+  "name": "Mag Mell Defender's Gloves",
+  "realm": "Hibernia",
+  "live_id": 62787,
+  "quests": [
+   "Essence of the Undead (3)",
+   "[Mag Mell] A Pawn for a King"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62793",
+  "name": "Mag Mell Defender's Gloves",
+  "realm": "Hibernia",
+  "live_id": 62793,
+  "quests": [
+   "Essence of the Undead (3)",
+   "[Mag Mell] A Pawn for a King"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62776",
+  "name": "Mag Mell Defender's Boots",
+  "realm": "Hibernia",
+  "live_id": 62776,
+  "quests": [
+   "[Mag Mell] Raid!"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62782",
+  "name": "Mag Mell Defender's Boots",
+  "realm": "Hibernia",
+  "live_id": 62782,
+  "quests": [
+   "[Mag Mell] Raid!"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62788",
+  "name": "Mag Mell Defender's Boots",
+  "realm": "Hibernia",
+  "live_id": 62788,
+  "quests": [
+   "[Mag Mell] Raid!"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62794",
+  "name": "Mag Mell Defender's Boots",
+  "realm": "Hibernia",
+  "live_id": 62794,
+  "quests": [
+   "[Mag Mell] Raid!"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62777",
+  "name": "Mag Mell Defender's Tunic",
+  "realm": "Hibernia",
+  "live_id": 62777,
+  "quests": [
+   "[Mag Mell] Trapping a Trapper"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62783",
+  "name": "Mag Mell Defender's Tunic",
+  "realm": "Hibernia",
+  "live_id": 62783,
+  "quests": [
+   "[Mag Mell] Trapping a Trapper"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62780",
+  "name": "Mag Mell Defender's Helmet",
+  "realm": "Hibernia",
+  "live_id": 62780,
+  "quests": [
+   "Josson's Research",
+   "[Mag Mell] Magical Backlash (3)"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62786",
+  "name": "Mag Mell Defender's Helmet",
+  "realm": "Hibernia",
+  "live_id": 62786,
+  "quests": [
+   "Josson's Research",
+   "[Mag Mell] Magical Backlash (3)"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62789",
+  "name": "Mag Mell Defender's Chestpiece",
+  "realm": "Hibernia",
+  "live_id": 62789,
+  "quests": [
+   "[Mag Mell] Trapping a Trapper"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62791",
+  "name": "Mag Mell Defender's Chausses",
+  "realm": "Hibernia",
+  "live_id": 62791,
+  "quests": [
+   "[Mag Mell] Loyal Subjects",
+   "[Mag Mell] Steal Away Before the Dawn",
+   "[Mag Mell] Way of the Thief"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62792",
+  "name": "Mag Mell Defender's Helm",
+  "realm": "Hibernia",
+  "live_id": 62792,
+  "quests": [
+   "Josson's Research",
+   "[Mag Mell] Magical Backlash (3)"
+  ],
+  "also_in_stores": [
+   "HIB2 - Hub 1 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63352",
+  "name": "Prydwen Protector's Robe",
+  "realm": "Albion",
+  "live_id": 63352,
+  "quests": [
+   "[Prydwen] Report to Lady Prydwen"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63353",
+  "name": "Prydwen Protector's Sleeves",
+  "realm": "Albion",
+  "live_id": 63353,
+  "quests": [
+   "[Prydwen] Water Supply"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63359",
+  "name": "Prydwen Protector's Sleeves",
+  "realm": "Albion",
+  "live_id": 63359,
+  "quests": [
+   "[Prydwen] Water Supply"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63365",
+  "name": "Prydwen Protector's Sleeves",
+  "realm": "Albion",
+  "live_id": 63365,
+  "quests": [
+   "[Prydwen] Water Supply"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63371",
+  "name": "Prydwen Protector's Sleeves",
+  "realm": "Albion",
+  "live_id": 63371,
+  "quests": [
+   "[Prydwen] Water Supply"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63377",
+  "name": "Prydwen Protector's Sleeves",
+  "realm": "Albion",
+  "live_id": 63377,
+  "quests": [
+   "[Prydwen] Water Supply"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63354",
+  "name": "Prydwen Protector's Leggings",
+  "realm": "Albion",
+  "live_id": 63354,
+  "quests": [
+   "[Prydwen] Breaking the Bandits"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63360",
+  "name": "Prydwen Protector's Leggings",
+  "realm": "Albion",
+  "live_id": 63360,
+  "quests": [
+   "[Prydwen] Breaking the Bandits"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63366",
+  "name": "Prydwen Protector's Leggings",
+  "realm": "Albion",
+  "live_id": 63366,
+  "quests": [
+   "[Prydwen] Breaking the Bandits"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63355",
+  "name": "Prydwen Protector's Cap",
+  "realm": "Albion",
+  "live_id": 63355,
+  "quests": [
+   "[Prydwen] Rot Away"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63356",
+  "name": "Prydwen Protector's Gloves",
+  "realm": "Albion",
+  "live_id": 63356,
+  "quests": [
+   "[Prydwen] Waylay No More"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63362",
+  "name": "Prydwen Protector's Gloves",
+  "realm": "Albion",
+  "live_id": 63362,
+  "quests": [
+   "[Prydwen] Waylay No More"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63368",
+  "name": "Prydwen Protector's Gloves",
+  "realm": "Albion",
+  "live_id": 63368,
+  "quests": [
+   "[Prydwen] Waylay No More"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63374",
+  "name": "Prydwen Protector's Gloves",
+  "realm": "Albion",
+  "live_id": 63374,
+  "quests": [
+   "[Prydwen] Waylay No More"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63380",
+  "name": "Prydwen Protector's Gloves",
+  "realm": "Albion",
+  "live_id": 63380,
+  "quests": [
+   "[Prydwen] Waylay No More"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63357",
+  "name": "Prydwen Protector's Boots",
+  "realm": "Albion",
+  "live_id": 63357,
+  "quests": [
+   "[Prydwen] Learning from the Legion"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63363",
+  "name": "Prydwen Protector's Boots",
+  "realm": "Albion",
+  "live_id": 63363,
+  "quests": [
+   "[Prydwen] Learning from the Legion"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63369",
+  "name": "Prydwen Protector's Boots",
+  "realm": "Albion",
+  "live_id": 63369,
+  "quests": [
+   "[Prydwen] Learning from the Legion"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63375",
+  "name": "Prydwen Protector's Boots",
+  "realm": "Albion",
+  "live_id": 63375,
+  "quests": [
+   "[Prydwen] Learning from the Legion"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63358",
+  "name": "Prydwen Protector's Tunic",
+  "realm": "Albion",
+  "live_id": 63358,
+  "quests": [
+   "[Prydwen] Report to Lady Prydwen"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63364",
+  "name": "Prydwen Protector's Tunic",
+  "realm": "Albion",
+  "live_id": 63364,
+  "quests": [
+   "[Prydwen] Report to Lady Prydwen"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63361",
+  "name": "Prydwen Protector's Helmet",
+  "realm": "Albion",
+  "live_id": 63361,
+  "quests": [
+   "[Prydwen] Rot Away"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63367",
+  "name": "Prydwen Protector's Helmet",
+  "realm": "Albion",
+  "live_id": 63367,
+  "quests": [
+   "[Prydwen] Rot Away"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63370",
+  "name": "Prydwen Protector's Chestpiece",
+  "realm": "Albion",
+  "live_id": 63370,
+  "quests": [
+   "[Prydwen] Report to Lady Prydwen"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63372",
+  "name": "Prydwen Protector's Chausses",
+  "realm": "Albion",
+  "live_id": 63372,
+  "quests": [
+   "[Prydwen] Breaking the Bandits"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63378",
+  "name": "Prydwen Protector's Chausses",
+  "realm": "Albion",
+  "live_id": 63378,
+  "quests": [
+   "[Prydwen] Breaking the Bandits"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63373",
+  "name": "Prydwen Protector's Helm",
+  "realm": "Albion",
+  "live_id": 63373,
+  "quests": [
+   "[Prydwen] Rot Away"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63379",
+  "name": "Prydwen Protector's Helm",
+  "realm": "Albion",
+  "live_id": 63379,
+  "quests": [
+   "[Prydwen] Rot Away"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63376",
+  "name": "Prydwen Protector's Chestplate",
+  "realm": "Albion",
+  "live_id": 63376,
+  "quests": [
+   "[Prydwen] Report to Lady Prydwen"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63381",
+  "name": "Prydwen Protector's Greaves",
+  "realm": "Albion",
+  "live_id": 63381,
+  "quests": [
+   "[Prydwen] Learning from the Legion"
+  ],
+  "also_in_stores": [
+   "ALB Hub3 - Hub2 Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63495",
+  "name": "Fort Veldon Protector's Tunic",
+  "realm": "Midgard",
+  "live_id": 63495,
+  "quests": [
+   "[Veldon] Frost Wolf Menace"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63848",
+  "name": "Fort Veldon Protector's Tunic",
+  "realm": "Midgard",
+  "live_id": 63848,
+  "quests": [
+   "[Veldon] Frost Wolf Menace"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63899",
+  "name": "Fort Veldon Protector's Tunic",
+  "realm": "Midgard",
+  "live_id": 63899,
+  "quests": [
+   "[Veldon] Frost Wolf Menace"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63496",
+  "name": "Fort Veldon Protector's Sleeves",
+  "realm": "Midgard",
+  "live_id": 63496,
+  "quests": [
+   "[Veldon] The Fate of Midgard"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63849",
+  "name": "Fort Veldon Protector's Sleeves",
+  "realm": "Midgard",
+  "live_id": 63849,
+  "quests": [
+   "[Veldon] The Fate of Midgard"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63921",
+  "name": "Fort Veldon Protector's Sleeves",
+  "realm": "Midgard",
+  "live_id": 63921,
+  "quests": [
+   "[Veldon] The Fate of Midgard"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63985",
+  "name": "Fort Veldon Protector's Sleeves",
+  "realm": "Midgard",
+  "live_id": 63985,
+  "quests": [
+   "[Veldon] The Fate of Midgard"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63497",
+  "name": "Fort Veldon Protector's Leggings",
+  "realm": "Midgard",
+  "live_id": 63497,
+  "quests": [
+   "[Veldon] Shipwreck Recovery"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63861",
+  "name": "Fort Veldon Protector's Leggings",
+  "realm": "Midgard",
+  "live_id": 63861,
+  "quests": [
+   "[Veldon] Shipwreck Recovery"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63922",
+  "name": "Fort Veldon Protector's Leggings",
+  "realm": "Midgard",
+  "live_id": 63922,
+  "quests": [
+   "[Veldon] Shipwreck Recovery"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63498",
+  "name": "Fort Veldon Protector's Cap",
+  "realm": "Midgard",
+  "live_id": 63498,
+  "quests": [
+   "[Veldon] Omen to an End"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63499",
+  "name": "Fort Veldon Protector's Gloves",
+  "realm": "Midgard",
+  "live_id": 63499,
+  "quests": [
+   "[Veldon] Ancient Lore"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63863",
+  "name": "Fort Veldon Protector's Gloves",
+  "realm": "Midgard",
+  "live_id": 63863,
+  "quests": [
+   "[Veldon] Ancient Lore"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63982",
+  "name": "Fort Veldon Protector's Gloves",
+  "realm": "Midgard",
+  "live_id": 63982,
+  "quests": [
+   "[Veldon] Ancient Lore"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63989",
+  "name": "Fort Veldon Protector's Gloves",
+  "realm": "Midgard",
+  "live_id": 63989,
+  "quests": [
+   "[Veldon] Ancient Lore"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63527",
+  "name": "Shell Tinted Pious Shield",
+  "realm": "All",
+  "live_id": 63527,
+  "quests": [
+   "Leg Cracker",
+   "Rock Claw",
+   "Snap Claw",
+   "The Blacksmith (1)",
+   "The Blacksmith (2)",
+   "The Blacksmith (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63528",
+  "name": "Shell Tinted Shield",
+  "realm": "All",
+  "live_id": 63528,
+  "quests": [
+   "Leg Cracker",
+   "Rock Claw",
+   "Snap Claw",
+   "The Blacksmith (1)",
+   "The Blacksmith (2)",
+   "The Blacksmith (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63548",
+  "name": "Recruit's Chain Boots",
+  "realm": "Albion",
+  "live_id": 63548,
+  "quests": [
+   "Quell the Invasion (1)",
+   "Your Mission, Should You Choose to Accept It...",
+   "[Journey] Blackfang"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63552",
+  "name": "Recruit's Chain Boots",
+  "realm": "Midgard",
+  "live_id": 63552,
+  "quests": [
+   "Quell the Invasion (2)",
+   "The Face of Chaos",
+   "[Journey] Blackfang"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63556",
+  "name": "Recruit's Scale Boots",
+  "realm": "Hibernia",
+  "live_id": 63556,
+  "quests": [
+   "Ending the Deadlock",
+   "Quell the invasion (3)",
+   "[Journey] Blackfang"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63557",
+  "name": "Recruit's Reinforced Boots",
+  "realm": "Hibernia",
+  "live_id": 63557,
+  "quests": [
+   "Ending the Deadlock",
+   "Quell the invasion (3)",
+   "[Journey] Blackfang"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63560",
+  "name": "Recruit's Chain Sleeves",
+  "realm": "Albion",
+  "live_id": 63560,
+  "quests": [
+   "The Bear Necessities",
+   "Waste Not, Want Not (1)",
+   "[Journey] Invaders from Afar"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63564",
+  "name": "Recruit's Chain Sleeves",
+  "realm": "Midgard",
+  "live_id": 63564,
+  "quests": [
+   "Bearing the Winter",
+   "Waste Not, Want Not (2)",
+   "[Journey] Invaders from the South"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63561",
+  "name": "Recruit's Studded Sleeves",
+  "realm": "Albion",
+  "live_id": 63561,
+  "quests": [
+   "The Bear Necessities",
+   "Waste Not, Want Not (1)",
+   "[Journey] Invaders from Afar"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63565",
+  "name": "Recruit's Studded Sleeves",
+  "realm": "Midgard",
+  "live_id": 63565,
+  "quests": [
+   "Bearing the Winter",
+   "Waste Not, Want Not (2)",
+   "[Journey] Invaders from the South"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63562",
+  "name": "Recruit's Leather Sleeves",
+  "realm": "Albion",
+  "live_id": 63562,
+  "quests": [
+   "The Bear Necessities",
+   "Waste Not, Want Not (1)",
+   "[Journey] Invaders from Afar"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63566",
+  "name": "Recruit's Leather Sleeves",
+  "realm": "Midgard",
+  "live_id": 63566,
+  "quests": [
+   "Bearing the Winter",
+   "Waste Not, Want Not (2)",
+   "[Journey] Invaders from the South"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63570",
+  "name": "Recruit's Leather Sleeves",
+  "realm": "Hibernia",
+  "live_id": 63570,
+  "quests": [
+   "A Run for Hides",
+   "Waste not, Want not (3)",
+   "[Journey] Invaders from Afar"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63568",
+  "name": "Recruit's Scale Sleeves",
+  "realm": "Hibernia",
+  "live_id": 63568,
+  "quests": [
+   "A Run for Hides",
+   "Waste not, Want not (3)",
+   "[Journey] Invaders from Afar"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63569",
+  "name": "Recruit's Reinforced Sleeves",
+  "realm": "Hibernia",
+  "live_id": 63569,
+  "quests": [
+   "A Run for Hides",
+   "Waste not, Want not (3)",
+   "[Journey] Invaders from Afar"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63572",
+  "name": "Recruit's Chain Leggings",
+  "realm": "Albion",
+  "live_id": 63572,
+  "quests": [
+   "The Matriarch (1)",
+   "Trejure Map",
+   "[Journey] In Defense of Holtham"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63576",
+  "name": "Recruit's Chain Leggings",
+  "realm": "Midgard",
+  "live_id": 63576,
+  "quests": [
+   "The Matriarch (2)",
+   "To Mother With Love",
+   "[Journey] In Defense of Hafheim"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63573",
+  "name": "Recruit's Studded Leggings",
+  "realm": "Albion",
+  "live_id": 63573,
+  "quests": [
+   "The Matriarch (1)",
+   "Trejure Map",
+   "[Journey] In Defense of Holtham"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63577",
+  "name": "Recruit's Studded Leggings",
+  "realm": "Midgard",
+  "live_id": 63577,
+  "quests": [
+   "The Matriarch (2)",
+   "To Mother With Love",
+   "[Journey] In Defense of Hafheim"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63578",
+  "name": "Recruit's Leather Leggings",
+  "realm": "Midgard",
+  "live_id": 63578,
+  "quests": [
+   "The Matriarch (2)",
+   "To Mother With Love",
+   "[Journey] In Defense of Hafheim"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63582",
+  "name": "Recruit's Leather Leggings",
+  "realm": "Hibernia",
+  "live_id": 63582,
+  "quests": [
+   "Found Locket",
+   "The Matriarch (3)",
+   "[Journey] In Defense of Fintain"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63579",
+  "name": "Recruit's Padded Leggings",
+  "realm": "Midgard",
+  "live_id": 63579,
+  "quests": [
+   "The Matriarch (2)",
+   "To Mother With Love",
+   "[Journey] In Defense of Hafheim"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63580",
+  "name": "Recruit's Scale Leggings",
+  "realm": "Hibernia",
+  "live_id": 63580,
+  "quests": [
+   "Found Locket",
+   "The Matriarch (3)",
+   "[Journey] In Defense of Fintain"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63581",
+  "name": "Recruit's Reinforced Leggings",
+  "realm": "Hibernia",
+  "live_id": 63581,
+  "quests": [
+   "Found Locket",
+   "The Matriarch (3)",
+   "[Journey] In Defense of Fintain"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63583",
+  "name": "Recruit's Woven Leggings",
+  "realm": "Hibernia",
+  "live_id": 63583,
+  "quests": [
+   "Found Locket",
+   "The Matriarch (3)",
+   "[Journey] In Defense of Fintain"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63584",
+  "name": "Recruit's Chain Hauberk",
+  "realm": "Albion",
+  "live_id": 63584,
+  "quests": [
+   "Learning Waypoints (1)",
+   "My Brothers' Keeper",
+   "[Journey] Black Bear Threat"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63588",
+  "name": "Recruit's Chain Hauberk",
+  "realm": "Midgard",
+  "live_id": 63588,
+  "quests": [
+   "Learning Waypoints (2)",
+   "Roll the Bones",
+   "[Journey] Wild Boar Threat"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63586",
+  "name": "Recruit's Leather Vest",
+  "realm": "Albion",
+  "live_id": 63586,
+  "quests": [
+   "Learning Waypoints (1)",
+   "My Brothers' Keeper",
+   "[Journey] Black Bear Threat"
+  ],
+  "also_in_stores": [
+   "ALB Hub1 BG VERSION",
+   "ALB Hub1 Tutorial Gear"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63594",
+  "name": "Recruit's Leather Vest",
+  "realm": "Hibernia",
+  "live_id": 63594,
+  "quests": [
+   "Learning Waypoints (3)",
+   "Lost Friends",
+   "[Journey] Earning Glory"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63589",
+  "name": "Recruit's Studded Jerkin",
+  "realm": "Midgard",
+  "live_id": 63589,
+  "quests": [
+   "Learning Waypoints (2)",
+   "Roll the Bones",
+   "[Journey] Wild Boar Threat"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63591",
+  "name": "Recruit's Padded Tunic",
+  "realm": "Midgard",
+  "live_id": 63591,
+  "quests": [
+   "Learning Waypoints (2)",
+   "Roll the Bones",
+   "[Journey] Wild Boar Threat"
+  ],
+  "also_in_stores": [
+   "MID Lion's Den BP Store2",
+   "MID1 - Tutorial Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63592",
+  "name": "Recruit's Scale Vest",
+  "realm": "Hibernia",
+  "live_id": 63592,
+  "quests": [
+   "Learning Waypoints (3)",
+   "Lost Friends",
+   "[Journey] Earning Glory"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63593",
+  "name": "Recruit's Reinforced Vest",
+  "realm": "Hibernia",
+  "live_id": 63593,
+  "quests": [
+   "Learning Waypoints (3)",
+   "Lost Friends",
+   "[Journey] Earning Glory"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63595",
+  "name": "Recruit's Woven Robe",
+  "realm": "Hibernia",
+  "live_id": 63595,
+  "quests": [
+   "Learning Waypoints (3)",
+   "Lost Friends",
+   "[Journey] Earning Glory"
+  ],
+  "also_in_stores": [
+   "HIB Lion's Den BP Store2",
+   "HIB1 - Tutorial Gear",
+   "Tutorial Gear with req"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63714",
+  "name": "Sanctified Stone Ward",
+  "realm": "Albion",
+  "live_id": 63714,
+  "quests": [
+   "Cleric Dragonslayer Weapon (1)",
+   "Cleric Dragonslayer Weapon Trade-in (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63715",
+  "name": "Hallowed Spell Ward",
+  "realm": "Hibernia",
+  "live_id": 63715,
+  "quests": [
+   "Bard Dragonslayer Weapon (3)",
+   "Bard Dragonslayer Weapon Trade-in (3)",
+   "Druid Dragonslayer Weapon (3)",
+   "Druid Dragonslayer Weapon Trade-in (3)",
+   "Warden Dragonslayer Weapon (3)",
+   "Warden Dragonslayer Weapon Trade-in (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63716",
+  "name": "Hallowed Night Ward",
+  "realm": "Midgard",
+  "live_id": 63716,
+  "quests": [
+   "Additional Valkyrie Weapons (2)",
+   "Healer Dragonslayer Weapon (2)",
+   "Healer Dragonslayer Weapon Trade-in (2)",
+   "Shaman Dragonslayer Weapon (2)",
+   "Shaman Dragonslayer Weapon Trade-in (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63717",
+  "name": "Hallowed Stone Ward",
+  "realm": "Albion",
+  "live_id": 63717,
+  "quests": [
+   "Friar Dragonslayer Weapon (1)",
+   "Friar Dragonslayer Weapon Trade-in (1)",
+   "Heretic Dragonslayer Weapon (1)",
+   "Heretic Dragonslayer Weapon Trade-in (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63718",
+  "name": "Sanctified Spell Ward",
+  "realm": "Hibernia",
+  "live_id": 63718,
+  "quests": [
+   "Warden Dragonslayer Weapon (3)",
+   "Warden Dragonslayer Weapon Trade-in (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63719",
+  "name": "Blessed Spell Ward",
+  "realm": "Hibernia",
+  "live_id": 63719,
+  "quests": [
+   "Warden Dragonslayer Weapon (3)",
+   "Warden Dragonslayer Weapon Trade-in (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63720",
+  "name": "Sanctified Night Ward",
+  "realm": "Midgard",
+  "live_id": 63720,
+  "quests": [
+   "Additional Valkyrie Weapons (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63721",
+  "name": "Blessed Night Ward",
+  "realm": "Midgard",
+  "live_id": 63721,
+  "quests": [
+   "Valkyrie Dragonslayer Weapon (2)",
+   "Valkyrie Dragonslayer Weapon Trade-in (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63850",
+  "name": "Dragonslayer Cloth Robes",
+  "realm": "Albion",
+  "live_id": 63850,
+  "quests": [
+   "Dragonslayer Magical Armor"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63807",
+  "name": "Dragonslayer Infernal Cloth Vest",
+  "realm": "Albion",
+  "live_id": 63807,
+  "quests": [
+   "Dragonslayer Heretic Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63852",
+  "name": "Dragonslayer Mail Hauberk",
+  "realm": "Albion",
+  "live_id": 63852,
+  "quests": [
+   "Dragonslayer Mercenary Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63817",
+  "name": "Dragonslayer Plate Breastplate",
+  "realm": "Albion",
+  "live_id": 63817,
+  "quests": [
+   "Dragonslayer Heavy Plate Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63854",
+  "name": "Dragonslayer Hard Leather Tunic",
+  "realm": "Albion",
+  "live_id": 63854,
+  "quests": [
+   "Dragonslayer Mauler Armor (Albion) (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63830",
+  "name": "Dragonslayer Holy Mail Hauberk",
+  "realm": "Albion",
+  "live_id": 63830,
+  "quests": [
+   "Dragonslayer Cleric Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63858",
+  "name": "Dragonslayer Lamellar Jerkin",
+  "realm": "Albion",
+  "live_id": 63858,
+  "quests": [
+   "Dragonslayer Scout Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63859",
+  "name": "Dragonslayer Blessed Leather Tunic",
+  "realm": "Albion",
+  "live_id": 63859,
+  "quests": [
+   "Dragonslayer Friar Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63847",
+  "name": "Fort Veldon Protector's Boots",
+  "realm": "Midgard",
+  "live_id": 63847,
+  "quests": [
+   "[Veldon] Galkvinne's Folly"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63898",
+  "name": "Fort Veldon Protector's Boots",
+  "realm": "Midgard",
+  "live_id": 63898,
+  "quests": [
+   "[Veldon] Galkvinne's Folly"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63983",
+  "name": "Fort Veldon Protector's Boots",
+  "realm": "Midgard",
+  "live_id": 63983,
+  "quests": [
+   "[Veldon] Galkvinne's Folly"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63990",
+  "name": "Fort Veldon Protector's Boots",
+  "realm": "Midgard",
+  "live_id": 63990,
+  "quests": [
+   "[Veldon] Galkvinne's Folly"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63862",
+  "name": "Fort Veldon Protector's Helmet",
+  "realm": "Midgard",
+  "live_id": 63862,
+  "quests": [
+   "[Veldon] Omen to an End"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63923",
+  "name": "Fort Veldon Protector's Helmet",
+  "realm": "Midgard",
+  "live_id": 63923,
+  "quests": [
+   "[Veldon] Omen to an End"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63910",
+  "name": "Dragonslayer Padded Robes",
+  "realm": "Midgard",
+  "live_id": 63910,
+  "quests": [
+   "Dragonslayer Mystical Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63911",
+  "name": "Dragonslayer Hard Starklaedar Tunic",
+  "realm": "Midgard",
+  "live_id": 63911,
+  "quests": [
+   "Dragonslayer Mauler Armor (Midgard) (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63875",
+  "name": "Dragonslayer Hard Starklaedar Shoes",
+  "realm": "Midgard",
+  "live_id": 63875,
+  "quests": [
+   "Dragonslayer Mauler Armor (Midgard) (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63877",
+  "name": "Dragonslayer Starkaskodd Jerkin",
+  "realm": "Midgard",
+  "live_id": 63877,
+  "quests": [
+   "Dragonslayer Berserker Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63913",
+  "name": "Dragonslayer Starkakedja Hauberk",
+  "realm": "Midgard",
+  "live_id": 63913,
+  "quests": [
+   "Dragonslayer Warrior Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63917",
+  "name": "Dragonslayer Seer Starkakedja Hauberk",
+  "realm": "Midgard",
+  "live_id": 63917,
+  "quests": [
+   "Dragonslayer Seer Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63897",
+  "name": "Dragonslayer Savage Starkaskodd Jerkin",
+  "realm": "Midgard",
+  "live_id": 63897,
+  "quests": [
+   "Dragonslayer Savage Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63918",
+  "name": "Dragonslayer Feral Starkaskodd Jerkin",
+  "realm": "Midgard",
+  "live_id": 63918,
+  "quests": [
+   "Dragonslayer Hunter Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63908",
+  "name": "Dragonslayer Odin Starkakedja Hauberk",
+  "realm": "Midgard",
+  "live_id": 63908,
+  "quests": [
+   "Dragonslayer Thane Armor (2)",
+   "Dragonslayer Valkyrie Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63971",
+  "name": "Dragonslayer Woven Robe",
+  "realm": "Hibernia",
+  "live_id": 63971,
+  "quests": [
+   "Dragonslayer Arcane Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63931",
+  "name": "Dragonslayer Cruaigh Tunic",
+  "realm": "Hibernia",
+  "live_id": 63931,
+  "quests": [
+   "Dragonslayer Mauler Armor (Hibernia) (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63972",
+  "name": "Dragonslayer Cruaigh Tunic",
+  "realm": "Hibernia",
+  "live_id": 63972,
+  "quests": [
+   "Dragonslayer Mauler Armor (Hibernia) (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63932",
+  "name": "Dragonslayer Cruaigh Pants",
+  "realm": "Hibernia",
+  "live_id": 63932,
+  "quests": [
+   "Dragonslayer Mauler Armor (Hibernia) (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63937",
+  "name": "Dragonslayer Cailiocht Jerkin",
+  "realm": "Hibernia",
+  "live_id": 63937,
+  "quests": [
+   "Dragonslayer Blademaster Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63973",
+  "name": "Dragonslayer Cailiocht Jerkin",
+  "realm": "Hibernia",
+  "live_id": 63973,
+  "quests": [
+   "Dragonslayer Blademaster Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63938",
+  "name": "Dragonslayer Cailiocht Leggings",
+  "realm": "Hibernia",
+  "live_id": 63938,
+  "quests": [
+   "Dragonslayer Blademaster Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63939",
+  "name": "Dragonslayer Cailiocht Armguards",
+  "realm": "Hibernia",
+  "live_id": 63939,
+  "quests": [
+   "Dragonslayer Blademaster Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63940",
+  "name": "Dragonslayer Cailiocht Boots",
+  "realm": "Hibernia",
+  "live_id": 63940,
+  "quests": [
+   "Dragonslayer Blademaster Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63941",
+  "name": "Dragonslayer Cailiocht Gauntlets",
+  "realm": "Hibernia",
+  "live_id": 63941,
+  "quests": [
+   "Dragonslayer Blademaster Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63976",
+  "name": "Dragonslayer Dirge Cailiocht Jerkin",
+  "realm": "Hibernia",
+  "live_id": 63976,
+  "quests": [
+   "Dragonslayer Bard Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63977",
+  "name": "Dragonslayer Holy Osnadurtha Hauberk",
+  "realm": "Hibernia",
+  "live_id": 63977,
+  "quests": [
+   "Druid Dragonslayer Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63967",
+  "name": "Dragonslayer Soft Cruaigh Tunic",
+  "realm": "Hibernia",
+  "live_id": 63967,
+  "quests": [
+   "Dragonslayer Nightshade Armor (3)",
+   "Dragonslayer Vampiir Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63978",
+  "name": "Dragonslayer Nature Cailiocht Jerkin",
+  "realm": "Hibernia",
+  "live_id": 63978,
+  "quests": [
+   "Dragonslayer Ranger Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63969",
+  "name": "Dragonslayer Moss Woven Robe",
+  "realm": "Hibernia",
+  "live_id": 63969,
+  "quests": [
+   "Dragonslayer Valewalker Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63986",
+  "name": "Dragonslayer Osnadurtha Hauberk",
+  "realm": "Hibernia",
+  "live_id": 63986,
+  "quests": [
+   "Dragonslayer Champion Armor (3)",
+   "Dragonslayer Hero Armor (3)",
+   "Dragonslayer Warden Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63984",
+  "name": "Fort Veldon Protector's Chestpiece",
+  "realm": "Midgard",
+  "live_id": 63984,
+  "quests": [
+   "[Veldon] Frost Wolf Menace"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63987",
+  "name": "Fort Veldon Protector's Chausses",
+  "realm": "Midgard",
+  "live_id": 63987,
+  "quests": [
+   "[Veldon] Shipwreck Recovery"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63988",
+  "name": "Fort Veldon Protector's Helm",
+  "realm": "Midgard",
+  "live_id": 63988,
+  "quests": [
+   "[Veldon] Omen to an End"
+  ],
+  "also_in_stores": [
+   "MID3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64049",
+  "name": "Reliable Stone Ward",
+  "realm": "Albion",
+  "live_id": 64049,
+  "quests": [
+   "Additional Armsman Weapons (1)",
+   "Additional Paladin Weapon (1)",
+   "Heretic Dragonslayer Weapon (1)",
+   "Heretic Dragonslayer Weapon Trade-in (1)",
+   "Infiltrator Dragonslayer Weapon (1)",
+   "Infiltrator Dragonslayer Weapon Trade-in (1)",
+   "Mercenary Dragonslayer Weapon (1)",
+   "Mercenary Dragonslayer Weapon Trade-in (1)",
+   "Minstrel Dragonslayer Weapon (1)",
+   "Minstrel Dragonslayer Weapon Trade-in (1)",
+   "Reaver Dragonslayer Weapon (1)",
+   "Reaver Dragonslayer Weapon Trade-in (1)",
+   "Scout Dragonslayer Weapon (1)",
+   "Scout Dragonslayer Weapon Trade-in (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64093",
+  "name": "Enduring Stone Ward",
+  "realm": "Albion",
+  "live_id": 64093,
+  "quests": [
+   "Additional Armsman Weapons (1)",
+   "Mercenary Dragonslayer Weapon (1)",
+   "Mercenary Dragonslayer Weapon Trade-in (1)",
+   "Paladin Dragonslayer Weapon (1)",
+   "Paladin Dragonslayer Weapon Trade-in (1)",
+   "Reaver Dragonslayer Weapon (1)",
+   "Reaver Dragonslayer Weapon Trade-in (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64094",
+  "name": "Impervious Stone Ward",
+  "realm": "Albion",
+  "live_id": 64094,
+  "quests": [
+   "Additional Armsman Weapons (1)",
+   "Paladin Dragonslayer Weapon (1)",
+   "Paladin Dragonslayer Weapon Trade-in (1)",
+   "Reaver Dragonslayer Weapon (1)",
+   "Reaver Dragonslayer Weapon Trade-in (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64095",
+  "name": "Reliable Spell Ward",
+  "realm": "Hibernia",
+  "live_id": 64095,
+  "quests": [
+   "Bard Dragonslayer Weapon (3)",
+   "Bard Dragonslayer Weapon Trade-in (3)",
+   "Blademaster Dragonslayer Weapon (3)",
+   "Blademaster Dragonslayer Weapon Trade-in (3)",
+   "Champion Dragonslayer Weapon (3)",
+   "Champion Dragonslayer Weapon Trade-in (3)",
+   "Hero Dragonslayer Weapon (3)",
+   "Hero Dragonslayer Weapon Trade-in (3)",
+   "Nightshade Dragonslayer Weapon (3)",
+   "Nightshade Dragonslayer Weapon Trade-in (3)",
+   "Ranger Dragonslayer Weapon (3)",
+   "Ranger Dragonslayer Weapon Trade-in (3)",
+   "Warden Dragonslayer Weapon (3)",
+   "Warden Dragonslayer Weapon Trade-in (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64096",
+  "name": "Enduring Spell Ward",
+  "realm": "Hibernia",
+  "live_id": 64096,
+  "quests": [
+   "Blademaster Dragonslayer Weapon (3)",
+   "Blademaster Dragonslayer Weapon Trade-in (3)",
+   "Champion Dragonslayer Weapon (3)",
+   "Champion Dragonslayer Weapon Trade-in (3)",
+   "Hero Dragonslayer Weapon (3)",
+   "Hero Dragonslayer Weapon Trade-in (3)",
+   "Warden Dragonslayer Weapon (3)",
+   "Warden Dragonslayer Weapon Trade-in (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64097",
+  "name": "Impervious Spell Ward",
+  "realm": "Hibernia",
+  "live_id": 64097,
+  "quests": [
+   "Additional Hero Weapon (3)",
+   "Champion Dragonslayer Weapon (3)",
+   "Champion Dragonslayer Weapon Trade-in (3)",
+   "Warden Dragonslayer Weapon (3)",
+   "Warden Dragonslayer Weapon Trade-in (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64098",
+  "name": "Enduring Night Ward",
+  "realm": "Midgard",
+  "live_id": 64098,
+  "quests": [
+   "Skald Dragonslayer Weapon (2)",
+   "Skald Dragonslayer Weapon Trade-in (2)",
+   "Thane Dragonslayer Weapon (2)",
+   "Thane Dragonslayer Weapon Trade-in (2)",
+   "Valkyrie Dragonslayer Weapon (2)",
+   "Valkyrie Dragonslayer Weapon Trade-in (2)",
+   "Warrior Dragonslayer Weapon (2)",
+   "Warrior Dragonslayer Weapon Trade-in (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64099",
+  "name": "Impervious Night Ward",
+  "realm": "Midgard",
+  "live_id": 64099,
+  "quests": [
+   "Additional Thane Weapon (2)",
+   "Valkyrie Dragonslayer Weapon (2)",
+   "Valkyrie Dragonslayer Weapon Trade-in (2)",
+   "Warrior Dragonslayer Weapon (2)",
+   "Warrior Dragonslayer Weapon Trade-in (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64158",
+  "name": "Reliable Night Ward",
+  "realm": "Midgard",
+  "live_id": 64158,
+  "quests": [
+   "Additional Warrior Weapon (2)",
+   "Berserker Dragonslayer Weapon (2)",
+   "Berserker Dragonslayer Weapon Trade-in (2)",
+   "Shadowblade Dragonslayer Weapon (2)",
+   "Shadowblade Dragonslayer Weapon Trade-in (2)",
+   "Thane Dragonslayer Weapon (2)",
+   "Thane Dragonslayer Weapon Trade-in (2)",
+   "Valkyrie Dragonslayer Weapon (2)",
+   "Valkyrie Dragonslayer Weapon Trade-in (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64164",
+  "name": "Tir na mBeo Protector's Robe",
+  "realm": "Hibernia",
+  "live_id": 64164,
+  "quests": [
+   "[Tir na mBeo] Elemental Menace"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64165",
+  "name": "Tir na mBeo Protector's Sleeves",
+  "realm": "Hibernia",
+  "live_id": 64165,
+  "quests": [
+   "[Tir na mBeo] Dergan Island"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64178",
+  "name": "Tir na mBeo Protector's Sleeves",
+  "realm": "Hibernia",
+  "live_id": 64178,
+  "quests": [
+   "[Tir na mBeo] Dergan Island"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64184",
+  "name": "Tir na mBeo Protector's Sleeves",
+  "realm": "Hibernia",
+  "live_id": 64184,
+  "quests": [
+   "[Tir na mBeo] Dergan Island"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64190",
+  "name": "Tir na mBeo Protector's Sleeves",
+  "realm": "Hibernia",
+  "live_id": 64190,
+  "quests": [
+   "[Tir na mBeo] Dergan Island"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64166",
+  "name": "Tir na mBeo Protector's Leggings",
+  "realm": "Hibernia",
+  "live_id": 64166,
+  "quests": [
+   "[Tir na mBeo] Sheep Among the Wolves"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64179",
+  "name": "Tir na mBeo Protector's Leggings",
+  "realm": "Hibernia",
+  "live_id": 64179,
+  "quests": [
+   "[Tir na mBeo] Sheep Among the Wolves"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64185",
+  "name": "Tir na mBeo Protector's Leggings",
+  "realm": "Hibernia",
+  "live_id": 64185,
+  "quests": [
+   "[Tir na mBeo] Sheep Among the Wolves"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64167",
+  "name": "Tir na mBeo Protector's Cap",
+  "realm": "Hibernia",
+  "live_id": 64167,
+  "quests": [
+   "[Tir na mBeo] Harness the Wind"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64168",
+  "name": "Tir na mBeo Protector's Gloves",
+  "realm": "Hibernia",
+  "live_id": 64168,
+  "quests": [
+   "[Tir na mBeo] Dergan Island"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64181",
+  "name": "Tir na mBeo Protector's Gloves",
+  "realm": "Hibernia",
+  "live_id": 64181,
+  "quests": [
+   "[Tir na mBeo] Dergan Island"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64187",
+  "name": "Tir na mBeo Protector's Gloves",
+  "realm": "Hibernia",
+  "live_id": 64187,
+  "quests": [
+   "[Tir na mBeo] Dergan Island"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64193",
+  "name": "Tir na mBeo Protector's Gloves",
+  "realm": "Hibernia",
+  "live_id": 64193,
+  "quests": [
+   "[Tir na mBeo] Dergan Island"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64169",
+  "name": "Tir na mBeo Protector's Boots",
+  "realm": "Hibernia",
+  "live_id": 64169,
+  "quests": [
+   "[Tir na mBeo] Rhian's Dyes"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64182",
+  "name": "Tir na mBeo Protector's Boots",
+  "realm": "Hibernia",
+  "live_id": 64182,
+  "quests": [
+   "[Tir na mBeo] Rhian's Dyes"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64188",
+  "name": "Tir na mBeo Protector's Boots",
+  "realm": "Hibernia",
+  "live_id": 64188,
+  "quests": [
+   "[Tir na mBeo] Rhian's Dyes"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64194",
+  "name": "Tir na mBeo Protector's Boots",
+  "realm": "Hibernia",
+  "live_id": 64194,
+  "quests": [
+   "[Tir na mBeo] Rhian's Dyes"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64177",
+  "name": "Tir na mBeo Protector's Tunic",
+  "realm": "Hibernia",
+  "live_id": 64177,
+  "quests": [
+   "[Tir na mBeo] Elemental Menace"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64183",
+  "name": "Tir na mBeo Protector's Tunic",
+  "realm": "Hibernia",
+  "live_id": 64183,
+  "quests": [
+   "[Tir na mBeo] Elemental Menace"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64180",
+  "name": "Tir na mBeo Protector's Helmet",
+  "realm": "Hibernia",
+  "live_id": 64180,
+  "quests": [
+   "[Tir na mBeo] Harness the Wind"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64186",
+  "name": "Tir na mBeo Protector's Helmet",
+  "realm": "Hibernia",
+  "live_id": 64186,
+  "quests": [
+   "[Tir na mBeo] Harness the Wind"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64189",
+  "name": "Tir na mBeo Protector's Chestpiece",
+  "realm": "Hibernia",
+  "live_id": 64189,
+  "quests": [
+   "[Tir na mBeo] Elemental Menace"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64191",
+  "name": "Tir na mBeo Protector's Chausses",
+  "realm": "Hibernia",
+  "live_id": 64191,
+  "quests": [
+   "[Tir na mBeo] Sheep Among the Wolves"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64192",
+  "name": "Tir na mBeo Protector's Helm",
+  "realm": "Hibernia",
+  "live_id": 64192,
+  "quests": [
+   "[Tir na mBeo] Harness the Wind"
+  ],
+  "also_in_stores": [
+   "HIB3 - Hub2 Armor"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64530",
+  "name": "Shield of the Fallen",
+  "realm": "Albion",
+  "live_id": 64530,
+  "quests": [
+   "Supply & Demand (Heretic) (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64540",
+  "name": "Wild's Shield",
+  "realm": "Midgard",
+  "live_id": 64540,
+  "quests": [
+   "Supply & Demand (Berserker) (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64547",
+  "name": "Songkeeper's Buckler",
+  "realm": "Midgard",
+  "live_id": 64547,
+  "quests": [
+   "Supply & Demand (Skald) (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64567",
+  "name": "Tower Shield of the Chivalrous",
+  "realm": "Albion",
+  "live_id": 64567,
+  "quests": [
+   "Supply & Demand (Paladin) (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64571",
+  "name": "Ruffian's Blocker",
+  "realm": "Albion",
+  "live_id": 64571,
+  "quests": [
+   "Supply & Demand (Mercenary) (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64578",
+  "name": "Arawn's Warrior Shield",
+  "realm": "Albion",
+  "live_id": 64578,
+  "quests": [
+   "Supply & Demand (Reaver) (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64582",
+  "name": "Shield of the Stout",
+  "realm": "Albion",
+  "live_id": 64582,
+  "quests": [
+   "Supply & Demand (Cleric) (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64584",
+  "name": "Brother's Buckler",
+  "realm": "Albion",
+  "live_id": 64584,
+  "quests": [
+   "Supply & Demand (Friar) (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64590",
+  "name": "Buckler of Shadows",
+  "realm": "Albion",
+  "live_id": 64590,
+  "quests": [
+   "Supply & Demand (Infiltrator) (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64596",
+  "name": "Song's Shield",
+  "realm": "Albion",
+  "live_id": 64596,
+  "quests": [
+   "Supply & Demand (Minstrel) (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64598",
+  "name": "Huntsmen's Buckler",
+  "realm": "Albion",
+  "live_id": 64598,
+  "quests": [
+   "Supply & Demand (Scout) (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64654",
+  "name": "Sound's Chain Leggings of Might",
+  "realm": "Albion",
+  "live_id": 64654,
+  "quests": [
+   "The Matriarch (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64655",
+  "name": "Sound's Studded Leggings of Power",
+  "realm": "Albion",
+  "live_id": 64655,
+  "quests": [
+   "The Matriarch (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64671",
+  "name": "Sound's Studded Leggings of Power",
+  "realm": "Midgard",
+  "live_id": 64671,
+  "quests": [
+   "The Matriarch (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64656",
+  "name": "Sound's Leather Leggings of Skill",
+  "realm": "Albion",
+  "live_id": 64656,
+  "quests": [
+   "The Matriarch (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64672",
+  "name": "Sound's Leather Leggings of Skill",
+  "realm": "Midgard",
+  "live_id": 64672,
+  "quests": [
+   "The Matriarch (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64688",
+  "name": "Sound's Leather Leggings of Skill",
+  "realm": "Hibernia",
+  "live_id": 64688,
+  "quests": [
+   "The Matriarch (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64657",
+  "name": "Sound's Cloth Leggings of Grace",
+  "realm": "Albion",
+  "live_id": 64657,
+  "quests": [
+   "The Matriarch (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64673",
+  "name": "Sound's Cloth Leggings of Grace",
+  "realm": "Midgard",
+  "live_id": 64673,
+  "quests": [
+   "The Matriarch (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64689",
+  "name": "Sound's Cloth Leggings of Grace",
+  "realm": "Hibernia",
+  "live_id": 64689,
+  "quests": [
+   "The Matriarch (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64687",
+  "name": "Sound's Reinforced Leggings of Power",
+  "realm": "Hibernia",
+  "live_id": 64687,
+  "quests": [
+   "The Matriarch (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64804",
+  "name": "Buckler of the Revered",
+  "realm": "Midgard",
+  "live_id": 64804,
+  "quests": [
+   "Supply & Demand (Thane) (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64811",
+  "name": "Stoic Shield",
+  "realm": "Midgard",
+  "live_id": 64811,
+  "quests": [
+   "Supply & Demand (Warrior) (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64819",
+  "name": "Brute's Shield",
+  "realm": "Midgard",
+  "live_id": 64819,
+  "quests": [
+   "Supply & Demand (Savage) (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64822",
+  "name": "Shield of Mercy",
+  "realm": "Midgard",
+  "live_id": 64822,
+  "quests": [
+   "Supply & Demand (Healer) (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64825",
+  "name": "Tribal Buckler",
+  "realm": "Midgard",
+  "live_id": 64825,
+  "quests": [
+   "Supply & Demand (Shaman) (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64834",
+  "name": "Shield of Nightfall",
+  "realm": "Midgard",
+  "live_id": 64834,
+  "quests": [
+   "Supply & Demand (Shadowblade) (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64836",
+  "name": "Battlemaiden's Guard",
+  "realm": "Midgard",
+  "live_id": 64836,
+  "quests": [
+   "Supply & Demand (Valkyrie) (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64845",
+  "name": "Poet's Buckler",
+  "realm": "Hibernia",
+  "live_id": 64845,
+  "quests": [
+   "Supply & Demand (Bard) (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64851",
+  "name": "Restorer's Buckler",
+  "realm": "Hibernia",
+  "live_id": 64851,
+  "quests": [
+   "Supply & Demand (Druid) (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64854",
+  "name": "Forest Warrior's Buckler",
+  "realm": "Hibernia",
+  "live_id": 64854,
+  "quests": [
+   "Supply & Demand (Warden) (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64858",
+  "name": "Battledancer's Blocker",
+  "realm": "Hibernia",
+  "live_id": 64858,
+  "quests": [
+   "Supply & Demand (Blademaster) (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64865",
+  "name": "Guard of the Protector",
+  "realm": "Hibernia",
+  "live_id": 64865,
+  "quests": [
+   "Supply & Demand (Hero) (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64871",
+  "name": "Adventurer's Blocker",
+  "realm": "Hibernia",
+  "live_id": 64871,
+  "quests": [
+   "Supply & Demand (Champion) (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64875",
+  "name": "Spectral Shield",
+  "realm": "Hibernia",
+  "live_id": 64875,
+  "quests": [
+   "Supply & Demand (Nightshade) (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64879",
+  "name": "Tracker's Shield",
+  "realm": "Hibernia",
+  "live_id": 64879,
+  "quests": [
+   "Supply & Demand (Ranger) (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "k109_recruits_studded_vest",
+  "name": "Recruit's Studded Vest",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Cemmeth's Orders (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "recruits_studded_vest",
+  "name": "Recruit's Studded Vest",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Tracks in the Snow (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "recruits_round_shield",
+  "name": "Recruit's Round Shield",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Changeling Times (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "recruits_cailiocht_boots",
+  "name": "Recruit's Cailiocht Boots",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Youth Gone Wild (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "k109_recruits_leather_boots",
+  "name": "Recruit's Leather Boots",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Tomb With a View (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "k109_recruits_studded_boots",
+  "name": "Recruit's Studded Boots",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Tomb With a View (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "recruits_studded_boots",
+  "name": "Recruit's Studded Boots",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "About Demons' Breach (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "k109_recruits_quilted_vest",
+  "name": "Recruit's Quilted Vest",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Cemmeth's Orders (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "k109_recruits_leather_jerkin",
+  "name": "Recruit's Leather Jerkin",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Cemmeth's Orders (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "k109_recruits_studded_legs",
+  "name": "Recruit's Studded Legs",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Send the Vendo Packing! (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "recruits_studded_arms",
+  "name": "Recruit's Studded Arms",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Calling the Vale Council (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Cloth_Robes",
+  "name": "Dragonslayer Cloth Robes",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Magical Armor"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Cloth_Breeches",
+  "name": "Dragonslayer Cloth Breeches",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Magical Armor"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Cloth_Sleeves",
+  "name": "Dragonslayer Cloth Sleeves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Heretic Armor (1)",
+   "Dragonslayer Magical Armor"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Cloth_Gloves",
+  "name": "Dragonslayer Cloth Gloves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Magical Armor"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Cloth_Slippers",
+  "name": "Dragonslayer Cloth Slippers",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Heretic Armor (1)",
+   "Dragonslayer Magical Armor"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Cloth_Full_Helm",
+  "name": "Dragonslayer Cloth Full Helm",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Heretic Armor (1)",
+   "Dragonslayer Magical Armor"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Infernal_Cloth_Vest",
+  "name": "Dragonslayer Infernal Cloth Vest",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Heretic Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Infernal_Cloth_Breeches",
+  "name": "Dragonslayer Infernal Cloth Breeches",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Heretic Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Infernal_Cloth_Gloves",
+  "name": "Dragonslayer Infernal Cloth Gloves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Heretic Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Mail_Hauberk",
+  "name": "Dragonslayer Mail Hauberk",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Mercenary Armor (1)",
+   "Dragonslayer Minstrel Armor (1)",
+   "Dragonslayer Reaver Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Mail_Chausses",
+  "name": "Dragonslayer Mail Chausses",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Mercenary Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Mail_Armguards",
+  "name": "Dragonslayer Mail Armguards",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Mercenary Armor (1)",
+   "Dragonslayer Minstrel Armor (1)",
+   "Dragonslayer Reaver Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Mail_Gauntlets",
+  "name": "Dragonslayer Mail Gauntlets",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Mercenary Armor (1)",
+   "Dragonslayer Minstrel Armor (1)",
+   "Dragonslayer Reaver Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Mail_Boots",
+  "name": "Dragonslayer Mail Boots",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Mercenary Armor (1)",
+   "Dragonslayer Minstrel Armor (1)",
+   "Dragonslayer Reaver Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Mail_Full_Helm",
+  "name": "Dragonslayer Mail Full Helm",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Cleric Armor (1)",
+   "Dragonslayer Mercenary Armor (1)",
+   "Dragonslayer Minstrel Armor (1)",
+   "Dragonslayer Reaver Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Arawnite_Mail_Chausses",
+  "name": "Dragonslayer Arawnite Mail Chausses",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Reaver Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Plate_Breastplate",
+  "name": "Dragonslayer Plate Breastplate",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Heavy Plate Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Plate_Greaves",
+  "name": "Dragonslayer Plate Greaves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Heavy Plate Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Plate_Vambraces",
+  "name": "Dragonslayer Plate Vambraces",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Heavy Plate Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Plate_Gauntlets",
+  "name": "Dragonslayer Plate Gauntlets",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Heavy Plate Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Plate_Boots",
+  "name": "Dragonslayer Plate Boots",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Heavy Plate Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Plate_Full_Helm",
+  "name": "Dragonslayer Plate Full Helm",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Heavy Plate Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Lament_Mail_Chausses",
+  "name": "Dragonslayer Lament Mail Chausses",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Minstrel Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Hard_Leather_Tunic",
+  "name": "Dragonslayer Hard Leather Tunic",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Infiltrator Armor (1)",
+   "Dragonslayer Mauler Armor (Albion) (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Hard_Leather_Pants",
+  "name": "Dragonslayer Hard Leather Pants",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Friar Armor (1)",
+   "Dragonslayer Mauler Armor (Albion) (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Hard_Leather_Sleeves",
+  "name": "Dragonslayer Hard Leather Sleeves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Infiltrator Armor (1)",
+   "Dragonslayer Mauler Armor (Albion) (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Hard_Leather_Gloves",
+  "name": "Dragonslayer Hard Leather Gloves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Friar Armor (1)",
+   "Dragonslayer Infiltrator Armor (1)",
+   "Dragonslayer Mauler Armor (Albion) (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Hard_Leather_Shoes",
+  "name": "Dragonslayer Hard Leather Shoes",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Mauler Armor (Albion) (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Hard_Leather_Full_Helm",
+  "name": "Dragonslayer Hard Leather Full Helm",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Friar Armor (1)",
+   "Dragonslayer Infiltrator Armor (1)",
+   "Dragonslayer Mauler Armor (Albion) (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Holy_Mail_Hauberk",
+  "name": "Dragonslayer Holy Mail Hauberk",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Cleric Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Holy_Mail_Chausses",
+  "name": "Dragonslayer Holy Mail Chausses",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Cleric Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Holy_Mail_Armguards",
+  "name": "Dragonslayer Holy Mail Armguards",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Cleric Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Holy_Mail_Gauntlets",
+  "name": "Dragonslayer Holy Mail Gauntlets",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Cleric Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Holy_Mail_Boots",
+  "name": "Dragonslayer Holy Mail Boots",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Cleric Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Soft_Leather_Pants",
+  "name": "Dragonslayer Soft Leather Pants",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Infiltrator Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Soft_Leather_Shoes",
+  "name": "Dragonslayer Soft Leather Shoes",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Infiltrator Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Lamellar_Jerkin",
+  "name": "Dragonslayer Lamellar Jerkin",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Scout Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Lamellar_Leggings",
+  "name": "Dragonslayer Lamellar Leggings",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Scout Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Lamellar_Armguards",
+  "name": "Dragonslayer Lamellar Armguards",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Scout Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Lamellar_Boots",
+  "name": "Dragonslayer Lamellar Boots",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Scout Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Lamellar_Gauntlets",
+  "name": "Dragonslayer Lamellar Gauntlets",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Scout Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Lamellar_Full_Helm",
+  "name": "Dragonslayer Lamellar Full Helm",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Scout Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Blessed_Leather_Tunic",
+  "name": "Dragonslayer Blessed Leather Tunic",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Friar Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Blessed_Leather_Sleeves",
+  "name": "Dragonslayer Blessed Leather Sleeves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Friar Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Blessed_Leather_Shoes",
+  "name": "Dragonslayer Blessed Leather Shoes",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Friar Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Soft_Leather_Tunic",
+  "name": "Dragonslayer Soft Leather Tunic",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Infiltrator Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Arawnite_Mail_Hauberk",
+  "name": "Dragonslayer Arawnite Mail Hauberk",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Reaver Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Lament_Mail_Hauberk",
+  "name": "Dragonslayer Lament Mail Hauberk",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Minstrel Armor (1)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Padded_Robes",
+  "name": "Dragonslayer Padded Robes",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Mystical Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Padded_Breeches_Mid",
+  "name": "Dragonslayer Padded Breeches",
+  "realm": "Midgard",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Mystical Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Padded_Breeches_Hib",
+  "name": "Dragonslayer Padded Breeches",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Arcane Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Padded_Sleeves",
+  "name": "Dragonslayer Padded Sleeves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Mystical Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Padded_Gloves",
+  "name": "Dragonslayer Padded Gloves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Mystical Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Padded_Slippers",
+  "name": "Dragonslayer Padded Slippers",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Mystical Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Padded_Full_Helm",
+  "name": "Dragonslayer Padded Full Helm",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Mystical Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Hard_Starklaedar_Tunic",
+  "name": "Dragonslayer Hard Starklaedar Tunic",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Mauler Armor (Midgard) (2)",
+   "Dragonslayer Shadowblade Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Hard_Starklaedar_Pants",
+  "name": "Dragonslayer Hard Starklaedar Pants",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Mauler Armor (Midgard) (2)",
+   "Dragonslayer Shadowblade Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Hard_Starklaedar_Sleeves",
+  "name": "Dragonslayer Hard Starklaedar Sleeves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Mauler Armor (Midgard) (2)",
+   "Dragonslayer Shadowblade Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Hard_Starklaedar_Gloves",
+  "name": "Dragonslayer Hard Starklaedar Gloves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Mauler Armor (Midgard) (2)",
+   "Dragonslayer Shadowblade Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Starklaedar_Full_Helm",
+  "name": "Dragonslayer Starklaedar Full Helm",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Mauler Armor (Midgard) (2)",
+   "Dragonslayer Shadowblade Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Starkaskodd_Jerkin",
+  "name": "Dragonslayer Starkaskodd Jerkin",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Berserker Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Starkaskodd_Leggings",
+  "name": "Dragonslayer Starkaskodd Leggings",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Berserker Armor (2)",
+   "Dragonslayer Savage Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Starkaskodd_Armguards",
+  "name": "Dragonslayer Starkaskodd Armguards",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Berserker Armor (2)",
+   "Dragonslayer Savage Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Starkaskodd_Boots",
+  "name": "Dragonslayer Starkaskodd Boots",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Berserker Armor (2)",
+   "Dragonslayer Savage Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Starkaskodd_Gauntlets",
+  "name": "Dragonslayer Starkaskodd Gauntlets",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Berserker Armor (2)",
+   "Dragonslayer Savage Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Starkaskodd_Full_Helm",
+  "name": "Dragonslayer Starkaskodd Full Helm",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Berserker Armor (2)",
+   "Dragonslayer Savage Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Starkakedja_Hauberk",
+  "name": "Dragonslayer Starkakedja Hauberk",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Skald Armor (2)",
+   "Dragonslayer Warrior Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Starkakedja_Chausses",
+  "name": "Dragonslayer Starkakedja Chausses",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Skald Armor (2)",
+   "Dragonslayer Warrior Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Starkakedja_Armguards",
+  "name": "Dragonslayer Starkakedja Armguards",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Skald Armor (2)",
+   "Dragonslayer Valkyrie Armor (2)",
+   "Dragonslayer Warrior Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Starkakedja_Gauntlets",
+  "name": "Dragonslayer Starkakedja Gauntlets",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Skald Armor (2)",
+   "Dragonslayer Valkyrie Armor (2)",
+   "Dragonslayer Warrior Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Starkakedja_Boots",
+  "name": "Dragonslayer Starkakedja Boots",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Skald Armor (2)",
+   "Dragonslayer Valkyrie Armor (2)",
+   "Dragonslayer Warrior Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Starkakedja_Full_Helm",
+  "name": "Dragonslayer Starkakedja Full Helm",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Skald Armor (2)",
+   "Dragonslayer Valkyrie Armor (2)",
+   "Dragonslayer Warrior Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Odin_Starkakedja_Chausses",
+  "name": "Dragonslayer Odin Starkakedja Chausses",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Thane Armor (2)",
+   "Dragonslayer Valkyrie Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Seer_Starkakedja_Hauberk",
+  "name": "Dragonslayer Seer Starkakedja Hauberk",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Seer Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Seer_Starkakedja_Chausses",
+  "name": "Dragonslayer Seer Starkakedja Chausses",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Seer Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Seer_Starkakedja_Arms",
+  "name": "Dragonslayer Seer Starkakedja Arms",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Seer Armor (2)",
+   "Dragonslayer Thane Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Seer_Starkakedja_Gloves",
+  "name": "Dragonslayer Seer Starkakedja Gloves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Seer Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Seer_Starkakedja_Boots",
+  "name": "Dragonslayer Seer Starkakedja Boots",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Seer Armor (2)",
+   "Dragonslayer Thane Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Seer_Starkakedja_Full_Helm",
+  "name": "Dragonslayer Seer Starkakedja Full Helm",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Seer Armor (2)",
+   "Dragonslayer Thane Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Soft_Starklaedar_Shoes",
+  "name": "Dragonslayer Soft Starklaedar Shoes",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Shadowblade Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Savage_Starkaskodd_Jerkin",
+  "name": "Dragonslayer Savage Starkaskodd Jerkin",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Savage Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Feral_Starkaskodd_Jerkin",
+  "name": "Dragonslayer Feral Starkaskodd Jerkin",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Hunter Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Feral_Starkaskodd_Legs",
+  "name": "Dragonslayer Feral Starkaskodd Legs",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Hunter Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Feral_Starkaskodd_Arms",
+  "name": "Dragonslayer Feral Starkaskodd Arms",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Hunter Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Feral_Starkaskodd_Boots",
+  "name": "Dragonslayer Feral Starkaskodd Boots",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Hunter Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Feral_Starkaskodd_Gloves",
+  "name": "Dragonslayer Feral Starkaskodd Gloves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Hunter Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Feral_Starkaskodd_Full_Helm",
+  "name": "Dragonslayer Feral Starkaskodd Full Helm",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Hunter Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Storm_Starkakedja_Gloves",
+  "name": "Dragonslayer Storm Starkakedja Gloves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Thane Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Odin_Starkakedja_Hauberk",
+  "name": "Dragonslayer Odin Starkakedja Hauberk",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Thane Armor (2)",
+   "Dragonslayer Valkyrie Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Shadow_Starklaedar_Tunic",
+  "name": "Dragonslayer Shadow Starklaedar Tunic",
+  "realm": "Midgard",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Shadowblade Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Bragi_Starkakedja_Hauberk",
+  "name": "Dragonslayer Bragi Starkakedja Hauberk",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Skald Armor (2)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Woven_Robe",
+  "name": "Dragonslayer Woven Robe",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Arcane Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Woven_Sleeves",
+  "name": "Dragonslayer Woven Sleeves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Arcane Armor (3)",
+   "Dragonslayer Valewalker Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Woven_Gloves",
+  "name": "Dragonslayer Woven Gloves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Arcane Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Woven_Slippers",
+  "name": "Dragonslayer Woven Slippers",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Arcane Armor (3)",
+   "Dragonslayer Valewalker Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Woven_Full_Helm",
+  "name": "Dragonslayer Woven Full Helm",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Arcane Armor (3)",
+   "Dragonslayer Valewalker Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_cruaigh_sleeves",
+  "name": "Dragonslayer Cruaigh Sleeves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Mauler Armor (Hibernia) (3)",
+   "Dragonslayer Nightshade Armor (3)",
+   "Dragonslayer Vampiir Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_cruaigh_gloves",
+  "name": "Dragonslayer Cruaigh Gloves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Mauler Armor (Hibernia) (3)",
+   "Dragonslayer Nightshade Armor (3)",
+   "Dragonslayer Vampiir Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Cruaig_Shoes",
+  "name": "Dragonslayer Cruaigh Shoes",
+  "realm": "Hibernia",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Mauler Armor (Hibernia) (3)",
+   "Dragonslayer Vampiir Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_cruaigh_full_helm",
+  "name": "Dragonslayer Cruaigh Full Helm",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Mauler Armor (Hibernia) (3)",
+   "Dragonslayer Nightshade Armor (3)",
+   "Dragonslayer Vampiir Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_cailiocht_full_helm",
+  "name": "Dragonslayer Cailiocht Full Helm",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Bard Armor (3)",
+   "Dragonslayer Blademaster Armor (3)",
+   "Dragonslayer Ranger Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_osnadurtha_chausses",
+  "name": "Dragonslayer Osnadurtha Chausses",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Champion Armor (3)",
+   "Dragonslayer Hero Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_osnadurtha_vambraces",
+  "name": "Dragonslayer Osnadurtha Vambraces",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Champion Armor (3)",
+   "Dragonslayer Hero Armor (3)",
+   "Dragonslayer Warden Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_osnadurtha_gauntlets",
+  "name": "Dragonslayer Osnadurtha Gauntlets",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Champion Armor (3)",
+   "Dragonslayer Hero Armor (3)",
+   "Dragonslayer Warden Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_osnadurtha_boots",
+  "name": "Dragonslayer Osnadurtha Boots",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Champion Armor (3)",
+   "Dragonslayer Hero Armor (3)",
+   "Dragonslayer Warden Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_osnadurtha_full_helm",
+  "name": "Dragonslayer Osnadurtha Full Helm",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Champion Armor (3)",
+   "Dragonslayer Hero Armor (3)",
+   "Dragonslayer Warden Armor (3)",
+   "Druid Dragonslayer Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_regrown_osnadurtha_legs",
+  "name": "Dragonslayer Regrown Osnadurtha Legs",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Warden Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_shadowy_cruaigh_pants",
+  "name": "Dragonslayer Shadowy Cruaigh Pants",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Nightshade Armor (3)",
+   "Dragonslayer Vampiir Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Dirge_Cailiocht_Jerkin",
+  "name": "Dragonslayer Dirge Cailiocht Jerkin",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Bard Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Dirge_Cailiocht_Legs",
+  "name": "Dragonslayer Dirge Cailiocht Legs",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Bard Armor (3)",
+   "Dragonslayer Ranger Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Dirge_Cailiocht_Arms",
+  "name": "Dragonslayer Dirge Cailiocht Arms",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Bard Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Dirge_Cailiocht_Boots",
+  "name": "Dragonslayer Dirge Cailiocht Boots",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Bard Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonslayer_Dirge_Cailiocht_Gloves",
+  "name": "Dragonslayer Dirge Cailiocht Gloves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Bard Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_soft_cruaigh_shoes",
+  "name": "Dragonslayer Soft Cruaigh Shoes",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Nightshade Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_holy_osnadurtha_hauberk",
+  "name": "Dragonslayer Holy Osnadurtha Hauberk",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Druid Dragonslayer Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_holy_osnadurtha_legs",
+  "name": "Dragonslayer Holy Osnadurtha Legs",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Druid Dragonslayer Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_holy_osnadurtha_arms",
+  "name": "Dragonslayer Holy Osnadurtha Arms",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Druid Dragonslayer Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_holy_osnadurtha_gloves",
+  "name": "Dragonslayer Holy Osnadurtha Gloves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Druid Dragonslayer Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_holy_osnadurtha_boots",
+  "name": "Dragonslayer Holy Osnadurtha Boots",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Druid Dragonslayer Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_nature_cailiocht_gloves",
+  "name": "Dragonslayer Nature Cailiocht Gloves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Ranger Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_nature_cailiocht_arms",
+  "name": "Dragonslayer Nature Cailiocht Arms",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Ranger Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_nature_cailiocht_boots",
+  "name": "Dragonslayer Nature Cailiocht Boots",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Ranger Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_moss_padded_pants",
+  "name": "Dragonslayer Moss Padded Pants",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Valewalker Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_moss_woven_gloves",
+  "name": "Dragonslayer Moss Woven Gloves",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Valewalker Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_soft_cruaigh_tunic",
+  "name": "Dragonslayer Soft Cruaigh Tunic",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Nightshade Armor (3)",
+   "Dragonslayer Vampiir Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_nature_cailiocht_jerkin",
+  "name": "Dragonslayer Nature Cailiocht Jerkin",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Ranger Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_osnadurtha_hauberk",
+  "name": "Dragonslayer Osnadurtha Hauberk",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Hero Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_moss_woven_vest",
+  "name": "Dragonslayer Moss Woven Vest",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Valewalker Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_defiant_osnadurtha_vest",
+  "name": "Dragonslayer Defiant Osnadurtha Vest",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Champion Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "dragonslayer_regrown_osnadurtha_vest",
+  "name": "Dragonslayer Regrown Osnadurtha Vest",
+  "realm": "All",
+  "live_id": null,
+  "quests": [
+   "Dragonslayer Warden Armor (3)"
+  ],
+  "also_in_stores": [],
+  "new_row": false
+ }
+]

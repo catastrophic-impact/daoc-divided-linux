@@ -1,0 +1,155 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-27T17:59:03.780765+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "SpellLine",
+   "key": 1794,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellLineID": 1794,
+    "KeyName": "Witchcraft Chain",
+    "Name": "Witchcraft Chain",
+    "Spec": "Witchcraft",
+    "IsBaseLine": 0,
+    "ClassIDHint": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-warlock-test-v1-66200",
+   "op": "update",
+   "before": {
+    "LineName": "Witchcraft"
+   },
+   "after": {
+    "LineName": "Witchcraft Chain"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-warlock-test-v1-66201",
+   "op": "update",
+   "before": {
+    "LineName": "Witchcraft"
+   },
+   "after": {
+    "LineName": "Witchcraft Chain"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-warlock-test-v1-66202",
+   "op": "update",
+   "before": {
+    "LineName": "Witchcraft"
+   },
+   "after": {
+    "LineName": "Witchcraft Chain"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-warlock-test-v1-66203",
+   "op": "update",
+   "before": {
+    "LineName": "Witchcraft"
+   },
+   "after": {
+    "LineName": "Witchcraft Chain"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-warlock-test-v1-66210",
+   "op": "update",
+   "before": {
+    "LineName": "Witchcraft"
+   },
+   "after": {
+    "LineName": "Witchcraft Chain"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-warlock-test-v1-66211",
+   "op": "update",
+   "before": {
+    "LineName": "Witchcraft"
+   },
+   "after": {
+    "LineName": "Witchcraft Chain"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-warlock-test-v1-66212",
+   "op": "update",
+   "before": {
+    "LineName": "Witchcraft"
+   },
+   "after": {
+    "LineName": "Witchcraft Chain"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-warlock-test-v1-66213",
+   "op": "update",
+   "before": {
+    "LineName": "Witchcraft"
+   },
+   "after": {
+    "LineName": "Witchcraft Chain"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-warlock-test-v1-66220",
+   "op": "update",
+   "before": {
+    "LineName": "Witchcraft"
+   },
+   "after": {
+    "LineName": "Witchcraft Chain"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-warlock-test-v1-66221",
+   "op": "update",
+   "before": {
+    "LineName": "Witchcraft"
+   },
+   "after": {
+    "LineName": "Witchcraft Chain"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-warlock-test-v1-66222",
+   "op": "update",
+   "before": {
+    "LineName": "Witchcraft"
+   },
+   "after": {
+    "LineName": "Witchcraft Chain"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-warlock-test-v1-66230",
+   "op": "update",
+   "before": {
+    "LineName": "Witchcraft"
+   },
+   "after": {
+    "LineName": "Witchcraft Chain"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

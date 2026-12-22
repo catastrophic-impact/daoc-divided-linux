@@ -22,8 +22,14 @@ namespace DOL.GameServerConsole
 		/// </summary>
 		private static readonly Logging.Logger log = Logging.LoggerManager.Create(MethodBase.GetCurrentMethod().DeclaringType);
 
+		/// <summary>
+		/// A command typed at the server console answers here: print it, or the person at the console sees nothing
+		/// (DR-042: the "needs a character in the game" refusal, and every other command's reply, went to a debug log
+		/// that is off).
+		/// </summary>
 		public void SendMessage(string msg, eChatType type, eChatLoc loc)
 		{
+			Console.WriteLine(msg);
 			if (log.IsDebugEnabled)
 				log.Debug(string.Format("({0}, {1}): {2}", type, loc, msg));
 		}
@@ -124,7 +130,13 @@ namespace DOL.GameServerConsole
 		public void SendUpdatePlayer() { }
 		public void SendUpdatePlayerSkills(bool updateInternalCache) { }
 		public void SendUpdateWeaponAndArmorStats() { }
-		public void SendCustomTextWindow(string caption, IList<string> text) { }
+		public void SendCustomTextWindow(string caption, IList<string> text)
+		{
+			Console.WriteLine(caption);
+			if (text != null)
+				foreach (string line in text)
+					Console.WriteLine(line);
+		}
 		public void SendEncumbrance() { }
 		public void SendAddFriends(string[] friendNames) { }
 		public void SendRemoveFriends(string[] friendNames) { }

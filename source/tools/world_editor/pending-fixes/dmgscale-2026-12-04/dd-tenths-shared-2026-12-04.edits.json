@@ -1,0 +1,11 @@
+[
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 67235
+  },
+  "set": {
+   "Damage": 92.7
+  }
+ }
+]

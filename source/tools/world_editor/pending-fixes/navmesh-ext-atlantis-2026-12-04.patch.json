@@ -1,0 +1,212 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-04T23:11:21.000349+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Mob",
+   "key": "alb_100014960",
+   "op": "update",
+   "before": {
+    "X": 348316,
+    "Y": 582012
+   },
+   "after": {
+    "X": 348310,
+    "Y": 582018
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100014960",
+   "op": "update",
+   "before": {
+    "X": 348316,
+    "Y": 582012
+   },
+   "after": {
+    "X": 348310,
+    "Y": 582018
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100014960",
+   "op": "update",
+   "before": {
+    "X": 348316,
+    "Y": 582012
+   },
+   "after": {
+    "X": 348310,
+    "Y": 582018
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100007109",
+   "op": "update",
+   "before": {
+    "Z": 10855
+   },
+   "after": {
+    "Z": 9693
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100010012",
+   "op": "update",
+   "before": {
+    "Z": 10855
+   },
+   "after": {
+    "Z": 9673
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100014335",
+   "op": "update",
+   "before": {
+    "Z": 10855
+   },
+   "after": {
+    "Z": 9594
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100015206",
+   "op": "update",
+   "before": {
+    "Z": 10855
+   },
+   "after": {
+    "Z": 9647
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100016551",
+   "op": "update",
+   "before": {
+    "Z": 10855
+   },
+   "after": {
+    "Z": 9594
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100007109",
+   "op": "update",
+   "before": {
+    "Z": 10855
+   },
+   "after": {
+    "Z": 9693
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100010012",
+   "op": "update",
+   "before": {
+    "Z": 10855
+   },
+   "after": {
+    "Z": 9673
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100014335",
+   "op": "update",
+   "before": {
+    "Z": 10855
+   },
+   "after": {
+    "Z": 9594
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100015206",
+   "op": "update",
+   "before": {
+    "Z": 10855
+   },
+   "after": {
+    "Z": 9647
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100016551",
+   "op": "update",
+   "before": {
+    "Z": 10855
+   },
+   "after": {
+    "Z": 9594
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100007109",
+   "op": "update",
+   "before": {
+    "Z": 10855
+   },
+   "after": {
+    "Z": 9693
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100010012",
+   "op": "update",
+   "before": {
+    "Z": 10855
+   },
+   "after": {
+    "Z": 9673
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100014335",
+   "op": "update",
+   "before": {
+    "Z": 10855
+   },
+   "after": {
+    "Z": 9594
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100015206",
+   "op": "update",
+   "before": {
+    "Z": 10855
+   },
+   "after": {
+    "Z": 9647
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100016551",
+   "op": "update",
+   "before": {
+    "Z": 10855
+   },
+   "after": {
+    "Z": 9594
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

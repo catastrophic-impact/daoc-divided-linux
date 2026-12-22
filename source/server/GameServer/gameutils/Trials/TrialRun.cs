@@ -53,11 +53,11 @@ namespace DOL.GS.Trials
             Definition = starter.Definition;
             Starter = starter;
             Leader = leader;
-            bool alone = Definition.Scope == TrialScope.Solo || leader.Group == null;
-            _players = alone ? new() { leader }
-                : leader.Group.GetPlayersInTheGroup().Where(player => player.IsWithinRadius(starter, Definition.LeashRange)).ToHashSet();
+            // The leader's group, and for a Raid-scope trial the battlegroup's other groups too (DR-352).
+            List<GameLiving> party = TrialParty.Members(leader, Definition.Scope).ToList();
+            _players = party.OfType<GamePlayer>().Where(player => player.IsWithinRadius(starter, Definition.LeashRange)).ToHashSet();
             _players.Add(leader);
-            PartySize = alone ? 1 : leader.Group.GetMembersInTheGroup().Count(member => member.IsWithinRadius(starter, Definition.LeashRange));
+            PartySize = Math.Max(1, party.Count(member => member.IsWithinRadius(starter, Definition.LeashRange)));
             HealthScale = TrialScaling.HealthScale(Definition.Scope, PartySize);
             DamageScale = TrialScaling.DamageScale(Definition.Scope, PartySize);
         }
@@ -71,14 +71,25 @@ namespace DOL.GS.Trials
         }
 
         public bool IsParticipant(GamePlayer player) => _players.Contains(player) ||
-            Definition.Scope != TrialScope.Solo && player.Group != null && player.Group == Leader.Group;
+            Definition.Scope != TrialScope.Solo && PartyPlayers.Contains(player);
+
+        /// <summary>Everyone taking part now, bots too, wherever they stand: the starting players and the party (TrialParty).
+        /// A solo trial still lists the leader's group here, as the kits always did (moving companions along, telling them).</summary>
+        public IEnumerable<GameLiving> PartyMembers =>
+            _players.Cast<GameLiving>().Concat(TrialParty.Members(Leader,
+                Definition.Scope == TrialScope.Solo ? TrialScope.Group : Definition.Scope)).Distinct();
+
+        /// <summary>The players of <see cref="PartyMembers"/>.</summary>
+        public IEnumerable<GamePlayer> PartyPlayers => PartyMembers.OfType<GamePlayer>();
 
         /// <summary>In a solo trial only the starter and their pets count.</summary>
         public bool MayHurt(GameObject source)
         {
             if (Definition.Scope != TrialScope.Solo)
                 return true;
-            GameObject root = source is GameNPC { Brain: IControlledBrain controlled } ? controlled.GetPlayerOwner() : source;
+            // Account companions and other bots carry an IControlledBrain that names the player as owner, but they are
+            // helpers, not pets: in single combat their blows must not land (bot playtest 2026-11-14, 1.5).
+            GameObject root = source is GameNPC { Brain: IControlledBrain controlled } and not GameBot ? controlled.GetPlayerOwner() : source;
             return root == Leader;
         }
 
@@ -95,8 +106,12 @@ namespace DOL.GS.Trials
 
         public void Tell(string message)
         {
-            foreach (GamePlayer player in _players.Concat(Leader.Group?.GetPlayersInTheGroup() ?? Enumerable.Empty<GamePlayer>()).Distinct().Where(player => player.ObjectState == GameObject.eObjectState.Active))
+            foreach (GamePlayer player in PartyPlayers.Where(player => player.ObjectState == GameObject.eObjectState.Active))
+            {
                 player.Out.SendMessage(message, eChatType.CT_ScreenCenter, eChatLoc.CL_SystemWindow);
+                // DR-529: trial (dungeon) lines also stay in the chat window.
+                player.Out.SendMessage(message, eChatType.CT_Important, eChatLoc.CL_SystemWindow);
+            }
         }
 
         public TrialMob Spawn(TrialMobSpec spec)
@@ -193,9 +208,9 @@ namespace DOL.GS.Trials
         /// <summary>Many trials are fought on the sea floor, and a long fight must not end in drowning.</summary>
         private void GrantBreath()
         {
-            foreach (GamePlayer player in _players.Where(player => !player.CanBreathUnderWater))
+            foreach (GamePlayer player in _players)
             {
-                player.CanBreathUnderWater = true;
+                SeaFloorBreath.Lend(player);
                 _breathing.Add(player);
             }
         }
@@ -204,7 +219,7 @@ namespace DOL.GS.Trials
         {
             bool here = _players.Any(player => player.IsAlive && player.ObjectState == GameObject.eObjectState.Active &&
                 player.CurrentRegion == Starter.CurrentRegion && player.IsWithinRadius(Starter, Definition.LeashRange));
-            bool bots = Definition.Scope != TrialScope.Solo && Leader.Group?.GetMembersInTheGroup()
+            bool bots = Definition.Scope != TrialScope.Solo && PartyMembers
                 .Any(member => member is GameBot && member.IsAlive && member.IsWithinRadius(Starter, Definition.LeashRange)) == true;
 
             _abandoned = here || bots ? 0 : _abandoned + 1;
@@ -227,7 +242,7 @@ namespace DOL.GS.Trials
                 foreach (GameLiving source in sources.ToList())
                 {
                     foreach (GameLiving target in Hostiles(source, pulse.Radius))
-                        target.TakeDamage(source, pulse.DamageType, damage, 0);
+                        target.TrialDamage(source, pulse.DamageType, damage);
                 }
                 if (!string.IsNullOrEmpty(pulse.Message))
                     Tell(pulse.Message);
@@ -307,8 +322,8 @@ namespace DOL.GS.Trials
             }
             foreach (TrialMob mob in _mobs.Where(mob => mob.ObjectState == GameObject.eObjectState.Active).ToList())
                 mob.Delete();
-            foreach (GamePlayer player in _breathing)
-                player.CanBreathUnderWater = false;
+            // DR-120: a few minutes to swim up instead of drowning the moment the trial ends.
+            SeaFloorBreath.ReleaseLater(_breathing, Definition.Name);
             if (success)
                 TrialManager.Award(this);
             TrialManager.Finished(this);

@@ -1,0 +1,157 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-28T13:26:47.393305+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ItemTemplate",
+   "key": "3Dragonsworn_Dagger_Hib",
+   "op": "update",
+   "before": {
+    "Object_Type": 19
+   },
+   "after": {
+    "Object_Type": 21
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Azure Crusher",
+   "op": "update",
+   "before": {
+    "Object_Type": 22
+   },
+   "after": {
+    "Object_Type": 20
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Boglach's_Blade",
+   "op": "update",
+   "before": {
+    "Object_Type": 8
+   },
+   "after": {
+    "Object_Type": 19
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bow of the Stonewatch",
+   "op": "update",
+   "before": {
+    "Object_Type": 5,
+    "Model": 569
+   },
+   "after": {
+    "Object_Type": 9,
+    "Model": 132
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Conquering_Armsman_Stone_Render",
+   "op": "update",
+   "before": {
+    "Object_Type": 7
+   },
+   "after": {
+    "Object_Type": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Conquering_Heretic_Stone_Render",
+   "op": "update",
+   "before": {
+    "Object_Type": 24
+   },
+   "after": {
+    "Object_Type": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_alb_gloves_of_prestidigitation",
+   "op": "update",
+   "before": {
+    "Object_Type": 33,
+    "SPD_ABS": 10,
+    "Model": 39
+   },
+   "after": {
+    "Object_Type": 34,
+    "SPD_ABS": 19,
+    "Model": 85
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Cuiseags_Steel",
+   "op": "update",
+   "before": {
+    "Object_Type": 19
+   },
+   "after": {
+    "Object_Type": 21
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "LightfootBoots",
+   "op": "update",
+   "before": {
+    "Object_Type": 34
+   },
+   "after": {
+    "Object_Type": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Maleficent_Darkspire_Shortbow",
+   "op": "update",
+   "before": {
+    "Object_Type": 9
+   },
+   "after": {
+    "Object_Type": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Staff of the Icesplinter",
+   "op": "update",
+   "before": {
+    "Object_Type": 8
+   },
+   "after": {
+    "Object_Type": 28
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Succor_Lab",
+   "op": "update",
+   "before": {
+    "Object_Type": 12
+   },
+   "after": {
+    "Object_Type": 8
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Venom_Veil_Dagger",
+   "op": "update",
+   "before": {
+    "Object_Type": 19
+   },
+   "after": {
+    "Object_Type": 21
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

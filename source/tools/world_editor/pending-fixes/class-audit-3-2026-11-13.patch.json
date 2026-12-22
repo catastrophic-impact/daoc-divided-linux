@@ -1,0 +1,932 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-13T23:23:11.210896+00:00",
+ "clientWorld": "bb01d5e0ea8847ce322f77ff0f61fa511cdd4b62aee99f583e39db36b54983dc",
+ "changes": [
+  {
+   "table": "Spell",
+   "key": "local-deathknight-test-v1-71041",
+   "op": "update",
+   "before": {
+    "Target": "Group",
+    "Range": 1500,
+    "Radius": 1500,
+    "Description": ""
+   },
+   "after": {
+    "Target": "Self",
+    "Range": 0,
+    "Radius": 0,
+    "Description": "Increases your critical hit chance with all magic by 1% while it pulses."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-deathknight-test-v1-71042",
+   "op": "update",
+   "before": {
+    "Target": "Group",
+    "Range": 1500,
+    "Radius": 1500,
+    "Description": ""
+   },
+   "after": {
+    "Target": "Self",
+    "Range": 0,
+    "Radius": 0,
+    "Description": "Increases your critical hit chance with all magic by 2% while it pulses."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-deathknight-test-v1-71043",
+   "op": "update",
+   "before": {
+    "Target": "Group",
+    "Range": 1500,
+    "Radius": 1500,
+    "Description": ""
+   },
+   "after": {
+    "Target": "Self",
+    "Range": 0,
+    "Radius": 0,
+    "Description": "Increases your critical hit chance with all magic by 3% while it pulses."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-deathknight-test-v1-71044",
+   "op": "update",
+   "before": {
+    "Target": "Group",
+    "Range": 1500,
+    "Radius": 1500,
+    "Description": ""
+   },
+   "after": {
+    "Target": "Self",
+    "Range": 0,
+    "Radius": 0,
+    "Description": "Increases your critical hit chance with all magic by 4% while it pulses."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-deathknight-test-v1-71045",
+   "op": "update",
+   "before": {
+    "Target": "Group",
+    "Range": 1500,
+    "Radius": 1500,
+    "Description": ""
+   },
+   "after": {
+    "Target": "Self",
+    "Range": 0,
+    "Radius": 0,
+    "Description": "Increases your critical hit chance with all magic by 5% while it pulses."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-deathknight-test-v1-71145",
+   "op": "update",
+   "before": {
+    "Target": "Realm"
+   },
+   "after": {
+    "Target": "Group"
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-deathknight-test-v1-71159",
+   "op": "update",
+   "before": {
+    "CastTime": 8.0
+   },
+   "after": {
+    "CastTime": 10.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70042",
+   "op": "update",
+   "before": {
+    "Value": 40.0
+   },
+   "after": {
+    "Value": 60.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70043",
+   "op": "update",
+   "before": {
+    "Value": 40.0
+   },
+   "after": {
+    "Value": 60.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70044",
+   "op": "update",
+   "before": {
+    "Value": 40.0
+   },
+   "after": {
+    "Value": 60.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70045",
+   "op": "update",
+   "before": {
+    "Value": 40.0
+   },
+   "after": {
+    "Value": 60.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70046",
+   "op": "update",
+   "before": {
+    "Value": 40.0
+   },
+   "after": {
+    "Value": 60.0
+   }
+  },
+  {
+   "table": "SpellLine",
+   "key": 1791,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellLineID": 1791,
+    "KeyName": "Infiltrator Stealth Baseline",
+    "Name": "Stealth Baseline",
+    "Spec": "Stealth",
+    "IsBaseLine": 1,
+    "ClassIDHint": 9,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-envenom-live-v1-77474",
+   "op": "update",
+   "before": {
+    "LineName": "Infiltrator Stealth"
+   },
+   "after": {
+    "LineName": "Infiltrator Stealth Baseline"
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77474",
+   "op": "update",
+   "before": {
+    "CastTime": 0.0
+   },
+   "after": {
+    "CastTime": 2.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-mauler-test-v1-67000",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-mauler-test-v1-67001",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "1151",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "1153",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "1154",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "1155",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "1156",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 5
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Instruments_11",
+   "op": "update",
+   "before": {
+    "LineName": "Minstrel Instruments Baseline"
+   },
+   "after": {
+    "LineName": "Instruments"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Instruments_23",
+   "op": "update",
+   "before": {
+    "LineName": "Minstrel Instruments Baseline"
+   },
+   "after": {
+    "LineName": "Instruments"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Instruments_3",
+   "op": "update",
+   "before": {
+    "LineName": "Minstrel Instruments Baseline"
+   },
+   "after": {
+    "LineName": "Instruments"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Instruments_33",
+   "op": "update",
+   "before": {
+    "LineName": "Minstrel Instruments Baseline"
+   },
+   "after": {
+    "LineName": "Instruments"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Instruments_43_2",
+   "op": "update",
+   "before": {
+    "LineName": "Minstrel Instruments Baseline"
+   },
+   "after": {
+    "LineName": "Instruments"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-hybrid-live-v1-74064",
+   "op": "update",
+   "before": {
+    "LineName": "Minstrel Instruments Baseline"
+   },
+   "after": {
+    "LineName": "Instruments"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-hybrid-live-v1-74065",
+   "op": "update",
+   "before": {
+    "LineName": "Minstrel Instruments Baseline"
+   },
+   "after": {
+    "LineName": "Instruments"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-hybrid-live-v1-74066",
+   "op": "update",
+   "before": {
+    "LineName": "Minstrel Instruments Baseline"
+   },
+   "after": {
+    "LineName": "Instruments"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-hybrid-live-v1-74067",
+   "op": "update",
+   "before": {
+    "LineName": "Minstrel Instruments Baseline"
+   },
+   "after": {
+    "LineName": "Instruments"
+   }
+  },
+  {
+   "table": "SpellLine",
+   "key": 1790,
+   "op": "delete",
+   "before": {
+    "SpellLineID": 1790,
+    "KeyName": "Minstrel Instruments Baseline",
+    "Name": "Instruments Baseline",
+    "Spec": "Instruments",
+    "IsBaseLine": 1,
+    "ClassIDHint": 4,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   },
+   "after": {}
+  },
+  {
+   "table": "Spell",
+   "key": "1084",
+   "op": "update",
+   "before": {
+    "Power": 0
+   },
+   "after": {
+    "Power": 15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "105",
+   "op": "update",
+   "before": {
+    "Duration": 60
+   },
+   "after": {
+    "Duration": 45
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "106",
+   "op": "update",
+   "before": {
+    "Duration": 60
+   },
+   "after": {
+    "Duration": 45
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "107",
+   "op": "update",
+   "before": {
+    "Duration": 60
+   },
+   "after": {
+    "Duration": 90
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77288",
+   "op": "update",
+   "before": {
+    "Power": -10
+   },
+   "after": {
+    "Power": -15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77290",
+   "op": "update",
+   "before": {
+    "Power": -10
+   },
+   "after": {
+    "Power": -15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77218",
+   "op": "update",
+   "before": {
+    "CastTime": 2.0
+   },
+   "after": {
+    "CastTime": 0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77220",
+   "op": "update",
+   "before": {
+    "CastTime": 2.0
+   },
+   "after": {
+    "CastTime": 0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76222",
+   "op": "update",
+   "before": {
+    "CastTime": 0.0
+   },
+   "after": {
+    "CastTime": 2.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76223",
+   "op": "update",
+   "before": {
+    "CastTime": 0.0
+   },
+   "after": {
+    "CastTime": 2.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76224",
+   "op": "update",
+   "before": {
+    "CastTime": 0.0
+   },
+   "after": {
+    "CastTime": 2.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76225",
+   "op": "update",
+   "before": {
+    "CastTime": 0.0
+   },
+   "after": {
+    "CastTime": 2.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-linked-live-v1-77300",
+   "op": "update",
+   "before": {
+    "Power": -25
+   },
+   "after": {
+    "Power": 10
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-envenom-live-v1-77476",
+   "op": "update",
+   "before": {
+    "CastTime": 0.0
+   },
+   "after": {
+    "CastTime": 2.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77757",
+   "op": "update",
+   "before": {
+    "Duration": 10
+   },
+   "after": {
+    "Duration": 3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66000",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66001",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66002",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66003",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66004",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66005",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66010",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66011",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66012",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66013",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66014",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66015",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66020",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66021",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66022",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66023",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66024",
+   "op": "update",
+   "before": {
+    "RecastDelay": 0
+   },
+   "after": {
+    "RecastDelay": 1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66085",
+   "op": "update",
+   "before": {
+    "CastTime": 0.0
+   },
+   "after": {
+    "CastTime": 2.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66086",
+   "op": "update",
+   "before": {
+    "CastTime": 0.0
+   },
+   "after": {
+    "CastTime": 2.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79400",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 79400,
+    "ClientEffect": 159,
+    "Icon": 0,
+    "Name": "Jolting Staff",
+    "Description": "Damages the target for 50 energy damage.",
+    "Target": "Enemy",
+    "Range": 300,
+    "Power": 0,
+    "CastTime": 0.0,
+    "Damage": 50,
+    "DamageType": 12,
+    "Type": "DirectDamage",
+    "Duration": 0,
+    "Frequency": 0,
+    "Pulse": 0,
+    "PulsePower": 0,
+    "Radius": 0,
+    "RecastDelay": 0,
+    "ResurrectHealth": 0,
+    "ResurrectMana": 0,
+    "Value": 0.0,
+    "Concentration": 0,
+    "LifeDrainReturn": 0,
+    "AmnesiaChance": 0,
+    "Message1": "You are hit by Jolting Staff!",
+    "Message2": "{0} is hit by Jolting Staff!",
+    "Message3": "The effect of Jolting Staff fades.",
+    "Message4": "The effect of Jolting Staff fades from {0}.",
+    "InstrumentRequirement": 0,
+    "SpellGroup": 20503,
+    "EffectGroup": 0,
+    "SubSpellID": 0,
+    "MoveCast": 0,
+    "Uninterruptible": 0,
+    "IsFocus": 0,
+    "SharedTimerGroup": 0,
+    "IsPrimary": 0,
+    "IsSecondary": 0,
+    "AllowBolt": 0,
+    "PackageID": "class-audit-1113",
+    "TooltipId": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Spell_ID": "class-audit-1113-79400"
+   }
+  },
+  {
+   "table": "StyleXSpell",
+   "key": "local-mauler-test-v1-style-61-4023",
+   "op": "update",
+   "before": {
+    "SpellID": 67823
+   },
+   "after": {
+    "SpellID": 79400
+   }
+  },
+  {
+   "table": "StyleXSpell",
+   "key": "class-audit-1113-r3-24-154",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 20090,
+    "ClassID": 24,
+    "StyleID": 154,
+    "Chance": 100,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "StyleXSpell_ID": "class-audit-1113-r3-24-154"
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-bainshee-test-v1-68101",
+   "op": "update",
+   "before": {
+    "Damage": 3.0
+   },
+   "after": {
+    "Damage": 12.2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-vampiir-test-v1-69088",
+   "op": "update",
+   "before": {
+    "Damage": 10.0
+   },
+   "after": {
+    "Damage": 5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "class-audit-1113-79700",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 79700,
+    "ClientEffect": 10555,
+    "Icon": 10555,
+    "Name": "Phoenix Strike",
+    "Description": "Damages the target for 145.",
+    "Target": "Enemy",
+    "Range": 350,
+    "Power": 0,
+    "CastTime": 0.0,
+    "Damage": 145,
+    "DamageType": 14,
+    "Type": "DirectDamage",
+    "Duration": 0,
+    "Frequency": 0,
+    "Pulse": 0,
+    "PulsePower": 0,
+    "Radius": 0,
+    "RecastDelay": 0,
+    "ResurrectHealth": 0,
+    "ResurrectMana": 0,
+    "Value": 0.0,
+    "Concentration": 0,
+    "LifeDrainReturn": 0,
+    "AmnesiaChance": 0,
+    "Message1": "You are struck by a burst of spirit fire!",
+    "Message2": "{0} is struck by a burst of spirit fire!",
+    "Message3": "The fire fades.",
+    "Message4": "The fire around {0} fades.",
+    "InstrumentRequirement": 0,
+    "SpellGroup": 79700,
+    "EffectGroup": 67815,
+    "SubSpellID": 0,
+    "MoveCast": 0,
+    "Uninterruptible": 0,
+    "IsFocus": 0,
+    "SharedTimerGroup": 0,
+    "IsPrimary": 0,
+    "IsSecondary": 0,
+    "AllowBolt": 0,
+    "PackageID": "class-audit-1113",
+    "TooltipId": 32015,
+    "LastTimeRowUpdated": "2026-11-13 00:00:00",
+    "Spell_ID": "class-audit-1113-79700"
+   }
+  },
+  {
+   "table": "StyleXSpell",
+   "key": "local-mauler-test-v1-style-62-4015",
+   "op": "update",
+   "before": {
+    "SpellID": 67815
+   },
+   "after": {
+    "SpellID": 79700
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

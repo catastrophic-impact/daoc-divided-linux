@@ -717,6 +717,15 @@ namespace DOL.GS
                     playerUpdate |= PlayerUpdate.WeaponArmor;
                     break;
                 }
+                case eEffect.SavageBuff:
+                {
+                    // One effect type for every Savage self buff (melee resists, parry, evade, damage): without this the
+                    // resist sheet kept its old numbers while Ignore Attacks ran (DR-573).
+                    playerUpdate |= PlayerUpdate.Resists;
+                    playerUpdate |= PlayerUpdate.Stats;
+                    playerUpdate |= PlayerUpdate.WeaponArmor;
+                    break;
+                }
             }
 
             return playerUpdate;

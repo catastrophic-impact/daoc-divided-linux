@@ -1,6 +1,7 @@
 CHANGES (short tldr, newest first)
 
 2026-12-21
+- Synced with DividedRealms up to DR-dev-0.1p (2026-12-18): new bot group fighting (retreat, main assist, opening mez, fight board), companion orders, raid and keep-defense events, Living Server RvR changes, fewer gear allocations, world update step. Our own changes kept (bot ground offset, login takeover, bracket bots, load governor, tile streaming). 10,086 unit tests pass, 2 skipped (tests only; nothing from this sync played in game yet).
 - Navmesh tile streaming (server property navmesh_tile_streaming, off by default, restart needed): a zone's navigation mesh is no longer all in memory; only the tiles near a route are loaded and idle ones are freed after navmesh_tile_idle_seconds (default 300). Idle server memory with no bots went from 7.6 GB to about 4.5 GB. With 130 bots in the world: 5-6 GB instead of 7.9 GB, but the game loop ran at 87-92% of its rate instead of 98% (long cross-zone routes are slow); not yet checked: doors, players.
 
 2026-11-13

@@ -1,0 +1,24 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-17T20:16:04.874348+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "LootGenerator",
+   "key": "local-df-cl15-weapon-drops",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "MobName": null,
+    "MobGuild": null,
+    "MobFaction": null,
+    "RegionID": 249,
+    "LootGeneratorClass": "DOL.GS.LootGeneratorDarknessFallsWeapons",
+    "ExclusivePriority": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LootGenerator_ID": "local-df-cl15-weapon-drops"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

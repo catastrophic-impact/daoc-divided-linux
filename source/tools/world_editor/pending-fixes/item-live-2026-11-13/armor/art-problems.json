@@ -1,0 +1,1432 @@
+[
+ {
+  "Id_nb": "lv2315",
+  "name": "Cap of the Intuit",
+  "realm": "Albion",
+  "live_model": 822,
+  "problem": "model 822 \"Albion Cloth Cap\" has no Helm column",
+  "used_instead": null,
+  "new_row": true,
+  "note": "live model kept"
+ },
+ {
+  "Id_nb": "lv2708",
+  "name": "Eir's Circlet",
+  "realm": "Midgard",
+  "live_model": 627,
+  "problem": "model 627 \"tiara\" has no Helm column",
+  "used_instead": null,
+  "new_row": true,
+  "note": "live model kept"
+ },
+ {
+  "Id_nb": "lv4652",
+  "name": "Light Coral Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "used_instead": null,
+  "new_row": true,
+  "note": "live model kept"
+ },
+ {
+  "Id_nb": "lv4653",
+  "name": "Coral Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "used_instead": null,
+  "new_row": true,
+  "note": "live model kept"
+ },
+ {
+  "Id_nb": "lv6399",
+  "name": "Crown of Woven Rainbows",
+  "realm": "Midgard",
+  "live_model": 511,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "used_instead": null,
+  "new_row": true,
+  "note": "live model kept"
+ },
+ {
+  "Id_nb": "lv14074",
+  "name": "Moldy Goblin Cap",
+  "realm": "All",
+  "live_model": 822,
+  "problem": "model 822 \"Albion Cloth Cap\" has no Helm column",
+  "used_instead": null,
+  "new_row": true,
+  "note": "live model kept"
+ },
+ {
+  "Id_nb": "lv15482",
+  "name": "Crown of Sea Hound Scales",
+  "realm": "Albion",
+  "live_model": 511,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "used_instead": null,
+  "new_row": true,
+  "note": "live model kept"
+ },
+ {
+  "Id_nb": "lv26967",
+  "name": "Exceptional Shimmering Dissident Cap",
+  "realm": "Albion",
+  "live_model": 822,
+  "problem": "model 822 \"Albion Cloth Cap\" has no Helm column",
+  "used_instead": null,
+  "new_row": true,
+  "note": "live model kept"
+ },
+ {
+  "Id_nb": "lv26991",
+  "name": "Gargoyle Toothed Gauntlets",
+  "realm": "Hibernia",
+  "live_model": 2776,
+  "problem": "model 2776 \"Possessed Hibernia studded/reinforced boots\" has no Gloves column",
+  "used_instead": null,
+  "new_row": true,
+  "note": "live model kept"
+ },
+ {
+  "Id_nb": "lv33428",
+  "name": "Mhira's Tiara",
+  "realm": "Albion",
+  "live_model": 627,
+  "problem": "model 627 \"tiara\" has no Helm column",
+  "used_instead": null,
+  "new_row": true,
+  "note": "live model kept"
+ },
+ {
+  "Id_nb": "lv48072",
+  "name": "Circlet of Sea Hound Scales",
+  "realm": "Albion",
+  "live_model": 596,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "used_instead": null,
+  "new_row": true,
+  "note": "live model kept"
+ },
+ {
+  "Id_nb": "lv48136",
+  "name": "Pristine Fuliginous Tiara",
+  "realm": "Albion",
+  "live_model": 596,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "used_instead": null,
+  "new_row": true,
+  "note": "live model kept"
+ },
+ {
+  "Id_nb": "lv49601",
+  "name": "Gnollish Otherworld Cap",
+  "realm": "Albion",
+  "live_model": 822,
+  "problem": "model 822 \"Albion Cloth Cap\" has no Helm column",
+  "used_instead": null,
+  "new_row": true,
+  "note": "live model kept"
+ },
+ {
+  "Id_nb": "1_Azure_Crown_of_Notes",
+  "name": "Azure Crown of Notes",
+  "realm": "Albion",
+  "live_model": 511,
+  "our_model": 1290,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "1_Celestial_Warchain_Crown",
+  "name": "Celestial Warchain Crown",
+  "realm": "Albion",
+  "live_model": 511,
+  "our_model": 1290,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "2_Foe_Hammers_Crown",
+  "name": "Foe Hammer's Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 834,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "2_Ice_Shadow_Crown",
+  "name": "Ice-Shadow Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 336,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "2_Tuscarian_Clan_Crown",
+  "name": "Tuscarian Clan Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 830,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "2_Tuscarian_Discordant_Crown",
+  "name": "Tuscarian Discordant Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 834,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Azure Prayerbound Crown",
+  "name": "Azure Prayerbound Crown",
+  "realm": "Albion",
+  "live_model": 511,
+  "our_model": 1295,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Azure_Incandescent_Crown",
+  "name": "Azure Incandescent Crown",
+  "realm": "Hibernia",
+  "live_model": 511,
+  "our_model": 1298,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Black_Crystal_Fairy_Crown",
+  "name": "Black Crystal Fairy Crown",
+  "realm": "Hibernia",
+  "live_model": 511,
+  "our_model": 840,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Blackthorn_Wreath",
+  "name": "Blackthorn Wreath",
+  "realm": "Hibernia",
+  "live_model": 627,
+  "our_model": 827,
+  "problem": "model 627 \"tiara\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Bladed_Crystal_Crown",
+  "name": "Bladed Crystal Crown",
+  "realm": "Hibernia",
+  "live_model": 511,
+  "our_model": 1292,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Blood-Stained_Tiara",
+  "name": "Blood-Stained Tiara",
+  "realm": "Midgard",
+  "live_model": 627,
+  "our_model": 825,
+  "problem": "model 627 \"tiara\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Blue_Crystal_Fairy_Crown",
+  "name": "Blue Crystal Fairy Crown",
+  "realm": "Hibernia",
+  "live_model": 511,
+  "our_model": 440,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Bright_Deamhan_Circlet_of_Agility",
+  "name": "Deamhan Circlet of Agility",
+  "realm": "Hibernia",
+  "live_model": 596,
+  "our_model": 826,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Brittle_Bone_Crown",
+  "name": "Brittle Bone Crown",
+  "realm": "Midgard",
+  "live_model": 596,
+  "our_model": 511,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Chitin_Scaled_Circlet",
+  "name": "Chitin Scaled Circlet",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 63,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Circlet_of_Defense",
+  "name": "Circlet of Defense",
+  "realm": "Midgard",
+  "live_model": 596,
+  "our_model": 825,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Circlet_of_Despairing_Souls",
+  "name": "Circlet of Despairing Souls",
+  "realm": "Hibernia",
+  "live_model": 596,
+  "our_model": 826,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Circlet_of_Lifeless_Dreams",
+  "name": "Circlet of Lifeless Dreams",
+  "realm": "Hibernia",
+  "live_model": 596,
+  "our_model": 840,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Circlet_of_Necromantic_Illusions",
+  "name": "Circlet of Necromantic Illusions",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 62,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Circlet_of_Reanimation",
+  "name": "Circlet of Reanimation",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 822,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Circlet_of_the_Desolate_Kobold",
+  "name": "Circlet of the Desolate Kobold",
+  "realm": "Midgard",
+  "live_model": 596,
+  "our_model": 831,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Circlet_of_the_Kobold_Hermit",
+  "name": "Circlet of the Kobold Hermit",
+  "realm": "Midgard",
+  "live_model": 596,
+  "our_model": 337,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Circlet_of_the_Kobold_Recluse",
+  "name": "Circlet of the Kobold Recluse",
+  "realm": "Midgard",
+  "live_model": 596,
+  "our_model": 825,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Circlet_of_the_Outcast",
+  "name": "Circlet of the Outcast",
+  "realm": "Midgard",
+  "live_model": 596,
+  "our_model": 831,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Circlet_of_the_Solitary_Kobold",
+  "name": "Circlet of the Solitary Kobold",
+  "realm": "Midgard",
+  "live_model": 596,
+  "our_model": 834,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "cq_alb_cap_of_the_quickthinker",
+  "name": "Cap of the Quickthinker",
+  "realm": "Albion",
+  "live_model": 822,
+  "our_model": 1294,
+  "problem": "model 822 \"Albion Cloth Cap\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "cq_mid_barbed_crescent_crown",
+  "name": "Barbed Crescent Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 834,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "cq_mid_rigid_crescent_crown",
+  "name": "Rigid Crescent Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 335,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "cq_mid_spiked_crescent_crown",
+  "name": "Spiked Crescent Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 1291,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "cq_mid_thick_crescent_crown",
+  "name": "Thick Crescent Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 834,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "cq_mid_woven_crescent_crown",
+  "name": "Woven Crescent Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 825,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Crown_of_Forebearance",
+  "name": "Crown of Forebearance",
+  "realm": "Albion",
+  "live_model": 511,
+  "our_model": 1294,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Crystaline_Ice_queen_Crown",
+  "name": "Crystaline Ice Queen Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 1291,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Cured Blackthorn Crown",
+  "name": "Cured Blackthorn Crown",
+  "realm": "Hibernia",
+  "live_model": 511,
+  "our_model": 1299,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Defiled Sanquine Crown",
+  "name": "Defiled Sanquine Crown",
+  "realm": "Albion",
+  "live_model": 511,
+  "our_model": 1290,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Defiled_Petulant_Crown",
+  "name": "Defiled Petulant Crown",
+  "realm": "Albion",
+  "live_model": 511,
+  "our_model": 1294,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Dire Ice Queen Crown",
+  "name": "Dire Ice Queen Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 829,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Dragon-shadow Crown",
+  "name": "Dragon-shadow Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 831,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Ebon Vanquishers Crown",
+  "name": "Ebon Vanquishers Crown",
+  "realm": "Albion",
+  "live_model": 511,
+  "our_model": 1290,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Encrusted_Cave_Crystal_Crown",
+  "name": "Encrusted Cave Crystal Crown",
+  "realm": "Hibernia",
+  "live_model": 511,
+  "our_model": 1292,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Faded_Cap_of_the_Risen",
+  "name": "Faded Cap of the Risen",
+  "realm": "Albion",
+  "live_model": 822,
+  "our_model": 823,
+  "problem": "model 822 \"Albion Cloth Cap\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Flawless_Fuliginous_Tiara",
+  "name": "Flawless Fuliginous Tiara",
+  "realm": "Hibernia",
+  "live_model": 596,
+  "our_model": 826,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Galite_Cave_Chitin_Crown",
+  "name": "Galite Cave Chitin Crown",
+  "realm": "Hibernia",
+  "live_model": 511,
+  "our_model": 1292,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Globule Covered Crown",
+  "name": "Globule Covered Crown",
+  "realm": "Hibernia",
+  "live_model": 511,
+  "our_model": 1298,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Govannon Embellished Kruna",
+  "name": "Govannon Embellished Kruna",
+  "realm": "All",
+  "live_model": 596,
+  "our_model": 35,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Govannon Silvery Kruna",
+  "name": "Govannon Silvery Kruna",
+  "realm": "All",
+  "live_model": 596,
+  "our_model": 1278,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Granite Seers Cap of the Heretic",
+  "name": "Granite Seers Cap of the Heretic",
+  "realm": "All",
+  "live_model": 822,
+  "our_model": 1276,
+  "problem": "model 822 \"Albion Cloth Cap\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Heavy_Coral_Crown",
+  "name": "Heavy Coral Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 834,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "helmoftheseveredsoul",
+  "name": "Helm of the Severed Soul",
+  "realm": "Albion",
+  "live_model": 822,
+  "our_model": 823,
+  "problem": "model 822 \"Albion Cloth Cap\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Heresy Imbued Cap",
+  "name": "Heresy Imbued Cap",
+  "realm": "All",
+  "live_model": 822,
+  "our_model": 596,
+  "problem": "model 822 \"Albion Cloth Cap\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Ifor's_Headband",
+  "name": "Ifor's Headband",
+  "realm": "Albion",
+  "live_model": 109,
+  "our_model": 822,
+  "problem": "model 109 \"Dog Collar\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Ifors_Headband",
+  "name": "Ifor's Headband",
+  "realm": "Albion",
+  "live_model": 109,
+  "our_model": 822,
+  "problem": "model 109 \"Dog Collar\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Livid_Deceiver's_Crown",
+  "name": "Livid Deceiver's Crown",
+  "realm": "Albion",
+  "live_model": 511,
+  "our_model": 1290,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Mask_of_the_Dead",
+  "name": "Mask of the Dead",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 822,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_aquatic_cap_alb",
+  "name": "Aquatic Cap",
+  "realm": "Albion",
+  "live_model": 822,
+  "our_model": 823,
+  "problem": "model 822 \"Albion Cloth Cap\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_barely_torn_cap_alb",
+  "name": "barely torn cap",
+  "realm": "Albion",
+  "live_model": 822,
+  "our_model": 823,
+  "problem": "model 822 \"Albion Cloth Cap\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_bone_crown_of_the_intruding_inconnu_alb",
+  "name": "Bone Crown of the Intruding Inconnu",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 511,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_circlet_of_abundant_fortunes_alb",
+  "name": "Circlet of Abundant Fortunes",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 62,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_crown_of_blood_embrace_hib",
+  "name": "Crown of Blood Embrace",
+  "realm": "Hibernia",
+  "live_model": 511,
+  "our_model": 1299,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_crown_of_glacial_curses_mid",
+  "name": "Crown of Glacial Curses",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 825,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_crown_of_insanity_mid",
+  "name": "Crown of Insanity",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 831,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_crown_of_ooze_alb",
+  "name": "Crown of Ooze",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 1290,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_crown_of_the_darkheart_mid",
+  "name": "Crown of the Darkheart",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 1291,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_crown_of_the_intruding_inconnu_alb",
+  "name": "Crown of the Intruding Inconnu",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 511,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_crown_of_wailing_vines_hib",
+  "name": "Crown of Wailing Vines",
+  "realm": "Hibernia",
+  "live_model": 511,
+  "our_model": 1298,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_dunce_s_cap_alb",
+  "name": "Dunce's Cap",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 1281,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_flayed_skin_mask_alb",
+  "name": "Flayed Skin Mask",
+  "realm": "Albion",
+  "live_model": 822,
+  "our_model": 1294,
+  "problem": "model 822 \"Albion Cloth Cap\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_fool_s_cap_alb",
+  "name": "Fool's Cap",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 1281,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_govannon_battle_crown_alb",
+  "name": "Govannon Battle Crown",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 1290,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_govannon_battle_kruna_mid",
+  "name": "Govannon Battle Kruna",
+  "realm": "Midgard",
+  "live_model": 596,
+  "our_model": 2951,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_govannon_embellished_circlet_hib",
+  "name": "Govannon Embellished Circlet",
+  "realm": "Hibernia",
+  "live_model": 596,
+  "our_model": 440,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_govannon_embellished_crown_alb",
+  "name": "Govannon Embellished Crown",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 511,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_govannon_silvered_crown_alb",
+  "name": "Govannon Silvered Crown",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 822,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_govannon_silvery_circlet_hib",
+  "name": "Govannon Silvery Circlet",
+  "realm": "Hibernia",
+  "live_model": 596,
+  "our_model": 826,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_govannon_silvery_crown_alb",
+  "name": "Govannon Silvery Crown",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 822,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_govannon_spiked_crown_alb",
+  "name": "Govannon Spiked Crown",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 824,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_govannon_spiked_kruna_mid",
+  "name": "Govannon Spiked Kruna",
+  "realm": "Midgard",
+  "live_model": 596,
+  "our_model": 829,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_govannon_war_crown_alb",
+  "name": "Govannon War Crown",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 93,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_granite_speckled_woven_cap_alb",
+  "name": "Granite Speckled Woven Cap",
+  "realm": "Albion",
+  "live_model": 822,
+  "our_model": 1294,
+  "problem": "model 822 \"Albion Cloth Cap\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_leaf_and_bark_crown_hib",
+  "name": "Leaf and Bark Crown",
+  "realm": "Hibernia",
+  "live_model": 511,
+  "our_model": 1285,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_muck_covered_silver_circlet_alb",
+  "name": "Muck Covered Silver Circlet",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 63,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_mushroom_cap_mid",
+  "name": "Mushroom Cap",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 337,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_onslaught_crown_hib",
+  "name": "Onslaught Crown",
+  "realm": "Hibernia",
+  "live_model": 511,
+  "our_model": 1299,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_poorly_woven_cap_mid",
+  "name": "Poorly Woven Cap",
+  "realm": "Midgard",
+  "live_model": 822,
+  "our_model": 825,
+  "problem": "model 822 \"Albion Cloth Cap\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_slime_covered_mithril_circlet_alb",
+  "name": "Slime-covered Mithril Circlet",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 4056,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_slimy_bejeweled_crown_alb",
+  "name": "Slimy Bejeweled Crown",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 1290,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_sludge_covered_mithril_circlet_alb",
+  "name": "Sludge-covered Mithril Circlet",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 4056,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_tiara_of_abundant_treasures_alb",
+  "name": "Tiara of Abundant Treasures",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 4056,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_tiara_of_copious_treasures_alb",
+  "name": "Tiara of Copious Treasures",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 4056,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_torn_cap_alb",
+  "name": "torn cap",
+  "realm": "Albion",
+  "live_model": 822,
+  "our_model": 823,
+  "problem": "model 822 \"Albion Cloth Cap\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_whispering_silk_helm_alb",
+  "name": "Whispering Silk Helm",
+  "realm": "Albion",
+  "live_model": 822,
+  "our_model": 823,
+  "problem": "model 822 \"Albion Cloth Cap\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "md_wulfen_warlock_crescent_crown_mid",
+  "name": "Wulfen Warlock Crescent Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 825,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Necromantic_Circlet",
+  "name": "Necromantic Circlet",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 63,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "NightbledHelm",
+  "name": "Nightbled Helm",
+  "realm": "Albion",
+  "live_model": 822,
+  "our_model": 823,
+  "problem": "model 822 \"Albion Cloth Cap\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Pain Delved Helm",
+  "name": "Pain Delved Helm",
+  "realm": "Albion",
+  "live_model": 822,
+  "our_model": 823,
+  "problem": "model 822 \"Albion Cloth Cap\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "phosphorescent_galite_crown",
+  "name": "Phosphorescent Galite Crown",
+  "realm": "Hibernia",
+  "live_model": 511,
+  "our_model": 1292,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Primal_Spore_Covered_Crown",
+  "name": "Primal Spore Covered Crown",
+  "realm": "Hibernia",
+  "live_model": 511,
+  "our_model": 1292,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Reanimators_Circlet",
+  "name": "Reanimator's Circlet",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 824,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "recruits_quilted_cap",
+  "name": "Recruit's Quilted Cap",
+  "realm": "Albion",
+  "live_model": 822,
+  "our_model": 1229,
+  "problem": "model 822 \"Albion Cloth Cap\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Red_Crystal_Fairy_Crown",
+  "name": "Red Crystal Fairy Crown",
+  "realm": "Hibernia",
+  "live_model": 511,
+  "our_model": 827,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "rigid_razorback_crown",
+  "name": "Rigid Razorback Crown",
+  "realm": "Hibernia",
+  "live_model": 511,
+  "our_model": 1292,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Royal Assassin`s Crown",
+  "name": "Royal Assassin's Crown",
+  "realm": "Albion",
+  "live_model": 511,
+  "our_model": 62,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Runed Tuscarian Crown",
+  "name": "Runed Tuscarian Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 1296,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Sable Warlock`s Crown",
+  "name": "Sable Warlock's Crown",
+  "realm": "Albion",
+  "live_model": 511,
+  "our_model": 1294,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Sanguine Bowyer Crown",
+  "name": "Sanguine Bowyer Crown",
+  "realm": "Albion",
+  "live_model": 511,
+  "our_model": 1290,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Sanguine Silk Crown",
+  "name": "Sanguine Silk Crown",
+  "realm": "Albion",
+  "live_model": 511,
+  "our_model": 1294,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Shadowed Fatebinder`s Crown",
+  "name": "Shadowed Fatebinder's Crown",
+  "realm": "Albion",
+  "live_model": 511,
+  "our_model": 1294,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Shimmering_Flawless_Fuliginous_Tiara",
+  "name": "Flawless Fuliginous Tiara",
+  "realm": "Midgard",
+  "live_model": 596,
+  "our_model": 825,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Shimmering_Flawless_Fuliginous_Tiara1",
+  "name": "Flawless Fuliginous Tiara",
+  "realm": "Albion",
+  "live_model": 596,
+  "our_model": 822,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Shimmering_Mushroom_Cap",
+  "name": "Mushroom Cap",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 337,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Shimmering_Mushroom_Cap1",
+  "name": "Mushroom Cap",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 834,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Shimmering_Mushroom_Cap2",
+  "name": "Mushroom Cap",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 831,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Soul-scarred Crown",
+  "name": "Soul-scarred Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 1296,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Spiked_Coral_Crown",
+  "name": "Spiked Coral Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 831,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Spore_Cloud_Circlet",
+  "name": "Spore Cloud Circlet",
+  "realm": "Midgard",
+  "live_model": 596,
+  "our_model": 834,
+  "problem": "model 596 \"circlet\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "striated_blood_vine_crown",
+  "name": "Striated Blood Vine Crown",
+  "realm": "Hibernia",
+  "live_model": 511,
+  "our_model": 1298,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Superior_Gossamer_Mind-torn_Cap",
+  "name": "Superior Gossamer Mind-torn Cap",
+  "realm": "Albion",
+  "live_model": 822,
+  "our_model": 823,
+  "problem": "model 822 \"Albion Cloth Cap\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Superior_Gossamer_Spirit-torn_Cap",
+  "name": "Superior Gossamer Spirit-torn Cap",
+  "realm": "Albion",
+  "live_model": 822,
+  "our_model": 823,
+  "problem": "model 822 \"Albion Cloth Cap\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Tuscarian_Bloodforged_Crown",
+  "name": "Tuscarian Bloodforged Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 1291,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Tuscarian_Monitor_Crown",
+  "name": "Tuscarian Monitor Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 834,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Tuscarian_Oracle_Crown",
+  "name": "Tuscarian Oracle Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 834,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Vaporous_Crown",
+  "name": "Vaporous Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 825,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Vigilant_Oathbinder's_Crown",
+  "name": "Vigilant Oathbinder's Crown",
+  "realm": "Albion",
+  "live_model": 511,
+  "our_model": 1290,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "vine_covered_crown",
+  "name": "Vine Covered Crown",
+  "realm": "Hibernia",
+  "live_model": 511,
+  "our_model": 1292,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "virulent_sporite_crown",
+  "name": "Virulent Sporite Crown",
+  "realm": "Hibernia",
+  "live_model": 511,
+  "our_model": 1298,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "White_Crystal_Fairy_Crown",
+  "name": "White Crystal Fairy Crown",
+  "realm": "Hibernia",
+  "live_model": 511,
+  "our_model": 826,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Wintery_Seekers_Crown",
+  "name": "Wintery Seeker's Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 1291,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Woven_Ice_Queen_Crown",
+  "name": "Woven Ice Queen Crown",
+  "realm": "Midgard",
+  "live_model": 511,
+  "our_model": 825,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ },
+ {
+  "Id_nb": "Writhing_Blackthorn_Crown",
+  "name": "Writhing Blackthorn Crown",
+  "realm": "Hibernia",
+  "live_model": 511,
+  "our_model": 1298,
+  "problem": "model 511 \"Crown\" has no Helm column",
+  "new_row": false,
+  "note": "our model kept"
+ }
+]

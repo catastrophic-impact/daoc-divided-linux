@@ -1,0 +1,274 @@
+[
+ {
+  "table": "Spell",
+  "set": {
+   "DamageType": 10
+  },
+  "where": {
+   "SpellID": 77532
+  }
+ },
+ {
+  "table": "Spell",
+  "set": {
+   "DamageType": 10
+  },
+  "where": {
+   "SpellID": 77533
+  }
+ },
+ {
+  "table": "Spell",
+  "set": {
+   "ClientEffect": 7236
+  },
+  "where": {
+   "SpellID": 77751
+  }
+ },
+ {
+  "table": "Spell",
+  "set": {
+   "ClientEffect": 7237
+  },
+  "where": {
+   "SpellID": 77752
+  }
+ },
+ {
+  "table": "Mob",
+  "where": {
+   "ClassType": "DOL.GS.GameAuruliteMerchant"
+  },
+  "set": {
+   "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg35679",
+  "set": {
+   "ProcSpellID1": 0,
+   "SpellID": 806951,
+   "Charges": -1,
+   "MaxCharges": -1,
+   "CanUseEvery": 720
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg35681",
+  "set": {
+   "ProcSpellID1": 0,
+   "SpellID": 806951,
+   "Charges": -1,
+   "MaxCharges": -1,
+   "CanUseEvery": 720
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "BlademasterFuarSteel",
+  "set": {
+   "Object_Type": 21,
+   "Type_Damage": 3,
+   "Realm": 3
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "BlademasterDragonslayerFuarSteel",
+  "set": {
+   "Object_Type": 21,
+   "Type_Damage": 3,
+   "Realm": 3
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Staff of Torments",
+  "set": {
+   "Object_Type": 28,
+   "SPD_ABS": 55
+  }
+ },
+ {
+  "table": "Regions",
+  "set": {
+   "DivingEnabled": 1
+  },
+  "where": {
+   "RegionID": 1
+  }
+ },
+ {
+  "table": "Regions",
+  "set": {
+   "DivingEnabled": 1
+  },
+  "where": {
+   "RegionID": 100
+  }
+ },
+ {
+  "table": "Regions",
+  "set": {
+   "DivingEnabled": 1
+  },
+  "where": {
+   "RegionID": 200
+  }
+ },
+ {
+  "table": "ZonePoint",
+  "key": "eod-catexit-710-1",
+  "set": {
+   "TargetX": 562771,
+   "TargetY": 514546,
+   "TargetZ": 2746,
+   "TargetRegion": 1,
+   "TargetHeading": 2048
+  }
+ },
+ {
+  "table": "ZonePoint",
+  "key": "eod-catexit-712-1",
+  "set": {
+   "TargetX": 562771,
+   "TargetY": 514546,
+   "TargetZ": 2746,
+   "TargetRegion": 1,
+   "TargetHeading": 2048
+  }
+ },
+ {
+  "table": "ZonePoint",
+  "key": "eod-catexit-721-1",
+  "set": {
+   "TargetX": 524359,
+   "TargetY": 479941,
+   "TargetZ": 4828,
+   "TargetRegion": 1,
+   "TargetHeading": 2048
+  }
+ },
+ {
+  "table": "Mob",
+  "copy": "99997345",
+  "key": "local-deathknight-test-v1-trainer-8",
+  "set": {
+   "Name": "Isolde",
+   "ClassType": "DOL.GS.Trainer.DeathKnightTrainer",
+   "Guild": "Death Knight Trainer",
+   "X": 31090,
+   "Y": 37123,
+   "PackageID": "local-deathknight-test-v1",
+   "NPCTemplateID": -1
+  }
+ },
+ {
+  "table": "Mob",
+  "copy": "b6dd3979-b047-41af-9025-5b77829d4508",
+  "key": "local-deathknight-test-v1-trainer-9",
+  "set": {
+   "Name": "Branwen",
+   "ClassType": "DOL.GS.Trainer.DeathKnightTrainer",
+   "Guild": "Death Knight Trainer",
+   "X": 568526,
+   "Y": 538827,
+   "PackageID": "local-deathknight-test-v1",
+   "NPCTemplateID": -1
+  }
+ },
+ {
+  "table": "Mob",
+  "copy": "41fe4c23-c31c-4caf-b368-4c589701b05e",
+  "key": "local-deathknight-test-v1-trainer-10",
+  "set": {
+   "Name": "Aldric",
+   "ClassType": "DOL.GS.Trainer.DeathKnightTrainer",
+   "Guild": "Death Knight Trainer",
+   "X": 676291,
+   "Y": 569123,
+   "PackageID": "local-deathknight-test-v1",
+   "NPCTemplateID": -1
+  }
+ },
+ {
+  "table": "Mob",
+  "copy": "da06bb8c-2e67-4ce2-8ea3-d9c2e7187a61",
+  "key": "local-deathknight-test-v1-trainer-11",
+  "set": {
+   "Name": "Mordwen",
+   "ClassType": "DOL.GS.Trainer.DeathKnightTrainer",
+   "Guild": "Death Knight Trainer",
+   "X": 567048,
+   "Y": 669811,
+   "PackageID": "local-deathknight-test-v1",
+   "NPCTemplateID": -1
+  }
+ },
+ {
+  "table": "Mob",
+  "copy": "c3e2b074-4afb-4bd2-92a1-c9f99af4f18f",
+  "key": "dr583-highlander-rogue-trainer",
+  "set": {
+   "Name": "Master Ailsa",
+   "X": 508600,
+   "Y": 476250,
+   "Z": 2304,
+   "Heading": 986,
+   "PackageID": "dr583",
+   "NPCTemplateID": -1
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "local-deathknight-test-v1-trainer-1",
+  "set": {
+   "NPCTemplateID": -1
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "local-deathknight-test-v1-trainer-2",
+  "set": {
+   "NPCTemplateID": -1
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "local-deathknight-test-v1-trainer-3",
+  "set": {
+   "NPCTemplateID": -1
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "local-deathknight-test-v1-trainer-4",
+  "set": {
+   "NPCTemplateID": -1
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "local-deathknight-test-v1-trainer-5",
+  "set": {
+   "NPCTemplateID": -1
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "local-deathknight-test-v1-trainer-6",
+  "set": {
+   "NPCTemplateID": -1
+  }
+ },
+ {
+  "table": "Mob",
+  "key": "local-deathknight-test-v1-trainer-7",
+  "set": {
+   "NPCTemplateID": -1
+  }
+ }
+]

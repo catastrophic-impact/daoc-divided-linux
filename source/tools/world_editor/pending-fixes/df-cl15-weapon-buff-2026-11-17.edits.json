@@ -1,0 +1,2625 @@
+[
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_abyssal_cabalist_staff_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 36,
+   "Bonus3": 9,
+   "Bonus4": 9,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 8,
+   "Bonus9": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_abyssal_cleric_mace_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 9,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 15,
+   "Bonus7": 8,
+   "Bonus8": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_abyssal_friar_mace_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 9,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 15,
+   "Bonus7": 8,
+   "Bonus8": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_abyssal_heretic_barbed_chain_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 9,
+   "Bonus4": 15,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 15,
+   "Bonus9": 8
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_abyssal_heretic_flail_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 9,
+   "Bonus4": 15,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 15,
+   "Bonus9": 8
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_abyssal_heretic_mace_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 9,
+   "Bonus4": 15,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 15,
+   "Bonus9": 8
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_abyssal_minstrel_harp_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 38,
+   "Bonus3": 15,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 8,
+   "Bonus8": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_abyssal_necromancer_staff_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 36,
+   "Bonus3": 9,
+   "Bonus4": 9,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 8,
+   "Bonus9": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_abyssal_sorcerer_staff_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 36,
+   "Bonus3": 9,
+   "Bonus4": 9,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 8,
+   "Bonus9": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_abyssal_theurgist_staff_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 36,
+   "Bonus3": 9,
+   "Bonus4": 9,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 8,
+   "Bonus9": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_abyssal_wizard_staff_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 36,
+   "Bonus3": 9,
+   "Bonus4": 9,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 8,
+   "Bonus9": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_berserker_heavy_axe_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_berserker_heavy_hammer_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_berserker_heavy_sword_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_healer_heavy_hammer_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 18,
+   "Bonus3": 18,
+   "Bonus4": 11,
+   "Bonus5": 11,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 8
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_hunter_composite_bow_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 38,
+   "Bonus3": 15,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 8,
+   "Bonus8": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_hunter_slashing_spear_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_hunter_spear_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_hunter_sword_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_mauler_war_staff_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_savage_heavy_axe_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_savage_heavy_hammer_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_savage_heavy_sword_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_shadowblade_heavy_axe_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 6,
+   "Bonus3": 18,
+   "Bonus4": 18,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_shadowblade_heavy_sword_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 6,
+   "Bonus3": 18,
+   "Bonus4": 18,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_shaman_heavy_hammer_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 18,
+   "Bonus3": 18,
+   "Bonus4": 11,
+   "Bonus5": 11,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 8
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_skald_heavy_axe_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 23,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_skald_heavy_hammer_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 23,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_skald_heavy_sword_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 23,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_thane_heavy_axe_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 23,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_thane_heavy_hammer_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 23,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_thane_heavy_sword_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 23,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_valkyrie_heavy_sword_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 20,
+   "Bonus4": 15,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 8
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_valkyrie_slashing_spear_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 20,
+   "Bonus4": 15,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 8
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_valkyrie_spear_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 20,
+   "Bonus4": 15,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 8
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_warrior_heavy_axe_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_warrior_heavy_hammer_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_blighted_warrior_heavy_sword_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_chthonian_armsman_arch_mace_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_chthonian_armsman_flamberge_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_chthonian_armsman_halberd_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_chthonian_armsman_lance_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_chthonian_armsman_mattock_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_chthonian_armsman_pike_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_chthonian_friar_quarter_staff_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 20,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 15,
+   "Bonus10": 8
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_chthonian_mauler_war_staff_all",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_chthonian_paladin_great_edge_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_chthonian_paladin_great_hammer_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_chthonian_paladin_great_sword_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_chthonian_scout_longbow_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 38,
+   "Bonus3": 15,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 8,
+   "Bonus8": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_armsman_blade_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_armsman_edge_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_armsman_mace_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_cleric_mace_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 24,
+   "Bonus3": 9,
+   "Bonus4": 24,
+   "Bonus5": 9,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_heretic_barbed_chain_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 6,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_heretic_flail_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 6,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_heretic_mace_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 6,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_infiltrator_blade_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 6,
+   "Bonus3": 18,
+   "Bonus4": 18,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_infiltrator_edge_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 6,
+   "Bonus3": 18,
+   "Bonus4": 18,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_mauler_fist_wrap_all",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_mercenary_blade_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_mercenary_edge_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_mercenary_mace_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_minstrel_blade_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 6,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_minstrel_edge_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 6,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_paladin_blade_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_paladin_edge_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_paladin_mace_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_reaver_barbed_chain_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 23,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_reaver_blade_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 23,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_reaver_edge_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 23,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_reaver_flail_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 23,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_reaver_mace_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 23,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_scout_blade_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_darkflame_scout_edge_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_flamescarred_infiltrator_blade_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 6,
+   "Bonus3": 18,
+   "Bonus4": 18,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_flamescarred_infiltrator_edge_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 6,
+   "Bonus3": 18,
+   "Bonus4": 18,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_flamescarred_mauler_fist_wrap_all",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_flamescarred_mercenary_blade_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_flamescarred_mercenary_edge_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_flamescarred_mercenary_mace_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_frostshard_berserker_axe_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_frostshard_mauler_hand_wrap_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_frostshard_savage_slashing_claw_all",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_frostshard_savage_thrashing_claw_all",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_frostshard_shadowblade_axe_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 6,
+   "Bonus3": 18,
+   "Bonus4": 18,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_berserker_axe_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_berserker_hammer_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_berserker_sword_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_healer_hammer_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 18,
+   "Bonus3": 18,
+   "Bonus4": 11,
+   "Bonus5": 11,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 8
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_hunter_sword_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_mauler_fist_wrap_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_savage_axe_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_savage_hammer_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_savage_slashing_glaive_all",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_savage_sword_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_savage_thrashing_glaive_all",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_shadowblade_axe_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 6,
+   "Bonus3": 18,
+   "Bonus4": 18,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_shadowblade_sword_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 6,
+   "Bonus3": 18,
+   "Bonus4": 18,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_shaman_hammer_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 18,
+   "Bonus3": 18,
+   "Bonus4": 11,
+   "Bonus5": 11,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 8
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_skald_axe_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 23,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_skald_hammer_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 23,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_skald_sword_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 23,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_thane_axe_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 23,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_thane_hammer_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 23,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_thane_sword_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 23,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_valkyrie_sword_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 20,
+   "Bonus4": 15,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 8
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_warrior_axe_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_warrior_hammer_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_glacial_warrior_sword_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_hallowed_blade_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 9,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 15,
+   "Bonus7": 8,
+   "Bonus8": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_hallowed_cleaver_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_hallowed_hammer_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 9,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 15,
+   "Bonus7": 8,
+   "Bonus8": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_hallowed_hammer_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 9,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 15,
+   "Bonus7": 8,
+   "Bonus8": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_hallowed_sword_alb",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_hallowed_sword_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_icecursed_bonedancer_staff_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 36,
+   "Bonus3": 9,
+   "Bonus4": 9,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 8,
+   "Bonus9": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_icecursed_healer_hammer_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 9,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 15,
+   "Bonus7": 8,
+   "Bonus8": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_icecursed_healer_heavy_hammer_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 9,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 15,
+   "Bonus7": 8,
+   "Bonus8": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_icecursed_runemaster_staff_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 36,
+   "Bonus3": 9,
+   "Bonus4": 9,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 8,
+   "Bonus9": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_icecursed_shaman_hammer_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 9,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 15,
+   "Bonus7": 8,
+   "Bonus8": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_icecursed_shaman_heavy_hammer_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 9,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 15,
+   "Bonus7": 8,
+   "Bonus8": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_icecursed_spiritmaster_staff_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 36,
+   "Bonus3": 9,
+   "Bonus4": 9,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 8,
+   "Bonus9": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_icecursed_warlock_staff_mid",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 36,
+   "Bonus3": 9,
+   "Bonus4": 9,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 8,
+   "Bonus9": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_infectious_blademaster_blade_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_infectious_blademaster_hammer_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_infectious_blademaster_steel_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_infectious_mauler_fist_wrap_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_infectious_nightshade_blade_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 6,
+   "Bonus3": 18,
+   "Bonus4": 18,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_infectious_nightshade_steel_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 6,
+   "Bonus3": 18,
+   "Bonus4": 18,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_infectious_ranger_blade_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_infectious_ranger_steel_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_malignant_champion_warblade_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 20,
+   "Bonus4": 15,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 8
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_malignant_champion_warhammer_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 20,
+   "Bonus4": 15,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 8
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_malignant_hero_celtic_spear_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_malignant_hero_warblade_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_malignant_hero_warhammer_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_malignant_mauler_war_staff_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_malignant_ranger_recurve_bow_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 38,
+   "Bonus3": 15,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 8,
+   "Bonus8": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_malignant_valewalker_scythe_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 23,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_miasmic_animist_staff_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 36,
+   "Bonus3": 9,
+   "Bonus4": 9,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 8,
+   "Bonus9": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_miasmic_bainshee_staff_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 36,
+   "Bonus3": 9,
+   "Bonus4": 9,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 8,
+   "Bonus9": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_miasmic_bard_blade_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 9,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 15,
+   "Bonus7": 8,
+   "Bonus8": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_miasmic_bard_hammer_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 9,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 15,
+   "Bonus7": 8,
+   "Bonus8": 15,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_miasmic_bard_harp_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 38,
+   "Bonus3": 15,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 8,
+   "Bonus8": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_miasmic_druid_blade_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 9,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 15,
+   "Bonus7": 8,
+   "Bonus8": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_miasmic_druid_hammer_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 9,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 15,
+   "Bonus7": 8,
+   "Bonus8": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_miasmic_eldritch_staff_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 36,
+   "Bonus3": 9,
+   "Bonus4": 9,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 8,
+   "Bonus9": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_miasmic_enchanter_staff_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 36,
+   "Bonus3": 9,
+   "Bonus4": 9,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 8,
+   "Bonus9": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_miasmic_mentalist_staff_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 36,
+   "Bonus3": 9,
+   "Bonus4": 9,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 8,
+   "Bonus9": 15
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_miasmic_warden_blade_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 18,
+   "Bonus3": 18,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 15,
+   "Bonus7": 6,
+   "Bonus8": 8,
+   "Bonus9": 6,
+   "Bonus10": 8
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_miasmic_warden_hammer_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 18,
+   "Bonus3": 18,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 15,
+   "Bonus7": 6,
+   "Bonus8": 8,
+   "Bonus9": 6,
+   "Bonus10": 8
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_venomous_bard_blade_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 24,
+   "Bonus3": 9,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 24,
+   "Bonus10": 9
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_venomous_bard_hammer_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 24,
+   "Bonus3": 9,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 24,
+   "Bonus10": 9
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_venomous_blademaster_blade_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_venomous_blademaster_hammer_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_venomous_blademaster_steel_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_venomous_champion_blade_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 20,
+   "Bonus4": 15,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 8
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_venomous_champion_hammer_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 20,
+   "Bonus4": 15,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 8
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_venomous_champion_steel_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 20,
+   "Bonus3": 20,
+   "Bonus4": 15,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 8
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_venomous_druid_blade_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 24,
+   "Bonus3": 9,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 24,
+   "Bonus10": 9
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_venomous_druid_hammer_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 24,
+   "Bonus3": 9,
+   "Bonus4": 6,
+   "Bonus5": 6,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 24,
+   "Bonus10": 9
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_venomous_hero_blade_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_venomous_hero_hammer_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_venomous_hero_steel_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_venomous_mauler_fist_wrap_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_venomous_nightshade_blade_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 6,
+   "Bonus3": 18,
+   "Bonus4": 18,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_venomous_nightshade_steel_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 6,
+   "Bonus3": 18,
+   "Bonus4": 18,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_venomous_ranger_blade_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_venomous_ranger_steel_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 20,
+   "Bonus4": 20,
+   "Bonus5": 9,
+   "Bonus6": 9,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_venomous_vampiir_steel_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 23,
+   "Bonus3": 23,
+   "Bonus4": 9,
+   "Bonus5": 9,
+   "Bonus6": 6,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_venomous_warden_blade_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 18,
+   "Bonus3": 18,
+   "Bonus4": 11,
+   "Bonus5": 11,
+   "Bonus6": 8,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 8
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "bounty_venomous_warden_hammer_hib",
+  "set": {
+   "Bonus1": 6,
+   "Bonus2": 18,
+   "Bonus3": 18,
+   "Bonus4": 11,
+   "Bonus5": 11,
+   "Bonus6": 8,
+   "Bonus7": 6,
+   "Bonus8": 6,
+   "Bonus9": 6,
+   "Bonus10": 8
+  }
+ }
+]

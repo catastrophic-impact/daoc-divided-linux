@@ -408,4 +408,71 @@ public class UT_BotWeaponStats
             else Assert.That((int)damage, Is.GreaterThan(0));
         }
     }
+
+    private static ClassedBot Companion(Type cls, bool accountCompanion)
+    {
+        var bot = (ClassedBot)RuntimeHelpers.GetUninitializedObject(typeof(ClassedBot));
+        bot.Level = 40;
+        bot.Class = (ICharacterClass)Activator.CreateInstance(cls);
+        typeof(GameBot).GetProperty(nameof(GameBot.IsAccountCompanion))!.SetValue(bot, accountCompanion);
+        return bot;
+    }
+
+    private static DbInventoryItem OneHander(eObjectType type, int itemType, int hand, int levelRequirement)
+    {
+        DbItemTemplate template = LargeWeapon();
+        template.Object_Type = (int)type;
+        template.Item_Type = itemType;
+        template.Hand = hand;
+        template.LevelRequirement = levelRequirement;
+        return GameInventoryItem.Create(template);
+    }
+
+    /// <summary>
+    /// DR-580 (Discord 2026-11-28): a trained Blademaster companion held its weapons and did nothing. A player swings a
+    /// weapon whose level requirement is above its own level (only procs and bonuses wait), and may keep a one-hander in
+    /// the two-hand slot; an account companion refused both. Every dual-wield and other melee class of the 3 realms.
+    /// </summary>
+    [TestCase(typeof(ClassBlademaster), eObjectType.Blades)]
+    [TestCase(typeof(ClassChampion), eObjectType.Blades)]
+    [TestCase(typeof(ClassHero), eObjectType.Blunt)]
+    [TestCase(typeof(ClassRanger), eObjectType.Piercing)]
+    [TestCase(typeof(ClassNightshade), eObjectType.Piercing)]
+    [TestCase(typeof(ClassBerserker), eObjectType.Sword)]
+    [TestCase(typeof(ClassShadowblade), eObjectType.Sword)]
+    [TestCase(typeof(ClassWarrior), eObjectType.Axe)]
+    [TestCase(typeof(ClassSavage), eObjectType.HandToHand)]
+    [TestCase(typeof(ClassMercenary), eObjectType.SlashingWeapon)]
+    [TestCase(typeof(ClassInfiltrator), eObjectType.ThrustWeapon)]
+    [TestCase(typeof(ClassArmsman), eObjectType.CrushingWeapon)]
+    [TestCase(typeof(ClassReaver), eObjectType.Flexible)]
+    public void AccountCompanionSwingsWhatItsPlayerCouldSwing(Type cls, eObjectType type)
+    {
+        foreach ((int itemType, int hand) in new[] { (Slot.RIGHTHAND, 0), (Slot.LEFTHAND, 2) })
+        {
+            DbInventoryItem highLevel = OneHander(type, itemType, hand, 50);
+            DbInventoryItem inTwoHandSlot = OneHander(type, itemType, hand, 1);
+
+            ClassedBot companion = Companion(cls, true);
+            Assert.That(BotWeaponStats.FitsConfiguredSlot(companion, highLevel, eInventorySlot.RightHandWeapon), Is.True,
+                $"{cls.Name} companion, level 50 requirement at level 40");
+            Assert.That(BotWeaponStats.FitsConfiguredSlot(companion, inTwoHandSlot, eInventorySlot.TwoHandWeapon), Is.True,
+                $"{cls.Name} companion, one-hander in the two-hand slot");
+
+            // World bots keep both gates: they drive their own gear picks.
+            ClassedBot worldBot = Companion(cls, false);
+            Assert.That(BotWeaponStats.FitsConfiguredSlot(worldBot, highLevel, eInventorySlot.RightHandWeapon), Is.False);
+            Assert.That(BotWeaponStats.FitsConfiguredSlot(worldBot, inTwoHandSlot, eInventorySlot.TwoHandWeapon), Is.False);
+        }
+    }
+
+    [Test]
+    public void AccountCompanionShootsABowAboveItsLevelLikeItsPlayer()
+    {
+        DbItemTemplate bow = LargeWeapon();
+        bow.Object_Type = (int)eObjectType.RecurvedBow; bow.Item_Type = Slot.RANGED; bow.LevelRequirement = 50;
+        DbInventoryItem item = GameInventoryItem.Create(bow);
+        Assert.That(BotWeaponStats.MeetsLevelRequirement(Companion(typeof(ClassRanger), true), item), Is.True);
+        Assert.That(BotWeaponStats.MeetsLevelRequirement(Companion(typeof(ClassRanger), false), item), Is.False);
+    }
 }

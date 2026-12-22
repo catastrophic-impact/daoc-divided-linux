@@ -1,0 +1,943 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-04T23:14:45.463028+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Spell",
+   "key": "2505",
+   "op": "update",
+   "before": {
+    "Damage": 33.0
+   },
+   "after": {
+    "Damage": 33.2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2585",
+   "op": "update",
+   "before": {
+    "Damage": 90.0
+   },
+   "after": {
+    "Damage": 90.7
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2603",
+   "op": "update",
+   "before": {
+    "Damage": 26.0
+   },
+   "after": {
+    "Damage": 26.2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2608",
+   "op": "update",
+   "before": {
+    "Damage": 114.0
+   },
+   "after": {
+    "Damage": 114.7
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2610",
+   "op": "update",
+   "before": {
+    "Damage": 183.0
+   },
+   "after": {
+    "Damage": 184.1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2704",
+   "op": "update",
+   "before": {
+    "Damage": 49.0
+   },
+   "after": {
+    "Damage": 49.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2745",
+   "op": "update",
+   "before": {
+    "Damage": 102.0
+   },
+   "after": {
+    "Damage": 102.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2912",
+   "op": "update",
+   "before": {
+    "Damage": 33.0
+   },
+   "after": {
+    "Damage": 33.2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2956",
+   "op": "update",
+   "before": {
+    "Damage": 87.0
+   },
+   "after": {
+    "Damage": 87.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2965",
+   "op": "update",
+   "before": {
+    "Damage": 89.0
+   },
+   "after": {
+    "Damage": 89.7
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3467",
+   "op": "update",
+   "before": {
+    "Damage": 198.9
+   },
+   "after": {
+    "Damage": 200.1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3469",
+   "op": "update",
+   "before": {
+    "Damage": 288.4
+   },
+   "after": {
+    "Damage": 290.2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3470",
+   "op": "update",
+   "before": {
+    "Damage": 347.8
+   },
+   "after": {
+    "Damage": 350.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3502",
+   "op": "update",
+   "before": {
+    "Damage": 13.9
+   },
+   "after": {
+    "Damage": 14.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3503",
+   "op": "update",
+   "before": {
+    "Damage": 25.8
+   },
+   "after": {
+    "Damage": 26.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3504",
+   "op": "update",
+   "before": {
+    "Damage": 36.8
+   },
+   "after": {
+    "Damage": 37.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3505",
+   "op": "update",
+   "before": {
+    "Damage": 51.7
+   },
+   "after": {
+    "Damage": 52.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3506",
+   "op": "update",
+   "before": {
+    "Damage": 76.5
+   },
+   "after": {
+    "Damage": 77.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3507",
+   "op": "update",
+   "before": {
+    "Damage": 101.4
+   },
+   "after": {
+    "Damage": 102.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3508",
+   "op": "update",
+   "before": {
+    "Damage": 127.2
+   },
+   "after": {
+    "Damage": 128.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3509",
+   "op": "update",
+   "before": {
+    "Damage": 166.0
+   },
+   "after": {
+    "Damage": 167.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3510",
+   "op": "update",
+   "before": {
+    "Damage": 210.7
+   },
+   "after": {
+    "Damage": 212.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3526",
+   "op": "update",
+   "before": {
+    "Damage": 66.0
+   },
+   "after": {
+    "Damage": 66.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3543",
+   "op": "update",
+   "before": {
+    "Damage": 28.8
+   },
+   "after": {
+    "Damage": 29.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3544",
+   "op": "update",
+   "before": {
+    "Damage": 34.8
+   },
+   "after": {
+    "Damage": 35.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3545",
+   "op": "update",
+   "before": {
+    "Damage": 39.8
+   },
+   "after": {
+    "Damage": 40.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3546",
+   "op": "update",
+   "before": {
+    "Damage": 60.6
+   },
+   "after": {
+    "Damage": 61.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3547",
+   "op": "update",
+   "before": {
+    "Damage": 82.5
+   },
+   "after": {
+    "Damage": 83.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3548",
+   "op": "update",
+   "before": {
+    "Damage": 110.3
+   },
+   "after": {
+    "Damage": 111.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3549",
+   "op": "update",
+   "before": {
+    "Damage": 142.1
+   },
+   "after": {
+    "Damage": 143.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3620",
+   "op": "update",
+   "before": {
+    "Damage": 8.9
+   },
+   "after": {
+    "Damage": 9.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3621",
+   "op": "update",
+   "before": {
+    "Damage": 25.8
+   },
+   "after": {
+    "Damage": 26.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3622",
+   "op": "update",
+   "before": {
+    "Damage": 60.6
+   },
+   "after": {
+    "Damage": 61.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3623",
+   "op": "update",
+   "before": {
+    "Damage": 110.3
+   },
+   "after": {
+    "Damage": 111.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3624",
+   "op": "update",
+   "before": {
+    "Damage": 138.1
+   },
+   "after": {
+    "Damage": 139.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3625",
+   "op": "update",
+   "before": {
+    "Damage": 14.9
+   },
+   "after": {
+    "Damage": 15.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3626",
+   "op": "update",
+   "before": {
+    "Damage": 39.8
+   },
+   "after": {
+    "Damage": 40.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3627",
+   "op": "update",
+   "before": {
+    "Damage": 85.5
+   },
+   "after": {
+    "Damage": 86.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3628",
+   "op": "update",
+   "before": {
+    "Damage": 142.1
+   },
+   "after": {
+    "Damage": 143.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3634",
+   "op": "update",
+   "before": {
+    "Damage": 159.0
+   },
+   "after": {
+    "Damage": 160.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "10023",
+   "op": "update",
+   "before": {
+    "Damage": 25.2
+   },
+   "after": {
+    "Damage": 25.4
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "10024",
+   "op": "update",
+   "before": {
+    "Damage": 60.7
+   },
+   "after": {
+    "Damage": 61.1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "10026",
+   "op": "update",
+   "before": {
+    "Damage": 117.2
+   },
+   "after": {
+    "Damage": 117.9
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "10029",
+   "op": "update",
+   "before": {
+    "Damage": 197.8
+   },
+   "after": {
+    "Damage": 199.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "10079",
+   "op": "update",
+   "before": {
+    "Damage": 77.0
+   },
+   "after": {
+    "Damage": 77.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "10082",
+   "op": "update",
+   "before": {
+    "Damage": 43.7
+   },
+   "after": {
+    "Damage": 44.1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "10083",
+   "op": "update",
+   "before": {
+    "Damage": 77.4
+   },
+   "after": {
+    "Damage": 78.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "10084",
+   "op": "update",
+   "before": {
+    "Damage": 94.2
+   },
+   "after": {
+    "Damage": 95.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "10085",
+   "op": "update",
+   "before": {
+    "Damage": 110.1
+   },
+   "after": {
+    "Damage": 111.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75206",
+   "op": "update",
+   "before": {
+    "Damage": 12.9
+   },
+   "after": {
+    "Damage": 13.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75207",
+   "op": "update",
+   "before": {
+    "Damage": 22.8
+   },
+   "after": {
+    "Damage": 23.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75208",
+   "op": "update",
+   "before": {
+    "Damage": 32.7
+   },
+   "after": {
+    "Damage": 33.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75209",
+   "op": "update",
+   "before": {
+    "Damage": 43.6
+   },
+   "after": {
+    "Damage": 44.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75210",
+   "op": "update",
+   "before": {
+    "Damage": 57.5
+   },
+   "after": {
+    "Damage": 58.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75211",
+   "op": "update",
+   "before": {
+    "Damage": 76.4
+   },
+   "after": {
+    "Damage": 77.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75212",
+   "op": "update",
+   "before": {
+    "Damage": 98.2
+   },
+   "after": {
+    "Damage": 99.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75213",
+   "op": "update",
+   "before": {
+    "Damage": 124.0
+   },
+   "after": {
+    "Damage": 125.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75214",
+   "op": "update",
+   "before": {
+    "Damage": 155.7
+   },
+   "after": {
+    "Damage": 157.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75215",
+   "op": "update",
+   "before": {
+    "Damage": 177.6
+   },
+   "after": {
+    "Damage": 179.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75232",
+   "op": "update",
+   "before": {
+    "Damage": 28.8
+   },
+   "after": {
+    "Damage": 29.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75233",
+   "op": "update",
+   "before": {
+    "Damage": 49.6
+   },
+   "after": {
+    "Damage": 50.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75234",
+   "op": "update",
+   "before": {
+    "Damage": 72.4
+   },
+   "after": {
+    "Damage": 73.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75235",
+   "op": "update",
+   "before": {
+    "Damage": 94.2
+   },
+   "after": {
+    "Damage": 95.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75236",
+   "op": "update",
+   "before": {
+    "Damage": 115.1
+   },
+   "after": {
+    "Damage": 116.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75237",
+   "op": "update",
+   "before": {
+    "Damage": 143.8
+   },
+   "after": {
+    "Damage": 145.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75238",
+   "op": "update",
+   "before": {
+    "Damage": 171.6
+   },
+   "after": {
+    "Damage": 173.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75239",
+   "op": "update",
+   "before": {
+    "Damage": 197.4
+   },
+   "after": {
+    "Damage": 199.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75421",
+   "op": "update",
+   "before": {
+    "Damage": 7.9
+   },
+   "after": {
+    "Damage": 8.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75446",
+   "op": "update",
+   "before": {
+    "Damage": 17.9
+   },
+   "after": {
+    "Damage": 18.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75447",
+   "op": "update",
+   "before": {
+    "Damage": 34.7
+   },
+   "after": {
+    "Damage": 35.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75448",
+   "op": "update",
+   "before": {
+    "Damage": 72.4
+   },
+   "after": {
+    "Damage": 73.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75449",
+   "op": "update",
+   "before": {
+    "Damage": 91.3
+   },
+   "after": {
+    "Damage": 92.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75450",
+   "op": "update",
+   "before": {
+    "Damage": 177.6
+   },
+   "after": {
+    "Damage": 179.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77510",
+   "op": "update",
+   "before": {
+    "Damage": 23.8
+   },
+   "after": {
+    "Damage": 24.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77511",
+   "op": "update",
+   "before": {
+    "Damage": 57.5
+   },
+   "after": {
+    "Damage": 58.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77512",
+   "op": "update",
+   "before": {
+    "Damage": 111.1
+   },
+   "after": {
+    "Damage": 112.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77513",
+   "op": "update",
+   "before": {
+    "Damage": 141.9
+   },
+   "after": {
+    "Damage": 143.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77514",
+   "op": "update",
+   "before": {
+    "Damage": 187.5
+   },
+   "after": {
+    "Damage": 189.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77516",
+   "op": "update",
+   "before": {
+    "Damage": 391.8
+   },
+   "after": {
+    "Damage": 395.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77534",
+   "op": "update",
+   "before": {
+    "Damage": 42.9
+   },
+   "after": {
+    "Damage": 43.2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77535",
+   "op": "update",
+   "before": {
+    "Damage": 85.8
+   },
+   "after": {
+    "Damage": 86.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77536",
+   "op": "update",
+   "before": {
+    "Damage": 132.1
+   },
+   "after": {
+    "Damage": 133.2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77537",
+   "op": "update",
+   "before": {
+    "Damage": 162.4
+   },
+   "after": {
+    "Damage": 163.7
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77538",
+   "op": "update",
+   "before": {
+    "Damage": 208.0
+   },
+   "after": {
+    "Damage": 209.7
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-round3-live-v1-77753",
+   "op": "update",
+   "before": {
+    "Damage": 396.8
+   },
+   "after": {
+    "Damage": 400.0
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

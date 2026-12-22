@@ -1,0 +1,3099 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-21T15:10:45.612211+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_animist_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_animist_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_animist_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_animist_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_animist_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_animist_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_armsman_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_armsman_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_armsman_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_armsman_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_armsman_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_armsman_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bard_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bard_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bard_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bard_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bard_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bard_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_berserker_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_berserker_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_berserker_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_berserker_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_berserker_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_berserker_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_blademaster_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_blademaster_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_blademaster_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_blademaster_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_blademaster_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_blademaster_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bonedancer_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bonedancer_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bonedancer_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bonedancer_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bonedancer_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bonedancer_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cabalist_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cabalist_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cabalist_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cabalist_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cabalist_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cabalist_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_champion_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_champion_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_champion_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_champion_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_champion_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_champion_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cleric_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cleric_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cleric_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cleric_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cleric_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_deathknight_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_deathknight_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_deathknight_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_deathknight_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_deathknight_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_deathknight_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_druid_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_druid_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_druid_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_druid_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_druid_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_druid_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_eldritch_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_eldritch_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_eldritch_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_eldritch_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_eldritch_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_eldritch_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_enchanter_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_enchanter_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_enchanter_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_enchanter_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_enchanter_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_enchanter_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_friar_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_friar_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_friar_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_friar_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_friar_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_friar_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_healer_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_healer_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_healer_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_healer_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_healer_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_healer_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_heretic_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_heretic_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_heretic_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_heretic_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_heretic_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_heretic_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hero_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hero_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hero_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hero_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hero_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hero_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hunter_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hunter_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hunter_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hunter_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hunter_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hunter_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_infiltrator_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_infiltrator_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_infiltrator_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_infiltrator_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_infiltrator_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_infiltrator_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_alb_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_alb_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_alb_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_alb_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_alb_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_alb_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_hib_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_hib_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_hib_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_hib_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_hib_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_hib_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_mid_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_mid_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_mid_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_mid_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_mid_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_mid_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mentalist_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mentalist_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mentalist_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mentalist_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mentalist_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mentalist_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mercenary_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mercenary_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mercenary_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mercenary_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mercenary_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mercenary_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_minstrel_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_minstrel_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_minstrel_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_minstrel_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_minstrel_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_minstrel_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_necromancer_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_necromancer_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_necromancer_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_necromancer_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_necromancer_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_necromancer_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_nightshade_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_nightshade_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_nightshade_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_nightshade_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_nightshade_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_nightshade_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_paladin_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_paladin_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_paladin_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_paladin_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_paladin_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_paladin_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_ranger_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_ranger_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_ranger_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_ranger_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_ranger_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_ranger_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_reaver_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_reaver_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_reaver_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_reaver_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_reaver_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_reaver_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_runemaster_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_runemaster_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_runemaster_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_runemaster_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_runemaster_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_runemaster_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_savage_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_savage_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_savage_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_savage_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_savage_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_savage_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_scout_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_scout_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_scout_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_scout_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_scout_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_scout_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shadowblade_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shadowblade_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shadowblade_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shadowblade_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shadowblade_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shadowblade_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shaman_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shaman_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shaman_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shaman_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shaman_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shaman_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_skald_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_skald_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_skald_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_skald_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_skald_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_skald_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_sorcerer_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_sorcerer_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_sorcerer_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_sorcerer_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_sorcerer_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_sorcerer_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_spiritmaster_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_spiritmaster_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_spiritmaster_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_spiritmaster_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_spiritmaster_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_spiritmaster_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_thane_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_thane_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_thane_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_thane_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_thane_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_thane_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_theurgist_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_theurgist_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_theurgist_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_theurgist_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_theurgist_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_theurgist_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valewalker_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valewalker_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valewalker_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valewalker_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valewalker_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valewalker_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valkyrie_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valkyrie_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valkyrie_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valkyrie_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valkyrie_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valkyrie_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_vampiir_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_vampiir_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_vampiir_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_vampiir_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_vampiir_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_vampiir_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warden_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warden_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warden_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warden_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warden_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warden_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warlock_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warlock_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warlock_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warlock_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warlock_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warlock_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warrior_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warrior_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warrior_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warrior_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warrior_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warrior_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_wizard_arms",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_wizard_boots",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_wizard_gloves",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_wizard_helm",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_wizard_legs",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_wizard_vest",
+   "op": "update",
+   "before": {
+    "Bonus": 0
+   },
+   "after": {
+    "Bonus": 35
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

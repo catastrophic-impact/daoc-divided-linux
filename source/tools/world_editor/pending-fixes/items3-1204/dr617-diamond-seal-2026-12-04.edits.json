@@ -1,0 +1,20 @@
+[
+ {
+  "table": "ItemTemplate",
+  "key": "cleansed_diamond_seal",
+  "set": {
+   "Realm": 0,
+   "Price": 4904
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "MerchantItem_ID": "items3-1204-dr617-seal-1-6",
+   "ItemListID": "fadeb120-b4a0-4b27-8d77-0c483d01064d",
+   "ItemTemplateID": "cleansed_diamond_seal",
+   "PageNumber": 1,
+   "SlotPosition": 6
+  }
+ }
+]

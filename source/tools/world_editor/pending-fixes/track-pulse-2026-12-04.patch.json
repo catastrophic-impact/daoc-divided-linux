@@ -1,0 +1,228 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-04T22:21:35.809995+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76115",
+   "op": "update",
+   "before": {
+    "CastTime": 0.0,
+    "Pulse": 0,
+    "Frequency": 0,
+    "Duration": 30,
+    "RecastDelay": 30
+   },
+   "after": {
+    "CastTime": 2.0,
+    "Pulse": 1,
+    "Frequency": 20,
+    "Duration": 2,
+    "RecastDelay": 0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76116",
+   "op": "update",
+   "before": {
+    "CastTime": 0.0,
+    "Pulse": 0,
+    "Frequency": 0,
+    "Duration": 30,
+    "RecastDelay": 30
+   },
+   "after": {
+    "CastTime": 2.0,
+    "Pulse": 1,
+    "Frequency": 20,
+    "Duration": 2,
+    "RecastDelay": 0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76117",
+   "op": "update",
+   "before": {
+    "CastTime": 0.0,
+    "Pulse": 0,
+    "Frequency": 0,
+    "Duration": 30,
+    "RecastDelay": 30
+   },
+   "after": {
+    "CastTime": 2.0,
+    "Pulse": 1,
+    "Frequency": 20,
+    "Duration": 2,
+    "RecastDelay": 0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76118",
+   "op": "update",
+   "before": {
+    "CastTime": 0.0,
+    "Pulse": 0,
+    "Frequency": 0,
+    "Duration": 30,
+    "RecastDelay": 30
+   },
+   "after": {
+    "CastTime": 2.0,
+    "Pulse": 1,
+    "Frequency": 20,
+    "Duration": 2,
+    "RecastDelay": 0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76222",
+   "op": "update",
+   "before": {
+    "Pulse": 0,
+    "Frequency": 0,
+    "Duration": 30,
+    "RecastDelay": 30
+   },
+   "after": {
+    "Pulse": 1,
+    "Frequency": 20,
+    "Duration": 2,
+    "RecastDelay": 0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76223",
+   "op": "update",
+   "before": {
+    "Pulse": 0,
+    "Frequency": 0,
+    "Duration": 30,
+    "RecastDelay": 30
+   },
+   "after": {
+    "Pulse": 1,
+    "Frequency": 20,
+    "Duration": 2,
+    "RecastDelay": 0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76224",
+   "op": "update",
+   "before": {
+    "Pulse": 0,
+    "Frequency": 0,
+    "Duration": 30,
+    "RecastDelay": 30
+   },
+   "after": {
+    "Pulse": 1,
+    "Frequency": 20,
+    "Duration": 2,
+    "RecastDelay": 0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76225",
+   "op": "update",
+   "before": {
+    "Pulse": 0,
+    "Frequency": 0,
+    "Duration": 30,
+    "RecastDelay": 30
+   },
+   "after": {
+    "Pulse": 1,
+    "Frequency": 20,
+    "Duration": 2,
+    "RecastDelay": 0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76322",
+   "op": "update",
+   "before": {
+    "CastTime": 0.0,
+    "Pulse": 0,
+    "Frequency": 0,
+    "Duration": 30,
+    "RecastDelay": 30
+   },
+   "after": {
+    "CastTime": 2.0,
+    "Pulse": 1,
+    "Frequency": 20,
+    "Duration": 2,
+    "RecastDelay": 0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76323",
+   "op": "update",
+   "before": {
+    "CastTime": 0.0,
+    "Pulse": 0,
+    "Frequency": 0,
+    "Duration": 30,
+    "RecastDelay": 30
+   },
+   "after": {
+    "CastTime": 2.0,
+    "Pulse": 1,
+    "Frequency": 20,
+    "Duration": 2,
+    "RecastDelay": 0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76324",
+   "op": "update",
+   "before": {
+    "CastTime": 0.0,
+    "Pulse": 0,
+    "Frequency": 0,
+    "Duration": 30,
+    "RecastDelay": 30
+   },
+   "after": {
+    "CastTime": 2.0,
+    "Pulse": 1,
+    "Frequency": 20,
+    "Duration": 2,
+    "RecastDelay": 0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76325",
+   "op": "update",
+   "before": {
+    "CastTime": 0.0,
+    "Pulse": 0,
+    "Frequency": 0,
+    "Duration": 30,
+    "RecastDelay": 30
+   },
+   "after": {
+    "CastTime": 2.0,
+    "Pulse": 1,
+    "Frequency": 20,
+    "Duration": 2,
+    "RecastDelay": 0
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

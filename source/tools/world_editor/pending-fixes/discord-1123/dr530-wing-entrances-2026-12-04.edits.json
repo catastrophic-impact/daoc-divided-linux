@@ -1,0 +1,92 @@
+[
+ {
+  "table": "ZonePoint",
+  "insert": {
+   "ZonePoint_ID": "dr530-entrance-374",
+   "Id": 374,
+   "Realm": 0,
+   "SourceRegion": 127,
+   "SourceX": 32897,
+   "SourceY": 30791,
+   "SourceZ": 14735,
+   "TargetRegion": 357,
+   "TargetX": 36438,
+   "TargetY": 27687,
+   "TargetZ": 15981,
+   "TargetHeading": 1922,
+   "ClassType": "DOL.GS.ServerRules.AdventureWingJumpPoint"
+  }
+ },
+ {
+  "table": "ZonePoint",
+  "insert": {
+   "ZonePoint_ID": "dr530-entrance-290",
+   "Id": 290,
+   "Realm": 0,
+   "SourceRegion": 22,
+   "SourceX": 33150,
+   "SourceY": 34382,
+   "SourceZ": 15995,
+   "TargetRegion": 384,
+   "TargetX": 41105,
+   "TargetY": 33947,
+   "TargetZ": 15936,
+   "TargetHeading": 2056,
+   "ClassType": "DOL.GS.ServerRules.AdventureWingJumpPoint"
+  }
+ },
+ {
+  "table": "ZonePoint",
+  "insert": {
+   "ZonePoint_ID": "dr530-entrance-422",
+   "Id": 422,
+   "Realm": 0,
+   "SourceRegion": 222,
+   "SourceX": 35470,
+   "SourceY": 35769,
+   "SourceZ": 14940,
+   "TargetRegion": 476,
+   "TargetX": 33295,
+   "TargetY": 36199,
+   "TargetZ": 16250,
+   "TargetHeading": 476,
+   "ClassType": "DOL.GS.ServerRules.AdventureWingJumpPoint"
+  }
+ },
+ {
+  "table": "ZonePoint",
+  "insert": {
+   "ZonePoint_ID": "dr530-entrance-438",
+   "Id": 438,
+   "Realm": 0,
+   "SourceRegion": 224,
+   "SourceX": 29708,
+   "SourceY": 35367,
+   "SourceZ": 13974,
+   "TargetRegion": 480,
+   "TargetX": 30968,
+   "TargetY": 30575,
+   "TargetZ": 15771,
+   "TargetHeading": 3091,
+   "ClassType": "DOL.GS.ServerRules.AdventureWingJumpPoint"
+  }
+ },
+ {
+  "table": "ZonePoint",
+  "insert": {
+   "ZonePoint_ID": "dr530-entrance-432",
+   "Id": 432,
+   "Realm": 0,
+   "SourceRegion": 223,
+   "SourceX": 32310,
+   "SourceY": 34777,
+   "SourceZ": 15990,
+   "TargetRegion": 484,
+   "TargetX": 28174,
+   "TargetY": 40185,
+   "TargetZ": 16268,
+   "TargetHeading": 3085,
+   "ClassType": "DOL.GS.ServerRules.AdventureWingJumpPoint"
+  }
+ }
+]

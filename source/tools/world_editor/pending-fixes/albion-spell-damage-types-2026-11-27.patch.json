@@ -1,0 +1,481 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-27T20:39:23.904643+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75248",
+   "op": "update",
+   "before": {
+    "DamageType": 11
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75249",
+   "op": "update",
+   "before": {
+    "DamageType": 11
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75252",
+   "op": "update",
+   "before": {
+    "DamageType": 11
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75253",
+   "op": "update",
+   "before": {
+    "DamageType": 11
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75254",
+   "op": "update",
+   "before": {
+    "DamageType": 11
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75258",
+   "op": "update",
+   "before": {
+    "DamageType": 15
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75259",
+   "op": "update",
+   "before": {
+    "DamageType": 11
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75260",
+   "op": "update",
+   "before": {
+    "DamageType": 15
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75261",
+   "op": "update",
+   "before": {
+    "DamageType": 11
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75262",
+   "op": "update",
+   "before": {
+    "DamageType": 11
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75263",
+   "op": "update",
+   "before": {
+    "DamageType": 15
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75264",
+   "op": "update",
+   "before": {
+    "DamageType": 11
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75265",
+   "op": "update",
+   "before": {
+    "DamageType": 11
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75266",
+   "op": "update",
+   "before": {
+    "DamageType": 11
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75267",
+   "op": "update",
+   "before": {
+    "DamageType": 11
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75268",
+   "op": "update",
+   "before": {
+    "DamageType": 15
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75269",
+   "op": "update",
+   "before": {
+    "DamageType": 15
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75270",
+   "op": "update",
+   "before": {
+    "DamageType": 15
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75271",
+   "op": "update",
+   "before": {
+    "DamageType": 15
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75272",
+   "op": "update",
+   "before": {
+    "DamageType": 11
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75273",
+   "op": "update",
+   "before": {
+    "DamageType": 15
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75274",
+   "op": "update",
+   "before": {
+    "DamageType": 11
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75275",
+   "op": "update",
+   "before": {
+    "DamageType": 11
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75276",
+   "op": "update",
+   "before": {
+    "DamageType": 10
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75277",
+   "op": "update",
+   "before": {
+    "DamageType": 10
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75278",
+   "op": "update",
+   "before": {
+    "DamageType": 10
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75279",
+   "op": "update",
+   "before": {
+    "DamageType": 10
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75280",
+   "op": "update",
+   "before": {
+    "DamageType": 10
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75289",
+   "op": "update",
+   "before": {
+    "DamageType": 11
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75290",
+   "op": "update",
+   "before": {
+    "DamageType": 13
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75291",
+   "op": "update",
+   "before": {
+    "DamageType": 10
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75292",
+   "op": "update",
+   "before": {
+    "DamageType": 13
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75293",
+   "op": "update",
+   "before": {
+    "DamageType": 13
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75294",
+   "op": "update",
+   "before": {
+    "DamageType": 13
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75295",
+   "op": "update",
+   "before": {
+    "DamageType": 10
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75296",
+   "op": "update",
+   "before": {
+    "DamageType": 13
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75297",
+   "op": "update",
+   "before": {
+    "DamageType": 12
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-class-live-v1-75298",
+   "op": "update",
+   "before": {
+    "DamageType": 12
+   },
+   "after": {
+    "DamageType": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74059",
+   "op": "update",
+   "before": {
+    "DamageType": 15
+   },
+   "after": {
+    "DamageType": 10
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74060",
+   "op": "update",
+   "before": {
+    "DamageType": 15
+   },
+   "after": {
+    "DamageType": 10
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74061",
+   "op": "update",
+   "before": {
+    "DamageType": 15
+   },
+   "after": {
+    "DamageType": 10
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74062",
+   "op": "update",
+   "before": {
+    "DamageType": 15
+   },
+   "after": {
+    "DamageType": 10
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-hybrid-live-v1-74063",
+   "op": "update",
+   "before": {
+    "DamageType": 15
+   },
+   "after": {
+    "DamageType": 10
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

@@ -1,0 +1,459 @@
+{
+ "zone": "The Forgotten Vein",
+ "floor_points": 707,
+ "spots": 114,
+ "spawns": 49,
+ "bosses": [
+  "Adem"
+ ],
+ "unplaced": [
+  "Unseelie Viewer",
+  "Unseelie Overman"
+ ],
+ "deepest_walk": 21831,
+ "spawn_list": [
+  {
+   "name": "Troglodyte",
+   "at": [
+    42048,
+    32256,
+    16259
+   ],
+   "walk": 450
+  },
+  {
+   "name": "Troglodyte",
+   "at": [
+    41664,
+    32448,
+    16226
+   ],
+   "walk": 850
+  },
+  {
+   "name": "Troglodyte",
+   "at": [
+    42048,
+    33216,
+    16010
+   ],
+   "walk": 1433
+  },
+  {
+   "name": "Troglodyte",
+   "at": [
+    41384,
+    32929,
+    16027
+   ],
+   "walk": 1781
+  },
+  {
+   "name": "Casolith",
+   "at": [
+    42233,
+    33791,
+    16026
+   ],
+   "walk": 2014
+  },
+  {
+   "name": "Casolith",
+   "at": [
+    40896,
+    32640,
+    16000
+   ],
+   "walk": 2372
+  },
+  {
+   "name": "Casolith",
+   "at": [
+    40319,
+    32638,
+    16024
+   ],
+   "walk": 2949
+  },
+  {
+   "name": "Casolith",
+   "at": [
+    40717,
+    31471,
+    16026
+   ],
+   "walk": 3345
+  },
+  {
+   "name": "Coerced Groover",
+   "at": [
+    39599,
+    32219,
+    16014
+   ],
+   "walk": 3726
+  },
+  {
+   "name": "Coerced Groover",
+   "at": [
+    39168,
+    32640,
+    16001
+   ],
+   "walk": 4101
+  },
+  {
+   "name": "Coerced Groover",
+   "at": [
+    40562,
+    30661,
+    16030
+   ],
+   "walk": 4268
+  },
+  {
+   "name": "Coerced Groover",
+   "at": [
+    39925,
+    31680,
+    16001
+   ],
+   "walk": 4402
+  },
+  {
+   "name": "Lode Protector",
+   "at": [
+    39654,
+    30676,
+    16001
+   ],
+   "walk": 4698
+  },
+  {
+   "name": "Lode Protector",
+   "at": [
+    38976,
+    31488,
+    15873
+   ],
+   "walk": 5164
+  },
+  {
+   "name": "Lode Protector",
+   "at": [
+    38667,
+    31104,
+    15873
+   ],
+   "walk": 5524
+  },
+  {
+   "name": "Lode Protector",
+   "at": [
+    38976,
+    30336,
+    15757
+   ],
+   "walk": 5763
+  },
+  {
+   "name": "Phantom Miner",
+   "at": [
+    39936,
+    30144,
+    15762
+   ],
+   "walk": 6118
+  },
+  {
+   "name": "Phantom Miner",
+   "at": [
+    38363,
+    30040,
+    15815
+   ],
+   "walk": 6452
+  },
+  {
+   "name": "Phantom Miner",
+   "at": [
+    38117,
+    30528,
+    16029
+   ],
+   "walk": 7175
+  },
+  {
+   "name": "Phantom Miner",
+   "at": [
+    37378,
+    30721,
+    16036
+   ],
+   "walk": 7827
+  },
+  {
+   "name": "Silver-Flecked Skeleton",
+   "at": [
+    38208,
+    31680,
+    16240
+   ],
+   "walk": 8897
+  },
+  {
+   "name": "Silver-Flecked Skeleton",
+   "at": [
+    38016,
+    32256,
+    16222
+   ],
+   "walk": 9511
+  },
+  {
+   "name": "Silver-Flecked Skeleton",
+   "at": [
+    38208,
+    33024,
+    16251
+   ],
+   "walk": 10245
+  },
+  {
+   "name": "Silver-Flecked Skeleton",
+   "at": [
+    38208,
+    33792,
+    16251
+   ],
+   "walk": 11046
+  },
+  {
+   "name": "Silver-Maddened Werewolf",
+   "at": [
+    36864,
+    33024,
+    16513
+   ],
+   "walk": 11770
+  },
+  {
+   "name": "Silver-Maddened Werewolf",
+   "at": [
+    36480,
+    32448,
+    16260
+   ],
+   "walk": 12545
+  },
+  {
+   "name": "Silver-Maddened Werewolf",
+   "at": [
+    35904,
+    33024,
+    16515
+   ],
+   "walk": 12894
+  },
+  {
+   "name": "Silver-Maddened Werewolf",
+   "at": [
+    36107,
+    32238,
+    16257
+   ],
+   "walk": 12940
+  },
+  {
+   "name": "Weewere",
+   "at": [
+    37056,
+    32256,
+    16257
+   ],
+   "walk": 13012
+  },
+  {
+   "name": "Weewere",
+   "at": [
+    36198,
+    31785,
+    16257
+   ],
+   "walk": 13221
+  },
+  {
+   "name": "Weewere",
+   "at": [
+    36904,
+    31688,
+    16257
+   ],
+   "walk": 13374
+  },
+  {
+   "name": "Weewere",
+   "at": [
+    37365,
+    31902,
+    16257
+   ],
+   "walk": 13467
+  },
+  {
+   "name": "Haunting Draft",
+   "at": [
+    36853,
+    31499,
+    16513
+   ],
+   "walk": 13507
+  },
+  {
+   "name": "Haunting Draft",
+   "at": [
+    35904,
+    33984,
+    16512
+   ],
+   "walk": 13777
+  },
+  {
+   "name": "Haunting Draft",
+   "at": [
+    36672,
+    30912,
+    16516
+   ],
+   "walk": 14147
+  },
+  {
+   "name": "Haunting Draft",
+   "at": [
+    34752,
+    33216,
+    16522
+   ],
+   "walk": 14437
+  },
+  {
+   "name": "Lode Runner",
+   "at": [
+    34944,
+    32448,
+    16493
+   ],
+   "walk": 15065
+  },
+  {
+   "name": "Lode Runner",
+   "at": [
+    34130,
+    32238,
+    16283
+   ],
+   "walk": 16204
+  },
+  {
+   "name": "Lode Runner",
+   "at": [
+    33634,
+    32160,
+    16147
+   ],
+   "walk": 16630
+  },
+  {
+   "name": "Lode Runner",
+   "at": [
+    33216,
+    32064,
+    16039
+   ],
+   "walk": 17068
+  },
+  {
+   "name": "Vein Golem",
+   "at": [
+    33792,
+    31296,
+    16003
+   ],
+   "walk": 17482
+  },
+  {
+   "name": "Vein Golem",
+   "at": [
+    33984,
+    30912,
+    15991
+   ],
+   "walk": 17913
+  },
+  {
+   "name": "Vein Golem",
+   "at": [
+    33600,
+    30720,
+    15998
+   ],
+   "walk": 18134
+  },
+  {
+   "name": "Vein Golem",
+   "at": [
+    34752,
+    30912,
+    16003
+   ],
+   "walk": 18690
+  },
+  {
+   "name": "Abysmal",
+   "at": [
+    32640,
+    31488,
+    15738
+   ],
+   "walk": 19469
+  },
+  {
+   "name": "Abysmal",
+   "at": [
+    32448,
+    30912,
+    15744
+   ],
+   "walk": 19956
+  },
+  {
+   "name": "Abysmal",
+   "at": [
+    31315,
+    31602,
+    15774
+   ],
+   "walk": 20773
+  },
+  {
+   "name": "Abysmal",
+   "at": [
+    31317,
+    30720,
+    15732
+   ],
+   "walk": 21143
+  },
+  {
+   "name": "Adem",
+   "boss": true,
+   "level": 54,
+   "at": [
+    31496,
+    29952,
+    15767
+   ],
+   "walk": 21831
+  }
+ ]
+}

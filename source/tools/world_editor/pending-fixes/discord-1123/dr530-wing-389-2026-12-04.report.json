@@ -1,0 +1,275 @@
+{
+ "zone": "Shafts of the Tenebrae",
+ "floor_points": 538,
+ "spots": 102,
+ "spawns": 29,
+ "bosses": [
+  "Master Summoner Jhall"
+ ],
+ "unplaced": [],
+ "deepest_walk": 12846,
+ "spawn_list": [
+  {
+   "name": "Enslaved Tenebrous Cleric",
+   "at": [
+    36016,
+    35212,
+    16802
+   ],
+   "walk": 315
+  },
+  {
+   "name": "Enslaved Tenebrous Cleric",
+   "at": [
+    36288,
+    34752,
+    16766
+   ],
+   "walk": 677
+  },
+  {
+   "name": "Enslaved Tenebrous Cleric",
+   "at": [
+    35136,
+    34944,
+    16768
+   ],
+   "walk": 1255
+  },
+  {
+   "name": "Enslaved Tenebrous Cleric",
+   "at": [
+    36672,
+    33792,
+    16769
+   ],
+   "walk": 1696
+  },
+  {
+   "name": "Enslaved Tenebrous Doomguard",
+   "at": [
+    34176,
+    34944,
+    16776
+   ],
+   "walk": 2212
+  },
+  {
+   "name": "Enslaved Tenebrous Doomguard",
+   "at": [
+    33600,
+    34752,
+    16589
+   ],
+   "walk": 2844
+  },
+  {
+   "name": "Enslaved Tenebrous Doomguard",
+   "at": [
+    36288,
+    32064,
+    16770
+   ],
+   "walk": 3393
+  },
+  {
+   "name": "Enslaved Tenebrous Doomguard",
+   "at": [
+    36651,
+    31296,
+    16776
+   ],
+   "walk": 4166
+  },
+  {
+   "name": "Enslaved Tenebrous Infiltrator",
+   "at": [
+    33600,
+    33024,
+    16015
+   ],
+   "walk": 4611
+  },
+  {
+   "name": "Enslaved Tenebrous Infiltrator",
+   "at": [
+    37166,
+    30682,
+    16865
+   ],
+   "walk": 5248
+  },
+  {
+   "name": "Enslaved Tenebrous Infiltrator",
+   "at": [
+    33195,
+    33843,
+    16027
+   ],
+   "walk": 5563
+  },
+  {
+   "name": "Enslaved Tenebrous Infiltrator",
+   "at": [
+    32640,
+    33702,
+    16027
+   ],
+   "walk": 5778
+  },
+  {
+   "name": "Enslaved Tenebrous Mercenary",
+   "at": [
+    36296,
+    29376,
+    16796
+   ],
+   "walk": 6101
+  },
+  {
+   "name": "Enslaved Tenebrous Mercenary",
+   "at": [
+    31872,
+    33216,
+    15992
+   ],
+   "walk": 6389
+  },
+  {
+   "name": "Enslaved Tenebrous Mercenary",
+   "at": [
+    31680,
+    33792,
+    16084
+   ],
+   "walk": 6642
+  },
+  {
+   "name": "Enslaved Tenebrous Mercenary",
+   "at": [
+    37056,
+    28800,
+    16792
+   ],
+   "walk": 6801
+  },
+  {
+   "name": "Enslaved Tenebrous Wizard",
+   "at": [
+    35520,
+    28992,
+    16782
+   ],
+   "walk": 7040
+  },
+  {
+   "name": "Enslaved Tenebrous Wizard",
+   "at": [
+    35136,
+    28800,
+    16600
+   ],
+   "walk": 7481
+  },
+  {
+   "name": "Enslaved Tenebrous Wizard",
+   "at": [
+    30676,
+    33722,
+    16229
+   ],
+   "walk": 7646
+  },
+  {
+   "name": "Enslaved Tenebrous Wizard",
+   "at": [
+    30144,
+    33600,
+    16303
+   ],
+   "walk": 8138
+  },
+  {
+   "name": "Enslaved Tenebrous Necromancer",
+   "at": [
+    34944,
+    29376,
+    16379
+   ],
+   "walk": 8714
+  },
+  {
+   "name": "Enslaved Tenebrous Necromancer",
+   "at": [
+    35328,
+    29184,
+    16379
+   ],
+   "walk": 8997
+  },
+  {
+   "name": "Enslaved Tenebrous Necromancer",
+   "at": [
+    32064,
+    29184,
+    16596
+   ],
+   "walk": 9786
+  },
+  {
+   "name": "Enslaved Tenebrous Necromancer",
+   "at": [
+    28992,
+    34560,
+    16378
+   ],
+   "walk": 9981
+  },
+  {
+   "name": "Enslaved Tenebrous Reaver",
+   "at": [
+    28608,
+    32064,
+    16484
+   ],
+   "walk": 10521
+  },
+  {
+   "name": "Enslaved Tenebrous Reaver",
+   "at": [
+    30720,
+    29184,
+    16768
+   ],
+   "walk": 11150
+  },
+  {
+   "name": "Enslaved Tenebrous Reaver",
+   "at": [
+    30528,
+    29568,
+    16865
+   ],
+   "walk": 11562
+  },
+  {
+   "name": "Enslaved Tenebrous Reaver",
+   "at": [
+    28608,
+    30528,
+    16481
+   ],
+   "walk": 11981
+  },
+  {
+   "name": "Master Summoner Jhall",
+   "named": true,
+   "at": [
+    28992,
+    28992,
+    16587
+   ],
+   "walk": 12846
+  }
+ ]
+}

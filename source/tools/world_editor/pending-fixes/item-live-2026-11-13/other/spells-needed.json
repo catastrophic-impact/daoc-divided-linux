@@ -1,0 +1,308 @@
+[
+ {
+  "SpellID": 8108,
+  "Name": "Draught of Courage",
+  "Type": "multiple: 8111 + 8112 + 8113",
+  "Value": null,
+  "ClientEffect": 8108,
+  "Icon": null,
+  "Duration": null,
+  "Target": "Self",
+  "source": "1.110 / 1.115b / 1.125 patch notes",
+  "note": "value/duration not in any live data we have",
+  "used_by": [
+   "lvcr644",
+   "lvcr7642",
+   "lvcr14642"
+  ]
+ },
+ {
+  "SpellID": 8109,
+  "Name": "Draught of Superior Courage",
+  "Type": "multiple: 8114 + 8115 + 8116",
+  "Value": null,
+  "ClientEffect": 8109,
+  "Icon": null,
+  "Duration": null,
+  "Target": "Self",
+  "source": "1.110 / 1.115b / 1.125 patch notes",
+  "note": "value/duration not in any live data we have",
+  "used_by": [
+   "lvcr645",
+   "lvcr7643",
+   "lvcr14643"
+  ]
+ },
+ {
+  "SpellID": 8110,
+  "Name": "Draught of Heroism",
+  "Type": "multiple: 8111 + 8112 + 8113 + 8114 + 8115 + 8116",
+  "Value": null,
+  "ClientEffect": 8110,
+  "Icon": null,
+  "Duration": null,
+  "Target": "Self",
+  "source": "1.110 / 1.115b / 1.125 patch notes",
+  "note": "value/duration not in any live data we have",
+  "used_by": [
+   "lvcr646",
+   "lvcr7644",
+   "lvcr14644"
+  ]
+ },
+ {
+  "SpellID": 8111,
+  "Name": "Draught of Strength",
+  "Type": "StrengthBuff",
+  "Value": 38,
+  "ClientEffect": 8111,
+  "Icon": null,
+  "Duration": null,
+  "Target": "Self",
+  "source": "1.110 / 1.115b / 1.125 patch notes",
+  "note": "value from the patch notes; duration assumed like the Elixirs (1200 s) unless given",
+  "used_by": [
+   "lvcr626",
+   "lvcr632",
+   "lvcr638",
+   "lvcr7624",
+   "lvcr7630",
+   "lvcr7636",
+   "lvcr14624",
+   "lvcr14630",
+   "lvcr14636"
+  ]
+ },
+ {
+  "SpellID": 8112,
+  "Name": "Draught of Fortitude",
+  "Type": "ConstitutionBuff",
+  "Value": 38,
+  "ClientEffect": 8112,
+  "Icon": null,
+  "Duration": null,
+  "Target": "Self",
+  "source": "1.110 / 1.115b / 1.125 patch notes",
+  "note": "value from the patch notes; duration assumed like the Elixirs (1200 s) unless given",
+  "used_by": [
+   "lvcr627",
+   "lvcr633",
+   "lvcr639",
+   "lvcr7625",
+   "lvcr7631",
+   "lvcr7637",
+   "lvcr14625",
+   "lvcr14631",
+   "lvcr14637"
+  ]
+ },
+ {
+  "SpellID": 8113,
+  "Name": "Draught of Dexterity",
+  "Type": "DexterityBuff",
+  "Value": 38,
+  "ClientEffect": 8113,
+  "Icon": null,
+  "Duration": null,
+  "Target": "Self",
+  "source": "1.110 / 1.115b / 1.125 patch notes",
+  "note": "value from the patch notes; duration assumed like the Elixirs (1200 s) unless given",
+  "used_by": [
+   "lvcr628",
+   "lvcr634",
+   "lvcr640",
+   "lvcr7626",
+   "lvcr7632",
+   "lvcr7638",
+   "lvcr14626",
+   "lvcr14632",
+   "lvcr14638"
+  ]
+ },
+ {
+  "SpellID": 8114,
+  "Name": "Draught of Enlightenment",
+  "Type": "AcuityBuff",
+  "Value": 50,
+  "ClientEffect": 8114,
+  "Icon": null,
+  "Duration": null,
+  "Target": "Self",
+  "source": "1.110 / 1.115b / 1.125 patch notes",
+  "note": "value from the patch notes; duration assumed like the Elixirs (1200 s) unless given",
+  "used_by": [
+   "lvcr629",
+   "lvcr635",
+   "lvcr641",
+   "lvcr7627",
+   "lvcr7633",
+   "lvcr7639",
+   "lvcr14627",
+   "lvcr14633",
+   "lvcr14639"
+  ]
+ },
+ {
+  "SpellID": 8115,
+  "Name": "Draught of Might",
+  "Type": "StrengthConstitutionBuff",
+  "Value": 57,
+  "ClientEffect": 8115,
+  "Icon": null,
+  "Duration": null,
+  "Target": "Self",
+  "source": "1.110 / 1.115b / 1.125 patch notes",
+  "note": "value from the patch notes; duration assumed like the Elixirs (1200 s) unless given",
+  "used_by": [
+   "lvcr630",
+   "lvcr636",
+   "lvcr642",
+   "lvcr7628",
+   "lvcr7634",
+   "lvcr7640",
+   "lvcr14628",
+   "lvcr14634",
+   "lvcr14640"
+  ]
+ },
+ {
+  "SpellID": 8116,
+  "Name": "Draught of Deftness",
+  "Type": "DexterityQuicknessBuff",
+  "Value": 57,
+  "ClientEffect": 8116,
+  "Icon": null,
+  "Duration": null,
+  "Target": "Self",
+  "source": "1.110 / 1.115b / 1.125 patch notes",
+  "note": "value from the patch notes; duration assumed like the Elixirs (1200 s) unless given",
+  "used_by": [
+   "lvcr631",
+   "lvcr637",
+   "lvcr643",
+   "lvcr7629",
+   "lvcr7635",
+   "lvcr7641",
+   "lvcr14629",
+   "lvcr14635",
+   "lvcr14641"
+  ]
+ },
+ {
+  "SpellID": 870001,
+  "Name": "Draught of Supremacy",
+  "Type": "multiple: full capped base buffs (live 1.115; 2022: original AF/acuity + resists)",
+  "Value": null,
+  "ClientEffect": null,
+  "Icon": null,
+  "Duration": null,
+  "Target": "Self",
+  "source": "1.110 / 1.115b / 1.125 patch notes",
+  "note": "value/duration not in any live data we have",
+  "used_by": [
+   "lvcr652",
+   "lvcr4101",
+   "lvcr7650",
+   "lvcr9978",
+   "lvcr14650",
+   "lvcr16358"
+  ]
+ },
+ {
+  "SpellID": 870002,
+  "Name": "Draught of Omni-Healing",
+  "Type": "Heal + PowerHeal + EnduranceHeal (health/end/power heal)",
+  "Value": null,
+  "ClientEffect": null,
+  "Icon": null,
+  "Duration": null,
+  "Target": "Self",
+  "source": "1.110 / 1.115b / 1.125 patch notes",
+  "note": "value/duration not in any live data we have",
+  "used_by": [
+   "lvcr648",
+   "lvcr4102",
+   "lvcr7646",
+   "lvcr9979",
+   "lvcr14646",
+   "lvcr16359"
+  ]
+ },
+ {
+  "SpellID": 870003,
+  "Name": "Draught of Omni-Regen",
+  "Type": "HealthRegenBuff + PowerRegenBuff + EnduranceRegenBuff",
+  "Value": null,
+  "ClientEffect": null,
+  "Icon": null,
+  "Duration": null,
+  "Target": "Self",
+  "source": "1.110 / 1.115b / 1.125 patch notes",
+  "note": "value/duration not in any live data we have",
+  "used_by": [
+   "lvcr647",
+   "lvcr4103",
+   "lvcr7645",
+   "lvcr9980",
+   "lvcr14645",
+   "lvcr16360"
+  ]
+ },
+ {
+  "SpellID": 870004,
+  "Name": "Draught of Tenacity",
+  "Type": "FatigueConsumptionBuff (endurance reduction)",
+  "Value": null,
+  "ClientEffect": null,
+  "Icon": null,
+  "Duration": null,
+  "Target": "Self",
+  "source": "1.110 / 1.115b / 1.125 patch notes",
+  "note": "value/duration not in any live data we have",
+  "used_by": [
+   "lvcr649",
+   "lvcr4105",
+   "lvcr7647",
+   "lvcr9982",
+   "lvcr14647",
+   "lvcr16362"
+  ]
+ },
+ {
+  "SpellID": 870005,
+  "Name": "Draught of Celerity",
+  "Type": "CelerityBuff 15% for 600 s (1.115b)",
+  "Value": 15,
+  "ClientEffect": null,
+  "Icon": null,
+  "Duration": 600,
+  "Target": "Self",
+  "source": "1.110 / 1.115b / 1.125 patch notes",
+  "note": "value from the patch notes; duration assumed like the Elixirs (1200 s) unless given",
+  "used_by": [
+   "lvcr650",
+   "lvcr4104",
+   "lvcr7648",
+   "lvcr9981",
+   "lvcr14648",
+   "lvcr16361"
+  ]
+ },
+ {
+  "SpellID": 870006,
+  "Name": "Draught of Restoration",
+  "Type": "cure resurrection sickness",
+  "Value": null,
+  "ClientEffect": null,
+  "Icon": null,
+  "Duration": null,
+  "Target": "Self",
+  "source": "1.110 / 1.115b / 1.125 patch notes",
+  "note": "value/duration not in any live data we have",
+  "used_by": [
+   "lvcr651",
+   "lvcr7649",
+   "lvcr14649"
+  ]
+ }
+]

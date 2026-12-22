@@ -1,0 +1,304 @@
+{
+ "rows_changed": 13,
+ "rows_left": 8,
+ "changed": [
+  {
+   "Id_nb": "3Dragonsworn_Dagger_Hib",
+   "name": "Dragonsworn Dagger ",
+   "row_realm": 3,
+   "live_id": 62752,
+   "live_realm": 3,
+   "from": "19 Blades",
+   "to": "21 Piercing",
+   "model": 3838,
+   "client_model_name": "Dragonsworn 1h thrust offhand",
+   "why": "Hibernia row, live Hibernia Piercing dagger (thrust); model 3838 is the client's \"Dragonsworn 1h thrust offhand\"",
+   "set": {
+    "Object_Type": 21
+   }
+  },
+  {
+   "Id_nb": "Azure Crusher",
+   "name": "Azure Crusher",
+   "row_realm": 3,
+   "live_id": 63612,
+   "live_realm": 3,
+   "from": "22 Large Weapons",
+   "to": "20 Blunt",
+   "model": 3897,
+   "client_model_name": "Hib DragonSlayer 1h hammer (mainhand)",
+   "why": "Hibernia one-hand crush weapon; model 3897 \"Hib DragonSlayer 1h hammer\"; the twin row md_azure_crusher_hib is already Blunt on the same model. Large Weapons on a one-hand row was wrong",
+   "set": {
+    "Object_Type": 20
+   }
+  },
+  {
+   "Id_nb": "Boglach's_Blade",
+   "name": "Boglach's Blade",
+   "row_realm": 3,
+   "live_id": 17978,
+   "live_realm": 3,
+   "from": "8 Staff",
+   "to": "19 Blades",
+   "model": 460,
+   "client_model_name": "Celtick hooked sword",
+   "why": "Hibernia slash sword held as Staff; model 460 \"Celtick hooked sword\" (32 Blades rows)",
+   "set": {
+    "Object_Type": 19
+   }
+  },
+  {
+   "Id_nb": "Bow of the Stonewatch",
+   "name": "Bow of the Stonewatch",
+   "row_realm": 1,
+   "live_id": 12106,
+   "live_realm": 1,
+   "from": "5 Shortbow",
+   "to": "9 Longbow",
+   "model": 569,
+   "client_model_name": "Briton shortbow",
+   "why": "Albion level 49 bow, live skill Longbow (the twin Public_DB row is Longbow). Model 569 is the client's \"Briton shortbow\": set to 132 \"briton longbow\", the plain longbow model 35 Longbow rows use",
+   "new_model": "132 briton longbow",
+   "set": {
+    "Object_Type": 9,
+    "Model": 132
+   }
+  },
+  {
+   "Id_nb": "Conquering_Armsman_Stone_Render",
+   "name": "Conquering Armsman Stone Render",
+   "row_realm": 1,
+   "live_id": 64034,
+   "live_realm": 1,
+   "from": "7 Polearm",
+   "to": "2 Crush (Albion)",
+   "model": 3974,
+   "client_model_name": "Alb DragonSlayer 1h hammer (mainhand)",
+   "why": "Albion one-hand crush hammer held as Polearm; model 3974 \"Alb DragonSlayer 1h hammer\" (18 Crush rows)",
+   "set": {
+    "Object_Type": 2
+   }
+  },
+  {
+   "Id_nb": "Conquering_Heretic_Stone_Render",
+   "name": "Conquering Heretic Stone Render",
+   "row_realm": 1,
+   "live_id": 64025,
+   "live_realm": 1,
+   "from": "24 Flexible",
+   "to": "2 Crush (Albion)",
+   "model": 3974,
+   "client_model_name": "Alb DragonSlayer 1h hammer (mainhand)",
+   "why": "Albion one-hand crush hammer held as Flexible; same model 3974",
+   "set": {
+    "Object_Type": 2
+   }
+  },
+  {
+   "Id_nb": "cq_alb_gloves_of_prestidigitation",
+   "name": "Gloves of Prestidigitation",
+   "row_realm": 1,
+   "live_id": 4706,
+   "live_realm": 1,
+   "from": "33 Leather",
+   "to": "34 Studded",
+   "model": 39,
+   "client_model_name": "Hard Leather Gloves",
+   "why": "Albion quest gloves, live Studded (absorb 19, AF 26 = ours). The row is Leather with absorb 10 and model 39 \"Hard Leather Gloves\": absorb goes with the class, model 85 \"Studded Studs Gloves\" is what lv4706 (the import of the same live item) uses",
+   "new_model": "85 Studded Studs Gloves",
+   "set": {
+    "Object_Type": 34,
+    "SPD_ABS": 19,
+    "Model": 85
+   }
+  },
+  {
+   "Id_nb": "Cuiseags_Steel",
+   "name": "Cuiseag's Steel",
+   "row_realm": 3,
+   "live_id": 17971,
+   "live_realm": 3,
+   "from": "19 Blades",
+   "to": "21 Piercing",
+   "model": 455,
+   "client_model_name": "Celtic Rapier",
+   "why": "Hibernia thrust weapon held as Blades; model 455 \"Celtic Rapier\" (132 Piercing rows)",
+   "set": {
+    "Object_Type": 21
+   }
+  },
+  {
+   "Id_nb": "LightfootBoots",
+   "name": "Lightfoot Boots",
+   "row_realm": 1,
+   "live_id": 6037,
+   "live_realm": 1,
+   "from": "34 Studded",
+   "to": "33 Leather",
+   "model": 133,
+   "client_model_name": "Leather Boots",
+   "why": "Albion boots, live Leather; the row already has Leather absorb 10 and model 133 \"Leather Boots\", only the class said Studded",
+   "set": {
+    "Object_Type": 33
+   }
+  },
+  {
+   "Id_nb": "Maleficent_Darkspire_Shortbow",
+   "name": "Maleficent Darkspire Shortbow",
+   "row_realm": 1,
+   "live_id": 32631,
+   "live_realm": 1,
+   "from": "9 Longbow",
+   "to": "5 Shortbow",
+   "model": 569,
+   "client_model_name": "Briton shortbow",
+   "why": "Albion, named Shortbow, live skill Shortbow; model 569 \"Briton shortbow\"",
+   "set": {
+    "Object_Type": 5
+   }
+  },
+  {
+   "Id_nb": "Staff of the Icesplinter",
+   "name": "Staff of the Icesplinter",
+   "row_realm": 2,
+   "live_id": 63657,
+   "live_realm": 2,
+   "from": "8 Staff",
+   "to": "28 Mauler Staff",
+   "model": 3927,
+   "client_model_name": "Mid DragonSlayer Quarter Staff",
+   "why": "Midgard two-hand crush staff, live Mauler Staff; model 3927 \"Mid DragonSlayer Quarter Staff\"; the twin md_staff_of_the_icesplinter_mid is already Mauler Staff on the same model",
+   "set": {
+    "Object_Type": 28
+   }
+  },
+  {
+   "Id_nb": "Succor_Lab",
+   "name": "Succor",
+   "row_realm": 1,
+   "live_id": 60340,
+   "live_realm": 1,
+   "from": "12 Hammer (Midgard)",
+   "to": "8 Staff",
+   "model": 3666,
+   "client_model_name": "Lab Quarter Staff",
+   "why": "Albion two-hand staff held as Hammer (a Midgard skill); model 3666 \"Lab Quarter Staff\"; the twin md_succor_alb is already Staff on the same model",
+   "set": {
+    "Object_Type": 8
+   }
+  },
+  {
+   "Id_nb": "Venom_Veil_Dagger",
+   "name": "Venom Veil Dagger",
+   "row_realm": 3,
+   "live_id": 49912,
+   "live_realm": 3,
+   "from": "19 Blades",
+   "to": "21 Piercing",
+   "model": 457,
+   "client_model_name": "Curved Dagger",
+   "why": "Hibernia thrust dagger held as Blades; model 457 \"Curved Dagger\" (48 Piercing rows)",
+   "set": {
+    "Object_Type": 21
+   }
+  }
+ ],
+ "left": [
+  {
+   "Id_nb": "Apocalypse Spaulders",
+   "name": "Apocalypse Spaulders",
+   "row_realm": 1,
+   "live_id": 58112,
+   "live_realm": 1,
+   "from": "35 Chain",
+   "to": "36 Plate",
+   "model": 1248,
+   "client_model_name": "Albion Chain 3 Arms",
+   "why": "the row is the chain piece under the plate piece's name: chain absorb 27, chain model 1248 (the model lv57833 \"Apocalypse Arms\" uses), other bonuses and a use spell live does not have. The live plate Spaulders exist as lv58112. Needs a whole-row decision, not a class flip"
+  },
+  {
+   "Id_nb": "Arcanium_Kirkleiss_Helm",
+   "name": "Arcanium Kirkleis's Helm",
+   "row_realm": 1,
+   "live_id": 29490,
+   "live_realm": 1,
+   "from": "35 Chain",
+   "to": "36 Plate",
+   "model": 63,
+   "client_model_name": "Albion Chain Helmet 1 (Cap)",
+   "why": "old ToA material-word row: chain absorb 27 and chain cap model 63, bonuses and proc differ from live. Class alone would leave a plate row with chain numbers; whole-row replacement"
+  },
+  {
+   "Id_nb": "Arcanium_Mysterium_Gantelet1",
+   "name": "Arcanium Mysterium Gantelet",
+   "row_realm": 1,
+   "live_id": 31639,
+   "live_realm": 1,
+   "from": "35 Chain",
+   "to": "36 Plate",
+   "model": 184,
+   "client_model_name": "Chain 2 Gloves",
+   "why": "one of three same-name rows (Gantelet = Midgard chain, Gantelet2 = Albion plate); this one is realm 1 with chain numbers and other bonuses. Which live version it stands for is unclear"
+  },
+  {
+   "Id_nb": "boots_of_shadow",
+   "name": "Boots of Shadow",
+   "row_realm": 0,
+   "live_id": 30370,
+   "live_realm": 1,
+   "from": "33 Leather",
+   "to": "34 Studded",
+   "model": 180,
+   "client_model_name": "Special Leather Boots",
+   "why": "all-realm row (Realm 0) matched to an Albion item; leather absorb 10 and model 180 \"Special Leather Boots\". The live Studded boots exist as lv30370"
+  },
+  {
+   "Id_nb": "Iapetuss_Lab_Alb",
+   "name": "Iapetus's Scathing Spear",
+   "row_realm": 1,
+   "live_id": 60908,
+   "live_realm": 0,
+   "from": "7 Polearm",
+   "to": "23 Celtic Spear",
+   "model": 3714,
+   "client_model_name": "Scorched Lab Polearm Thrust",
+   "why": "wrong match: an Albion row (Polearm, Albion polearm model 3714) matched to the Hibernia / all-realm Celtic Spear record; Iapetuss_Lab_Hib is the Celtic Spear row"
+  },
+  {
+   "Id_nb": "k109_recruits_short_sword",
+   "name": "Recruit's Short Sword",
+   "row_realm": 0,
+   "live_id": 39424,
+   "live_realm": 3,
+   "from": "3 Slash (Albion)",
+   "to": "19 Blades",
+   "model": 445,
+   "client_model_name": "Celtic Short Sword",
+   "why": "wrong match: all-realm starter row matched to the Hibernia record"
+  },
+  {
+   "Id_nb": "recruits_dirk",
+   "name": "Recruit's Dirk",
+   "row_realm": 0,
+   "live_id": 39426,
+   "live_realm": 3,
+   "from": "4 Thrust (Albion)",
+   "to": "21 Piercing",
+   "model": 454,
+   "client_model_name": "Celtic Dirk",
+   "why": "wrong match: all-realm starter row matched to the Hibernia record"
+  },
+  {
+   "Id_nb": "recruits_short_sword",
+   "name": "Recruit's Short Sword",
+   "row_realm": 0,
+   "live_id": 41981,
+   "live_realm": 2,
+   "from": "3 Slash (Albion)",
+   "to": "11 Sword (Midgard)",
+   "model": 3,
+   "client_model_name": "Briton short sword",
+   "why": "wrong match: all-realm starter row matched to the Midgard record"
+  }
+ ]
+}

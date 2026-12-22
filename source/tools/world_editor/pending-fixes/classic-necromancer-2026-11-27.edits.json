@@ -1,0 +1,5 @@
+[
+ {"table": "Spell", "where": {"SpellID": 9006}, "set": {"DamageType": 15}},
+ {"table": "Spell", "insert": {"Spell_ID": "9222", "SpellID": 9222, "ClientEffect": 9222, "Icon": 9222, "TooltipId": 9222, "Name": "Dead Awakening", "Description": "All mesmerization effects are removed from the target.", "Target": "Pet", "Range": 1000, "Power": -6, "CastTime": 2.0, "Type": "CureMezz", "PackageID": "DR-554"}},
+ {"table": "LineXSpell", "insert": {"LineXSpell_ID": "Painworking_25", "LineName": "Painworking", "SpellID": 9222, "Level": 25}}
+]

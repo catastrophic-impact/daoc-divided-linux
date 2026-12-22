@@ -1,0 +1,73 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-10T22:10:22.117906+00:00",
+ "clientWorld": "bb01d5e0ea8847ce322f77ff0f61fa511cdd4b62aee99f583e39db36b54983dc",
+ "changes": [
+  {
+   "table": "LineXSpell",
+   "key": "bard-rhythm-5161",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Bard Nurture Spec",
+    "SpellID": 5161,
+    "Level": 2,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "bard-rhythm-5161"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "bard-rhythm-5162",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Bard Nurture Spec",
+    "SpellID": 5162,
+    "Level": 12,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "bard-rhythm-5162"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "bard-rhythm-5163",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Bard Nurture Spec",
+    "SpellID": 5163,
+    "Level": 22,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "bard-rhythm-5163"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "bard-rhythm-5164",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Bard Nurture Spec",
+    "SpellID": 5164,
+    "Level": 32,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "bard-rhythm-5164"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "bard-rhythm-5165",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Bard Nurture Spec",
+    "SpellID": 5165,
+    "Level": 42,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "bard-rhythm-5165"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

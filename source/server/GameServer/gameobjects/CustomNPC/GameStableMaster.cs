@@ -125,6 +125,13 @@ namespace DOL.GS
 			{
 				GamePlayer player = (GamePlayer)source;
 
+				// DR-289: the horse mounts its rider by force, past the rule that keeps relic carriers off mounts.
+				if (item.Item_Type == 40 && GameRelic.IsPlayerCarryingRelic(player))
+				{
+					player.Out.SendMessage("You can't ride while carrying a relic.", eChatType.CT_System, eChatLoc.CL_SystemWindow);
+					return false;
+				}
+
 				if (item.Item_Type == 40 && isItemInMerchantList(item))
 				{
 					PathPoint path = MovementMgr.LoadPath(item.Id_nb);

@@ -1,0 +1,162 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-05T12:34:56.162380+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Ability",
+   "key": 323,
+   "op": "update",
+   "before": {
+    "Description": "Raises your pet by 10/15/20/25/30 levels for 60 seconds, capped at 70. 900-second reuse."
+   },
+   "after": {
+    "Description": "Raises your pet by 5/10/15/20/25 levels for 60 seconds, capped at 70. 900-second reuse."
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 253,
+   "op": "update",
+   "before": {
+    "Description": "Additional effectiveness of magical damage by listed percentage. Requires Augmented Acuity 2."
+   },
+   "after": {
+    "Description": "Additional effectiveness of magical damage: 1/2/3/5/7/9/11/13/15%."
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 242,
+   "op": "update",
+   "before": {
+    "Description": "Removes all negative effects but leaves any applicable immunity timers in place."
+   },
+   "after": {
+    "Description": "Removes all negative effects but leaves any applicable immunity timers in place. Rank 1 waits 5 seconds; reuse 15/15/10/7.5/5 minutes."
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 338,
+   "op": "update",
+   "before": {
+    "Description": "Removes all negative effects but leaves any applicable immunity timers in place."
+   },
+   "after": {
+    "Description": "Removes all negative effects but leaves any applicable immunity timers in place. Rank 1 waits 5 seconds; reuse 15/15/10/7.5/5 minutes."
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 298,
+   "op": "update",
+   "before": {
+    "Description": "Passive 10/20/30/40/50 percent chance to counter damaging melee hits with unstyled attacks."
+   },
+   "after": {
+    "Description": "Passive 6/12/19/26/33 percent chance to counter damaging melee hits with unstyled attacks."
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 324,
+   "op": "update",
+   "before": {
+    "Description": "Ground-targetted radius cloud spell that lasts 30 seconds. Every 7 seconds anyone near the object representing the center of the cloud is stunned for 3 seconds."
+   },
+   "after": {
+    "Description": "Targeted storm, 360 radius, lasting 14/19/24/29/34 seconds. Every 5 seconds enemies inside are stunned for 2 seconds (unresistable)."
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 318,
+   "op": "update",
+   "before": {
+    "Description": "Ground-targetted cloud spell that lasts 30 seconds. Every 5 seconds, anyone within radius of the object representing the center of the cloudÂ  takes damage and is 35% snared. The damage is percent based, and goes up with the user's level."
+   },
+   "after": {
+    "Description": "Instant (stand still) ground-target field, 500 radius, lasting 10/15/20/25/30 seconds. Every 3 seconds enemies inside take 30/60/120/210/300 essence damage and are snared 50%."
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 299,
+   "op": "update",
+   "before": {
+    "Description": "Passive poison damage bonus: 25/35/50/75/100 percent. No activation timer."
+   },
+   "after": {
+    "Description": "Passive poison damage bonus: 10/20/30/45/60 percent. No activation timer."
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 81,
+   "op": "update",
+   "before": {
+    "Description": "2-second uninterruptible cast. Places a trap that deals 300/450/600/750/900 energy damage in a 350 radius around the first enemy to approach. Lasts 10 minutes or until detonated. 900-second reuse."
+   },
+   "after": {
+    "Description": "5-second uninterruptible cast. Places a trap that deals 300/450/600/750/900 energy damage in a 350 radius around the first enemy realm player to approach; monsters are ignored. Lasts 10 minutes or until detonated. 5-minute reuse."
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 71,
+   "op": "update",
+   "before": {
+    "Description": "Instantly hides you in unbreakable stealth, purging damage over time, bleeds and crowd control, with crowd-control immunity for 3/3/4/5/6 seconds at normal speed, speed 1, speed 3, speed 4 and speed 5. Cures poisons when it ends. You cannot attack or cast for 30 seconds. 900-second reuse."
+   },
+   "after": {
+    "Description": "Instantly hides you in unbreakable stealth, purging damage over time, bleeds and crowd control, with crowd-control immunity for 3/3/4/5/6 seconds at normal speed, speed 1, speed 3, speed 4 and speed 5. Cures poisons when it ends. You cannot attack or cast for 30 seconds. Reuse 15/15/10/10/10 minutes."
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 68,
+   "op": "update",
+   "before": {
+    "Description": "Instantly heals all group members (except the user) within 2000 range for the amount listed."
+   },
+   "after": {
+    "Description": "Instantly heals all group members (except the user) within 2000 range for 500/875/1250/1750/2250."
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 321,
+   "op": "update",
+   "before": {
+    "Description": "Your character receives a 30 second boost to all magical resistances."
+   },
+   "after": {
+    "Description": "Gives your group 10/15/20/30/40% extra resistance to magic damage for 20 seconds. Does not stack with Barrier of Fortitude or Soldier's Barricade."
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 104,
+   "op": "update",
+   "before": {
+    "Description": "30-second group minimum evade chance: 5/7/10/15/20 percent, without adding to a higher existing chance."
+   },
+   "after": {
+    "Description": "30-second group minimum evade chance: 5/10/15/20/25 percent, without adding to a higher existing chance."
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 312,
+   "op": "update",
+   "before": {
+    "Description": "Your group will receive a massive health regeneration boost for 30 seconds."
+   },
+   "after": {
+    "Description": "Heals other group members within 1500 ten times over 30 seconds: 99/174/249/324/399 per tick."
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

@@ -1,0 +1,72 @@
+[
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 66055
+  },
+  "set": {
+   "Icon": 2671,
+   "ClientEffect": 2671
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 66056
+  },
+  "set": {
+   "Icon": 2672,
+   "ClientEffect": 2672
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 66057
+  },
+  "set": {
+   "Icon": 2673,
+   "ClientEffect": 2673
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 66058
+  },
+  "set": {
+   "Icon": 2674,
+   "ClientEffect": 2674
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 66059
+  },
+  "set": {
+   "Icon": 2675,
+   "ClientEffect": 2675
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 66060
+  },
+  "set": {
+   "Icon": 2676,
+   "ClientEffect": 2676
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 66061
+  },
+  "set": {
+   "Icon": 2678,
+   "ClientEffect": 2678
+  }
+ }
+]

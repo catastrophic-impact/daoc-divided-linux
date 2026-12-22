@@ -1,0 +1,140 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-25T02:12:57.218678+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Mob",
+   "key": "100007515",
+   "op": "update",
+   "before": {
+    "Z": 8749
+   },
+   "after": {
+    "Z": 8640
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100007845",
+   "op": "update",
+   "before": {
+    "Z": 8378
+   },
+   "after": {
+    "Z": 7604
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100007947",
+   "op": "update",
+   "before": {
+    "Z": 8207
+   },
+   "after": {
+    "Z": 8064
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100009738",
+   "op": "update",
+   "before": {
+    "Z": 8207
+   },
+   "after": {
+    "Z": 7977
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100010459",
+   "op": "update",
+   "before": {
+    "Z": 8207
+   },
+   "after": {
+    "Z": 8103
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100011758",
+   "op": "update",
+   "before": {
+    "Z": 8618
+   },
+   "after": {
+    "Z": 8510
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100012501",
+   "op": "update",
+   "before": {
+    "Z": 8618
+   },
+   "after": {
+    "Z": 7994
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100015237",
+   "op": "update",
+   "before": {
+    "Z": 8618
+   },
+   "after": {
+    "Z": 8072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100015295",
+   "op": "update",
+   "before": {
+    "Z": 8207
+   },
+   "after": {
+    "Z": 7761
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100015323",
+   "op": "update",
+   "before": {
+    "Z": 8207
+   },
+   "after": {
+    "Z": 8065
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100015414",
+   "op": "update",
+   "before": {
+    "Z": 8207
+   },
+   "after": {
+    "Z": 8075
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100016030",
+   "op": "update",
+   "before": {
+    "Z": 8749
+   },
+   "after": {
+    "Z": 8364
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

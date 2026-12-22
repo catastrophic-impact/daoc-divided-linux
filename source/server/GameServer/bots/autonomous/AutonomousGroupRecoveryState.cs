@@ -18,6 +18,12 @@ namespace DOL.GS
             !member.Alive || member.Returning ||
             _deaths.TryGetValue(member.Id, out int previous) && member.Deaths > previous);
 
+        /// <summary>The members HasCasualty counts (DR-439 diagnostic).</summary>
+        public HashSet<long> CasualtyIds(IEnumerable<Member> members) => members.Where(member =>
+            !member.Alive || member.Returning ||
+            _deaths.TryGetValue(member.Id, out int previous) && member.Deaths > previous)
+            .Select(member => member.Id).ToHashSet();
+
         public bool Observe(Member[] members, bool taskStarted)
         {
             bool casualty = HasCasualty(members);
@@ -50,6 +56,25 @@ namespace DOL.GS
             if (!ready) { _readySince = null; return false; }
             _readySince ??= now;
             if (now - _readySince.Value < ReadySettleMilliseconds) return false;
+            IsRegrouping = false;
+            _readySince = null;
+            return true;
+        }
+
+        /// <summary>
+        /// DR-618 safety net: a regroup that has waited this long with the whole party alive, together, rested and out of
+        /// combat ends even if a member still counts as busy or off its slot. Night run 2026-12-02: 26 parties sat in
+        /// Regrouping 15-50 minutes, everyone at full health and 'Formed up at rendezvous', until their task expired.
+        /// </summary>
+        public const long RegroupHoldLimitMilliseconds = 10 * 60_000L;
+
+        public static bool RegroupHoldTimedOut(long regroupStartedTick, long now, bool partyTogetherAndRested) =>
+            partyTogetherAndRested && regroupStartedTick > 0 && now - regroupStartedTick >= RegroupHoldLimitMilliseconds;
+
+        /// <summary>Ends the regroup episode without the readiness check (the DR-618 safety net).</summary>
+        public bool ForceComplete()
+        {
+            if (!IsRegrouping) return false;
             IsRegrouping = false;
             _readySince = null;
             return true;

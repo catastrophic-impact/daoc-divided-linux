@@ -342,6 +342,11 @@ namespace DOL.GS.ServerRules
             if (defender is GameNPC { StowedForRide: true } || attacker is GameNPC { StowedForRide: true })
                 return false;
 
+            // DR-398: in a solo trial only the starter and their pets fight the champion; helpers' stuns and debuffs
+            // landed although their damage was refused.
+            if (defender is DOL.GS.Trials.TrialMob { Run: not null } trialMob && !trialMob.Run.MayHurt(attacker))
+                return false;
+
             GamePlayer playerAttacker = attacker as GamePlayer;
             GamePlayer playerDefender = defender as GamePlayer;
 
@@ -1049,6 +1054,19 @@ namespace DOL.GS.ServerRules
 
         private static GameStaticItemOwnerDamageComparer _gameStaticItemOwnerDamageComparer = new();
 
+        /// <summary>Once per gamebot party that took part in the kill (AutonomousBotGroupCoordinator.NoteCampBonus).</summary>
+        private static void NoteGamebotPartyCampBonus(GameNPC killedNpc, IEnumerable<GameBot> bots)
+        {
+            HashSet<Group> noted = null;
+            foreach (GameBot bot in bots)
+            {
+                if (bot is not { IsAutonomousWorldBot: true, IsPlayerLedGroup: false, Group: { } group } ||
+                    !(noted ??= new()).Add(group))
+                    continue;
+                AutonomousBotGroupCoordinator.NoteCampBonus(group, killedNpc.Name, killedNpc.CampBonus);
+            }
+        }
+
         public virtual void OnNpcKilled(GameNPC killedNpc, GameObject killer)
         {
             // Persistent autonomous bots represent real realm opponents in RvR.
@@ -1128,12 +1146,31 @@ namespace DOL.GS.ServerRules
                 AwardBotOnNpcKill(bot, totalDamage, killedNpc, botCountAndDamage, groupCountAndDamage,
                     expeditionMembers?.Contains(bot) != true);
             }
+            // DR-287: a keep or tower lord pays its full realm and bounty points to every account companion in a group
+            // that fought it, not only to the ones that hit it. A healer companion that only healed was left out.
+            if (killedNpc is GuardLord && groupCountAndDamage != null)
+            {
+                foreach (GameBot companion in groupCountAndDamage.Keys
+                             .SelectMany(group => group.GetMembersInTheGroup()).OfType<GameBot>().Distinct())
+                {
+                    if (TakesIdleLordShare(companion.IsAccountCompanion, botCountAndDamage.ContainsKey(companion),
+                            companion.IsAlive, companion.ObjectState is GameObject.eObjectState.Active &&
+                            companion.IsWithinRadius(killedNpc, WorldMgr.MAX_EXPFORKILL_DISTANCE)))
+                    {
+                        AwardCompanionLordPoints(companion, killedNpc);
+                    }
+                }
+            }
+
             if (expeditionMembers != null)
                 foreach (GameBot bot in expeditionMembers)
                 {
                     AutonomousObjectiveAssignments.RecordPveKill(bot);
                     AutonomousGoalDiagnostics.Reward(bot, killedNpc, 0);
                 }
+
+            // A gamebot party moves on once its camp bonus runs dry (from True 1.65): the fraction this kill paid.
+            NoteGamebotPartyCampBonus(killedNpc, botCountAndDamage.Keys);
 
             // Camp bonus drops by 2% per kill.
             if (killedNpc.CampBonus > 0)
@@ -1410,6 +1447,7 @@ namespace DOL.GS.ServerRules
 
             RewardRealmPoints();
             RewardBountyPoints();
+            MithrilBalance.Add(playerToAward, MithrilBalance.ForNpcKill(killedNpc), killedNpc.Name);
 
             long xpCap = CalculateXpCap();
             baseXpReward = Math.Min(baseXpReward, xpCap);
@@ -1448,17 +1486,8 @@ namespace DOL.GS.ServerRules
 
             void RewardRealmPoints()
             {
-                int npcRpValue = killedNpc.RealmPointsValue;
-                int realmPoints;
-
-                // Keeps and tower captures reward full RP and BP.
-                if (killedNpc is GuardLord)
-                    realmPoints = npcRpValue;
-                else
-                {
-                    int rpCap = playerToAward.RealmPointsValue * 2;
-                    realmPoints = Math.Min(rpCap, (int) (npcRpValue * damagePercent));
-                }
+                int realmPoints = NpcKillPoints(killedNpc.RealmPointsValue, killedNpc is GuardLord,
+                    playerToAward.RealmPointsValue, damagePercent);
 
                 if (realmPoints > 0)
                     playerToAward.GainRealmPoints(realmPoints);
@@ -1466,17 +1495,8 @@ namespace DOL.GS.ServerRules
 
             void RewardBountyPoints()
             {
-                int npcBpValue = killedNpc.BountyPointsValue;
-                int bountyPoints;
-
-                // Keeps and tower captures reward full RP and BP.
-                if (killedNpc is GuardLord)
-                    bountyPoints = npcBpValue;
-                else
-                {
-                    int bpCap = playerToAward.BountyPointsValue * 2;
-                    bountyPoints = Math.Min(bpCap, (int) (npcBpValue * damagePercent));
-                }
+                int bountyPoints = NpcKillPoints(killedNpc.BountyPointsValue, killedNpc is GuardLord,
+                    playerToAward.BountyPointsValue, damagePercent);
 
                 if (bountyPoints > 0)
                     playerToAward.GainBountyPoints(bountyPoints);
@@ -1853,6 +1873,37 @@ namespace DOL.GS.ServerRules
             return current;
         }
 
+        /// <summary>
+        /// Realm or bounty points for a share of a monster kill (guards, keep lords). A keep or tower lord pays its
+        /// full value; anything else pays by damage, capped at twice what the earner is worth.
+        /// </summary>
+        public static int NpcKillPoints(int npcValue, bool lord, int earnerValue, double damagePercent)
+        {
+            if (npcValue <= 0)
+                return 0;
+
+            return lord ? npcValue : Math.Max(0, Math.Min(earnerValue * 2, (int) (npcValue * damagePercent)));
+        }
+
+        /// <summary>
+        /// DR-287: an account companion in a group that fought a keep or tower lord, alive and in reward range, takes the
+        /// lord's points even with no damage of its own. One already paid through its damage is not paid twice.
+        /// </summary>
+        public static bool TakesIdleLordShare(bool accountCompanion, bool alreadyPaid, bool alive, bool activeInRange) =>
+            accountCompanion && !alreadyPaid && alive && activeInRange;
+
+        /// <summary>A keep or tower lord's full realm and bounty points, as a player gets them.</summary>
+        private static void AwardCompanionLordPoints(GameBot companion, GameNPC lord)
+        {
+            int realmPoints = NpcKillPoints(lord.RealmPointsValue, true, 0, 1.0);
+            if (realmPoints > 0)
+                companion.GainRealmPoints(realmPoints, true);
+
+            int bountyPoints = NpcKillPoints(lord.BountyPointsValue, true, 0, 1.0);
+            if (bountyPoints > 0)
+                companion.GainBountyPoints(bountyPoints);
+        }
+
         private static void AwardBotOnNpcKill(GameBot botToAward,
             double npcTotalDamageReceived,
             GameNPC killedNpc,
@@ -1888,6 +1939,28 @@ namespace DOL.GS.ServerRules
             }
 
             double damagePercent = Math.Min(1.0, contribution.Damage / npcTotalDamageReceived);
+
+            // DR-287: an account companion earns a guard's or keep lord's realm and bounty points as its player does
+            // (AwardPlayerOnNpcKill). Gamebots and /spawn helpers do not.
+            if (accountCompanion && botToAward.IsAlive)
+            {
+                if (killedNpc is GuardLord)
+                    AwardCompanionLordPoints(botToAward, killedNpc);
+                else
+                {
+                    int realmPoints = NpcKillPoints(killedNpc.RealmPointsValue, false,
+                        AutonomousBotRealmPointRewards.GetPlayerEquivalentRealmPointValue(botToAward.Level, botToAward.RealmLevel),
+                        damagePercent);
+                    if (realmPoints > 0)
+                        botToAward.GainRealmPoints(realmPoints, true);
+
+                    int bountyPoints = NpcKillPoints(killedNpc.BountyPointsValue, false,
+                        AutonomousBotRealmPointRewards.GetPlayerEquivalentBountyPointValue(botToAward.Level), damagePercent);
+                    if (bountyPoints > 0)
+                        botToAward.GainBountyPoints(bountyPoints);
+                }
+            }
+
             long xpCap = GameServer.ServerRules.GetExperienceForLiving(botToAward.Level);
             xpCap = (long)(xpCap * Properties.XP_CAP_PERCENT / 100.0 * killedNpc.ExceedXPCapAmount);
             baseXpReward = (long)(Math.Min(baseXpReward, xpCap) * damagePercent);
@@ -2153,6 +2226,8 @@ namespace DOL.GS.ServerRules
 
                 RewardRealmPoints(out realmPointsEarned);
                 RewardBountyPoints();
+                if (realmPointsEarned > 0)
+                    MithrilBalance.Add(playerToAward, ServerProperties.Properties.MITHRIL_RVR_KILL, "realm kill");
                 RewardExperience();
                 RewardMoney();
             }
@@ -2622,7 +2697,7 @@ namespace DOL.GS.ServerRules
             }
 
             int value = rpBase + (keep.BaseLevel - 50) * rpMultiplier;
-            value += (keep.Level - Properties.STARTING_KEEP_LEVEL) * Properties.UPGRADE_MULTIPLIER;
+            value += (keep.Level - keep.UnclaimedLevel) * Properties.UPGRADE_MULTIPLIER;
             return value;
         }
 

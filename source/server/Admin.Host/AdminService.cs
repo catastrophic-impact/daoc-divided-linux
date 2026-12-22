@@ -94,7 +94,7 @@ namespace DOL.GS.Admin
         }
 
         /// <summary>The Offline DAoC release this server code and world track. Bump with every sync (UPSTREAM.md).</summary>
-        public const string OfflineDaocVersion = "DR-dev-0.1g";
+        public const string OfflineDaocVersion = "DR-dev-0.1p";
 
         private static ServerStatus Status()
         {

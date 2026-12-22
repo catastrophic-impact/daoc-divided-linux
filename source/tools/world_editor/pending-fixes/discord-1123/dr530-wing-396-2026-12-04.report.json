@@ -1,0 +1,49 @@
+{
+ "zone": "Depths of Despair",
+ "floor_points": 773,
+ "spots": 139,
+ "spawns": 4,
+ "bosses": [],
+ "unplaced": [
+  "Cursed One"
+ ],
+ "deepest_walk": 15867,
+ "spawn_list": [
+  {
+   "name": "Fallen One",
+   "at": [
+    27361,
+    28032,
+    16466
+   ],
+   "walk": 309
+  },
+  {
+   "name": "Fallen One",
+   "at": [
+    31680,
+    28187,
+    16216
+   ],
+   "walk": 4200
+  },
+  {
+   "name": "Fallen One",
+   "at": [
+    32000,
+    33753,
+    16108
+   ],
+   "walk": 9563
+  },
+  {
+   "name": "Fallen One",
+   "at": [
+    31511,
+    36096,
+    16466
+   ],
+   "walk": 11839
+  }
+ ]
+}

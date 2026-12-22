@@ -24,8 +24,10 @@ using DOL.Database;
 namespace DOL.GS.SkillHandler
 {
 	//Memories of War: Upon reaching level 41, the Hero, Warrior and Armsman will begin to gain more magic resistance
-	//(spell damage reduction only) as they progress towards level 50: 1% per level, the full 10% at level 50 (a live
-	//hotfix halved the original 20%).
+	//as they progress towards level 50. Patch 1.84: "was not scaling correctly. This has been fixed and will now grant
+	//20% value at level 50". The ability levels 1-10 come at levels 41-50, so 2% per level: 2% at 41, 20% at 50.
+	//Owner decision 2026-12-05 (DR-648): this is the only tank magic resistance; the separate 15% absorption added for
+	//DR-189 was the same 1.81 rule counted a second time and is gone.
 	[SkillHandlerAttribute(Abilities.MemoriesOfWar)]
 	public class MemoriesOfWar : StatChangingAbility
 	{
@@ -40,10 +42,12 @@ namespace DOL.GS.SkillHandler
 		{
 		}
 
-		// Caps at level 10.
+		public const int PercentPerLevel = 2, FullPercent = 20;
+
+		// Ability level 10 (character level 50) is the cap.
 		public override int GetAmountForLevel(int level)
 		{
-			return Math.Min(10, level);
+			return Math.Clamp(level * PercentPerLevel, 0, FullPercent);
 		}
 	}
 }

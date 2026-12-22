@@ -7,6 +7,9 @@ namespace DOL.GS
             SpecName = "SpiritmasterBotSpec";
 
             WeaponOneType = eObjectType.Staff;
+            // DR-547: without this (every other staff caster has it) a companion Spiritmaster wore a dropped hammer
+            // and shield into its empty hands and fought with them instead of its staff.
+            Is2H = true;
 
             var randVariance = spec switch
             {

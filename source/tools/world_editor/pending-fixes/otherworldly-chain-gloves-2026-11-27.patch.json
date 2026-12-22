@@ -1,0 +1,107 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-27T12:47:34.224779+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ItemTemplate",
+   "key": "bounty_otherworldly_arcane_gloves_all4",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 265302
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "bounty_otherworldly_mighty_gloves_all4",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 265302
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "bounty_otherworldly_agile_gloves_all4",
+   "op": "update",
+   "before": {
+    "Price": 0
+   },
+   "after": {
+    "Price": 265302
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "94773c7c-aa0e-58eb-9c4f-a490381ff029",
+   "op": "update",
+   "before": {
+    "ItemTemplateID": "bounty_otherworldly_arcane_gloves_all"
+   },
+   "after": {
+    "ItemTemplateID": "bounty_otherworldly_arcane_gloves_all4"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "5a4373bc-8f12-5db1-83f8-95eb0a8c226e",
+   "op": "update",
+   "before": {
+    "ItemTemplateID": "bounty_otherworldly_mighty_gloves_all"
+   },
+   "after": {
+    "ItemTemplateID": "bounty_otherworldly_mighty_gloves_all4"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "f1bd2680-6e54-5ab1-bffd-7529d87ef9e5",
+   "op": "update",
+   "before": {
+    "ItemTemplateID": "bounty_otherworldly_agile_gloves_all"
+   },
+   "after": {
+    "ItemTemplateID": "bounty_otherworldly_agile_gloves_all4"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "1cf44f68-0401-560f-b303-4198506734ff",
+   "op": "update",
+   "before": {
+    "ItemTemplateID": "bounty_otherworldly_arcane_gloves_all"
+   },
+   "after": {
+    "ItemTemplateID": "bounty_otherworldly_arcane_gloves_all4"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "523bf716-a879-55c4-9471-f0459f29e4c4",
+   "op": "update",
+   "before": {
+    "ItemTemplateID": "bounty_otherworldly_mighty_gloves_all"
+   },
+   "after": {
+    "ItemTemplateID": "bounty_otherworldly_mighty_gloves_all4"
+   }
+  },
+  {
+   "table": "MerchantItem",
+   "key": "426cb6b8-d9e1-5f9b-9104-08a0fbf1d36c",
+   "op": "update",
+   "before": {
+    "ItemTemplateID": "bounty_otherworldly_agile_gloves_all"
+   },
+   "after": {
+    "ItemTemplateID": "bounty_otherworldly_agile_gloves_all4"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

@@ -18,9 +18,11 @@ namespace DOL.UnitTests
             Assert.That(muster.Position.X, Is.EqualTo(x));
         }
 
-        [Test]
+        [Test, NonParallelizable]
         public void WeightedRankChoiceFavoursTheHighestRankButKeepsLowerOnes()
         {
+            // AutonomousPetSupport initializes the mob spell line on first use, even in a focused siege run.
+            using var language = new PetTestLanguageScope();
             Spell low = Spell(1, 10), high = Spell(2, 40), high2 = Spell(3, 40);
             var pool = new[] { (low, (SpellLine)null), (high, (SpellLine)null), (high2, (SpellLine)null) };
             var picks = Enumerable.Range(0, 4000).Select(_ => AutonomousPetSupport.ChooseWeightedByRank(pool).Spell).ToArray();

@@ -1,0 +1,76 @@
+[
+ {
+  "table": "ItemTemplate",
+  "copy": "Entropic_Longsword_dr168_r2",
+  "key": "Somatic_Long_Sword_dr168_r2",
+  "set": {
+   "Name": "Somatic Long Sword",
+   "ProcSpellID": 92128
+  }
+ },
+ {
+  "table": "CraftedItem",
+  "insert": {
+   "CraftedItemID": "13304",
+   "CraftedItem_ID": "13304",
+   "Id_nb": "Somatic_Long_Sword_dr168_r2",
+   "CraftingLevel": 1099,
+   "CraftingSkillType": 1,
+   "MakeTemplated": 0
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "6828471f-7244-501f-b284-cb3d77c7296c",
+   "CraftedItemId_nb": "Somatic_Long_Sword_dr168_r2",
+   "IngredientId_nb": "arcanium_exceptional_long_sword2",
+   "Count": 1
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "02150719-6186-538f-96b5-140609f3e4ad",
+   "CraftedItemId_nb": "Somatic_Long_Sword_dr168_r2",
+   "IngredientId_nb": "otherworldly_ore",
+   "Count": 20
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "ad17d533-fb8b-5b8d-b584-0d2fdf34dd62",
+   "CraftedItemId_nb": "Somatic_Long_Sword_dr168_r2",
+   "IngredientId_nb": "pound_of_flesh",
+   "Count": 1
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "148a3aaa-356f-5c93-a6fc-1952d443748c",
+   "CraftedItemId_nb": "Somatic_Long_Sword_dr168_r2",
+   "IngredientId_nb": "volatile_spirit_arcanium_weapon_tincture2",
+   "Count": 3
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "503bf29b-f86c-5fa8-bfe5-1e991985e6c4",
+   "CraftedItemId_nb": "Somatic_Long_Sword_dr168_r2",
+   "IngredientId_nb": "perfect_Fiery_Essence_Jewel2",
+   "Count": 3
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "278bd3b9-7c8a-5df6-810e-4d119261abc8",
+   "CraftedItemId_nb": "Somatic_Long_Sword_dr168_r2",
+   "IngredientId_nb": "arcanium_metal_bars",
+   "Count": 40
+  }
+ }
+]

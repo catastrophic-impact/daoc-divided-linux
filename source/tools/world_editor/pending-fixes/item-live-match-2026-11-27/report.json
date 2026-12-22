@@ -1,0 +1,913 @@
+{
+ "candidate_rows": 1429,
+ "rows_changed": 342,
+ "rows_by_kind": {
+  "hand / slot": 148,
+  "proc spell": 137,
+  "use spell": 59,
+  "bonus lines": 48,
+  "damage type": 22
+ },
+ "rows_by_slice": {
+  "albion": 156,
+  "midgard": 98,
+  "hibernia": 88
+ },
+ "skipped": {
+  "no official Herald record (DAoC.gg / Buddy only, or artifact)": 103,
+  "matched to the closest of several live versions": 97,
+  "bonuses mostly differ: looks like another version of the item": 45,
+  "spell: Spell row not built yet": 32,
+  "Object_Type: both agree, left for review (model and realm)": 21,
+  "spell: removal, but live lists some ability": 20,
+  "artifact row": 13,
+  "row stands for more than one live item": 11,
+  "spell: agent fix and Herald converter disagree": 11,
+  "bonus: official bonus with no server property": 11,
+  "Hand / Item_Type: would switch between one-handed and two-handed or ranged": 6,
+  "bonus: Herald and DAoC.gg list different bonuses": 3
+ },
+ "packages": [
+  [
+   "(none)",
+   159
+  ],
+  [
+   "Public_DB",
+   146
+  ],
+  [
+   "dolpubdb",
+   15
+  ],
+  [
+   "ClassicQuest",
+   14
+  ],
+  [
+   "DR live items 2026-11-13 weapons",
+   4
+  ],
+  [
+   "drmed",
+   1
+  ],
+  [
+   "OfflineCraft130",
+   1
+  ],
+  [
+   "DR live items 2026-11-13 gapfill",
+   1
+  ],
+  [
+   "OfflineMissingDrops",
+   1
+  ]
+ ],
+ "object_type_review": [
+  {
+   "Id_nb": "3Dragonsworn_Dagger_Hib",
+   "name": "Dragonsworn Dagger ",
+   "live_id": 62752,
+   "realm": 3,
+   "Object_Type": 19,
+   "live_Object_Type": 21,
+   "Model": 3838
+  },
+  {
+   "Id_nb": "Apocalypse Spaulders",
+   "name": "Apocalypse Spaulders",
+   "live_id": 58112,
+   "realm": 1,
+   "Object_Type": 35,
+   "live_Object_Type": 36,
+   "Model": 1248
+  },
+  {
+   "Id_nb": "Arcanium_Kirkleiss_Helm",
+   "name": "Arcanium Kirkleis's Helm",
+   "live_id": 29490,
+   "realm": 1,
+   "Object_Type": 35,
+   "live_Object_Type": 36,
+   "Model": 63
+  },
+  {
+   "Id_nb": "Arcanium_Mysterium_Gantelet1",
+   "name": "Arcanium Mysterium Gantelet",
+   "live_id": 31639,
+   "realm": 1,
+   "Object_Type": 35,
+   "live_Object_Type": 36,
+   "Model": 184
+  },
+  {
+   "Id_nb": "Azure Crusher",
+   "name": "Azure Crusher",
+   "live_id": 63612,
+   "realm": 3,
+   "Object_Type": 22,
+   "live_Object_Type": 20,
+   "Model": 3897
+  },
+  {
+   "Id_nb": "Boglach's_Blade",
+   "name": "Boglach's Blade",
+   "live_id": 17978,
+   "realm": 3,
+   "Object_Type": 8,
+   "live_Object_Type": 19,
+   "Model": 460
+  },
+  {
+   "Id_nb": "boots_of_shadow",
+   "name": "Boots of Shadow",
+   "live_id": 30370,
+   "realm": 0,
+   "Object_Type": 33,
+   "live_Object_Type": 34,
+   "Model": 180
+  },
+  {
+   "Id_nb": "Bow of the Stonewatch",
+   "name": "Bow of the Stonewatch",
+   "live_id": 12106,
+   "realm": 1,
+   "Object_Type": 5,
+   "live_Object_Type": 9,
+   "Model": 569
+  },
+  {
+   "Id_nb": "Conquering_Armsman_Stone_Render",
+   "name": "Conquering Armsman Stone Render",
+   "live_id": 64034,
+   "realm": 1,
+   "Object_Type": 7,
+   "live_Object_Type": 2,
+   "Model": 3974
+  },
+  {
+   "Id_nb": "Conquering_Heretic_Stone_Render",
+   "name": "Conquering Heretic Stone Render",
+   "live_id": 64025,
+   "realm": 1,
+   "Object_Type": 24,
+   "live_Object_Type": 2,
+   "Model": 3974
+  },
+  {
+   "Id_nb": "cq_alb_gloves_of_prestidigitation",
+   "name": "Gloves of Prestidigitation",
+   "live_id": 4706,
+   "realm": 1,
+   "Object_Type": 33,
+   "live_Object_Type": 34,
+   "Model": 39
+  },
+  {
+   "Id_nb": "Cuiseags_Steel",
+   "name": "Cuiseag's Steel",
+   "live_id": 17971,
+   "realm": 3,
+   "Object_Type": 19,
+   "live_Object_Type": 21,
+   "Model": 455
+  },
+  {
+   "Id_nb": "Iapetuss_Lab_Alb",
+   "name": "Iapetus's Scathing Spear",
+   "live_id": 60908,
+   "realm": 1,
+   "Object_Type": 7,
+   "live_Object_Type": 23,
+   "Model": 3714
+  },
+  {
+   "Id_nb": "k109_recruits_short_sword",
+   "name": "Recruit's Short Sword",
+   "live_id": 39424,
+   "realm": 0,
+   "Object_Type": 3,
+   "live_Object_Type": 19,
+   "Model": 445
+  },
+  {
+   "Id_nb": "LightfootBoots",
+   "name": "Lightfoot Boots",
+   "live_id": 6037,
+   "realm": 1,
+   "Object_Type": 34,
+   "live_Object_Type": 33,
+   "Model": 133
+  },
+  {
+   "Id_nb": "Maleficent_Darkspire_Shortbow",
+   "name": "Maleficent Darkspire Shortbow",
+   "live_id": 32631,
+   "realm": 1,
+   "Object_Type": 9,
+   "live_Object_Type": 5,
+   "Model": 569
+  },
+  {
+   "Id_nb": "recruits_dirk",
+   "name": "Recruit's Dirk",
+   "live_id": 39426,
+   "realm": 0,
+   "Object_Type": 4,
+   "live_Object_Type": 21,
+   "Model": 454
+  },
+  {
+   "Id_nb": "recruits_short_sword",
+   "name": "Recruit's Short Sword",
+   "live_id": 41981,
+   "realm": 0,
+   "Object_Type": 3,
+   "live_Object_Type": 11,
+   "Model": 3
+  },
+  {
+   "Id_nb": "Staff of the Icesplinter",
+   "name": "Staff of the Icesplinter",
+   "live_id": 63657,
+   "realm": 2,
+   "Object_Type": 8,
+   "live_Object_Type": 28,
+   "Model": 3927
+  },
+  {
+   "Id_nb": "Succor_Lab",
+   "name": "Succor",
+   "live_id": 60340,
+   "realm": 1,
+   "Object_Type": 12,
+   "live_Object_Type": 8,
+   "Model": 3666
+  },
+  {
+   "Id_nb": "Venom_Veil_Dagger",
+   "name": "Venom Veil Dagger",
+   "live_id": 49912,
+   "realm": 3,
+   "Object_Type": 19,
+   "live_Object_Type": 21,
+   "Model": 457
+  }
+ ],
+ "samples": {
+  "proc spell": [
+   {
+    "Id_nb": "1Dragonsworn_Barbed_Whip",
+    "name": "Dragonsworn Barbed Whip",
+    "live_id": 62720,
+    "before": {
+     "ProcSpellID": 70013
+    },
+    "after": {
+     "ProcSpellID": 803707
+    }
+   },
+   {
+    "Id_nb": "1Dragonsworn_Bladed_Whip",
+    "name": "Dragonsworn Bladed Whip",
+    "live_id": 62719,
+    "before": {
+     "ProcSpellID": 70013
+    },
+    "after": {
+     "ProcSpellID": 803707
+    }
+   },
+   {
+    "Id_nb": "1Dragonsworn_Claymore",
+    "name": "Dragonsworn Claymore",
+    "live_id": 62706,
+    "before": {
+     "ProcSpellID": 70013
+    },
+    "after": {
+     "ProcSpellID": 803707
+    }
+   },
+   {
+    "Id_nb": "1Dragonsworn_Crossbow",
+    "name": "Dragonsworn Crossbow",
+    "live_id": 62718,
+    "before": {
+     "ProcSpellID": 70013
+    },
+    "after": {
+     "ProcSpellID": 803707
+    }
+   },
+   {
+    "Id_nb": "1Dragonsworn_Dagger",
+    "name": "Dragonsworn Dagger",
+    "live_id": 62703,
+    "before": {
+     "Hand": 0,
+     "Item_Type": 10,
+     "ProcSpellID": 70013
+    },
+    "after": {
+     "Hand": 2,
+     "Item_Type": 11,
+     "ProcSpellID": 803707
+    }
+   },
+   {
+    "Id_nb": "1Dragonsworn_Flail",
+    "name": "Dragonsworn Flail",
+    "live_id": 62721,
+    "before": {
+     "ProcSpellID": 70013
+    },
+    "after": {
+     "ProcSpellID": 803707
+    }
+   },
+   {
+    "Id_nb": "1Dragonsworn_Kite_Shield_Alb",
+    "name": "Dragonsworn Kite Shield ",
+    "live_id": 62712,
+    "before": {
+     "ProcSpellID": 70013
+    },
+    "after": {
+     "ProcSpellID": 803707
+    }
+   },
+   {
+    "Id_nb": "1Dragonsworn_Long_Bow",
+    "name": "Dragonsworn Long Bow",
+    "live_id": 62716,
+    "before": {
+     "ProcSpellID": 70013
+    },
+    "after": {
+     "ProcSpellID": 803707
+    }
+   }
+  ],
+  "hand / slot": [
+   {
+    "Id_nb": "1Dragonsworn_Dagger",
+    "name": "Dragonsworn Dagger",
+    "live_id": 62703,
+    "before": {
+     "Hand": 0,
+     "Item_Type": 10,
+     "ProcSpellID": 70013
+    },
+    "after": {
+     "Hand": 2,
+     "Item_Type": 11,
+     "ProcSpellID": 803707
+    }
+   },
+   {
+    "Id_nb": "1Dragonsworn_Hammer_Alb",
+    "name": "Dragonsworn Hammer",
+    "live_id": 62705,
+    "before": {
+     "Hand": 0,
+     "Item_Type": 10
+    },
+    "after": {
+     "Hand": 2,
+     "Item_Type": 11
+    }
+   },
+   {
+    "Id_nb": "2_LFDS_1hAxe",
+    "name": "Forged Darksteel Spiked Axe",
+    "live_id": 41417,
+    "before": {
+     "Hand": 0
+    },
+    "after": {
+     "Hand": 2
+    }
+   },
+   {
+    "Id_nb": "2Dragonsworn_Claw",
+    "name": "Dragonsworn Claw",
+    "live_id": 62744,
+    "before": {
+     "Item_Type": 10,
+     "ProcSpellID": 70013
+    },
+    "after": {
+     "Item_Type": 11,
+     "ProcSpellID": 803756
+    }
+   },
+   {
+    "Id_nb": "2Dragonsworn_Short_Sword_Mid",
+    "name": "Dragonsworn Short Sword",
+    "live_id": 62727,
+    "before": {
+     "Hand": 2,
+     "Item_Type": 11,
+     "ProcSpellID": 70013
+    },
+    "after": {
+     "Hand": 0,
+     "Item_Type": 10,
+     "ProcSpellID": 803756
+    }
+   },
+   {
+    "Id_nb": "3Dragonsworn_Hammer_Hib",
+    "name": "Dragonsworn Hammer",
+    "live_id": 62754,
+    "before": {
+     "Hand": 0,
+     "Item_Type": 10
+    },
+    "after": {
+     "Hand": 2,
+     "Item_Type": 11
+    }
+   },
+   {
+    "Id_nb": "Adribard_Sentinels_Dagger",
+    "name": "Adribard Sentinel's Dagger",
+    "live_id": 51029,
+    "before": {
+     "Item_Type": 10
+    },
+    "after": {
+     "Item_Type": 11
+    }
+   },
+   {
+    "Id_nb": "Adribard_Sentinels_Mace",
+    "name": "Adribard Sentinel's Mace",
+    "live_id": 51028,
+    "before": {
+     "Item_Type": 10
+    },
+    "after": {
+     "Item_Type": 11
+    }
+   }
+  ],
+  "use spell": [
+   {
+    "Id_nb": "2_jor_jewel",
+    "name": "Jewel of Raumarik",
+    "live_id": 5261,
+    "before": {
+     "SpellID": 2665,
+     "CanUseEvery": 0
+    },
+    "after": {
+     "SpellID": 803851,
+     "CanUseEvery": 90
+    }
+   },
+   {
+    "Id_nb": "2_sesofr_staff",
+    "name": "Elder Staff of Frozen Runes",
+    "live_id": 5267,
+    "before": {
+     "SpellID": 32125,
+     "Charges": 5,
+     "MaxCharges": 5,
+     "CanUseEvery": 0
+    },
+    "after": {
+     "SpellID": 803863,
+     "Charges": 30,
+     "MaxCharges": 30,
+     "CanUseEvery": 90
+    }
+   },
+   {
+    "Id_nb": "2_sesowc_staff",
+    "name": "Elder Staff of Windy Calling",
+    "live_id": 5268,
+    "before": {
+     "SpellID": 32125,
+     "Charges": 5,
+     "MaxCharges": 5,
+     "CanUseEvery": 0
+    },
+    "after": {
+     "SpellID": 803865,
+     "Charges": 30,
+     "MaxCharges": 30,
+     "CanUseEvery": 90
+    }
+   },
+   {
+    "Id_nb": "2_solids_ring",
+    "name": "Solidified Silken Ring",
+    "live_id": 56957,
+    "before": {
+     "SpellID": 11221,
+     "CanUseEvery": 0
+    },
+    "after": {
+     "SpellID": 803839,
+     "CanUseEvery": 90
+    }
+   },
+   {
+    "Id_nb": "Abaddon`s Necklace of Anger",
+    "name": "Abaddon's Necklace of Anger",
+    "live_id": 16053,
+    "before": {
+     "SpellID": 31043,
+     "CanUseEvery": 0
+    },
+    "after": {
+     "SpellID": 812203,
+     "CanUseEvery": 90
+    }
+   },
+   {
+    "Id_nb": "Arcanium_Serpentine_Coffin_Hammer",
+    "name": "Arcanium Serpentine Coffin Hammer",
+    "live_id": 36109,
+    "before": {
+     "Bonus2Type": 19,
+     "Bonus2": 8,
+     "Bonus3Type": 10,
+     "Bonus3": 56,
+     "Bonus4Type": 163,
+     "Bonus4": 3,
+     "Bonus5Type": 0,
+     "Bonus5": 0,
+     "Hand": 2,
+     "Item_Type": 11,
+     "SpellID": 0,
+     "Charges": 0,
+     "MaxCharges": 0,
+     "CanUseEvery": 0
+    },
+    "after": {
+     "Bonus2Type": 163,
+     "Bonus2": 3,
+     "Bonus3Type": 195,
+     "Bonus3": 7,
+     "Bonus4Type": 10,
+     "Bonus4": 56,
+     "Bonus5Type": 19,
+     "Bonus5": 8,
+     "Hand": 0,
+     "Item_Type": 10,
+     "SpellID": 803820,
+     "Charges": 30,
+     "MaxCharges": 30,
+     "CanUseEvery": 90
+    }
+   },
+   {
+    "Id_nb": "Axe_of_Icy_Death",
+    "name": "Axe of Icy Death",
+    "live_id": 21209,
+    "before": {
+     "SpellID": 31021,
+     "Charges": 10,
+     "MaxCharges": 10,
+     "CanUseEvery": 0
+    },
+    "after": {
+     "SpellID": 803808,
+     "Charges": 30,
+     "MaxCharges": 30,
+     "CanUseEvery": 90
+    }
+   },
+   {
+    "Id_nb": "Belt of the Undaunted Champion",
+    "name": "Belt of the Undaunted Champion",
+    "live_id": 16039,
+    "before": {
+     "SpellID": 31043,
+     "CanUseEvery": 0
+    },
+    "after": {
+     "SpellID": 810852,
+     "CanUseEvery": 60
+    }
+   }
+  ],
+  "bonus lines": [
+   {
+    "Id_nb": "Anger",
+    "name": "Anger",
+    "live_id": 60277,
+    "before": {
+     "Bonus1Type": 1,
+     "Bonus1": 12,
+     "Bonus2Type": 2,
+     "Bonus3Type": 4,
+     "Bonus4Type": 12,
+     "Bonus4": 3,
+     "Bonus5Type": 18,
+     "Bonus6Type": 15,
+     "Bonus7Type": 44
+    },
+    "after": {
+     "Bonus1Type": 44,
+     "Bonus1": 3,
+     "Bonus2Type": 1,
+     "Bonus3Type": 2,
+     "Bonus4Type": 4,
+     "Bonus4": 12,
+     "Bonus5Type": 11,
+     "Bonus6Type": 12,
+     "Bonus7Type": 15
+    }
+   },
+   {
+    "Id_nb": "Anguish_Lab_Alb",
+    "name": "Anguish",
+    "live_id": 60279,
+    "before": {
+     "Bonus1Type": 2,
+     "Bonus1": 18,
+     "Bonus2Type": 4,
+     "Bonus3Type": 164,
+     "Bonus3": 3,
+     "Bonus5Type": 14,
+     "Bonus6Type": 12
+    },
+    "after": {
+     "Bonus1Type": 164,
+     "Bonus1": 3,
+     "Bonus2Type": 1,
+     "Bonus3Type": 4,
+     "Bonus3": 18,
+     "Bonus5Type": 12,
+     "Bonus6Type": 14
+    }
+   },
+   {
+    "Id_nb": "Anguish_Lab_Mid",
+    "name": "Anguish",
+    "live_id": 60305,
+    "before": {
+     "Bonus1Type": 2,
+     "Bonus1": 12,
+     "Bonus2Type": 4,
+     "Bonus3Type": 164,
+     "Bonus3": 3,
+     "Bonus4Type": 11,
+     "Bonus4": 3,
+     "Bonus5Type": 1,
+     "Bonus5": 12,
+     "Bonus8Type": 0,
+     "Bonus8": 0,
+     "Bonus10Type": 155,
+     "Bonus10": 1
+    },
+    "after": {
+     "Bonus1Type": 53,
+     "Bonus1": 3,
+     "Bonus2Type": 1,
+     "Bonus3Type": 2,
+     "Bonus3": 12,
+     "Bonus4Type": 4,
+     "Bonus4": 12,
+     "Bonus5Type": 11,
+     "Bonus5": 3,
+     "Bonus8Type": 155,
+     "Bonus8": 1,
+     "Bonus10Type": 0,
+     "Bonus10": 0
+    }
+   },
+   {
+    "Id_nb": "Apocalypse Spaulders",
+    "name": "Apocalypse Spaulders",
+    "live_id": 58112,
+    "before": {
+     "Bonus1Type": 3,
+     "Bonus2Type": 4,
+     "Bonus4Type": 202
+    },
+    "after": {
+     "Bonus1Type": 4,
+     "Bonus2Type": 3,
+     "Bonus4Type": 203
+    }
+   },
+   {
+    "Id_nb": "Arcanium_Barbed_Tail_Sword",
+    "name": "Arcanium Barbed Tail Sword",
+    "live_id": 31647,
+    "before": {
+     "Bonus2Type": 1,
+     "Bonus2": 22,
+     "Bonus3Type": 28,
+     "Bonus3": 4,
+     "Bonus4Type": 195,
+     "Bonus5Type": 0,
+     "Bonus5": 0,
+     "Hand": 0,
+     "Item_Type": 10,
+     "ProcSpellID": 0
+    },
+    "after": {
+     "Bonus2Type": 28,
+     "Bonus2": 4,
+     "Bonus3Type": 1,
+     "Bonus3": 22,
+     "Bonus4Type": 202,
+     "Bonus5Type": 173,
+     "Bonus5": 2,
+     "Hand": 2,
+     "Item_Type": 11,
+     "ProcSpellID": 803844
+    }
+   },
+   {
+    "Id_nb": "Arcanium_Bishops_Mace_of_the_Chasm",
+    "name": "Arcanium Bishops Mace of the Chasm",
+    "live_id": 37701,
+    "before": {
+     "Bonus1Type": 1,
+     "Bonus1": 7,
+     "Bonus2Type": 3,
+     "Bonus2": 22,
+     "Bonus3Type": 13,
+     "Bonus4Type": 14,
+     "Bonus5Type": 0,
+     "Bonus5": 0,
+     "Hand": 2,
+     "Item_Type": 11,
+     "ProcSpellID": 0
+    },
+    "after": {
+     "Bonus1Type": 3,
+     "Bonus1": 22,
+     "Bonus2Type": 148,
+     "Bonus2": 20,
+     "Bonus3Type": 14,
+     "Bonus4Type": 13,
+     "Bonus5Type": 1,
+     "Bonus5": 7,
+     "Hand": 0,
+     "Item_Type": 10,
+     "ProcSpellID": 803792
+    }
+   },
+   {
+    "Id_nb": "Arcanium_Bishops_Mace_of_the_Depths",
+    "name": "Arcanium Bishops Mace of the Depths",
+    "live_id": 37704,
+    "before": {
+     "Bonus2Type": 10,
+     "Bonus5Type": 0,
+     "Bonus5": 0,
+     "Hand": 2,
+     "Item_Type": 11,
+     "ProcSpellID": 0
+    },
+    "after": {
+     "Bonus2Type": 210,
+     "Bonus5Type": 10,
+     "Bonus5": 80,
+     "Hand": 0,
+     "Item_Type": 10,
+     "ProcSpellID": 803792
+    }
+   },
+   {
+    "Id_nb": "Arcanium_Bishops_Mace_of_the_Gale",
+    "name": "Arcanium Bishops Mace of the Gale",
+    "live_id": 37702,
+    "before": {
+     "Bonus2Type": 12,
+     "Bonus2": 8,
+     "Bonus3Type": 19,
+     "Bonus4Type": 155,
+     "Bonus4": 2,
+     "Bonus5Type": 0,
+     "Bonus5": 0,
+     "Hand": 2,
+     "Item_Type": 11,
+     "ProcSpellID": 0
+    },
+    "after": {
+     "Bonus2Type": 155,
+     "Bonus2": 2,
+     "Bonus3Type": 12,
+     "Bonus4Type": 19,
+     "Bonus4": 8,
+     "Bonus5Type": 148,
+     "Bonus5": 16,
+     "Hand": 0,
+     "Item_Type": 10,
+     "ProcSpellID": 803792
+    }
+   }
+  ],
+  "damage type": [
+   {
+    "Id_nb": "Atrocious_Arachnid_Bow",
+    "name": "Atrocious Arachnid Bow",
+    "live_id": 49235,
+    "before": {
+     "Type_Damage": 12
+    },
+    "after": {
+     "Type_Damage": 3
+    }
+   },
+   {
+    "Id_nb": "Bow_of_the_Shackled_Soul",
+    "name": "Bow of the Shackled Soul",
+    "live_id": 43784,
+    "before": {
+     "Type_Damage": 11
+    },
+    "after": {
+     "Type_Damage": 3
+    }
+   },
+   {
+    "Id_nb": "Ciardhals_Calamitous_Bow",
+    "name": "Ciardhal's Calamitous Bow",
+    "live_id": 49467,
+    "before": {
+     "Type_Damage": 13
+    },
+    "after": {
+     "Type_Damage": 3
+    }
+   },
+   {
+    "Id_nb": "Dead_Warriors_Pike",
+    "name": "Dead Warrior's Pike",
+    "live_id": 1794,
+    "before": {
+     "Type_Damage": 2
+    },
+    "after": {
+     "Type_Damage": 3
+    }
+   },
+   {
+    "Id_nb": "Dragonsworn Battle Spear",
+    "name": "Dragonsworn Battle Spear",
+    "live_id": 62737,
+    "before": {
+     "Bonus1Type": 3,
+     "Bonus1": 10,
+     "Bonus2": 12,
+     "Bonus3Type": 4,
+     "Bonus3": 9,
+     "Type_Damage": 3
+    },
+    "after": {
+     "Bonus1Type": 1,
+     "Bonus1": 12,
+     "Bonus2": 9,
+     "Bonus3Type": 3,
+     "Bonus3": 10,
+     "Type_Damage": 2
+    }
+   },
+   {
+    "Id_nb": "Exceptional_Maligned_Throwing_Daggers",
+    "name": "Exceptional Maligned Throwing Daggers",
+    "live_id": 34388,
+    "before": {
+     "Type_Damage": 2
+    },
+    "after": {
+     "Type_Damage": 3
+    }
+   },
+   {
+    "Id_nb": "Gladiator_Flexible_Slash",
+    "name": "Exquisite Avernal Malison Flail",
+    "live_id": 33795,
+    "before": {
+     "Type_Damage": 2
+    },
+    "after": {
+     "Type_Damage": 1
+    }
+   },
+   {
+    "Id_nb": "Gulaks_Claw",
+    "name": "Gulak's Claw",
+    "live_id": 17994,
+    "before": {
+     "Type_Damage": 3
+    },
+    "after": {
+     "Type_Damage": 2
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,96 @@
+[
+ {
+  "table": "ItemTemplate",
+  "key": "3Dragonsworn_Dagger_Hib",
+  "set": {
+   "Object_Type": 21
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Azure Crusher",
+  "set": {
+   "Object_Type": 20
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Boglach's_Blade",
+  "set": {
+   "Object_Type": 19
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Bow of the Stonewatch",
+  "set": {
+   "Object_Type": 9,
+   "Model": 132
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Conquering_Armsman_Stone_Render",
+  "set": {
+   "Object_Type": 2
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Conquering_Heretic_Stone_Render",
+  "set": {
+   "Object_Type": 2
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "cq_alb_gloves_of_prestidigitation",
+  "set": {
+   "Object_Type": 34,
+   "SPD_ABS": 19,
+   "Model": 85
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Cuiseags_Steel",
+  "set": {
+   "Object_Type": 21
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "LightfootBoots",
+  "set": {
+   "Object_Type": 33
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Maleficent_Darkspire_Shortbow",
+  "set": {
+   "Object_Type": 5
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Staff of the Icesplinter",
+  "set": {
+   "Object_Type": 28
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Succor_Lab",
+  "set": {
+   "Object_Type": 8
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "Venom_Veil_Dagger",
+  "set": {
+   "Object_Type": 21
+  }
+ }
+]

@@ -1,0 +1,7 @@
+[
+  {"table": "LineXSpell", "where": {"LineName": "Healer Augmentation Spec", "SpellID": 3221}, "set": {"LineName": "Pacification"}},
+  {"table": "LineXSpell", "where": {"LineName": "Healer Augmentation Spec", "SpellID": 3222}, "set": {"LineName": "Pacification"}},
+  {"table": "LineXSpell", "where": {"LineName": "Healer Augmentation Spec", "SpellID": 3223}, "set": {"LineName": "Pacification"}},
+  {"table": "LineXSpell", "where": {"LineName": "Healer Augmentation Spec", "SpellID": 3224}, "set": {"LineName": "Pacification"}},
+  {"table": "LineXSpell", "where": {"LineName": "Healer Augmentation Spec", "SpellID": 3225}, "set": {"LineName": "Pacification"}}
+]

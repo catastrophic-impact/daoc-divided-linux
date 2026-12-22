@@ -417,7 +417,7 @@ namespace DOL.GS.PacketHandler
 						pak.WritePascalString(living.Name);
 						pak.WritePascalString(living is GamePlayer gp ? gp.CharacterClass.Name : living is IGamePlayer igp ? igp.CharacterClass.Name : "NPC");
 						pak.WriteShort((ushort)living.ObjectID); //or session id?
-						pak.WriteByte(living.Level);
+						pak.WriteByte(living.GetDisplayLevel(m_gameClient.Player)); // DR-517: never above 50 for players and bots
 					}
 				}
 

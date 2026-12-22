@@ -1,0 +1,606 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-04T23:58:00.774319+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Mob",
+   "key": "veil-rift-warden",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60165451
+   },
+   "after": {
+    "NPCTemplateID": -1
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "1a791aea-a8ad-4fc4-a851-ad5abe462c33",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60266077
+   },
+   "after": {
+    "NPCTemplateID": -1
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "a6c92985-9bf7-461a-aede-a79da5d1e7d6",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60160293
+   },
+   "after": {
+    "NPCTemplateID": -1
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "9facc80e-fa90-4975-87d3-6845a3efd4be",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60159637,
+    "Guild": "Weapon Merchant"
+   },
+   "after": {
+    "NPCTemplateID": -1,
+    "Guild": "Spellcrafters Master"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "f32f3717-f645-4868-8c41-6c769a3c071b",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60162389,
+    "Guild": "Warlock Trainer"
+   },
+   "after": {
+    "NPCTemplateID": -1,
+    "Guild": "Spellcrafters Master"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "a5e2b120-3af8-4415-9f08-30423cb9f1dc",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60161488
+   },
+   "after": {
+    "NPCTemplateID": -1
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "21217ad3-06b6-4f7a-813b-32921d1a7dae",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60160857
+   },
+   "after": {
+    "NPCTemplateID": -1
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "5a67bbbf-c145-4fc5-b1c7-1c8c28bde8da",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60162785
+   },
+   "after": {
+    "NPCTemplateID": -1
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "b1bd7b1f-9cfb-49c2-a07a-a33f54d53128",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 770005
+   },
+   "after": {
+    "NPCTemplateID": 13207
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "08c9dae7-79df-484f-96f4-eac74f81048e",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60165739
+   },
+   "after": {
+    "NPCTemplateID": 22005
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "bc22166a-7ee9-4253-9949-d7d51348e5b0",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60165739
+   },
+   "after": {
+    "NPCTemplateID": 22005
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "f96801de-0c79-58c2-adb0-e0bdd126094d",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60165739
+   },
+   "after": {
+    "NPCTemplateID": 22005
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "8e45683d-8693-5108-a3d9-83726c4054aa",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60165739
+   },
+   "after": {
+    "NPCTemplateID": 22005
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "95fbd272-1919-5355-bb5e-ef5e730ca25e",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60165739
+   },
+   "after": {
+    "NPCTemplateID": 22005
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "07d5ae7b-3462-53fd-bc8f-00ba18ca530a",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60165739
+   },
+   "after": {
+    "NPCTemplateID": 22005
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "ced88bc0-04fc-5c14-bd77-0cf8edfce7de",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60165739
+   },
+   "after": {
+    "NPCTemplateID": 22005
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "49b423f6-2ad1-5616-8b9f-7b8c097c6fb8",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60165739
+   },
+   "after": {
+    "NPCTemplateID": 22005
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "070fddf7-93ce-402e-84f3-764256bf3357",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60158618
+   },
+   "after": {
+    "NPCTemplateID": 60158623
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "93e34d14-c8b7-4ef6-8173-acf354a60448",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60158618
+   },
+   "after": {
+    "NPCTemplateID": 60158623
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "47a34039-d66a-49ca-9774-ac0ea1dfc036",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60158618
+   },
+   "after": {
+    "NPCTemplateID": 60158623
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "ecdb1482-3610-40d7-a0ae-f13390235043",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60158618
+   },
+   "after": {
+    "NPCTemplateID": 60158623
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "47450d6a-26c2-467c-8038-522727f92fa0",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "3f957d62-b262-588a-8211-f7dfdab31038",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "f7d0f6f7-1638-5d8e-98a6-9d9774063fae",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "ef74798d-a185-5c2e-89b4-0e3c9f1713d8",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "62f196b4-5a44-569f-9034-f08464b9af50",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "21646680-c199-5b60-ae95-ea6538820a77",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "208a377b-bd69-533a-a78e-d12a2477bd61",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "cd370804-12ae-5a63-bcf5-e844e42cd4b6",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "1efe2f64-bbdf-5686-ba0a-13e4faf5d17e",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "574205d8-2697-5be6-a2c6-c8c84a920d99",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "448f3b96-a50c-5a4f-add0-8a708e92d144",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "5e809b6f-0c2b-5174-a0cf-da8269c00f64",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "6b267d32-c5a3-5f68-9613-dfd15b7ad1b6",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "48c7fe0a-0c81-5f43-a875-d1b2489cad6b",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "e2d34b66-f73f-539c-b4ad-683cf9a9c7b6",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "19751dc1-4929-5504-a5a5-b85d320d9445",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "301e07d4-5fa1-5d8c-b8a3-783bcbc34a24",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "e5fd4ff1-0358-5d17-823f-8e95b7a11f89",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "c4dfa9aa-ae61-5622-b418-f750e79fc1e7",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "6f481b95-7400-5573-b673-24019530238c",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "efa69cf6-afb1-5ae8-913a-7f9d15ff2aba",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "d7ba9a90-70d0-5889-be47-d71c3692a563",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "97cddafa-a2cd-58a5-bb35-045ba563db71",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "001acb3b-f4c5-53ec-8986-c0045e6057b0",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "4c57213b-94d2-52b2-9cb3-02dc481513c9",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "901809f0-82e4-57d5-ba06-c2c89073979f",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "fd7af699-40f9-5656-8042-3f7a9b4785ca",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "53cc705d-8a09-52c7-92d6-583b1d350096",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "f3aeedc1-e4d4-55f9-9a18-e2ab9bb21d83",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "e48174c1-20c3-5132-b1fc-2b873cd3e3bc",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "b632ea3d-307f-5b5e-9f69-2348956e7fed",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "1ada6a98-c795-5da0-bcfe-36c39061d035",
+   "op": "update",
+   "before": {
+    "NPCTemplateID": 60166983
+   },
+   "after": {
+    "NPCTemplateID": 60164095
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98391074",
+   "op": "update",
+   "before": {
+    "Name": "gemklicker horder"
+   },
+   "after": {
+    "Name": "gemclicker horder"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

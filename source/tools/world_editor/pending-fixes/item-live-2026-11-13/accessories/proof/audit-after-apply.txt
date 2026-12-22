@@ -1,0 +1,6 @@
+audit_accessories.py rerun on the world copy with all five patches applied
+{"missing": 0, "matched_live_items": 4969, "wrong_stats_rows_major": 361, "wrong_stats_live_items_major": 334, "unobtainable_live_items": 1869, "broken_spell_links_all_accessory_rows": 166}
+  other: Bracer_Of_Zoarkat ['extra bonus', 'missing bonus']
+  other: Kobil`s Flawless Fiery Seal ['level requirement']
+  other: dragon_armor_mythirian ['missing bonus']
+{'spell rows only (spells agent)': 214, 'held: OfflineBountycraft': 20, 'held: atlas_orbs_item': 62, 'other': 3, 'charge differs: ours not 800000+live': 16, 'DAoC.gg/Buddy rows (audit compares to its rough live record)': 46}

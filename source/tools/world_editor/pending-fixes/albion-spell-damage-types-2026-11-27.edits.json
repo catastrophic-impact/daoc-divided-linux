@@ -1,0 +1,389 @@
+[
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75248
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75249
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75252
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75253
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75254
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75258
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75259
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75260
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75261
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75262
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75263
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75264
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75265
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75266
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75267
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75268
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75269
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75270
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75271
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75272
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75273
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75274
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75275
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75276
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75277
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75278
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75279
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75280
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75289
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75290
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75291
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75292
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75293
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75294
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75295
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75296
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75297
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 75298
+  },
+  "set": {
+   "DamageType": 14
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 74059
+  },
+  "set": {
+   "DamageType": 10
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 74060
+  },
+  "set": {
+   "DamageType": 10
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 74061
+  },
+  "set": {
+   "DamageType": 10
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 74062
+  },
+  "set": {
+   "DamageType": 10
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 74063
+  },
+  "set": {
+   "DamageType": 10
+  }
+ }
+]

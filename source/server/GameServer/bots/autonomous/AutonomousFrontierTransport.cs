@@ -43,6 +43,27 @@ public static class AutonomousFrontierTransport
 
     public static bool PartialDepartureDue(long blockedSince, long now) =>
         blockedSince > 0 && now - blockedSince >= WarbandWaitMilliseconds;
+
+    /// <summary>
+    /// DR-538: a partial warband departure leaves stragglers behind, never the leader. Pure.
+    /// </summary>
+    public static bool PartialDepartureKeepsLeader(bool leaderInParty, bool leaderReadyOrArrived) =>
+        !leaderInParty || leaderReadyOrArrived;
+
+    /// <summary>
+    /// DR-538: while a group assembles, a porter request to any other region than the rendezvous is left over from
+    /// an earlier plan (a solo RvR goal before the warband formed). Members follow the leader's request, so a stale one
+    /// sent them into an enemy frontier while the leader stayed home. Pure.
+    /// </summary>
+    public static bool IsStaleForRendezvous(Passage passage, ushort rendezvousRegion) =>
+        passage != null && passage.Region != rendezvousRegion;
+
+    /// <summary>
+    /// DR-538: a group member stranded in a frontier region other than the group's takes its realm's porter there:
+    /// no zone connection leads from one realm's frontier to another's. Pure.
+    /// </summary>
+    public static bool ShouldRidePorterToGroup(ushort currentRegion, ushort groupRegion) =>
+        currentRegion != groupRegion && currentRegion is 1 or 100 or 200 && groupRegion is 1 or 100 or 200;
     /// <summary>
     /// A full backpack at the medallion merchant keeps the bot there only while a sale actually made room.
     /// With nothing sellable it used to hold "Making room for frontier medallion" every turn until the
@@ -116,12 +137,17 @@ public static class AutonomousFrontierTransport
     public static bool PassageMatchesSiege(GameBot bot, Passage passage)
     {
         var plan=ActiveSiegePlan(bot);
-        return plan==null || plan.RegionId==passage?.Region;
+        return plan==null || SiegeUsesPassage(bot.Realm, plan.RegionId, passage);
     }
+
+    /// <summary>DR-545: a New Frontiers siege is reached through the realm's own frontier, so the ride home serves it.</summary>
+    private static bool SiegeUsesPassage(eRealm realm, ushort siegeRegion, Passage passage) =>
+        passage != null && (siegeRegion == passage.Region ||
+                            siegeRegion == AutonomousNewFrontiersPolicy.RegionId && passage.Region == HomeFrontier(realm));
     public static bool HasCommittedSiegePassage(GameBot bot, Passage passage) =>
-        ActiveSiegePlan(bot) is { } plan && plan.RegionId==passage?.Region;
+        ActiveSiegePlan(bot) is { } plan && SiegeUsesPassage(bot.Realm, plan.RegionId, passage);
     public static bool HasDefenderPriority(GameBot bot, Passage passage) =>
-        ActiveSiegePlan(bot) is { Intent: AutonomousRvrEventLayer.Intent.DefendEvent } plan && plan.RegionId==passage?.Region;
+        ActiveSiegePlan(bot) is { Intent: AutonomousRvrEventLayer.Intent.DefendEvent } plan && SiegeUsesPassage(bot.Realm, plan.RegionId, passage);
 
     // These are the existing OFTeleporter destinations, shared with its player
     // callback. The two invading realms arrive at different native portal keeps.
@@ -240,6 +266,11 @@ public static class AutonomousFrontierTransport
                 long since = bot.TempProperties.GetProperty<long>(BlockedSinceKey, 0L);
                 if (since == 0) bot.TempProperties.SetProperty(BlockedSinceKey, now);
                 if (!PartialDepartureDue(since, now)) continue;
+                // DR-538: the ready members used to leave without their leader. A leader that had dropped its porter
+                // plan (back to staging at the border keep) sent its warband alone into the enemy frontier, where the
+                // members could not walk back to it and were escaped to their capital, then rode again.
+                GameBot leader = bot.Group?.LivingLeader as GameBot;
+                if (!PartialDepartureKeepsLeader(group.Contains(leader), leader != null && MemberReady(leader))) continue;
                 group = group.Where(MemberReady).ToArray();
             }
             int departed=0;

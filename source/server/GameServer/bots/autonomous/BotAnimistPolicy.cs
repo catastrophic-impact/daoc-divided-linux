@@ -20,6 +20,8 @@ namespace DOL.GS
         {
             public long NextRelocation;
             public long NextDiagnostic;
+            public long NextSkipDiagnostic;
+            public readonly Dictionary<string, int> SkipCounts = new();
             public GameLiving PendingTarget;
             public GameObject PendingCastTarget;
             public bool PendingRestore;
@@ -41,6 +43,8 @@ namespace DOL.GS
         // the fight has really moved away, and not on every target switch.
         public const long RelocationCooldownMilliseconds = 8_000;
         private const long DiagnosticIntervalMilliseconds = 60_000;
+        /// <summary>A short guard after a shroom cast is accepted, until the casting component reports it.</summary>
+        public const long PostCastGuardMilliseconds = 750;
         private const int FightScanRadius = 1200;
         private const int PlantSpacing = 700;
 
@@ -63,9 +67,29 @@ namespace DOL.GS
                 .Any(AutonomousWorldBotController.IsIdleTownArea) == true;
         }
 
+        /// <summary>
+        /// Where an Animist bot may not plant a turret: a capital city always; a town (named town circle, bind spot,
+        /// safe area) only for a gamebot on its own (its town visits are idle breaks, known issues #4). A /spawn
+        /// companion or a gamebot in the player's group fights where its player fights, and a player plants there too
+        /// (DR-627: the companions planted nothing in fights inside the Connla and Grove of Domnann circles).
+        /// </summary>
+        public static bool TurretsBannedHere(GameBot bot) =>
+            bot != null && TurretsBanned(bot.CurrentRegion?.IsCapitalCity == true,
+                bot.IsAutonomousWorldBot && !bot.IsPlayerLedGroup, () => IsInTown(bot));
+
+        public static bool TurretsBanned(bool capitalCity, bool independentGamebot, Func<bool> inTown) =>
+            capitalCity || independentGamebot && inTown();
+
+        /// <summary>
+        /// Only turrets are planted (owner rule 2026-11-12): a main pet that walks (SummonAnimistMainPet.IsMobilePet)
+        /// is summoned like a Spiritmaster's pet, so towns never stop it.
+        /// </summary>
+        public static bool IsPlantedSummon(Spell spell) =>
+            AnimistSingleTargetPolicy.IsTurretSummon(spell) && !DOL.GS.Spells.SummonAnimistMainPet.IsMobilePet(spell);
+
         /// <summary>Whether a shroom of this kind may be planted here (the final check on every Animist bot cast).</summary>
         public static bool MayPlant(GameLiving owner, Spell spell) =>
-            !AppliesTo(owner) || !AnimistSingleTargetPolicy.IsTurretSummon(spell) || !IsInTown(owner);
+            !AppliesTo(owner) || !IsPlantedSummon(spell) || !TurretsBannedHere((GameBot)owner);
 
         public static bool ValidEncounter(GameBot bot, GameLiving target) =>
             target != null && target != bot && target.IsAlive && target.ObjectState == GameObject.eObjectState.Active &&
@@ -150,12 +174,14 @@ namespace DOL.GS
         {
             activity = string.Empty;
             RestoreEncounterTarget(bot);
-            if (!bot.IsAlive || bot.IsCasting || bot.castingComponent?.HasPendingSkillRequests == true ||
-                bot.IsCrowdControlled || bot.IsRecoveryResting) return false;
-            bool encounter = ValidEncounter(bot, encounterTarget);
-            if (IsTraveling(bot, encounter)) return false;
             long now = GameLoop.GameLoopTime;
             State state = States.GetOrCreateValue(bot);
+            if (!bot.IsAlive || bot.IsCasting || bot.castingComponent?.HasPendingSkillRequests == true ||
+                bot.IsCrowdControlled || bot.IsRecoveryResting)
+                return Skip(bot, state, now, encounterTarget, bot.IsCasting ? "casting" :
+                    bot.castingComponent?.HasPendingSkillRequests == true ? "cast-queued" : "not-ready");
+            bool encounter = ValidEncounter(bot, encounterTarget);
+            if (IsTraveling(bot, encounter)) return Skip(bot, state, now, encounterTarget, "traveling");
             var main = bot.ControlledBrain?.Body as TurretPet;
             if (encounter && main?.IsAlive == true && main.ObjectState == GameObject.eObjectState.Active &&
                 bot.ControlledBrain is TurretBrain { IsMainPet: true } && now >= state.NextRelocation)
@@ -174,20 +200,28 @@ namespace DOL.GS
                 (!old.IsAlive || old.ObjectState != GameObject.eObjectState.Active))
                 bot.CommandNpcRelease();
 
-            if (now < nextDeployable) return false;
-            // Only for a fight, and never in a city or town (no shroom is planted between fights any more).
-            if (!encounter || IsInTown(bot)) return false;
+            if (now < nextDeployable) return Skip(bot, state, now, encounterTarget, "deploy-timer");
+            // Only for a fight (no shroom is planted between fights any more). Where turrets are banned (a capital,
+            // or a gamebot's own town visit) the main pet is still summoned, as any pet class's would be.
+            if (!encounter) return Skip(bot, state, now, encounterTarget, "no-encounter");
+            bool turretsBanned = TurretsBannedHere(bot);
             // Enumerate learned spells only when a cast can actually be attempted.
-            Kit kit = ReadKit(bot, allowed);
-            main = bot.ControlledBrain?.Body as TurretPet;
-            bool hasMain = main?.IsAlive == true && main.ObjectState == GameObject.eObjectState.Active;
+            Kit kit = ReadKit(bot, turretsBanned ? spell => (allowed == null || allowed(spell)) && !IsPlantedSummon(spell) : allowed);
+            // The main pet is a planted turret or, since the owner's rule of 2026-11-12 (only turrets use a ground
+            // target; main pets summon like any class's pet), a normal pet that follows the Animist. Either one counts
+            // as the main pet here; only a planted one is ever re-planted (the relocation above).
+            GameNPC mainPet = bot.ControlledBrain?.Body;
+            bool hasMain = mainPet?.IsAlive == true && mainPet.ObjectState == GameObject.eObjectState.Active;
+            if (hasMain && mainPet is not TurretPet && encounterTarget?.IsAlive == true &&
+                bot.ControlledBrain is IControlledBrain follower && mainPet.TargetObject != encounterTarget)
+                follower.Attack(encounterTarget);     // a following pet fights the bot's target, as other pet classes' do
 
             // The target is out of shroom reach (it moved, or the Animist has
             // not closed yet). Returning lets the ordinary approach move the
             // Animist up; a shroom planted from here would land by the enemy
             // or sit out of range.
             if (!InShroomReach(bot, encounterTarget))
-                return false;
+                return Skip(bot, state, now, encounterTarget, "out-of-shroom-reach");
 
             Fight fight = ReadFight(bot, encounterTarget);
             Vector3 damageSpot = BehindSpot(bot, encounterTarget, kit.DamageField.Spell);
@@ -234,7 +268,7 @@ namespace DOL.GS
                     Vector3.Distance(Position(entry.Turret), ablativeSpot) <= PlantSpacing);
 
             bool burstReady = kit.Burst.Spell != null && hasMain && Affordable(bot, kit.Burst.Spell) &&
-                fight.EngagedNear(main, 350) && fight.AwakeHostilesNear(bot, Position(main), 450, anyCon: true) == 0;
+                fight.EngagedNear(mainPet, 350) && fight.AwakeHostilesNear(bot, Position(mainPet), 450, anyCon: true) == 0;
 
             Vector3 sporeSpot = BehindSpot(bot, encounterTarget, kit.Spore.Spell);
             bool sporeNeeded = extras && kit.Spore.Spell != null && bot.Group?.MemberCount > 1 && beingHit != null &&
@@ -247,9 +281,9 @@ namespace DOL.GS
             var situation = new AnimistShroomPlanner.Situation(
                 HasMain: hasMain,
                 CanSummonMain: kit.PreferredMain.Spell != null && AutonomousPetSupport.CanCast(bot, kit.PreferredMain.Spell),
-                MainHealthPercent: hasMain ? main.HealthPercent : 100,
+                MainHealthPercent: hasMain ? mainPet.HealthPercent : 100,
                 CanHealMain: kit.HealMain.Spell != null && AutonomousPetSupport.CanCast(bot, kit.HealMain.Spell) &&
-                             hasMain && bot.IsWithinRadius(main, kit.HealMain.Spell.CalculateEffectiveRange(bot)),
+                             hasMain && bot.IsWithinRadius(mainPet, kit.HealMain.Spell.CalculateEffectiveRange(bot)),
                 TargetDying: fight.Engaged.Count <= 1 && encounterTarget.HealthPercent < 15,
                 FightWorthBuffing: fight.FightWorthBuffing,
                 DamageShroomsNearFight: damageNear,
@@ -267,16 +301,16 @@ namespace DOL.GS
             {
                 AnimistShroomAction.SummonMain => Cast(bot, encounterTarget, kit.PreferredMain, bot,
                     BehindSpot(bot, encounterTarget, kit.PreferredMain.Spell)),
-                AnimistShroomAction.HealMain => Cast(bot, encounterTarget, kit.HealMain, main, null),
+                AnimistShroomAction.HealMain => Cast(bot, encounterTarget, kit.HealMain, mainPet, null),
                 AnimistShroomAction.PlantDamage => Cast(bot, encounterTarget, kit.DamageField, bot, damageSpot),
                 AnimistShroomAction.PlantVent => Cast(bot, encounterTarget, vent, bot, ventSpot),
                 AnimistShroomAction.PlantAblative => Cast(bot, encounterTarget, kit.Ablative, bot, ablativeSpot),
-                AnimistShroomAction.TurretBurst => Cast(bot, encounterTarget, kit.Burst, main, null),
+                AnimistShroomAction.TurretBurst => Cast(bot, encounterTarget, kit.Burst, mainPet, null),
                 AnimistShroomAction.PlantSpore => Cast(bot, encounterTarget, kit.Spore, bot, sporeSpot),
                 _ => false
             };
             if (!cast)
-                return false;
+                return Skip(bot, state, now, encounterTarget, $"cast-refused:{action}");
 
             Spell used = action switch
             {
@@ -288,14 +322,16 @@ namespace DOL.GS
                 AnimistShroomAction.TurretBurst => kit.Burst.Spell,
                 _ => kit.Spore.Spell
             };
-            // The cast itself is the limit; no extra AI pause between legal casts.
-            nextDeployable = now + Math.Max(750, used.CastTime + 250);
+            // The cast itself is the limit (Maintain waits while the bot casts); no extra AI pause between legal casts.
+            // The old guard of cast time + 250 ms outlasted the cast, so the first free turn after every shroom went
+            // to a nuke instead (DR-627 probe: one damage shroom and five Cycle of Death in a 33 s fight).
+            nextDeployable = now + PostCastGuardMilliseconds;
             if (action == AnimistShroomAction.SummonMain)
                 state.NextRelocation = now + RelocationCooldownMilliseconds;
             activity = action switch
             {
-                AnimistShroomAction.SummonMain => $"Deploying main turret: {used.Name}",
-                AnimistShroomAction.HealMain => $"Healing main turret: {used.Name}",
+                AnimistShroomAction.SummonMain => $"Summoning main pet: {used.Name}",
+                AnimistShroomAction.HealMain => $"Healing main pet: {used.Name}",
                 AnimistShroomAction.TurretBurst => $"Turret burst: {used.Name}",
                 _ => $"Planting field turret: {used.Name}"
             };
@@ -490,6 +526,27 @@ namespace DOL.GS
                 return true;
             GameLiving owner = (living as GameNPC)?.Brain is IControlledBrain brain ? brain.Owner : null;
             return owner != null && (owner == bot || bot.Group != null && owner.Group == bot.Group);
+        }
+
+        /// <summary>
+        /// Why a fight turn planted nothing, one line per bot per 15 s while it has a target (DR-627: /spawn Animists
+        /// planted nothing and no reason was recorded). Only with bot diagnostics on.
+        /// </summary>
+        private static bool Skip(GameBot bot, State state, long now, GameLiving target, string reason)
+        {
+            if (!BotDiagnostics.Enabled || target == null)
+                return false;
+            state.SkipCounts.TryGetValue(reason, out int count);
+            state.SkipCounts[reason] = count + 1;
+            if (now < state.NextSkipDiagnostic)
+                return false;
+            state.NextSkipDiagnostic = now + 15_000;
+            string counts = string.Join(",", state.SkipCounts.OrderByDescending(pair => pair.Value).Select(pair => $"{pair.Key}:{pair.Value}"));
+            state.SkipCounts.Clear();
+            Log.Info($"ANIMIST_SKIP bot={bot.Name} kind={(bot.IsAutonomousWorldBot ? "gamebot" : "companion")} " +
+                     $"level={bot.Level} last={reason} reasons={counts} target=\"{target.Name}\" dist={(int)bot.GetDistanceTo(target)} " +
+                     $"standoff={ShroomStandoffRange(bot)} moving={bot.IsMoving} main={bot.ControlledBrain?.Body?.Name ?? "none"}");
+            return false;
         }
 
         private static void LogPeriodically(GameBot bot, State state, long now, Kit kit,

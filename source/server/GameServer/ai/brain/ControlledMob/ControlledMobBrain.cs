@@ -96,6 +96,19 @@ namespace DOL.AI.Brain
 
 		protected override int ThinkOffsetOnStart => 0;
 
+		/// <summary>
+		/// A pet under a pet fear (Warlock Fear Slave, Bainshee shriek, Malefic Horror, Nature's Madness) runs from the
+		/// caster once a second; its own brain would walk it straight back to its owner between those pulses, so it rests
+		/// until the fear ends (2026-12-05 pvpcheck: a feared jade simulacrum moved 50 units in 6 s).
+		/// </summary>
+		public override void Think()
+		{
+			if (WarlockPetFearEffect.IsFleeing(Body))
+				return;
+
+			base.Think();
+		}
+
 		#region Control
 
 		/// <summary>
@@ -351,14 +364,25 @@ namespace DOL.AI.Brain
 			if (Body.IsAttacking)
 				Disengage();
 
-			if (Owner is GamePlayer
-			    && IsMainPet
-			    && ((GamePlayer)Owner).CharacterClass.ID != (int)eCharacterClass.Animist
-			    && ((GamePlayer)Owner).CharacterClass.ID != (int)eCharacterClass.Theurgist)
-				Body.Follow(Owner, MIN_OWNER_FOLLOW_DIST, MAX_OWNER_FOLLOW_DIST);
-			else if (Owner is GameNPC)
+			if (ShouldFollowOwner(Owner, IsMainPet))
 				Body.Follow(Owner, MIN_OWNER_FOLLOW_DIST, MAX_OWNER_FOLLOW_DIST);
 		}
+
+		/// <summary>
+		/// Whether a pet goes back to its owner after a fight, on passive and when summoned.
+		/// Animist turrets never follow because TurretBrain overrides FollowOwner; the Animist main pets that
+		/// summon like a Spiritmaster pet (DR-302) use this brain and must follow (DR-604).
+		/// </summary>
+		public static bool ShouldFollowOwner(GameLiving owner, bool isMainPet)
+		{
+			if (owner is GameNPC)
+				return true;
+
+			return owner is GamePlayer player && isMainPet && PlayerMainPetFollows(player.CharacterClass?.ID ?? 0);
+		}
+
+		/// <summary>Theurgist pets stay put; every other class's main pet, Animist included, follows its player.</summary>
+		public static bool PlayerMainPetFollows(int classId) => classId != (int)eCharacterClass.Theurgist;
 
 		#endregion
 
@@ -849,7 +873,7 @@ namespace DOL.AI.Brain
 		/// </summary>
 		public override void AttackMostWanted()
 		{
-            if (CompanionEngagementMode.DefensiveLeader(Body) != null)
+            if (CompanionEngagementMode.DefensiveLeader(Body) != null || PlayerGroupOrders.Restricts(Body) || PartyCamp.Restricts(Body))
             {
                 foreach (GameLiving enemy in AggroList.Keys)
                     if (!CompanionEngagementMode.Allows(Body, enemy)) RemoveFromAggroList(enemy);

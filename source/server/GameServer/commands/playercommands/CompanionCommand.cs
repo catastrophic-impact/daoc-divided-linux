@@ -248,7 +248,7 @@ namespace DOL.GS.Commands
         "/companion spec <name> - training page: spend its points by hand",
         "/companion train <name> <line> [levels] | autospend <name> on|off",
         "/companion respec <name> <line|all> - free respec, asks first",
-        "/companion list | dismiss <name|all>")]
+        "/companion list | dismiss <name|all> - list shows each companion's Master Level and /bots adds habit")]
     public sealed class CompanionCommandHandler : AbstractCommandHandler, ICommandHandler
     {
         public void OnCommand(GameClient client, string[] args)
@@ -356,7 +356,18 @@ namespace DOL.GS.Commands
                     : refusal == AccountCompanionRules.SummonRefusal.None ? "ready"
                     : refusal == AccountCompanionRules.SummonRefusal.GroupFull ? "group full"
                     : AccountCompanionRules.RefusalMessage(refusal, character.Name);
-                player.Out.SendMessage($"{character.Name}: level {character.Level} {className} - {state}", eChatType.CT_System, eChatLoc.CL_SystemWindow);
+                // A summoned companion's bar lives on the bot until it is saved.
+                GameBot summoned = AccountCompanionManager.ActiveFor(player)
+                    .FirstOrDefault(bot => string.Equals(bot.Name, character.Name, StringComparison.OrdinalIgnoreCase));
+                string masterLevel = summoned != null
+                    ? AccountCompanionEndgame.MasterLevelNote(summoned.Level, summoned.CompanionMLLevel, summoned.CompanionMLExperience)
+                    : AccountCompanionEndgame.MasterLevelNote(character.Level, character.MLLevel, character.MLExperience);
+                // The /bots adds habit: live orders while summoned, else the saved row.
+                CompanionClearAdds habit = summoned != null
+                    ? CompanionOrders.ClearAdds(player, summoned.Name)
+                    : CompanionOrders.DecodeClearAdds(AccountCompanionManager.LoadRecord(character.ObjectId)?.Orders);
+                player.Out.SendMessage($"{character.Name}: level {character.Level} {className}{masterLevel} - {state}, " +
+                    $"{CompanionOrders.ClearAddsWords(habit)}", eChatType.CT_System, eChatLoc.CL_SystemWindow);
             }
         }
 

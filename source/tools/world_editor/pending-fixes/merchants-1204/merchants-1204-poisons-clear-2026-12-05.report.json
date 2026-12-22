@@ -1,0 +1,785 @@
+{
+ "retired": [
+  [
+   "0038b1cd-d8bb-4610-8243-9cf9aa73000a",
+   "Riber",
+   0,
+   27,
+   "Poison Merchant",
+   "HibPoison2"
+  ],
+  [
+   "100033304",
+   "DeVille",
+   2,
+   242,
+   "Poison Merchant",
+   ""
+  ],
+  [
+   "1cf20b0e-fe08-459b-9671-cb6752c08681",
+   "Krazckz",
+   0,
+   181,
+   "Poison Merchant",
+   "HibPoison2"
+  ],
+  [
+   "1ecc83be-0f50-4e1e-a399-e449d42e5209",
+   "Halwyn",
+   0,
+   181,
+   "Poison Merchant",
+   "HibPoison2"
+  ],
+  [
+   "2c6c3637-bb10-42fd-ad39-84a3ca9de0eb",
+   "Kalla",
+   3,
+   200,
+   "Poison Merchant",
+   "dr587-poisons-low-hib"
+  ],
+  [
+   "37b2625f-3ae8-451e-8645-0979c18f7e6b",
+   "Ander",
+   2,
+   101,
+   "Poison Merchant",
+   "dr587-poisons-low-mid"
+  ],
+  [
+   "3d9e7de2-6f02-4ca8-ad60-5278c5ba61ef",
+   "Aibhne",
+   3,
+   200,
+   "Poison Merchant",
+   "f653c7f7-a474-4f10-ae57-fda44a7db391"
+  ],
+  [
+   "7316c6f2-9b8e-4408-b1ab-9b8894bf3cd0",
+   "Serani",
+   0,
+   27,
+   "Poison Merchant",
+   "c95ecb0c-fbaa-45d2-a6b2-04954bd045af"
+  ],
+  [
+   "896c4811-a351-4032-b301-8405d90a5be7",
+   "Kinney",
+   3,
+   200,
+   "Poison Merchant",
+   "f653c7f7-a474-4f10-ae57-fda44a7db391"
+  ],
+  [
+   "8b6b2714-4946-47ba-90c9-d0cd628a6a2a",
+   "Nydomath",
+   1,
+   1,
+   "Poison Merchant",
+   "dr587-poisons-low-alb"
+  ],
+  [
+   "980599dd-2518-4d51-921a-b78431476312",
+   "Sissel",
+   2,
+   100,
+   "Poison Merchant",
+   "dr587-poisons-low-mid"
+  ],
+  [
+   "9e0021cb-271f-4f44-b606-ee8ed562ea29",
+   "Onyg",
+   1,
+   1,
+   "Poison Merchant",
+   "dr587-poisons-low-alb"
+  ],
+  [
+   "a52b0033-a46a-4b43-aded-a01f572d1f8b",
+   "Oilibhear",
+   0,
+   27,
+   "Poison Merchant",
+   "c95ecb0c-fbaa-45d2-a6b2-04954bd045af"
+  ],
+  [
+   "b0652cc4-a88a-4286-a362-ae9ec82a81f7",
+   "Wiceit",
+   1,
+   1,
+   "Poison Merchant",
+   "dr587-poisons-low-alb"
+  ],
+  [
+   "b283112c-3a11-4b5e-85a9-34f4b5bc14b4",
+   "Onyg",
+   1,
+   1,
+   "Poison Merchant",
+   "dr587-poisons-low-alb"
+  ],
+  [
+   "b7c42a11-f5fa-4006-8665-4f82090f7792",
+   "Helja",
+   2,
+   100,
+   "Poison Merchant",
+   "dr587-poisons-low-mid"
+  ],
+  [
+   "cad28cd0-9c52-4e03-b549-88196258a1d2",
+   "Poisonbot-3000",
+   0,
+   165,
+   "Poison Merchant",
+   "c95ecb0c-fbaa-45d2-a6b2-04954bd045af"
+  ],
+  [
+   "de8f93c0-305f-46be-8be7-8ee3648a1f9b",
+   "Lexie",
+   3,
+   200,
+   "Poison Merchant",
+   "9fa6a629-1346-4d51-8b6d-27e1ff16ba64"
+  ],
+  [
+   "f98600aa-316f-461a-b6ff-e513cb8e2a78",
+   "Osk",
+   2,
+   100,
+   "Poison Merchant",
+   "dr587-poisons-low-mid"
+  ],
+  [
+   "2990675f-a3f3-5a51-b9c7-b2b7c7b1d9b9",
+   "Keapi",
+   2,
+   100,
+   "Poison Merchant",
+   ""
+  ],
+  [
+   "100033403",
+   "Vangthar",
+   2,
+   243,
+   "Poison Merchant",
+   ""
+  ],
+  [
+   "99997397",
+   "Baetryna",
+   1,
+   65,
+   "Poison Merchant",
+   ""
+  ]
+ ],
+ "kept": [
+  [
+   "05044bfc-bc06-4e65-8ac1-511d2bf2b0ff",
+   "Oilibhear",
+   2,
+   101,
+   "Poison Merchant",
+   "dr587-poisons-all-mid",
+   1
+  ],
+  [
+   "06977b68-21c4-48d9-bcfa-c1cdd1263f2d",
+   "Jolgeir",
+   2,
+   100,
+   "Poison Merchant",
+   "dr587-poisons-high-mid",
+   1
+  ],
+  [
+   "100022204",
+   "Maarit",
+   2,
+   151,
+   "Poison Merchant",
+   "MidPoisons",
+   1
+  ],
+  [
+   "100028787",
+   "Riame",
+   3,
+   181,
+   "Poison Merchant",
+   "2b88cfee-4bb8-4123-8aa0-cf33b8f5d0d9",
+   1
+  ],
+  [
+   "143b2731-4e82-4646-a3be-745ffd919eae",
+   "Miar",
+   3,
+   181,
+   "Poison Merchant",
+   "dr587-poisons-all-hib",
+   1
+  ],
+  [
+   "16cdb49f-3f39-48a2-89af-1f2f483b6392",
+   "Bersi",
+   2,
+   100,
+   "Poison Merchant",
+   "dr587-poisons-high-mid",
+   1
+  ],
+  [
+   "1a3ab01b-9f62-443d-ba41-dde26e5f12af",
+   "Serani",
+   1,
+   330,
+   "Poison Merchant",
+   "dr587-poisons-all-alb",
+   1
+  ],
+  [
+   "1bf91bdd-c1f2-4ede-9560-b6db670dc3c5",
+   "Alciana",
+   3,
+   181,
+   "Poison Merchant",
+   "dr587-poisons-all-hib",
+   1
+  ],
+  [
+   "1e602d9b-02fa-479c-8440-32fb8dcdfadb",
+   "Aelbfled Smith",
+   1,
+   51,
+   "Poison Merchant",
+   "9704f11f-6082-47b6-bd9e-99fc72f27237",
+   1
+  ],
+  [
+   "20045234-5408-4cd9-a367-492686d0d264",
+   "Riber",
+   3,
+   335,
+   "Poison Merchant",
+   "dr587-poisons-all-hib",
+   1
+  ],
+  [
+   "26d35fd3-5b3f-4c19-aad6-a5165a9956cf",
+   "Riber",
+   3,
+   200,
+   "Poison Merchant",
+   "dr587-poisons-all-hib",
+   1
+  ],
+  [
+   "27ab4a84-06b4-4ca0-a67e-5f337103a686",
+   "Riber",
+   3,
+   165,
+   "Poison Merchant",
+   "dr587-poisons-all-hib",
+   1
+  ],
+  [
+   "31c1988b-057c-4881-a7a9-1cb026df7b07",
+   "Nenna",
+   3,
+   181,
+   "Poison Merchant",
+   "dr587-poisons-all-hib",
+   1
+  ],
+  [
+   "361a7b95-ae76-430d-8196-8144dbd970bf",
+   "Etie",
+   1,
+   1,
+   "Poison Merchant",
+   "dr587-poisons-high-alb",
+   1
+  ],
+  [
+   "3f415822-d6e6-4923-b30a-2dd72d73aad9",
+   "Linidd",
+   1,
+   1,
+   "Poison Merchant",
+   "9704f11f-6082-47b6-bd9e-99fc72f27237",
+   1
+  ],
+  [
+   "42372299-c628-43d9-9f31-d0253f727152",
+   "Leameante",
+   3,
+   181,
+   "Poison Merchant",
+   "dr587-poisons-all-hib",
+   1
+  ],
+  [
+   "4c148013-e1a7-420a-9835-e140f144aaa7",
+   "Velmis",
+   1,
+   10,
+   "Poison Merchant",
+   "9704f11f-6082-47b6-bd9e-99fc72f27237",
+   1
+  ],
+  [
+   "5a2e9062-61b3-4294-b1c8-3301dddb9a14",
+   "Borlai",
+   3,
+   200,
+   "Poison Merchant",
+   "dr587-poisons-all-hib",
+   1
+  ],
+  [
+   "5a325b22-275c-45d6-b016-7918bacfe213",
+   "Nona",
+   3,
+   201,
+   "Poison Merchant",
+   "dr587-poisons-all-hib",
+   1
+  ],
+  [
+   "627c7c86-e468-4ad5-88ba-4cadac03e362",
+   "Melannon",
+   1,
+   1,
+   "Poison Merchant",
+   "dr587-poisons-high-alb",
+   1
+  ],
+  [
+   "702c13ae-2ac5-4728-930b-c5657825435c",
+   "Oilibhear",
+   2,
+   334,
+   "Poison Merchant",
+   "dr587-poisons-all-mid",
+   1
+  ],
+  [
+   "7190c839-f976-4b71-9425-b960f8f2334f",
+   "Unendaldan",
+   1,
+   1,
+   "Poison Merchant",
+   "9704f11f-6082-47b6-bd9e-99fc72f27237",
+   1
+  ],
+  [
+   "7446b62d-33d1-48fd-a269-f2b0ebfb3d63",
+   "Lirla",
+   3,
+   200,
+   "Poison Merchant",
+   "dr587-poisons-high-hib",
+   1
+  ],
+  [
+   "7a7d6c28-f55d-4280-ab37-8ea03f870915",
+   "Dorran",
+   3,
+   200,
+   "Poison Merchant",
+   "dr587-poisons-high-hib",
+   1
+  ],
+  [
+   "82f32e80-e59f-41f6-85f6-eb7fe9ac0922",
+   "Poison Merchant",
+   2,
+   339,
+   "Tinctures and Toxins",
+   "dr587-poisons-all-mid",
+   1
+  ],
+  [
+   "89f4312a-5027-44de-9998-54f7386d6d31",
+   "Silana Pierson",
+   1,
+   51,
+   "Poison Merchant",
+   "9704f11f-6082-47b6-bd9e-99fc72f27237",
+   1
+  ],
+  [
+   "9157820d-f09e-40d3-b695-db1d7c4d435b",
+   "Grelg",
+   2,
+   151,
+   "Poison Merchant",
+   "MidPoisons",
+   1
+  ],
+  [
+   "94042aea-525c-4d1e-bcb2-fe2c76bdd8b2",
+   "Glaeric",
+   1,
+   1,
+   "Poison Merchant",
+   "dr587-poisons-high-alb",
+   1
+  ],
+  [
+   "99996095",
+   "Burton MacDougal",
+   1,
+   51,
+   "Poison Merchant",
+   "9704f11f-6082-47b6-bd9e-99fc72f27237",
+   1
+  ],
+  [
+   "99996105",
+   "Josephine",
+   1,
+   51,
+   "Poison Merchant",
+   "dr587-poisons-all-alb",
+   1
+  ],
+  [
+   "9c70fb2f-321f-440d-8708-90839be9559e",
+   "Adale",
+   2,
+   100,
+   "Poison Merchant",
+   "dr587-poisons-all-mid",
+   1
+  ],
+  [
+   "9e10d601-a145-4058-8f34-a3a36a0b478c",
+   "Gom Jabbar",
+   2,
+   334,
+   "Poison Merchant",
+   "dr587-poisons-all-mid",
+   1
+  ],
+  [
+   "aa27ee0c-12dd-4d46-8ee2-c9f19777b499",
+   "Jyri",
+   2,
+   151,
+   "Poison Merchant",
+   "dr587-poisons-all-mid",
+   1
+  ],
+  [
+   "b67ef2d1-d8af-452f-a5e8-c6e72c7174c3",
+   "Timothy Hatchett",
+   1,
+   51,
+   "Poison Merchant",
+   "dr587-poisons-all-alb",
+   1
+  ],
+  [
+   "b6c29d73-2c44-48c0-b762-35321f090d62",
+   "Svewn",
+   2,
+   100,
+   "Poison Merchant",
+   "dr587-poisons-high-mid",
+   1
+  ],
+  [
+   "b7b67fb3-1bc8-419e-8d4c-7fc8dbef3479",
+   "Jassy",
+   2,
+   151,
+   "Poison Merchant",
+   "MidPoisons",
+   1
+  ],
+  [
+   "bf5a0fe5-d20e-4a89-bd53-6d06ed523acb",
+   "Deante",
+   3,
+   201,
+   "Poison Merchant",
+   "HibPoison",
+   1
+  ],
+  [
+   "c103e7ce-fd96-4426-aff7-a57b19f0bdde",
+   "Melna",
+   3,
+   200,
+   "Poison Merchant",
+   "dr587-poisons-high-hib",
+   1
+  ],
+  [
+   "c5c69ed9-bdfb-49f0-826a-705747cf50e3",
+   "Sarena",
+   3,
+   200,
+   "Poison Merchant",
+   "dr587-poisons-high-hib",
+   1
+  ],
+  [
+   "ccdccd49-ee12-4155-a5f1-34d2b70dadf7",
+   "Melannon",
+   1,
+   1,
+   "Poison Merchant",
+   "dr587-poisons-high-alb",
+   1
+  ],
+  [
+   "cvalb2",
+   "Serani",
+   1,
+   165,
+   "Poison Merchant",
+   "dr587-poisons-all-alb",
+   1
+  ],
+  [
+   "cvmid24",
+   "Oilibhear",
+   2,
+   165,
+   "Poison Merchant",
+   "dr587-poisons-all-mid",
+   1
+  ],
+  [
+   "d3cbb518-97d4-4fb4-b856-aafd0ed9ff85",
+   "Malior",
+   3,
+   201,
+   "Poison Merchant",
+   "HibPoison3",
+   1
+  ],
+  [
+   "d42a7b62-e75a-408b-9501-82c054d44850",
+   "Roibin",
+   3,
+   201,
+   "Poison Merchant",
+   "HibPoison3",
+   1
+  ],
+  [
+   "d9d4ed05-a2ea-49f1-a124-0d14e97b180b",
+   "Linidd",
+   1,
+   1,
+   "Poison Merchant",
+   "b50a7efc-da05-4244-96b4-955a16b754b1",
+   34
+  ],
+  [
+   "de983c72-921b-43a1-8abc-56891a528646",
+   "Gwaell",
+   2,
+   100,
+   "Poison Merchant",
+   "dr587-poisons-all-mid",
+   1
+  ],
+  [
+   "f881768c-4cbb-4a0f-9686-614ad386acf2",
+   "Kedoenad",
+   1,
+   10,
+   "Poison Merchant",
+   "9704f11f-6082-47b6-bd9e-99fc72f27237",
+   1
+  ],
+  [
+   "fe28e850-be1d-4c53-a2e5-1098e2abb542",
+   "Unn Hlifrefna",
+   2,
+   151,
+   "Poison Merchant",
+   "MidPoisons",
+   1
+  ],
+  [
+   "27ffab57-da79-4b8a-8604-9593556cc193",
+   "Domarr",
+   2,
+   30,
+   "Poison Merchant",
+   "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+   1
+  ],
+  [
+   "3625eceb-c51c-4d79-ac0d-6e846cc95401",
+   "Yaroslav",
+   2,
+   71,
+   "Poison Merchant",
+   "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+   1
+  ],
+  [
+   "26a4a8b3-e952-4e92-bd25-e3a154e7de59",
+   "Priska",
+   2,
+   30,
+   "Poison Merchant",
+   "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+   1
+  ],
+  [
+   "4fbc5328-ff16-47df-82fa-0c8b9cad51f7",
+   "Teklan",
+   2,
+   30,
+   "Poison Merchant",
+   "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+   1
+  ],
+  [
+   "f2ca18f9-84ea-4905-bf1a-74321cdd480d",
+   "Sevald",
+   2,
+   30,
+   "Poison Merchant",
+   "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+   1
+  ],
+  [
+   "a24e2246-29f2-455b-8fea-f288f35de73d",
+   "Keirra",
+   1,
+   70,
+   "Poison Merchant",
+   "0797b3bc-bd94-45b1-813a-6d28deddf5aa",
+   1
+  ],
+  [
+   "99999439",
+   "Baetain",
+   3,
+   72,
+   "Poison Merchant",
+   "06970370-98d5-4a60-8e1f-e11c780c4313",
+   1
+  ],
+  [
+   "07af05cb-e402-48e0-99b0-d1fe4011f1b2",
+   "Amabelle",
+   1,
+   73,
+   "Poison Merchant",
+   "b0f88536-8bdb-481b-b229-71fc282572e9",
+   1
+  ],
+  [
+   "18bb6a55-4c1a-4cde-8452-0b4ab1b85a40",
+   "Colsen",
+   1,
+   73,
+   "Poison Merchant",
+   "b0f88536-8bdb-481b-b229-71fc282572e9",
+   1
+  ],
+  [
+   "5bd19d57-d5ad-4046-a538-d4c9cfddf98f",
+   "Mouna",
+   1,
+   73,
+   "Poison Merchant",
+   "b0f88536-8bdb-481b-b229-71fc282572e9",
+   1
+  ],
+  [
+   "7d610bdf-9f3d-4ea4-8e7a-77c9b5df9f4f",
+   "Teyrn",
+   1,
+   73,
+   "Poison Merchant",
+   "b0f88536-8bdb-481b-b229-71fc282572e9",
+   1
+  ],
+  [
+   "0c623146-6b95-4936-932c-cc43a29a4610",
+   "Kyne",
+   3,
+   130,
+   "Poison Merchant",
+   "06970370-98d5-4a60-8e1f-e11c780c4313",
+   1
+  ],
+  [
+   "100016622",
+   "Bylana",
+   3,
+   130,
+   "Poison Merchant",
+   "83c49e3d-9170-4acf-863c-08474b09398a",
+   1
+  ],
+  [
+   "100016636",
+   "Torcaill",
+   3,
+   130,
+   "Poison Merchant",
+   "06970370-98d5-4a60-8e1f-e11c780c4313",
+   1
+  ],
+  [
+   "1e2ae8fc-2216-43e0-99c6-00ba129254fe",
+   "Peggy",
+   3,
+   130,
+   "Poison Merchant",
+   "83c49e3d-9170-4acf-863c-08474b09398a",
+   1
+  ],
+  [
+   "100003976",
+   "Roran",
+   3,
+   93,
+   "Poison Merchant",
+   "dr587-poisons-all-hib",
+   1
+  ],
+  [
+   "2989b704-b7f1-42c1-bd3f-9261d0487194",
+   "Oswulf",
+   2,
+   163,
+   "Poison Merchant",
+   "dr587-poisons-all-mid",
+   1
+  ],
+  [
+   "53f8f527-de06-4c6b-94a0-5c86ad28b096",
+   "Katja Sorjasdottir",
+   2,
+   163,
+   "Poison Merchant",
+   "dr587-poisons-all-mid",
+   1
+  ],
+  [
+   "a9dca031-a9f4-4bd0-91f3-16ef991fd7d0",
+   "Adiras",
+   3,
+   163,
+   "Poison Merchant",
+   "dr587-poisons-all-hib",
+   1
+  ]
+ ]
+}

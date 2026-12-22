@@ -1,0 +1,422 @@
+{
+ "created_without_catalog_model": [
+  {
+   "live_id": 100500,
+   "name": "Cauldron of Dagda Fragment",
+   "why": "no catalog model"
+  },
+  {
+   "live_id": 100501,
+   "name": "Excalibur's Scabard Fragment",
+   "why": "no catalog model"
+  },
+  {
+   "live_id": 100502,
+   "name": "Horn of Valhalla Fragment",
+   "why": "no catalog model"
+  },
+  {
+   "live_id": 100503,
+   "name": "Thor's Hammer Fragment",
+   "why": "no catalog model"
+  },
+  {
+   "live_id": 100504,
+   "name": "Lug's Spear Fragment",
+   "why": "no catalog model"
+  },
+  {
+   "live_id": 100505,
+   "name": "Merlin's Staff Fragment",
+   "why": "no catalog model"
+  }
+ ],
+ "existing_rows_bad_model": [],
+ "models_used_by_new_rows": {
+  "597": {
+   "count": 210,
+   "catalog": "belt",
+   "nif": "loot"
+  },
+  "103": {
+   "count": 189,
+   "catalog": "Ring",
+   "nif": "loot"
+  },
+  "598": {
+   "count": 152,
+   "catalog": "bracer",
+   "nif": "loot"
+  },
+  "101": {
+   "count": 146,
+   "catalog": "Necklace",
+   "nif": "loot"
+  },
+  "115": {
+   "count": 132,
+   "catalog": "Blue Gem",
+   "nif": "loot"
+  },
+  "443": {
+   "count": 110,
+   "catalog": "Mage Cloak",
+   "nif": "loot"
+  },
+  "619": {
+   "count": 38,
+   "catalog": "silver bracelet",
+   "nif": "loot"
+  },
+  "500": {
+   "count": 37,
+   "catalog": "Book",
+   "nif": "loot"
+  },
+  "96": {
+   "count": 32,
+   "catalog": "Hooded Cloak",
+   "nif": "loot"
+  },
+  "114": {
+   "count": 29,
+   "catalog": "Turquoise Gem",
+   "nif": "loot"
+  },
+  "542": {
+   "count": 26,
+   "catalog": "Paw",
+   "nif": "loot"
+  },
+  "118": {
+   "count": 23,
+   "catalog": "Black Gem",
+   "nif": "loot"
+  },
+  "560": {
+   "count": 22,
+   "catalog": "Cloak 3",
+   "nif": "loot"
+  },
+  "4267": {
+   "count": 21,
+   "catalog": "Red RvR Mythirian",
+   "nif": "loot"
+  },
+  "116": {
+   "count": 21,
+   "catalog": "Purple Gem",
+   "nif": "loot"
+  },
+  "57": {
+   "count": 20,
+   "catalog": "Cloak",
+   "nif": "loot"
+  },
+  "557": {
+   "count": 20,
+   "catalog": "Mage Cloak 2",
+   "nif": "loot"
+  },
+  "110": {
+   "count": 19,
+   "catalog": "Red Gem",
+   "nif": "loot"
+  },
+  "111": {
+   "count": 13,
+   "catalog": "Orange Gem",
+   "nif": "loot"
+  },
+  "113": {
+   "count": 13,
+   "catalog": "Green Gem",
+   "nif": "loot"
+  },
+  "623": {
+   "count": 12,
+   "catalog": "gold necklace",
+   "nif": "loot"
+  },
+  "4269": {
+   "count": 11,
+   "catalog": "Green RvR Mythirian",
+   "nif": "loot"
+  },
+  "4270": {
+   "count": 11,
+   "catalog": "Yellow RvR Mythirian",
+   "nif": "loot"
+  },
+  "496": {
+   "count": 11,
+   "catalog": "Eyeball",
+   "nif": "loot"
+  },
+  "4268": {
+   "count": 10,
+   "catalog": "Blue RvR Mythirian",
+   "nif": "loot"
+  },
+  "558": {
+   "count": 10,
+   "catalog": "Mage Cloak 3",
+   "nif": "loot"
+  },
+  "4271": {
+   "count": 9,
+   "catalog": "Brown RvR Mythirian",
+   "nif": "loot"
+  },
+  "4272": {
+   "count": 9,
+   "catalog": "Blue PvE Mythirian",
+   "nif": "loot"
+  },
+  "4273": {
+   "count": 8,
+   "catalog": "Green PvE Mythirian",
+   "nif": "loot"
+  },
+  "4274": {
+   "count": 8,
+   "catalog": "Red PvE Mythirian",
+   "nif": "loot"
+  },
+  "3801": {
+   "count": 7,
+   "catalog": "Midgard Realm Cloak",
+   "nif": "loot"
+  },
+  "3802": {
+   "count": 7,
+   "catalog": "Hibernian Realm Cloak",
+   "nif": "loot"
+  },
+  "4115": {
+   "count": 7,
+   "catalog": "White Star Winter Cloak",
+   "nif": "loot"
+  },
+  "117": {
+   "count": 7,
+   "catalog": "White Gem",
+   "nif": "loot"
+  },
+  "3800": {
+   "count": 7,
+   "catalog": "Albion Realm Cloak",
+   "nif": "loot"
+  },
+  "3637": {
+   "count": 6,
+   "catalog": "Regular Mino Cloak 3",
+   "nif": "loot"
+  },
+  "622": {
+   "count": 5,
+   "catalog": "gold bracelet",
+   "nif": "loot"
+  },
+  "1720": {
+   "count": 5,
+   "catalog": "TOA A Feather Cloak",
+   "nif": "loot"
+  },
+  "524": {
+   "count": 5,
+   "catalog": "Red orb",
+   "nif": "loot"
+  },
+  "699": {
+   "count": 5,
+   "catalog": "Midgard Healer Legs",
+   "nif": "loot"
+  },
+  "523": {
+   "count": 4,
+   "catalog": "Blue orb",
+   "nif": "loot"
+  },
+  "515": {
+   "count": 4,
+   "catalog": "Tail",
+   "nif": "loot"
+  },
+  "4924": {
+   "count": 4,
+   "catalog": "25th anniversary cloak_albion",
+   "nif": "loot"
+  },
+  "4926": {
+   "count": 4,
+   "catalog": "25th anniversary cloak_midgard",
+   "nif": "loot"
+  },
+  "4925": {
+   "count": 4,
+   "catalog": "25th anniversary cloak_hibernia",
+   "nif": "loot"
+  },
+  "509": {
+   "count": 3,
+   "catalog": "Broach/ pin",
+   "nif": "loot"
+  },
+  "2521": {
+   "count": 3,
+   "catalog": "Red Ring",
+   "nif": "loot"
+  },
+  "91": {
+   "count": 3,
+   "catalog": "Guard Cloak (Briton)",
+   "nif": "loot"
+  },
+  "1725": {
+   "count": 3,
+   "catalog": "TOA V Magma Cloak",
+   "nif": "loot"
+  },
+  "669": {
+   "count": 3,
+   "catalog": "collar cloak",
+   "nif": "loot"
+  },
+  "112": {
+   "count": 3,
+   "catalog": "Yellow Gem",
+   "nif": "loot"
+  },
+  "540": {
+   "count": 2,
+   "catalog": "Skull",
+   "nif": "loot"
+  },
+  "498": {
+   "count": 2,
+   "catalog": "Note",
+   "nif": "loot"
+  },
+  "624": {
+   "count": 2,
+   "catalog": "silver necklace",
+   "nif": "loot"
+  },
+  "2620": {
+   "count": 2,
+   "catalog": "Greek Fire",
+   "nif": "loot"
+  },
+  "1724": {
+   "count": 2,
+   "catalog": "TOA S Stygian Cloak",
+   "nif": "loot"
+  },
+  "1722": {
+   "count": 2,
+   "catalog": "TOA O Scaled Cloak",
+   "nif": "loot"
+  },
+  "3791": {
+   "count": 2,
+   "catalog": "Dragonsworn Cloak Standard",
+   "nif": "loot"
+  },
+  "1347": {
+   "count": 2,
+   "catalog": "Box",
+   "nif": "loot"
+  },
+  "104": {
+   "count": 1,
+   "catalog": "Totem",
+   "nif": "loot"
+  },
+  "109": {
+   "count": 1,
+   "catalog": "Dog Collar",
+   "nif": "loot"
+  },
+  "620": {
+   "count": 1,
+   "catalog": "gold earring",
+   "nif": "loot"
+  },
+  "2523": {
+   "count": 1,
+   "catalog": "White Ring",
+   "nif": "loot"
+  },
+  "229": {
+   "count": 1,
+   "catalog": "Dyes",
+   "nif": "loot"
+  },
+  "508": {
+   "count": 1,
+   "catalog": "Toe",
+   "nif": "loot"
+  },
+  "485": {
+   "count": 1,
+   "catalog": "Coin (gold)",
+   "nif": "loot"
+  },
+  "1888": {
+   "count": 1,
+   "catalog": "Atlantean Ring",
+   "nif": "loot"
+  },
+  "106": {
+   "count": 1,
+   "catalog": "Tooth/Claw",
+   "nif": "loot"
+  },
+  "621": {
+   "count": 1,
+   "catalog": "silver earring",
+   "nif": "loot"
+  },
+  "467": {
+   "count": 1,
+   "catalog": "Celtic Cloak",
+   "nif": "loot"
+  },
+  "3553": {
+   "count": 1,
+   "catalog": "Mythical Slot Item Tier 3",
+   "nif": "loot"
+  },
+  "555": {
+   "count": 1,
+   "catalog": "Banner",
+   "nif": "loot"
+  },
+  "4249": {
+   "count": 1,
+   "catalog": "Dragon Mythical Slot",
+   "nif": "loot"
+  },
+  "3632": {
+   "count": 1,
+   "catalog": "Corrupt Mino Cloak 1",
+   "nif": "loot"
+  },
+  "1727": {
+   "count": 1,
+   "catalog": "TOA A Cloud Cloak",
+   "nif": "loot"
+  },
+  "1726": {
+   "count": 1,
+   "catalog": "TOA V Mist Cloak",
+   "nif": "loot"
+  },
+  "595": {
+   "count": 1,
+   "catalog": "heart",
+   "nif": "loot"
+  }
+ }
+}

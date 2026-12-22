@@ -1,0 +1,2116 @@
+{
+ "about": "live spell ids the weapon rows reference as 800000 + id (for the spells agent)",
+ "count": 299,
+ "spells": {
+  "800592": [
+   "lv62414",
+   "lv62426",
+   "lv62437",
+   "lv62438",
+   "lv62439",
+   "lv62440",
+   "lv62441",
+   "lv62442",
+   "lv62448",
+   "lv62449"
+  ],
+  "800593": [
+   "lv17103",
+   "lv17104",
+   "lv17105",
+   "lv17110",
+   "lv17111",
+   "lv17112",
+   "lv17113",
+   "lv17114",
+   "lv17115",
+   "lv17116"
+  ],
+  "800594": [
+   "lv63382",
+   "lv63383",
+   "lv63384",
+   "lv63385",
+   "lv63386",
+   "lv63387",
+   "lv63388",
+   "lv63391",
+   "lv63392",
+   "lv63393"
+  ],
+  "800596": [
+   "lv50073",
+   "lv50074",
+   "lv50075",
+   "lv50076",
+   "lv50080",
+   "lv50081",
+   "lv50087",
+   "lv50088",
+   "lv50089",
+   "lv50090"
+  ],
+  "800598": [
+   "lv63390",
+   "lv63399",
+   "lv63996",
+   "lv63997",
+   "lv64449",
+   "lv64500",
+   "lv64510"
+  ],
+  "800599": [
+   "lv50086",
+   "lv50091",
+   "lv50158",
+   "lv60391",
+   "lv60945",
+   "lv60946"
+  ],
+  "800635": [
+   "lv50195",
+   "lv50196",
+   "lv50197",
+   "lv50198",
+   "lv50199",
+   "lv50200",
+   "lv50201",
+   "lv50204",
+   "lv50306",
+   "lv50307"
+  ],
+  "800636": [
+   "lv50586",
+   "lv50587",
+   "lv50588",
+   "lv50589",
+   "lv50590",
+   "lv50591",
+   "lv50592",
+   "lv50595",
+   "lv50596",
+   "lv50597"
+  ],
+  "800637": [
+   "lv50203",
+   "lv50324",
+   "lv50339",
+   "lv50370",
+   "lv50371",
+   "lv50534",
+   "lv50539",
+   "lv50549"
+  ],
+  "800638": [
+   "lv50594",
+   "lv50603",
+   "lv50634",
+   "lv50635",
+   "lv50676",
+   "lv50681",
+   "lv50691"
+  ],
+  "800639": [
+   "lv50728",
+   "lv50729",
+   "lv50730",
+   "lv50731",
+   "lv50732",
+   "lv50733",
+   "lv50734",
+   "lv50737",
+   "lv50738",
+   "lv50739"
+  ],
+  "800642": [
+   "lv50874",
+   "lv50875",
+   "lv50876",
+   "lv50877",
+   "lv50878",
+   "lv50879",
+   "lv50880",
+   "lv50883",
+   "lv50884",
+   "lv50885"
+  ],
+  "800643": [
+   "lv50736",
+   "lv50745",
+   "lv50746",
+   "lv50776",
+   "lv50777",
+   "lv50818",
+   "lv50823",
+   "lv50837"
+  ],
+  "800649": [
+   "lv50882",
+   "lv50891",
+   "lv50922",
+   "lv50923",
+   "lv50967",
+   "lv50972",
+   "lv50986"
+  ],
+  "801064": [
+   "lv51025",
+   "lv51066",
+   "lv51067",
+   "lv51068",
+   "lv51069",
+   "lv51073",
+   "lv51074",
+   "lv51075",
+   "lv51076",
+   "lv51077"
+  ],
+  "801181": [
+   "lv51169",
+   "lv51170",
+   "lv51171",
+   "lv51172",
+   "lv51173",
+   "lv51174",
+   "lv51175",
+   "lv51178",
+   "lv51179",
+   "lv51180"
+  ],
+  "801183": [
+   "lv51071",
+   "lv51072",
+   "lv51113",
+   "lv51118",
+   "lv51132"
+  ],
+  "801193": [
+   "lv51177",
+   "lv51186",
+   "lv51217",
+   "lv51218",
+   "lv51259",
+   "lv51264",
+   "lv51278"
+  ],
+  "801197": [
+   "lv51315",
+   "lv51316",
+   "lv51317",
+   "lv51318",
+   "lv51319",
+   "lv51320",
+   "lv51321",
+   "lv51324",
+   "lv51325",
+   "lv51326"
+  ],
+  "801198": [
+   "lv51323",
+   "lv51332",
+   "lv51333",
+   "lv51363",
+   "lv51364",
+   "lv51405",
+   "lv51424"
+  ],
+  "801238": [
+   "lv51461",
+   "lv51462",
+   "lv51463",
+   "lv51464",
+   "lv51465",
+   "lv51466",
+   "lv51467",
+   "lv51470",
+   "lv51471",
+   "lv51472"
+  ],
+  "801242": [
+   "lv51469",
+   "lv51478",
+   "lv51509",
+   "lv51510",
+   "lv51551",
+   "lv51556",
+   "lv51570"
+  ],
+  "801243": [
+   "lv51607",
+   "lv51608",
+   "lv51609",
+   "lv51610",
+   "lv51611",
+   "lv51612",
+   "lv51613",
+   "lv51616",
+   "lv51617",
+   "lv51618"
+  ],
+  "801244": [
+   "lv51615",
+   "lv51624",
+   "lv51625",
+   "lv51655",
+   "lv51656",
+   "lv51697",
+   "lv51702",
+   "lv51716"
+  ],
+  "801245": [
+   "lv51753",
+   "lv51754",
+   "lv51755",
+   "lv51756",
+   "lv51757",
+   "lv51758",
+   "lv51759",
+   "lv51762",
+   "lv51763",
+   "lv51764"
+  ],
+  "801260": [
+   "lv51761",
+   "lv51770",
+   "lv51801",
+   "lv51802",
+   "lv51843",
+   "lv51848",
+   "lv51862"
+  ],
+  "801261": [
+   "lv51965",
+   "lv51966",
+   "lv51967",
+   "lv51968",
+   "lv51969",
+   "lv51970",
+   "lv51971",
+   "lv51974",
+   "lv51975",
+   "lv51976"
+  ],
+  "801263": [
+   "lv51973",
+   "lv51982",
+   "lv51983",
+   "lv52079",
+   "lv52080",
+   "lv52193",
+   "lv52198",
+   "lv52217"
+  ],
+  "801264": [
+   "lv52254",
+   "lv52255",
+   "lv52256",
+   "lv52257",
+   "lv52258",
+   "lv52259",
+   "lv52260",
+   "lv52263",
+   "lv52264",
+   "lv52265"
+  ],
+  "801265": [
+   "lv52262",
+   "lv52271",
+   "lv52272",
+   "lv52302",
+   "lv52303",
+   "lv52344",
+   "lv52349",
+   "lv52363"
+  ],
+  "801267": [
+   "lv52400",
+   "lv52401",
+   "lv52402",
+   "lv52403",
+   "lv52404",
+   "lv52405",
+   "lv52406",
+   "lv52409",
+   "lv52410",
+   "lv52411"
+  ],
+  "801269": [
+   "lv52408",
+   "lv52417",
+   "lv52448",
+   "lv52449",
+   "lv52490",
+   "lv52495",
+   "lv52509"
+  ],
+  "801579": [
+   "lv52516",
+   "lv52523",
+   "lv52530",
+   "lv52537",
+   "lv52543",
+   "lv52551",
+   "lv52558",
+   "lv52565",
+   "lv52571",
+   "lv52579"
+  ],
+  "801582": [
+   "md_hammer_of_howling_might_alb",
+   "md_hammer_of_howling_might_hib",
+   "md_hammer_of_howling_might_mid"
+  ],
+  "801584": [
+   "Everlasting_Twilight_Staff",
+   "Everlasting_Twilight_Staff1",
+   "Everlasting_Twilight_Staff2"
+  ],
+  "801587": [
+   "Dagger_of_Dangerous_Tidings",
+   "Hammer_of_Eternal_Retribution",
+   "Hammer_of_Eternal_Retribution1",
+   "Mattock_of_Decimation",
+   "Short_Sword_of_Eternal_Retribution",
+   "Short_Sword_of_Eternal_Retribution1",
+   "Spear_of_Decimation",
+   "Sword_of_Sorrow1",
+   "md_axe_of_eternal_retribution_mid",
+   "md_beastfang_pike_alb"
+  ],
+  "801588": [
+   "Hammer_of_Eternal_Retribution",
+   "Hammer_of_Eternal_Retribution1",
+   "lvgg35688",
+   "lvgg35689",
+   "md_axe_of_eternal_retribution_mid",
+   "md_kieren_s_greatsword_alb",
+   "md_kieren_s_greatsword_hib",
+   "md_kieren_s_greatsword_mid",
+   "md_nychta_s_heartstring_bow_alb",
+   "md_nychta_s_heartstring_bow_hib"
+  ],
+  "801589": [
+   "Mattock_of_Decimation",
+   "Spear_of_Decimation",
+   "Sword_of_Sorrow1",
+   "md_beastfang_pike_alb",
+   "md_hall_champion_s_halberd_alb",
+   "md_spear_of_decimation_hib",
+   "md_sword_of_sorrow_alb",
+   "md_sword_of_sorrow_hib"
+  ],
+  "801591": [
+   "Everlasting_Twilight_Staff",
+   "Everlasting_Twilight_Staff1",
+   "Everlasting_Twilight_Staff2"
+  ],
+  "801593": [
+   "md_gnawed_weighted_staff_alb",
+   "md_gnawed_weighted_staff_hib",
+   "md_gnawed_weighted_staff_mid",
+   "md_hammer_of_dangerous_tidings_mid",
+   "md_mourning_star_of_everlasting_twilight_alb",
+   "md_phut_s_whacker_alb",
+   "md_phut_s_whacker_hib"
+  ],
+  "801594": [
+   "Short_Sword_of_Eternal_Retribution",
+   "Short_Sword_of_Eternal_Retribution1",
+   "md_cleaver_of_eternal_retribution_mid",
+   "md_phut_s_slicer_mid",
+   "md_scythe_of_everlasting_twilight_hib",
+   "md_shatterbone_axe_mid"
+  ],
+  "801595": [
+   "Dagger_of_Dangerous_Tidings",
+   "md_bonesliver_rapier_alb",
+   "md_bonesliver_rapier_hib",
+   "md_dirk_of_dangerous_tidings_alb",
+   "md_fang_of_everlasting_twilight_all"
+  ],
+  "801821": [
+   "Tuscars_Bow",
+   "lv23587"
+  ],
+  "801845": [
+   "lv18484"
+  ],
+  "801899": [
+   "md_duga_s_trusty_skewer_hib",
+   "md_flesh_bound_staff_all"
+  ],
+  "801992": [
+   "lv52516",
+   "lv52523",
+   "lv52530",
+   "lv52537",
+   "lv52543",
+   "lv52551",
+   "lv52558",
+   "lv52565",
+   "lv52571",
+   "lv52579"
+  ],
+  "801995": [
+   "lv52518",
+   "lv52520",
+   "lv52521",
+   "lv52522",
+   "lv52524",
+   "lv52525",
+   "lv52526",
+   "lv52527",
+   "lv52528",
+   "lv52529"
+  ],
+  "801996": [
+   "lv52520",
+   "lv52524",
+   "lv52531",
+   "lv52538",
+   "lv52540",
+   "lv52548",
+   "lv52552",
+   "lv52559",
+   "lv52566",
+   "lv52568"
+  ],
+  "802025": [
+   "lv52521",
+   "lv52526",
+   "lv52527",
+   "lv52528",
+   "lv52534",
+   "lv52535",
+   "lv52549",
+   "lv52554",
+   "lv52555",
+   "lv52556"
+  ],
+  "802026": [
+   "lv52518",
+   "lv52522",
+   "lv52529",
+   "lv52533",
+   "lv52536",
+   "lv52542",
+   "lv52545",
+   "lv52550",
+   "lv52557",
+   "lv52561"
+  ],
+  "802027": [
+   "lv52525",
+   "lv52532",
+   "lv52539",
+   "lv52553",
+   "lv52560",
+   "lv52567"
+  ],
+  "802029": [
+   "lv52545",
+   "lv52548",
+   "lv52549",
+   "lv52550",
+   "lv52552",
+   "lv52553",
+   "lv52554",
+   "lv52555",
+   "lv52556",
+   "lv52557"
+  ],
+  "802033": [
+   "lv52573",
+   "lv52576",
+   "lv52577",
+   "lv52578",
+   "lv52580",
+   "lv52581",
+   "lv52582",
+   "lv52583",
+   "lv52584",
+   "lv52585"
+  ],
+  "802034": [
+   "lv52576",
+   "lv52580",
+   "lv52587",
+   "lv52594",
+   "lv52596",
+   "lv52606",
+   "lv52610",
+   "lv52617",
+   "lv52624",
+   "lv52626"
+  ],
+  "802035": [
+   "lv52577",
+   "lv52582",
+   "lv52583",
+   "lv52584",
+   "lv52590",
+   "lv52591",
+   "lv52607",
+   "lv52612",
+   "lv52613",
+   "lv52614"
+  ],
+  "802036": [
+   "lv52573",
+   "lv52578",
+   "lv52585",
+   "lv52589",
+   "lv52592",
+   "lv52598",
+   "lv52601",
+   "lv52608",
+   "lv52615",
+   "lv52619"
+  ],
+  "802038": [
+   "lv52581",
+   "lv52588",
+   "lv52595",
+   "lv52611",
+   "lv52618",
+   "lv52625"
+  ],
+  "802040": [
+   "lv52601",
+   "lv52606",
+   "lv52607",
+   "lv52608",
+   "lv52610",
+   "lv52611",
+   "lv52612",
+   "lv52613",
+   "lv52614",
+   "lv52615"
+  ],
+  "802044": [
+   "lv52631",
+   "lv52636",
+   "lv52637",
+   "lv52638",
+   "lv52640",
+   "lv52641",
+   "lv52642",
+   "lv52643",
+   "lv52644",
+   "lv52645"
+  ],
+  "802045": [
+   "lv52636",
+   "lv52640",
+   "lv52647",
+   "lv52654",
+   "lv52656",
+   "lv52666",
+   "lv52670",
+   "lv52677",
+   "lv52684",
+   "lv52686"
+  ],
+  "802046": [
+   "lv52637",
+   "lv52642",
+   "lv52643",
+   "lv52644",
+   "lv52650",
+   "lv52651",
+   "lv52667",
+   "lv52672",
+   "lv52673",
+   "lv52674"
+  ],
+  "802047": [
+   "lv52631",
+   "lv52638",
+   "lv52645",
+   "lv52649",
+   "lv52652",
+   "lv52658",
+   "lv52661",
+   "lv52668",
+   "lv52675",
+   "lv52679"
+  ],
+  "802048": [
+   "lv52641",
+   "lv52648",
+   "lv52655",
+   "lv52671",
+   "lv52678",
+   "lv52685"
+  ],
+  "802083": [
+   "lv52661",
+   "lv52666",
+   "lv52667",
+   "lv52668",
+   "lv52670",
+   "lv52671",
+   "lv52672",
+   "lv52673",
+   "lv52674",
+   "lv52675"
+  ],
+  "802087": [
+   "lv52691",
+   "lv52696",
+   "lv52697",
+   "lv52698",
+   "lv52700",
+   "lv52701",
+   "lv52702",
+   "lv52703",
+   "lv52704",
+   "lv52705"
+  ],
+  "802088": [
+   "lv52696",
+   "lv52700",
+   "lv52707",
+   "lv52714",
+   "lv52716"
+  ],
+  "802089": [
+   "lv52697",
+   "lv52702",
+   "lv52703",
+   "lv52704",
+   "lv52710",
+   "lv52711"
+  ],
+  "802090": [
+   "lv52691",
+   "lv52698",
+   "lv52705",
+   "lv52709",
+   "lv52712",
+   "lv52718",
+   "lv52721",
+   "lv52729",
+   "lv52736",
+   "lv52740"
+  ],
+  "802091": [
+   "lv21247",
+   "lv26255",
+   "lv52701",
+   "lv52708",
+   "lv52715",
+   "lv52732",
+   "lv52739",
+   "lv52746"
+  ],
+  "802093": [
+   "lv52721",
+   "lv52727",
+   "lv52728",
+   "lv52729",
+   "lv52731",
+   "lv52732",
+   "lv52733",
+   "lv52734",
+   "lv52735",
+   "lv52736"
+  ],
+  "802096": [
+   "lv52727",
+   "lv52731",
+   "lv52738",
+   "lv52745",
+   "lv52747"
+  ],
+  "802097": [
+   "lv52728",
+   "lv52733",
+   "lv52734",
+   "lv52735",
+   "lv52741",
+   "lv52742"
+  ],
+  "802339": [
+   "lv26200",
+   "lv26253",
+   "lv26263"
+  ],
+  "802340": [
+   "lv18873",
+   "lv18874",
+   "lv18875",
+   "lv21225",
+   "lv21248",
+   "lv26252",
+   "lv26258",
+   "lvgg35680"
+  ],
+  "803370": [
+   "lv20689",
+   "lv21524"
+  ],
+  "803371": [
+   "lv18799"
+  ],
+  "803373": [
+   "lvgg35696",
+   "lvgg35697",
+   "lvgg35698",
+   "lvgg36595"
+  ],
+  "803378": [
+   "lvgg35692"
+  ],
+  "803380": [
+   "lv21000"
+  ],
+  "803386": [
+   "lv21245"
+  ],
+  "803387": [
+   "lv21249"
+  ],
+  "803405": [
+   "lv21000",
+   "lv21243",
+   "lv21245"
+  ],
+  "803406": [
+   "lv21243"
+  ],
+  "803407": [
+   "lv18799",
+   "lv20689",
+   "lv21524"
+  ],
+  "803408": [
+   "lv21242"
+  ],
+  "803409": [
+   "lv21246"
+  ],
+  "803410": [
+   "lv21508"
+  ],
+  "803419": [
+   "lvgg35677"
+  ],
+  "803421": [
+   "lv21249"
+  ],
+  "803425": [
+   "lv21242",
+   "lv21246",
+   "lv21508",
+   "lvgg35680",
+   "lvgg35682",
+   "lvgg35683",
+   "lvgg35684"
+  ],
+  "803445": [
+   "lv9783"
+  ],
+  "803502": [
+   "lv32092"
+  ],
+  "803704": [
+   "lv48563"
+  ],
+  "803705": [
+   "Fiery_Hound_Tooth",
+   "cq_alb_staff_of_earthen_fury",
+   "lv14015"
+  ],
+  "803706": [
+   "lv18347",
+   "lv18348",
+   "lv18349",
+   "lv18353",
+   "lv18357",
+   "lv18359",
+   "lv18378",
+   "lv18404",
+   "lv18405",
+   "lv18608"
+  ],
+  "803707": [
+   "Sinister_Rocksmasher",
+   "lv16515",
+   "lv18373",
+   "lv18374",
+   "lv18383",
+   "lv18384",
+   "lv18393",
+   "lv18394",
+   "lv18395",
+   "lv18454"
+  ],
+  "803711": [
+   "lv13576",
+   "lv13582",
+   "lv14756"
+  ],
+  "803712": [
+   "lv14032",
+   "lv14037",
+   "lv4921"
+  ],
+  "803713": [
+   "lv5927"
+  ],
+  "803714": [
+   "lv15080",
+   "lv16528",
+   "lv16532",
+   "lv23485",
+   "lv7086",
+   "lv7088",
+   "lv7090"
+  ],
+  "803716": [
+   "lv15398"
+  ],
+  "803717": [
+   "lv39905",
+   "lv43940",
+   "lv43941",
+   "lv43942",
+   "lv43943",
+   "lv43944"
+  ],
+  "803718": [
+   "lv43631"
+  ],
+  "803719": [
+   "cq_alb_staff_of_spirit_consumption",
+   "lv4922"
+  ],
+  "803720": [
+   "Atrocious_Arachnid_Axe",
+   "lv18635",
+   "lv18636",
+   "lv18637",
+   "lv18638",
+   "lv18639",
+   "lv18640",
+   "lv18641",
+   "lv18642",
+   "lv18644"
+  ],
+  "803721": [
+   "Soul_Reaver",
+   "lv16518",
+   "lv16533",
+   "lv16550",
+   "lv23321",
+   "lv23448",
+   "lv26986"
+  ],
+  "803723": [
+   "Quixotic_Quarry_Dagger"
+  ],
+  "803728": [
+   "lv18160",
+   "lv18371",
+   "lv18372",
+   "lv18382",
+   "lv22685",
+   "lv22686",
+   "lv22687",
+   "lv22688",
+   "lv26996",
+   "lv32491"
+  ],
+  "803733": [
+   "cq_alb_staff_of_cursed_bondage",
+   "lv14022"
+  ],
+  "803735": [
+   "lv10036",
+   "lv23486",
+   "lv47526",
+   "lv47637",
+   "lv4777",
+   "lv4778",
+   "lv4779",
+   "lv4780",
+   "lv4781",
+   "lv7763"
+  ],
+  "803736": [
+   "Grannichs_Hammer"
+  ],
+  "803741": [
+   "lv7087",
+   "lv7089"
+  ],
+  "803742": [
+   "lv15645",
+   "lv23322",
+   "lv47525",
+   "lv47636",
+   "lv57854",
+   "lv7762"
+  ],
+  "803747": [
+   "cq_alb_staff_of_eternal_lifeforce",
+   "cq_hib_balor_s_gift",
+   "cq_hib_first_branch_of_spring",
+   "cq_hib_silvered_spellbound_enchanter_staff",
+   "lv14041",
+   "lv14042",
+   "lv14044"
+  ],
+  "803749": [
+   "Harvester_of_Malign_Doom",
+   "lv15076"
+  ],
+  "803753": [
+   "lv15799",
+   "lv48559",
+   "lv59343"
+  ],
+  "803754": [
+   "lv16524",
+   "lv47921"
+  ],
+  "803755": [
+   "lv18609",
+   "lv18610",
+   "lv18623",
+   "lv18624",
+   "lv18625",
+   "lv18626",
+   "lv18627",
+   "lv18628",
+   "lv18630",
+   "lv18645"
+  ],
+  "803756": [
+   "2_iwh_1hhammer",
+   "Ice Cleaver of the North",
+   "Icebound Effluvium Hammer",
+   "lv15077",
+   "lv16526",
+   "lv18227",
+   "lv18452",
+   "lv18453",
+   "lv26971",
+   "lv57859"
+  ],
+  "803771": [
+   "lv34224",
+   "lv47920"
+  ],
+  "803772": [
+   "Runed_Bow_of_Ill_Omen",
+   "Shadow_Walkers_Great_Bow",
+   "Shimmering_Bow_of_the_Silver_Talon",
+   "Shimmering_Twilight_Doombringer",
+   "Short_Bow_of_the_Blackheart",
+   "Superior_Accursed_Avernal_Staff",
+   "Treibh_Shaman_Reflex_Hammer",
+   "lv41444",
+   "lv41445"
+  ],
+  "803773": [
+   "Festering_Reflex_Axe",
+   "Snarg's_Shank",
+   "lv15075",
+   "lv15078",
+   "lv17290",
+   "lv26987",
+   "lv26988",
+   "lv33233",
+   "lv36129"
+  ],
+  "803778": [
+   "Arcanium_Hrunduns_Cleansing_Flame1",
+   "lv23205",
+   "lv23206",
+   "lv60713",
+   "lv60714",
+   "lv60715",
+   "lv60716",
+   "lv60717",
+   "lv60718",
+   "lv60719"
+  ],
+  "803779": [
+   "md_sunless_mace_of_acuity_alb"
+  ],
+  "803783": [
+   "Shimmering_Balns_Flawless_Fuliginous_Cleaver"
+  ],
+  "803784": [
+   "lv32595"
+  ],
+  "803786": [
+   "Burr's_Troll-Carver",
+   "lv18176",
+   "lv23207"
+  ],
+  "803787": [
+   "Arcanite_Adze_of_Apollo",
+   "Arcanite_Hammer_of_Apollo",
+   "Arcanite_Sword_of_Apollo",
+   "Arcanium_Mace_of_Apollo",
+   "Ice Cleaver of the North",
+   "lv31672",
+   "lv57859",
+   "lv57865",
+   "lv57866",
+   "lv58107"
+  ],
+  "803791": [
+   "lv32301",
+   "lv32364"
+  ],
+  "803795": [
+   "Malevolent_Darkspire_Drum",
+   "Malevolent_Darkspire_Flute",
+   "Malevolent_Darkspire_Lute",
+   "lv37759",
+   "lv37815",
+   "lv37866"
+  ],
+  "803814": [
+   "Steinvors_Sturdy_Axe"
+  ],
+  "803818": [
+   "Flute_of_Shaped_Shells",
+   "Goblin_Excavator's_Flute",
+   "Strong_Fist_Club",
+   "lv15808",
+   "md_death_servant_s_staff_alb",
+   "md_goblin_crusher_alb",
+   "md_imperial_hammer_of_the_depths_hib",
+   "md_rawr_s_mace_of_raucousness_alb",
+   "md_staff_of_half_orc_influence_alb"
+  ],
+  "803819": [
+   "2_SFSS_Staff",
+   "Drum_of_Fading_Valor",
+   "Flute_of_Dementia",
+   "Lute_of_Haunting_Melody",
+   "Shimmering_Drum_of_the_Hollow_Heart",
+   "Shimmering_Dweomer_Shard_of_the_Triumvirate",
+   "Shimmering_Lute_of_the_Hollow_Soul",
+   "Shimmering_Tali_Shard_of_the_Triumvirate",
+   "lv41448",
+   "lv49603"
+  ],
+  "803820": [
+   "lv36051",
+   "lv36126",
+   "lv36201",
+   "lv47695"
+  ],
+  "803821": [
+   "lv50053",
+   "lv60638",
+   "lv60902"
+  ],
+  "803822": [
+   "lv14837",
+   "lv47673"
+  ],
+  "803824": [
+   "Arcanium_Hapys_Hammer_of_Dread"
+  ],
+  "803826": [
+   "Arcanium_Reef-Lords_Axe",
+   "lv33429"
+  ],
+  "803827": [
+   "lv18419",
+   "lv23956",
+   "lv23958",
+   "lv23961"
+  ],
+  "803828": [
+   "lv26146"
+  ],
+  "803830": [
+   "lv17289"
+  ],
+  "803831": [
+   "lv21741",
+   "lv57848"
+  ],
+  "803832": [
+   "Arcanium_Reef-Lords_Handaxe",
+   "Arcanium_Reef-Lords_Toothpick",
+   "Soul_Torn_Demon_Mace",
+   "lv15074",
+   "lv23752",
+   "lv23753",
+   "lv23754",
+   "lv32103",
+   "lv33427",
+   "lv36209"
+  ],
+  "803833": [
+   "Arcanium_Axe_of_Ruination2",
+   "Gracklar's_Grievous_Axe",
+   "lv23120",
+   "lv23121",
+   "lv23122",
+   "lv23184",
+   "lv23208",
+   "lv32130",
+   "lv32135",
+   "lv33386"
+  ],
+  "803834": [
+   "Arcanite_War_Adze_of_the_Zenith",
+   "Arcanium_Sword_of_the_Storms_Eye",
+   "Noguribandos_Spiked_Mace",
+   "lv31884",
+   "lv32169",
+   "lv49883",
+   "lv49884",
+   "lv57848",
+   "lv57854"
+  ],
+  "803835": [
+   "Shimmering_Flawless_Dagger_of_Soulshade",
+   "Shimmering_Flawless_Stiletto_of_Soulshade",
+   "Shimmering_Flawless_Sword_of_Soulshade"
+  ],
+  "803837": [
+   "lv17291"
+  ],
+  "803839": [
+   "Arcanium_Skyross_Axe",
+   "Steinvors_Frenzied_Axe",
+   "lv23960"
+  ],
+  "803840": [
+   "Arcanite_Skyross_Adze",
+   "Arcanite_Skyross_Hammer",
+   "lv57844",
+   "lv57847",
+   "lv58106"
+  ],
+  "803842": [
+   "lv29667"
+  ],
+  "803849": [
+   "lv15079",
+   "lv17288"
+  ],
+  "803850": [
+   "lv18420"
+  ],
+  "803852": [
+   "lv18177"
+  ],
+  "803855": [
+   "lv18431"
+  ],
+  "803856": [
+   "lv17228",
+   "lv17339",
+   "lv34512"
+  ],
+  "803858": [
+   "lv18433"
+  ],
+  "803859": [
+   "lv18375",
+   "lv26999",
+   "lv33030",
+   "lv49481"
+  ],
+  "803860": [
+   "lv33031",
+   "lv47712",
+   "lv7776"
+  ],
+  "803861": [
+   "lv33226",
+   "lv33227",
+   "lv33228"
+  ],
+  "803862": [
+   "lv23959"
+  ],
+  "803863": [
+   "lv47529"
+  ],
+  "803864": [
+   "lv18174",
+   "lv47528"
+  ],
+  "803865": [
+   "lv18173",
+   "lv33229",
+   "lv33230",
+   "lv33231",
+   "lv33232",
+   "lv47527",
+   "lv47641",
+   "lv7774"
+  ],
+  "803866": [
+   "Jaundiced_Bone_Staff",
+   "lv33221",
+   "lv33222",
+   "lv33223",
+   "lv33224",
+   "lv33225"
+  ],
+  "803867": [
+   "lv49717",
+   "lv49736",
+   "lv49738",
+   "lv49739"
+  ],
+  "803868": [
+   "lv25684",
+   "lv33378"
+  ],
+  "803869": [
+   "lv18175"
+  ],
+  "803887": [
+   "md_shadowed_blackthorn_bow_hib"
+  ],
+  "806910": [
+   "lv18408"
+  ],
+  "806918": [
+   "lv54456"
+  ],
+  "806947": [
+   "lv29266",
+   "lv54436",
+   "lv54437",
+   "lv54481",
+   "lv55427",
+   "lv55466"
+  ],
+  "806954": [
+   "lv29266",
+   "lv54436",
+   "lv55427",
+   "lv55466"
+  ],
+  "806971": [
+   "lv54188",
+   "lv54189",
+   "lv54190"
+  ],
+  "806972": [
+   "lv54188",
+   "lv54189",
+   "lv54190"
+  ],
+  "807570": [
+   "lv23628",
+   "lv23629",
+   "lv23630"
+  ],
+  "807727": [
+   "lv23587"
+  ],
+  "807834": [
+   "md_discarded_red_cap_hammer_mid",
+   "md_unseelie_harvester_hib",
+   "md_virge_of_forgotten_souls_alb"
+  ],
+  "808686": [
+   "lv50053"
+  ],
+  "808717": [
+   "lv54459",
+   "lv54460",
+   "lv54461",
+   "lv55928"
+  ],
+  "808722": [
+   "lv54456",
+   "lv54457",
+   "lv54458",
+   "lv55415",
+   "lv55416",
+   "lv55417",
+   "lv55436",
+   "lv55437",
+   "lv55438",
+   "lv55465"
+  ],
+  "808738": [
+   "lv55440",
+   "lv55441",
+   "lv55442"
+  ],
+  "808739": [
+   "lv55440",
+   "lv55441",
+   "lv55442"
+  ],
+  "808785": [
+   "lv40451"
+  ],
+  "808798": [
+   "lv54459",
+   "lv54460",
+   "lv55928"
+  ],
+  "809433": [
+   "lv54461"
+  ],
+  "809600": [
+   "Duskwood_Astral_Bow_of_Dismay",
+   "Duskwood_Astral_Bow_of_Dismay1",
+   "Duskwood_Astral_Bow_of_Dismay2"
+  ],
+  "809602": [
+   "Arcanium_Astral_Blade_of_Illusions"
+  ],
+  "809603": [
+   "Arcanite_Astral_Divine_Light",
+   "Arcanium_Astral_Divine_Light",
+   "Arcanium_Astral_Divine_Light1"
+  ],
+  "809604": [
+   "Arcanite_Astral_Divine_Light",
+   "Arcanium_Astral_Divine_Light",
+   "Arcanium_Astral_Divine_Light1"
+  ],
+  "809615": [
+   "Arcanium Astral Mace of Illusions"
+  ],
+  "809618": [
+   "Staff of the Icesplinter"
+  ],
+  "809622": [
+   "lv55438"
+  ],
+  "809623": [
+   "lv55415"
+  ],
+  "809624": [
+   "lv55416"
+  ],
+  "809625": [
+   "2_ibpk_bow",
+   "Shadow_Whispers_Long_Bow",
+   "lv16545",
+   "lv23161",
+   "lv33054"
+  ],
+  "809626": [
+   "Bow_of_Doom",
+   "Hjalmars_Thorned_Bow",
+   "lv15081",
+   "lv18432"
+  ],
+  "809627": [
+   "lv23372",
+   "lv23476",
+   "lv38928"
+  ],
+  "809629": [
+   "lv55417"
+  ],
+  "809630": [
+   "lv55436"
+  ],
+  "809631": [
+   "lv55437"
+  ],
+  "809638": [
+   "lv37416",
+   "lv37457",
+   "lv37469",
+   "lv60224"
+  ],
+  "809658": [
+   "lv37406",
+   "lv37442",
+   "lv37464"
+  ],
+  "809698": [
+   "lv55465"
+  ],
+  "809713": [
+   "lv54457"
+  ],
+  "809714": [
+   "lv54458"
+  ],
+  "809715": [
+   "lv54437",
+   "lv54481"
+  ],
+  "809719": [
+   "Arcanite_Astral_Hammer_of_Impedance",
+   "Arcanium_Astral_Mace_of_Impedance",
+   "lv37443",
+   "lv60222"
+  ],
+  "809720": [
+   "lv37406",
+   "lv37442",
+   "lv37464"
+  ],
+  "809722": [
+   "Arcanite_Astral_Voltaic_Battle_Spear",
+   "Arcanium_Astral_Voltaic_Great_Hammer",
+   "Arcanium_Astral_Voltaic_Great_Sword",
+   "Arcanium_Astral_Voltaic_War_Pick",
+   "lv12572",
+   "lv12573",
+   "lv12574",
+   "lv12575",
+   "lv13193",
+   "lv37444"
+  ],
+  "809723": [
+   "Duskwood_Astral_Staff_of_Swarms",
+   "Duskwood_Astral_Staff_of_Swarms1",
+   "Duskwood_Astral_Staff_of_Swarms2"
+  ],
+  "809734": [
+   "Arcanium_Astral_Plaguebringer",
+   "Arcanium_Astral_Plaguebringer1",
+   "lv37461"
+  ],
+  "810162": [
+   "Crusher_Lab_Mid"
+  ],
+  "810165": [
+   "lv60933"
+  ],
+  "810178": [
+   "lv21244",
+   "lv60933"
+  ],
+  "810179": [
+   "lv21244"
+  ],
+  "810555": [
+   "lv37436"
+  ],
+  "810556": [
+   "lv37435"
+  ],
+  "810557": [
+   "Arcanite_Astral_Blade_of_Illusions"
+  ],
+  "810558": [
+   "Arcanite_Astral_Mace_of_Illusions"
+  ],
+  "810672": [
+   "lv26196",
+   "lv26250",
+   "lv26251",
+   "lv30193"
+  ],
+  "810900": [
+   "Hammer_of_the_Woebegone_Miner"
+  ],
+  "810910": [
+   "Mace_of_Reanimation"
+  ],
+  "810913": [
+   "lv47919"
+  ],
+  "811079": [
+   "Paladin_Satago_GreatSword",
+   "ThurisazShadowbladeHeavyAxe",
+   "lv18875",
+   "lv21247",
+   "lvgg35696",
+   "lvgg35697",
+   "lvgg35698",
+   "lvgg36595"
+  ],
+  "811080": [
+   "ReaverDexteraBarbedChain",
+   "ReaverDexteraEdge",
+   "ReaverDexteraFlail"
+  ],
+  "811081": [
+   "ThurisazShadowbladeHeavyAxe2",
+   "lv64019",
+   "lv64020",
+   "lv64021",
+   "lv64022",
+   "lv64023",
+   "lv64024",
+   "lv64057",
+   "lv64070",
+   "lv64071"
+  ],
+  "811082": [
+   "lv64033",
+   "lv64035",
+   "lv64036",
+   "lv64037",
+   "lv64038",
+   "lv64039",
+   "lv64040",
+   "lv64041",
+   "lv64069",
+   "lv64080"
+  ],
+  "811084": [
+   "Infiltrator_Laevus_Edge",
+   "ThurisazShadowbladeHeavyAxe",
+   "ThurisazShadowbladeHeavyAxe2"
+  ],
+  "811085": [
+   "Upsilon_Harp",
+   "lv64062",
+   "lv64063",
+   "lv64064"
+  ],
+  "811088": [
+   "lv64012",
+   "lv64112"
+  ],
+  "811089": [
+   "lv64069"
+  ],
+  "811091": [
+   "Infiltrator_Laevus_Edge",
+   "Paladin_Dexter_Edge",
+   "lv18873",
+   "lv18874",
+   "lv21225",
+   "lv21248"
+  ],
+  "811092": [
+   "Upsilon_Harp",
+   "lv64001",
+   "lv64002",
+   "lv64003",
+   "lv64051",
+   "lv64052",
+   "lv64053",
+   "lv64062",
+   "lv64076",
+   "lv64077"
+  ],
+  "811093": [
+   "lv64001",
+   "lv64002",
+   "lv64003",
+   "lv64031",
+   "lv64032",
+   "lv64051",
+   "lv64052",
+   "lv64053",
+   "lv64101",
+   "lv64102"
+  ],
+  "811094": [
+   "lv64012",
+   "lv64030",
+   "lv64063",
+   "lv64064",
+   "lv64076",
+   "lv64077",
+   "lv64112",
+   "lv64132",
+   "lv64133"
+  ],
+  "811095": [
+   "lvgg35676",
+   "lvgg35677",
+   "lvgg35678",
+   "lvgg35693",
+   "lvgg35694",
+   "lvgg35695",
+   "lvgg36592"
+  ],
+  "811790": [
+   "md_spear_of_the_raven_mid"
+  ],
+  "811831": [
+   "md_spiked_club_of_neit_hib"
+  ],
+  "811966": [
+   "lv61234",
+   "lv61235",
+   "lv61236",
+   "lv61238",
+   "lv61239",
+   "lv61240",
+   "lv61241",
+   "lv61242",
+   "lv61243",
+   "lv61282"
+  ],
+  "811967": [
+   "lv61244",
+   "lv61245",
+   "lv61246",
+   "lv61248",
+   "lv61249",
+   "lv61250",
+   "lv61251",
+   "lv61252",
+   "lv61253",
+   "lv61283"
+  ],
+  "811968": [
+   "lv61254",
+   "lv61255",
+   "lv61256",
+   "lv61258",
+   "lv61259",
+   "lv61260",
+   "lv61261",
+   "lv61262",
+   "lv61263",
+   "lv61284"
+  ],
+  "811969": [
+   "lv61264",
+   "lv61265",
+   "lv61266",
+   "lv61268",
+   "lv61269",
+   "lv61270",
+   "lv61271",
+   "lv61272",
+   "lv61273",
+   "lv61285"
+  ],
+  "811970": [
+   "lv61144",
+   "lv61145"
+  ],
+  "811971": [
+   "lv61159",
+   "lv61160"
+  ],
+  "811972": [
+   "lv61174",
+   "lv61175"
+  ],
+  "811973": [
+   "lv61189",
+   "lv61190"
+  ],
+  "812224": [
+   "lv57865",
+   "lv57866"
+  ],
+  "812226": [
+   "Apocalypse Longbow",
+   "lv57835",
+   "lv57836",
+   "lv58105"
+  ],
+  "812227": [
+   "Apocalypse Longbow"
+  ],
+  "812228": [
+   "lv58101"
+  ],
+  "812229": [
+   "lv58102"
+  ],
+  "812902": [
+   "Azures`s Folly"
+  ],
+  "812905": [
+   "Gjalpinulva`s Frost"
+  ],
+  "812907": [
+   "lvgg35678",
+   "lvgg35686",
+   "lvgg35691",
+   "lvgg35692",
+   "lvgg35693",
+   "lvgg35694",
+   "lvgg35695",
+   "lvgg36592"
+  ],
+  "812908": [
+   "Bloodfrost Battle Spear"
+  ],
+  "812913": [
+   "Gjalpinulva`s Frost",
+   "Tuscars_Bow"
+  ],
+  "812916": [
+   "lv20750"
+  ],
+  "812917": [
+   "Bloodfrost Battle Spear"
+  ],
+  "812918": [
+   "Frigid Swathe Cutter"
+  ],
+  "812919": [
+   "lv18760",
+   "lv18821",
+   "lv18822"
+  ],
+  "812921": [
+   "lv18760",
+   "lv20750",
+   "lvgg35686",
+   "lvgg36591"
+  ],
+  "812922": [
+   "Frigid Swathe Cutter",
+   "Staff of the Icesplinter",
+   "lv18822"
+  ],
+  "812923": [
+   "Azure Crusher",
+   "lv18821"
+  ],
+  "812924": [
+   "Conquering_Minstrel_Stone_Breaker",
+   "Prevailing_Infiltrator_Stone_Breaker",
+   "lv64006",
+   "lv64028",
+   "lv64033",
+   "lv64036",
+   "lv64039",
+   "lv64043",
+   "lv64045"
+  ],
+  "812925": [
+   "lv64008",
+   "lv64009",
+   "lv64014",
+   "lv64016",
+   "lv64029",
+   "lv64035",
+   "lv64037",
+   "lv64040",
+   "lv64044",
+   "lv64046"
+  ],
+  "812926": [
+   "Triumphant_Friar_Stone_Render",
+   "lv64004",
+   "lv64005",
+   "lv64011",
+   "lv64038",
+   "lv64041",
+   "lv64042",
+   "lv64047",
+   "lv64048"
+  ],
+  "812927": [
+   "lv64105",
+   "lv64106",
+   "lv64107",
+   "lv64108",
+   "lv64109",
+   "lv64110",
+   "lv64111",
+   "lv64114",
+   "lv64116",
+   "lv64117"
+  ],
+  "812928": [
+   "lv64113"
+  ],
+  "812929": [
+   "lv64091",
+   "lv64092",
+   "lv64104",
+   "lv64120",
+   "lv64121",
+   "lv64140",
+   "lv64141",
+   "lv64146",
+   "lv64147",
+   "lv64156"
+  ],
+  "812930": [
+   "lv64060",
+   "lv64067",
+   "lv64068",
+   "lv64078"
+  ],
+  "812931": [
+   "lv64058",
+   "lv64065",
+   "lv64066"
+  ],
+  "812932": [
+   "lv64054",
+   "lv64055",
+   "lv64056",
+   "lv64079"
+  ],
+  "812933": [
+   "Conquering_Minstrel_Stone_Breaker",
+   "Prevailing_Infiltrator_Stone_Breaker",
+   "Triumphant_Friar_Stone_Render",
+   "lv64006",
+   "lv64008",
+   "lv64009",
+   "lv64011",
+   "lv64014",
+   "lv64016",
+   "lv64029"
+  ],
+  "812934": [
+   "lv64105",
+   "lv64106",
+   "lv64107",
+   "lv64108",
+   "lv64109",
+   "lv64115",
+   "lv64116",
+   "lv64117",
+   "lv64118",
+   "lv64119"
+  ],
+  "812935": [
+   "lv64057",
+   "lv64058",
+   "lv64059",
+   "lv64060",
+   "lv64061",
+   "lv64070",
+   "lv64071",
+   "lv64072",
+   "lv64073",
+   "lv64074"
+  ],
+  "812936": [
+   "lv64028"
+  ],
+  "812937": [
+   "lv64122",
+   "lv64123",
+   "lv64124",
+   "lv64125",
+   "lv64126",
+   "lv64127",
+   "lv64128",
+   "lv64129",
+   "lv64130",
+   "lv64131"
+  ],
+  "812939": [
+   "lv64019",
+   "lv64020",
+   "lv64021",
+   "lv64022",
+   "lv64023",
+   "lv64024"
+  ],
+  "812941": [
+   "lv64134",
+   "lv64135"
+  ],
+  "812994": [
+   "lv56745",
+   "lv56746",
+   "lv56747",
+   "lv56748",
+   "lv56749",
+   "lv56750",
+   "lv56751",
+   "lv56752",
+   "lv56753",
+   "lv56754"
+  ],
+  "812996": [
+   "Azure Crusher"
+  ],
+  "813779": [
+   "Arcanium_Astral_Kinetic_Whip",
+   "lv37438",
+   "lv60223"
+  ],
+  "813780": [
+   "Arcanite_Astral_Mordant_Great_Hammer",
+   "Arcanium_Astral_Mordant_Bardiche",
+   "lv37410",
+   "lv37412",
+   "lv37440",
+   "lvgg35676",
+   "lvgg35685",
+   "lvgg35690"
+  ],
+  "813784": [
+   "Arcanite_Astral_Blade_of_Illusions",
+   "Arcanite_Astral_Mace_of_Illusions",
+   "Arcanium Astral Mace of Illusions",
+   "Arcanium_Astral_Blade_of_Illusions",
+   "Arcanium_Astral_Plaguebringer",
+   "Arcanium_Astral_Plaguebringer1",
+   "lv37435",
+   "lv37436",
+   "lv37461"
+  ],
+  "813795": [
+   "Arcanite_Astral_Hammer_of_Impedance",
+   "Arcanium_Astral_Mace_of_Impedance",
+   "Duskwood_Astral_Bow_of_Dismay",
+   "Duskwood_Astral_Bow_of_Dismay1",
+   "Duskwood_Astral_Bow_of_Dismay2",
+   "lv37416",
+   "lv37443",
+   "lv37457",
+   "lv37469",
+   "lv60222"
+  ],
+  "813796": [
+   "Arcanite_Astral_Mordant_Great_Hammer",
+   "Arcanite_Astral_Voltaic_Battle_Spear",
+   "Arcanium_Astral_Kinetic_Whip",
+   "Arcanium_Astral_Mordant_Bardiche",
+   "Arcanium_Astral_Voltaic_Great_Hammer",
+   "Arcanium_Astral_Voltaic_Great_Sword",
+   "Arcanium_Astral_Voltaic_War_Pick",
+   "lv12572",
+   "lv12573",
+   "lv12574"
+  ],
+  "813797": [
+   "Duskwood_Astral_Staff_of_Swarms",
+   "Duskwood_Astral_Staff_of_Swarms1",
+   "Duskwood_Astral_Staff_of_Swarms2"
+  ],
+  "814615": [
+   "Azures`s Folly"
+  ],
+  "814871": [
+   "lv57867",
+   "lv57868",
+   "lv57869",
+   "lv57870",
+   "lv57871",
+   "lv57872",
+   "lv57873",
+   "lv57874",
+   "lv57875",
+   "lv57876"
+  ],
+  "814912": [
+   "lv18355",
+   "lv18599",
+   "lv18606",
+   "lv18648",
+   "lv18686",
+   "lv18687"
+  ],
+  "816744": [
+   "Aegbarol Deception Blade",
+   "AegbarolDeceptionBaldeHib",
+   "AegbarolDeceptionBaldeMid",
+   "lv60636",
+   "lv60643",
+   "lv60653",
+   "lv60655",
+   "lv60660",
+   "lv60661",
+   "lv60668"
+  ],
+  "816790": [
+   "lv61134",
+   "lv61135",
+   "lv61136",
+   "lv61137",
+   "lv61138",
+   "lv61139",
+   "lv61140",
+   "lv61141",
+   "lv61142",
+   "lv61143"
+  ],
+  "816791": [
+   "lv61149",
+   "lv61150",
+   "lv61151",
+   "lv61152",
+   "lv61153",
+   "lv61154",
+   "lv61155",
+   "lv61156",
+   "lv61157",
+   "lv61158"
+  ],
+  "816792": [
+   "lv61164",
+   "lv61165",
+   "lv61166",
+   "lv61167",
+   "lv61168",
+   "lv61169",
+   "lv61170",
+   "lv61171",
+   "lv61172",
+   "lv61173"
+  ],
+  "816793": [
+   "lv61179",
+   "lv61180",
+   "lv61181",
+   "lv61182",
+   "lv61183",
+   "lv61184",
+   "lv61185",
+   "lv61186",
+   "lv61187",
+   "lv61188"
+  ],
+  "816795": [
+   "lv61194",
+   "lv61195",
+   "lv61196",
+   "lv61197",
+   "lv61198",
+   "lv61199",
+   "lv61200",
+   "lv61201",
+   "lv61202",
+   "lv61203"
+  ],
+  "816796": [
+   "lv61204",
+   "lv61205",
+   "lv61206",
+   "lv61207",
+   "lv61208",
+   "lv61209",
+   "lv61210",
+   "lv61211",
+   "lv61212",
+   "lv61213"
+  ],
+  "816797": [
+   "lv61214",
+   "lv61215",
+   "lv61216",
+   "lv61217",
+   "lv61218",
+   "lv61219",
+   "lv61220",
+   "lv61221",
+   "lv61222",
+   "lv61223"
+  ],
+  "816798": [
+   "lv61224",
+   "lv61225",
+   "lv61226",
+   "lv61227",
+   "lv61228",
+   "lv61229",
+   "lv61230",
+   "lv61231",
+   "lv61232",
+   "lv61233"
+  ]
+ }
+}

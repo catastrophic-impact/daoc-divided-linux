@@ -24,6 +24,7 @@ namespace DOL.GS.RealmAbilities
     public class ModernWrathOfTheChampion : ModernGroupRealmAbility
     {
         public ModernWrathOfTheChampion(DbAbility ability, int level) : base(ability, level) { }
+        public override bool LevelGated => true;
         public override int GetReUseDelay(int rank) => ModernRealmRanks.Value(rank, 600, 525, 450, 375, 300);
         // The final 1.128 notes explicitly list 522.5 for rank two.
         public static double Damage(int rank) => rank <= 0 ? 0 : new[] { 300.0, 522.5, 750.0, 937.5, 1125.0 }[Math.Min(rank, 5) - 1];
@@ -41,6 +42,7 @@ namespace DOL.GS.RealmAbilities
     public class ModernVolcanicPillar : ModernGroupRealmAbility
     {
         public ModernVolcanicPillar(DbAbility ability, int level) : base(ability, level) { }
+        public override bool LevelGated => true;
         public override int GetReUseDelay(int rank) => ModernRealmRanks.Value(rank, 900, 780, 675, 560, 450);
         public static int Damage(int rank) => ModernRealmRanks.Value(rank, 400, 700, 1000, 1250, 1500);
         public Spell BuildSpell(int rank) => new(new DbSpell { Name = "Volcanic Pillar", Type = "DirectDamage", Target = "Enemy",

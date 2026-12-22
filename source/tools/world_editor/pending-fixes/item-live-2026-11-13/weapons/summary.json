@@ -1,0 +1,136 @@
+{
+ "world": "C:\\Users\\natex\\Desktop\\DAoC Offline\\Source\\artifacts\\modern-client-test\\runtime\\data\\opendaoc.sqlite3.db",
+ "live versions (audit)": 7545,
+ "missing (audit rerun)": 2980,
+ "new items": 2980,
+ "new items by realm": {
+  "Albion": 990,
+  "Hibernia": 912,
+  "Midgard": 848,
+  "All": 230
+ },
+ "new items by source": {
+  "drop: monster in our world": 24,
+  "one-time drop: monster in our world": 101,
+  "drop: monster only an NpcTemplate (not spawned)": 69,
+  "store: ToA Aurulite store": 317,
+  "store: Leveling hub/quartermaster store": 423,
+  "store: Epic weapon store": 49,
+  "store: Bounty point store": 389,
+  "store: Battleground store": 51,
+  "drop: monster missing in our world": 454,
+  "no source listed": 91,
+  "quest reward": 522,
+  "ToA artifact": 26,
+  "store: Other store": 93,
+  "one-time drop: monster missing in our world": 47,
+  "store: Master Level store": 6,
+  "store: Focus staff store": 281,
+  "one-time drop: monster only an NpcTemplate (not spawned)": 24,
+  "store: Dragon store": 13
+ },
+ "new items skipped": {},
+ "existing rows fixed": 921,
+ "fixed by field": {
+  "bonuses": 253,
+  "BonusLevel": 111,
+  "Hand": 134,
+  "DPS_AF": 70,
+  "SPD_ABS": 376,
+  "procs/charges": 179,
+  "Type_Damage": 115,
+  "Item_Type": 11
+ },
+ "rows with a speed fix": 376,
+ "speed fix deltas (ours - live, s)": [
+  [
+   0.8,
+   159
+  ],
+  [
+   0.2,
+   81
+  ],
+  [
+   1.0,
+   80
+  ],
+  [
+   -0.2,
+   8
+  ],
+  [
+   0.3,
+   5
+  ],
+  [
+   -0.7,
+   4
+  ],
+  [
+   0.7,
+   4
+  ],
+  [
+   -0.4,
+   3
+  ],
+  [
+   -0.3,
+   3
+  ],
+  [
+   -1.5,
+   3
+  ],
+  [
+   1.4,
+   3
+  ],
+  [
+   -0.5,
+   2
+  ]
+ ],
+ "held back": {
+  "DPS far from ours: other level version, whole row left": 123,
+  "row matched by more than one live item (realm versions): left": 24,
+  "Death Knight test gear (custom class)": 8,
+  "Bountycraft products": 10,
+  "Atlas orb gear (own system, Atlas stats)": 57,
+  "Champion weapons (owner rule: no CL-unlocked bonuses; set by the champion pass)": 171,
+  "crafted 1.130 recipes": 1
+ },
+ "model fixes (optional patch)": 2736,
+ "drops: LootOTD rows": 164,
+ "drops: LootTemplate rows": 162,
+ "drops: MobXLootTemplate rows": 16,
+ "drops: monsters": 169,
+ "store items": 1669,
+ "quest items": 541,
+ "spells referenced (800000+id)": 299,
+ "spells referenced that the world lacks today": 156,
+ "unsure": {
+  "live DPS N vs ours N: another level version or a different item of the": 123,
+  "one row matched by several live items": 24,
+  "object type differs": 14,
+  "not changed: Death Knight test gear": 8,
+  "not changed: Bountycraft products": 10,
+  "not changed: Atlas orb gear": 57,
+  "not changed: Champion weapons": 171,
+  "not changed: crafted N recipes": 1,
+  "damage type Type_Damage N Thrust never seen on live Blades": 8,
+  "damage type Type_Damage N Thrust never seen on live Fist Wraps": 2,
+  "damage type Type_Damage N Slash never seen on live Blunt": 2,
+  "damage type Type_Damage N Crush never seen on live Sword": 7,
+  "damage type Type_Damage N Thrust never seen on live Sword": 1,
+  "damage type Type_Damage N Crush never seen on live Slash": 2,
+  "damage type Type_Damage N Slash never seen on live Staff": 2,
+  "damage type Type_Damage N Slash never seen on live Crush": 2,
+  "damage type Type_Damage N Slash never seen on live Hammer": 3,
+  "damage type Type_Damage N Crush never seen on live Blades": 1,
+  "damage type Type_Damage N Thrust never seen on live Scythe": 1
+ },
+ "art problems (live models)": 0,
+ "art problems (existing weapon/ammo rows)": 1
+}

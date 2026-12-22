@@ -1,0 +1,249 @@
+{
+ "zone": "Wolak's Crucible",
+ "floor_points": 437,
+ "spots": 88,
+ "spawns": 25,
+ "bosses": [
+  "Forgemaster Wolak"
+ ],
+ "unplaced": [
+  "Glashtin L'il Gob",
+  "Weak Gargoyle",
+  "Glashtin Odolt'gob",
+  "Soft Gargoyle",
+  "Young Gargoyle",
+  "Aged Gargoyle",
+  "Apprentice Hagnash",
+  "Apprentice Jugdish"
+ ],
+ "deepest_walk": 16115,
+ "spawn_list": [
+  {
+   "name": "Glashtin Whelp",
+   "at": [
+    33297,
+    37133,
+    16415
+   ],
+   "walk": 313
+  },
+  {
+   "name": "Glashtin Whelp",
+   "at": [
+    33600,
+    36288,
+    16380
+   ],
+   "walk": 639
+  },
+  {
+   "name": "Glashtin Whelp",
+   "at": [
+    33600,
+    34944,
+    16204
+   ],
+   "walk": 1986
+  },
+  {
+   "name": "Glashtin Whelp",
+   "at": [
+    33024,
+    34944,
+    15993
+   ],
+   "walk": 3111
+  },
+  {
+   "name": "Glashtin Gob'teen",
+   "at": [
+    33600,
+    33024,
+    15993
+   ],
+   "walk": 3929
+  },
+  {
+   "name": "Glashtin Gob'teen",
+   "at": [
+    31783,
+    34781,
+    16101
+   ],
+   "walk": 4381
+  },
+  {
+   "name": "Glashtin Gob'teen",
+   "at": [
+    32064,
+    36096,
+    16077
+   ],
+   "walk": 4755
+  },
+  {
+   "name": "Glashtin Gob'teen",
+   "at": [
+    32858,
+    31796,
+    16028
+   ],
+   "walk": 5353
+  },
+  {
+   "name": "Glashtin Stikko",
+   "at": [
+    32256,
+    31680,
+    15995
+   ],
+   "walk": 5913
+  },
+  {
+   "name": "Glashtin Stikko",
+   "at": [
+    30528,
+    36864,
+    16670
+   ],
+   "walk": 6503
+  },
+  {
+   "name": "Glashtin Stikko",
+   "at": [
+    31872,
+    31872,
+    16206
+   ],
+   "walk": 6839
+  },
+  {
+   "name": "Glashtin Stikko",
+   "at": [
+    30528,
+    37440,
+    16777
+   ],
+   "walk": 7042
+  },
+  {
+   "name": "Glashtin Ozzozzin",
+   "at": [
+    30858,
+    37712,
+    16738
+   ],
+   "walk": 7424
+  },
+  {
+   "name": "Glashtin Ozzozzin",
+   "at": [
+    30528,
+    34944,
+    16735
+   ],
+   "walk": 7687
+  },
+  {
+   "name": "Glashtin Ozzozzin",
+   "at": [
+    30845,
+    34666,
+    16735
+   ],
+   "walk": 8002
+  },
+  {
+   "name": "Glashtin Ozzozzin",
+   "at": [
+    32064,
+    29952,
+    16382
+   ],
+   "walk": 8773
+  },
+  {
+   "name": "Glashtin Mojobo",
+   "at": [
+    31872,
+    28608,
+    15993
+   ],
+   "walk": 10414
+  },
+  {
+   "name": "Glashtin Mojobo",
+   "at": [
+    31872,
+    27648,
+    15961
+   ],
+   "walk": 11106
+  },
+  {
+   "name": "Glashtin Mojobo",
+   "at": [
+    30912,
+    29184,
+    15998
+   ],
+   "walk": 11534
+  },
+  {
+   "name": "Glashtin Mojobo",
+   "at": [
+    30295,
+    28839,
+    16028
+   ],
+   "walk": 12070
+  },
+  {
+   "name": "Hardened Gargoyle",
+   "at": [
+    30528,
+    27456,
+    15993
+   ],
+   "walk": 13030
+  },
+  {
+   "name": "Hardened Gargoyle",
+   "at": [
+    29376,
+    27456,
+    15961
+   ],
+   "walk": 13678
+  },
+  {
+   "name": "Hardened Gargoyle",
+   "at": [
+    28800,
+    27264,
+    15961
+   ],
+   "walk": 14295
+  },
+  {
+   "name": "Hardened Gargoyle",
+   "at": [
+    31488,
+    26112,
+    16392
+   ],
+   "walk": 15149
+  },
+  {
+   "name": "Forgemaster Wolak",
+   "boss": true,
+   "level": 27,
+   "at": [
+    32426,
+    26256,
+    16361
+   ],
+   "walk": 16115
+  }
+ ]
+}

@@ -2914,6 +2914,34 @@ namespace DOL.GS
 		}
 
 		/// <summary>
+		/// The lowest level any spell line teaches this spell at, or 0 when no line has it.
+		/// DR-548: the spell index holds every spell at level 1, so a tooltip delve needs this to show the real level.
+		/// </summary>
+		public static int GetLowestSpellLineLevel(int spellID)
+		{
+			int lowest = 0;
+			m_syncLockUpdates.EnterReadLock();
+
+			try
+			{
+				foreach (List<Spell> spells in m_lineSpells.Values)
+				{
+					foreach (Spell spell in spells)
+					{
+						if (spell != null && spell.ID == spellID && (lowest == 0 || spell.Level < lowest))
+							lowest = spell.Level;
+					}
+				}
+			}
+			finally
+			{
+				m_syncLockUpdates.ExitReadLock();
+			}
+
+			return lowest;
+		}
+
+		/// <summary>
 		/// Will attempt to find either in the spell line given or in the list of all spells
 		/// </summary>
 		/// <param name="spellID"></param>

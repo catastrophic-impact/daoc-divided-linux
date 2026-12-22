@@ -1,0 +1,21 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-05T12:42:38.494750+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ServerProperty",
+   "key": "theurgist_pet_cap",
+   "op": "update",
+   "before": {
+    "Value": "0",
+    "Description": "Classic 1.65 behavior: no post-1.90 hard numeric Theurgist pet cap; normal power, cast time, target and lifetime rules remain authoritative."
+   },
+   "after": {
+    "Value": "12",
+    "Description": "Maximum Theurgist pets out at once; live 1.125 cut 16 to 12. 0 = uncapped (classic 1.65)."
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

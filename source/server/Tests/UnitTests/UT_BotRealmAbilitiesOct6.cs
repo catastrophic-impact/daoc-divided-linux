@@ -87,6 +87,23 @@ namespace DOL.UnitTests
             Assert.That(plan["AtlasOF_MasteryOfPain"], Is.EqualTo(1));
         }
 
+        [Test]
+        public void StormforgedBuysItsOwnMasteryOfMageryAtTheSameBuildStep()
+        {
+            var shared = Catalog("AugAcuity", "AugCon", "MasteryOfMagery", "WildPower", "Toughness");
+            var own = shared.ToDictionary(p => p.Key == "AtlasOF_MasteryOfMagery" ? SovereignMasteryOfMagery : p.Key, p => p.Value);
+            foreach (int points in new[] { 2, 4, 8, 15, 30 })
+            {
+                var expected = Plan(shared, Archetype.Caster, 64, points, Cost);
+                var plan = Plan(own, Archetype.Caster, 64, points, Cost);
+                Assert.That(plan.ToDictionary(p => p.Key == SovereignMasteryOfMagery ? "AtlasOF_MasteryOfMagery" : p.Key, p => p.Value),
+                    Is.EquivalentTo(expected), $"{points} points");
+            }
+            Assert.That(Plan(own, Archetype.Caster, 64, 30, Cost).ContainsKey(SovereignMasteryOfMagery), Is.True);
+            Assert.That(Plan(shared, Archetype.Caster, 64, 30, Cost).ContainsKey("AtlasOF_MasteryOfMagery"), Is.True);
+            Assert.That(StepKey("AtlasOF_MasteryOfMagery", shared), Is.EqualTo("AtlasOF_MasteryOfMagery"));
+        }
+
         [TestCase(5, 0, ExpectedResult = 0)]
         [TestCase(20, 0, ExpectedResult = 1)]
         [TestCase(50, 23, ExpectedResult = 23)]

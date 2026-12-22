@@ -1,0 +1,2649 @@
+{
+ "skipped_stores": {
+  "internal test store": [
+   "Albion Tester Armor lvl 47 armor",
+   "Albion Tester Armor, lvl 40",
+   "Albion Tester Weapons, lvl 46",
+   "Hibernia Tester Weapons lvl 48",
+   "Hibernian Tester Armor lvl 39",
+   "Hibernian Tester Armor lvl 48",
+   "Mauler Test Store",
+   "Midgard Tester Armor lvl 40",
+   "Midgard Tester Armor lvl 47",
+   "Midgard Tester Weapons lvl 47",
+   "TL Room - ML 10 Cloak & Belt",
+   "TL Test Room - Alb Leather & Studde",
+   "TL Test Room - Albion Belt & Wrist",
+   "TL Test Room - Albion Chain",
+   "TL Test Room - Albion Cloak & Ring",
+   "TL Test Room - Albion Cloth",
+   "TL Test Room - Albion Crush",
+   "TL Test Room - Albion Gem & Neck",
+   "TL Test Room - Albion Plate & Misc",
+   "TL Test Room - Albion Slash",
+   "TL Test Room - Albion Thrust",
+   "TL Test Room - Hibernia Belt & Wris",
+   "TL Test Room - Hibernia Cloak & Rin",
+   "TL Test Room - Hibernia Cloth",
+   "TL Test Room - Hibernia Crush",
+   "TL Test Room - Hibernia Gem & Neck",
+   "TL Test Room - Hibernia Leather",
+   "TL Test Room - Hibernia Reinforced",
+   "TL Test Room - Hibernia Scale",
+   "TL Test Room - Hibernia Slash",
+   "TL Test Room - Hibernia Thrust",
+   "TL Test Room - Midgard Belt & Wrist",
+   "TL Test Room - Midgard Chain",
+   "TL Test Room - Midgard Cloak & Ring",
+   "TL Test Room - Midgard Cloth",
+   "TL Test Room - Midgard Crush",
+   "TL Test Room - Midgard Gem & Misc",
+   "TL Test Room - Midgard Leather",
+   "TL Test Room - Midgard Slash",
+   "TL Test Room - Midgard Studded",
+   "TL Test Room - Midgard Thrust",
+   "TL room scrolls & mythirians",
+   "TL tradeskill quest rewards"
+  ],
+  "CL15 blood weapons (owner: custom, keep as they are)": [
+   "CL15 Blood Weapons1 ALB",
+   "CL15 Blood Weapons1 HIB",
+   "CL15 Blood Weapons1 MID",
+   "CL15 Blood Weapons2 ALB",
+   "CL15 Blood Weapons2 HIB",
+   "CL15 Blood Weapons2 MID",
+   "CL15 Blood Weapons3 MID",
+   "Merchant Blood Weapons1 HIB",
+   "Merchant Blood Weapons1 MID",
+   "Merchant Blood Weapons2 ALB",
+   "Merchant Blood Weapons2 HIB",
+   "Merchant Blood Weapons2 MID",
+   "Merchant Blood Weapons3 MID",
+   "Merchant DF Blood Weapons1 ALB"
+  ]
+ },
+ "unclassified": [],
+ "left_out": {
+  "dragon gear already sold (merchant pass or world)": [
+   [
+    "dragon_alb",
+    "Diamond_Spiked_Vest",
+    "Diamond Spiked Vest"
+   ],
+   [
+    "dragon_alb",
+    "Dragonscale_Buckler",
+    "Dragonscale Buckler"
+   ],
+   [
+    "dragon_alb",
+    "Defender_of_Scorched_Dreams",
+    "Defender of Scorched Dreams"
+   ],
+   [
+    "dragon_alb",
+    "Dragonflame_Protector",
+    "Dragonflame Protector"
+   ],
+   [
+    "dragon_alb",
+    "Robes_of_the_Magus",
+    "Robes of the Magus"
+   ],
+   [
+    "dragon_alb",
+    "Ageless_Fluted_Protector",
+    "Ageless Fluted Protector"
+   ],
+   [
+    "dragon_alb",
+    "Timeless_Indigo_Mail",
+    "Timeless Indigo Mail"
+   ],
+   [
+    "dragon_alb",
+    "Ensorcelled Robes of Severity",
+    "Ensorcelled Robes of Severity"
+   ],
+   [
+    "dragon_alb",
+    "Archaic_Assassin_Vest",
+    "Archaic Assassin's Vest"
+   ],
+   [
+    "dragon_alb",
+    "Cloth_Cap_Alb",
+    "Cloth Cap"
+   ],
+   [
+    "dragon_alb",
+    "Ancient_Indigo_Mail",
+    "Ancient Indigo Mail"
+   ],
+   [
+    "dragon_alb",
+    "Soot_Covered_Vest",
+    "Soot Covered Vest"
+   ],
+   [
+    "dragon_alb",
+    "Charred Dragonscale Chain Boots",
+    "Charred Dragonscale Chain Boots"
+   ],
+   [
+    "dragon_alb",
+    "Diamond_Spiked_Vest",
+    "Diamond Spiked Vest"
+   ],
+   [
+    "dragon_alb",
+    "Dragonscale_Buckler",
+    "Dragonscale Buckler"
+   ],
+   [
+    "dragon_alb",
+    "Defender_of_Scorched_Dreams",
+    "Defender of Scorched Dreams"
+   ],
+   [
+    "dragon_alb",
+    "Dragonflame_Protector",
+    "Dragonflame Protector"
+   ],
+   [
+    "dragon_alb",
+    "Robes_of_the_Magus",
+    "Robes of the Magus"
+   ],
+   [
+    "dragon_alb",
+    "Ageless_Fluted_Protector",
+    "Ageless Fluted Protector"
+   ],
+   [
+    "dragon_alb",
+    "Timeless_Indigo_Mail",
+    "Timeless Indigo Mail"
+   ],
+   [
+    "dragon_alb",
+    "Archaic_Assassin_Vest",
+    "Archaic Assassin's Vest"
+   ],
+   [
+    "dragon_alb",
+    "Cloth_Cap_Alb",
+    "Cloth Cap"
+   ],
+   [
+    "dragon_alb",
+    "Ancient_Indigo_Mail",
+    "Ancient Indigo Mail"
+   ],
+   [
+    "dragon_alb",
+    "Soot_Covered_Vest",
+    "Soot Covered Vest"
+   ],
+   [
+    "dragon_alb",
+    "Charred Dragonscale Chain Boots",
+    "Charred Dragonscale Chain Boots"
+   ],
+   [
+    "dragon_alb",
+    "Magma_Imbued_Cloak",
+    "Magma Imbued Cloak"
+   ],
+   [
+    "dragon_alb",
+    "Band_of_Eldspar",
+    "Band of Eldspar"
+   ],
+   [
+    "dragon_alb",
+    "Belt_of_Granite_Enhancement",
+    "Belt of Granite Enhancement"
+   ],
+   [
+    "dragon_alb",
+    "Opposition_Pin",
+    "Opposition Pin"
+   ],
+   [
+    "dragon_alb",
+    "Belt_of_the_Protector",
+    "Belt of the Protector"
+   ],
+   [
+    "dragon_alb",
+    "Band of Ircon",
+    "Band of Ircon"
+   ],
+   [
+    "dragon_alb",
+    "Ring_of_Granite_Enhancement",
+    "Ring of Granite Enhancement"
+   ],
+   [
+    "dragon_alb",
+    "Stonewatch_Bracer",
+    "Stonewatch Bracer"
+   ],
+   [
+    "dragon_alb",
+    "Potent_Deathwatcher_Chain",
+    "Potent Deathwatcher Chain"
+   ],
+   [
+    "dragon_alb",
+    "Soulbinder's_Belt",
+    "Soulbinder's Belt"
+   ],
+   [
+    "dragon_alb",
+    "Ring of the Granite",
+    "Ring of the Granite"
+   ],
+   [
+    "dragon_alb",
+    "Ring_of_the_Pumice",
+    "Ring of the Pumice"
+   ],
+   [
+    "dragon_alb",
+    "Ring_of_the_Obsidian",
+    "Ring of the Obsidian"
+   ],
+   [
+    "dragon_alb",
+    "Cloak_of_Intrigue",
+    "Cloak of Intrigue"
+   ],
+   [
+    "dragon_alb",
+    "Cloak_of_the_Maelstrom",
+    "Cloak of the Maelstrom"
+   ],
+   [
+    "dragon_alb",
+    "Cloak_of_the_Earth",
+    "Cloak of the Earth"
+   ],
+   [
+    "dragon_alb",
+    "Cape_of_the_Devout",
+    "Cape of the Devout"
+   ],
+   [
+    "dragon_alb",
+    "Bracer of Arcane Vigor",
+    "Bracer of Arcane Vigor"
+   ],
+   [
+    "dragon_alb",
+    "Bracer of Arcane Commands",
+    "Bracer of Arcane Commands"
+   ],
+   [
+    "dragon_alb",
+    "Ring_of_Arcane_Strength",
+    "Ring of Arcane Strength"
+   ],
+   [
+    "dragon_alb",
+    "Ring_of_Arcane_Gestures",
+    "Ring of Arcane Gestures"
+   ],
+   [
+    "dragon_alb",
+    "Magma_Imbued_Cloak",
+    "Magma Imbued Cloak"
+   ],
+   [
+    "dragon_alb",
+    "Band_of_Eldspar",
+    "Band of Eldspar"
+   ],
+   [
+    "dragon_alb",
+    "Belt_of_Granite_Enhancement",
+    "Belt of Granite Enhancement"
+   ],
+   [
+    "dragon_alb",
+    "Opposition_Pin",
+    "Opposition Pin"
+   ],
+   [
+    "dragon_alb",
+    "Belt_of_the_Protector",
+    "Belt of the Protector"
+   ],
+   [
+    "dragon_alb",
+    "Band of Ircon",
+    "Band of Ircon"
+   ],
+   [
+    "dragon_alb",
+    "Ring_of_Granite_Enhancement",
+    "Ring of Granite Enhancement"
+   ],
+   [
+    "dragon_alb",
+    "Stonewatch_Bracer",
+    "Stonewatch Bracer"
+   ],
+   [
+    "dragon_alb",
+    "Potent_Deathwatcher_Chain",
+    "Potent Deathwatcher Chain"
+   ],
+   [
+    "dragon_alb",
+    "Soulbinder's_Belt",
+    "Soulbinder's Belt"
+   ],
+   [
+    "dragon_alb",
+    "Ring of the Granite",
+    "Ring of the Granite"
+   ],
+   [
+    "dragon_alb",
+    "Ring_of_the_Pumice",
+    "Ring of the Pumice"
+   ],
+   [
+    "dragon_alb",
+    "Ring_of_the_Obsidian",
+    "Ring of the Obsidian"
+   ],
+   [
+    "dragon_alb",
+    "Cloak_of_Intrigue",
+    "Cloak of Intrigue"
+   ],
+   [
+    "dragon_alb",
+    "Cloak_of_the_Maelstrom",
+    "Cloak of the Maelstrom"
+   ],
+   [
+    "dragon_alb",
+    "Cloak_of_the_Earth",
+    "Cloak of the Earth"
+   ],
+   [
+    "dragon_alb",
+    "Cape_of_the_Devout",
+    "Cape of the Devout"
+   ],
+   [
+    "dragon_alb",
+    "Bracer of Arcane Vigor",
+    "Bracer of Arcane Vigor"
+   ],
+   [
+    "dragon_alb",
+    "Bracer of Arcane Commands",
+    "Bracer of Arcane Commands"
+   ],
+   [
+    "dragon_alb",
+    "Ring_of_Arcane_Strength",
+    "Ring of Arcane Strength"
+   ],
+   [
+    "dragon_alb",
+    "Ring_of_Arcane_Gestures",
+    "Ring of Arcane Gestures"
+   ],
+   [
+    "dragon_alb",
+    "Staff_of_Perfect_Incantation",
+    "Staff of Perfect Incantation"
+   ],
+   [
+    "dragon_alb",
+    "Dark_Knights_Fury",
+    "Dark Knight's Fury"
+   ],
+   [
+    "dragon_alb",
+    "Dragonfire",
+    "Dragonfire"
+   ],
+   [
+    "dragon_alb",
+    "Fallen_Soldier's_Rage",
+    "Fallen Soldier's Rage"
+   ],
+   [
+    "dragon_alb",
+    "Fine_Steel_Long_Sword_Alb",
+    "Fine Steel Long Sword"
+   ],
+   [
+    "dragon_alb",
+    "Bloodstained_War_Hammer",
+    "Bloodstained War Hammer"
+   ],
+   [
+    "dragon_alb",
+    "Virulent_Soul_Sapper",
+    "Virulent Soul Sapper"
+   ],
+   [
+    "dragon_alb",
+    "Ensorcelled Staff of Severity",
+    "Ensorcelled Staff of Severity"
+   ],
+   [
+    "dragon_alb",
+    "Golestandt`s Fire",
+    "Golestandt's Fire"
+   ],
+   [
+    "dragon_alb",
+    "Flamecrusher_Gauntlets",
+    "Flamecrusher Gauntlets"
+   ],
+   [
+    "dragon_alb",
+    "Dragon_Knights_Flame",
+    "Dragon Knight's Flame"
+   ],
+   [
+    "dragon_alb",
+    "Golestandts_Tooth",
+    "Golestandt's Tooth"
+   ],
+   [
+    "dragon_alb",
+    "Staff_of_Perfect_Incantation",
+    "Staff of Perfect Incantation"
+   ],
+   [
+    "dragon_alb",
+    "Dark_Knights_Fury",
+    "Dark Knight's Fury"
+   ],
+   [
+    "dragon_alb",
+    "Fallen_Soldiers_Rage",
+    "Fallen Soldier's Rage"
+   ],
+   [
+    "dragon_alb",
+    "Bloodstained_War_Hammer",
+    "Bloodstained War Hammer"
+   ],
+   [
+    "dragon_alb",
+    "Ensorcelled_Staff_of_Severity",
+    "Ensorcelled Staff of Severity"
+   ],
+   [
+    "dragon_alb",
+    "Golestandt`s Fire",
+    "Golestandt's Fire"
+   ],
+   [
+    "dragon_alb",
+    "Flamecrusher_Gauntlets",
+    "Flamecrusher Gauntlets"
+   ],
+   [
+    "dragon_alb",
+    "Golestandts_Tooth",
+    "Golestandt's Tooth"
+   ],
+   [
+    "dragon_hib",
+    "Shield_of_Tornadic_Fury",
+    "Shield of Tornadic Fury"
+   ],
+   [
+    "dragon_hib",
+    "Protector_of_Weary_Souls",
+    "Protector of Weary Souls"
+   ],
+   [
+    "dragon_hib",
+    "3_Black_Velvet-lined_Armguards",
+    "Black Velvet-lined Armguards"
+   ],
+   [
+    "dragon_hib",
+    "3_Blue_Suede_Boots",
+    "Blue Suede Boots"
+   ],
+   [
+    "dragon_hib",
+    "3_Semi-Ethereal_Robe",
+    "Semi-ethereal Robe"
+   ],
+   [
+    "dragon_hib",
+    "3_Vest_of_The_Veil_Warder",
+    "Vest of the Veil Warder"
+   ],
+   [
+    "dragon_hib",
+    "3_Jerkin_of_the_Ghostly_Soul",
+    "Jerkin of the Ghostly Soul "
+   ],
+   [
+    "dragon_hib",
+    "3_Gauntlets_of_the_Veil",
+    "Gauntlets of the Veil"
+   ],
+   [
+    "dragon_hib",
+    "3_Cloth_Cap",
+    "Cloth Cap"
+   ],
+   [
+    "dragon_hib",
+    "3_Netherworldly_Scale_Hauberk",
+    "Netherworldly Scale Hauberk"
+   ],
+   [
+    "dragon_hib",
+    "Shield_of_Tornadic_Fury",
+    "Shield of Tornadic Fury"
+   ],
+   [
+    "dragon_hib",
+    "Protector_of_Weary_Souls",
+    "Protector of Weary Souls"
+   ],
+   [
+    "dragon_hib",
+    "3_Black_Velvet-lined_Armguards",
+    "Black Velvet-lined Armguards"
+   ],
+   [
+    "dragon_hib",
+    "3_Blue_Suede_Boots",
+    "Blue Suede Boots"
+   ],
+   [
+    "dragon_hib",
+    "3_Semi-Ethereal_Robe",
+    "Semi-ethereal Robe"
+   ],
+   [
+    "dragon_hib",
+    "3_Vest_of_The_Veil_Warder",
+    "Vest of the Veil Warder"
+   ],
+   [
+    "dragon_hib",
+    "3_Jerkin_of_the_Ghostly_Soul",
+    "Jerkin of the Ghostly Soul "
+   ],
+   [
+    "dragon_hib",
+    "3_Gauntlets_of_the_Veil",
+    "Gauntlets of the Veil"
+   ],
+   [
+    "dragon_hib",
+    "3_Cloth_Cap",
+    "Cloth Cap"
+   ],
+   [
+    "dragon_hib",
+    "3_Netherworldly_Scale_Hauberk",
+    "Netherworldly Scale Hauberk"
+   ],
+   [
+    "dragon_hib",
+    "Belt_of_the_Protector",
+    "Belt of the Protector"
+   ],
+   [
+    "dragon_hib",
+    "Glimmer_Spirit_Band",
+    "Glimmer Spirit Band"
+   ],
+   [
+    "dragon_hib",
+    "Shadowstrike_Ring",
+    "Shadowstrike Ring"
+   ],
+   [
+    "dragon_hib",
+    "Glimmer_Striker_Ring",
+    "Glimmer Striker Ring"
+   ],
+   [
+    "dragon_hib",
+    "Deathshadow_Bracer",
+    "Deathshadow Bracer"
+   ],
+   [
+    "dragon_hib",
+    "Warshadow_Bracer",
+    "Warshadow Bracer"
+   ],
+   [
+    "dragon_hib",
+    "Glimmershade_Bracer",
+    "Glimmershade Bracer"
+   ],
+   [
+    "dragon_hib",
+    "Potent_Deathwatcher_Chain",
+    "Potent Deathwatcher Chain"
+   ],
+   [
+    "dragon_hib",
+    "Soulbinder's_Belt",
+    "Soulbinder's Belt"
+   ],
+   [
+    "dragon_hib",
+    "Fiosrach_Sgath_Bracer",
+    "Fiosrach Sgath Bracer"
+   ],
+   [
+    "dragon_hib",
+    "Fairich_Sgath_Bracer",
+    "Fairich Sgath Bracer"
+   ],
+   [
+    "dragon_hib",
+    "Ring_of_Tarkaoz",
+    "Ring of Tarka'oz"
+   ],
+   [
+    "dragon_hib",
+    "Belt_of_the_Protector",
+    "Belt of the Protector"
+   ],
+   [
+    "dragon_hib",
+    "Glimmer_Spirit_Band",
+    "Glimmer Spirit Band"
+   ],
+   [
+    "dragon_hib",
+    "Shadowstrike_Ring",
+    "Shadowstrike Ring"
+   ],
+   [
+    "dragon_hib",
+    "Glimmer_Striker_Ring",
+    "Glimmer Striker Ring"
+   ],
+   [
+    "dragon_hib",
+    "Deathshadow_Bracer",
+    "Deathshadow Bracer"
+   ],
+   [
+    "dragon_hib",
+    "Warshadow_Bracer",
+    "Warshadow Bracer"
+   ],
+   [
+    "dragon_hib",
+    "Glimmershade_Bracer",
+    "Glimmershade Bracer"
+   ],
+   [
+    "dragon_hib",
+    "Potent_Deathwatcher_Chain",
+    "Potent Deathwatcher Chain"
+   ],
+   [
+    "dragon_hib",
+    "Soulbinder's_Belt",
+    "Soulbinder's Belt"
+   ],
+   [
+    "dragon_hib",
+    "Fiosrach_Sgath_Bracer",
+    "Fiosrach Sgath Bracer"
+   ],
+   [
+    "dragon_hib",
+    "Fairich_Sgath_Bracer",
+    "Fairich Sgath Bracer"
+   ],
+   [
+    "dragon_hib",
+    "Ring_of_Tarkaoz",
+    "Ring of Tarka'oz"
+   ],
+   [
+    "dragon_hib",
+    "3_Bruadar_Speal",
+    "Bruadar Speal"
+   ],
+   [
+    "dragon_hib",
+    "3_Destroyer_of_Dreams",
+    "Destroyer of Dreams"
+   ],
+   [
+    "dragon_hib",
+    "Fine_Steel_Long_Sword_Hib",
+    "Fine Steel Long Sword"
+   ],
+   [
+    "dragon_hib",
+    "Soul_Glimmer",
+    "Soul Glimmer"
+   ],
+   [
+    "dragon_hib",
+    "Gloom_Warder's_Spear",
+    "Gloom Warder's Spear"
+   ],
+   [
+    "dragon_hib",
+    "3_Ghostly_Great_Falcata",
+    "Ghostly Great Falcata"
+   ],
+   [
+    "dragon_hib",
+    "3_Bruadar_Speal",
+    "Bruadar Speal"
+   ],
+   [
+    "dragon_hib",
+    "Gloom_Warder's_Spear",
+    "Gloom Warder's Spear"
+   ],
+   [
+    "dragon_mid",
+    "Vest_of_the_Pack",
+    "Vest of the Pack"
+   ],
+   [
+    "dragon_mid",
+    "Royal Dragonslayer`s Gloves",
+    "Royal Dragonslayer's Gloves"
+   ],
+   [
+    "dragon_mid",
+    "Arcane_Assassins_Leggings",
+    "Arcane Assassin's Leggings"
+   ],
+   [
+    "dragon_mid",
+    "Brutish_Brawler's_Armguards",
+    "Brutish Brawler's Armguards"
+   ],
+   [
+    "dragon_mid",
+    "Ensorcelled_Draconic_Shield",
+    "Ensorcelled Draconic Shield"
+   ],
+   [
+    "dragon_mid",
+    "Bewitched_Draconic_Shield",
+    "Bewitched Draconic Shield"
+   ],
+   [
+    "dragon_mid",
+    "Runed_Asgardian_Vest",
+    "Runed Asgardian Vest"
+   ],
+   [
+    "dragon_mid",
+    "Lost_Hauberk_of_Valhalla",
+    "Lost Hauberk of Valhalla"
+   ],
+   [
+    "dragon_mid",
+    "Runed_Saga_Etched_Shield",
+    "Runed Saga Etched Shield"
+   ],
+   [
+    "dragon_mid",
+    "Bearman_Battle_Gauntlets",
+    "Bearman Battle Gauntlets"
+   ],
+   [
+    "dragon_mid",
+    "2_Cloth_Cap",
+    "Cloth Cap"
+   ],
+   [
+    "dragon_mid",
+    "Frozen Dragonscale Chain Boots",
+    "Frozen Dragonscale Chain Boots"
+   ],
+   [
+    "dragon_mid",
+    "Vest_of_the_Pack",
+    "Vest of the Pack"
+   ],
+   [
+    "dragon_mid",
+    "Royal Dragonslayer`s Gloves",
+    "Royal Dragonslayer's Gloves"
+   ],
+   [
+    "dragon_mid",
+    "Arcane_Assassins_Leggings",
+    "Arcane Assassin's Leggings"
+   ],
+   [
+    "dragon_mid",
+    "Brutish_Brawler's_Armguards",
+    "Brutish Brawler's Armguards"
+   ],
+   [
+    "dragon_mid",
+    "Ensorcelled_Draconic_Shield",
+    "Ensorcelled Draconic Shield"
+   ],
+   [
+    "dragon_mid",
+    "Bewitched_Draconic_Shield",
+    "Bewitched Draconic Shield"
+   ],
+   [
+    "dragon_mid",
+    "Runed_Asgardian_Vest",
+    "Runed Asgardian Vest"
+   ],
+   [
+    "dragon_mid",
+    "Lost_Hauberk_of_Valhalla",
+    "Lost Hauberk of Valhalla"
+   ],
+   [
+    "dragon_mid",
+    "Runed_Saga_Etched_Shield",
+    "Runed Saga Etched Shield"
+   ],
+   [
+    "dragon_mid",
+    "Bearman_Battle_Gauntlets",
+    "Bearman Battle Gauntlets"
+   ],
+   [
+    "dragon_mid",
+    "2_Cloth_Cap",
+    "Cloth Cap"
+   ],
+   [
+    "dragon_mid",
+    "Frozen Dragonscale Chain Boots",
+    "Frozen Dragonscale Chain Boots"
+   ],
+   [
+    "dragon_mid",
+    "Belt_of_the_Protector",
+    "Belt of the Protector"
+   ],
+   [
+    "dragon_mid",
+    "Potent_Deathwatcher_Chain",
+    "Potent Deathwatcher Chain"
+   ],
+   [
+    "dragon_mid",
+    "Flame_Wrought_Cloak",
+    "Flame Wrought Cloak"
+   ],
+   [
+    "dragon_mid",
+    "Flame_Wrought_Ring",
+    "Flame Wrought Ring"
+   ],
+   [
+    "dragon_mid",
+    "Flame_Wrought_Belt",
+    "Flame Wrought Belt"
+   ],
+   [
+    "dragon_mid",
+    "Ring_of_the_Mindwall",
+    "Ring of the Mindwall"
+   ],
+   [
+    "dragon_mid",
+    "Soulbinder's_Belt",
+    "Soulbinder's Belt"
+   ],
+   [
+    "dragon_mid",
+    "Soulbound_Necklace",
+    "Soulbound Necklace"
+   ],
+   [
+    "dragon_mid",
+    "Bracer_of_Embodiment",
+    "Bracer of Embodiment"
+   ],
+   [
+    "dragon_mid",
+    "Cloak_of_the_Bloodwolf",
+    "Cloak of the Bloodwolf"
+   ],
+   [
+    "dragon_mid",
+    "Bloodbound_Book",
+    "Bloodbound Book"
+   ],
+   [
+    "dragon_mid",
+    "Bloodbound_Totem",
+    "Bloodbound Totem"
+   ],
+   [
+    "dragon_mid",
+    "Luminescent_Diamond_Necklace",
+    "Luminescent Diamond Necklace"
+   ],
+   [
+    "dragon_mid",
+    "Cloak_of_the_Vicious",
+    "Cloak of the Vicious"
+   ],
+   [
+    "dragon_mid",
+    "Cloak_of_the_Wicked",
+    "Cloak of the Wicked"
+   ],
+   [
+    "dragon_mid",
+    "Bracer_of_the_Blaze",
+    "Bracer of the Blaze"
+   ],
+   [
+    "dragon_mid",
+    "Bracer_of_Shattering",
+    "Bracer of Shattering"
+   ],
+   [
+    "dragon_mid",
+    "Wulfen-fur_Trimmed_Cloak",
+    "Wulfen-fur Trimmed Cloak"
+   ],
+   [
+    "dragon_mid",
+    "Dragonscale_Bracelet",
+    "Dragonscale Bracelet"
+   ],
+   [
+    "dragon_mid",
+    "Dragontooth",
+    "Dragontooth Bracelet"
+   ],
+   [
+    "dragon_mid",
+    "Belt_of_the_Protector",
+    "Belt of the Protector"
+   ],
+   [
+    "dragon_mid",
+    "Potent_Deathwatcher_Chain",
+    "Potent Deathwatcher Chain"
+   ],
+   [
+    "dragon_mid",
+    "Flame_Wrought_Cloak",
+    "Flame Wrought Cloak"
+   ],
+   [
+    "dragon_mid",
+    "Flame_Wrought_Ring",
+    "Flame Wrought Ring"
+   ],
+   [
+    "dragon_mid",
+    "Flame_Wrought_Belt",
+    "Flame Wrought Belt"
+   ],
+   [
+    "dragon_mid",
+    "Ring_of_the_Mindwall",
+    "Ring of the Mindwall"
+   ],
+   [
+    "dragon_mid",
+    "Soulbinder's_Belt",
+    "Soulbinder's Belt"
+   ],
+   [
+    "dragon_mid",
+    "Soulbound_Necklace",
+    "Soulbound Necklace"
+   ],
+   [
+    "dragon_mid",
+    "Bracer_of_Embodiment",
+    "Bracer of Embodiment"
+   ],
+   [
+    "dragon_mid",
+    "Cloak_of_the_Bloodwolf",
+    "Cloak of the Bloodwolf"
+   ],
+   [
+    "dragon_mid",
+    "Bloodbound_Book",
+    "Bloodbound Book"
+   ],
+   [
+    "dragon_mid",
+    "Bloodbound_Totem",
+    "Bloodbound Totem"
+   ],
+   [
+    "dragon_mid",
+    "Luminescent_Diamond_Necklace",
+    "Luminescent Diamond Necklace"
+   ],
+   [
+    "dragon_mid",
+    "Cloak_of_the_Vicious",
+    "Cloak of the Vicious"
+   ],
+   [
+    "dragon_mid",
+    "Cloak_of_the_Wicked",
+    "Cloak of the Wicked"
+   ],
+   [
+    "dragon_mid",
+    "Bracer_of_the_Blaze",
+    "Bracer of the Blaze"
+   ],
+   [
+    "dragon_mid",
+    "Bracer_of_Shattering",
+    "Bracer of Shattering"
+   ],
+   [
+    "dragon_mid",
+    "Wulfen-fur_Trimmed_Cloak",
+    "Wulfen-fur Trimmed Cloak"
+   ],
+   [
+    "dragon_mid",
+    "Dragonscale_Bracelet",
+    "Dragonscale Bracelet"
+   ],
+   [
+    "dragon_mid",
+    "Dragontooth",
+    "Dragontooth Bracelet"
+   ],
+   [
+    "dragon_mid",
+    "Long_Claw_of_the_Wulfen",
+    "Long Claw of the Wulfen"
+   ],
+   [
+    "dragon_mid",
+    "Paw_of_the_Wulfen",
+    "Paw of the Wulfen"
+   ],
+   [
+    "dragon_mid",
+    "Dragonfury",
+    "Dragonfury"
+   ],
+   [
+    "dragon_mid",
+    "Dragonstorm",
+    "Dragonstorm"
+   ],
+   [
+    "dragon_mid",
+    "Staff_of_Ageless_Power",
+    "Staff of Ageless Power"
+   ],
+   [
+    "dragon_mid",
+    "Frigid Swathe Cutter",
+    "Frigid Swathe Cutter"
+   ],
+   [
+    "dragon_mid",
+    "Fine_Steel_Long_Sword_Mid",
+    "Fine Steel Long Sword"
+   ],
+   [
+    "dragon_mid",
+    "Frigid Soul Quencher",
+    "Frigid Soul Quencher"
+   ],
+   [
+    "dragon_mid",
+    "Bloodfrost Battle Spear",
+    "Bloodfrost Battle Spear"
+   ],
+   [
+    "dragon_mid",
+    "Gjalpinulva`s Frost",
+    "Gjalpinulva's Frost"
+   ],
+   [
+    "dragon_mid",
+    "Icebreaker Gauntlets",
+    "Icebreaker Gauntlets"
+   ],
+   [
+    "dragon_mid",
+    "Frigid Soul Crusher",
+    "Frigid Soul Crusher"
+   ],
+   [
+    "dragon_mid",
+    "Gjalpinulva`s Claw",
+    "Gjalpinulva's Claw"
+   ],
+   [
+    "dragon_mid",
+    "Long_Claw_of_the_Wulfen",
+    "Long Claw of the Wulfen"
+   ],
+   [
+    "dragon_mid",
+    "Paw_of_the_Wulfen",
+    "Paw of the Wulfen"
+   ],
+   [
+    "dragon_mid",
+    "Dragonmight",
+    "Dragonmight"
+   ],
+   [
+    "dragon_mid",
+    "Dragonfang",
+    "Dragonfang"
+   ],
+   [
+    "dragon_mid",
+    "Staff_of_Ageless_Power",
+    "Staff of Ageless Power"
+   ],
+   [
+    "dragon_mid",
+    "Frigid Soul Quencher",
+    "Frigid Soul Quencher"
+   ],
+   [
+    "dragon_mid",
+    "Gjalpinulva`s Frost",
+    "Gjalpinulva's Frost"
+   ],
+   [
+    "dragon_mid",
+    "Dragonclaw",
+    "Dragonclaw"
+   ],
+   [
+    "dragon_mid",
+    "Icebreaker Gauntlets",
+    "Icebreaker Gauntlets"
+   ],
+   [
+    "dragon_mid",
+    "Staff of the Icesplinter",
+    "Staff of the Icesplinter"
+   ],
+   [
+    "dragon_mid",
+    "Frigid Soul Crusher",
+    "Frigid Soul Crusher"
+   ],
+   [
+    "dragon_mid",
+    "Gjalpinulva`s Claw",
+    "Gjalpinulva's Claw"
+   ]
+  ],
+  "other realm in list": [
+   [
+    "epic_hib",
+    52204,
+    "Exemplar's Mighty Cloak"
+   ],
+   [
+    "epic_hib",
+    52205,
+    "Exemplar's Adept Cloak"
+   ],
+   [
+    "epic_mid",
+    52204,
+    "Exemplar's Mighty Cloak"
+   ],
+   [
+    "epic_mid",
+    52205,
+    "Exemplar's Adept Cloak"
+   ],
+   [
+    "hero_lionsden_alb",
+    17044,
+    "Lion's Den Harp"
+   ]
+  ],
+  "already sold for another currency": [
+   [
+    "hallow_alb",
+    "bounty_hallowed_hammer_alb",
+    "Hallowed Hammer",
+    [
+     "DiamondSeal"
+    ]
+   ],
+   [
+    "hallow_alb",
+    "bounty_hallowed_sword_alb",
+    "Hallowed Sword",
+    [
+     "DiamondSeal"
+    ]
+   ],
+   [
+    "hallow_hib",
+    "bounty_hallowed_blade_hib",
+    "Hallowed Blade",
+    [
+     "DiamondSeal"
+    ]
+   ],
+   [
+    "hallow_hib",
+    "bounty_hallowed_sword_hib",
+    "Hallowed Sword",
+    [
+     "DiamondSeal"
+    ]
+   ],
+   [
+    "hallow_mid",
+    "bounty_hallowed_cleaver_mid",
+    "Hallowed Cleaver",
+    [
+     "DiamondSeal"
+    ]
+   ],
+   [
+    "hallow_mid",
+    "bounty_hallowed_hammer_mid",
+    "Hallowed Hammer",
+    [
+     "DiamondSeal"
+    ]
+   ],
+   [
+    "epic_dungeon_caersidi",
+    "Vigilant Oathbinder Warplate",
+    "Vigilant Oathbinder Warplate",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_caersidi",
+    "Defiled_Sanquine_Warplate",
+    "Defiled Sanquine Warplate",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_caersidi",
+    "1_Azure_Hauberk_of_Notes",
+    "Azure Hauberk of Notes",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_caersidi",
+    "Robe_of_Forebearance",
+    "Robe of Forebearance",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_caersidi",
+    "1_Celestial_Warchain_Hauberk",
+    "Celestial Warchain Hauberk",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_caersidi",
+    "Sanguine_Silk_Robe",
+    "Sanguine Silk Robe",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_caersidi",
+    "Sable Warlock`s Robe",
+    "Sable Warlock's Robe",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_caersidi",
+    "Royal Assassin`s Vest",
+    "Royal Assassin's Vest",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_caersidi",
+    "Azure Prayerbound Robe",
+    "Azure Prayerbound Robe",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_caersidi",
+    "Livid_Deceiver's_Warchain",
+    "Livid Deceiver's Warchain",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_caersidi",
+    "Shadowed Fatebinder`s Robe",
+    "Shadowed Fatebinder's Robe",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_caersidi",
+    "Defiled_Petulant_Robe",
+    "Defiled Petulant Robe",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_caersidi",
+    "Ebon Vanquishers Warchain",
+    "Ebon Vanquisher's Warchain",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_caersidi",
+    "Stone_Boned_Choker",
+    "Stone Boned Choker",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_caersidi",
+    "Medallion_of_Dark_Beauty",
+    "Medallion of Dark Beauty",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_caersidi",
+    "Shadow_Templar_Medallion",
+    "Shadow Templar Medallion",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_caersidi",
+    "Eloquent_Chain_Necklace",
+    "Eloquent Chain Necklace",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_caersidi",
+    "Medallion_of_Avoidance",
+    "Medallion of Avoidance",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_caersidi",
+    "Defiled_Cowl",
+    "Defiled Cowl",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_caersidi",
+    "Sanguine Cowl",
+    "Sanguine Cowl",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_caersidi",
+    "Unearthly_Cowl",
+    "Unearthly Cowl",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "robe_of_wailing_vines",
+    "Robe of Wailing Vines",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "Globule Covered Robe",
+    "Globule Covered Robe",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "Striated Blood Vine Robe",
+    "Striated Blood Vine Robe",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "Virulent_Sporite_Robe",
+    "Virulent Sporite Robe",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "Encrusted_Cave_Crystal_Jerkin",
+    "Encrusted Cave Crystal Jerkin",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "Primal_Spore_Covered_Chestplate",
+    "Primal Spore Covered Chestplate",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "bladed_crystal_chestplate",
+    "Bladed Crystal Chestplate",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "vine_covered_chestplate",
+    "Vine Covered Chestplate",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "galite_cave_chitin_chestplate",
+    "Galite Cave Chitin Chestplate",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "rigid_razorback_jerkin",
+    "Rigid Razorback Jerkin",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "Cured Blackthorn Vest",
+    "Cured Blackthorn Vest",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "Phosphorescent_Galite_Jerkin",
+    "Phosphorescent Galite Jerkin",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "Writhing Blackthorn Robe",
+    "Writhing Blackthorn Robe",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "Azure Incandescent Robe",
+    "Azure Incandescent Robe",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "Blackthorn_Pendant",
+    "Blackthorn Pendant",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "Dire_Vine_Choker",
+    "Dire Vine Choker",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "Pendant_of_Adroitness",
+    "Pendant of Adroitness",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "Olcasgean Root Harp",
+    "Olcasgean Root Harp",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "Olcasgean_Bark",
+    "Olcasgean Bark",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "Olcasgean_Moss_Cloak",
+    "Olcasgean Moss Cloak",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "Olcasgean_Warped_Branch",
+    "Olcasgean Warped Branch",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "Olcasgean_Barbed_Claw",
+    "Olcasgean Barbed Claw",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "Mace_of_the_Under_Forest",
+    "Mace of the Under Forest",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "2_Foe_Hammers_Vest",
+    "Foe Hammer's Vest",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "Tuscarian_Bloodforged_Hauberk",
+    "Tuscarian Bloodforged Hauberk",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "2_Ice_Shadow_Jerkin",
+    "Ice-shadow Jerkin",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "2_Wintery_Seekers_Vest",
+    "Wintery Seeker's Vest",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "Tuscarian_Monitor_Vest",
+    "Tuscarian Monitor Vest",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "2_Soul_Scarred_Vest",
+    "Soul-scarred Vest",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "Tuscarian_Oracle_Vest",
+    "Tuscarian Oracle Vest",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "Runed_Tuscarian_Vest",
+    "Runed Tuscarian Vest",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "2_Tuscarian_Clan_Vest",
+    "Tuscarian Clan Vest",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "Dragon-shadow_Vest",
+    "Dragon-shadow Vest",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "2_Tuscars_Bow",
+    "Tuscar's Bow",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "Tuscars_Runic_Grave",
+    "Tuscar's Runic Grave",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "2_Woven_Ice_Queen_Crown",
+    "Woven Ice Queen Crown",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "2_Shadowed_Ice_Queen_Crown",
+    "Shadowed Ice Queen Crown",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "2_Crystaline_Ice_Queen_Crown",
+    "Crystaline Ice Queen Crown",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "2_Barbed_Ice_Queen_Crown",
+    "Barbed Ice Queen Crown",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "2_Ice_Bone_Choker",
+    "Ice Bone Choker",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "2_Fervent_Defenders_Choker",
+    "Fervent Defender's Choker",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "2_Dire_Medallion",
+    "Dire Medallion",
+    [
+     "gold"
+    ]
+   ],
+   [
+    "aurulite_hib_40",
+    "Spellbound_Cobalt_Vest_hib",
+    "Spellbound Cobalt Vest",
+    [
+     "atlanteanglass"
+    ]
+   ],
+   [
+    "aurulite_hib_40",
+    "Spellbound_Cobalt_Robe_hib",
+    "Spellbound Cobalt Robe",
+    [
+     "atlanteanglass"
+    ]
+   ],
+   [
+    "aurulite_hib_40",
+    "Spellbound_Cobalt_Pants_hib",
+    "Spellbound Cobalt Pants",
+    [
+     "atlanteanglass"
+    ]
+   ],
+   [
+    "aurulite_hib_40",
+    "Spellbound_Cobalt_Sleeves_hib",
+    "Spellbound Cobalt Sleeves",
+    [
+     "atlanteanglass"
+    ]
+   ],
+   [
+    "aurulite_hib_40",
+    "Spellbound_Cobalt_Helm_hib",
+    "Spellbound Cobalt Helm",
+    [
+     "atlanteanglass"
+    ]
+   ],
+   [
+    "aurulite_hib_40",
+    "Spellbound_Cobalt_Boots_hib",
+    "Spellbound Cobalt Boots",
+    [
+     "atlanteanglass"
+    ]
+   ],
+   [
+    "aurulite_hib_40",
+    "Spellbound_Cobalt_Gloves_hib",
+    "Spellbound Cobalt Gloves",
+    [
+     "atlanteanglass"
+    ]
+   ],
+   [
+    "aurulite_hib_40",
+    "Spellbound_Cobalt_Tunic_hib",
+    "Spellbound Cobalt Tunic",
+    [
+     "atlanteanglass"
+    ]
+   ],
+   [
+    "aurulite_hib_40",
+    "Spellbound_Cobalt_Vest_Reinforce2_hib",
+    "Spellbound Cobalt Vest",
+    [
+     "atlanteanglass"
+    ]
+   ],
+   [
+    "aurulite_hib_40",
+    "Spellbound_Cobalt_Pants_Reinforce2_hib",
+    "Spellbound Cobalt Pants",
+    [
+     "atlanteanglass"
+    ]
+   ],
+   [
+    "aurulite_hib_40",
+    "Spellbound_Cobalt_Sleeves_Reinforce_hib",
+    "Spellbound Cobalt Sleeves",
+    [
+     "atlanteanglass"
+    ]
+   ],
+   [
+    "aurulite_hib_40",
+    "Spellbound_Cobalt_Helm_Reinforce_hib",
+    "Spellbound Cobalt Helm",
+    [
+     "atlanteanglass"
+    ]
+   ],
+   [
+    "aurulite_hib_40",
+    "Spellbound_Cobalt_Boots_Reinforce_hib",
+    "Spellbound Cobalt Boots",
+    [
+     "atlanteanglass"
+    ]
+   ],
+   [
+    "aurulite_hib_40",
+    "Spellbound_Cobalt_Gloves_leather2_hib",
+    "Spellbound Cobalt Gloves",
+    [
+     "atlanteanglass"
+    ]
+   ],
+   [
+    "aurulite_hib_40",
+    "Spellbound_Cobalt_Gloves_leather3_hib",
+    "Spellbound Cobalt Gloves",
+    [
+     "atlanteanglass"
+    ]
+   ],
+   [
+    "aurulite_hib_40",
+    "Spellbound_Cobalt_Gloves_leather4_hib",
+    "Spellbound Cobalt Gloves",
+    [
+     "atlanteanglass"
+    ]
+   ]
+  ],
+  "drops already (Price is its loot value), not put on a currency list": [
+   [
+    "df_blood_alb",
+    "Sulphurous_Demon_Gem",
+    "Sulphurous Demon Gem"
+   ],
+   [
+    "df_blood_alb",
+    "Searing_Demon_Belt",
+    "Searing Demon Belt"
+   ],
+   [
+    "df_blood_alb",
+    "Searing_Demon_Cloak",
+    "Searing Demon Cloak"
+   ],
+   [
+    "df_blood_alb",
+    "Searing_Demon_Necklace",
+    "Searing Demon Necklace"
+   ],
+   [
+    "df_blood_alb",
+    "Sulphurous_Demon_Belt",
+    "Sulphurous Demon Belt"
+   ],
+   [
+    "df_blood_alb",
+    "Sulphurous_Demon_Cloak",
+    "Sulphurous Demon Cloak"
+   ],
+   [
+    "df_blood_alb",
+    "Searing_Demon_Gem",
+    "Searing Demon Gem"
+   ],
+   [
+    "df_blood_hib",
+    "Basalt_Buckler_of_Oblivion",
+    "Basalt Buckler of Oblivion"
+   ],
+   [
+    "df_blood_hib",
+    "Brimstone_Shield_of_Chaos2",
+    "Brimstone Shield of Chaos"
+   ],
+   [
+    "df_blood_hib",
+    "Sulphurous_Demon_Gem",
+    "Sulphurous Demon Gem"
+   ],
+   [
+    "df_blood_hib",
+    "Searing_Demon_Belt",
+    "Searing Demon Belt"
+   ],
+   [
+    "df_blood_hib",
+    "Searing_Demon_Cloak",
+    "Searing Demon Cloak"
+   ],
+   [
+    "df_blood_hib",
+    "Searing_Demon_Necklace",
+    "Searing Demon Necklace"
+   ],
+   [
+    "df_blood_hib",
+    "Sulphurous_Demon_Belt",
+    "Sulphurous Demon Belt"
+   ],
+   [
+    "df_blood_hib",
+    "Sulphurous_Demon_Cloak",
+    "Sulphurous Demon Cloak"
+   ],
+   [
+    "df_blood_hib",
+    "Searing_Demon_Gem",
+    "Searing Demon Gem"
+   ],
+   [
+    "df_blood_mid",
+    "Sulphurous_Demon_Gem",
+    "Sulphurous Demon Gem"
+   ],
+   [
+    "df_blood_mid",
+    "Searing_Demon_Belt",
+    "Searing Demon Belt"
+   ],
+   [
+    "df_blood_mid",
+    "Searing_Demon_Cloak",
+    "Searing Demon Cloak"
+   ],
+   [
+    "df_blood_mid",
+    "Searing_Demon_Necklace",
+    "Searing Demon Necklace"
+   ],
+   [
+    "df_blood_mid",
+    "Sulphurous_Demon_Belt",
+    "Sulphurous Demon Belt"
+   ],
+   [
+    "df_blood_mid",
+    "Sulphurous_Demon_Cloak",
+    "Sulphurous Demon Cloak"
+   ],
+   [
+    "df_blood_mid",
+    "Searing_Demon_Gem",
+    "Searing Demon Gem"
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "md_jerkin_of_blood_embrace_hib",
+    "Jerkin of Blood Embrace"
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "md_onslaught_jerkin_hib",
+    "Onslaught Jerkin"
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "md_vine_choker_all",
+    "Vine Choker"
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "md_enshrouded_medallion_all",
+    "Enshrouded Medallion"
+   ],
+   [
+    "epic_dungeon_galladoria",
+    "md_bloodthorn_necklace_all",
+    "Bloodthorn Necklace"
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "md_tuscarian_discordant_vest_mid",
+    "Tuscarian Discordant Vest"
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "Brittle_bone_vest",
+    "Brittle Bone Vest"
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "md_hauberk_of_frigid_valor_mid",
+    "Hauberk of Frigid Valor"
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "md_vest_of_glacial_curses_mid",
+    "Vest of Glacial Curses"
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "md_frosty_violator_vest_mid",
+    "Frosty Violator Vest"
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "Tuscars_Sword",
+    "Tuscar's Sword"
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "Tuscars_War_Hammer",
+    "Tuscar's War Hammer"
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "md_tuscar_s_moon_claw_all",
+    "Tuscar's Moon Claw"
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "Tuscars_Runic_Defender",
+    "Tuscar's Runic Defender"
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "Dire Ice Queen Crown",
+    "Dire Ice Queen Crown"
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "md_primordial_pendant_all",
+    "Primordial Pendant"
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "md_ice_tooth_necklace_all",
+    "Ice Tooth Necklace"
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "md_pendant_of_evasion_all",
+    "Pendant of Evasion"
+   ],
+   [
+    "epic_dungeon_tuscaran",
+    "md_primordial_ice_queen_crown_mid",
+    "Primordial Ice Queen Crown"
+   ]
+  ],
+  "in a store of another currency (kept there)": [
+   [
+    "hero_cathal_alb",
+    "lv18536",
+    "Exemplar's Arcane Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_alb",
+    "lv18537",
+    "Exemplar's Magic Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_alb",
+    "lv18538",
+    "Exemplar's Mighty Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_alb",
+    "lv18539",
+    "Exemplar's Curative Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_alb",
+    "lv18540",
+    "Exemplar's Variant Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_alb",
+    "lv18541",
+    "Exemplar's Enduring Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_alb",
+    "lv18542",
+    "Exemplar's Stalwart Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_alb",
+    "lv18543",
+    "Exemplar's Focal Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_hib",
+    "lv18536",
+    "Exemplar's Arcane Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_hib",
+    "lv18537",
+    "Exemplar's Magic Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_hib",
+    "lv18538",
+    "Exemplar's Mighty Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_hib",
+    "lv18539",
+    "Exemplar's Curative Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_hib",
+    "lv18540",
+    "Exemplar's Variant Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_hib",
+    "lv18541",
+    "Exemplar's Enduring Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_hib",
+    "lv18542",
+    "Exemplar's Stalwart Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_hib",
+    "lv18543",
+    "Exemplar's Focal Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_mid",
+    "lv18536",
+    "Exemplar's Arcane Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_mid",
+    "lv18537",
+    "Exemplar's Magic Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_mid",
+    "lv18538",
+    "Exemplar's Mighty Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_mid",
+    "lv18539",
+    "Exemplar's Curative Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_mid",
+    "lv18540",
+    "Exemplar's Variant Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_mid",
+    "lv18541",
+    "Exemplar's Enduring Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_mid",
+    "lv18542",
+    "Exemplar's Stalwart Mythirian",
+    "gold"
+   ],
+   [
+    "hero_cathal_mid",
+    "lv18543",
+    "Exemplar's Focal Mythirian",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv59908",
+    "Recruit's Scale Helm",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv59909",
+    "Recruit's Reinforced Helm",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv59910",
+    "Recruit's Leather Helm",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv59911",
+    "Recruit's Woven Cap",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv59920",
+    "Recruit's Scale Gloves",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv59921",
+    "Recruit's Reinforced Gauntlets",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv59922",
+    "Recruit's Leather Gloves",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv59923",
+    "Recruit's Woven Gloves",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv63556",
+    "Recruit's Scale Boots",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv63557",
+    "Recruit's Reinforced Boots",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv63558",
+    "Recruit's Leather Boots",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv63559",
+    "Recruit's Woven Boots",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv63568",
+    "Recruit's Scale Sleeves",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv63569",
+    "Recruit's Reinforced Sleeves",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv63570",
+    "Recruit's Leather Sleeves",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv63571",
+    "Recruit's Woven Sleeves",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv63580",
+    "Recruit's Scale Leggings",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv63581",
+    "Recruit's Reinforced Leggings",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv63582",
+    "Recruit's Leather Leggings",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv63583",
+    "Recruit's Woven Leggings",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv63592",
+    "Recruit's Scale Vest",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv63593",
+    "Recruit's Reinforced Vest",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv63594",
+    "Recruit's Leather Vest",
+    "gold"
+   ],
+   [
+    "hero_lionsden_hib",
+    "lv63595",
+    "Recruit's Woven Robe",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv59904",
+    "Recruit's Chain Coif",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "recruits_studded_helm",
+    "Recruit's Studded Helm",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv59906",
+    "Recruit's Leather Helm",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv59907",
+    "Recruit's Padded Cap",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv59916",
+    "Recruit's Chain Gloves",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv59917",
+    "Recruit's Studded Gloves",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv59918",
+    "Recruit's Leather Gloves",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv59919",
+    "Recruit's Padded Gloves",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv63552",
+    "Recruit's Chain Boots",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv63553",
+    "Recruit's Studded Boots",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv63554",
+    "Recruit's Leather Boots",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv63555",
+    "Recruit's Padded Boots",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv63564",
+    "Recruit's Chain Sleeves",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv63565",
+    "Recruit's Studded Sleeves",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv63566",
+    "Recruit's Leather Sleeves",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv63567",
+    "Recruit's Padded Sleeves",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv63576",
+    "Recruit's Chain Leggings",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv63577",
+    "Recruit's Studded Leggings",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv63578",
+    "Recruit's Leather Leggings",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv63579",
+    "Recruit's Padded Leggings",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv63588",
+    "Recruit's Chain Hauberk",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv63589",
+    "Recruit's Studded Jerkin",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv63590",
+    "Recruit's Leather Jerkin",
+    "gold"
+   ],
+   [
+    "hero_lionsden_mid",
+    "lv63591",
+    "Recruit's Padded Tunic",
+    "gold"
+   ]
+  ],
+  "empty list": [
+   "epic_dungeon_galladoria"
+  ]
+ },
+ "aliases": {
+  "ALB Hub1 Tutorial Gear": "ALB Hub1 BG VERSION",
+  "Alb Epic Weapon 1.114": "ALB EPIC WEAPONS",
+  "Cilla - Alb5 Weapons": "ALB6 Weapons Quartermaster",
+  "Dafyd Graham - Hub4 Weapons - ALB": "ALB5 Weapons Quartermaster",
+  "Ellard Fall - ALB3 Weapon Store1": "ALB4 Weapons Quartermaster",
+  "Elvar Ironhand - Hub1 Weapons - ALB": "ALB2 Weapons Quartermaster",
+  "Gram Ironhand - ALB2 Weapon Store1": "ALB3 Weapons Quartermaster",
+  "Hib4 Weapons Quartermaster": "Hib3 Weaponstore",
+  "Hub 1 Hib Weapon Store": "Hib2 Weapons Quartermaster",
+  "Hub4 Weaponstore": "Hib5 Weapons Quartermaster",
+  "MID6 Weapons Quartermaster": "MID Hub5 Weapon Quest Store",
+  "Merch Event - DF Accessories": "DF Blood Jewelry",
+  "Mid Epic Weapon 1.114": "MID EPIC WEAPONS",
+  "Mid2 Weapons Quartermaster": "MID Hub1 Weapon Quest Store",
+  "Mid3 Weapons Quartermaster": "MID Hub2 Weapon Quest Store",
+  "Mid4 Weapons Quartermaster": "MID Hub3 Weapon Quest Store",
+  "Mid5 Weapons Quartermaster": "MID Hub4 Weapon Quest Store",
+  "Tutorial Gear with req": "HIB1 - Tutorial Gear",
+  "Tutorial Weapons": "Hib Tutorial Weapons - hub1",
+  "hib2 weaponstore": "Hib3 Weapons Quartermaster",
+  "hib5 weaponstore": "HIB6 Weapons Quartermaster"
+ },
+ "existing_list_attached": {
+  "KenlethMin": {
+   "Mob_ID": "e4444225-2151-5b3e-9503-708a732478d3",
+   "Name": "Kenleth Min",
+   "Region": 1,
+   "X": 517500,
+   "Y": 372633,
+   "Z": 8211
+  },
+  "navmesh": "ok"
+ },
+ "summary": {
+  "live_stores": 455,
+  "live_store_items_distinct": 6789,
+  "lists": 116,
+  "npcs": 123,
+  "merchant_rows": 6836,
+  "distinct_items_listed": 5677,
+  "existing_rows_listed": 1572,
+  "lv_rows_listed_waiting": 4105,
+  "price_sets_existing_rows": 787,
+  "lists_by_family": {
+   "focus": 3,
+   "hub": 27,
+   "hero": 27,
+   "epic": 6,
+   "aurulite": 15,
+   "seal_diamond": 3,
+   "seal_emerald": 3,
+   "ml": 3,
+   "hallow": 3,
+   "seal_sapphire": 3,
+   "otherworldly": 3,
+   "dragon": 3,
+   "faction": 1,
+   "bpjewel": 3,
+   "epicdungeon": 2,
+   "myth": 1,
+   "curse": 3,
+   "dfblood": 3,
+   "le": 3,
+   "darkspire": 1
+  },
+  "skipped_stores": {
+   "internal test store": 43,
+   "CL15 blood weapons (owner: custom, keep as they are)": 14
+  },
+  "unclassified_stores": [],
+  "npcs_in_zones_without_navmesh": 21,
+  "left_out_counts": {
+   "dragon gear already sold (merchant pass or world)": 228,
+   "other realm in list": 5,
+   "already sold for another currency": 85,
+   "drops already (Price is its loot value), not put on a currency list": 42,
+   "in a store of another currency (kept there)": 72,
+   "empty list": 1
+  }
+ }
+}

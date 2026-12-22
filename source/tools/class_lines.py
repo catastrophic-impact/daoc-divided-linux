@@ -2,8 +2,9 @@
 
 class_lines_data.py (made by the scratch generator gen_class_lines.py from daoc.gg's 1.130a data) holds the families in
 this server's units, calibrated on the spells both sides already share:
-  - Direct damage at this server's scale (x0.0992 of live's figure, the median of the shared spells); lifedrains and
-    damage shields in tenths. A snare's Value is the slow (live keeps the speed left).
+  - Direct damage: the data holds it at x0.0992 of live's figure (class_lines_data.DD_SCALE, default 0.0992, the median
+    of the stock rows, which are live/10 cut to whole numbers); definitions() rewrites it at live / 10, daoc.gg's tenths
+    (dd_scale.to_tenths, DR-031 follow-up 2026-12-04). Lifedrains and damage shields in tenths. A snare's Value is the slow (live keeps the speed left).
   - Cast time: live's timer / 1000 + 2 s, instant stays 0.
   - Durations, power, ranges, radii and recasts as live's. Damage over time keeps the local two-second-tick layout.
 Each spell borrows the effect, icon, damage type and effect group of the nearest local spell of its kind, so a new buff
@@ -29,8 +30,11 @@ Carapace, the Vivification chants, Frigg's Grace, Escape Hold, Tribal Unity and 
 or no resist set in the data).
 """
 import sqlite3
+import class_lines_data
+import class_lines_data_v2
 from class_lines_data import FAMILIES
 from class_lines_data_v2 import FAMILIES as FAMILIES_V2
+from dd_scale import DD_TYPES, to_tenths
 import hybrid_lines
 
 PACKAGE = 'local-class-live-v1'
@@ -40,7 +44,8 @@ GROUP_BASE = 75000
 TIMER_BASE = 75900
 LINE_SUFFIX = ' (1.130)'
 # (line name prefix, local name, live name, live values): misspellings, and spells live renamed (the generator's
-# EQUIVALENT: same kind and level, a name live no longer has). Damage at the drift's scale; DoTs keep their tick layout.
+# EQUIVALENT: same kind and level, a name live no longer has). Direct damage in tenths (live 1925 = 192.5); DoTs keep their
+# tick layout.
 RENAMES = [
     ('Regrowth', 'Minor Resurgance', 'Minor Resurgence', {}),
     ('Regrowth', 'Major Resurgance', 'Major Resurgence', {}),
@@ -48,9 +53,9 @@ RENAMES = [
     ('Bard Music', 'Facinating Hymn', 'Fascinating Hymn', {}),
     ('Pacification', 'Paralizing Gaze', 'Paralyzing Gaze', {}),
     ('Subterranean', 'Fungal  Degeneration', 'Fungal Degeneration', dict(Damage=55.0)),
-    ('Terrible Hammer', 'Holy Anger', 'Divine Anger', dict(Damage=32.0, CastTime=2.8, Power=6)),
-    ('Terrible Hammer', 'Holy Fury', 'Divine Fury', dict(Damage=191.3, CastTime=2.8, Range=1600)),
-    ('Terrible Hammer', 'Greater Holy Fury', 'Divine Vengeance', dict(Damage=213.6, CastTime=2.8, Power=32, Range=1650)),
+    ('Terrible Hammer', 'Holy Anger', 'Divine Anger', dict(Damage=32.2, CastTime=2.8, Power=6)),
+    ('Terrible Hammer', 'Holy Fury', 'Divine Fury', dict(Damage=192.5, CastTime=2.8, Range=1600)),
+    ('Terrible Hammer', 'Greater Holy Fury', 'Divine Vengeance', dict(Damage=214.9, CastTime=2.8, Power=32, Range=1650)),
     ('Druid Nature Spec', 'Moldiness', 'Windburn', dict(Damage=27.0, CastTime=2.5, Power=14)),
     ('Bone Warriors', 'Cloud of Deterioration', 'Fade Bones', dict(Damage=88.0, Power=25)),
     ('Bone Army', 'Bones to Iron', 'Iron Bones', dict(Value=36.0)),
@@ -149,10 +154,14 @@ LATE_FAMILIES = [
 def definitions():
     """(line, level, fields, new line or None) per spell; a new line is (key, spec, hint, base)."""
     rows, spell_id, timers, taken = [], FIRST, {}, {}
+    data_scale = {id(f): getattr(class_lines_data, 'DD_SCALE', 0.0992) for f in FAMILIES}
+    data_scale.update({id(f): getattr(class_lines_data_v2, 'DD_SCALE', 0.0992) for f in FAMILIES_V2})
     for index, fam in enumerate(FAMILIES + EXTRA_FAMILIES + FAMILIES_V2 + LATE_FAMILIES):
         list_caster = fam['list']
         for level, name, fields in fam['rows']:
             fields = dict(fields)
+            if id(fam) in data_scale and fam['type'] in DD_TYPES and fields.get('Damage'):
+                fields['Damage'] = to_tenths(fields['Damage'], data_scale[id(fam)])
             timer = fields.pop('SharedTimer', None)
             if timer:
                 fields['SharedTimerGroup'] = timers.setdefault(timer, TIMER_BASE + len(timers))

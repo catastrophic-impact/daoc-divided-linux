@@ -107,6 +107,7 @@ public sealed class UT_AutonomousRouteRecoveryPolicy
     [Test]
     public void ContinuousMovementKeepsOwnershipOfTheExistingOrder()
     {
+        Assert.That(AutonomousRouteRecoveryPolicy.ShouldRetainMovementOrder(true, 50_000, 0, freshDetour: true), Is.False);
         Assert.That(AutonomousRouteRecoveryPolicy.ShouldRetainMovementOrder(true, 50_000, 0), Is.True);
         Assert.That(AutonomousRouteRecoveryPolicy.ShouldRetainMovementOrder(false, 1_000, 1_500), Is.True);
         Assert.That(AutonomousRouteRecoveryPolicy.ShouldRetainMovementOrder(false, 1_500, 1_500), Is.False);

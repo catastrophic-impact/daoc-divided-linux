@@ -49,6 +49,7 @@ namespace DOL.GS
         private sealed record Warning(GamePlayer Player, string Text, long Until, long Next);
         private static readonly ConcurrentDictionary<string, Alarm> DefenseAlarms = new();
         private static readonly ConcurrentDictionary<string, long> KeepCombatPressure = new();
+        private static readonly ConcurrentDictionary<string, long> KeepsBreached = new();
         private static readonly Dictionary<string, Warning> DefenseWarnings = new();
         private static long _nextDefensePulse;
 
@@ -88,7 +89,7 @@ namespace DOL.GS
             if (!BattlegroundBrackets.IsBattlegroundRegion(keep.Region)) return;
             // A stray bot of a realm too small for an assault is no siege (Thidranki, 2026-10-17: nine announced
             // sieges in two hours by one or two bots each, none of which went anywhere). Players always count.
-            if (!playerInvolved && AutonomousBattlegroundWave.TooFewForAssault(attacker, BattlegroundBrackets.ForRegion(keep.Region)))
+            if (!playerInvolved && AutonomousBattlegroundWave.TooFewForAssault(attacker, BattlegroundBrackets.ForRegion(keep.Region), keep))
                 return;
             bool fresh;
             lock (BattlegroundSiegePressure)
@@ -107,6 +108,21 @@ namespace DOL.GS
         }
 
         /// <summary>When an enemy realm last damaged this keep (0 if never).</summary>
+        /// <summary>
+        /// Owner 2026-11-18 (Discord, BornToReignGamingYT: Albion never came to defend its power relic keep): a player's
+        /// attack still gathers the defenders into one force, but they march the moment one of the keep's doors falls
+        /// instead of waiting out the ten-minute muster. A /raid 80 could take the keep before the defense left. The
+        /// skip-muster rule (GoStraightInWhenUnderFire) counts only bot warbands at the keep, never a player's own bots.
+        /// </summary>
+        public static void ObserveKeepBreached(AbstractGameKeep keep)
+        {
+            if (keep != null) KeepsBreached[$"rvr-keep-{keep.KeepID}"] = GameLoop.GameLoopTime;
+        }
+
+        /// <summary>A player-raised defense still gathering marches once a door of its keep is down. Pure.</summary>
+        public static bool DefenseMarchesOnBreach(bool defenseReaction, bool marching, bool breached) =>
+            defenseReaction && !marching && breached;
+
         public static long LastKeepPressure(AbstractGameKeep keep) =>
             keep == null ? 0 : KeepCombatPressure.GetValueOrDefault($"rvr-keep-{keep.KeepID}");
 
@@ -137,6 +153,76 @@ namespace DOL.GS
             DefenseScale.Standard => defending ? 48 : 16,
             _ => defending ? 24 : 8,
         });
+        /// <summary>
+        /// DR-492 (Discord 2026-11-18..20: with 3,000 Midgard bots none reached the enemy relic zone during a player's
+        /// relic raid). The player's own realm was recruited (8-96 bots by the size of the player's force) but every
+        /// warband walked in alone from the portal outpost: sandbox 2026-11-21, solo attack on Castle Excalibur, 8
+        /// Midgard bots assigned, 0 within 9,000 units of the keep after 21 minutes; parties of 1-3 died to roamers and
+        /// monsters in Pennine Mountains and started again at Hadrian's Wall. The helpers now gather at their realm's
+        /// portal outpost in that frontier (80% of their number, at most five minutes) and march as one column, as a bot
+        /// siege's army does. Warbands already near the keep still go straight in (AllyGoesStraightIn).
+        /// </summary>
+        public const long PlayerAllyMusterMilliseconds = 5 * 60_000;
+        /// <summary>A helper this close to the attacked keep joins the fight at once, column or not.</summary>
+        public const int AllyDirectRadius = 12_000;
+
+        /// <summary>Helpers gathered before the column marches: 80% of the helpers called (never more than six for a small call).</summary>
+        public static int AllyWaveSize(int helperCap) => DefenseWaveSize(helperCap);
+
+        /// <summary>
+        /// Whether a helper skips the column and goes straight to the keep: it is in the keep's region and within
+        /// <see cref="AllyDirectRadius"/>, or (before the march) nearer the keep than the muster. Pure.
+        /// </summary>
+        public static bool AllyGoesStraightIn(bool inKeepRegion, double toKeep, double toMuster, bool marching) =>
+            inKeepRegion && (toKeep <= AllyDirectRadius || !marching && toKeep < toMuster);
+
+        /// <summary>
+        /// DR-492, second cause (sandbox 2026-11-21, full population): Midgard had 220 level 50s on RvR duty, 128 of them
+        /// in its own siege of Dun nGed and the rest defending Fensalir Faste, and a player's attack on Castle Excalibur
+        /// drew one helper in nine minutes. A warband in its realm's own automatic keep siege may leave it for a player's
+        /// attack on an enemy RELIC keep, as long as that siege keeps the army its muster waits for (64, or 120 for a relic
+        /// siege). Forced sieges, retakes, defenses and ordinary keep attacks by a player never lose warbands this way. Pure.
+        /// </summary>
+        public static bool PlayerRelicRaidDrawsFromSiege(bool playerAttackOnRelicKeep, bool automaticSiegeOfSameRealm,
+            int siegeAttackers, int forceSize, int siegeNeeded) =>
+            playerAttackOnRelicKeep && automaticSiegeOfSameRealm && forceSize > 0 && siegeAttackers - forceSize >= siegeNeeded;
+
+        /// <summary>A player-raised attack whose helpers gather and march as a column that has not reached the keep yet.</summary>
+        private static bool AllyColumn(ActiveEvent active) =>
+            active.DefenseReaction && active.MusterDeadlineTick != 0 && !active.AllyArrived;
+
+        /// <summary>Whether this event's helpers are gathering or marching as a column (tests, dashboard).</summary>
+        public static bool HasAllyColumn(string targetId)
+        {
+            using (AiProfile.Lock(Sync, AiSystem.LockRvrEvents))
+                return Events.TryGetValue(targetId, out var active) && AllyColumn(active);
+        }
+
+        private static void BeginAllyMuster(ActiveEvent active, long nowTick)
+        {
+            active.Marching = false;
+            active.MusterDeadlineTick = nowTick + PlayerAllyMusterMilliseconds;
+            var log = DOL.Logging.LoggerManager.Create(typeof(AutonomousRvrEventLayer));
+            if (log.IsInfoEnabled) log.Info($"RVR_ALLY_MUSTER target={active.TargetId} realm={GlobalConstants.RealmToName(active.AttackerRealm)} " +
+                $"cap={ResponseCap(false, active.DefenseScale)} needed={AllyWaveSize(ResponseCap(false, active.DefenseScale))} " +
+                $"minutes={PlayerAllyMusterMilliseconds / 60_000}");
+        }
+
+        /// <summary>
+        /// A warband of the player's realm joined a player-raised attack: the first one opens the helpers' muster.
+        /// Returns whether a muster began.
+        /// </summary>
+        public static bool NoteAllyJoined(string targetId, eRealm realm, long nowTick)
+        {
+            using (AiProfile.Lock(Sync, AiSystem.LockRvrEvents))
+            {
+                if (!Events.TryGetValue(targetId, out var active) || !active.DefenseReaction || realm != active.AttackerRealm ||
+                    active.MusterDeadlineTick != 0) return false;
+                BeginAllyMuster(active, nowTick);
+                return true;
+            }
+        }
+
         public static bool ResponseReserve(long id) => unchecked((ulong)id * 2654435761UL) % 100 < 30;
 
         public static bool CanRedirectDefense(eRealm previousDefender, eRealm nextDefender,
@@ -198,6 +284,7 @@ namespace DOL.GS
                     if (now - pair.Value.Tick > DefenseQuietMilliseconds)
                     {
                         DefenseAlarms.TryRemove(pair.Key, out _);
+                        KeepsBreached.TryRemove(pair.Key, out _);
                         continue;
                     }
                     var alarm = pair.Value;
@@ -215,6 +302,9 @@ namespace DOL.GS
                         DefenseAlarms.TryRemove(pair.Key, out _);
                         continue;
                     }
+                    if (DefenseMarchesOnBreach(active.DefenseReaction, active.DefenseMarching,
+                            KeepsBreached.TryGetValue(pair.Key, out long breachedTick) && breachedTick >= active.CreatedTick - DefenseQuietMilliseconds))
+                        GiveDefenseMarch(active, now, "a door of the keep has fallen; the defenders march at once");
                     bool grew = !firstAlarm && active.DefenseScale > before;
                     if (firstAlarm || grew)
                     {
@@ -223,6 +313,8 @@ namespace DOL.GS
                             ? $"Your attack on {alarm.Keep.Name} has raised the alarm! {rally}"
                             : $"{GlobalConstants.RealmToName(alarm.Keep.Realm)} answers your growing army at {alarm.Keep.Name}! {rally}";
                         DefenseWarnings[pair.Key] = new(alarm.Player, text, now + 15_000, now);
+                        // DR-529: the centre line fades after a few seconds; keep one copy in the chat window.
+                        alarm.Player.Out.SendMessage(text, eChatType.CT_Important, eChatLoc.CL_SystemWindow);
                         if (DefenseHornSound > 0) alarm.Player.Out.SendSoundEffect((ushort)DefenseHornSound, 0, 0, 0, 0, 0);
                         DOL.Logging.LoggerManager.Create(typeof(AutonomousRvrEventLayer)).Info(
                             $"PLAYER_KEEP_DEFENSE_SIZED event={pair.Key} keep=\"{alarm.Keep.Name}\" force={alarm.ForceSize} scale={active.DefenseScale} " +
@@ -278,7 +370,10 @@ namespace DOL.GS
                 // A bot siege whose army was seen marching gathers its defenders before the battle (CallDefendersAtMarch);
                 // attackers and the third realm are recruited only once the battle is on.
                 foreach (var active in Events.Values.Where(e => RecruitsDefenders(e) && IsLatestDefenseFocus(e))
-                             .OrderByDescending(e => e.LastPressureTick).ToArray())
+                             .OrderByDescending(e => e.LastPressureTick)
+                             .ThenBy(e => !SiegeScheduling || e.DefenseReaction ? 0d :
+                                 RealmEventPolicy.DefenseFill(e.Defenders.Values.Sum(), DefenderCapFor(e)))
+                             .ToArray())
                 {
                     int before = active.Attackers.Values.Sum() + active.Defenders.Values.Sum() + active.ThirdRealm.Values.Sum();
                     // A bot guild's own warbands answer first when its claimed keep is attacked (docs/BOT-GUILDS.md, phase 4).
@@ -304,7 +399,13 @@ namespace DOL.GS
                             m is not GameBot member || member.Level != 50 || BotDutyLeases.IsSpokenForByPlayer(member) ||
                             !member.IsAutonomousWorldBot || !AutonomousObjectiveAssignments.Is(member, eAutonomousObjectiveKind.RvR)))) continue;
                         var previous = Events.Values.FirstOrDefault(e => Participants(e, force.Realm).ContainsKey(force.GroupId));
-                        if (previous != null && (!previous.DefenseReaction || !active.DefenseReaction ||
+                        bool leavesSiege = previous != null && PlayerRelicRaidDrawsFromSiege(
+                            active.DefenseReaction && active.RelicKeep && force.Realm == active.AttackerRealm,
+                            !previous.DefenseReaction && !previous.Forced && !previous.Retake && previous.AttackerRealm == force.Realm &&
+                                previous.Attackers.ContainsKey(force.GroupId),
+                            previous.Attackers.Values.Sum(), previous.Attackers.GetValueOrDefault(force.GroupId), MusterNeeded(previous.RelicKeep)) &&
+                            !candidate.Members.Any(BotSiegeRuntime.Assigned);
+                        if (previous != null && !leavesSiege && (!previous.DefenseReaction || !active.DefenseReaction ||
                             !CanRedirectDefense(previous.DefenderRealm, active.DefenderRealm,
                                 previous.PlayerAccount, active.PlayerAccount, previous.LastPressureTick, active.LastPressureTick))) continue;
                         int cap = active.DefenseReaction ? ResponseCap(force.Realm == active.DefenderRealm, active.DefenseScale) : SiegeRealmCap(active, force.Realm);
@@ -314,15 +415,25 @@ namespace DOL.GS
                             Participants(previous, force.Realm).Remove(force.GroupId);
                             previous.Slots.Remove(force.GroupId);
                             foreach (long id in force.MemberIds) previous.Present.Remove(id);
+                            if (leavesSiege)
+                            {
+                                foreach (long id in force.MemberIds) { previous.Mustered.Remove(id); previous.Travel.Remove(id); }
+                                DOL.Logging.LoggerManager.Create(typeof(AutonomousRvrEventLayer)).Info(
+                                    $"RVR_ALLY_LEFT_SIEGE force={force.GroupId} realm={GlobalConstants.RealmToName(force.Realm)} size={force.MemberCount} " +
+                                    $"from={previous.TargetId} to={active.TargetId} siegeLeft={previous.Attackers.Values.Sum()}");
+                            }
                         }
                         foreach (GameBot bot in candidate.Members)
                         {
                             bot.TempProperties.SetProperty("RvrEventForce", force.GroupId);
                             BotDutyLeases.Claim(bot, eDutyLeaseKind.RvrEvent, force.GroupId, DutyLeaseReason.RvrForce, active.Target.Name);
                         }
-                        // The keep's own realm gathers first and marches in as one wave (allies and third realm do not).
+                        // The keep's own realm gathers first and marches in as one wave (the third realm does not).
                         if (active.DefenseReaction && force.Realm == active.DefenderRealm && !active.DefenseMustering && !active.DefenseMarching)
                             BeginDefenseMuster(active, now, PlayerDefenseMusterMilliseconds);
+                        // The player's own realm gathers at its portal outpost and marches as one column (DR-492).
+                        else if (active.DefenseReaction && force.Realm == active.AttackerRealm)
+                            NoteAllyJoined(active.TargetId, force.Realm, now);
                         // A bot siege's defenders called at the march gather at their muster and man the walls together.
                         else if (!active.DefenseReaction && !active.BattleStarted && SiegeScheduling && force.Realm == active.DefenderRealm &&
                                  !active.DefenseMustering && !active.DefenseMarching)

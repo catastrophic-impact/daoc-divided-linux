@@ -1,0 +1,19 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-05T03:38:41.358189+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Mob",
+   "key": "2710b13a-4883-440c-89f4-a5b2d1bff5ce",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": "5663da17-478f-4fdd-8ff5-587a0fb363f5"
+   },
+   "after": {
+    "ItemsListTemplateID": "MidMarketToken"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

@@ -68,9 +68,28 @@ namespace DOL.GS.Quests
 		
 		private bool[] m_mobIsAlive;
 
-		public TaskDungeonMission(object owner, eDungeonType dungeonType = eDungeonType.Ranged)
+		/// <summary>
+		/// DR-628: the taskmaster's two answers. "labyrinthine dungeons" are the close quarter (melee) instances,
+		/// "long corridors" the ranged ones. Null for any other text.
+		/// </summary>
+		public static eDungeonType? DungeonTypeFromChoice(string choice)
+		{
+			switch (choice?.Trim().ToLowerInvariant())
+			{
+				case "labyrinthine dungeons": return eDungeonType.Melee;
+				case "long corridors": return eDungeonType.Ranged;
+				default: return null;
+			}
+		}
+
+		/// <summary>The instance region for a level, realm and dungeon type (0 if none).</summary>
+		public static ushort RegionFor(byte level, eRealm realm, eDungeonType dungeonType) =>
+			GetRegionFromLevel(level, realm, dungeonType);
+
+		public TaskDungeonMission(object owner, eDungeonType dungeonType)
 			: base(owner)
 		{
+			m_dungeonType = dungeonType;
             log.Info("INFO: Successfully entered TaskDungeonMission!");
 			GamePlayer player = owner as GamePlayer;
 

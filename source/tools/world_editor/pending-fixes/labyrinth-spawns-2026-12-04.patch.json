@@ -1,0 +1,94 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-04T22:25:17.348840+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Mob",
+   "key": "2eca5e64-e894-4407-82c7-72eb537f611d",
+   "op": "update",
+   "before": {
+    "X": 42451,
+    "Y": 29254,
+    "Z": 23094
+   },
+   "after": {
+    "X": 42406,
+    "Y": 29299,
+    "Z": 23130
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "52ee3239-6e12-4c7f-a47f-352d9759d229",
+   "op": "update",
+   "before": {
+    "X": 42432,
+    "Y": 29258,
+    "Z": 23094
+   },
+   "after": {
+    "X": 42408,
+    "Y": 29300,
+    "Z": 23130
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "6a5ab14b-c31b-482e-b77d-fe56433da31d",
+   "op": "update",
+   "before": {
+    "Y": 30833,
+    "Z": 28457
+   },
+   "after": {
+    "Y": 30865,
+    "Z": 28470
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "b7e30c59-eb36-4c23-948a-120c94934cfe",
+   "op": "update",
+   "before": {
+    "X": 58046,
+    "Y": 12399,
+    "Z": 27947
+   },
+   "after": {
+    "X": 58069,
+    "Y": 12422,
+    "Z": 27959
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "e07c8ef3-35ba-4dc7-aaca-e330f6f65598",
+   "op": "update",
+   "before": {
+    "X": 38019,
+    "Y": 30274,
+    "Z": 27433
+   },
+   "after": {
+    "X": 37996,
+    "Y": 30297,
+    "Z": 27446
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "ff6c734b-c478-4abe-a073-862e1e45d570",
+   "op": "update",
+   "before": {
+    "Y": 42110,
+    "Z": 27569
+   },
+   "after": {
+    "Y": 42142,
+    "Z": 27575
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

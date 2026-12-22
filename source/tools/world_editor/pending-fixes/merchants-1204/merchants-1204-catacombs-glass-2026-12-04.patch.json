@@ -1,0 +1,205 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-05T04:00:09.087811+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "NpcTemplate",
+   "key": "98388175",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100003981",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null
+   },
+   "after": {
+    "ItemsListTemplateID": "lv_store_aurulite_hib_49"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98387684",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100004002",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null
+   },
+   "after": {
+    "ItemsListTemplateID": "lv_store_aurulite_hib_10"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98388835",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100004025",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null
+   },
+   "after": {
+    "ItemsListTemplateID": "lv_store_aurulite_hib_20"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98394330",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100004045",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null
+   },
+   "after": {
+    "ItemsListTemplateID": "lv_store_aurulite_hib_30"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100033400",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null
+   },
+   "after": {
+    "ItemsListTemplateID": "lv_store_aurulite_mid_30"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100033427",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null
+   },
+   "after": {
+    "ItemsListTemplateID": "lv_store_aurulite_mid_20"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100033450",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null
+   },
+   "after": {
+    "ItemsListTemplateID": "lv_store_aurulite_mid_40"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100033461",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null
+   },
+   "after": {
+    "ItemsListTemplateID": "lv_store_aurulite_mid_49"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "99997331",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null,
+    "ClassType": "DOL.GS.GameNPC"
+   },
+   "after": {
+    "ItemsListTemplateID": "lv_store_aurulite_alb_20",
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "99997347",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null,
+    "ClassType": "DOL.GS.GameNPC"
+   },
+   "after": {
+    "ItemsListTemplateID": "lv_store_aurulite_alb_40",
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "99997354",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null,
+    "ClassType": "DOL.GS.GameNPC"
+   },
+   "after": {
+    "ItemsListTemplateID": "lv_store_aurulite_alb_49",
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "99997364",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null,
+    "ClassType": "DOL.GS.GameNPC"
+   },
+   "after": {
+    "ItemsListTemplateID": "lv_store_aurulite_alb_10",
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "99997387",
+   "op": "update",
+   "before": {
+    "ItemsListTemplateID": null,
+    "ClassType": "DOL.GS.GameNPC"
+   },
+   "after": {
+    "ItemsListTemplateID": "lv_store_aurulite_alb_30",
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

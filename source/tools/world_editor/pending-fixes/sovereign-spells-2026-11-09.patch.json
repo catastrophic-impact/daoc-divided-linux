@@ -1,0 +1,1606 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-09T16:00:43.044307+00:00",
+ "clientWorld": "bb01d5e0ea8847ce322f77ff0f61fa511cdd4b62aee99f583e39db36b54983dc",
+ "changes": [
+  {
+   "table": "Spell",
+   "key": "9ba28f99-fb3a-4cef-86bc-597daaf6c466",
+   "op": "update",
+   "before": {
+    "Description": "Holy fire bolt. Instant with 3 or more Valor."
+   },
+   "after": {
+    "Description": "Holy fire bolt. Instant with 3 or more Valor. Valor held: +10% damage per point, none spent."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "39307e11-0c9b-497a-aa28-fca41ee723c2",
+   "op": "update",
+   "before": {
+    "Description": "Holy fire bolt. Instant with 3 or more Valor."
+   },
+   "after": {
+    "Description": "Holy fire bolt. Instant with 3 or more Valor. Valor held: +10% damage per point, none spent."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "4e1446c7-88eb-49ab-9bc1-cedb88d2b346",
+   "op": "update",
+   "before": {
+    "Description": "Holy fire bolt. Instant with 3 or more Valor."
+   },
+   "after": {
+    "Description": "Holy fire bolt. Instant with 3 or more Valor. Valor held: +10% damage per point, none spent."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "e14b3867-fcec-4fbc-93c8-6e69f5297bbb",
+   "op": "update",
+   "before": {
+    "Description": "Holy fire bolt. Instant with 3 or more Valor."
+   },
+   "after": {
+    "Description": "Holy fire bolt. Instant with 3 or more Valor. Valor held: +10% damage per point, none spent."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "8e5da57f-4dc0-47bd-8480-6c67906434d3",
+   "op": "update",
+   "before": {
+    "Description": "Holy fire bolt. Instant with 3 or more Valor."
+   },
+   "after": {
+    "Description": "Holy fire bolt. Instant with 3 or more Valor. Valor held: +10% damage per point, none spent."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "9fa732d7-d8c3-40a7-96a6-e55b2a6046fc",
+   "op": "update",
+   "before": {
+    "Description": "Holy fire bolt. Instant with 3 or more Valor."
+   },
+   "after": {
+    "Description": "Holy fire bolt. Instant with 3 or more Valor. Valor held: +10% damage per point, none spent."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "e41efd0c-55d3-4272-b597-f0ab5647ebbc",
+   "op": "update",
+   "before": {
+    "Description": "Holy fire bolt. Instant with 3 or more Valor."
+   },
+   "after": {
+    "Description": "Holy fire bolt. Instant with 3 or more Valor. Valor held: +10% damage per point, none spent."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "63e9f09c-9c9a-4f0c-8d65-272c368029e2",
+   "op": "update",
+   "before": {
+    "Description": "Holy fire bolt. Instant with 3 or more Valor."
+   },
+   "after": {
+    "Description": "Holy fire bolt. Instant with 3 or more Valor. Valor held: +10% damage per point, none spent."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "9923fb72-bdcb-4034-a06c-bd19b4c3c548",
+   "op": "update",
+   "before": {
+    "Description": "An ally (or you) gains 20% absorption and a holy ward of 10% of its health for 15 seconds; you gain 1 Valor. 15-second reuse.",
+    "Icon": 1506
+   },
+   "after": {
+    "Description": "An ally (or you) gains 20% absorption and a holy ward of 10% of its health for 15 seconds; you gain 1 Valor. 15-second reuse. Valor held: +10% ward per point, none spent.",
+    "Icon": 14396
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "11f1bdba-49b0-4bd6-b50d-3f61d0022fae",
+   "op": "update",
+   "before": {
+    "Description": "An ally (or you) gains 20% absorption and a holy ward of 10% of its health for 15 seconds; you gain 1 Valor. 15-second reuse.",
+    "Icon": 1506
+   },
+   "after": {
+    "Description": "An ally (or you) gains 20% absorption and a holy ward of 10% of its health for 15 seconds; you gain 1 Valor. 15-second reuse. Valor held: +10% ward per point, none spent.",
+    "Icon": 14396
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "1e02c5c7-d8c0-4dcd-aa95-4e91846ca305",
+   "op": "update",
+   "before": {
+    "Description": "An ally (or you) gains 20% absorption and a holy ward of 10% of its health for 15 seconds; you gain 1 Valor. 15-second reuse.",
+    "Icon": 1506
+   },
+   "after": {
+    "Description": "An ally (or you) gains 20% absorption and a holy ward of 10% of its health for 15 seconds; you gain 1 Valor. 15-second reuse. Valor held: +10% ward per point, none spent.",
+    "Icon": 14396
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "9bcde0d5-26e4-473e-9001-09397f882ab4",
+   "op": "update",
+   "before": {
+    "Description": "An ally (or you) gains 20% absorption and a holy ward of 10% of its health for 15 seconds; you gain 1 Valor. 15-second reuse.",
+    "Icon": 1506
+   },
+   "after": {
+    "Description": "An ally (or you) gains 20% absorption and a holy ward of 10% of its health for 15 seconds; you gain 1 Valor. 15-second reuse. Valor held: +10% ward per point, none spent.",
+    "Icon": 14396
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2bd40527-cb4f-4dae-93bd-620232a68b1b",
+   "op": "update",
+   "before": {
+    "Description": "An ally (or you) gains 20% absorption and a holy ward of 10% of its health for 15 seconds; you gain 1 Valor. 15-second reuse.",
+    "Icon": 1506
+   },
+   "after": {
+    "Description": "An ally (or you) gains 20% absorption and a holy ward of 10% of its health for 15 seconds; you gain 1 Valor. 15-second reuse. Valor held: +10% ward per point, none spent.",
+    "Icon": 14396
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "fa3997ca-5067-48c1-b9f7-4bf3e11ff422",
+   "op": "update",
+   "before": {
+    "Description": "An ally (or you) gains 20% absorption and a holy ward of 10% of its health for 15 seconds; you gain 1 Valor. 15-second reuse.",
+    "Icon": 1506
+   },
+   "after": {
+    "Description": "An ally (or you) gains 20% absorption and a holy ward of 10% of its health for 15 seconds; you gain 1 Valor. 15-second reuse. Valor held: +10% ward per point, none spent.",
+    "Icon": 14396
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "a67d6ea1-425d-4d8d-bc30-6268c651eddb",
+   "op": "update",
+   "before": {
+    "Description": "An ally (or you) gains 20% absorption and a holy ward of 10% of its health for 15 seconds; you gain 1 Valor. 15-second reuse.",
+    "Icon": 1506
+   },
+   "after": {
+    "Description": "An ally (or you) gains 20% absorption and a holy ward of 10% of its health for 15 seconds; you gain 1 Valor. 15-second reuse. Valor held: +10% ward per point, none spent.",
+    "Icon": 14396
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "c365c85c-e362-45ca-93e9-652ce15269cf",
+   "op": "update",
+   "before": {
+    "Description": "Your party heals 10% at once and more over 12 seconds. 30-second reuse."
+   },
+   "after": {
+    "Description": "Your party heals 10% at once, +2% per Valor held (none spent), and more over 12 seconds. 30-second reuse."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "56eaa74f-9dfa-43a8-b63b-8c8225f409e0",
+   "op": "update",
+   "before": {
+    "Description": "Your party heals 10% at once and more over 12 seconds. 30-second reuse."
+   },
+   "after": {
+    "Description": "Your party heals 10% at once, +2% per Valor held (none spent), and more over 12 seconds. 30-second reuse."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "9392d81c-221b-4d5b-badd-2776c95c0606",
+   "op": "update",
+   "before": {
+    "Description": "Your party heals 10% at once and more over 12 seconds. 30-second reuse."
+   },
+   "after": {
+    "Description": "Your party heals 10% at once, +2% per Valor held (none spent), and more over 12 seconds. 30-second reuse."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "94746d6e-57f0-470a-a851-667fe3c2945d",
+   "op": "update",
+   "before": {
+    "Description": "Your party heals 10% at once and more over 12 seconds. 30-second reuse."
+   },
+   "after": {
+    "Description": "Your party heals 10% at once, +2% per Valor held (none spent), and more over 12 seconds. 30-second reuse."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "9c21b529-d47f-41a1-9df9-58d2277d25c6",
+   "op": "update",
+   "before": {
+    "Description": "Your party heals 10% at once and more over 12 seconds. 30-second reuse."
+   },
+   "after": {
+    "Description": "Your party heals 10% at once, +2% per Valor held (none spent), and more over 12 seconds. 30-second reuse."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "8c4f3d9c-3aef-40ce-9c92-a42f23d33bbc",
+   "op": "update",
+   "before": {
+    "Description": "Your party heals 10% at once and more over 12 seconds. 30-second reuse."
+   },
+   "after": {
+    "Description": "Your party heals 10% at once, +2% per Valor held (none spent), and more over 12 seconds. 30-second reuse."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "364ab250-30df-44f2-a344-84bff6886f79",
+   "op": "update",
+   "before": {
+    "Description": "Maintained: sword hits burn with holy fire, polearm hits splash holy fire on an enemy nearby, every block or parry returns holy fire; extra magic resistance outside the buff cap.",
+    "Icon": 1457
+   },
+   "after": {
+    "Description": "Maintained: sword hits burn with holy fire, polearm hits splash holy fire on an enemy nearby, every block or parry returns holy fire; extra magic resistance outside the buff cap. Valor held: +10% holy fire per point, none spent.",
+    "Icon": 1691
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "60f1f5aa-f7df-42a2-9632-a7104eb21b67",
+   "op": "update",
+   "before": {
+    "Description": "Maintained: sword hits burn with holy fire, polearm hits splash holy fire on an enemy nearby, every block or parry returns holy fire; extra magic resistance outside the buff cap.",
+    "Icon": 1457
+   },
+   "after": {
+    "Description": "Maintained: sword hits burn with holy fire, polearm hits splash holy fire on an enemy nearby, every block or parry returns holy fire; extra magic resistance outside the buff cap. Valor held: +10% holy fire per point, none spent.",
+    "Icon": 1691
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2f13f46e-7902-4e7c-a03d-44db7ddec4a8",
+   "op": "update",
+   "before": {
+    "Description": "Maintained: sword hits burn with holy fire, polearm hits splash holy fire on an enemy nearby, every block or parry returns holy fire; extra magic resistance outside the buff cap.",
+    "Icon": 1457
+   },
+   "after": {
+    "Description": "Maintained: sword hits burn with holy fire, polearm hits splash holy fire on an enemy nearby, every block or parry returns holy fire; extra magic resistance outside the buff cap. Valor held: +10% holy fire per point, none spent.",
+    "Icon": 1691
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "baf467cc-7f4b-4fbd-9eaa-f88277abb7a5",
+   "op": "update",
+   "before": {
+    "Description": "Maintained: sword hits burn with holy fire, polearm hits splash holy fire on an enemy nearby, every block or parry returns holy fire; extra magic resistance outside the buff cap.",
+    "Icon": 1457
+   },
+   "after": {
+    "Description": "Maintained: sword hits burn with holy fire, polearm hits splash holy fire on an enemy nearby, every block or parry returns holy fire; extra magic resistance outside the buff cap. Valor held: +10% holy fire per point, none spent.",
+    "Icon": 1691
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "68b03411-f5b1-468c-803d-aa3949074fa0",
+   "op": "update",
+   "before": {
+    "Description": "Maintained: sword hits burn with holy fire, polearm hits splash holy fire on an enemy nearby, every block or parry returns holy fire; extra magic resistance outside the buff cap.",
+    "Icon": 1457
+   },
+   "after": {
+    "Description": "Maintained: sword hits burn with holy fire, polearm hits splash holy fire on an enemy nearby, every block or parry returns holy fire; extra magic resistance outside the buff cap. Valor held: +10% holy fire per point, none spent.",
+    "Icon": 1691
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "0dff6852-0b23-40b5-9636-f386b0292f75",
+   "op": "update",
+   "before": {
+    "Description": "Maintained: sword hits burn with holy fire, polearm hits splash holy fire on an enemy nearby, every block or parry returns holy fire; extra magic resistance outside the buff cap.",
+    "Icon": 1457
+   },
+   "after": {
+    "Description": "Maintained: sword hits burn with holy fire, polearm hits splash holy fire on an enemy nearby, every block or parry returns holy fire; extra magic resistance outside the buff cap. Valor held: +10% holy fire per point, none spent.",
+    "Icon": 1691
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "d4b9116a-c226-44b8-8139-b960772bc687",
+   "op": "update",
+   "before": {
+    "Description": "Your party gains a holy ward of 10% of its health and +10% block and parry for 15 seconds. 30-second reuse."
+   },
+   "after": {
+    "Description": "Your party gains a holy ward of 10% of its health and +10% block and parry for 15 seconds. 30-second reuse. Valor held: +10% ward per point, none spent."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "f57dcd99-79b2-4a0f-829a-2746fe493d94",
+   "op": "update",
+   "before": {
+    "Description": "Your party gains a holy ward of 10% of its health and +10% block and parry for 15 seconds. 30-second reuse."
+   },
+   "after": {
+    "Description": "Your party gains a holy ward of 10% of its health and +10% block and parry for 15 seconds. 30-second reuse. Valor held: +10% ward per point, none spent."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "ad35ecec-4b72-4909-ba8c-458f29cc39a0",
+   "op": "update",
+   "before": {
+    "Description": "Your party gains a holy ward of 10% of its health and +10% block and parry for 15 seconds. 30-second reuse."
+   },
+   "after": {
+    "Description": "Your party gains a holy ward of 10% of its health and +10% block and parry for 15 seconds. 30-second reuse. Valor held: +10% ward per point, none spent."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "e222d526-5aa4-46c7-a3a4-d4b27fb792ff",
+   "op": "update",
+   "before": {
+    "Description": "Your party gains a holy ward of 10% of its health and +10% block and parry for 15 seconds. 30-second reuse."
+   },
+   "after": {
+    "Description": "Your party gains a holy ward of 10% of its health and +10% block and parry for 15 seconds. 30-second reuse. Valor held: +10% ward per point, none spent."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "1fd9bc72-0a00-4763-946a-cd2b4d54b948",
+   "op": "update",
+   "before": {
+    "Description": "Stuns the target for 4 seconds and snares enemies within 300 of it by 40%. 20-second reuse."
+   },
+   "after": {
+    "Description": "Stuns the target for 4 seconds (6 with 3 or more Valor) and snares enemies within 300 of it by 40%. 20-second reuse. Valor held: +10% damage per point, none spent."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "e83b2d3f-67f6-48f8-bc9a-3c9745444d27",
+   "op": "update",
+   "before": {
+    "Description": "Stuns the target for 4 seconds and snares enemies within 300 of it by 40%. 20-second reuse."
+   },
+   "after": {
+    "Description": "Stuns the target for 4 seconds (6 with 3 or more Valor) and snares enemies within 300 of it by 40%. 20-second reuse. Valor held: +10% damage per point, none spent."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "659e344e-00e9-4f43-ac27-eaef129a0e0a",
+   "op": "update",
+   "before": {
+    "Description": "Stuns the target for 4 seconds and snares enemies within 300 of it by 40%. 20-second reuse."
+   },
+   "after": {
+    "Description": "Stuns the target for 4 seconds (6 with 3 or more Valor) and snares enemies within 300 of it by 40%. 20-second reuse. Valor held: +10% damage per point, none spent."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "eb6f572b-27ae-45d6-9cbf-58b011195c26",
+   "op": "update",
+   "before": {
+    "Description": "Stuns the target for 4 seconds and snares enemies within 300 of it by 40%. 20-second reuse."
+   },
+   "after": {
+    "Description": "Stuns the target for 4 seconds (6 with 3 or more Valor) and snares enemies within 300 of it by 40%. 20-second reuse. Valor held: +10% damage per point, none spent."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "d6c20ba2-779f-4d84-9e40-234b40d4825a",
+   "op": "update",
+   "before": {
+    "Description": "Holy ground at your feet for 30 seconds: burns enemies inside and heals allies 3% every 3 seconds."
+   },
+   "after": {
+    "Description": "Holy ground at your feet for 30 seconds: burns enemies inside and heals allies 3% every 3 seconds. Each pulse: +10% damage and healing per Valor held."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "16a00f8e-c029-44f8-8320-1711136489c0",
+   "op": "update",
+   "before": {
+    "Description": "Holy ground at your feet for 30 seconds: burns enemies inside and heals allies 3% every 3 seconds."
+   },
+   "after": {
+    "Description": "Holy ground at your feet for 30 seconds: burns enemies inside and heals allies 3% every 3 seconds. Each pulse: +10% damage and healing per Valor held."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64117",
+   "op": "update",
+   "before": {
+    "Description": "Throw a royal blade and teleport beside an enemy within 2100. Strong primary impact, half damage around it; +10 critical chance on the primary hit from stealth. Instant; 15-second reuse."
+   },
+   "after": {
+    "Description": "Throw a royal blade and teleport beside an enemy within 2100. Strong primary impact, half damage around it; +10 critical chance on the primary hit from stealth. Earns 1 Valor; +10% damage per Valor held. Instant; 15-second reuse."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64149",
+   "op": "update",
+   "before": {
+    "Description": "Throw a royal blade and teleport beside an enemy within 2100. Strong primary impact, half damage around it; +10 critical chance on the primary hit from stealth. Instant; 15-second reuse."
+   },
+   "after": {
+    "Description": "Throw a royal blade and teleport beside an enemy within 2100. Strong primary impact, half damage around it; +10 critical chance on the primary hit from stealth. Earns 1 Valor; +10% damage per Valor held. Instant; 15-second reuse."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64181",
+   "op": "update",
+   "before": {
+    "Description": "Throw a royal blade and teleport beside an enemy within 2100. Strong primary impact, half damage around it; +10 critical chance on the primary hit from stealth. Instant; 15-second reuse."
+   },
+   "after": {
+    "Description": "Throw a royal blade and teleport beside an enemy within 2100. Strong primary impact, half damage around it; +10 critical chance on the primary hit from stealth. Earns 1 Valor; +10% damage per Valor held. Instant; 15-second reuse."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64213",
+   "op": "update",
+   "before": {
+    "Description": "Throw a royal blade and teleport beside an enemy within 2100. Strong primary impact, half damage around it; +10 critical chance on the primary hit from stealth. Instant; 15-second reuse."
+   },
+   "after": {
+    "Description": "Throw a royal blade and teleport beside an enemy within 2100. Strong primary impact, half damage around it; +10 critical chance on the primary hit from stealth. Earns 1 Valor; +10% damage per Valor held. Instant; 15-second reuse."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64245",
+   "op": "update",
+   "before": {
+    "Description": "Throw a royal blade and teleport beside an enemy within 2100. Strong primary impact, half damage around it; +10 critical chance on the primary hit from stealth. Instant; 15-second reuse."
+   },
+   "after": {
+    "Description": "Throw a royal blade and teleport beside an enemy within 2100. Strong primary impact, half damage around it; +10 critical chance on the primary hit from stealth. Earns 1 Valor; +10% damage per Valor held. Instant; 15-second reuse."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "f490d238-f84e-423b-bb53-50046bfe5efd",
+   "op": "update",
+   "before": {
+    "Description": "A ring at your feet for 30 seconds: in the Seelie Court it heals allies inside, in the Unseelie Court it drains enemies."
+   },
+   "after": {
+    "Description": "A ring at your feet for 30 seconds: burns enemies inside and heals allies 3% every 3 seconds. In the Unseelie Court it also drains half its damage to you; in the Seelie Court it heals 6%."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "8da102b2-14ab-4a0f-913b-536b5cffed73",
+   "op": "update",
+   "before": {
+    "Description": "A ring at your feet for 30 seconds: in the Seelie Court it heals allies inside, in the Unseelie Court it drains enemies."
+   },
+   "after": {
+    "Description": "A ring at your feet for 30 seconds: burns enemies inside and heals allies 3% every 3 seconds. In the Unseelie Court it also drains half its damage to you; in the Seelie Court it heals 6%."
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64006",
+   "op": "update",
+   "before": {
+    "Icon": 1678
+   },
+   "after": {
+    "Icon": 5822
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64038",
+   "op": "update",
+   "before": {
+    "Icon": 1678
+   },
+   "after": {
+    "Icon": 5822
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64070",
+   "op": "update",
+   "before": {
+    "Icon": 1678
+   },
+   "after": {
+    "Icon": 5822
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64102",
+   "op": "update",
+   "before": {
+    "Icon": 1678
+   },
+   "after": {
+    "Icon": 5822
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64134",
+   "op": "update",
+   "before": {
+    "Icon": 1678
+   },
+   "after": {
+    "Icon": 5822
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64166",
+   "op": "update",
+   "before": {
+    "Icon": 1678
+   },
+   "after": {
+    "Icon": 5822
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64198",
+   "op": "update",
+   "before": {
+    "Icon": 1678
+   },
+   "after": {
+    "Icon": 5822
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64230",
+   "op": "update",
+   "before": {
+    "Icon": 1678
+   },
+   "after": {
+    "Icon": 5822
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64212",
+   "op": "update",
+   "before": {
+    "Icon": 1678
+   },
+   "after": {
+    "Icon": 6804
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64244",
+   "op": "update",
+   "before": {
+    "Icon": 1678
+   },
+   "after": {
+    "Icon": 6804
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64013",
+   "op": "update",
+   "before": {
+    "Icon": 1457
+   },
+   "after": {
+    "Icon": 1504
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64045",
+   "op": "update",
+   "before": {
+    "Icon": 1457
+   },
+   "after": {
+    "Icon": 1504
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64077",
+   "op": "update",
+   "before": {
+    "Icon": 1457
+   },
+   "after": {
+    "Icon": 1504
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64109",
+   "op": "update",
+   "before": {
+    "Icon": 1457
+   },
+   "after": {
+    "Icon": 1504
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64141",
+   "op": "update",
+   "before": {
+    "Icon": 1457
+   },
+   "after": {
+    "Icon": 1504
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64173",
+   "op": "update",
+   "before": {
+    "Icon": 1457
+   },
+   "after": {
+    "Icon": 1504
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64205",
+   "op": "update",
+   "before": {
+    "Icon": 1457
+   },
+   "after": {
+    "Icon": 1504
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64237",
+   "op": "update",
+   "before": {
+    "Icon": 1457
+   },
+   "after": {
+    "Icon": 1504
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64204",
+   "op": "update",
+   "before": {
+    "Icon": 1506
+   },
+   "after": {
+    "Icon": 7036
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64236",
+   "op": "update",
+   "before": {
+    "Icon": 1506
+   },
+   "after": {
+    "Icon": 7036
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64182",
+   "op": "update",
+   "before": {
+    "Icon": 1506
+   },
+   "after": {
+    "Icon": 11206
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64214",
+   "op": "update",
+   "before": {
+    "Icon": 1506
+   },
+   "after": {
+    "Icon": 11206
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "pendragon-64246",
+   "op": "update",
+   "before": {
+    "Icon": 1506
+   },
+   "after": {
+    "Icon": 11206
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "tuatha-73006",
+   "op": "update",
+   "before": {
+    "Icon": 5445
+   },
+   "after": {
+    "Icon": 5483
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "tuatha-73038",
+   "op": "update",
+   "before": {
+    "Icon": 5445
+   },
+   "after": {
+    "Icon": 5483
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "tuatha-73070",
+   "op": "update",
+   "before": {
+    "Icon": 5445
+   },
+   "after": {
+    "Icon": 5483
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "tuatha-73102",
+   "op": "update",
+   "before": {
+    "Icon": 5445
+   },
+   "after": {
+    "Icon": 5483
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "tuatha-73134",
+   "op": "update",
+   "before": {
+    "Icon": 5445
+   },
+   "after": {
+    "Icon": 5483
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "tuatha-73166",
+   "op": "update",
+   "before": {
+    "Icon": 5445
+   },
+   "after": {
+    "Icon": 5483
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "tuatha-73198",
+   "op": "update",
+   "before": {
+    "Icon": 5445
+   },
+   "after": {
+    "Icon": 5483
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "tuatha-73230",
+   "op": "update",
+   "before": {
+    "Icon": 5445
+   },
+   "after": {
+    "Icon": 5483
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "tuatha-73212",
+   "op": "update",
+   "before": {
+    "Icon": 5445
+   },
+   "after": {
+    "Icon": 13080
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "tuatha-73244",
+   "op": "update",
+   "before": {
+    "Icon": 5445
+   },
+   "after": {
+    "Icon": 13080
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "ca698272-fa1f-4e45-a508-fefd49d15e2d",
+   "op": "update",
+   "before": {
+    "Icon": 5445
+   },
+   "after": {
+    "Icon": 10801
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "39ce1a7b-06de-41e6-aef9-d78ff2574cb7",
+   "op": "update",
+   "before": {
+    "Icon": 11008
+   },
+   "after": {
+    "Icon": 780
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "52c0afd9-0c2d-497b-8645-2ab247d008ed",
+   "op": "update",
+   "before": {
+    "ClientEffect": 11314,
+    "Icon": 11314
+   },
+   "after": {
+    "ClientEffect": 7298,
+    "Icon": 7298
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "a07f5184-f623-47bd-bf78-641ca7ad84bc",
+   "op": "update",
+   "before": {
+    "ClientEffect": 11314,
+    "Icon": 11314
+   },
+   "after": {
+    "ClientEffect": 7298,
+    "Icon": 7298
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "c8a23ab1-37e3-42fe-9969-65f26a43d7ce",
+   "op": "update",
+   "before": {
+    "ClientEffect": 11314,
+    "Icon": 11314
+   },
+   "after": {
+    "ClientEffect": 7298,
+    "Icon": 7298
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "be662223-6f00-4502-91db-576ed512c578",
+   "op": "update",
+   "before": {
+    "ClientEffect": 11314,
+    "Icon": 11314
+   },
+   "after": {
+    "ClientEffect": 7298,
+    "Icon": 7298
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "7d0fc2dd-2843-48e2-8639-01a58e438c0a",
+   "op": "update",
+   "before": {
+    "ClientEffect": 11314,
+    "Icon": 11314
+   },
+   "after": {
+    "ClientEffect": 7298,
+    "Icon": 7298
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "a50d8239-1c83-415a-bb30-b3a208d097c4",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 4106,
+    "Icon": 4106
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "859c16b3-7ef8-4fe9-b508-d021c76e6766",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 4106,
+    "Icon": 4106
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "e7e15b75-6d4f-46c6-b5ea-74dfb440f0bb",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 4106,
+    "Icon": 4106
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "779c3d2e-44d0-480f-af60-f1598ff751b8",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 4106,
+    "Icon": 4106
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3606efa9-c8e5-44bb-8ec1-4e0b235ee767",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 4106,
+    "Icon": 4106
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3eeb6f59-237b-4690-9a2a-b6e0866a88f2",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 4106,
+    "Icon": 4106
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "b1b64491-1a79-4dc7-808a-8cad00801be9",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 4106,
+    "Icon": 4106
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "0d6c495b-b97b-4308-9a47-8c3adf3e5440",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 4106,
+    "Icon": 4106
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "47c4f1c2-ebdf-49cd-9839-eb7982407d33",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 4106,
+    "Icon": 4106
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "b03a8ecb-f3a3-4088-b241-cc1b89f52344",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 4106,
+    "Icon": 4106
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "8a6e0377-8636-4bba-ac1f-50f12c464238",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 4106,
+    "Icon": 4106
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "7a412bc9-5099-4034-85ba-f94d7778a047",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 4106,
+    "Icon": 4106
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "d9b2cf6f-985b-4921-9871-621c7aedd805",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 4106,
+    "Icon": 4106
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "da44615e-dd4f-465c-b509-4eac2131262e",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 4106,
+    "Icon": 4106
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2e97dbfe-bcc9-4dd4-bb0c-ea2d273cb3b3",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 4106,
+    "Icon": 4106
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "7759ae52-344e-4b04-9e4f-ca717dd583a6",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 4106,
+    "Icon": 4106
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "37a4bd24-715f-4f10-9110-f5786037b793",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 4106,
+    "Icon": 4106
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "dd554e07-3b1b-4766-b3af-a5cefd5a40b4",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 4106,
+    "Icon": 4106
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2cec6390-82b4-49eb-a247-a0adcb407acb",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 4106,
+    "Icon": 4106
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3a2908e3-5e8e-4efe-b1ab-13d0a4b07f6b",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 4106,
+    "Icon": 4106
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "aa836554-cc6b-4727-82c0-c7ec5b902746",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 5274,
+    "Icon": 5274
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "393bd76c-72aa-4126-914a-d4dcf66c05bf",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 5274,
+    "Icon": 5274
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "7736b8bb-e2ca-4461-a9b0-057fb20898b6",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 5274,
+    "Icon": 5274
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "1107552c-0fac-4b98-838b-85c0655887d1",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 5274,
+    "Icon": 5274
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "68b79119-39f7-4380-9079-ccde7ddffc4f",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 5274,
+    "Icon": 5274
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "93f46757-3954-41a7-91bb-95dafa46a15e",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 5274,
+    "Icon": 5274
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "c8a81f61-9f11-49fe-a38a-5094486a24aa",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 5274,
+    "Icon": 5274
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "bc764ea4-b80f-4a47-9188-4889602b16f1",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 5274,
+    "Icon": 5274
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "ab86b40a-9305-473d-a854-b32d1a605898",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 5274,
+    "Icon": 5274
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "4f22a75d-cecd-4dc8-ac7f-732ec4a6caf7",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 5274,
+    "Icon": 5274
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "b980b069-b5e7-43b0-888e-f9cc33460f7c",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 5274,
+    "Icon": 5274
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "3d3d683d-aa2c-4f48-bd37-1e9a61312bb2",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 5274,
+    "Icon": 5274
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2adf887d-5e06-44ea-9a43-6d584e9757d9",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 5274,
+    "Icon": 5274
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "9afdba6d-006f-48eb-9dcb-f7a1e83cd0b4",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 5274,
+    "Icon": 5274
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "c53a8fb5-01f8-4dfb-8381-49a837a7142a",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 5274,
+    "Icon": 5274
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "a4cf75cc-2c0d-4a19-8fa3-ed233cf20876",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 5274,
+    "Icon": 5274
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "eedfbb99-8854-4431-8281-d14662df74f5",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 5274,
+    "Icon": 5274
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "e429454c-b2cf-4a43-a6a3-39c502ff7fce",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 5274,
+    "Icon": 5274
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "44c30d5a-5cc6-466b-976a-28e14c5c51cc",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 5274,
+    "Icon": 5274
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "6e30ba2a-6205-416f-83f4-3066fa80aa72",
+   "op": "update",
+   "before": {
+    "ClientEffect": 5433,
+    "Icon": 5433
+   },
+   "after": {
+    "ClientEffect": 5274,
+    "Icon": 5274
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "ea841735-e091-43a2-bf60-d852df2aaa35",
+   "op": "delete",
+   "before": {
+    "CharClass": 65,
+    "AbilityKey": "AtlasOF_MasteryOfMagery",
+    "LastTimeRowUpdated": "2026-10-23T01:24:44.699718+00:00",
+    "ClassXRealmAbility_Atlas_ID": "ea841735-e091-43a2-bf60-d852df2aaa35"
+   },
+   "after": {}
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "91761f8b-c46d-4859-8e0c-9cdc5139f2de",
+   "op": "delete",
+   "before": {
+    "CharClass": 65,
+    "AbilityKey": "AtlasOF_WildMinion",
+    "LastTimeRowUpdated": "2026-10-23T01:24:44.699718+00:00",
+    "ClassXRealmAbility_Atlas_ID": "91761f8b-c46d-4859-8e0c-9cdc5139f2de"
+   },
+   "after": {}
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "1bed2be4-f381-4be2-aaf8-1e05beb53272",
+   "op": "delete",
+   "before": {
+    "CharClass": 65,
+    "AbilityKey": "AtlasOF_StaticTempest",
+    "LastTimeRowUpdated": "2026-10-23T01:24:44.699718+00:00",
+    "ClassXRealmAbility_Atlas_ID": "1bed2be4-f381-4be2-aaf8-1e05beb53272"
+   },
+   "after": {}
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "03b2e72f-cf52-4e4c-b75c-941d3157f1af",
+   "op": "delete",
+   "before": {
+    "CharClass": 65,
+    "AbilityKey": "AtlasOF_AugAcuity",
+    "LastTimeRowUpdated": "2026-10-23T01:24:44.698717+00:00",
+    "ClassXRealmAbility_Atlas_ID": "03b2e72f-cf52-4e4c-b75c-941d3157f1af"
+   },
+   "after": {}
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "4ce61753-889a-4d97-8c30-494e3946f841",
+   "op": "delete",
+   "before": {
+    "CharClass": 67,
+    "AbilityKey": "AtlasOF_MasteryOfMagery",
+    "LastTimeRowUpdated": "2026-10-25T00:45:20.965220+00:00",
+    "ClassXRealmAbility_Atlas_ID": "4ce61753-889a-4d97-8c30-494e3946f841"
+   },
+   "after": {}
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "72d48f50-2f28-4343-b4bb-008a87d8f0c6",
+   "op": "delete",
+   "before": {
+    "CharClass": 67,
+    "AbilityKey": "AtlasOF_WildMinion",
+    "LastTimeRowUpdated": "2026-10-25T00:45:20.965220+00:00",
+    "ClassXRealmAbility_Atlas_ID": "72d48f50-2f28-4343-b4bb-008a87d8f0c6"
+   },
+   "after": {}
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "9343f7cb-aee0-4b0c-88ba-b93c459e4b66",
+   "op": "delete",
+   "before": {
+    "CharClass": 67,
+    "AbilityKey": "AtlasOF_StaticTempest",
+    "LastTimeRowUpdated": "2026-10-25T00:45:20.965220+00:00",
+    "ClassXRealmAbility_Atlas_ID": "9343f7cb-aee0-4b0c-88ba-b93c459e4b66"
+   },
+   "after": {}
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "0d561993-1688-409b-8ae3-53d8a16c4a16",
+   "op": "delete",
+   "before": {
+    "CharClass": 67,
+    "AbilityKey": "AtlasOF_AugAcuity",
+    "LastTimeRowUpdated": "2026-10-25T00:45:20.965220+00:00",
+    "ClassXRealmAbility_Atlas_ID": "0d561993-1688-409b-8ae3-53d8a16c4a16"
+   },
+   "after": {}
+  },
+  {
+   "table": "Ability",
+   "key": 377,
+   "op": "update",
+   "before": {
+    "Name": "Storm Mastery"
+   },
+   "after": {
+    "Name": "Royal Mastery"
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 399,
+   "op": "update",
+   "before": {
+    "Name": "Storm Mastery"
+   },
+   "after": {
+    "Name": "Sidhe Mastery"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

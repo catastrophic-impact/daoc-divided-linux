@@ -1,0 +1,85 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-28T02:48:06.088194+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Spell",
+   "key": "902",
+   "op": "update",
+   "before": {
+    "CastTime": 2.5
+   },
+   "after": {
+    "CastTime": 2.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "903",
+   "op": "update",
+   "before": {
+    "CastTime": 2.5
+   },
+   "after": {
+    "CastTime": 2.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "904",
+   "op": "update",
+   "before": {
+    "CastTime": 2.5
+   },
+   "after": {
+    "CastTime": 2.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "905",
+   "op": "update",
+   "before": {
+    "CastTime": 2.5
+   },
+   "after": {
+    "CastTime": 2.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "906",
+   "op": "update",
+   "before": {
+    "CastTime": 2.5
+   },
+   "after": {
+    "CastTime": 2.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "907",
+   "op": "update",
+   "before": {
+    "CastTime": 2.5
+   },
+   "after": {
+    "CastTime": 2.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "908",
+   "op": "update",
+   "before": {
+    "CastTime": 2.5
+   },
+   "after": {
+    "CastTime": 2.0
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

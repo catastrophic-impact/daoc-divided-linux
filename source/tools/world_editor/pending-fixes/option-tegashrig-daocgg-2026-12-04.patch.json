@@ -1,0 +1,52 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-04T22:33:52.225581+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Spell",
+   "key": "local-mauler-test-v1-67115",
+   "op": "update",
+   "before": {
+    "Damage": 5.0
+   },
+   "after": {
+    "Damage": 7
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-mauler-test-v1-67116",
+   "op": "update",
+   "before": {
+    "Damage": 10.0
+   },
+   "after": {
+    "Damage": 14
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-mauler-test-v1-67117",
+   "op": "update",
+   "before": {
+    "Damage": 15.0
+   },
+   "after": {
+    "Damage": 21
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-mauler-test-v1-67118",
+   "op": "update",
+   "before": {
+    "Damage": 20.0
+   },
+   "after": {
+    "Damage": 28
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

@@ -1,0 +1,65 @@
+[
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 902
+  },
+  "set": {
+   "CastTime": 2.0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 903
+  },
+  "set": {
+   "CastTime": 2.0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 904
+  },
+  "set": {
+   "CastTime": 2.0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 905
+  },
+  "set": {
+   "CastTime": 2.0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 906
+  },
+  "set": {
+   "CastTime": 2.0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 907
+  },
+  "set": {
+   "CastTime": 2.0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 908
+  },
+  "set": {
+   "CastTime": 2.0
+  }
+ }
+]

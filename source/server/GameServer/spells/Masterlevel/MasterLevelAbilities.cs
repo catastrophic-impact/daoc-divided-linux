@@ -929,7 +929,7 @@ namespace DOL.GS.Spells
             Add(new MLAbility
             {
                 Path = "Perfecter", Level = 4, Passive = true,
-                Describe = s => "Passive: +30% concentration and +10% healing."
+                Describe = s => $"Passive: +{MasterLevelRules.GreatnessConcentrationPercent}% concentration and +10% healing."
             });
             Add(new MLAbility
             {

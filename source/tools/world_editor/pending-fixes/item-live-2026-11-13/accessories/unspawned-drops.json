@@ -1,0 +1,9385 @@
+[
+ {
+  "Id_nb": "lv1574",
+  "name": "Necrotic Jeweled Skull",
+  "realm": "Albion",
+  "live_monsters": [
+   "Arawn Commander"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv2325",
+  "name": "Red Eye",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Red-eye"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv2360",
+  "name": "Jeweled Wolf Eye Necklace",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Howl"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv2373",
+  "name": "Luminescent Choker",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Big Paw"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv2377",
+  "name": "Manoi Belt",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Caelis Manoi"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "cq_cursed_ring",
+  "name": "Cursed Ring",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Scaird"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv4605",
+  "name": "Enslaved Orm's Collar",
+  "realm": "Midgard",
+  "live_monsters": [
+   "enslaved orm",
+   "enslaved orm runner"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv4606",
+  "name": "Enslaved Biter's Muzzle Wrap",
+  "realm": "Midgard",
+  "live_monsters": [
+   "enslaved orm biter"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv4785",
+  "name": "Symbol of the Spirits",
+  "realm": "All",
+  "live_monsters": [
+   "Inconnu Apparition"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv4793",
+  "name": "Symbol of Shortbeard's Clan",
+  "realm": "All",
+  "live_monsters": [
+   "Valkyn Apparition"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv5069",
+  "name": "Bear-hide Belt",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Jelloc"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv5070",
+  "name": "Bear-totem Necklace",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Ursin"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv5523",
+  "name": "Glowing Black Eye",
+  "realm": "Midgard",
+  "live_monsters": [
+   "enslaved orm",
+   "enslaved orm runner",
+   "enslaved orm biter"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv5921",
+  "name": "Badger Tooth Necklace",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Gualach"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv5932",
+  "name": "Badger Fur Cloak",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Mathair"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv7403",
+  "name": "Perfect Gem",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "rock guardian"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv7404",
+  "name": "Flawed Gem",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "rock guardian"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv7407",
+  "name": "Ether Ring",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "amalgamate parthanan"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv7413",
+  "name": "Bilk's Blue Cloak",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "blue bilk"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv7416",
+  "name": "Cronsidhe's Red Eye",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "cronsidhe"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv7511",
+  "name": "Valorous Mane",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "siabra escort"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv7795",
+  "name": "Cloak of Loathing",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Bricriu Nemhthenga"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv8140",
+  "name": "Bloodstone Left Eye",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "rock guardian"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv8141",
+  "name": "Bloodstone Right Eye",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "rock guardian"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv8636",
+  "name": "Rage Sprite Belt",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Hidden Weapon Cache",
+   "Aquatic Shield",
+   "water sheerie",
+   "rage sprite"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv8637",
+  "name": "Chain of Rage",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Hidden Weapon Cache",
+   "Aquatic Shield",
+   "water sheerie",
+   "rage sprite"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv9779",
+  "name": "Deathbane Gem",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Hellhag"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv9780",
+  "name": "Macabre Muire Jewel",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Shyena Muire"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv10198",
+  "name": "Tabor's Ethereal Mantle",
+  "realm": "All",
+  "live_monsters": [
+   "Ghost of Tabor"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv12182",
+  "name": "Ring of the Stonewatch",
+  "realm": "Albion",
+  "live_monsters": [
+   "Grogotos"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv12783",
+  "name": "Basher's Sash",
+  "realm": "Albion",
+  "live_monsters": [
+   "Beater",
+   "Basher"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv12784",
+  "name": "Cyclop's Pupil",
+  "realm": "Albion",
+  "live_monsters": [
+   "Beater",
+   "Basher"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv12785",
+  "name": "Pulsing Gem",
+  "realm": "Albion",
+  "live_monsters": [
+   "Beater",
+   "Basher"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv12786",
+  "name": "Conquerer's Cloak",
+  "realm": "Albion",
+  "live_monsters": [
+   "Beater",
+   "Basher"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv12789",
+  "name": "Beater's Poked Eye",
+  "realm": "Albion",
+  "live_monsters": [
+   "Beater",
+   "Basher"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv13590",
+  "name": "Vae Inimicus Diamond Ring",
+  "realm": "All",
+  "live_monsters": [
+   "evocatus augusti"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv13593",
+  "name": "Vae Inimicus Ruby Ring",
+  "realm": "All",
+  "live_monsters": [
+   "centurio princeps praetorii"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv13595",
+  "name": "Vae Inimicus Compes",
+  "realm": "All",
+  "live_monsters": [
+   "centurio princeps praetorii"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv14063",
+  "name": "Dusty Leather Belt",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Brice Yarley",
+   "John Yarley",
+   "Patrick Yarley",
+   "Byron Yarley"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv14064",
+  "name": "Dusty Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Brice Yarley",
+   "John Yarley",
+   "Patrick Yarley",
+   "Byron Yarley"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv14065",
+  "name": "Dusty Cloak ",
+  "realm": "All",
+  "live_monsters": [
+   "Brice Yarley",
+   "John Yarley",
+   "Patrick Yarley",
+   "Byron Yarley"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv14891",
+  "name": "Royal Lupine Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Grimnought Ejnar"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv14892",
+  "name": "Royal Lupine Gem",
+  "realm": "All",
+  "live_monsters": [
+   "Grimnought Ejnar"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv14893",
+  "name": "Royal Lupine Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Grimnought Ejnar"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv15237",
+  "name": "Commander's Adamantine Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "watchman commander"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv15238",
+  "name": "Commander's Potent Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "watchman commander"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv15251",
+  "name": "Commander's Silken Cord",
+  "realm": "All",
+  "live_monsters": [
+   "watchman commander"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv15457",
+  "name": "Dragonfly Tail necklace",
+  "realm": "Albion",
+  "live_monsters": [
+   "Buzz"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv15458",
+  "name": "Braided Dragonfly Leg cloak",
+  "realm": "Albion",
+  "live_monsters": [
+   "Buzz"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv15459",
+  "name": "Dragonfly Eye",
+  "realm": "Albion",
+  "live_monsters": [
+   "Buzz"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv16007",
+  "name": "Bracelet of the Champion",
+  "realm": "Albion",
+  "live_monsters": [
+   "Eternal Hate"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv16008",
+  "name": "Girdle of the Champion",
+  "realm": "Albion",
+  "live_monsters": [
+   "Geryon"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv16010",
+  "name": "Bracelet of the Champion",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Eternal Hate"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv16011",
+  "name": "Girdle of the Champion",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Bres"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv16013",
+  "name": "Bracelet of the Champion",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Eternal Hate"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv16014",
+  "name": "Girdle of the Champion",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Rugak"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv16015",
+  "name": "Champion's Cloak of Shielding",
+  "realm": "Albion",
+  "live_monsters": [
+   "Baron Phillip Eddington"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv16016",
+  "name": "Champion's Cloak of Shielding",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Nephraal"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv16017",
+  "name": "Champion's Cloak of Shielding",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Morfesa"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv16081",
+  "name": "Charred Pentaglyph",
+  "realm": "All",
+  "live_monsters": [
+   "Utgard-Lok",
+   "Crom Cruiach",
+   "Azazel"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv16534",
+  "name": "Ice Sculptor Eye",
+  "realm": "All",
+  "live_monsters": [
+   "ice sculptor",
+   "ice scupltor"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv16549",
+  "name": "Griffon Claw Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Arr"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17344",
+  "name": "Five Fingers Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Nadius"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17349",
+  "name": "Gem of the Sea",
+  "realm": "All",
+  "live_monsters": [
+   "Nadius"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17395",
+  "name": "Elsk's Necklace",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Elsk"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17396",
+  "name": "Elsk's Ring",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Elsk"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17397",
+  "name": "Elsk's Bracer",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Elsk"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17398",
+  "name": "Elsk's Jewel",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Elsk"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17926",
+  "name": "Persistent Gem of Emptyness",
+  "realm": "All",
+  "live_monsters": [
+   "Dob"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17927",
+  "name": "Persistent Gem of Disruption",
+  "realm": "All",
+  "live_monsters": [
+   "Dob"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17928",
+  "name": "Orla's Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Orla"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17940",
+  "name": "Edler Cloak of Strength",
+  "realm": "All",
+  "live_monsters": [
+   "Phra the Elder"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17942",
+  "name": "Midar's Bracer of Power",
+  "realm": "All",
+  "live_monsters": [
+   "Midar"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17943",
+  "name": "Midar's Bracer of Strength",
+  "realm": "All",
+  "live_monsters": [
+   "Midar"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17944",
+  "name": "Midar's Bracer of Dexterity",
+  "realm": "All",
+  "live_monsters": [
+   "Midar"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17946",
+  "name": "Natyl's Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Natyl"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17949",
+  "name": "Lough Derg Dingy Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Caoranach"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17951",
+  "name": "Swiftfoot's Ring of Alacrity",
+  "realm": "All",
+  "live_monsters": [
+   "Swiftfoot"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17961",
+  "name": "Lough Gur Cloak of Health",
+  "realm": "All",
+  "live_monsters": [
+   "Aodhan"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17962",
+  "name": "Lough Gur Cloak of Speed",
+  "realm": "All",
+  "live_monsters": [
+   "Aodhan"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17963",
+  "name": "Suarachan Bracer of Empathy",
+  "realm": "All",
+  "live_monsters": [
+   "Suarachan"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv17964",
+  "name": "Suarachan Bracer of Intelligence",
+  "realm": "All",
+  "live_monsters": [
+   "Suarachan"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv18118",
+  "name": "Thorntoe's Twisted Twig Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Damibard Thorntoe"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv18148",
+  "name": "Emissary's Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Emissary of Logi"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv18149",
+  "name": "Logi's Gem",
+  "realm": "All",
+  "live_monsters": [
+   "Emissary of Logi"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv18150",
+  "name": "Emissary's Imbued Carnelian",
+  "realm": "All",
+  "live_monsters": [
+   "Emissary of Logi"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv18164",
+  "name": "Mayor's Ruby Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Mayor Berald"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv18181",
+  "name": "Shrilling Gem",
+  "realm": "All",
+  "live_monsters": [
+   "Urpont"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv18182",
+  "name": "Spotty Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Urpont"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv18366",
+  "name": "Erubescent Mithril Chain",
+  "realm": "All",
+  "live_monsters": [
+   "Red Lady"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv18430",
+  "name": "Cichol's Headwrap",
+  "realm": "All",
+  "live_monsters": [
+   "Cichol Grichnos"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv18442",
+  "name": "Song of Speed Ring",
+  "realm": "All",
+  "live_monsters": [
+   "ixthiar creeper"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv18449",
+  "name": "Luck of the Hunt Gem",
+  "realm": "All",
+  "live_monsters": [
+   "hrimthursa trophy-hunter"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv18450",
+  "name": "Griffin Trophy Pelt Belt",
+  "realm": "All",
+  "live_monsters": [
+   "hrimthursa trophy-hunter"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv18451",
+  "name": "Griffin Teeth Pendant",
+  "realm": "All",
+  "live_monsters": [
+   "hrimthursa trophy-hunter"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv18754",
+  "name": "Drakoran Hide Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Vaerin"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv18756",
+  "name": "Drakoran Hide Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Vaerin"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv19561",
+  "name": "Scurceol's Sturdy Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Norvel",
+   "Lor'bane's servant"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv19569",
+  "name": "Platinum Staff Headpiece",
+  "realm": "All",
+  "live_monsters": [
+   "Moss Covered Guardian"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv19570",
+  "name": "Liquid Mithril",
+  "realm": "All",
+  "live_monsters": [
+   "Overman Hurath"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv20743",
+  "name": "Leaper Hide Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Leaper Lord"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv20744",
+  "name": "Rangfar's Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Rangfar"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv21226",
+  "name": "Ring of the Brute",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "fomorian bruid"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv21227",
+  "name": "Fencer's ring",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "fomorian bruid"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv21228",
+  "name": "Ring of Spears",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "fomorian bruid"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv21232",
+  "name": "Silver-Jeweled chain",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "fomorian preachan"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv21233",
+  "name": "Preachan's girdle",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "fomorian preachan"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv21234",
+  "name": "Fomorian Skin belt",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "fomorian preachan"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv21235",
+  "name": "Easpag's cloak",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "mantid easpag"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv21236",
+  "name": "Bishops cloak",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "mantid easpag"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv21237",
+  "name": "Spider Silk cloak",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "mantid easpag"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv21444",
+  "name": "Doomwarded Choker",
+  "realm": "All",
+  "live_monsters": [
+   "Apocalypse"
+  ],
+  "area": "Epic store",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv21510",
+  "name": "Bracer of Royal Station",
+  "realm": "Albion",
+  "live_monsters": [
+   "Advisor Belias"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv21511",
+  "name": "Belias's Shadowed Cowl",
+  "realm": "Albion",
+  "live_monsters": [
+   "Advisor Belias"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv21512",
+  "name": "Gem of Midnight",
+  "realm": "All",
+  "live_monsters": [
+   "Advisor Belias"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv22681",
+  "name": "Colialt's Shroud",
+  "realm": "Albion",
+  "live_monsters": [
+   "Colialt"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv22682",
+  "name": "Colialt's Insignia",
+  "realm": "Albion",
+  "live_monsters": [
+   "Colialt"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv22683",
+  "name": "Faithless Idol of Colialt",
+  "realm": "Albion",
+  "live_monsters": [
+   "Colialt"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv22684",
+  "name": "Colialt's Belt of Preclusion",
+  "realm": "Albion",
+  "live_monsters": [
+   "Colialt"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv22805",
+  "name": "Crystallized Treant Seed",
+  "realm": "All",
+  "live_monsters": [
+   "garran treant seedling"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv22820",
+  "name": "Gormror's Jewel of Protection",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Gormror"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv22821",
+  "name": "Gormror's Jewel of Resistance",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Gormror"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv22822",
+  "name": "Gormror's Jewel of Preservation",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Gormror"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv22823",
+  "name": "Gormror's Jewel of Power",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Gormror"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23123",
+  "name": "Hem'varn's Jewel of Piety",
+  "realm": "All",
+  "live_monsters": [
+   "undead hem'varn"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23124",
+  "name": "Hem'varn's Ring of Power",
+  "realm": "All",
+  "live_monsters": [
+   "undead hem'varn"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23181",
+  "name": "Remadun den Laerd's Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Remadun den Laerd"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23203",
+  "name": "Rift Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "The Rift"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23204",
+  "name": "Ring of the Rift",
+  "realm": "All",
+  "live_monsters": [
+   "The Rift"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23258",
+  "name": "Drau'gyn Sphere Fire Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "drau'gyn sphere"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23259",
+  "name": "Drau'gyn Sphere Smiting Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "drau'gyn sphere"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23260",
+  "name": "Drau'gyn Sphere Matter Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "drau'gyn sphere"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23303",
+  "name": "Animal Skin Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Parg the Hunter"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23369",
+  "name": "Fomorian Toe",
+  "realm": "All",
+  "live_monsters": [
+   "fomorian insipistruct"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23459",
+  "name": "Bairee's Eye",
+  "realm": "All",
+  "live_monsters": [
+   "Bairee Qua"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23477",
+  "name": "Heart of the Hunter",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Hunter Reesa"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23478",
+  "name": "Arrow-Shaped Necklace",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Hunter Reesa"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23757",
+  "name": "Darkslayer's Camouflage",
+  "realm": "All",
+  "live_monsters": [
+   "Valnir Modreth"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23962",
+  "name": "Engraved Griffon Talon Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Maxthal-Arii"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23963",
+  "name": "Etched Griffon Hide Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Maxthal-Arii"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23964",
+  "name": "Arcane Griffon Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Maxthal-Arii"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23965",
+  "name": "Griffon Chain of Deflection",
+  "realm": "All",
+  "live_monsters": [
+   "Maxthal-Arii"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23969",
+  "name": "Soul Stone",
+  "realm": "All",
+  "live_monsters": [
+   "Occultist Nera",
+   "Oracle Kel",
+   "Drakulv Stone Keeper",
+   "Abagath Stone Keeper",
+   "Vault Stone Keeper"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23973",
+  "name": "Gem of Chicanery",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Kriszixk"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23974",
+  "name": "Gem of Recovery",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Kriszixk"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23975",
+  "name": "Gem of Ruggedness",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Kriszixk"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv23976",
+  "name": "Belt of the Silvered Blade",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Klzkizk"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv24206",
+  "name": "Heavy Essence Shard",
+  "realm": "All",
+  "live_monsters": [
+   "Arndulf"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv24207",
+  "name": "Divine Essence Shard",
+  "realm": "All",
+  "live_monsters": [
+   "Arndulf"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv24208",
+  "name": "Lucid Essence Shard",
+  "realm": "All",
+  "live_monsters": [
+   "Arndulf"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv24209",
+  "name": "Adept Essence Shard",
+  "realm": "All",
+  "live_monsters": [
+   "Arndulf"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv24210",
+  "name": "Peaceful Essence Shard",
+  "realm": "All",
+  "live_monsters": [
+   "Arndulf"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv25198",
+  "name": "Lady Elisha's Vessel",
+  "realm": "Albion",
+  "live_monsters": [
+   "Lady Elisha"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv25590",
+  "name": "Blood Stone",
+  "realm": "All",
+  "live_monsters": [
+   "Blood God",
+   "corrupt dragon hatchling",
+   "Drakulv Stone Keeper",
+   "Abagath Stone Keeper",
+   "Vault Stone Keeper"
+  ],
+  "area": "Drop (raid/dragon) - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv25780",
+  "name": "Cape of the Pictish Hero",
+  "realm": "All",
+  "live_monsters": [
+   "Columba"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv26274",
+  "name": "Dream Stone",
+  "realm": "All",
+  "live_monsters": [
+   "Dream Stone",
+   "Drakulv Stone Keeper",
+   "Abagath Stone Keeper",
+   "Vault Stone Keeper"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv26748",
+  "name": "Dragon Stone",
+  "realm": "All",
+  "live_monsters": [
+   "Dark Dragon Knight",
+   "Drakulv Stone Keeper",
+   "Abagath Stone Keeper",
+   "Vault Stone Keeper"
+  ],
+  "area": "Drop (raid/dragon) - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv27070",
+  "name": "Targaid Gem",
+  "realm": "All",
+  "live_monsters": [
+   "Glimmer Orin"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv27072",
+  "name": "Fairich Bracelet",
+  "realm": "All",
+  "live_monsters": [
+   "Glimmer Orin"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv29493",
+  "name": "Granite Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Malrassa"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv29494",
+  "name": "Golden Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Malrassa"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv29595",
+  "name": "Desmona's Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Desmona"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv29705",
+  "name": "Desmona's Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Desmona"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv30793",
+  "name": "Warder's Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Keeper of the Stone"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv30851",
+  "name": "Warder's Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Keeper of the Stone"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv31527",
+  "name": "Snowflake Woven Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Lady Grimalf"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv31531",
+  "name": "Forbidden Ring of Youth",
+  "realm": "All",
+  "live_monsters": [
+   "Melillian the Forsaken"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv31533",
+  "name": "Blood Mist Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Megalodon"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv31719",
+  "name": "Twisted Hair of Malamis",
+  "realm": "All",
+  "live_monsters": [
+   "Malamis"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv32093",
+  "name": "Bane of Arawn",
+  "realm": "Albion",
+  "live_monsters": [
+   "Theodore"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv32094",
+  "name": "Bane of Arawn",
+  "realm": "Albion",
+  "live_monsters": [
+   "Theodore"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv32095",
+  "name": "Bane of Arawn",
+  "realm": "Albion",
+  "live_monsters": [
+   "Theodore"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv32564",
+  "name": "Cursed Griffon Claw Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Arr"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv32790",
+  "name": "Vormgut's Gem of Swiftness",
+  "realm": "All",
+  "live_monsters": [
+   "Shaman Vormgut"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv32791",
+  "name": "Vormgut's Gem of Dexterity",
+  "realm": "All",
+  "live_monsters": [
+   "Shaman Vormgut"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv32797",
+  "name": "Hidden Bracelet",
+  "realm": "All",
+  "live_monsters": [
+   "Elder Gillich"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33169",
+  "name": "Belt of the Cladhammer",
+  "realm": "All",
+  "live_monsters": [
+   "Tolukin"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33362",
+  "name": "Wulfen Forfalska Bracer",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Leidolf"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33370",
+  "name": "Blackened Sash of the Sword",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Leidolf"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33417",
+  "name": "Wradech's Skin Belt",
+  "realm": "Albion",
+  "live_monsters": [
+   "Wradech"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33543",
+  "name": "Enar's Inertial Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Enar"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33544",
+  "name": "Enar's Dense-Woven Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Enar"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33545",
+  "name": "Enar's Shifting Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Enar"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33546",
+  "name": "Erland's Ensanguined Shroud",
+  "realm": "All",
+  "live_monsters": [
+   "Erland"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33547",
+  "name": "Erland's Bloodstone Pendant",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Erland"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33548",
+  "name": "Erland's Bloodstone Band",
+  "realm": "All",
+  "live_monsters": [
+   "Erland"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33549",
+  "name": "Esbjorn's Ensanguined Shroud",
+  "realm": "All",
+  "live_monsters": [
+   "Esbjorn"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33550",
+  "name": "Esbjorn's Bloodstone Pendant",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Esbjorn"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33551",
+  "name": "Esbjorn's Bloodstone Band",
+  "realm": "All",
+  "live_monsters": [
+   "Esbjorn"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33552",
+  "name": "Evert's Blood-flecked Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Evert"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33553",
+  "name": "Evert's Blood Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Evert"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33554",
+  "name": "Evert's Ensanguined Sash",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Evert"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33555",
+  "name": "Xothra's Fengarus-hide Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Xothra"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33556",
+  "name": "Xothra's Eye Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Xothra"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33557",
+  "name": "Xothra's Fengarus-hide Belt",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Xothra"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33558",
+  "name": "Zanguirus' Knuckle Wrap",
+  "realm": "All",
+  "live_monsters": [
+   "Zanguirus"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33559",
+  "name": "Zanguirus' Scale Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Zanguirus"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33560",
+  "name": "Zanguirus' Fengarus-hide Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Zanguirus"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33561",
+  "name": "Yigan's Knuckle Wrap",
+  "realm": "All",
+  "live_monsters": [
+   "Yigan"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33562",
+  "name": "Yigan's Scale Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Yigan"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33563",
+  "name": "Yigan's Fengarus-hide Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Yigan"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33564",
+  "name": "Xhidorah's Shadow Pendant",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Xhidorah"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33565",
+  "name": "Xhidorah's Fang Pendant",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Xhidorah"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33566",
+  "name": "Xhidorah's Scale Pendant",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Xhidorah"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv35316",
+  "name": "Wind Torn Cloak",
+  "realm": "Albion",
+  "live_monsters": [
+   "Sitamun"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv35317",
+  "name": "Wind Torn Cloak",
+  "realm": "Albion",
+  "live_monsters": [
+   "Sitamun"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv35318",
+  "name": "Wind Torn Cloak",
+  "realm": "Albion",
+  "live_monsters": [
+   "Sitamun"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv35319",
+  "name": "Wind Torn Cloak",
+  "realm": "Albion",
+  "live_monsters": [
+   "Sitamun"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv35320",
+  "name": "Wind Torn Cloak",
+  "realm": "Albion",
+  "live_monsters": [
+   "Sitamun"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv35321",
+  "name": "Wind Torn Cloak",
+  "realm": "Albion",
+  "live_monsters": [
+   "Sitamun"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv35322",
+  "name": "Wind Torn Cloak",
+  "realm": "Albion",
+  "live_monsters": [
+   "Sitamun"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv35323",
+  "name": "Wind Torn Cloak",
+  "realm": "Albion",
+  "live_monsters": [
+   "Sitamun"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv35451",
+  "name": "Wind Torn Cloak",
+  "realm": "Albion",
+  "live_monsters": [
+   "Sitamun"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36041",
+  "name": "Mantle of Impaling",
+  "realm": "All",
+  "live_monsters": [
+   "Antron Diplomat"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36050",
+  "name": "Mantle of Murky Waters",
+  "realm": "All",
+  "live_monsters": [
+   "Speos Diplomat"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36053",
+  "name": "Reef-Lord's Mantle",
+  "realm": "All",
+  "live_monsters": [
+   "Speos Arch Mage"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36056",
+  "name": "Staff Master's Choker",
+  "realm": "All",
+  "live_monsters": [
+   "Antron Chieftain"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36069",
+  "name": "Serpent-Blood Bracelet",
+  "realm": "All",
+  "live_monsters": [
+   "Bassem"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36095",
+  "name": "Bracer of Etheric Might",
+  "realm": "All",
+  "live_monsters": [
+   "Image of Dimitri",
+   "Image of Bulis",
+   "Image of Kaletor",
+   "Image of Thoas"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36096",
+  "name": "Band of Etheric Power",
+  "realm": "All",
+  "live_monsters": [
+   "Image of Dimitri",
+   "Image of Bulis",
+   "Image of Kaletor",
+   "Image of Thoas"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36097",
+  "name": "Bracer of Etheric Vitae",
+  "realm": "All",
+  "live_monsters": [
+   "Image of Bulis",
+   "Image of Dimitri",
+   "Image of Kaletor",
+   "Image of Thoas"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36101",
+  "name": "Bracer of Etheric Enhancement",
+  "realm": "All",
+  "live_monsters": [
+   "Image of Dimitri",
+   "Image of Bulis",
+   "Image of Kaletor",
+   "Image of Thoas"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36112",
+  "name": "Black Pearl Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Antron Treasure Hunter"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36116",
+  "name": "Mantle of Impaling",
+  "realm": "All",
+  "live_monsters": [
+   "Antron Diplomat"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36120",
+  "name": "Black Pearl Bracelet",
+  "realm": "All",
+  "live_monsters": [
+   "Speos Treasure Hunter"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36125",
+  "name": "Mantle of Murky Waters",
+  "realm": "All",
+  "live_monsters": [
+   "Speos Diplomat"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36127",
+  "name": "Gem of Mystic Alacrity",
+  "realm": "All",
+  "live_monsters": [
+   "Speos Arch Mage"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36131",
+  "name": "Staff Master's Choker",
+  "realm": "All",
+  "live_monsters": [
+   "Antron Chieftain"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36134",
+  "name": "Reef-Lord's Bracelet",
+  "realm": "All",
+  "live_monsters": [
+   "Speos Chieftain"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36147",
+  "name": "Spitting Cobra Girdle",
+  "realm": "All",
+  "live_monsters": [
+   "Ata"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36170",
+  "name": "Bracer of Etheric Might",
+  "realm": "All",
+  "live_monsters": [
+   "Image of Bulis",
+   "Image of Dimitri",
+   "Image of Kaletor",
+   "Image of Thoas"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36191",
+  "name": "Mantle of Impaling",
+  "realm": "All",
+  "live_monsters": [
+   "Antron Diplomat"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36200",
+  "name": "Mantle of Murky Waters",
+  "realm": "All",
+  "live_monsters": [
+   "Speos Diplomat"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36203",
+  "name": "Reef-Lord's Mantle",
+  "realm": "All",
+  "live_monsters": [
+   "Speos Arch Mage"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36206",
+  "name": "Staff Master's Choker",
+  "realm": "All",
+  "live_monsters": [
+   "Antron Chieftain"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36218",
+  "name": "Runed Serpent-Blood Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Bassem"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36247",
+  "name": "Bracer of Etheric Vitae",
+  "realm": "All",
+  "live_monsters": [
+   "Image of Dimitri",
+   "Image of Bulis",
+   "Image of Kaletor",
+   "Image of Thoas"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv36248",
+  "name": "Band of Etheric Skill",
+  "realm": "All",
+  "live_monsters": [
+   "Image of Dimitri",
+   "Image of Bulis",
+   "Image of Kaletor",
+   "Image of Thoas"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv37256",
+  "name": "Dragonfly Wing Earring",
+  "realm": "All",
+  "live_monsters": [
+   "Raobaen"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv38707",
+  "name": "Leoma's Might",
+  "realm": "All",
+  "live_monsters": [
+   "Leoma"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv38708",
+  "name": "Leoma's Wisdom",
+  "realm": "All",
+  "live_monsters": [
+   "Leoma"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv38709",
+  "name": "Leoma's Sight",
+  "realm": "All",
+  "live_monsters": [
+   "Leoma"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv38710",
+  "name": "Leoma's Will",
+  "realm": "All",
+  "live_monsters": [
+   "Leoma"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv38716",
+  "name": "Grimkel's Might",
+  "realm": "All",
+  "live_monsters": [
+   "Grimkel"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv38717",
+  "name": "Grimkel's Wisdom",
+  "realm": "All",
+  "live_monsters": [
+   "Grimkel"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv38718",
+  "name": "Grimkel's Sight",
+  "realm": "All",
+  "live_monsters": [
+   "Grimkel"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv38719",
+  "name": "Grimkel's Will",
+  "realm": "All",
+  "live_monsters": [
+   "Grimkel"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv38802",
+  "name": "Runed Dreadfin Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Antron Arch Mage"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv38804",
+  "name": "Striking Choker",
+  "realm": "All",
+  "live_monsters": [
+   "Speos Treasure Hunter"
+  ],
+  "area": "Drop - ToA",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39679",
+  "name": "Band of the Bowyer",
+  "realm": "All",
+  "live_monsters": [
+   "Lieutenant Khallus"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39680",
+  "name": "Pugilist's Pendant",
+  "realm": "All",
+  "live_monsters": [
+   "Lieutenant Khallus"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39685",
+  "name": "Silvery Bracelet of Clairvoyance",
+  "realm": "All",
+  "live_monsters": [
+   "Oar"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv42173",
+  "name": "Shrilas' Spirit Shackle",
+  "realm": "All",
+  "live_monsters": [
+   "Shrilas"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv42174",
+  "name": "Shrilas' Soul Shackle",
+  "realm": "All",
+  "live_monsters": [
+   "Shrilas"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv42675",
+  "name": "Mourn's Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Mourn"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv42679",
+  "name": "Bjarlan's Pendant",
+  "realm": "All",
+  "live_monsters": [
+   "Bjarlan"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv42684",
+  "name": "Grit's Gem",
+  "realm": "All",
+  "live_monsters": [
+   "Grit"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv42685",
+  "name": "Regal Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Prince El"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv42692",
+  "name": "Bartal's Bruiser Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Hill Chief Bartal"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv42694",
+  "name": "Arion's Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Arion"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv43136",
+  "name": "Hound's Tooth Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Tenebrous Hound"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv43137",
+  "name": "Hound's Tooth Bracelet",
+  "realm": "All",
+  "live_monsters": [
+   "Tenebrous Hound"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv43627",
+  "name": "Captain's Garish Sash",
+  "realm": "All",
+  "live_monsters": [
+   "Captain Artiv"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv43652",
+  "name": "Spider Silk Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Cave Spider Queen"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv43653",
+  "name": "Crystalline Spiderweb Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Cave Spider Queen"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv43654",
+  "name": "Ethereal Chitin Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Cave Spider Queen"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv43655",
+  "name": "Belt of Arachnid Evasion",
+  "realm": "All",
+  "live_monsters": [
+   "Cave Spider Queen"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv43656",
+  "name": "Twisted Spiderweb Chain",
+  "realm": "All",
+  "live_monsters": [
+   "Cave Spider Queen"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv43930",
+  "name": "Pendant of Avoidance",
+  "realm": "All",
+  "live_monsters": [
+   "Grand Summoner of the Blackmane"
+  ],
+  "area": "Drop (raid/dragon) - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv43931",
+  "name": "Jewel of Freedom",
+  "realm": "All",
+  "live_monsters": [
+   "Grand Summoner of the Blackmane"
+  ],
+  "area": "Drop (raid/dragon) - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv43932",
+  "name": "Ring of the Dance",
+  "realm": "All",
+  "live_monsters": [
+   "Grand Summoner of the Blackmane"
+  ],
+  "area": "Drop (raid/dragon) - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv43933",
+  "name": "Slippery Shroud",
+  "realm": "All",
+  "live_monsters": [
+   "Grand Summoner of the Blackmane"
+  ],
+  "area": "Drop (raid/dragon) - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv43934",
+  "name": "Spirit Guard Girdle",
+  "realm": "All",
+  "live_monsters": [
+   "Grand Summoner of the Blackmane"
+  ],
+  "area": "Drop (raid/dragon) - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv46828",
+  "name": "Runemancer Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Visindakona Magna"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv46836",
+  "name": "Spiritmancer Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Visindakona Sigyn"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv46844",
+  "name": "Tribal Elder Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Visindakona Sigyn"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv46852",
+  "name": "Master Huntsman Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Visindakona Siv"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv46860",
+  "name": "Deceptionists Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Visindakona Guri"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv46868",
+  "name": "Thor's Thunder Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Visindakona Magna"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv46876",
+  "name": "Frenzied Pillager Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Visindakona Siv"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv46884",
+  "name": "Marauder Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Visindakona Siv"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv46892",
+  "name": "Tale-Spinner Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Visindakona Guri"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv46900",
+  "name": "Protector of Valhalla Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Visindakona Magna"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv46908",
+  "name": "Soothsayer Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Visindakona Guri"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv46916",
+  "name": "Tribal Warrior Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Visindakona Siv"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv46924",
+  "name": "Hel's Guardian Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Visindakona Sigyn"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv46932",
+  "name": "Ymir's Monitor Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Visindakona Guri"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv46938",
+  "name": "Spellbinder Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Master Narudos"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv46954",
+  "name": "Charmer Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Master Narudos"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv46975",
+  "name": "Neophyte Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Bishop Kustan"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv47002",
+  "name": "Lyricist Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Master Narudos"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv47015",
+  "name": "Initiate Cleric Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Bishop Kustan"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv47294",
+  "name": "Sayl's Sturdy Gem",
+  "realm": "All",
+  "live_monsters": [
+   "Arch Summoner Sayl"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv47298",
+  "name": "Sayl's Savvy Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Arch Summoner Sayl"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv47514",
+  "name": "Ether Ring",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "amalgamate parthanan"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv47515",
+  "name": "Cronsidhe's Red Eye",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "cronsidhe"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv47653",
+  "name": "Easpag's cloak",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "mantid easpag"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv47654",
+  "name": "Bishops cloak",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "mantid easpag"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv47675",
+  "name": "Sash of Accelerated Thought",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Klzkizk"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv47901",
+  "name": "Hound's Fur Mantle",
+  "realm": "All",
+  "live_monsters": [
+   "Tenebrous Hound"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv47902",
+  "name": "Hound's Tooth Bracelet",
+  "realm": "All",
+  "live_monsters": [
+   "Tenebrous Hound"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv47903",
+  "name": "Studded Hound's Collar",
+  "realm": "All",
+  "live_monsters": [
+   "Tenebrous Hound"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv47922",
+  "name": "Signet of Crystalline Moss",
+  "realm": "All",
+  "live_monsters": [
+   "Frenzied Cave Sprite"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv47923",
+  "name": "Bracelet of Woven Moss",
+  "realm": "All",
+  "live_monsters": [
+   "Frenzied Cave Sprite"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv48191",
+  "name": "Wind Torn Cloak",
+  "realm": "Albion",
+  "live_monsters": [
+   "Sitamun"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv48560",
+  "name": "Og's Resistant Choker",
+  "realm": "All",
+  "live_monsters": [
+   "Gladiator Og"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv48561",
+  "name": "Gladiatorial Induction Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Gladiator Og"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv48735",
+  "name": "Koalinth Belt of Reflex",
+  "realm": "All",
+  "live_monsters": [
+   "Koalinth Ring Announcer",
+   "Wrestler Grub"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv48951",
+  "name": "Bobbing Corpse Gem",
+  "realm": "All",
+  "live_monsters": [
+   "Bobbing Corpse"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49153",
+  "name": "Reincarnation Ring",
+  "realm": "All",
+  "live_monsters": [
+   "reincarnation of Argil"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49291",
+  "name": "Bracelet of Necromantic Illusions",
+  "realm": "All",
+  "live_monsters": [
+   "Cynthia the Necromancer"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49459",
+  "name": "Ring of Entrancing Ardor",
+  "realm": "All",
+  "live_monsters": [
+   "Master Enchanter Zeel"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49460",
+  "name": "Bracer of Entrancing Ardor",
+  "realm": "All",
+  "live_monsters": [
+   "Master Enchanter Zeel"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49468",
+  "name": "Ciardhal's Calamitous Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Ciardhal"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49475",
+  "name": "Anluan's Audacious Bracelet",
+  "realm": "All",
+  "live_monsters": [
+   "Anluan"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49490",
+  "name": "Cianan's Cataclysmic Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Cianan"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49492",
+  "name": "Cianan's Cataclysmic Choker",
+  "realm": "All",
+  "live_monsters": [
+   "Cianan"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49604",
+  "name": "Gnollish Otherworld Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Mange"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49605",
+  "name": "Gnollish Otherworld Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Mange"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49703",
+  "name": "Demonic Arawn Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Lord Bile"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49704",
+  "name": "Demonic Dervish Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Lord Bile"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49705",
+  "name": "Demonic Sentinel Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Lord Bile"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49706",
+  "name": "Demonic Assassin Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Lord Bile"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49714",
+  "name": "Demonic Engineer Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Aogan"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49716",
+  "name": "Demonic Animator Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Aogan"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv49931",
+  "name": "Arteg's Gem of Resiliance",
+  "realm": "All",
+  "live_monsters": [
+   "High Shaman Arteg"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv50079",
+  "name": "Jeweled Doppelganger Bracelet",
+  "realm": "All",
+  "live_monsters": [
+   "SDI - Apocalypse",
+   "SDI - Olcasgean",
+   "SDI - Queen Kula"
+  ],
+  "area": "Event store",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52519",
+  "name": "Pictish Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Chieftain Manath",
+   "Chieftain Tolorg",
+   "Chieftess Eeredach",
+   "Chieftain Caustantin",
+   "Chieftess Aniel",
+   "Chieftess Bolighe"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52546",
+  "name": "Pictish Arcane Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Chieftain Erilich",
+   "Chieftain Fergus",
+   "Chieftain Gartnait",
+   "Chieftain Ainftech",
+   "Chieftain Fochle",
+   "Chieftess Gocinecht"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52547",
+  "name": "Pictish Martial Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Chieftain Erilich",
+   "Chieftain Fergus",
+   "Chieftain Gartnait",
+   "Chieftain Ainftech",
+   "Chieftain Fochle",
+   "Chieftess Gocinecht"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52574",
+  "name": "Pictish Arcane Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Chieftain Murtolic",
+   "Chieftess Freli",
+   "Chieftain Selbach",
+   "Chieftain Dubhtolargg",
+   "Chieftess Leythi",
+   "Chieftain Mordeleg"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52575",
+  "name": "Pictish Martial Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Chieftain Murtolic",
+   "Chieftess Freli",
+   "Chieftain Selbach",
+   "Chieftain Dubhtolargg",
+   "Chieftess Leythi",
+   "Chieftain Mordeleg"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52602",
+  "name": "Pictish Arcane Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Chieftain Nechtan",
+   "Chieftess Murne",
+   "Chieftain Galam",
+   "Chieftain Donnel",
+   "Chieftain Alpin",
+   "Chieftain Domnall"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52603",
+  "name": "Pictish Martial Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Chieftain Nechtan",
+   "Chieftess Murne",
+   "Chieftain Galam",
+   "Chieftain Donnel",
+   "Chieftain Alpin",
+   "Chieftain Domnall"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52604",
+  "name": "Pictish Shrouded Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Chieftain Nechtan",
+   "Chieftess Murne",
+   "Chieftain Galam",
+   "Chieftain Donnel",
+   "Chieftain Alpin",
+   "Chieftain Domnall"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52605",
+  "name": "Pictish Drawn Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Chieftain Nechtan",
+   "Chieftess Murne",
+   "Chieftain Galam",
+   "Chieftain Donnel",
+   "Chieftain Alpin",
+   "Chieftain Domnall"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52662",
+  "name": "Pictish Arcane Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Chieftain Erip",
+   "Chieftain Gurum",
+   "Chieftain Girom",
+   "Chieftain Tadg",
+   "Chieftain Uurad",
+   "Chieftess Galane"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52663",
+  "name": "Pictish Martial Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Chieftain Erip",
+   "Chieftain Gurum",
+   "Chieftain Girom",
+   "Chieftain Tadg",
+   "Chieftain Uurad",
+   "Chieftess Galane"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52664",
+  "name": "Pictish Shrouded Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Chieftain Erip",
+   "Chieftain Gurum",
+   "Chieftain Girom",
+   "Chieftain Tadg",
+   "Chieftain Uurad",
+   "Chieftess Galane"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52665",
+  "name": "Pictish Drawn Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Chieftain Erip",
+   "Chieftain Gurum",
+   "Chieftain Girom",
+   "Chieftain Tadg",
+   "Chieftain Uurad",
+   "Chieftess Galane"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52692",
+  "name": "Pictish Arcane Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Chieftain Drest",
+   "Chieftain Uudrost",
+   "Chieftain Domelch",
+   "Chieftain Uerb",
+   "Chieftess Der-Ilei",
+   "Chieftain Dargart",
+   "Columba"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52693",
+  "name": "Pictish Martial Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Chieftain Drest",
+   "Chieftain Uudrost",
+   "Chieftain Domelch",
+   "Chieftain Uerb",
+   "Chieftess Der-Ilei",
+   "Chieftain Dargart",
+   "Columba"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52694",
+  "name": "Pictish Shrouded Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Chieftain Drest",
+   "Chieftain Uudrost",
+   "Chieftain Domelch",
+   "Chieftain Uerb",
+   "Chieftess Der-Ilei",
+   "Chieftain Dargart",
+   "Columba"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52695",
+  "name": "Pictish Drawn Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Chieftain Drest",
+   "Chieftain Uudrost",
+   "Chieftain Domelch",
+   "Chieftain Uerb",
+   "Chieftess Der-Ilei",
+   "Chieftain Dargart",
+   "Columba"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52722",
+  "name": "Pictish Arcane Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Pictish Warlord ",
+   "Chieftess Bili",
+   "Chieftain Talorc",
+   "Chieftess Tarla",
+   "Chieftess Fochle",
+   "Chieftain Hudrossig",
+   "Chieftess Brude",
+   "Chieftain Gurthinmoch",
+   "Chieftess Ulyse",
+   "Chieftess Tyrni"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52723",
+  "name": "Pictish Martial Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Pictish Warlord ",
+   "Chieftess Bili",
+   "Chieftain Talorc",
+   "Chieftess Tarla",
+   "Chieftess Fochle",
+   "Chieftain Hudrossig",
+   "Chieftess Brude",
+   "Chieftain Gurthinmoch",
+   "Chieftess Ulyse",
+   "Chieftess Tyrni"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52724",
+  "name": "Pictish Shrouded Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Pictish Warlord ",
+   "Chieftess Bili",
+   "Chieftain Talorc",
+   "Chieftess Tarla",
+   "Chieftess Fochle",
+   "Chieftain Hudrossig",
+   "Chieftess Brude",
+   "Chieftain Gurthinmoch",
+   "Chieftess Ulyse",
+   "Chieftess Tyrni"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52725",
+  "name": "Pictish Drawn Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Pictish Warlord ",
+   "Chieftess Bili",
+   "Chieftain Talorc",
+   "Chieftess Tarla",
+   "Chieftess Fochle",
+   "Chieftain Hudrossig",
+   "Chieftess Brude",
+   "Chieftain Gurthinmoch",
+   "Chieftess Ulyse",
+   "Chieftess Tyrni"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv52726",
+  "name": "Pictish Adept Totem",
+  "realm": "All",
+  "live_monsters": [
+   "Pictish Warlord ",
+   "Chieftess Bili",
+   "Chieftain Talorc",
+   "Chieftess Tarla",
+   "Chieftess Fochle",
+   "Chieftain Hudrossig",
+   "Chieftess Brude",
+   "Chieftain Gurthinmoch",
+   "Chieftess Ulyse",
+   "Chieftess Tyrni"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv53344",
+  "name": "Hardened Wormhide Wrap",
+  "realm": "All",
+  "live_monsters": [
+   "Beliathan"
+  ],
+  "area": "Drop (raid/dragon) - Darkness Falls",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv53346",
+  "name": "Tanned Wormhide Wrap",
+  "realm": "All",
+  "live_monsters": [
+   "Beliathan"
+  ],
+  "area": "Drop (raid/dragon) - Darkness Falls",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv53380",
+  "name": "Nergal's Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Nergal"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv53381",
+  "name": "Demonshard Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Nergal"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv54989",
+  "name": "Wind Torn Cloak",
+  "realm": "Albion",
+  "live_monsters": [
+   "Sitamun"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57842",
+  "name": "Elemental Orb",
+  "realm": "Albion",
+  "live_monsters": [
+   "Alcorn the Accursed"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57885",
+  "name": "Brawler Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Visindakona Siv"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57891",
+  "name": "The Wanderer",
+  "realm": "All",
+  "live_monsters": [
+   "Ancient Hermit"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57892",
+  "name": "Traveler's Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Ancient Hermit"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv60236",
+  "name": "Decaying Pestilent Choker",
+  "realm": "All",
+  "live_monsters": [
+   "Lord of the Flies"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv60711",
+  "name": "Flame of Demonic Inspiration",
+  "realm": "All",
+  "live_monsters": [
+   "Manifestation of Hate",
+   "Manifestation of Rage",
+   "Manifestation of Anger",
+   "Archon of Rage"
+  ],
+  "area": "Event store",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv60774",
+  "name": "Belt of the Derranged Infernal",
+  "realm": "All",
+  "live_monsters": [
+   "King Cruithne",
+   "Jarl Caledon",
+   "Chieftess Caledon",
+   "Lady Caledon"
+  ],
+  "area": "Event store",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62369",
+  "name": "Carcharias' Skin",
+  "realm": "All",
+  "live_monsters": [
+   "Carcharias"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62402",
+  "name": "Badge of Honor",
+  "realm": "All",
+  "live_monsters": [
+   "Manifestation of Hate",
+   "Manifestation of Rage",
+   "Manifestation of Anger",
+   "Archon of Rage"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62592",
+  "name": "Dragonsworn Captain Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Ciolze",
+   "Jurryl Galvin",
+   "Laoila",
+   "Mindug",
+   "Risosh",
+   "Smooolfr"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62594",
+  "name": "Dragonsworn Major Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Druthern Channing",
+   "Feason MacDonnal",
+   "Ginde",
+   "Kharl Vingufssen",
+   "Othraz",
+   "Sish"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63765",
+  "name": "Stitch's Beaded Choker",
+  "realm": "All",
+  "live_monsters": [
+   "Stitch"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63766",
+  "name": "Evilyn's Bracer of the Elements",
+  "realm": "All",
+  "live_monsters": [
+   "Evilyn"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64287",
+  "name": "Ring of the Claimed",
+  "realm": "All",
+  "live_monsters": [
+   "On'Ocan"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64288",
+  "name": "Sphere of the Damned",
+  "realm": "All",
+  "live_monsters": [
+   "Magnus Alfra"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64289",
+  "name": "Belt of Consumed Souls",
+  "realm": "All",
+  "live_monsters": [
+   "Klae Tatui"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64323",
+  "name": "Hguryn's Fungal Pendant",
+  "realm": "All",
+  "live_monsters": [
+   "Hguryn"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64324",
+  "name": "Bracer of Sudden Finality",
+  "realm": "All",
+  "live_monsters": [
+   "Ramia"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64325",
+  "name": "Cloak of the Highwayman",
+  "realm": "All",
+  "live_monsters": [
+   "Alnius"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64373",
+  "name": "Glowing Driftwood Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Silent Betty"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64553",
+  "name": "Bracer of the Survivor",
+  "realm": "All",
+  "live_monsters": [
+   "Blackfang"
+  ],
+  "area": "Drop - Classic",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37068",
+  "name": "Soulforged Tome of Fiends (waking)",
+  "realm": "All",
+  "live_monsters": [
+   "[Into the Breach] Foothold (1)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37069",
+  "name": "Dreadguard Tome of Fiends (waking)",
+  "realm": "All",
+  "live_monsters": [
+   "[Into the Breach] Foothold (1)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37070",
+  "name": "Soulbound Tome of Fiends (waking)",
+  "realm": "All",
+  "live_monsters": [
+   "[Into the Breach] Foothold (1)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37071",
+  "name": "Demonforged Tome of Fiends (waking)",
+  "realm": "All",
+  "live_monsters": [
+   "[Into the Breach] Foothold (1)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37072",
+  "name": "Fearmongering Tome of Fiends (waking)",
+  "realm": "All",
+  "live_monsters": [
+   "[Into the Breach] Foothold (1)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37073",
+  "name": "Hungering Tome of Fiends (waking)",
+  "realm": "All",
+  "live_monsters": [
+   "[Into the Breach] Foothold (1)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37074",
+  "name": "Seraphic Circlet of Rhiannon (waking)",
+  "realm": "All",
+  "live_monsters": [
+   "[Paving the Way] Crusade (1)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37075",
+  "name": "Sacred Circlet of Rhiannon (waking)",
+  "realm": "All",
+  "live_monsters": [
+   "[Paving the Way] Crusade (1)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37076",
+  "name": "Angelic Circlet of Rhiannon (waking)",
+  "realm": "All",
+  "live_monsters": [
+   "[Paving the Way] Crusade (1)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37077",
+  "name": "Divine Circlet of Rhiannon (waking)",
+  "realm": "All",
+  "live_monsters": [
+   "[Paving the Way] Crusade (1)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37078",
+  "name": "Harmonic Circlet of Rhiannon (waking)",
+  "realm": "All",
+  "live_monsters": [
+   "[Paving the Way] Crusade (1)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37079",
+  "name": "Radiant Circlet of Rhiannon (waking)",
+  "realm": "All",
+  "live_monsters": [
+   "[Paving the Way] Crusade (1)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37080",
+  "name": "Soulforged Ascending Tome of Fiends",
+  "realm": "All",
+  "live_monsters": [
+   "[Coming Home] Awakened (1, 2, 3)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37081",
+  "name": "Dreadguard Ascending Tome of Fiends",
+  "realm": "All",
+  "live_monsters": [
+   "[Coming Home] Awakened (1, 2, 3)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37082",
+  "name": "Soulbound Ascending Tome of Fiends",
+  "realm": "All",
+  "live_monsters": [
+   "[Coming Home] Awakened (1, 2, 3)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37083",
+  "name": "Demonforged Ascending Tome of Fiends",
+  "realm": "All",
+  "live_monsters": [
+   "[Coming Home] Awakened (1, 2, 3)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37084",
+  "name": "Fearmongering Ascending Tome of Fiends",
+  "realm": "All",
+  "live_monsters": [
+   "[Coming Home] Awakened (1, 2, 3)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37085",
+  "name": "Hungering Ascending Tome of Fiends",
+  "realm": "All",
+  "live_monsters": [
+   "[Coming Home] Awakened (1, 2, 3)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37086",
+  "name": "Seraphic Ascending Circlet of Rhiannon",
+  "realm": "All",
+  "live_monsters": [
+   "[Enemy Territory] Awakened (1, 2, 3)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37087",
+  "name": "Sacred Ascending Circlet of Rhiannon",
+  "realm": "All",
+  "live_monsters": [
+   "[Enemy Territory] Awakened (1, 2, 3)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37088",
+  "name": "Angelic Ascending Circlet of Rhiannon",
+  "realm": "All",
+  "live_monsters": [
+   "[Enemy Territory] Awakened (1, 2, 3)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37089",
+  "name": "Divine Ascending Circlet of Rhiannon",
+  "realm": "All",
+  "live_monsters": [
+   "[Enemy Territory] Awakened (1, 2, 3)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37090",
+  "name": "Harmonic Ascending Circlet of Rhiannon",
+  "realm": "All",
+  "live_monsters": [
+   "[Enemy Territory] Awakened (1, 2, 3)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37091",
+  "name": "Radiant Ascending Circlet of Rhiannon",
+  "realm": "All",
+  "live_monsters": [
+   "[Enemy Territory] Awakened (1, 2, 3)"
+  ],
+  "area": "ToA artifact",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37092",
+  "name": "Soulforged Tome of Fiends",
+  "realm": "All",
+  "live_monsters": [
+   "A Veteran's Due (1, 2, 3)"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37093",
+  "name": "Dreadguard Tome of Fiends",
+  "realm": "All",
+  "live_monsters": [
+   "A Veteran's Due (1, 2, 3)"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37094",
+  "name": "Soulbound Tome of Fiends",
+  "realm": "All",
+  "live_monsters": [
+   "A Veteran's Due (1, 2, 3)"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37095",
+  "name": "Demonforged Tome of Fiends",
+  "realm": "All",
+  "live_monsters": [
+   "A Veteran's Due (1, 2, 3)"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg37096",
+  "name": "Fearmongering Tome of Fiends",
+  "realm": "All",
+  "live_monsters": [
+   "A Veteran's Due (1, 2, 3)"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg38459",
+  "name": "Crafter's Charm",
+  "realm": "All",
+  "live_monsters": [
+   "Event Shop"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg38847",
+  "name": "Greater Stardrop",
+  "realm": "All",
+  "live_monsters": [
+   "Event Shop"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg39546",
+  "name": "Hungering Tome of Fiends",
+  "realm": "All",
+  "live_monsters": [
+   "A Veteran's Due (1, 2, 3)"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg39547",
+  "name": "Seraphic Circlet of Rhiannon",
+  "realm": "All",
+  "live_monsters": [
+   "A Veteran's Privilege (1, 2, 3)"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg39548",
+  "name": "Sacred Circlet of Rhiannon",
+  "realm": "All",
+  "live_monsters": [
+   "A Veteran's Privilege (1, 2, 3)"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg39549",
+  "name": "Angelic Circlet of Rhiannon",
+  "realm": "All",
+  "live_monsters": [
+   "A Veteran's Privilege (1, 2, 3)"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg39550",
+  "name": "Divine Circlet of Rhiannon",
+  "realm": "All",
+  "live_monsters": [
+   "A Veteran's Privilege (1, 2, 3)"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg39551",
+  "name": "Harmonic Circlet of Rhiannon",
+  "realm": "All",
+  "live_monsters": [
+   "A Veteran's Privilege (1, 2, 3)"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "lvgg39552",
+  "name": "Radiant Circlet of Rhiannon",
+  "realm": "All",
+  "live_monsters": [
+   "A Veteran's Privilege (1, 2, 3)"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": true
+ },
+ {
+  "Id_nb": "cq_veiled_bracer_of_eyes",
+  "name": "Veiled Bracer of Eyes",
+  "realm": "Albion",
+  "live_monsters": [
+   "Melechan Vezian"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Planar_Earring",
+  "name": "Planar Earring",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Tradalva"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Bear-hide Bracer",
+  "name": "Bear-hide Bracer",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Skeinweaver"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Giant_Pink_Sapphire_Ring",
+  "name": "Giant Pink Sapphire Ring",
+  "realm": "Midgard",
+  "live_monsters": [
+   "enslaved orm runner",
+   "enslaved orm biter"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Gwyllgi`s Hide",
+  "name": "Gwyllgi's Hide",
+  "realm": "Albion",
+  "live_monsters": [
+   "Gwyllgi"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "elite_mireguard_bracer",
+  "name": "Elite Mireguard Bracer",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Neese"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Deleterious_Pall",
+  "name": "Deleterious Pall",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Blight"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Revelin`s Ring",
+  "name": "Revelin's Ring",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Revelin"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "cq_hib_lusmorebane_s_jeweled_necklace",
+  "name": "Lusmorebane's Jeweled Necklace",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Tressa Gorrym'jiarg "
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Pooka's_Tooth_Earring",
+  "name": "Pooka's Tooth Earring",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Cachia"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "cq_hib_blademaster_charm",
+  "name": "Blademaster Charm",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Viola"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "cq_hib_druid_charm",
+  "name": "Druid Charm",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Viola"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "cq_hib_mentalist_charm",
+  "name": "Mentalist Charm",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Viola"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Islwyn's_Bead_Necklace",
+  "name": "Islwyn's Bead Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Islwyn",
+   "Ifor"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Islwyns_Bead_Necklace",
+  "name": "Islwyn's Bead Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Islwyn",
+   "Ifor"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "windchaser_wing",
+  "name": "Windchaser Wing",
+  "realm": "All",
+  "live_monsters": [
+   "Windchaser Naihera"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Vae_Inimicus_Emerald_Ring",
+  "name": "Vae Inimicus Emerald Ring",
+  "realm": "All",
+  "live_monsters": [
+   "centurio princeps praetorii"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Vae_Inimicus_Sapphire_Ring",
+  "name": "Vae Inimicus Sapphire Ring",
+  "realm": "All",
+  "live_monsters": [
+   "evocatus augusti"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Vae_Inimicus_Armilla",
+  "name": "Vae Inimicus Armilla",
+  "realm": "All",
+  "live_monsters": [
+   "evocatus augusti"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Yorvans_Paw",
+  "name": "Yorvan's Paw",
+  "realm": "Albion",
+  "live_monsters": [
+   "Yorvan"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "toa_lustrous_reaver_s_cloak_alb",
+  "name": "Lustrous Reaver's Cloak",
+  "realm": "Albion",
+  "live_monsters": [
+   "Shadow Reaver"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "toa_mystical_reaver_s_cloak_alb",
+  "name": "Mystical Reaver's Cloak",
+  "realm": "Albion",
+  "live_monsters": [
+   "Shadow Reaver"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "toa_insidious_platinum_band_all",
+  "name": "Insidious Platinum Band",
+  "realm": "All",
+  "live_monsters": [
+   "Shadow Reaver"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "toa_radiant_reaver_s_cloak_mid",
+  "name": "Radiant Reaver's Cloak",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Shadow Reaver"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "toa_ethereal_reaver_s_cloak_mid",
+  "name": "Ethereal Reaver's Cloak",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Shadow Reaver"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "toa_sublime_reaver_s_cloak_hib",
+  "name": "Sublime Reaver's Cloak",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Shadow Reaver"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ring of the Champion",
+  "name": "Ring of the Champion",
+  "realm": "Albion",
+  "live_monsters": [
+   "Eternal Darkness"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ring of the Champion",
+  "name": "Ring of the Champion",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Eternal Darkness"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ring of the Champion",
+  "name": "Ring of the Champion",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Eternal Darkness"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "grymkinshidingbelt",
+  "name": "Grymkin's Hiding Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Grymkin"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "grymkinshealybelt",
+  "name": "Grymkin's Healy Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Grymkin"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "grymkinsmagicbelt",
+  "name": "Grymkin's Magic Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Grymkin"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Faewren`s Necklace",
+  "name": "Faewren's Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Faewren"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Faewren's_Belt",
+  "name": "Faewren's Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Faewren"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Geirshnae`s Bracer",
+  "name": "Geirshnae's Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Geirshnae"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Elder Cloak of Empathy",
+  "name": "Elder Cloak of Empathy",
+  "realm": "All",
+  "live_monsters": [
+   "Phra the Elder"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Thorntoes_Ring",
+  "name": "Thorntoe's Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Damibard Thorntoe"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Thorntoes_Twirling_Twig_Ring",
+  "name": "Thorntoe's Twirling Twig Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Damibard Thorntoe"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Thorntoes_Twirling_Twig_Ring1",
+  "name": "Thorntoe's Twirling Twig Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Damibard Thorntoe"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Cats_Grace",
+  "name": "Cat's Grace",
+  "realm": "All",
+  "live_monsters": [
+   "Aolodhlad"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Cats_Charm",
+  "name": "Cat's Charm",
+  "realm": "All",
+  "live_monsters": [
+   "Aolodhlad"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Cats_Might",
+  "name": "Cat's Might",
+  "realm": "All",
+  "live_monsters": [
+   "Aolodhlad"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Mayors_Pendant",
+  "name": "Mayor's Pendant",
+  "realm": "All",
+  "live_monsters": [
+   "Mayor Berald"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Mayors_Gold_Plated_Belt",
+  "name": "Mayor's Gold Plated Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Mayor Berald"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ixthiar_Healing_Stone",
+  "name": "Ixthiar Healing Stone",
+  "realm": "All",
+  "live_monsters": [
+   "ixthiar creeper"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ixthiar_Rejuvenating_Stone",
+  "name": "Ixthiar Rejuvenating Stone",
+  "realm": "All",
+  "live_monsters": [
+   "ixthiar creeper"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ixthiar_Natures_Aid_Stone",
+  "name": "Ixthiar Nature's Aid Stone",
+  "realm": "All",
+  "live_monsters": [
+   "ixthiar creeper"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Mother's_Ring",
+  "name": "Mother's Ring",
+  "realm": "All",
+  "live_monsters": [
+   "ixthiar creeper"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "clergymanspiousmantle",
+  "name": "Clergyman's Pious Mantle",
+  "realm": "Albion",
+  "live_monsters": [
+   "clergyman",
+   "Danaoin priest"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "2_Hjalmars_Quiver",
+  "name": "Hjalmar's Quiver",
+  "realm": "All",
+  "live_monsters": [
+   "Elder Icelord Hjalmar"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ring_of_Blades",
+  "name": "Ring of Blades",
+  "realm": "All",
+  "live_monsters": [
+   "Morbus"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ancient_Cracked_Stag_Hide",
+  "name": "Ancient Cracked Stag Hide",
+  "realm": "All",
+  "live_monsters": [
+   "Beomarbhan"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ancient_Stag_Skull",
+  "name": "Ancient Stag Skull",
+  "realm": "All",
+  "live_monsters": [
+   "Beomarbhan"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ancient_Stag_Femur",
+  "name": "Ancient Stag Femur",
+  "realm": "All",
+  "live_monsters": [
+   "Beomarbhan"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "toa_siliilia_s_girdle_all",
+  "name": "Siliilia's Girdle",
+  "realm": "All",
+  "live_monsters": [
+   "Sililia"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Zahur's_Ancient_Bracer",
+  "name": "Zahur's Ancient Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Zahur"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Stone_Bone_Gem",
+  "name": "Stone Bone Gem",
+  "realm": "All",
+  "live_monsters": [
+   "Olmagion"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Petrified_Treant_Seed",
+  "name": "Petrified Treant Seed",
+  "realm": "All",
+  "live_monsters": [
+   "garran treant seedling"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Frozen_Treant_Seed",
+  "name": "Frozen Treant Seed",
+  "realm": "All",
+  "live_monsters": [
+   "garran treant seedling"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Avalons_Legacy",
+  "name": "Avalon's Legacy",
+  "realm": "All",
+  "live_monsters": [
+   "Valnir Modreth"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "The_Will",
+  "name": "The Will",
+  "realm": "All",
+  "live_monsters": [
+   "Valnir Modreth"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Medairis_Tail",
+  "name": "Medairis' Tail",
+  "realm": "All",
+  "live_monsters": [
+   "Medairis"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Belt of the Forgiven",
+  "name": "Belt of the Forgiven",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Klzkizk"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Sash of Accelerated Thought",
+  "name": "Sash of Accelerated Thought",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Klzkizk"
+  ],
+  "area": "Drop - Shrouded Isles",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Wind_Forged_Cloak_of_Evasion",
+  "name": "Wind Forged Cloak of Evasion",
+  "realm": "All",
+  "live_monsters": [
+   "Hammerer Hugak"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Wind_Forged_Cloak_of_Reinforcement",
+  "name": "Wind Forged Cloak of Reinforcement",
+  "realm": "All",
+  "live_monsters": [
+   "Hammerer Hugak"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Wind_Forged_Cloak_of_Concentration",
+  "name": "Wind Forged Cloak of Concentration",
+  "realm": "All",
+  "live_monsters": [
+   "Hammerer Hugak"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Earth_Forged_Cloak_of_Reflexes",
+  "name": "Earth Forged Cloak of Reflexes",
+  "realm": "All",
+  "live_monsters": [
+   "Forgemaster Zybnarak"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Earth_Forged_Cloak_of_Riposte",
+  "name": "Earth Forged Cloak of Riposte",
+  "realm": "All",
+  "live_monsters": [
+   "Forgemaster Zybnarak"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Earth_Forged_Cloak_of_Contention",
+  "name": "Earth Forged Cloak of Contention",
+  "realm": "All",
+  "live_monsters": [
+   "Forgemaster Zybnarak"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Earth_Forged_Cloak_of_Evasion",
+  "name": "Earth Forged Cloak of Evasion",
+  "realm": "All",
+  "live_monsters": [
+   "Forgemaster Zybnarak"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Earth_Forged_Cloak_of_Reinforcement",
+  "name": "Earth Forged Cloak of Reinforcement",
+  "realm": "All",
+  "live_monsters": [
+   "Forgemaster Zybnarak"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Earth_Forged_Cloak_of_Concentration",
+  "name": "Earth Forged Cloak of Concentration",
+  "realm": "All",
+  "live_monsters": [
+   "Forgemaster Zybnarak"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "toa_siliilia_s_cursed_girdle_all",
+  "name": "Siliilia's Cursed Girdle",
+  "realm": "All",
+  "live_monsters": [
+   "Sililia"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Zahur's_Cursed_Bracer",
+  "name": "Zahur's Cursed Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Zahur"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Stone_Bone_Incantation",
+  "name": "Stone Bone Incantation",
+  "realm": "All",
+  "live_monsters": [
+   "Olmagion"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maraks_Ring_of_Power",
+  "name": "Marak's Ring of Power",
+  "realm": "All",
+  "live_monsters": [
+   "Marak"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Bracer_of_the_Deep",
+  "name": "Bracer of the Deep",
+  "realm": "All",
+  "live_monsters": [
+   "Dark Devilfish"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "toa_kelp_covered_belt_all",
+  "name": "Kelp Covered Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Kythera"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "toa_vortex_of_the_depths_all",
+  "name": "Vortex of the Depths",
+  "realm": "All",
+  "live_monsters": [
+   "Kythera"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Sililias_Necklace",
+  "name": "Sililia's Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Sililia"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Sililias_Ring",
+  "name": "Sililia's Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Sililia"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Desmonas_Necklace",
+  "name": "Desmona's Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Desmona"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Desmonas_Necklace1",
+  "name": "Desmona's Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Desmona"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Desmonas_Ring",
+  "name": "Desmona's Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Desmona"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Acaeus_Eye",
+  "name": "Acaeus Eye",
+  "realm": "All",
+  "live_monsters": [
+   "Guardian of Atlantis"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Traldor's_Belt",
+  "name": "Traldor's belt",
+  "realm": "All",
+  "live_monsters": [
+   "Traldor"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Zahur's_Cloak",
+  "name": "Zahur's Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Zahur"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Zahur's_Bracer",
+  "name": "Zahur's Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Zahur"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Zahur's_Necklace",
+  "name": "Zahur's Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Zahur"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Zahur's_Ring",
+  "name": "Zahur's Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Zahur"
+  ],
+  "area": "Other store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Bracer_of_the_Deep",
+  "name": "Bracer of the Deep",
+  "realm": "All",
+  "live_monsters": [
+   "Dark Devilfish"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "toa_vortex_of_the_depths_all",
+  "name": "Vortex of the Depths",
+  "realm": "All",
+  "live_monsters": [
+   "Kythera"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Sililias_Necklace",
+  "name": "Sililia's Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Sililia"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Traldor's_Belt",
+  "name": "Traldor's belt",
+  "realm": "All",
+  "live_monsters": [
+   "Traldor"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Zahur's_Cloak",
+  "name": "Zahur's Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Zahur"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Zahur's_Bracer",
+  "name": "Zahur's Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Zahur"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Zahur's_Necklace",
+  "name": "Zahur's Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Zahur"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Bracer_of_the_Deep",
+  "name": "Bracer of the Deep",
+  "realm": "All",
+  "live_monsters": [
+   "Dark Devilfish"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "toa_vortex_of_the_depths_all",
+  "name": "Vortex of the Depths",
+  "realm": "All",
+  "live_monsters": [
+   "Kythera"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Sililias_Necklace",
+  "name": "Sililia's Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Sililia"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Traldor's_Belt",
+  "name": "Traldor's Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Traldor"
+  ],
+  "area": "Other store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Zahur's_Cloak",
+  "name": "Zahur's Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Zahur"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Zahur's_Bracer",
+  "name": "Zahur's Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Zahur"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Zahur's_Necklace",
+  "name": "Zahur's Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Zahur"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Acaeus_Scale",
+  "name": "Acaeus Scale",
+  "realm": "All",
+  "live_monsters": [
+   "Guardian of Atlantis"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Acaeus_Scale",
+  "name": "Acaeus Scale",
+  "realm": "All",
+  "live_monsters": [
+   "Guardian of Atlantis"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Acaeus_Scale",
+  "name": "Acaeus Scale",
+  "realm": "All",
+  "live_monsters": [
+   "Guardian of Atlantis"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "toa_warder_s_belt_all",
+  "name": "Warder's Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Keeper of the Stone"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "toa_warder_s_bracer_all",
+  "name": "Warder's Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Keeper of the Stone"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Cursed_Ring_of_the_Spirits",
+  "name": "Cursed Ring of the Spirits",
+  "realm": "All",
+  "live_monsters": [
+   "Sumisura the Cursed"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Frenzied Shark Tooth",
+  "name": "Frenzied Shark Tooth",
+  "realm": "All",
+  "live_monsters": [
+   "Megalodon"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Sharks_Eye_Ring",
+  "name": "Shark's Eye Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Megalodon"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Frenzied_Sharkblood_Bracer",
+  "name": "Frenzied Sharkblood Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Megalodon"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "isea_megalodons_hide_cloak",
+  "name": "Megalodon's Hide Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Megalodon"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Woven_Hair_of_Malamis",
+  "name": "Woven Hair of Malamis",
+  "realm": "All",
+  "live_monsters": [
+   "Malamis"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Braided_Hair_of_Malamis",
+  "name": "Braided Hair of Malamis",
+  "realm": "All",
+  "live_monsters": [
+   "Malamis"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Plaited_Hair_of_Malamis",
+  "name": "Plaited Hair of Malamis",
+  "realm": "All",
+  "live_monsters": [
+   "Malamis"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Twisted_Hair_of_Malamis1",
+  "name": "Twisted Hair of Malamis",
+  "realm": "All",
+  "live_monsters": [
+   "Malamis"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Plaited_Hair_of_Malamis1",
+  "name": "Plaited Hair of Malamis",
+  "realm": "All",
+  "live_monsters": [
+   "Malamis"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Plaited_Hair_of_Malamis2",
+  "name": "Plaited Hair of Malamis",
+  "realm": "All",
+  "live_monsters": [
+   "Malamis"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Twisted_Hair_of_Malamis",
+  "name": "Twisted Hair of Malamis",
+  "realm": "All",
+  "live_monsters": [
+   "Malamis"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "toa_cape_of_the_gale_all",
+  "name": "Cape of the Gale",
+  "realm": "All",
+  "live_monsters": [
+   "Eramai",
+   "Karise",
+   "Second Guardian's Projection"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire12",
+  "name": "Maleficent Darkspire Arcane Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Lady Orguelleuse"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Arcane_Ring",
+  "name": "Maleficent Darkspire Arcane Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Lady Orguelleuse"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire8",
+  "name": "Maleficent Darkspire Arcane Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Lady Orguelleuse"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Arcane_Belt",
+  "name": "Maleficent Darkspire Arcane Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Lady Orguelleuse"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire7",
+  "name": "Maleficent Darkspire Arcane Beads",
+  "realm": "All",
+  "live_monsters": [
+   "Lady Orguelleuse"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Arcane_Beads",
+  "name": "Maleficent Darkspire Arcane Beads",
+  "realm": "All",
+  "live_monsters": [
+   "Lady Orguelleuse"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire10",
+  "name": "Maleficent Darkspire Arcane Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Lady Orguelleuse"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Arcane_Cloak",
+  "name": "Maleficent Darkspire Arcane Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Lady Orguelleuse"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Arcane_Ring",
+  "name": "Villianous Darkspire Arcane Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Hreidmar"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Arcane_Belt",
+  "name": "Villianous Darkspire Arcane Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Hreidmar"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Arcane_Beads",
+  "name": "Villianous Darkspire Arcane Beads",
+  "realm": "All",
+  "live_monsters": [
+   "Hreidmar"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Arcane_Cloak",
+  "name": "Villianous Darkspire Arcane Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Hreidmar"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent Darkspire Arcane Ring",
+  "name": "Malevolent Darkspire Arcane Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Dother"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent Darkspire Arcane Belt",
+  "name": "Malevolent Darkspire Arcane Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Dother"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent Darkspire Arcane Beads",
+  "name": "Malevolent Darkspire Arcane Beads",
+  "realm": "All",
+  "live_monsters": [
+   "Dother"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent Darkspire Arcane Cloak",
+  "name": "Malevolent Darkspire Arcane Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Dother"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Pelt_of_Shadow_in_the_Trees",
+  "name": "Pelt of Shadow in the Trees",
+  "realm": "All",
+  "live_monsters": [
+   "Shadow in the Trees"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Hide_of_Shadow_in_the_Trees",
+  "name": "Hide of Shadow in the Trees",
+  "realm": "All",
+  "live_monsters": [
+   "Shadow in the Trees"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Vormguts_Gem_of_Might",
+  "name": "Vormgut's Gem of Might",
+  "realm": "All",
+  "live_monsters": [
+   "Shaman Vormgut"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Gorf's_Chain_Collar",
+  "name": "Gorf's Chain Collar",
+  "realm": "All",
+  "live_monsters": [
+   "Gorf"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Gorfs_Chain_Collar1",
+  "name": "Gorf's Chain Collar",
+  "realm": "All",
+  "live_monsters": [
+   "Gorf"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Gorfs_Chain_Collar2",
+  "name": "Gorf's Chain Collar",
+  "realm": "All",
+  "live_monsters": [
+   "Gorf"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Gorf's_Linked_Collar",
+  "name": "Gorf's Linked Collar",
+  "realm": "All",
+  "live_monsters": [
+   "Gorf"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Gorfs_Linked_Collar1",
+  "name": "Gorf's Linked Collar",
+  "realm": "All",
+  "live_monsters": [
+   "Gorf"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Gorf's_Leather_Collar",
+  "name": "Gorf's Leather Collar",
+  "realm": "All",
+  "live_monsters": [
+   "Gorf"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Gorfs_Leather_Collar1",
+  "name": "Gorf's Leather Collar",
+  "realm": "All",
+  "live_monsters": [
+   "Gorf"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Bracelet of Deflection",
+  "name": "Bracelet of Deflection",
+  "realm": "All",
+  "live_monsters": [
+   "Elder Gillich"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Bracelet of Guarding",
+  "name": "Bracelet of Guarding",
+  "realm": "All",
+  "live_monsters": [
+   "Elder Gillich"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Gorf's_Torn_Collar",
+  "name": "Gorf's Torn Collar",
+  "realm": "All",
+  "live_monsters": [
+   "Gorf"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Gorf's_Studded_Collar",
+  "name": "Gorf's Studded Collar",
+  "realm": "All",
+  "live_monsters": [
+   "Gorf"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Shroud_of_the_Shadow",
+  "name": "Shroud of the Shadow",
+  "realm": "All",
+  "live_monsters": [
+   "Chieftain Uugran"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "alltafearann33_supgee",
+  "name": "Shroud of the Agressor",
+  "realm": "All",
+  "live_monsters": [
+   "Chieftain Uugran"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "alltafearann34_supgee",
+  "name": "Shroud of the Magi",
+  "realm": "All",
+  "live_monsters": [
+   "Chieftain Uugran"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ring_of_the_Edge",
+  "name": "Ring of the Edge",
+  "realm": "Albion",
+  "live_monsters": [
+   "Brac"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ring_of_Impact",
+  "name": "Ring of Impact",
+  "realm": "Albion",
+  "live_monsters": [
+   "Brac"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ring_of_the_Point",
+  "name": "Ring of the Point",
+  "realm": "Albion",
+  "live_monsters": [
+   "Brac"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Buckler_Ring",
+  "name": "Buckler Ring",
+  "realm": "Albion",
+  "live_monsters": [
+   "Brac"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ring_of_the_Switch",
+  "name": "Ring of the Switch",
+  "realm": "Albion",
+  "live_monsters": [
+   "Braen"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ring_of_the_Longbowman",
+  "name": "Ring of the Longbowman",
+  "realm": "Albion",
+  "live_monsters": [
+   "Braen"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ring of the Cladhammer",
+  "name": "Ring of the Cladhammer",
+  "realm": "Albion",
+  "live_monsters": [
+   "Braen"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Pikemans_Ring",
+  "name": "Pikeman's Ring",
+  "realm": "Albion",
+  "live_monsters": [
+   "Braen"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Greater_Necklace_of_Obstruction",
+  "name": "Greater Necklace of Obstruction",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Arild"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Kobil`s Flawless Fiery Seal",
+  "name": "Kobil's Flawless Fiery Seal",
+  "realm": "Albion",
+  "live_monsters": [
+   "Kobil's Spirit",
+   "High Priestess Laprohazael"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dommel's_Flawless_Incendiary_Seal",
+  "name": "Dommel's Flawless Incendiary Seal",
+  "realm": "Albion",
+  "live_monsters": [
+   "High Priestess Laprohazael"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Kobil`s Flawless Fiery Seal",
+  "name": "Kobil's Flawless Fiery Seal",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Kobil's Spirit",
+   "High Priestess Laprohazael"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dommel's_Flawless_Incendiary_Seal",
+  "name": "Dommel's Flawless Incendiary Seal",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "High Priestess Laprohazael"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Kobil`s Flawless Fiery Seal",
+  "name": "Kobil's Flawless Fiery Seal",
+  "realm": "Midgard",
+  "live_monsters": [
+   "Kobil's Spirit",
+   "High Priestess Laprohazael"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dommel's_Flawless_Incendiary_Seal",
+  "name": "Dommel's Flawless Incendiary Seal",
+  "realm": "Midgard",
+  "live_monsters": [
+   "High Priestess Laprohazael"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Oppressive_Black_Pearl",
+  "name": "Oppressive Black Pearl",
+  "realm": "All",
+  "live_monsters": [
+   "Antron Treasure Hunter"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Scaly_Mantle",
+  "name": "Scaly Mantle",
+  "realm": "All",
+  "live_monsters": [
+   "Speos Diplomat"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Spitting_Cobra_Girdle",
+  "name": "Spitting Cobra Girdle",
+  "realm": "All",
+  "live_monsters": [
+   "Ata"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Girdle_of_Immense_Power",
+  "name": "Girdle of Immense Power",
+  "realm": "All",
+  "live_monsters": [
+   "Ka'a"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Band_of_Etheric_Skill",
+  "name": "Band of Etheric Skill",
+  "realm": "All",
+  "live_monsters": [
+   "Image of Bulis",
+   "Image of Dimitri",
+   "Image of Kaletor",
+   "Image of Thoas"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Bracer_of_Etheric_Oppression",
+  "name": "Bracer of Etheric Oppression",
+  "realm": "All",
+  "live_monsters": [
+   "Image of Bulis",
+   "Image of Dimitri",
+   "Image of Kaletor",
+   "Image of Thoas"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Band_of_Etheric_Expansion",
+  "name": "Band of Etheric Expansion",
+  "realm": "All",
+  "live_monsters": [
+   "Image of Bulis",
+   "Image of Dimitri",
+   "Image of Kaletor",
+   "Image of Thoas"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Band_of_Etheric_Extension",
+  "name": "Band of Etheric Extension",
+  "realm": "All",
+  "live_monsters": [
+   "Image of Bulis",
+   "Image of Dimitri",
+   "Image of Kaletor",
+   "Image of Thoas"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Black Pearl-studded Cloak",
+  "name": "Black Pearl-studded Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Antron Diplomat"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Reef-Lords_Mantle",
+  "name": "Reef-Lord's Mantle",
+  "realm": "All",
+  "live_monsters": [
+   "Speos Arch Mage"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Band_of_Etheric_Power",
+  "name": "Band of Etheric Power",
+  "realm": "All",
+  "live_monsters": [
+   "Image of Bulis",
+   "Image of Dimitri",
+   "Image of Kaletor",
+   "Image of Thoas"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Bracer_of_Etheric_Enhancement",
+  "name": "Bracer of Etheric Enhancement",
+  "realm": "All",
+  "live_monsters": [
+   "Image of Bulis",
+   "Image of Dimitri",
+   "Image of Kaletor",
+   "Image of Thoas"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Soothing_Pendant",
+  "name": "Soothing Pendant",
+  "realm": "All",
+  "live_monsters": [
+   "Avriel Guardian"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Peridas_Might",
+  "name": "Peridas' Might",
+  "realm": "All",
+  "live_monsters": [
+   "Peridas"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Peridas_Vigor",
+  "name": "Peridas' Vigor",
+  "realm": "All",
+  "live_monsters": [
+   "Peridas"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Peridas_Insight",
+  "name": "Peridas' Insight",
+  "realm": "All",
+  "live_monsters": [
+   "Peridas"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Jewel_of_Morning_Mist",
+  "name": "Jewel of Morning Mist",
+  "realm": "All",
+  "live_monsters": [
+   "Oar"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Chitinous_Joint",
+  "name": "Chitinous Joint",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Scorpionida Regina"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Cloak_of_Savagery",
+  "name": "Cloak of Savagery",
+  "realm": "All",
+  "live_monsters": [
+   "Savage Koalinth Matriarch"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Cloak_of_Misery",
+  "name": "Cloak of Misery",
+  "realm": "All",
+  "live_monsters": [
+   "Savage Koalinth Matriarch"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Cloak_of_Anguish",
+  "name": "Cloak of Anguish",
+  "realm": "All",
+  "live_monsters": [
+   "Savage Koalinth Matriarch"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Slyther's_Scale",
+  "name": "Slyther's Scale",
+  "realm": "All",
+  "live_monsters": [
+   "Slyther"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Slyther's_Eye",
+  "name": "Slyther's Eye",
+  "realm": "All",
+  "live_monsters": [
+   "Slyther"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Slyther's_Tooth",
+  "name": "Slyther's Tooth",
+  "realm": "All",
+  "live_monsters": [
+   "Slyther"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Gem_Flecked_Ring",
+  "name": "Gem Flecked Ring",
+  "realm": "Hibernia",
+  "live_monsters": [
+   "Sentry Coldor"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Generals_Velveteen_Sash",
+  "name": "General's Velveteen Sash",
+  "realm": "All",
+  "live_monsters": [
+   "Spirit of General Gar"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Bauble_of_an_Overthrown_General",
+  "name": "Bauble of an Overthrown General",
+  "realm": "All",
+  "live_monsters": [
+   "Spirit of General Gar"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Captains_Jewel_of_Defense",
+  "name": "Captain's Jewel of Defense",
+  "realm": "All",
+  "live_monsters": [
+   "Captain Artiv"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Cloak_of_Fleeting_Spirits",
+  "name": "Cloak of Fleeting Spirits",
+  "realm": "All",
+  "live_monsters": [
+   "Jarlsberg"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Chain_of_Fleeting_Spirits",
+  "name": "Chain of Fleeting Spirits",
+  "realm": "All",
+  "live_monsters": [
+   "Jarlsberg"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Trinket_of_Fleeting_Spirits",
+  "name": "Trinket of Fleeting Spirits",
+  "realm": "All",
+  "live_monsters": [
+   "Jarlsberg"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Sash_of_Fleeting_Spirits",
+  "name": "Sash of Fleeting Spirits",
+  "realm": "All",
+  "live_monsters": [
+   "Jarlsberg"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ring_of_Fleeting_Spirits",
+  "name": "Ring of Fleeting Spirits",
+  "realm": "All",
+  "live_monsters": [
+   "Jarlsberg"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Wristband_of_Fleeting_Spirits",
+  "name": "Wristband of Fleeting Spirits",
+  "realm": "All",
+  "live_monsters": [
+   "Jarlsberg"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ring_of_Transient_Spirits",
+  "name": "Ring of Transient Spirits",
+  "realm": "All",
+  "live_monsters": [
+   "Draugr Hound Herder"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Bracer_of_Transient_Spirits",
+  "name": "Bracer of Transient Spirits",
+  "realm": "All",
+  "live_monsters": [
+   "Draugr Hound Herder"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Gnoll's_Cincture_of_Stealth",
+  "name": "Gnoll's Cincture of Stealth",
+  "realm": "All",
+  "live_monsters": [
+   "Goretesh"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Snaekols_Begirding",
+  "name": "Snaekol's Begirding",
+  "realm": "All",
+  "live_monsters": [
+   "Snaekol"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Snaekols_Trinket",
+  "name": "Snaekol's Trinket",
+  "realm": "All",
+  "live_monsters": [
+   "Snaekol"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Snaekols_Pendant",
+  "name": "Snaekol's Pendant",
+  "realm": "All",
+  "live_monsters": [
+   "Snaekol"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Sayls_Spirited_Bracer",
+  "name": "Sayl's Spirited Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Arch Summoner Sayl"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Sayls_Spirited_Ring",
+  "name": "Sayl's Spirited Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Arch Summoner Sayl"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Sayls_Sturdy_Necklace",
+  "name": "Sayl's Sturdy Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Arch Summoner Sayl"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Sayl`s Sturdy Belt",
+  "name": "Sayl's Sturdy Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Arch Summoner Sayl"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Sayls_Sturdy_Cloak",
+  "name": "Sayl's Sturdy Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Arch Summoner Sayl"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Sayl`s Savvy Bracer",
+  "name": "Sayl's Savvy Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Arch Summoner Sayl"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Jhalls_Belt_of_the_Summoner",
+  "name": "Jhall's Belt of the Summoner",
+  "realm": "All",
+  "live_monsters": [
+   "Master Summoner Jhall"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Jhalls_Wedding_Ring",
+  "name": "Jhall's Wedding Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Master Summoner Jhall"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Lulfs_Lost_Necklace",
+  "name": "Lulf's Lost Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Lulf"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Patchwork_Pants_Belt",
+  "name": "Patchwork Pants Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Lulf"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Lulfs_Curse",
+  "name": "Lulf's Curse",
+  "realm": "All",
+  "live_monsters": [
+   "Lulf"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Cloak_of_the_Cursed_Lulf",
+  "name": "Cloak of the Cursed Lulf",
+  "realm": "All",
+  "live_monsters": [
+   "Lulf"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Lulfs_Jewel_of_Protection",
+  "name": "Lulf's Jewel of Protection",
+  "realm": "All",
+  "live_monsters": [
+   "Lulf"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Roman_Cloak_of_Reflex",
+  "name": "Roman Cloak of Reflex",
+  "realm": "All",
+  "live_monsters": [
+   "Tesserarius Rica"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Gladiators_Lucky_Charm",
+  "name": "Gladiator's Lucky Charm",
+  "realm": "All",
+  "live_monsters": [
+   "Gladiator Og"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Slime_Coated_Cloak",
+  "name": "Slime Coated Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Nitaleg"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Choker_of_Dispute",
+  "name": "Choker of Dispute",
+  "realm": "All",
+  "live_monsters": [
+   "High Priestess Deliah"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Jewel_of_the_Dead_Priestess",
+  "name": "Jewel of the Dead Priestess",
+  "realm": "All",
+  "live_monsters": [
+   "High Priestess Deliah"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Bone_Belt_of_Blocking",
+  "name": "Bone Belt of Blocking",
+  "realm": "All",
+  "live_monsters": [
+   "High Priestess Deliah"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Barbed_Boned_Bracer",
+  "name": "Barbed Boned Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "High Priestess Deliah"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Koalinth_Belt_of_Protection",
+  "name": "Koalinth Belt of Protection",
+  "realm": "All",
+  "live_monsters": [
+   "Koalinth Ring Announcer",
+   "Wrestler Grub"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Koalinth_Belt_of_Extension",
+  "name": "Koalinth Belt of Extension",
+  "realm": "All",
+  "live_monsters": [
+   "Koalinth Ring Announcer",
+   "Wrestler Grub"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Koalinth_Belt_of_Evasion",
+  "name": "Koalinth Belt of Evasion",
+  "realm": "All",
+  "live_monsters": [
+   "Koalinth Ring Announcer",
+   "Wrestler Grub"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Koalinth_Belt_of_Contention",
+  "name": "Koalinth Belt of Contention",
+  "realm": "All",
+  "live_monsters": [
+   "Koalinth Ring Announcer",
+   "Wrestler Grub"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Koalinth_Belt_of_Riposte",
+  "name": "Koalinth Belt of Riposte",
+  "realm": "All",
+  "live_monsters": [
+   "Koalinth Ring Announcer",
+   "Wrestler Grub"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Pendant_of_Warding",
+  "name": "Pendant of Warding",
+  "realm": "All",
+  "live_monsters": [
+   "Lilst the Warden"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Shrouded_Ward_Cloak",
+  "name": "Shrouded Ward Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Lilst the Warden"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Bracer_of_Fortitude",
+  "name": "Bracer of Fortitude",
+  "realm": "All",
+  "live_monsters": [
+   "Aegina"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Mantle_of_Recovery",
+  "name": "Mantle of Recovery",
+  "realm": "All",
+  "live_monsters": [
+   "Aegina"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Belt_of_Assurance",
+  "name": "Belt of Assurance",
+  "realm": "All",
+  "live_monsters": [
+   "Aegina"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Beastmaster_Bracer",
+  "name": "Beastmaster Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Beastmaster Gorn"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Jewel_of_Mitigation",
+  "name": "Jewel of Mitigation",
+  "realm": "All",
+  "live_monsters": [
+   "Beastmaster Gorn"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Demon_Hide_Cloak",
+  "name": "Demon Hide Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "reincarnation of Argil"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Bracer of Recolection",
+  "name": "Bracer of Recolection ",
+  "realm": "All",
+  "live_monsters": [
+   "Overseer Lith"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Devilish_Master's_Cloak",
+  "name": "Devilish Master's Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Ond's Master"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Devilish_Master's_Ring",
+  "name": "Devilish Master's Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Ond's Master"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Devilish_Master's_Gem",
+  "name": "Devilish Master's Gem",
+  "realm": "All",
+  "live_monsters": [
+   "Ond's Master"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Atrocious_Arachnid_Cloak",
+  "name": "Atrocious Arachnid Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Matlal Grymherre"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Atrocious_Arachnid_Ring",
+  "name": "Atrocious Arachnid Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Matlal Grymherre"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ring_of_Reanimation",
+  "name": "Ring of Reanimation",
+  "realm": "All",
+  "live_monsters": [
+   "Thyra the Reanimator"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Miner_Klins_Forgotten_Gem",
+  "name": "Miner Klin's Forgotten Gem",
+  "realm": "All",
+  "live_monsters": [
+   "Spirit of Miner Klin"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Miner_Klins_Forgotten_Ring",
+  "name": "Miner Klin's Forgotten Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Spirit of Miner Klin"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Adems_Antiquated_Belt",
+  "name": "Adem's Antiquated Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Adem"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Adems_Antiquated_Bracer",
+  "name": "Adem's Antiquated Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Adem"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Strong_Fist_Ring",
+  "name": "Strong Fist Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Strong Fist Ambassador Spirit"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Strong_Fist_Gem",
+  "name": "Strong Fist Gem",
+  "realm": "All",
+  "live_monsters": [
+   "Strong Fist Ambassador Spirit"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Strong_Fist_Bracer",
+  "name": "Strong Fist Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Strong Fist Ambassador Spirit"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Quixotic_Quarry_Bracer",
+  "name": "Quixotic Quarry Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Rugnog"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Quixotic_Quarry_Ring",
+  "name": "Quixotic Quarry Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Rugnog"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Gem_of_Entrancing_Ardor",
+  "name": "Gem of Entrancing Ardor",
+  "realm": "All",
+  "live_monsters": [
+   "Master Enchanter Zeel"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ciardhals_Calamitous_Signet",
+  "name": "Ciardhal's Calamitous Signet",
+  "realm": "All",
+  "live_monsters": [
+   "Ciardhal"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Gracklar's_Grievous_Girdle",
+  "name": "Gracklar's Grievous Girdle",
+  "realm": "All",
+  "live_monsters": [
+   "Gracklar"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Gracklar's_Grievous_Sash",
+  "name": "Gracklar's Grievous Sash",
+  "realm": "All",
+  "live_monsters": [
+   "Gracklar"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Cianans_Cataclysmic_Cloak",
+  "name": "Cianan's Cataclysmic Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Cianan"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Cianans_Cataclysmic_Ring",
+  "name": "Cianan's Cataclysmic Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Cianan"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Anluans_Audacious_Armlet",
+  "name": "Anluan's Audacious Armlet",
+  "realm": "All",
+  "live_monsters": [
+   "Anluan"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Orcish_Otherworld_Bracer",
+  "name": "Orcish Otherworld Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Giryahn"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Orcish_Otherworld_Necklace",
+  "name": "Orcish Otherworld Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Giryahn"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Otherworld_Espionage_Ring",
+  "name": "Otherworld Espionage Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Raving Cabal Leader"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Otherworld_Espionage_Necklace",
+  "name": "Otherworld Espionage Necklace",
+  "realm": "All",
+  "live_monsters": [
+   "Raving Cabal Leader"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Demonic Cursed Cloak",
+  "name": "Demonic Cursed Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Lord Bile"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Demonic Crusader Cloak",
+  "name": "Demonic Crusader Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Lord Bile"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Demonic Centurian Cloak",
+  "name": "Demonic Centurian Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Lord Bile"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Demonic Bishop Cloak",
+  "name": "Demonic Bishop Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Aogan"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Demonic Lyricist Cloak",
+  "name": "Demonic Lyricist Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Aogan"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Demonic Chaplain Cloak",
+  "name": "Demonic Chaplain Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Aogan"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Demonic Summoner Cloak",
+  "name": "Demonic Summoner Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Aogan"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Demonic_Summoner_Cloak",
+  "name": "Demonic Summoner Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Aogan"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Demonic Spellbinder Cloak",
+  "name": "Demonic Spellbinder Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Aogan"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Demonic Enigmatic Cloak",
+  "name": "Demonic Enigmatic Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Aogan"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Demon_Blood_Ring",
+  "name": "Demon Blood Ring ",
+  "realm": "All",
+  "live_monsters": [
+   "Grokdal"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Demon_Bone_Belt",
+  "name": "Demon Bone Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Grokdal"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Spraggon_Gem_of_Protection",
+  "name": "Spraggon Gem of  Protection",
+  "realm": "All",
+  "live_monsters": [
+   "Spraggon Emissary"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Spraggon_Gem_of_Extension",
+  "name": "Spraggon Gem of Extension",
+  "realm": "All",
+  "live_monsters": [
+   "Spraggon Emissary"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Spraggon_Gem_of_Reflex",
+  "name": "Spraggon Gem of Reflex",
+  "realm": "All",
+  "live_monsters": [
+   "Spraggon Emissary"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Spraggon_Gem_of_Evasion",
+  "name": "Spraggon Gem of Evasion",
+  "realm": "All",
+  "live_monsters": [
+   "Spraggon Emissary"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Spraggon_Gem_of_Contention",
+  "name": "Spraggon Gem of Contention",
+  "realm": "All",
+  "live_monsters": [
+   "Spraggon Emissary"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Spraggon_Gem_of_Riposte",
+  "name": "Spraggon Gem of Riposte",
+  "realm": "All",
+  "live_monsters": [
+   "Spraggon Emissary"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Cursed_Crypt_Bracer",
+  "name": "Cursed Crypt Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Wrmonoc"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Veil_Cloak_of_Health",
+  "name": "Veil Cloak of Health",
+  "realm": "All",
+  "live_monsters": [
+   "Princess Blathnait"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Veil_Gem_of_Health",
+  "name": "Veil Gem of Health",
+  "realm": "All",
+  "live_monsters": [
+   "Princess Blathnait"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Veil_Belt_of_Body_and_Mind",
+  "name": "Veil Belt of Body and Mind",
+  "realm": "All",
+  "live_monsters": [
+   "Princess Blathnait"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Veil_Bracer_of_Health",
+  "name": "Veil Bracer of Health",
+  "realm": "All",
+  "live_monsters": [
+   "Princess Blathnait"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Queen's_Bracer_of_Protection",
+  "name": "Queen's Bracer of  Protection",
+  "realm": "All",
+  "live_monsters": [
+   "Crahghk Thundermaw"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Queen's_Bracer_of_Extension",
+  "name": "Queen's Bracer of Extension",
+  "realm": "All",
+  "live_monsters": [
+   "Crahghk Thundermaw"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Queen's_Bracer_of_Reflex",
+  "name": "Queen's Bracer of Reflex",
+  "realm": "All",
+  "live_monsters": [
+   "Crahghk Thundermaw"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Queen's_Bracer_of_Evasion",
+  "name": "Queen's Bracer of Evasion",
+  "realm": "All",
+  "live_monsters": [
+   "Crahghk Thundermaw"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Queen's_Bracer_of_Contention",
+  "name": "Queen's Bracer of Contention",
+  "realm": "All",
+  "live_monsters": [
+   "Crahghk Thundermaw"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Queen's_Bracer_of_Riposte",
+  "name": "Queen's Bracer of Riposte",
+  "realm": "All",
+  "live_monsters": [
+   "Crahghk Thundermaw"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Queen's_Ring_of_Health",
+  "name": "Queen's  Ring of Health",
+  "realm": "All",
+  "live_monsters": [
+   "Crahghk Thundermaw"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "High_Shaman_Curatory_Bracer",
+  "name": "High Shaman Curatory Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "High Shaman Arteg"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ancient_Cloak_of_Reflexes",
+  "name": "Ancient Cloak of Reflexes",
+  "realm": "All",
+  "live_monsters": [
+   "Melgron the Ancient"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ancient_Cloak_of_Riposte",
+  "name": "Ancient Cloak of Riposte",
+  "realm": "All",
+  "live_monsters": [
+   "Melgron the Ancient"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ancient_Cloak_of_Contention",
+  "name": "Ancient Cloak of Contention",
+  "realm": "All",
+  "live_monsters": [
+   "Melgron the Ancient"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ancient_Cloak_of_Evasion",
+  "name": "Ancient Cloak of Evasion",
+  "realm": "All",
+  "live_monsters": [
+   "Melgron the Ancient"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ancient_Cloak_of_Reinforcement",
+  "name": "Ancient Cloak of Reinforcement",
+  "realm": "All",
+  "live_monsters": [
+   "Melgron the Ancient"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ancient_Cloak_of_Concentration",
+  "name": "Ancient Cloak of Concentration",
+  "realm": "All",
+  "live_monsters": [
+   "Melgron the Ancient"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Astralist_Ring_of_Impulse",
+  "name": "Astralist Ring of Impulse",
+  "realm": "All",
+  "live_monsters": [
+   "High Astralist Ehrmynoch "
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Astralist_Ring_of_Circumvention",
+  "name": "Astralist Ring of Circumvention",
+  "realm": "All",
+  "live_monsters": [
+   "High Astralist Ehrmynoch "
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Wind_Forged_Cloak_of_Reflexes",
+  "name": "Wind Forged Cloak of Reflexes",
+  "realm": "All",
+  "live_monsters": [
+   "Hammerer Hugak"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Wind_Forged_Cloak_of_Riposte",
+  "name": "Wind Forged Cloak of Riposte",
+  "realm": "All",
+  "live_monsters": [
+   "Hammerer Hugak"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Wind_Forged_Cloak_of_Contention",
+  "name": "Wind Forged Cloak of Contention",
+  "realm": "All",
+  "live_monsters": [
+   "Hammerer Hugak"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire24",
+  "name": "Maleficent Darkspire Mighty Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Sir Anfortas"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Mighty_Ring",
+  "name": "Maleficent Darkspire Mighty Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Sir Anfortas"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire21",
+  "name": "Maleficent Darkspire Mighty Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Sir Anfortas"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Mighty_Bracer",
+  "name": "Maleficent Darkspire Mighty Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Sir Anfortas"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire20",
+  "name": "Maleficent Darkspire Mighty Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Sir Anfortas"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Mighty_Belt",
+  "name": "Maleficent Darkspire Mighty Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Sir Anfortas"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire19",
+  "name": "Maleficent Darkspire Mighty Beads",
+  "realm": "All",
+  "live_monsters": [
+   "Sir Anfortas"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Mighty_Beads",
+  "name": "Maleficent Darkspire Mighty Beads",
+  "realm": "All",
+  "live_monsters": [
+   "Sir Anfortas"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire23",
+  "name": "Maleficent Darkspire Mighty Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Sir Anfortas"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Mighty_Jewel",
+  "name": "Maleficent Darkspire Mighty Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Sir Anfortas"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire22",
+  "name": "Maleficent Darkspire Mighty Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Sir Anfortas"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Mighty_Cloak",
+  "name": "Maleficent Darkspire Mighty Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Sir Anfortas"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire18",
+  "name": "Maleficent Darkspire Mercurial Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Pard"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Mercurial_Ring",
+  "name": "Maleficent Darkspire Mercurial Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Pard"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire15",
+  "name": "Maleficent Darkspire Mercurial Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Pard"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Mercurial_Bracer",
+  "name": "Maleficent Darkspire Mercurial Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Pard"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire14",
+  "name": "Maleficent Darkspire Mercurial Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Pard"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Mercurial_Belt",
+  "name": "Maleficent Darkspire Mercurial Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Pard"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire13",
+  "name": "Maleficent Darkspire Mercurial Beads",
+  "realm": "All",
+  "live_monsters": [
+   "Pard"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Mercurial_Beads",
+  "name": "Maleficent Darkspire Mercurial Beads",
+  "realm": "All",
+  "live_monsters": [
+   "Pard"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire17",
+  "name": "Maleficent Darkspire Mercurial Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Pard"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Mercurial_Jewel",
+  "name": "Maleficent Darkspire Mercurial Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Pard"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire16",
+  "name": "Maleficent Darkspire Mercurial Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Pard"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Mercurial_Cloak",
+  "name": "Maleficent Darkspire Mercurial Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Pard"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire9",
+  "name": "Maleficent Darkspire Arcane Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Lady Orguelleuse"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Arcane_Bracer",
+  "name": "Maleficent Darkspire Arcane Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Lady Orguelleuse"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire11",
+  "name": "Maleficent Darkspire Arcane Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Lady Orguelleuse"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Arcane_Jewel",
+  "name": "Maleficent Darkspire Arcane Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Lady Orguelleuse"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire6",
+  "name": "Maleficent Darkspire Adroit Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Bittern"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Adroit_Ring",
+  "name": "Maleficent Darkspire Adroit Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Bittern"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire3",
+  "name": "Maleficent Darkspire Adroit Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Bittern"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Adroit_Bracer",
+  "name": "Maleficent Darkspire Adroit Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Bittern"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire2",
+  "name": "Maleficent Darkspire Adroit Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Bittern"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Adroit_Belt",
+  "name": "Maleficent Darkspire Adroit Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Bittern"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire1",
+  "name": "Maleficent Darkspire Adroit Beads",
+  "realm": "All",
+  "live_monsters": [
+   "Bittern"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Adroit_Beads",
+  "name": "Maleficent Darkspire Adroit Beads",
+  "realm": "All",
+  "live_monsters": [
+   "Bittern"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire5",
+  "name": "Maleficent Darkspire Adroit Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Bittern"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Adroit_Jewel",
+  "name": "Maleficent Darkspire Adroit Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Bittern"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire4",
+  "name": "Maleficent Darkspire Adroit Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Bittern"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Adroit_Cloak",
+  "name": "Maleficent Darkspire Adroit Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Bittern"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire30",
+  "name": "Maleficent Darkspire Tempered Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Scitalis"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Tempered_Ring",
+  "name": "Maleficent Darkspire Tempered Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Scitalis"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire27",
+  "name": "Maleficent Darkspire Tempered Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Scitalis"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Tempered_Bracer",
+  "name": "Maleficent Darkspire Tempered Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Scitalis"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire26",
+  "name": "Maleficent Darkspire Tempered Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Scitalis"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Tempered_Belt",
+  "name": "Maleficent Darkspire Tempered Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Scitalis"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire25",
+  "name": "Maleficent Darkspire Tempered Beads",
+  "realm": "All",
+  "live_monsters": [
+   "Scitalis"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Tempered_Beads",
+  "name": "Maleficent Darkspire Tempered Beads",
+  "realm": "All",
+  "live_monsters": [
+   "Scitalis"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire29",
+  "name": "Maleficent Darkspire Tempered Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Scitalis"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Tempered_Jewel",
+  "name": "Maleficent Darkspire Tempered Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Scitalis"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "darkspire28",
+  "name": "Maleficent Darkspire Tempered Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Scitalis"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Maleficent_Darkspire_Tempered_Cloak",
+  "name": "Maleficent Darkspire Tempered Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Scitalis"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Mighty_Ring",
+  "name": "Villianous Darkspire Mighty Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Otr"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Mighty_Bracer",
+  "name": "Villianous Darkspire Mighty Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Otr"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Mighty_Belt",
+  "name": "Villianous Darkspire Mighty Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Otr"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Mighty_Beads",
+  "name": "Villianous Darkspire Mighty Beads",
+  "realm": "All",
+  "live_monsters": [
+   "Otr"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Mighty_Jewel",
+  "name": "Villianous Darkspire Mighty Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Otr"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Mighty_Cloak",
+  "name": "Villianous Darkspire Mighty Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Otr"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Arcane_Bracer",
+  "name": "Villianous Darkspire Arcane Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Hreidmar"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Arcane_Jewel",
+  "name": "Villianous Darkspire Arcane Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Hreidmar"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Adroit_Ring",
+  "name": "Villianous Darkspire Adroit Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Andvari"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Adroit_Bracer",
+  "name": "Villianous Darkspire Adroit Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Andvari"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Adroit_Belt",
+  "name": "Villianous Darkspire Adroit Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Andvari"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Adroit_Beads",
+  "name": "Villianous Darkspire Adroit Beads",
+  "realm": "All",
+  "live_monsters": [
+   "Andvari"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Adroit_Jewel",
+  "name": "Villianous Darkspire Adroit Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Andvari"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Adroit_Cloak",
+  "name": "Villianous Darkspire Adroit Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Andvari"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Tempered_Ring",
+  "name": "Villianous Darkspire Tempered Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Loptr"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Tempered_Bracer",
+  "name": "Villianous Darkspire Tempered Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Loptr"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Tempered_Jewel",
+  "name": "Villianous Darkspire Tempered Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Loptr"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Villianous_Darkspire_Tempered_Cloak",
+  "name": "Villianous Darkspire Tempered Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Loptr"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Mighty_Ring",
+  "name": "Malevolent Darkspire Mighty Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Dian"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Mighty_Bracer",
+  "name": "Malevolent Darkspire Mighty Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Dian"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Mighty_Belt",
+  "name": "Malevolent Darkspire Mighty Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Dian"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Mighty_Beads",
+  "name": "Malevolent Darkspire Mighty Beads",
+  "realm": "All",
+  "live_monsters": [
+   "Dian"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Mighty_Jewel",
+  "name": "Malevolent Darkspire Mighty Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Dian"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Mighty_Cloak",
+  "name": "Malevolent Darkspire Mighty Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Dian"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Mercurial_Ring",
+  "name": "Malevolent Darkspire Mercurial Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Aberta"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Mercurial_Bracer",
+  "name": "Malevolent Darkspire Mercurial Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Aberta"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Mercurial_Belt",
+  "name": "Malevolent Darkspire Mercurial Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Aberta"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Mercurial_Beads",
+  "name": "Malevolent Darkspire Mercurial Beads",
+  "realm": "All",
+  "live_monsters": [
+   "Aberta"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Mercurial_Jewel",
+  "name": "Malevolent Darkspire Mercurial Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Aberta"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Mercurial_Cloak",
+  "name": "Malevolent Darkspire Mercurial Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Aberta"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent Darkspire Arcane Bracer",
+  "name": "Malevolent Darkspire Arcane Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Dother"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent Darkspire Arcane Jewel",
+  "name": "Malevolent Darkspire Arcane Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Dother"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Adroit_Ring",
+  "name": "Malevolent Darkspire Adroit Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Gwion Bach"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Adroit_Bracer",
+  "name": "Malevolent Darkspire Adroit Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Gwion Bach"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Adroit_Belt",
+  "name": "Malevolent Darkspire Adroit Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Gwion Bach"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Adroit_Beads",
+  "name": "Malevolent Darkspire Adroit Beads",
+  "realm": "All",
+  "live_monsters": [
+   "Gwion Bach"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Adroit_Jewel",
+  "name": "Malevolent Darkspire Adroit Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Gwion Bach"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Adroit_Cloak",
+  "name": "Malevolent Darkspire Adroit Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Gwion Bach"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Tempered_Ring",
+  "name": "Malevolent Darkspire Tempered Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Piastra"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Tempered_Bracer",
+  "name": "Malevolent Darkspire Tempered Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Piastra"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Tempered_Belt",
+  "name": "Malevolent Darkspire Tempered Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Piastra"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Tempered_Beads",
+  "name": "Malevolent Darkspire Tempered Beads",
+  "realm": "All",
+  "live_monsters": [
+   "Piastra"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Tempered_Jewel",
+  "name": "Malevolent Darkspire Tempered Jewel",
+  "realm": "All",
+  "live_monsters": [
+   "Piastra"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolent_Darkspire_Tempered_Cloak",
+  "name": "Malevolent Darkspire Tempered Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Piastra"
+  ],
+  "area": "Darkspire (Catacombs) legacy store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ice_Forged_Cloak_of_Reflexes",
+  "name": "Ice Forged Cloak of Reflexes",
+  "realm": "All",
+  "live_monsters": [
+   "Forgemaster Wolak"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ice_Forged_Cloak_of_Riposte",
+  "name": "Ice Forged Cloak of Riposte",
+  "realm": "All",
+  "live_monsters": [
+   "Forgemaster Wolak"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ice_Forged_Cloak_of_Contention",
+  "name": "Ice Forged Cloak of Contention",
+  "realm": "All",
+  "live_monsters": [
+   "Forgemaster Wolak"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ice_Forged_Cloak_of_Evasion",
+  "name": "Ice Forged Cloak of Evasion",
+  "realm": "All",
+  "live_monsters": [
+   "Forgemaster Wolak"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ice_Forged_Cloak_of_Reinforcement",
+  "name": "Ice Forged Cloak of Reinforcement",
+  "realm": "All",
+  "live_monsters": [
+   "Forgemaster Wolak"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ice_Forged_Cloak_of_Concentration",
+  "name": "Ice Forged Cloak of Concentration",
+  "realm": "All",
+  "live_monsters": [
+   "Forgemaster Wolak"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Rucksack of Eternal Greed",
+  "name": "Rucksack of Eternal Greed",
+  "realm": "All",
+  "live_monsters": [
+   "Eternal Greed"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Anluan`s Ring of Defiance",
+  "name": "Anluan's Ring of Defiance",
+  "realm": "All",
+  "live_monsters": [
+   "Anluan"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Arawns_Ring_of_Wrath",
+  "name": "Arawn's Ring of Wrath",
+  "realm": "All",
+  "live_monsters": [
+   "Arawn's Wrath"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Arawns_Ring_of_Pestilence",
+  "name": "Arawn's Ring of Pestilence",
+  "realm": "All",
+  "live_monsters": [
+   "Arawn's Wrath"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Arawns_Elemental_Cloak",
+  "name": "Arawn's Elemental Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Arawn's Wrath"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Arawns_Essence",
+  "name": "Arawn's Essence",
+  "realm": "All",
+  "live_monsters": [
+   "Arawn's Wrath"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Foulspun Belt",
+  "name": "Foulspun Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Nergal"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Fell Bracer",
+  "name": "Fell Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Balban"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Balban`s Ring",
+  "name": "Balban's Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Balban"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Foulspun Cloak",
+  "name": "Foulspun Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Balban"
+  ],
+  "area": "Drop - Catacombs",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Heart of Agramon",
+  "name": "Heart of Agramon",
+  "realm": "All",
+  "live_monsters": [
+   "Lord Agramon"
+  ],
+  "area": "Drop - Labyrinth",
+  "new_row": false
+ },
+ {
+  "Id_nb": "2_sspun_ring",
+  "name": "Shadowspun Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Medina"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "2_solids_ring",
+  "name": "Solidified Silken Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Medina"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "2_msb_belt",
+  "name": "Medina's Stalking Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Medina"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "2_botws_belt",
+  "name": "Belt of the Water Strider",
+  "realm": "All",
+  "live_monsters": [
+   "Medina"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "2_mjoz_jewel",
+  "name": "Medina's Jewel of Zon",
+  "realm": "All",
+  "live_monsters": [
+   "Medina"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "2_mjon_Jewel",
+  "name": "Medina's Jewel of Nero",
+  "realm": "All",
+  "live_monsters": [
+   "Medina"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Ring of the Recluse",
+  "name": "Ring of the Recluse",
+  "realm": "All",
+  "live_monsters": [
+   "Ancient Hermit"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Shapeshifter Gem",
+  "name": "Shapeshifter Gem",
+  "realm": "All",
+  "live_monsters": [
+   "Ancient Hermit"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Captain`s Woolen Cloak",
+  "name": "Captain's Woolen Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Lord Orseo"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Captain`s Silken Cloak",
+  "name": "Captain's Silken Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Lord Orseo"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Captain`s Tempered Cloak",
+  "name": "Captain's Tempered Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Lord Orseo"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Captain`s Annealed Cloak",
+  "name": "Captain's Annealed Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Lord Orseo"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "toa_siliilia_s_warped_belt_all",
+  "name": "Siliilia's Warped Belt",
+  "realm": "All",
+  "live_monsters": [
+   "Sililia"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "toa_zahur_s_spiked_bracelet_all",
+  "name": "Zahur's Spiked Bracelet",
+  "realm": "All",
+  "live_monsters": [
+   "Zahur"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "toa_stone_bone_charm_all",
+  "name": "Stone Bone Charm",
+  "realm": "All",
+  "live_monsters": [
+   "Olmagion"
+  ],
+  "area": "Drop - ToA",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Lesser_Mythirian_of_Transmigration",
+  "name": "Lesser Mythirian of Transmigration",
+  "realm": "All",
+  "live_monsters": [
+   "Mythirian Distribution Agent"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Average_Discumbering_Mythirian",
+  "name": "Average Discumbering Mythirian",
+  "realm": "All",
+  "live_monsters": [
+   "minotaur adjudicator",
+   "minotaur firebranded",
+   "minotaur tiller",
+   "minotaur deathguard",
+   "corpse spider",
+   "corpse",
+   "minotaur mortician",
+   "minotaur mauler trainee",
+   "minotaur mauler student",
+   "minotaur servitor"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Average_Mythirian_of_Transmigration",
+  "name": "Average Mythirian of Transmigration",
+  "realm": "All",
+  "live_monsters": [
+   "Mythirian Distribution Agent"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Average_Opulence_Mythirian",
+  "name": "Average Opulence Mythirian",
+  "realm": "All",
+  "live_monsters": [
+   "minotaur adjudicator",
+   "minotaur firebranded",
+   "minotaur tiller",
+   "minotaur deathguard",
+   "corpse spider",
+   "corpse",
+   "minotaur mortician",
+   "minotaur mauler trainee",
+   "minotaur mauler student",
+   "minotaur servitor"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Average_Alightment_Mythirian",
+  "name": "Average Alightment Mythirian",
+  "realm": "All",
+  "live_monsters": [
+   "minotaur adjudicator",
+   "minotaur firebranded",
+   "minotaur tiller",
+   "minotaur deathguard",
+   "corpse spider",
+   "corpse",
+   "minotaur mortician",
+   "minotaur mauler trainee",
+   "minotaur mauler student",
+   "minotaur servitor"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Greater_Discumbering_Mythirian",
+  "name": "Greater Discumbering Mythirian",
+  "realm": "All",
+  "live_monsters": [
+   "Bonedancer Winston",
+   "Necromancer Aroslo",
+   "Spectramancer Gozier",
+   "Forge Foreman Fogo",
+   "Tiller Prime Peche",
+   "Prelate Quietus II",
+   "Master Norr'ice",
+   "shade of Prelate Quietus I",
+   "Mythirian Distribution Agent"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Greater_Mythirian_of_Transmigration",
+  "name": "Greater Mythirian of Transmigration",
+  "realm": "All",
+  "live_monsters": [
+   "Mythirian Distribution Agent"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Greater_Opulence_Mythirian",
+  "name": "Greater Opulence Mythirian",
+  "realm": "All",
+  "live_monsters": [
+   "Bonedancer Winston",
+   "Necromancer Aroslo",
+   "Spectramancer Gozier",
+   "Forge Foreman Fogo",
+   "Tiller Prime Peche",
+   "Prelate Quietus II",
+   "Master Norr'ice",
+   "shade of Prelate Quietus I",
+   "Mythirian Distribution Agent"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Greater_Alightment_Mythirian",
+  "name": "Greater Alightment Mythirian",
+  "realm": "All",
+  "live_monsters": [
+   "Bonedancer Winston",
+   "Necromancer Aroslo",
+   "Spectramancer Gozier",
+   "Forge Foreman Fogo",
+   "Tiller Prime Peche",
+   "Prelate Quietus II",
+   "Master Norr'ice",
+   "shade of Prelate Quietus I",
+   "Mythirian Distribution Agent"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Average_Guerdon_Mythirian",
+  "name": "Average Guerdon Mythirian",
+  "realm": "All",
+  "live_monsters": [
+   "corrupt elite watchman",
+   "large copper construct",
+   "construct shoal",
+   "Puvwoo",
+   "Eikwe",
+   "servant of Muxog",
+   "undergoblin sarge",
+   "Dark Practitioner Fahelt",
+   "Dark Practitioner Grainn",
+   "Renfra the Reanimator"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Average_Barricading_Mythirian",
+  "name": "Average Barricading Mythirian",
+  "realm": "All",
+  "live_monsters": [
+   "corrupt elite watchman",
+   "large copper construct",
+   "construct shoal",
+   "Puvwoo",
+   "Eikwe",
+   "servant of Muxog",
+   "undergoblin sarge",
+   "Dark Practitioner Fahelt",
+   "Dark Practitioner Grainn",
+   "Renfra the Reanimator"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Average_Beleaguered_Mitigation_Mythirian",
+  "name": "Average Beleaguered Mitigation Mythirian",
+  "realm": "All",
+  "live_monsters": [
+   "corrupt elite watchman",
+   "large copper construct",
+   "construct shoal",
+   "Puvwoo",
+   "Eikwe",
+   "servant of Muxog",
+   "undergoblin sarge",
+   "Dark Practitioner Fahelt",
+   "Dark Practitioner Grainn",
+   "Renfra the Reanimator"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Average_Focal_Mythirian",
+  "name": "Average Focal Mythirian",
+  "realm": "All",
+  "live_monsters": [
+   "corrupt elite watchman",
+   "large copper construct",
+   "construct shoal",
+   "Puvwoo",
+   "Eikwe",
+   "servant of Muxog",
+   "undergoblin sarge",
+   "Dark Practitioner Fahelt",
+   "Dark Practitioner Grainn",
+   "Renfra the Reanimator"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Greater_Guerdon_Mythirian",
+  "name": "Greater Guerdon Mythirian",
+  "realm": "All",
+  "live_monsters": [
+   "Adjudicator II",
+   "Clockworker Prime",
+   "Clockwork Prime",
+   "Lord of the Flies",
+   "Egregious",
+   "Morgif the Maligned",
+   "Vicar Vartail"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Greater_Barricading_Mythirian",
+  "name": "Greater Barricading Mythirian",
+  "realm": "All",
+  "live_monsters": [
+   "Adjudicator II",
+   "Clockworker Prime",
+   "Clockwork Prime",
+   "Lord of the Flies",
+   "Egregious",
+   "Morgif the Maligned",
+   "Vicar Vartail"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Greater_Beleaguered_Mitigation_Mythirian",
+  "name": "Greater Beleaguered Mitigation Mythirian",
+  "realm": "All",
+  "live_monsters": [
+   "Adjudicator II",
+   "Clockworker Prime",
+   "Clockwork Prime",
+   "Lord of the Flies",
+   "Egregious",
+   "Morgif the Maligned",
+   "Vicar Vartail"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Greater_Focal_Mythirian",
+  "name": "Greater Focal Mythirian",
+  "realm": "All",
+  "live_monsters": [
+   "Adjudicator II",
+   "Clockworker Prime",
+   "Clockwork Prime",
+   "Lord of the Flies",
+   "Egregious",
+   "Morgif the Maligned",
+   "Vicar Vartail"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Average_Irrepressible_Mythirian",
+  "name": "Average Irrepressible Mythirian",
+  "realm": "All",
+  "live_monsters": [
+   "drakoran high guardian",
+   "construct shoal",
+   "acrimonious minotaur",
+   "corrupt construct commander",
+   "undergoblin menagerast",
+   "Antikythera",
+   "Berosus",
+   "Lygdamos",
+   "Tyrrhenoi",
+   "Tusci"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Average_Scathing_Mythirian",
+  "name": "Average Scathing Mythirian",
+  "realm": "All",
+  "live_monsters": [
+   "drakoran high guardian",
+   "construct shoal",
+   "acrimonious minotaur",
+   "corrupt construct commander",
+   "undergoblin menagerast",
+   "Antikythera",
+   "Berosus",
+   "Lygdamos",
+   "Tyrrhenoi",
+   "Tusci"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Average_Onslaught_Mythirian",
+  "name": "Average Onslaught Mythirian",
+  "realm": "All",
+  "live_monsters": [
+   "drakoran high guardian",
+   "construct shoal",
+   "acrimonious minotaur",
+   "corrupt construct commander",
+   "undergoblin menagerast",
+   "Antikythera",
+   "Berosus",
+   "Lygdamos",
+   "Tyrrhenoi",
+   "Tusci"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Greater_Irrepressible_Mythirian",
+  "name": "Greater Irrepressible Mythirian",
+  "realm": "All",
+  "live_monsters": [
+   "Maghras",
+   "Might",
+   "Magic",
+   "Cerberus",
+   "Absorbacrom",
+   "MorM",
+   "Muxog",
+   "Dracolich - Display",
+   "Zhulrathuul",
+   "Lord Agramon"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Greater_Scathing_Mythirian",
+  "name": "Greater Scathing Mythirian",
+  "realm": "All",
+  "live_monsters": [
+   "Maghras",
+   "Might",
+   "Magic",
+   "Cerberus",
+   "Absorbacrom",
+   "MorM",
+   "Muxog",
+   "Dracolich - Display",
+   "Zhulrathuul",
+   "Lord Agramon"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Greater_Protection_Mythirian",
+  "name": "Greater Protection Mythirian",
+  "realm": "All",
+  "live_monsters": [
+   "Maghras",
+   "Might",
+   "Magic",
+   "Cerberus",
+   "Absorbacrom",
+   "MorM",
+   "Muxog",
+   "Dracolich - Display",
+   "Zhulrathuul",
+   "Lord Agramon"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Greater_Onslaught_Mythirian",
+  "name": "Greater Onslaught Mythirian",
+  "realm": "All",
+  "live_monsters": [
+   "Maghras",
+   "Might",
+   "Magic",
+   "Cerberus",
+   "Absorbacrom",
+   "MorM",
+   "Muxog",
+   "Dracolich - Display",
+   "Zhulrathuul",
+   "Lord Agramon"
+  ],
+  "area": "Mythirian store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Mythirian_of_Ektaktos",
+  "name": "Mythirian of Ektaktos",
+  "realm": "All",
+  "live_monsters": [
+   "Maghras",
+   "Might",
+   "Magic",
+   "Cerberus",
+   "Absorbacrom",
+   "MorM",
+   "Muxog",
+   "Dracolich - Display",
+   "Zhulrathuul",
+   "Lord Agramon"
+  ],
+  "area": "Drop - Labyrinth",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Foreman`s Flamebound Bracer",
+  "name": "Foreman's Flamebound Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Forge Foreman Fogo"
+  ],
+  "area": "Drop - Labyrinth",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Tiller`s Cloak of Futility",
+  "name": "Tiller's Cloak of Futility",
+  "realm": "All",
+  "live_monsters": [
+   "Tiller Prime Peche"
+  ],
+  "area": "Drop - Labyrinth",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Clockwork Hessonite",
+  "name": "Clockwork Hessonite",
+  "realm": "All",
+  "live_monsters": [
+   "Clockworker Prime"
+  ],
+  "area": "Drop - RvR / battleground",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Malevolence Shroud",
+  "name": "Malevolence Shroud",
+  "realm": "All",
+  "live_monsters": [
+   "translumenal minion"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Vicar`s Vicarious Vestige",
+  "name": "Vicar's Vicarious Vestige",
+  "realm": "All",
+  "live_monsters": [
+   "Vicar Vartail"
+  ],
+  "area": "Drop - Unknown area",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Agramon`s Demon Soul Crafted Bracer",
+  "name": "Agramon's Demon Soul Crafted Bracer",
+  "realm": "All",
+  "live_monsters": [
+   "Lord Agramon"
+  ],
+  "area": "Other store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Demon Fang Necklace of the Dracolich",
+  "name": "Demon Fang Necklace of the Dracolich",
+  "realm": "All",
+  "live_monsters": [
+   "Dracolich - Display",
+   "Zhulrathuul",
+   "Dracolich placeholder",
+   "Zhulrathuul"
+  ],
+  "area": "Other store",
+  "new_row": false
+ },
+ {
+  "Id_nb": "The Spinning Cog of Indemnity",
+  "name": "The Spinning Cog of Indemnity",
+  "realm": "All",
+  "live_monsters": [
+   "Absorbacrom"
+  ],
+  "area": "Drop - Labyrinth",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Tick",
+  "name": "Tick",
+  "realm": "All",
+  "live_monsters": [
+   "Might",
+   "Magic"
+  ],
+  "area": "Drop - Labyrinth",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Tock",
+  "name": "Tock",
+  "realm": "All",
+  "live_monsters": [
+   "Might",
+   "Magic"
+  ],
+  "area": "Drop - Labyrinth",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonsworn Lieutenant Cloak",
+  "name": "Dragonsworn Lieutenant Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Arlill Weller",
+   "Callida",
+   "Gaedigi",
+   "Isoma",
+   "Orche",
+   "Rolcalbaggal"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonsworn Colonel Cloak",
+  "name": "Dragonsworn Colonel Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Althea Kennicot",
+   "Audosa",
+   "Awyad Dobrin",
+   "Buanif",
+   "Enda",
+   "Eora"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Dragonsworn General Cloak",
+  "name": "Dragonsworn General Cloak",
+  "realm": "All",
+  "live_monsters": [
+   "Darmeu Beccaoi",
+   "Earl Bran Huntington",
+   "Field Marshal Deborah Ardgall",
+   "Mulge",
+   "Rolveir",
+   "Uuldhel An'Dralshe"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ },
+ {
+  "Id_nb": "Cobbs_Silver_Ring",
+  "name": "Cobb's Silver Ring",
+  "realm": "All",
+  "live_monsters": [
+   "Cobb"
+  ],
+  "area": "Drop - Classic",
+  "new_row": false
+ }
+]

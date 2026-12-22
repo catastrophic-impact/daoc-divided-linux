@@ -64,6 +64,8 @@ namespace DOL.GS.Spells
         public override ushort Icon => 15197;
         public override bool HasPositiveEffect => false;
         public override void OnEffectPulse() => Flee(Owner as GameNPC, _caster);
+        /// <summary>True while a pet fear runs this NPC off: its own controlled brain must not walk it back to its owner.</summary>
+        public static bool IsFleeing(GameNPC npc) => npc?.effectListComponent?.ContainsEffectForEffectType(eEffect.WarlockPetFear) == true;
         // A monster's own brain re-engaged between the once-a-second pulses, so Malefic Horror scared nothing
         // (playtest 2026-11-07). Like the stock fear spell, a monster runs on a fear brain for the duration; a pet keeps
         // its controlled brain (its master loses control through the pulse).

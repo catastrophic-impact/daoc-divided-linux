@@ -1,0 +1,1292 @@
+[
+ {
+  "table": "Spell",
+  "key": "1081",
+  "set": {
+   "Duration": 6
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1082",
+  "set": {
+   "Duration": 6
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1083",
+  "set": {
+   "Duration": 6
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1084",
+  "set": {
+   "Duration": 6
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1085",
+  "set": {
+   "Duration": 6
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1151",
+  "set": {
+   "Duration": 11
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1153",
+  "set": {
+   "Duration": 11
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1154",
+  "set": {
+   "Duration": 11
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1155",
+  "set": {
+   "Duration": 11
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1156",
+  "set": {
+   "Duration": 11
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "152",
+  "set": {
+   "Damage": 9.4
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "153",
+  "set": {
+   "Damage": 13.6
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "114",
+  "set": {
+   "Duration": 11
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "105",
+  "set": {
+   "Range": 1875
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "115",
+  "set": {
+   "Duration": 9
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "106",
+  "set": {
+   "Range": 1875
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "116",
+  "set": {
+   "Duration": 7
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "107",
+  "set": {
+   "Range": 1875
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "451",
+  "set": {
+   "Range": 1875
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "452",
+  "set": {
+   "Range": 1875
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "453",
+  "set": {
+   "Range": 1875
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "454",
+  "set": {
+   "Range": 1875
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "455",
+  "set": {
+   "Range": 1875
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1693",
+  "set": {
+   "Damage": 78.0
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "61",
+  "set": {
+   "Damage": 15.6
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "62",
+  "set": {
+   "Damage": 29.9
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "301",
+  "set": {
+   "Damage": 13.6
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "361",
+  "set": {
+   "Damage": 8.4
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "371",
+  "set": {
+   "Damage": 29.9
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "752",
+  "set": {
+   "Damage": 20.7
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "702",
+  "set": {
+   "Damage": 21.7
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "9644",
+  "set": {
+   "Damage": 13.6
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "9647",
+  "set": {
+   "Damage": 29.6
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-heretic-test-v1-70055",
+  "set": {
+   "Damage": 13.3
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-heretic-test-v1-70035",
+  "set": {
+   "Damage": 19.9
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-heretic-test-v1-70002",
+  "set": {
+   "Damage": 22.8
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-heretic-test-v1-70036",
+  "set": {
+   "Damage": 34.9
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67230",
+  "set": {
+   "Damage": 5.2
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67231",
+  "set": {
+   "Damage": 13.6
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67247",
+  "set": {
+   "Damage": 160.0
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3608",
+  "set": {
+   "Duration": 6,
+   "Frequency": 55
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3609",
+  "set": {
+   "Duration": 6,
+   "Frequency": 55
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3610",
+  "set": {
+   "Duration": 6,
+   "Frequency": 55
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3611",
+  "set": {
+   "Duration": 6,
+   "Frequency": 55
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3612",
+  "set": {
+   "Duration": 6,
+   "Frequency": 55
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3613",
+  "set": {
+   "Duration": 6
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3614",
+  "set": {
+   "Duration": 6
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3615",
+  "set": {
+   "Duration": 6
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3616",
+  "set": {
+   "Duration": 6
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3617",
+  "set": {
+   "Duration": 6
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3618",
+  "set": {
+   "Duration": 6
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-hybrid-live-v1-74102",
+  "set": {
+   "Frequency": 75
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-hybrid-live-v1-74103",
+  "set": {
+   "Frequency": 75
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-hybrid-live-v1-74104",
+  "set": {
+   "Frequency": 75
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-hybrid-live-v1-74105",
+  "set": {
+   "Frequency": 75
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-hybrid-live-v1-74106",
+  "set": {
+   "Frequency": 75
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3221",
+  "set": {
+   "Frequency": 45
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3222",
+  "set": {
+   "Frequency": 45
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3223",
+  "set": {
+   "Frequency": 45
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3224",
+  "set": {
+   "Frequency": 45
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3225",
+  "set": {
+   "Frequency": 45
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3216",
+  "set": {
+   "Radius": 250
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "2921",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "2922",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "2923",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "2924",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "2925",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "2724",
+  "set": {
+   "Duration": 11
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "2725",
+  "set": {
+   "Duration": 9
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "2726",
+  "set": {
+   "Duration": 7
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "2817",
+  "set": {
+   "Value": 201,
+   "Description": "Heals the target for 201"
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "10116",
+  "set": {
+   "Power": 10
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "10118",
+  "set": {
+   "Power": 18
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66114",
+  "set": {
+   "RecastDelay": 10
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66115",
+  "set": {
+   "RecastDelay": 10
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66334",
+  "set": {
+   "Power": 35
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-envenom-live-v1-77408",
+  "set": {
+   "Duration": 10
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67120",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67121",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67122",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67123",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67124",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67125",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67126",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67127",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67128",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67130",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67131",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67132",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67133",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67134",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67135",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67136",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67137",
+  "set": {
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67100",
+  "set": {
+   "Frequency": 30
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67101",
+  "set": {
+   "Frequency": 30
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67815",
+  "set": {
+   "Damage": 145,
+   "Description": "Damages the target for 145."
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20207",
+  "key": "class-audit-1113-79510",
+  "set": {
+   "SpellID": 79510,
+   "Damage": 50,
+   "Duration": 30,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "Does 50 damage to a target every 4 seconds for 30 seconds.",
+   "Message1": "You are bleeding!",
+   "Message2": "{0} is bleeding!",
+   "Message3": "You stop bleeding.",
+   "Message4": "{0} stops bleeding."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-cleanup-25-220",
+  "insert": {
+   "SpellID": 79510,
+   "ClassID": 25,
+   "StyleID": 220,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 68075
+  },
+  "set": {
+   "Duration": 4
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 68076
+  },
+  "set": {
+   "Duration": 4
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 68077
+  },
+  "set": {
+   "Duration": 4
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 68078
+  },
+  "set": {
+   "Duration": 4
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 68079
+  },
+  "set": {
+   "Duration": 4
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 68068
+  },
+  "set": {
+   "Duration": 73
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 4211
+  },
+  "set": {
+   "Duration": 11
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 4212
+  },
+  "set": {
+   "Duration": 11
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 4213
+  },
+  "set": {
+   "Duration": 11
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 4214
+  },
+  "set": {
+   "Duration": 11
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 4215
+  },
+  "set": {
+   "Duration": 11
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 4216
+  },
+  "set": {
+   "Duration": 11
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 4414
+  },
+  "set": {
+   "Duration": 10
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5124
+  },
+  "set": {
+   "Duration": 11
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5125
+  },
+  "set": {
+   "Duration": 9
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5126
+  },
+  "set": {
+   "Duration": 7
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-class-live-v1-75153",
+  "key": "class-audit-1113-79800",
+  "set": {
+   "SpellID": 79800,
+   "CastTime": 2.4,
+   "SpellGroup": 79800,
+   "PackageID": "class-audit-1113",
+   "Name": "Cure Poison",
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Description": "Cures poison on the target. (live 1.130a Druid Regrowth, 2.4 s cast)",
+   "Message1": "You are affected by Cure Poison.",
+   "Message2": "{0} is affected by Cure Poison.",
+   "Message3": "Cure Poison ends.",
+   "Message4": "Cure Poison ends on {0}."
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-class-live-v1-75154",
+  "key": "class-audit-1113-79801",
+  "set": {
+   "SpellID": 79801,
+   "CastTime": 2.4,
+   "SpellGroup": 79801,
+   "PackageID": "class-audit-1113",
+   "Name": "Cure Disease",
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Description": "Cures disease on the target. (live 1.130a Druid Regrowth, 2.4 s cast)",
+   "Message1": "You are affected by Cure Disease.",
+   "Message2": "{0} is affected by Cure Disease.",
+   "Message3": "Cure Disease ends.",
+   "Message4": "Cure Disease ends on {0}."
+  }
+ },
+ {
+  "table": "SpellLine",
+  "insert": {
+   "KeyName": "Druid Regrowth",
+   "Name": "Regrowth",
+   "Spec": "Regrowth",
+   "IsBaseLine": 1,
+   "ClassIDHint": 47
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4801",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4801,
+   "Level": 1
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4802",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4802,
+   "Level": 3
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-79800",
+   "LineName": "Druid Regrowth",
+   "SpellID": 79800,
+   "Level": 3
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4821",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4821,
+   "Level": 4
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4803",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4803,
+   "Level": 5
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4822",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4822,
+   "Level": 6
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-79801",
+   "LineName": "Druid Regrowth",
+   "SpellID": 79801,
+   "Level": 7
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4804",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4804,
+   "Level": 8
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4823",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4823,
+   "Level": 9
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4831",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4831,
+   "Level": 10
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4805",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4805,
+   "Level": 11
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4824",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4824,
+   "Level": 12
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4806",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4806,
+   "Level": 14
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4841",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4841,
+   "Level": 15
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4825",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4825,
+   "Level": 16
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4807",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4807,
+   "Level": 18
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4826",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4826,
+   "Level": 21
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4808",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4808,
+   "Level": 23
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4842",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4842,
+   "Level": 25
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4827",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4827,
+   "Level": 27
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4809",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4809,
+   "Level": 29
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4828",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4828,
+   "Level": 31
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4843",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4843,
+   "Level": 35
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4829",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4829,
+   "Level": 36
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4810",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4810,
+   "Level": 37
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4844",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4844,
+   "Level": 45
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4830",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4830,
+   "Level": 46
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-druid-regrowth-4811",
+   "LineName": "Druid Regrowth",
+   "SpellID": 4811,
+   "Level": 47
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11509
+  },
+  "set": {
+   "Range": 1500
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11510
+  },
+  "set": {
+   "Range": 1500
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11513
+  },
+  "set": {
+   "Range": 1500
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11639
+  },
+  "set": {
+   "Range": 1500
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11640
+  },
+  "set": {
+   "Range": 1500
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 69046
+  },
+  "set": {
+   "Damage": 10,
+   "Value": 10
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 69064
+  },
+  "set": {
+   "Value": 141
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 67247
+  },
+  "set": {
+   "Damage": 160,
+   "Description": "Damages the target for 160."
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-mauler-test-v1-67811",
+  "key": "class-audit-1113-79802",
+  "set": {
+   "SpellID": 79802,
+   "Type": "DirectDamage",
+   "Damage": 75,
+   "DamageType": 15,
+   "SpellGroup": 79802,
+   "PackageID": "class-audit-1113",
+   "Name": "Gut Shot",
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Description": "Damages the target for 75 spirit damage.",
+   "Message1": "You are struck by a gut shot!",
+   "Message2": "{0} is struck by a gut shot!",
+   "Message3": "You recover.",
+   "Message4": "{0} recovers."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "local-mauler-test-v1-style-62-4011",
+  "set": {
+   "SpellID": 79802
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-mauler-test-v1-67831",
+  "key": "class-audit-1113-79803",
+  "set": {
+   "SpellID": 79803,
+   "Duration": 12,
+   "SpellGroup": 79803,
+   "PackageID": "class-audit-1113",
+   "Name": "Farseer's Staff",
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Description": "Spells and styles require no endurance or power for 12 seconds.",
+   "Message1": "Your spells and styles cost nothing!",
+   "Message2": "{0}'s spells and styles cost nothing!",
+   "Message3": "Your spells and styles cost normal amounts again.",
+   "Message4": "{0}'s spells and styles cost normal amounts again."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "local-mauler-test-v1-style-62-4031",
+  "set": {
+   "SpellID": 79803
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 991343
+  },
+  "set": {
+   "Value": 60
+  }
+ }
+]

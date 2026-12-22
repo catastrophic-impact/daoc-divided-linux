@@ -1,0 +1,7649 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-30T22:10:35.557866+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ItemTemplate",
+   "key": "a00439",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "a00449",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "a00468",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "a00479",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "a00505",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "a00506",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "agelesstelamonboots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "agelesstelamongauntlets",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "agelesstelamonhelm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "agelesstelamonvest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann11_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann12_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann13_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann14_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann15_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann17_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann19_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann1_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann20_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann21_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann23_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann24_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann25_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann27_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann28_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann2_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann30_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann31_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann32_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann33_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann34_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann36_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann37_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann38_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann3_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann40_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann41_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann4_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann5_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann6_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann7_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann8_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "alltafearann9_supgee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Arawns_Elemental_Cloak",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "arcanite_exceptional_fist_wrap_hib",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "arcanium_exceptional_fist_wrap",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "arcanium_exceptional_hand_wrap",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Attuned_Short_Sword",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "avengingknightscloak",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Belt of the Derranged Infernal",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "BeltoftheCrazedInfernal",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "BeltoftheMadInfernal",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "black_cushioned_chair",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "black_oval",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "black_oval-back_cushioned_chair",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "blessedplantersnecklace",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bodybender_Two-Handed_Sword",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bracer of Martial Skill",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bracer_of_the_Nightwalker",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Brilliant_Antipodean_Short_Sword",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cailiondarbattlerobe",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cailiondarbracerofbattle",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cailiondargaunlets",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cailiondarlongbow",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "card_table",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "celestialcailiondarrobe",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "celestialcailiondarvest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "celestialcaillondarbreastplate",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "celestialcaillondarjerkin",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "chess_table",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cursedmalcontentsgloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "danaoinlightwatchershauberk",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "danaoinlightwatchersleeves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "danaoinnightwatcherboots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "danaoinnightwatcherhelm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "danaoinnightwatcherjerkin",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "danaoinnightwatcherleggings",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "danaoinnightwatchersleeves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "danaointwo-handedsword",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "danaoinwarpick",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "despoiled_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragonswornbadge",
+   "op": "update",
+   "before": {
+    "PackSize": 0
+   },
+   "after": {
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Exquisite_Gossamer_Cap3",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Exquisite_Gossamer_Soultorn_Cap3",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Faded_Silksteel_Vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "fallenguardsmansshield",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "fallensoldie'shammer",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "fallensoldiersaxe",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "farmersstumpcutter",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "four_poster_bed",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "full_sized_bed",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "gilded_marble_desk",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "greatertelamonscimitar",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "green_cushioned_chair",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "green_oval",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "green_oval-back_cushioned_chair",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Insightful_Woven_Cap",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Invaders_Lucky_Charm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Invaders_Medallion",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_animist_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_animist_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_animist_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_animist_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_animist_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_animist_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_armsman_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_armsman_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_armsman_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_armsman_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_armsman_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_armsman_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bard_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bard_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bard_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bard_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bard_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bard_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_berserker_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_berserker_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_berserker_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_berserker_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_berserker_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_berserker_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_blademaster_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_blademaster_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_blademaster_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_blademaster_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_blademaster_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_blademaster_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bonedancer_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bonedancer_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bonedancer_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bonedancer_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bonedancer_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_bonedancer_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cabalist_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cabalist_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cabalist_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cabalist_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cabalist_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cabalist_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_champion_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_champion_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_champion_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_champion_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_champion_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_champion_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cleric_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cleric_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cleric_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cleric_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_cleric_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_deathknight_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_deathknight_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_deathknight_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_deathknight_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_deathknight_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_deathknight_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_druid_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_druid_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_druid_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_druid_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_druid_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_druid_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_eldritch_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_eldritch_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_eldritch_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_eldritch_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_eldritch_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_eldritch_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_enchanter_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_enchanter_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_enchanter_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_enchanter_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_enchanter_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_enchanter_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_friar_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_friar_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_friar_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_friar_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_friar_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_friar_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_healer_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_healer_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_healer_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_healer_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_healer_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_healer_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_heretic_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_heretic_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_heretic_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_heretic_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_heretic_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_heretic_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hero_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hero_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hero_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hero_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hero_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hero_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hunter_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hunter_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hunter_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hunter_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hunter_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_hunter_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_infiltrator_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_infiltrator_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_infiltrator_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_infiltrator_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_infiltrator_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_infiltrator_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_alb_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_alb_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_alb_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_alb_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_alb_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_alb_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_hib_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_hib_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_hib_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_hib_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_hib_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_hib_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_mid_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_mid_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_mid_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_mid_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_mid_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mauler_mid_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mentalist_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mentalist_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mentalist_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mentalist_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mentalist_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mentalist_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mercenary_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mercenary_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mercenary_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mercenary_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mercenary_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_mercenary_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_minstrel_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_minstrel_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_minstrel_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_minstrel_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_minstrel_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_minstrel_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_necromancer_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_necromancer_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_necromancer_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_necromancer_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_necromancer_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_necromancer_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_nightshade_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_nightshade_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_nightshade_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_nightshade_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_nightshade_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_nightshade_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_paladin_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_paladin_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_paladin_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_paladin_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_paladin_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_paladin_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_ranger_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_ranger_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_ranger_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_ranger_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_ranger_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_ranger_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_reaver_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_reaver_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_reaver_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_reaver_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_reaver_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_reaver_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_runemaster_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_runemaster_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_runemaster_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_runemaster_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_runemaster_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_runemaster_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_savage_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_savage_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_savage_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_savage_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_savage_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_savage_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_scout_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_scout_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_scout_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_scout_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_scout_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_scout_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shadowblade_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shadowblade_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shadowblade_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shadowblade_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shadowblade_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shadowblade_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shaman_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shaman_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shaman_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shaman_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shaman_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_shaman_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_skald_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_skald_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_skald_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_skald_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_skald_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_skald_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_sorcerer_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_sorcerer_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_sorcerer_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_sorcerer_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_sorcerer_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_sorcerer_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_spiritmaster_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_spiritmaster_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_spiritmaster_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_spiritmaster_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_spiritmaster_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_spiritmaster_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_thane_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_thane_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_thane_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_thane_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_thane_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_thane_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_theurgist_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_theurgist_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_theurgist_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_theurgist_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_theurgist_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_theurgist_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valewalker_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valewalker_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valewalker_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valewalker_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valewalker_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valewalker_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valkyrie_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valkyrie_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valkyrie_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valkyrie_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valkyrie_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_valkyrie_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_vampiir_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_vampiir_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_vampiir_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_vampiir_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_vampiir_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_vampiir_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warden_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warden_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warden_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warden_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warden_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warden_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warlock_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warlock_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warlock_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warlock_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warlock_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warlock_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warrior_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warrior_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warrior_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warrior_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warrior_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_warrior_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_wizard_arms",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_wizard_boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_wizard_gloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_wizard_helm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_wizard_legs",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_epic_wizard_vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_animist",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_armsman",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_bainshee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_bard",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_berserker",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_blademaster",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_bonedancer",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_cabalist",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_champion",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_cleric",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_deathknight",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_druid",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_eldritch",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_enchanter",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_friar",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_healer",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_heretic",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_hero",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_hunter",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_infiltrator",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_mauler_alb",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_mauler_hib",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_mauler_mid",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_mentalist",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_mercenary",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_minstrel",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_necromancer",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_nightshade",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_paladin",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_ranger",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_reaver",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_runemaster",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_savage",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_scout",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_shadowblade",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_shaman",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_skald",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_sorcerer",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_spiritmaster",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_thane",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_theurgist",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_valewalker",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_valkyrie",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_vampiir",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_warden",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_warlock",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_warrior",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "live_loyal_cloak_wizard",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Luminous Shadow Bent Sleeves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Lustrous_Woven_Silksteel_Vest",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lustrousavengingknightshammer",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "marble-topped_round_table",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "marble_bench",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "marble_chair",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "marble_throne",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Mighty_Short_Sword",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "morbidhammer",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "necklaceofdarknessabhorrent",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "padded_bench",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "painawakenedring",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "pantsoflLethean",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "plain_wooden_bench",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "plain_wooden_desk",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "plain_wooden_table",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Plantbound_Jewel",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Protector's_Cloak_of_Fortitude",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Protectors_Cloak_of_Control",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Protectors_Cloak_of_Subtlety",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Protectors_Cloak_of_Temerance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "purple_cushioned_chair",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "purple_oval-back_cushioned_chair",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Reactive_Harm_Turning_Tincture1",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Reactive_Harm_Turning_Tincture2",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Reactive_Mending_Tincture1",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Reactive_Mending_Tincture3",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Reactive_Retributive_Tincture1",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Reactive_Retributive_Tincture3",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Reactive_Soul_Leeching_Tincture1",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Reactive_Soul_Leeching_Tincture3",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "red_cushioned_chair",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "red_oval-back_cushioned_chair",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "redcwnrapier",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "shepherdsrobes",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "shepherdsshodstaff",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shimmering_Bodybender_Woven_Boots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shimmering_Bow_of_the_Stonewatch",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shimmering_Edgebender_Broadsword",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shimmering_Heatbender_Tower_Shield",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shimmering_Helm_of_Opposition",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shimmering_Sleeves_of_Opposition",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "shimmeringagelesstelamonleggings",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "shimmeringcailiondarbreastplate",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "shimmeringcailiondarleggings",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "shimmeringcailiondarrapier",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "shimmeringcailiondarvambraces",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "shimmeringcelestialcaillondarhauberk",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "shimmeringcursedmalcontentsboots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "shimmeringdanaoinlightwatcherboots",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "shimmeringdanaoinlightwatchercoif",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "shimmeringdanaoinnightwatchergloves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Silvered_Faded_Silksteel_Sleeves",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "simple_cot",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "sladugsbracer",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "solid_oak_desk",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Stable_Harm_Turning_Tincture2",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Stable_Harm_Turning_Tincture3",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Stable_Minds_Eye_Tincture1",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Stable_Minds_Eye_Tincture2",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "studdedfarmersbelt",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Superior_Daemon-forged_Boots3",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "tara_regalia_cloak",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "teal_cushioned_chair",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "teal_oval-back_cushioned_chair",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "teal_rectangular-back_cushioned_chair",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Adribard`sRetreat",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Aegirhamn",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_AlainnBin",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_AlbionDarknessFallEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Anniogel",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Ardagh",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Ardee",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Audliten",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_AvalonCityEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_AvalonPortal",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_BannDidein",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_BarfogOutpost",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Basar",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Bjarken",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Brynach",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Caennai",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_CaerDiogel",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_CaerGothwaite",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_CaerSidiEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_CaerUlfwich",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_CaerWitrin",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Caifelle",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Caille",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_CamelotEastEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_CamelotEastExit",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_CamelotNorthEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_CamelotNorthExit",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_CamelotRoundTable",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_CampacorentinStation",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_CastleSauvage",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_CatacombofCordovaEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Cliffton",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Connla",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Connla`sWell",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_CornwallStation",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_CoruscantingMinesEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Cotswold",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Culraid",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_CursedTombEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Daingean",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Dellingstad",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Droighaid",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_DruimCain",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_DruimLigen",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Dyrfjell",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Faraheim",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_FomorEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_FortAtla",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_FortGwyntell",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_FortVeldon",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_GalladoriaEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Galplen",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_GnaFaste",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_GothwaiteHarbor",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Grony`sFarm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_GrooveofAalidFeie",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_GroveofDomnann",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Hagall",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Haggerfel",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_HiberniaDarknessFallsEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_HibernianAtlantisShipRoute",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Howth",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Huginfel",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_HumbertonCastle",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_HumbertonVillage",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_IarnDwarfEncampment",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Iarnvidiur`sLairEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_InnisCarthaig",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_KeltoiFogouEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Knarr",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_KoalinthCavernsEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_KrondonEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Krrzck",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_LethantisAssociation",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_MagMell",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Mardagh",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_MidgardDarknessFallsEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Mithra`sTombEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_MuireTombEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Mularn",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Nalliten",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Necht",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Nisse`sLairEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Nob`sStable",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_OutlandWharf",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_ParthenonFarm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_PrywdenBridge",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_PrywdenKeep",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Raumaric",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Siopa",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_SnowdoniaFortress",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_SnowdoniaStation",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_SpindelhallaEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_SpraggonDenEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_StonehengeBarrowsEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_SwantonKeep",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Tepok`sMineEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_TirGarda",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_TirNambeo",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_TirNaNogEastEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_TirNaNogEastExit",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_TirNaNogNorthEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_TirNaNogNorthExit",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_TirNaNogThrone",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_TirUrphost",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_TreibhCaillteEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_TrollheimLairEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_TurSuilEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_TuscarenGlacierEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_VarulvhamnEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Vasudheim",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_VendoCavern`sEntrance",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_VetustaAbbey",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_VindsaulFaste",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_WearyallVillage",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_WestDowns",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_WestSkona",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "TP_Yarley`sFarm",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Volatile_Harm_Turning_Tincture1",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Volatile_Harm_Turning_Tincture3",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Volatile_Mending_Tincture1",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Volatile_Mending_Tincture3",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Volatile_Retributive_Tinctur3",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Volatile_Retributive_Tincture1",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Volatile_Soul_Leeching_Tincture1",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Volatile_Soul_Leeching_Tincture3",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Welkin_Gem",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Welkin_Leggings",
+   "op": "update",
+   "before": {
+    "MaxCount": 0,
+    "PackSize": 0
+   },
+   "after": {
+    "MaxCount": 1,
+    "PackSize": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "wooden_chair",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "wooden_round_table",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "wooden_stool",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "yellow_cushioned_chair",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "yellow_oval-back_cushioned_chair",
+   "op": "update",
+   "before": {
+    "MaxCount": 0
+   },
+   "after": {
+    "MaxCount": 1
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

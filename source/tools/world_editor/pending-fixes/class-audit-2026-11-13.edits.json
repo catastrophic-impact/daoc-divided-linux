@@ -1,0 +1,4610 @@
+[
+ {
+  "table": "Spell",
+  "key": "1544",
+  "set": {
+   "Type": "BodySpiritEnergyBuff",
+   "Pulse": 1,
+   "Frequency": 30,
+   "Duration": 30,
+   "EffectGroup": 1544,
+   "Description": "Increases group resistance to Body/Spirit/Energy magic by 12%. Pulses every 3 seconds.",
+   "Message1": "Your resistance to magic increases.",
+   "Message2": "{0}'s resistance to magic increases.",
+   "Message3": "Your resistance to magic returns to normal.",
+   "Message4": "{0}'s resistance to magic returns to normal."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1545",
+  "set": {
+   "Type": "BodySpiritEnergyBuff",
+   "Pulse": 1,
+   "Frequency": 30,
+   "Duration": 30,
+   "EffectGroup": 1544,
+   "Description": "Increases group resistance to Body/Spirit/Energy magic by 18%. Pulses every 3 seconds.",
+   "Message1": "Your resistance to magic increases.",
+   "Message2": "{0}'s resistance to magic increases.",
+   "Message3": "Your resistance to magic returns to normal.",
+   "Message4": "{0}'s resistance to magic returns to normal."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1546",
+  "set": {
+   "Type": "BodySpiritEnergyBuff",
+   "Pulse": 1,
+   "Frequency": 30,
+   "Duration": 30,
+   "EffectGroup": 1544,
+   "Description": "Increases group resistance to Body/Spirit/Energy magic by 24%. Pulses every 3 seconds.",
+   "Message1": "Your resistance to magic increases.",
+   "Message2": "{0}'s resistance to magic increases.",
+   "Message3": "Your resistance to magic returns to normal.",
+   "Message4": "{0}'s resistance to magic returns to normal."
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Guardian Angel_24"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Guardian Angel_36"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Guardian Angel_47"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Guardian Angel_23"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Guardian Angel_33"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Guardian Angel_45"
+ },
+ {
+  "table": "Spell",
+  "key": "1002",
+  "set": {
+   "Value": 10.0
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Spirit Animation_3"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Spirit Animation_4"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Spirit Animation_6"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Spirit Animation_8"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Spirit Animation_11"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Spirit Animation_14"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Spirit Animation_18"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Spirit Animation_21"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Spirit Animation_24"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Spirit Animation_31"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Spirit Animation_33"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Spirit Animation_38"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Spirit Animation_41"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Spirit Animation_48"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_1"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_2"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_4"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_7"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_8"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_10"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_11"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_12"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_14"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_15"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_18"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_19"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_20"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_21"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_25"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_26"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_27"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_29"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_31"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_32"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_34"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_35"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_39"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_40"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_41"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_44"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_45"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Vivification_50"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Friar Enhancement Spec_1"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Friar Enhancement Spec_3"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Friar Enhancement Spec_7"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Friar Enhancement Spec_11"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Friar Enhancement Spec_16"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Friar Enhancement Spec_24"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Friar Enhancement Spec_33"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Friar Enhancement Spec_45"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Friar Enhancement Spec_26"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Friar Enhancement Spec_34"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Friar Enhancement Spec_44"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Friar Enhancement Spec_21"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Friar Enhancement Spec_31"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Friar Enhancement Spec_46"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Friar Enhancement Spec_25_2"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Friar Enhancement Spec_35_2"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Friar Enhancement Spec_48"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Friar Enhancement Spec_27"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Friar Enhancement Spec_37"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Friar Enhancement Spec_49"
+ },
+ {
+  "table": "Spell",
+  "key": "356",
+  "set": {
+   "Type": "DirectDamageWithDebuff",
+   "Duration": 8,
+   "Value": 10.0
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "357",
+  "set": {
+   "Type": "DirectDamageWithDebuff",
+   "Duration": 8,
+   "Value": 10.0
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "358",
+  "set": {
+   "Type": "DirectDamageWithDebuff",
+   "Duration": 8,
+   "Value": 10.0
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "359",
+  "set": {
+   "Type": "DirectDamageWithDebuff",
+   "Duration": 8,
+   "Value": 10.0
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "360",
+  "set": {
+   "Type": "DirectDamageWithDebuff",
+   "Duration": 8,
+   "Value": 10.0
+  }
+ },
+ {
+  "table": "SpellLine",
+  "insert": {
+   "SpellLineID": 1790,
+   "KeyName": "Minstrel Instruments Baseline",
+   "Name": "Instruments Baseline",
+   "Spec": "Instruments",
+   "IsBaseLine": 1,
+   "ClassIDHint": 4,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "Instruments_3",
+  "set": {
+   "LineName": "Minstrel Instruments Baseline"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "Instruments_11",
+  "set": {
+   "LineName": "Minstrel Instruments Baseline"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "Instruments_23",
+  "set": {
+   "LineName": "Minstrel Instruments Baseline"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "Instruments_33",
+  "set": {
+   "LineName": "Minstrel Instruments Baseline"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "Instruments_43_2",
+  "set": {
+   "LineName": "Minstrel Instruments Baseline"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "local-hybrid-live-v1-74064",
+  "set": {
+   "LineName": "Minstrel Instruments Baseline"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "local-hybrid-live-v1-74065",
+  "set": {
+   "LineName": "Minstrel Instruments Baseline"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "local-hybrid-live-v1-74066",
+  "set": {
+   "LineName": "Minstrel Instruments Baseline"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "local-hybrid-live-v1-74067",
+  "set": {
+   "LineName": "Minstrel Instruments Baseline"
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1198",
+  "set": {
+   "Value": 60.0,
+   "Damage": 30.0,
+   "Description": "The group gains a temporary buffer that absorbs 30% of physical damage, up to 60 damage."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1199",
+  "set": {
+   "Value": 90.0,
+   "Damage": 30.0,
+   "Description": "The group gains a temporary buffer that absorbs 30% of physical damage, up to 90 damage."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1200",
+  "set": {
+   "Value": 120.0,
+   "Damage": 30.0,
+   "Description": "The group gains a temporary buffer that absorbs 30% of physical damage, up to 120 damage."
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "800efc50-3c52-4051-b1e4-99f8ccb4e160",
+  "key": "class-audit-1113-79000",
+  "set": {
+   "SpellID": 79000,
+   "Name": "Severed Armor",
+   "Value": 3.0,
+   "Duration": 30,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "SpellGroup": 0,
+   "Description": "Decreases the target's armor absorption by 3% for 30 seconds.",
+   "Message1": "Your armor is weakened!",
+   "Message2": "{0}'s armor is weakened!",
+   "Message3": "Your armor returns to normal.",
+   "Message4": "{0}'s armor returns to normal."
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "800efc50-3c52-4051-b1e4-99f8ccb4e160",
+  "key": "class-audit-1113-79001",
+  "set": {
+   "SpellID": 79001,
+   "Name": "Crippled Armor",
+   "Value": 5.0,
+   "Duration": 30,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "SpellGroup": 0,
+   "Description": "Decreases the target's armor absorption by 5% for 30 seconds.",
+   "Message1": "Your armor is weakened!",
+   "Message2": "{0}'s armor is weakened!",
+   "Message3": "Your armor returns to normal.",
+   "Message4": "{0}'s armor returns to normal."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sxs-9-345",
+   "SpellID": 79000,
+   "ClassID": 9,
+   "StyleID": 345,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sxs-9-348",
+   "SpellID": 79000,
+   "ClassID": 9,
+   "StyleID": 348,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sxs-9-349",
+   "SpellID": 79001,
+   "ClassID": 9,
+   "StyleID": 349,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "Style",
+  "delete": 232
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sxs-1-79",
+   "SpellID": 20001,
+   "ClassID": 1,
+   "StyleID": 79,
+   "Chance": 0,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sxs-2-79",
+   "SpellID": 20001,
+   "ClassID": 2,
+   "StyleID": 79,
+   "Chance": 0,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sxs-19-79",
+   "SpellID": 20001,
+   "ClassID": 19,
+   "StyleID": 79,
+   "Chance": 0,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "ed70cb17-f953-4684-a552-3f95a2baad62",
+  "set": {
+   "SpellID": 20606
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "2192dd1b-dfbb-4b48-877a-a23104473528",
+  "set": {
+   "Chance": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "e8405247-b447-41b5-904a-f39ce9c4f9dd",
+  "set": {
+   "Chance": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "7dac4f8e-df88-4462-8446-dbfb7e218463",
+  "set": {
+   "Chance": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "98d8a9c3-cc82-40cc-9a65-e311c8782d0f",
+  "set": {
+   "Chance": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "927c4496-4890-4141-882b-5d917c31316c",
+  "set": {
+   "Chance": 0
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20300",
+  "key": "class-audit-1113-79002",
+  "set": {
+   "Value": 50.0,
+   "Name": "Hindered",
+   "Description": "Reduces the target's movement speed by 50% for 14 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "Your movement returns to normal.",
+   "Message4": "{0}'s movement returns to normal.",
+   "SpellID": 79002,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-1-64-20300",
+   "SpellID": 79002,
+   "ClassID": 1,
+   "StyleID": 64,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20301",
+  "key": "class-audit-1113-79003",
+  "set": {
+   "Value": 50.0,
+   "Name": "Hindered",
+   "Description": "Reduces the target's movement speed by 50% for 19 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "Your movement returns to normal.",
+   "Message4": "{0}'s movement returns to normal.",
+   "SpellID": 79003,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "a4829933-b636-40e9-a72b-fc06a4c9d724",
+  "set": {
+   "SpellID": 79003
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20302",
+  "key": "class-audit-1113-79004",
+  "set": {
+   "Value": 50.0,
+   "Name": "Hindered",
+   "Description": "Reduces the target's movement speed by 50% for 15 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "Your movement returns to normal.",
+   "Message4": "{0}'s movement returns to normal.",
+   "SpellID": 79004,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "c6a2fc8c-88e5-4ec3-bdb7-7902ebcfbb02",
+  "set": {
+   "SpellID": 79004
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "a817b908-87dd-4de1-855c-2cae39a5fa5f",
+  "set": {
+   "SpellID": 79004
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-1-82-20301",
+   "SpellID": 79003,
+   "ClassID": 1,
+   "StyleID": 82,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-1-107-20300",
+   "SpellID": 79002,
+   "ClassID": 1,
+   "StyleID": 107,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20304",
+  "key": "class-audit-1113-79005",
+  "set": {
+   "Value": 50.0,
+   "Name": "Hindered",
+   "Description": "Reduces the target's movement speed by 50% for 23 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "Your movement returns to normal.",
+   "Message4": "{0}'s movement returns to normal.",
+   "SpellID": 79005,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-1-113-20304",
+   "SpellID": 79005,
+   "ClassID": 1,
+   "StyleID": 113,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "1f3f7d62-636c-48fb-9500-e0907cd94ceb",
+  "key": "class-audit-1113-79006",
+  "set": {
+   "Value": 50.0,
+   "Name": "Hindered",
+   "Description": "Reduces the target's movement speed by 50% for 21 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "Your movement returns to normal.",
+   "Message4": "{0}'s movement returns to normal.",
+   "SpellID": 79006,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-1-7014-20607",
+   "SpellID": 79006,
+   "ClassID": 1,
+   "StyleID": 7014,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-1-7015-20304",
+   "SpellID": 79005,
+   "ClassID": 1,
+   "StyleID": 7015,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-2-64-20300",
+   "SpellID": 79002,
+   "ClassID": 2,
+   "StyleID": 64,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "d1f3f870-cec6-4838-90c6-915f54c11dc0",
+  "set": {
+   "SpellID": 79003
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "2e16b40a-73e5-4072-9952-2a886aadb9cc",
+  "set": {
+   "SpellID": 79004
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "955ff3b1-9bcb-4118-8f55-3d0cf7ab8fa9",
+  "set": {
+   "SpellID": 79004
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-2-82-20301",
+   "SpellID": 79003,
+   "ClassID": 2,
+   "StyleID": 82,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20306",
+  "key": "class-audit-1113-79007",
+  "set": {
+   "Value": 50.0,
+   "Name": "Hindered",
+   "Description": "Reduces the target's movement speed by 50% for 11 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "Your movement returns to normal.",
+   "Message4": "{0}'s movement returns to normal.",
+   "SpellID": 79007,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-2-87-20306",
+   "SpellID": 79007,
+   "ClassID": 2,
+   "StyleID": 87,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-2-93-20306",
+   "SpellID": 79007,
+   "ClassID": 2,
+   "StyleID": 93,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-2-95-20301",
+   "SpellID": 79003,
+   "ClassID": 2,
+   "StyleID": 95,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-2-98-20301",
+   "SpellID": 79003,
+   "ClassID": 2,
+   "StyleID": 98,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-2-107-20300",
+   "SpellID": 79002,
+   "ClassID": 2,
+   "StyleID": 107,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-2-113-20304",
+   "SpellID": 79005,
+   "ClassID": 2,
+   "StyleID": 113,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-3-64-20300",
+   "SpellID": 79002,
+   "ClassID": 3,
+   "StyleID": 64,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "749ceaf0-121e-45e7-921e-937dbce1d8ed",
+  "set": {
+   "SpellID": 79003
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "67816a7e-b1b8-454a-9922-e8400004fd3f",
+  "set": {
+   "SpellID": 79004
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-4-64-20300",
+   "SpellID": 79002,
+   "ClassID": 4,
+   "StyleID": 64,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "efe78f83-794a-476d-959a-e942a6ec41f2",
+  "set": {
+   "SpellID": 79003
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "d84bce81-a084-4c94-9592-213c43763012",
+  "set": {
+   "SpellID": 79004
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20303",
+  "key": "class-audit-1113-79008",
+  "set": {
+   "Value": 50.0,
+   "Name": "Hindered",
+   "Description": "Reduces the target's movement speed by 50% for 12 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "Your movement returns to normal.",
+   "Message4": "{0}'s movement returns to normal.",
+   "SpellID": 79008,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-9-126-20303",
+   "SpellID": 79008,
+   "ClassID": 9,
+   "StyleID": 126,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-9-64-20300",
+   "SpellID": 79002,
+   "ClassID": 9,
+   "StyleID": 64,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20305",
+  "key": "class-audit-1113-79009",
+  "set": {
+   "Value": 50.0,
+   "Name": "Hindered",
+   "Description": "Reduces the target's movement speed by 50% for 27 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "Your movement returns to normal.",
+   "Message4": "{0}'s movement returns to normal.",
+   "SpellID": 79009,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-10-237-20305",
+   "SpellID": 79009,
+   "ClassID": 10,
+   "StyleID": 237,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-11-64-20300",
+   "SpellID": 79002,
+   "ClassID": 11,
+   "StyleID": 64,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-11-82-20301",
+   "SpellID": 79003,
+   "ClassID": 11,
+   "StyleID": 82,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-11-126-20303",
+   "SpellID": 79008,
+   "ClassID": 11,
+   "StyleID": 126,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-19-64-20300",
+   "SpellID": 79002,
+   "ClassID": 19,
+   "StyleID": 64,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "9631f513-39e3-4782-816a-688825352f4d",
+  "set": {
+   "SpellID": 79003
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "65550b04-a12e-4276-b355-3e4eecb1f8b4",
+  "set": {
+   "SpellID": 79004
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "10f62261-4ffe-443f-ae4e-526a53019f24",
+  "set": {
+   "SpellID": 79004
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-19-82-20301",
+   "SpellID": 79003,
+   "ClassID": 19,
+   "StyleID": 82,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20312",
+  "key": "class-audit-1113-79010",
+  "set": {
+   "Value": 50.0,
+   "Name": "Hindered",
+   "Description": "Reduces the target's movement speed by 50% for 19 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "Your movement returns to normal.",
+   "Message4": "{0}'s movement returns to normal.",
+   "SpellID": 79010,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-19-363-20312",
+   "SpellID": 79010,
+   "ClassID": 19,
+   "StyleID": 363,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20313",
+  "key": "class-audit-1113-79011",
+  "set": {
+   "Value": 50.0,
+   "Name": "Hindered",
+   "Description": "Reduces the target's movement speed by 50% for 23 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "Your movement returns to normal.",
+   "Message4": "{0}'s movement returns to normal.",
+   "SpellID": 79011,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-own-19-365-20313",
+   "SpellID": 79011,
+   "ClassID": 19,
+   "StyleID": 365,
+   "Chance": 100,
+   "LastTimeRowUpdated": "2000-01-01 00:00:00"
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-heretic-test-v1-70150",
+  "key": "class-audit-1113-79012",
+  "set": {
+   "Value": 50.0,
+   "Name": "Divine Hammer Effect",
+   "Description": "Reduces the target's movement speed by 50% for 15 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "Your movement returns to normal.",
+   "Message4": "{0}'s movement returns to normal.",
+   "SpellID": 79012,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "local-heretic-test-v1-style-3310-70150",
+  "set": {
+   "SpellID": 79012
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-heretic-test-v1-70151",
+  "key": "class-audit-1113-79013",
+  "set": {
+   "Value": 50.0,
+   "Name": "Side Crush Effect",
+   "Description": "Reduces the target's movement speed by 50% for 19 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "Your movement returns to normal.",
+   "Message4": "{0}'s movement returns to normal.",
+   "SpellID": 79013,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "local-heretic-test-v1-style-3312-70151",
+  "set": {
+   "SpellID": 79013
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "50ac3962-db63-4b23-a537-4b9acf673312",
+  "key": "class-audit-1113-79014",
+  "set": {
+   "Value": 50.0,
+   "Name": "Hindered",
+   "Description": "Reduces the target's movement speed by 50% for 5 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "Your movement returns to normal.",
+   "Message4": "{0}'s movement returns to normal.",
+   "SpellID": 79014,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "2ff0c05a-1a01-42a1-b366-9bd44bac0f32",
+  "set": {
+   "SpellID": 79014
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-heretic-test-v1-70162",
+  "key": "class-audit-1113-79015",
+  "set": {
+   "Value": 50.0,
+   "Name": "Boomslang Effect",
+   "Description": "Reduces the target's movement speed by 50% for 19 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "Your movement returns to normal.",
+   "Message4": "{0}'s movement returns to normal.",
+   "SpellID": 79015,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "local-heretic-test-v1-style-3326-70162",
+  "set": {
+   "SpellID": 79015
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-heretic-test-v1-70164",
+  "key": "class-audit-1113-79016",
+  "set": {
+   "Value": 50.0,
+   "Name": "Taipan Effect",
+   "Description": "Reduces the target's movement speed by 50% for 23 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "Your movement returns to normal.",
+   "Message4": "{0}'s movement returns to normal.",
+   "SpellID": 79016,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "local-heretic-test-v1-style-3328-70164",
+  "set": {
+   "SpellID": 79016
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-mauler-test-v1-67802",
+  "key": "class-audit-1113-79017",
+  "set": {
+   "Value": 50.0,
+   "Name": "Uppercut Effect",
+   "Description": "Reduces the target's movement speed by 50% for 10 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "Your movement returns to normal.",
+   "Message4": "{0}'s movement returns to normal.",
+   "SpellID": 79017,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "local-mauler-test-v1-style-60-4002",
+  "set": {
+   "SpellID": 79017
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-mauler-test-v1-67808",
+  "key": "class-audit-1113-79018",
+  "set": {
+   "Value": 50.0,
+   "Name": "Wind Taker Effect",
+   "Description": "Reduces the target's movement speed by 50% for 10 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "Your movement returns to normal.",
+   "Message4": "{0}'s movement returns to normal.",
+   "SpellID": 79018,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "local-mauler-test-v1-style-60-4008",
+  "set": {
+   "SpellID": 79018
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1111",
+  "set": {
+   "Value": 4.0,
+   "Description": "Target regenerates 4 extra health during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1112",
+  "set": {
+   "Value": 16.0,
+   "Description": "Target regenerates 16 extra health during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1113",
+  "set": {
+   "Value": 26.0,
+   "Description": "Target regenerates 26 extra health during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1114",
+  "set": {
+   "Value": 34.0,
+   "Description": "Target regenerates 34 extra health during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1115",
+  "set": {
+   "Value": 44.0,
+   "Description": "Target regenerates 44 extra health during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1116",
+  "set": {
+   "Value": 52.0,
+   "Description": "Target regenerates 52 extra health during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1117",
+  "set": {
+   "Value": 62.0,
+   "Description": "Target regenerates 62 extra health during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1118",
+  "set": {
+   "Value": 78.0,
+   "Description": "Target regenerates 78 extra health during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1121",
+  "set": {
+   "Value": 2.0,
+   "Description": "Target regenerates 2 extra power during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1122",
+  "set": {
+   "Value": 4.0,
+   "Description": "Target regenerates 4 extra power during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1123",
+  "set": {
+   "Value": 6.0,
+   "Description": "Target regenerates 6 extra power during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1124",
+  "set": {
+   "Value": 8.0,
+   "Description": "Target regenerates 8 extra power during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "1125",
+  "set": {
+   "Value": 10.0,
+   "Description": "Target regenerates 10 extra power during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "976",
+  "set": {
+   "Value": 2.0,
+   "Description": "Target regenerates 2 extra power during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "977",
+  "set": {
+   "Value": 4.0,
+   "Description": "Target regenerates 4 extra power during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "978",
+  "set": {
+   "Value": 6.0,
+   "Description": "Target regenerates 6 extra power during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "979",
+  "set": {
+   "Value": 8.0,
+   "Description": "Target regenerates 8 extra power during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "980",
+  "set": {
+   "Value": 10.0,
+   "Description": "Target regenerates 10 extra power during the duration of the spell."
+  }
+ },
+ {
+  "table": "SpecXAbility",
+  "delete": 3
+ },
+ {
+  "table": "Spell",
+  "copy": "20405",
+  "key": "class-audit-1113-79019",
+  "set": {
+   "Duration": 5,
+   "Name": "Stunned",
+   "Description": "Stuns the target for 5 seconds.",
+   "SpellID": 79019,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "4224bebb-81b6-4216-a5f7-a9eb28af8418",
+  "set": {
+   "SpellID": 79019
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "34d4cf88-d42b-422e-8b18-0ab73b8afe0a",
+  "set": {
+   "SpellID": 79019
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "0ef65344-3cb0-4b6a-b1d6-bb2288bb7825",
+  "set": {
+   "SpellID": 79019
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "a064721c-3b72-457c-aa1d-4cfbda75b7f2",
+  "set": {
+   "SpellID": 79019
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "3541",
+  "key": "class-audit-1113-79300",
+  "set": {
+   "Name": "Doom Hammer",
+   "Type": "DoomHammer",
+   "Target": "Enemy",
+   "Range": 1500,
+   "Radius": 0,
+   "CastTime": 0,
+   "Power": 0,
+   "Damage": 198.4,
+   "DamageType": 12,
+   "Duration": 10,
+   "RecastDelay": 0,
+   "SpellGroup": 79300,
+   "TooltipId": 0,
+   "Icon": 408,
+   "Description": "Throws your hammer at the target for 198 energy damage. You are disarmed for 10 seconds while you recover your weapon.",
+   "Message1": "You are hit by Doom Hammer!",
+   "Message2": "{0} is hit by Doom Hammer!",
+   "Message3": "You recover your weapon.",
+   "Message4": "{0} recovers a weapon.",
+   "SpellID": 79300,
+   "PackageID": "class-audit-1113"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "class-audit-1113-79300",
+   "LineName": "Stormcalling",
+   "SpellID": 79300,
+   "Level": 50
+  }
+ },
+ {
+  "table": "Style",
+  "key": 620,
+  "set": {
+   "OpeningRequirementType": 2,
+   "OpeningRequirementValue": 0,
+   "AttackResultRequirement": 0
+  }
+ },
+ {
+  "table": "Style",
+  "key": 628,
+  "set": {
+   "OpeningRequirementType": 2,
+   "OpeningRequirementValue": 1,
+   "AttackResultRequirement": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "b3067a94-bb31-4f36-8267-436739c581a7",
+  "set": {
+   "SpellID": 20408
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "d2bf19e4-4ab7-4eac-9805-dc7e3a0fc184",
+  "key": "class-audit-1113-79301",
+  "set": {
+   "Name": "Sif's Revenge",
+   "Type": "MeleeCritBuff",
+   "Target": "Self",
+   "Range": 0,
+   "Radius": 0,
+   "Value": 25,
+   "Duration": 10,
+   "SpellGroup": 79301,
+   "EffectGroup": 0,
+   "TooltipId": 0,
+   "Description": "Increases your chance to critically hit in melee by 25% for 10 seconds.",
+   "Message1": "You feel your strikes grow keener.",
+   "Message2": "{0}'s strikes grow keener.",
+   "Message3": "Your strikes return to normal.",
+   "Message4": "{0}'s strikes return to normal.",
+   "SpellID": 79301,
+   "PackageID": "class-audit-1113"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-dr-322-24-159",
+  "insert": {
+   "SpellID": 79301,
+   "ClassID": 24,
+   "StyleID": 159,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "b467a207-9171-495b-9081-7807e8042bef",
+  "key": "class-audit-1113-79302",
+  "set": {
+   "Name": "Ragnarok",
+   "Type": "HealingReceivedBuff",
+   "Target": "Enemy",
+   "Range": 500,
+   "Value": -25,
+   "Duration": 10,
+   "SpellGroup": 79302,
+   "EffectGroup": 79302,
+   "TooltipId": 0,
+   "Description": "Reduces the effectiveness of healing on the target by 25% for 10 seconds.",
+   "Message1": "Healing has less effect on you.",
+   "Message2": "Healing has less effect on {0}.",
+   "Message3": "Healing returns to normal.",
+   "Message4": "Healing returns to normal on {0}.",
+   "SpellID": 79302,
+   "PackageID": "class-audit-1113"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "a95dfb49-4e4f-4dc1-a4d7-23a33bc299b5",
+  "set": {
+   "SpellID": 79302
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "10082",
+  "set": {
+   "Type": "DamageSpeedDecrease",
+   "Damage": 43.7,
+   "DamageType": 10,
+   "Frequency": 0,
+   "Pulse": 0,
+   "PulsePower": 0,
+   "SpellGroup": 75137,
+   "Description": "Damages enemies in the area for 43.7 body damage and slows them.",
+   "Message1": "You are affected by Shroud of Doubt.",
+   "Message2": "{0} is affected by Shroud of Doubt.",
+   "Message3": "Shroud of Doubt ends.",
+   "Message4": "Shroud of Doubt ends on {0}."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "10083",
+  "set": {
+   "Type": "DamageSpeedDecrease",
+   "Damage": 77.4,
+   "DamageType": 10,
+   "Frequency": 0,
+   "Pulse": 0,
+   "PulsePower": 0,
+   "SpellGroup": 75137,
+   "Description": "Damages enemies in the area for 77.4 body damage and slows them.",
+   "Message1": "You are affected by Shroud of Fear.",
+   "Message2": "{0} is affected by Shroud of Fear.",
+   "Message3": "Shroud of Fear ends.",
+   "Message4": "Shroud of Fear ends on {0}."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "10084",
+  "set": {
+   "Type": "DamageSpeedDecrease",
+   "Damage": 94.2,
+   "DamageType": 10,
+   "Frequency": 0,
+   "Pulse": 0,
+   "PulsePower": 0,
+   "SpellGroup": 75137,
+   "Description": "Damages enemies in the area for 94.2 body damage and slows them.",
+   "Message1": "You are affected by Shroud of Despair.",
+   "Message2": "{0} is affected by Shroud of Despair.",
+   "Message3": "Shroud of Despair ends.",
+   "Message4": "Shroud of Despair ends on {0}."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "10085",
+  "set": {
+   "Type": "DamageSpeedDecrease",
+   "Damage": 110.1,
+   "DamageType": 10,
+   "Frequency": 0,
+   "Pulse": 0,
+   "PulsePower": 0,
+   "SpellGroup": 75137,
+   "Description": "Damages enemies in the area for 110.1 body damage and slows them.",
+   "Message1": "You are affected by Shroud of Cowardice.",
+   "Message2": "{0} is affected by Shroud of Cowardice.",
+   "Message3": "Shroud of Cowardice ends.",
+   "Message4": "Shroud of Cowardice ends on {0}."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-class-live-v1-75421",
+  "set": {
+   "DamageType": 10
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "10075",
+  "set": {
+   "Power": -10
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "10078",
+  "set": {
+   "Power": -10
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "10079",
+  "set": {
+   "Power": -10
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "10080",
+  "set": {
+   "Power": -10
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "10081",
+  "set": {
+   "Power": -10
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-linked-live-v1-77275",
+  "set": {
+   "Power": -20
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "10156",
+  "set": {
+   "Power": -20
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-linked-live-v1-77298",
+  "set": {
+   "Power": -5
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-linked-live-v1-77299",
+  "set": {
+   "Power": -5
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "10031",
+  "set": {
+   "Power": -5
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "10032",
+  "set": {
+   "Power": -5
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "10033",
+  "set": {
+   "Power": -5
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3452",
+  "set": {
+   "Concentration": 0,
+   "Duration": 600
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3454",
+  "set": {
+   "Concentration": 0,
+   "Duration": 600
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3455",
+  "set": {
+   "Concentration": 0,
+   "Duration": 600
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3456",
+  "set": {
+   "Concentration": 0,
+   "Duration": 600
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3457",
+  "set": {
+   "Concentration": 0,
+   "Duration": 600
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3294",
+  "set": {
+   "Value": 3,
+   "Description": "Target regenerates 3 extra endurance during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3295",
+  "set": {
+   "Value": 4,
+   "Description": "Target regenerates 4 extra endurance during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "3296",
+  "set": {
+   "Value": 5,
+   "Description": "Target regenerates 5 extra endurance during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66200",
+  "set": {
+   "Power": 5,
+   "RecastDelay": 8
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66201",
+  "set": {
+   "Power": 15,
+   "RecastDelay": 8
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66202",
+  "set": {
+   "Power": 25,
+   "RecastDelay": 8
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66203",
+  "set": {
+   "Power": 35,
+   "RecastDelay": 8
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66210",
+  "set": {
+   "Power": 8,
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66211",
+  "set": {
+   "Power": 8,
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66212",
+  "set": {
+   "Power": 8,
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66213",
+  "set": {
+   "Power": 8,
+   "Frequency": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66220",
+  "set": {
+   "Power": 15,
+   "Frequency": 35
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66221",
+  "set": {
+   "Power": 25,
+   "Frequency": 35
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66222",
+  "set": {
+   "Power": 40,
+   "Frequency": 35,
+   "Duration": 24
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-warlock-test-v1-66230",
+  "set": {
+   "Power": 100
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "800efc50-3c52-4051-b1e4-99f8ccb4e160",
+  "key": "class-audit-1113-79303",
+  "set": {
+   "Name": "Severed Armor",
+   "Value": 3,
+   "Duration": 30,
+   "TooltipId": 0,
+   "Description": "Decreases the target's armor absorption by 3% for 30 seconds.",
+   "Message1": "You are affected by Severed Armor.",
+   "Message2": "{0} is affected by Severed Armor.",
+   "Message3": "Severed Armor ends.",
+   "Message4": "Severed Armor ends on {0}.",
+   "SpellID": 79303,
+   "PackageID": "class-audit-1113"
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "800efc50-3c52-4051-b1e4-99f8ccb4e160",
+  "key": "class-audit-1113-79304",
+  "set": {
+   "Name": "Crippled Armor",
+   "Value": 5,
+   "Duration": 30,
+   "TooltipId": 0,
+   "Description": "Decreases the target's armor absorption by 5% for 30 seconds.",
+   "Message1": "You are affected by Crippled Armor.",
+   "Message2": "{0} is affected by Crippled Armor.",
+   "Message3": "Crippled Armor ends.",
+   "Message4": "Crippled Armor ends on {0}.",
+   "SpellID": 79304,
+   "PackageID": "class-audit-1113"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-dr-310-23-345",
+  "insert": {
+   "SpellID": 79303,
+   "ClassID": 23,
+   "StyleID": 345,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-dr-310-23-348",
+  "insert": {
+   "SpellID": 79303,
+   "ClassID": 23,
+   "StyleID": 348,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-dr-310-23-349",
+  "insert": {
+   "SpellID": 79304,
+   "ClassID": 23,
+   "StyleID": 349,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "Style",
+  "delete": 553
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "7d83e986-8292-4391-b9d0-f9256571d5ac",
+  "set": {
+   "Chance": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "fceb1554-3b44-4a7b-97d0-79b7193bf717",
+  "set": {
+   "Chance": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "4c8f5a48-13d0-43c5-9ab7-4f5e052bb24d",
+  "set": {
+   "Chance": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "49b8ee3b-80b4-40d4-903b-68c2ea77abf3",
+  "set": {
+   "Chance": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "92515e37-8f7b-4e37-827e-bed3cdc34b59",
+  "set": {
+   "Chance": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "3092dca8-6fd1-4f39-9604-d426c5a05548",
+  "set": {
+   "Chance": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-dr-311-23-160",
+  "insert": {
+   "SpellID": 20101,
+   "ClassID": 23,
+   "StyleID": 160,
+   "Chance": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-dr-311-31-160",
+  "insert": {
+   "SpellID": 20101,
+   "ClassID": 31,
+   "StyleID": 160,
+   "Chance": 0
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-dr-311-32-160",
+  "insert": {
+   "SpellID": 20101,
+   "ClassID": 32,
+   "StyleID": 160,
+   "Chance": 0
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "f5446b34-93f6-4753-b0da-d1816d00ffc1",
+  "key": "class-audit-1113-79305",
+  "set": {
+   "Name": "Spite IV",
+   "Damage": 150,
+   "Description": "Damages the target for 150 energy damage.",
+   "Message1": "You are hit by Spite IV!",
+   "Message2": "{0} is hit by Spite IV!",
+   "Message3": "The effect of Spite IV fades.",
+   "Message4": "The effect of Spite IV fades from {0}.",
+   "SpellID": 79305,
+   "PackageID": "class-audit-1113"
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "f8377cc4-6b75-4af1-ac9a-bb2334b9b63f",
+  "key": "class-audit-1113-79306",
+  "set": {
+   "Name": "Hammerspite III",
+   "Damage": 75,
+   "Description": "Damages the target for 75 energy damage.",
+   "Message1": "You are hit by Hammerspite III!",
+   "Message2": "{0} is hit by Hammerspite III!",
+   "Message3": "The effect of Hammerspite III fades.",
+   "Message4": "The effect of Hammerspite III fades from {0}.",
+   "SpellID": 79306,
+   "PackageID": "class-audit-1113"
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "f8377cc4-6b75-4af1-ac9a-bb2334b9b63f",
+  "key": "class-audit-1113-79307",
+  "set": {
+   "Name": "Hammerspite IV",
+   "Damage": 175,
+   "Description": "Damages the target for 175 energy damage.",
+   "Message1": "You are hit by Hammerspite IV!",
+   "Message2": "{0} is hit by Hammerspite IV!",
+   "Message3": "The effect of Hammerspite IV fades.",
+   "Message4": "The effect of Hammerspite IV fades from {0}.",
+   "SpellID": 79307,
+   "PackageID": "class-audit-1113"
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-dr-311-21-185",
+  "insert": {
+   "SpellID": 20628,
+   "ClassID": 21,
+   "StyleID": 185,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-dr-311-21-190",
+  "insert": {
+   "SpellID": 79305,
+   "ClassID": 21,
+   "StyleID": 190,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-dr-311-21-173",
+  "insert": {
+   "SpellID": 79306,
+   "ClassID": 21,
+   "StyleID": 173,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-dr-311-21-175",
+  "insert": {
+   "SpellID": 79307,
+   "ClassID": 21,
+   "StyleID": 175,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-dr-311-21-166",
+  "insert": {
+   "SpellID": 20630,
+   "ClassID": 21,
+   "StyleID": 166,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67120",
+  "set": {
+   "RecastDelay": 8
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67121",
+  "set": {
+   "RecastDelay": 8
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67122",
+  "set": {
+   "RecastDelay": 8
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67123",
+  "set": {
+   "RecastDelay": 8
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67124",
+  "set": {
+   "RecastDelay": 8
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67125",
+  "set": {
+   "RecastDelay": 8
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67126",
+  "set": {
+   "RecastDelay": 8
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67127",
+  "set": {
+   "RecastDelay": 8
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67128",
+  "set": {
+   "RecastDelay": 8
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67136",
+  "set": {
+   "RecastDelay": 8,
+   "Duration": 30
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-mauler-test-v1-67137",
+  "set": {
+   "RecastDelay": 8
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20300",
+  "key": "class-audit-1113-79310",
+  "set": {
+   "SpellID": 79310,
+   "Value": 50,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "The target is slowed by 50%.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20301",
+  "key": "class-audit-1113-79311",
+  "set": {
+   "SpellID": 79311,
+   "Value": 50,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "The target is slowed by 50%.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20302",
+  "key": "class-audit-1113-79312",
+  "set": {
+   "SpellID": 79312,
+   "Value": 50,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "The target is slowed by 50%.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20303",
+  "key": "class-audit-1113-79313",
+  "set": {
+   "SpellID": 79313,
+   "Value": 50,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "The target is slowed by 50%.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20304",
+  "key": "class-audit-1113-79314",
+  "set": {
+   "SpellID": 79314,
+   "Value": 50,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "The target is slowed by 50%.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20310",
+  "key": "class-audit-1113-79315",
+  "set": {
+   "SpellID": 79315,
+   "Value": 50,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "The target is slowed by 50%.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "1f3f7d62-636c-48fb-9500-e0907cd94ceb",
+  "key": "class-audit-1113-79316",
+  "set": {
+   "SpellID": 79316,
+   "Value": 50,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "The target is slowed by 50%.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-mauler-test-v1-67802",
+  "key": "class-audit-1113-79317",
+  "set": {
+   "SpellID": 79317,
+   "Value": 50,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "The target is slowed by 50%.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-mauler-test-v1-67808",
+  "key": "class-audit-1113-79318",
+  "set": {
+   "SpellID": 79318,
+   "Value": 50,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "The target is slowed by 50%.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again.",
+   "Duration": 15
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-mauler-test-v1-67810",
+  "key": "class-audit-1113-79319",
+  "set": {
+   "SpellID": 79319,
+   "Value": 50,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "The target is slowed by 50%.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again.",
+   "Duration": 15
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-mauler-test-v1-67813",
+  "key": "class-audit-1113-79320",
+  "set": {
+   "SpellID": 79320,
+   "Value": 50,
+   "PackageID": "class-audit-1113",
+   "TooltipId": 0,
+   "Description": "The target is slowed by 50%.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "20309",
+  "set": {
+   "Value": 50
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-valk-style-65246",
+  "set": {
+   "Value": 50,
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again.",
+   "Duration": 8
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-valk-style-65213",
+  "set": {
+   "Value": 50,
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-valk-style-65226",
+  "set": {
+   "Value": 50,
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-valk-style-65228",
+  "set": {
+   "Value": 50,
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-valk-style-65208",
+  "set": {
+   "Value": 50,
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "Spell",
+  "key": "local-valk-style-65214",
+  "set": {
+   "Value": 50,
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} is slowed!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "681705f5-84ac-4da4-a5ed-c9c6ff73de2f",
+  "set": {
+   "SpellID": 79312
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "25d8d844-2a52-4b0c-94c5-fe7746cf7bed",
+  "set": {
+   "SpellID": 79311
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "f5407908-6ac0-41ed-815c-f75edecce847",
+  "set": {
+   "SpellID": 79313
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "5238de9d-4621-4081-95d2-81ed2a2e30c7",
+  "set": {
+   "SpellID": 79313
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "05734908-a224-451c-bc17-5ad01299fcae",
+  "set": {
+   "SpellID": 79311
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "43194e62-82f5-47f1-9d05-d3b2630891ba",
+  "set": {
+   "SpellID": 79314
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "fbf9c6c2-3e65-41e2-813f-87d7c0da994c",
+  "set": {
+   "SpellID": 79312
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "a91b2735-3b67-48ed-9c6d-746a1e8f006e",
+  "set": {
+   "SpellID": 79313
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "876298f6-88f3-4aca-9c3a-d530d1218491",
+  "set": {
+   "SpellID": 79311
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "fc1fa460-b0c9-4774-8c48-c19bad5f3bc2",
+  "set": {
+   "SpellID": 79312
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "a28b4907-bd3e-4068-a943-f93ca1c5d198",
+  "set": {
+   "SpellID": 79314
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "916670df-f2b2-4858-baed-717614161e24",
+  "set": {
+   "SpellID": 79315
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "ae747b3a-4a77-4edd-87d5-b9baeb35e356",
+  "set": {
+   "SpellID": 79312
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "bf5ba2c1-e6af-45b6-839f-3ca2645c8b75",
+  "set": {
+   "SpellID": 79312
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "local-mauler-test-v1-style-61-4002",
+  "set": {
+   "SpellID": 79317
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "local-mauler-test-v1-style-61-4008",
+  "set": {
+   "SpellID": 79318
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "local-mauler-test-v1-style-61-4010",
+  "set": {
+   "SpellID": 79319
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "local-mauler-test-v1-style-61-4013",
+  "set": {
+   "SpellID": 79320
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-snare50-21-188",
+  "insert": {
+   "SpellID": 79311,
+   "ClassID": 21,
+   "StyleID": 188,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-snare50-22-188",
+  "insert": {
+   "SpellID": 79311,
+   "ClassID": 22,
+   "StyleID": 188,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-snare50-22-166",
+  "insert": {
+   "SpellID": 79312,
+   "ClassID": 22,
+   "StyleID": 166,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-snare50-22-7014",
+  "insert": {
+   "SpellID": 79316,
+   "ClassID": 22,
+   "StyleID": 7014,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-snare50-22-7015",
+  "insert": {
+   "SpellID": 79314,
+   "ClassID": 22,
+   "StyleID": 7015,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-snare50-23-188",
+  "insert": {
+   "SpellID": 79311,
+   "ClassID": 23,
+   "StyleID": 188,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-snare50-23-199",
+  "insert": {
+   "SpellID": 79311,
+   "ClassID": 23,
+   "StyleID": 199,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-snare50-24-188",
+  "insert": {
+   "SpellID": 79311,
+   "ClassID": 24,
+   "StyleID": 188,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-snare50-24-166",
+  "insert": {
+   "SpellID": 79312,
+   "ClassID": 24,
+   "StyleID": 166,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-snare50-24-147",
+  "insert": {
+   "SpellID": 79312,
+   "ClassID": 24,
+   "StyleID": 147,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-snare50-24-155",
+  "insert": {
+   "SpellID": 79311,
+   "ClassID": 24,
+   "StyleID": 155,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-snare50-25-212",
+  "insert": {
+   "SpellID": 79310,
+   "ClassID": 25,
+   "StyleID": 212,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-snare50-25-214",
+  "insert": {
+   "SpellID": 79311,
+   "ClassID": 25,
+   "StyleID": 214,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-snare50-31-188",
+  "insert": {
+   "SpellID": 79311,
+   "ClassID": 31,
+   "StyleID": 188,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-snare50-31-199",
+  "insert": {
+   "SpellID": 79311,
+   "ClassID": 31,
+   "StyleID": 199,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-snare50-31-166",
+  "insert": {
+   "SpellID": 79312,
+   "ClassID": 31,
+   "StyleID": 166,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-snare50-32-188",
+  "insert": {
+   "SpellID": 79311,
+   "ClassID": 32,
+   "StyleID": 188,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-snare50-32-166",
+  "insert": {
+   "SpellID": 79312,
+   "ClassID": 32,
+   "StyleID": 166,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-snare50-32-382",
+  "insert": {
+   "SpellID": 79312,
+   "ClassID": 32,
+   "StyleID": 382,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "class-audit-1113-snare50-32-378",
+  "insert": {
+   "SpellID": 79311,
+   "ClassID": 32,
+   "StyleID": 378,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "941ba2d5-bb00-480f-b21d-3f888c5465ce"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "236ccddb-82e4-4c1d-a792-9f498be0f237"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "576e00cf-f207-4b1c-848f-1498bc0aa497"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "d0125731-a168-408c-a9f3-1e5a2f12f584"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "657738b0-3edb-4534-9cb1-1c61988ef671"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "a3d286cd-9a9c-4e90-a27b-c3d4293de0f2"
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "1c2f3ff9-4ee7-4d14-81a5-0b667f7d70f8",
+  "set": {
+   "SpellID": 20403
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "5202",
+  "key": "class-audit-1113-79600",
+  "set": {
+   "SpellID": 79600,
+   "Name": "Grasping Roots",
+   "Description": "Roots enemies within 350 units of the target for 10 seconds.",
+   "PackageID": "class-audit-1113",
+   "SpellGroup": 79600,
+   "Power": 0,
+   "CastTime": 0,
+   "RecastDelay": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Target": "Enemy",
+   "Range": 300,
+   "Radius": 350,
+   "Duration": 10,
+   "Value": 99,
+   "DamageType": 15,
+   "Type": "SpeedDecrease",
+   "Message1": "Roots burst from the ground and hold you in place!",
+   "Message2": "{0} is held in place by grasping roots!",
+   "Message3": "The roots release you.",
+   "Message4": "The roots release {0}."
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "800efc50-3c52-4051-b1e4-99f8ccb4e160",
+  "key": "class-audit-1113-79601",
+  "set": {
+   "SpellID": 79601,
+   "Name": "Sliced Armor",
+   "Description": "Reduces the target's armor absorption by 1% for 30 seconds.",
+   "PackageID": "class-audit-1113",
+   "SpellGroup": 79601,
+   "Power": 0,
+   "CastTime": 0,
+   "RecastDelay": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Target": "Enemy",
+   "Range": 300,
+   "Duration": 30,
+   "Value": 1,
+   "Type": "ArmorAbsorptionDebuff",
+   "Message1": "Your armor has been sliced!",
+   "Message2": "{0}'s armor has been sliced!",
+   "Message3": "Your armor returns to normal.",
+   "Message4": "{0}'s armor returns to normal."
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20121",
+  "key": "class-audit-1113-79602",
+  "set": {
+   "SpellID": 79602,
+   "Name": "Scythe of Flame",
+   "Description": "Target's melee attacks do 4.5 additional damage per second for 30 seconds.",
+   "PackageID": "class-audit-1113",
+   "SpellGroup": 79602,
+   "Power": 0,
+   "CastTime": 0,
+   "RecastDelay": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Damage": 4.5,
+   "Duration": 30,
+   "Type": "DamageAdd",
+   "Target": "Self",
+   "Range": 300,
+   "Message1": "Your weapon becomes too hot to touch.",
+   "Message2": "{0}'s weapon becomes too hot to touch.",
+   "Message3": "Your weapon returns to normal.",
+   "Message4": "{0}'s weapon returns to normal."
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20501",
+  "key": "class-audit-1113-79603",
+  "set": {
+   "SpellID": 79603,
+   "Name": "Conflagration",
+   "Description": "Damages the target for 150 heat damage.",
+   "PackageID": "class-audit-1113",
+   "SpellGroup": 79603,
+   "Power": 0,
+   "CastTime": 0,
+   "RecastDelay": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Damage": 150,
+   "DamageType": 13,
+   "Type": "DirectDamage",
+   "Target": "Enemy",
+   "Range": 300,
+   "Message1": "You are engulfed in flame!",
+   "Message2": "{0} is engulfed in flame!",
+   "Message3": "The flames die down.",
+   "Message4": "The flames around {0} die down."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-393-56",
+   "StyleID": 393,
+   "ClassID": 56,
+   "SpellID": 79600,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-392-56",
+   "StyleID": 392,
+   "ClassID": 56,
+   "SpellID": 79601,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-388-56",
+   "StyleID": 388,
+   "ClassID": 56,
+   "SpellID": 79602,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-399-56",
+   "StyleID": 399,
+   "ClassID": 56,
+   "SpellID": 79603,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 4451
+  },
+  "set": {
+   "Damage": 6.0,
+   "Description": "Creates a field that damages for 6 anyone who attacks the target in melee."
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 4453
+  },
+  "set": {
+   "Damage": 13.6,
+   "Description": "Creates a field that damages for 13.6 anyone who attacks the target in melee."
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 4454
+  },
+  "set": {
+   "Damage": 21.0,
+   "Description": "Creates a field that damages for 21 anyone who attacks the target in melee."
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 4458
+  },
+  "set": {
+   "Damage": 70.0,
+   "Description": "Creates a field that damages for 70 anyone who attacks the target in melee."
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5501
+  },
+  "set": {
+   "Damage": 6,
+   "Description": "Damages the target for 6"
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5502
+  },
+  "set": {
+   "Damage": 11,
+   "Description": "Damages the target for 11"
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5503
+  },
+  "set": {
+   "Damage": 16,
+   "Description": "Damages the target for 16"
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5511
+  },
+  "set": {
+   "Damage": 18,
+   "Description": "Damages the target for 18"
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5504
+  },
+  "set": {
+   "Damage": 23,
+   "Description": "Damages the target for 23"
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5512
+  },
+  "set": {
+   "Damage": 25,
+   "Description": "Damages the target for 25"
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5505
+  },
+  "set": {
+   "Damage": 32,
+   "Description": "Damages the target for 32"
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5513
+  },
+  "set": {
+   "Damage": 34,
+   "Description": "Damages the target for 34"
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5506
+  },
+  "set": {
+   "Damage": 41,
+   "Description": "Damages the target for 41"
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5514
+  },
+  "set": {
+   "Damage": 45,
+   "Description": "Damages the target for 45"
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5507
+  },
+  "set": {
+   "Damage": 55,
+   "Description": "Damages the target for 55"
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5515
+  },
+  "set": {
+   "Damage": 58,
+   "Description": "Damages the target for 58"
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5508
+  },
+  "set": {
+   "Damage": 69,
+   "Description": "Damages the target for 69"
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5516
+  },
+  "set": {
+   "Damage": 73,
+   "Description": "Damages the target for 73"
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5509
+  },
+  "set": {
+   "Damage": 85,
+   "Description": "Damages the target for 85"
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5517
+  },
+  "set": {
+   "Damage": 90,
+   "Description": "Damages the target for 90"
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5510
+  },
+  "set": {
+   "Damage": 108,
+   "Description": "Damages the target for 108"
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5518
+  },
+  "set": {
+   "Damage": 108,
+   "Description": "Damages the target for 108"
+  }
+ },
+ {
+  "table": "Style",
+  "key": "6823",
+  "set": {
+   "OpeningRequirementType": 2,
+   "OpeningRequirementValue": 0,
+   "AttackResultRequirement": 0
+  }
+ },
+ {
+  "table": "Style",
+  "key": "5820",
+  "set": {
+   "ArmorHitLocation": 27
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5269
+  },
+  "set": {
+   "Damage": 74,
+   "Description": "Inflicts 74 damage to the target every 4 sec for 24 seconds"
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 77661
+  },
+  "set": {
+   "CastTime": 2.0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11130
+  },
+  "set": {
+   "CastTime": 2.8
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11131
+  },
+  "set": {
+   "CastTime": 2.8
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11132
+  },
+  "set": {
+   "CastTime": 2.8
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11133
+  },
+  "set": {
+   "CastTime": 2.8
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11134
+  },
+  "set": {
+   "CastTime": 2.8
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11135
+  },
+  "set": {
+   "CastTime": 2.8
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11136
+  },
+  "set": {
+   "CastTime": 2.8
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11137
+  },
+  "set": {
+   "CastTime": 2.8
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11138
+  },
+  "set": {
+   "CastTime": 2.8
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11139
+  },
+  "set": {
+   "CastTime": 2.8
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11140
+  },
+  "set": {
+   "CastTime": 2.8
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11141
+  },
+  "set": {
+   "CastTime": 2.8
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11142
+  },
+  "set": {
+   "CastTime": 2.8
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11143
+  },
+  "set": {
+   "CastTime": 2.8
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11144
+  },
+  "set": {
+   "CastTime": 2.8
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11145
+  },
+  "set": {
+   "CastTime": 2.8
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11334
+  },
+  "set": {
+   "CastTime": 2.5
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11335
+  },
+  "set": {
+   "CastTime": 2.5
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11356
+  },
+  "set": {
+   "CastTime": 3.5
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11462
+  },
+  "set": {
+   "CastTime": 5.0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11677
+  },
+  "set": {
+   "CastTime": 5.0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11645
+  },
+  "set": {
+   "CastTime": 2.0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11646
+  },
+  "set": {
+   "CastTime": 2.0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11647
+  },
+  "set": {
+   "CastTime": 2.0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11648
+  },
+  "set": {
+   "CastTime": 2.0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11649
+  },
+  "set": {
+   "CastTime": 2.0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11650
+  },
+  "set": {
+   "CastTime": 2.0
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "800efc50-3c52-4051-b1e4-99f8ccb4e160",
+  "key": "class-audit-1113-79604",
+  "set": {
+   "SpellID": 79604,
+   "Name": "Severed Armor",
+   "Description": "Reduces the target's armor absorption by 3% for 30 seconds.",
+   "PackageID": "class-audit-1113",
+   "SpellGroup": 79604,
+   "Power": 0,
+   "CastTime": 0,
+   "RecastDelay": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Target": "Enemy",
+   "Range": 300,
+   "Duration": 30,
+   "Value": 3,
+   "Type": "ArmorAbsorptionDebuff",
+   "Message1": "Your armor has been severed!",
+   "Message2": "{0}'s armor has been severed!",
+   "Message3": "Your armor returns to normal.",
+   "Message4": "{0}'s armor returns to normal."
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "800efc50-3c52-4051-b1e4-99f8ccb4e160",
+  "key": "class-audit-1113-79605",
+  "set": {
+   "SpellID": 79605,
+   "Name": "Crippled Armor",
+   "Description": "Reduces the target's armor absorption by 5% for 30 seconds.",
+   "PackageID": "class-audit-1113",
+   "SpellGroup": 79605,
+   "Power": 0,
+   "CastTime": 0,
+   "RecastDelay": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Target": "Enemy",
+   "Range": 300,
+   "Duration": 30,
+   "Value": 5,
+   "Type": "ArmorAbsorptionDebuff",
+   "Message1": "Your armor has been crippled!",
+   "Message2": "{0}'s armor has been crippled!",
+   "Message3": "Your armor returns to normal.",
+   "Message4": "{0}'s armor returns to normal."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-345-49",
+   "StyleID": 345,
+   "ClassID": 49,
+   "SpellID": 79604,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-348-49",
+   "StyleID": 348,
+   "ClassID": 49,
+   "SpellID": 79604,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-349-49",
+   "StyleID": 349,
+   "ClassID": 49,
+   "SpellID": 79605,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "Style",
+  "delete": "1105"
+ },
+ {
+  "table": "Style",
+  "delete": "1094"
+ },
+ {
+  "table": "Style",
+  "delete": "1154"
+ },
+ {
+  "table": "StyleXSpell",
+  "delete": "42934eed-2b60-49ad-9b79-1ae7c5c78137"
+ },
+ {
+  "table": "StyleXSpell",
+  "delete": "9e9c04f0-4cca-4f0b-a2f2-2ef43c8b1f6f"
+ },
+ {
+  "table": "StyleXSpell",
+  "delete": "bc6575df-80d8-4c7a-9f8e-85d35198d797"
+ },
+ {
+  "table": "StyleXSpell",
+  "delete": "b9311eab-87e8-4d6f-8cdb-4d36b5eef08c"
+ },
+ {
+  "table": "StyleXSpell",
+  "delete": "c8f5aee0-dd71-4249-9427-c16a4ef947fa"
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-329-43",
+   "StyleID": 329,
+   "ClassID": 43,
+   "SpellID": 20625,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-329-49",
+   "StyleID": 329,
+   "ClassID": 49,
+   "SpellID": 20624,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-329-50",
+   "StyleID": 329,
+   "ClassID": 50,
+   "SpellID": 20624,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "800efc50-3c52-4051-b1e4-99f8ccb4e160",
+  "key": "class-audit-1113-79606",
+  "set": {
+   "SpellID": 79606,
+   "Name": "Stone Purge",
+   "Description": "Removes any armor absorption debuff from the target and any weaponskill buff from yourself.",
+   "PackageID": "class-audit-1113",
+   "SpellGroup": 79606,
+   "Power": 0,
+   "CastTime": 0,
+   "RecastDelay": 0,
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Target": "Enemy",
+   "Range": 300,
+   "Duration": 0,
+   "Value": 0,
+   "Type": "StonePurge",
+   "Message1": "Your armor weaknesses are purged!",
+   "Message2": "{0}'s armor weaknesses are purged!",
+   "Message3": "Your weapon focus fades.",
+   "Message4": "{0}'s weapon focus fades."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-7034-46",
+   "StyleID": 7034,
+   "ClassID": 46,
+   "SpellID": 79606,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20300",
+  "key": "class-audit-1113-79607",
+  "set": {
+   "SpellID": 79607,
+   "Value": 50,
+   "SpellGroup": 79607,
+   "PackageID": "class-audit-1113",
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Name": "Hindered",
+   "Description": "Reduces the target's movement speed by 50% for 14 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} begins moving more slowly!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-249-43",
+   "StyleID": 249,
+   "ClassID": 43,
+   "SpellID": 79607,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20301",
+  "key": "class-audit-1113-79608",
+  "set": {
+   "SpellID": 79608,
+   "Value": 50,
+   "SpellGroup": 79608,
+   "PackageID": "class-audit-1113",
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Name": "Hindered",
+   "Description": "Reduces the target's movement speed by 50% for 19 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} begins moving more slowly!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-268-43",
+   "StyleID": 268,
+   "ClassID": 43,
+   "SpellID": 79608,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20302",
+  "key": "class-audit-1113-79609",
+  "set": {
+   "SpellID": 79609,
+   "Value": 50,
+   "SpellGroup": 79609,
+   "PackageID": "class-audit-1113",
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Name": "Hindered",
+   "Description": "Reduces the target's movement speed by 50% for 15 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} begins moving more slowly!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "166948aa-fb6c-4d3a-8393-8899ec5b5419",
+  "set": {
+   "SpellID": 79609
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20310",
+  "key": "class-audit-1113-79610",
+  "set": {
+   "SpellID": 79610,
+   "Value": 50,
+   "SpellGroup": 79610,
+   "PackageID": "class-audit-1113",
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Name": "Hindered",
+   "Description": "Reduces the target's movement speed by 50% for 4 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} begins moving more slowly!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "5c49be81-adf2-4904-8b6e-b1c85515106b",
+  "set": {
+   "SpellID": 79610
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20304",
+  "key": "class-audit-1113-79611",
+  "set": {
+   "SpellID": 79611,
+   "Value": 50,
+   "SpellGroup": 79611,
+   "PackageID": "class-audit-1113",
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Name": "Hindered",
+   "Description": "Reduces the target's movement speed by 50% for 23 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} begins moving more slowly!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "85de3ff4-2bb4-4579-be10-2eb30389788f",
+  "set": {
+   "SpellID": 79611
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-283-43",
+   "StyleID": 283,
+   "ClassID": 43,
+   "SpellID": 79609,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-249-44",
+   "StyleID": 249,
+   "ClassID": 44,
+   "SpellID": 79607,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "a486adb9-6f4b-4e60-b067-7e01b2eeaa74",
+  "set": {
+   "SpellID": 79608
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-268-44",
+   "StyleID": 268,
+   "ClassID": 44,
+   "SpellID": 79608,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "954c3c47-9af3-4367-a028-d84c2bac2aca",
+  "set": {
+   "SpellID": 79609
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-313-44",
+   "StyleID": 313,
+   "ClassID": 44,
+   "SpellID": 79609,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-318-44",
+   "StyleID": 318,
+   "ClassID": 44,
+   "SpellID": 79611,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "20303",
+  "key": "class-audit-1113-79612",
+  "set": {
+   "SpellID": 79612,
+   "Value": 50,
+   "SpellGroup": 79612,
+   "PackageID": "class-audit-1113",
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Name": "Hindered",
+   "Description": "Reduces the target's movement speed by 50% for 12 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} begins moving more slowly!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-296-44",
+   "StyleID": 296,
+   "ClassID": 44,
+   "SpellID": 79612,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-299-44",
+   "StyleID": 299,
+   "ClassID": 44,
+   "SpellID": 79609,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "be80e10a-aa51-4938-8cd5-b22dfa953ab6",
+  "set": {
+   "SpellID": 79612
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-283-44",
+   "StyleID": 283,
+   "ClassID": 44,
+   "SpellID": 79609,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-249-45",
+   "StyleID": 249,
+   "ClassID": 45,
+   "SpellID": 79607,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "f31c09a4-20a9-44c4-8c9f-52fec4927b39",
+  "set": {
+   "SpellID": 79608
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-268-45",
+   "StyleID": 268,
+   "ClassID": 45,
+   "SpellID": 79608,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "a312eac6-384a-47e3-8809-eb5a7be0d198",
+  "set": {
+   "SpellID": 79609
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-296-45",
+   "StyleID": 296,
+   "ClassID": 45,
+   "SpellID": 79612,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-299-45",
+   "StyleID": 299,
+   "ClassID": 45,
+   "SpellID": 79609,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "0192461f-0348-43b1-adc1-8cac9cb5c73a",
+  "set": {
+   "SpellID": 79612
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-283-45",
+   "StyleID": 283,
+   "ClassID": 45,
+   "SpellID": 79609,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-249-46",
+   "StyleID": 249,
+   "ClassID": 46,
+   "SpellID": 79607,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "c7cc8869-36b8-4cf9-a185-a5a3a9d59fc2",
+  "set": {
+   "SpellID": 79608
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-268-46",
+   "StyleID": 268,
+   "ClassID": 46,
+   "SpellID": 79608,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "0f411c10-4e86-4836-82de-fe4ecbd86b04",
+  "set": {
+   "SpellID": 79609
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "1f3f7d62-636c-48fb-9500-e0907cd94ceb",
+  "key": "class-audit-1113-79613",
+  "set": {
+   "SpellID": 79613,
+   "Value": 50,
+   "SpellGroup": 79613,
+   "PackageID": "class-audit-1113",
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Name": "Hindered",
+   "Description": "Reduces the target's movement speed by 50% for 21 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} begins moving more slowly!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-7014-46",
+   "StyleID": 7014,
+   "ClassID": 46,
+   "SpellID": 79613,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-7015-46",
+   "StyleID": 7015,
+   "ClassID": 46,
+   "SpellID": 79611,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-249-48",
+   "StyleID": 249,
+   "ClassID": 48,
+   "SpellID": 79607,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "ab45213a-e40b-4e58-b4d3-f230ec2f47a8",
+  "set": {
+   "SpellID": 79608
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-268-48",
+   "StyleID": 268,
+   "ClassID": 48,
+   "SpellID": 79608,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "6c0330b5-aafd-4b78-99be-8991e007fc38",
+  "set": {
+   "SpellID": 79609
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-249-49",
+   "StyleID": 249,
+   "ClassID": 49,
+   "SpellID": 79607,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "e318acfd-ec96-4fe7-a8ea-1087f12676cf",
+  "set": {
+   "SpellID": 79610
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "bd594da2-e246-4cc2-9b05-76c4206eb6be",
+  "set": {
+   "SpellID": 79611
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-283-49",
+   "StyleID": 283,
+   "ClassID": 49,
+   "SpellID": 79609,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-249-50",
+   "StyleID": 249,
+   "ClassID": 50,
+   "SpellID": 79607,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "bab9c43c-2416-4c1a-beb7-d42704a2231c",
+  "set": {
+   "SpellID": 79608
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "54ea4e29-75ed-4b5d-9733-e26a4b62b6af",
+  "set": {
+   "SpellID": 79608
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "9d352faa-2252-4c06-b97b-412126eb4203",
+  "set": {
+   "SpellID": 79612
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-283-50",
+   "StyleID": 283,
+   "ClassID": 50,
+   "SpellID": 79609,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "insert": {
+   "StyleXSpell_ID": "class-audit-1113-sx-390-56",
+   "StyleID": 390,
+   "ClassID": 56,
+   "SpellID": 79609,
+   "Chance": 100
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 69135
+  },
+  "set": {
+   "Value": 50,
+   "Description": "Reduces the target's movement speed by 50% for 12 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} begins moving more slowly!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 69138
+  },
+  "set": {
+   "Value": 50,
+   "Description": "Reduces the target's movement speed by 50% for 15 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} begins moving more slowly!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-mauler-test-v1-67802",
+  "key": "class-audit-1113-79614",
+  "set": {
+   "SpellID": 79614,
+   "Value": 50,
+   "SpellGroup": 79614,
+   "PackageID": "class-audit-1113",
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Name": "Hindered",
+   "Description": "Reduces the target's movement speed by 50% for 10 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} begins moving more slowly!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "local-mauler-test-v1-style-62-4002",
+  "set": {
+   "SpellID": 79614
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "local-mauler-test-v1-67808",
+  "key": "class-audit-1113-79615",
+  "set": {
+   "SpellID": 79615,
+   "Value": 50,
+   "SpellGroup": 79615,
+   "PackageID": "class-audit-1113",
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Name": "Hindered",
+   "Description": "Reduces the target's movement speed by 50% for 10 seconds.",
+   "Message1": "Your movement is slowed!",
+   "Message2": "{0} begins moving more slowly!",
+   "Message3": "You can move normally again.",
+   "Message4": "{0} can move normally again."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "local-mauler-test-v1-style-62-4008",
+  "set": {
+   "SpellID": 79615
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 4435
+  },
+  "set": {
+   "Value": 2.0,
+   "Description": "Target regenerates 2 extra power during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 4436
+  },
+  "set": {
+   "Value": 4.0,
+   "Description": "Target regenerates 4 extra power during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 4437
+  },
+  "set": {
+   "Value": 6.0,
+   "Description": "Target regenerates 6 extra power during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 4438
+  },
+  "set": {
+   "Value": 8.0,
+   "Description": "Target regenerates 8 extra power during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 4439
+  },
+  "set": {
+   "Value": 10.0,
+   "Description": "Target regenerates 10 extra power during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5171
+  },
+  "set": {
+   "Value": 2.0,
+   "Description": "Target regenerates 2 extra power during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5172
+  },
+  "set": {
+   "Value": 4.0,
+   "Description": "Target regenerates 4 extra power during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5173
+  },
+  "set": {
+   "Value": 6.0,
+   "Description": "Target regenerates 6 extra power during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5174
+  },
+  "set": {
+   "Value": 8.0,
+   "Description": "Target regenerates 8 extra power during the duration of the spell."
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 5175
+  },
+  "set": {
+   "Value": 10.0,
+   "Description": "Target regenerates 10 extra power during the duration of the spell."
+  }
+ },
+ {
+  "table": "SpecXAbility",
+  "delete": "338"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_1"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_11"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_12"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_13"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_15"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_18"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_19"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_20"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_24"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_25"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_26"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_29"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_3"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_32"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_33"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_34"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_38"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_4"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_40"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_42"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_43"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_44"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_49"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_5"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_50"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_7"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_8"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "Enchantment Mastery_9"
+ },
+ {
+  "table": "LineXSpell",
+  "delete": "local-round3-live-v1-77821"
+ },
+ {
+  "table": "Spell",
+  "copy": "20405",
+  "key": "class-audit-1113-79616",
+  "set": {
+   "SpellID": 79616,
+   "Duration": 5,
+   "SpellGroup": 79616,
+   "PackageID": "class-audit-1113",
+   "LastTimeRowUpdated": "2026-11-13 00:00:00",
+   "Name": "Stunned",
+   "Description": "Stuns the target for 5 seconds.",
+   "Message1": "You cannot move!",
+   "Message2": "{0} cannot seem to move!",
+   "Message3": "You recover from the stun.",
+   "Message4": "{0} recovers from the stun."
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "1c1c0f96-0359-48f6-9084-d4c32422b226",
+  "set": {
+   "SpellID": 79616
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "eae42e40-979a-45a3-b078-cf56d2027b82",
+  "set": {
+   "SpellID": 79616
+  }
+ },
+ {
+  "table": "StyleXSpell",
+  "key": "e44cfaed-183b-4279-97ae-33923768cddd",
+  "set": {
+   "SpellID": 79616
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "1091",
+  "key": "class-audit-1113-79020",
+  "set": {
+   "SpellID": 79020,
+   "Duration": 65535
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Chants",
+   "SpellID": 1091
+  },
+  "set": {
+   "SpellID": 79020
+  }
+ },
+ {
+  "table": "Spell",
+  "copy": "1092",
+  "key": "class-audit-1113-79021",
+  "set": {
+   "SpellID": 79021,
+   "Duration": 65535
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Chants",
+   "SpellID": 1092
+  },
+  "set": {
+   "SpellID": 79021
+  }
+ }
+]

@@ -1,0 +1,88 @@
+{
+ "world": "C:\\Users\\natex\\Desktop\\DAoC Offline\\Source\\artifacts\\modern-client-test\\runtime\\data\\opendaoc.sqlite3.db",
+ "reference": "C:\\Users\\natex\\Desktop\\DAoC Offline\\Research\\Reference\\reference-test.sqlite3",
+ "listed": 1267,
+ "by class": {
+  "present": 852,
+  "tester / GM store": 233,
+  "artifact": 99,
+  "fix existing": 26,
+  "present, differs a little": 26,
+  "create, other version": 21,
+  "no data": 4,
+  "create": 3,
+  "custom": 2,
+  "not built": 1
+ },
+ "by class and slice": {
+  "albion": {
+   "tester / GM store": 96,
+   "present": 71,
+   "artifact": 66,
+   "create, other version": 7,
+   "present, differs a little": 6,
+   "fix existing": 5,
+   "custom": 2,
+   "no data": 1,
+   "create": 1
+  },
+  "midgard": {
+   "present": 413,
+   "tester / GM store": 62,
+   "artifact": 18,
+   "fix existing": 11,
+   "present, differs a little": 9,
+   "create, other version": 3,
+   "create": 2,
+   "no data": 2
+  },
+  "hibernia": {
+   "present": 368,
+   "tester / GM store": 75,
+   "artifact": 15,
+   "present, differs a little": 11,
+   "create, other version": 11,
+   "fix existing": 10,
+   "not built": 1,
+   "no data": 1
+  }
+ },
+ "created": 24,
+ "created by item realm": {
+  "Albion": 7,
+  "All": 1,
+  "Midgard": 5,
+  "Hibernia": 11
+ },
+ "created by category": {
+  "Weapon": 9,
+  "Armor": 15
+ },
+ "created by id kind": {
+  "lv": 21,
+  "lvbd": 3
+ },
+ "created with a drop added": 6,
+ "created with no obtain path": 18,
+ "drops": {
+  "LootTemplate rows": 9,
+  "MobXLootTemplate rows": 42,
+  "own-table keep rows": 1,
+  "LootOTD rows": 0,
+  "monsters getting drops": 41,
+  "drops held (monster name also spawns far below the item level)": 2
+ },
+ "spells referenced by new items": 1,
+ "spells already in the world": 1,
+ "spells built here": 0,
+ "spell rows incl. sub spells": 0,
+ "spells not built": 0,
+ "item spell columns set 0": 0,
+ "art problems (live model replaced or kept with a note)": 1,
+ "edits": 75,
+ "edits by table": {
+  "ItemTemplate": 24,
+  "LootTemplate": 9,
+  "MobXLootTemplate": 42
+ }
+}

@@ -1,0 +1,458 @@
+{
+ "zone": "Arachnid's Labyrinth",
+ "floor_points": 1090,
+ "spots": 200,
+ "spawns": 49,
+ "bosses": [
+  "Matlal Grymherre"
+ ],
+ "unplaced": [
+  "Corrosive Bile"
+ ],
+ "deepest_walk": 20048,
+ "spawn_list": [
+  {
+   "name": "Arachite Tunnelhost",
+   "at": [
+    30831,
+    31491,
+    17036
+   ],
+   "walk": 385
+  },
+  {
+   "name": "Arachite Tunnelhost",
+   "at": [
+    30898,
+    32304,
+    17029
+   ],
+   "walk": 1460
+  },
+  {
+   "name": "Arachite Tunnelhost",
+   "at": [
+    31342,
+    33130,
+    16864
+   ],
+   "walk": 2127
+  },
+  {
+   "name": "Arachite Tunnelhost",
+   "at": [
+    32149,
+    32312,
+    16004
+   ],
+   "walk": 4085
+  },
+  {
+   "name": "Svartalf Thrall",
+   "at": [
+    32064,
+    33792,
+    15997
+   ],
+   "walk": 4658
+  },
+  {
+   "name": "Svartalf Thrall",
+   "at": [
+    31611,
+    33856,
+    16143
+   ],
+   "walk": 4815
+  },
+  {
+   "name": "Svartalf Thrall",
+   "at": [
+    31872,
+    34368,
+    15976
+   ],
+   "walk": 5205
+  },
+  {
+   "name": "Svartalf Thrall",
+   "at": [
+    33487,
+    32006,
+    16031
+   ],
+   "walk": 5516
+  },
+  {
+   "name": "Arachite Impaler",
+   "at": [
+    32248,
+    30493,
+    16194
+   ],
+   "walk": 5761
+  },
+  {
+   "name": "Arachite Impaler",
+   "at": [
+    32832,
+    34752,
+    16014
+   ],
+   "walk": 5863
+  },
+  {
+   "name": "Arachite Impaler",
+   "at": [
+    31109,
+    31357,
+    16044
+   ],
+   "walk": 6133
+  },
+  {
+   "name": "Arachite Impaler",
+   "at": [
+    31499,
+    30167,
+    16244
+   ],
+   "walk": 6282
+  },
+  {
+   "name": "Arachite Vakt",
+   "at": [
+    30866,
+    30144,
+    15910
+   ],
+   "walk": 6523
+  },
+  {
+   "name": "Arachite Vakt",
+   "at": [
+    32213,
+    35408,
+    16236
+   ],
+   "walk": 6588
+  },
+  {
+   "name": "Arachite Vakt",
+   "at": [
+    31224,
+    29878,
+    15621
+   ],
+   "walk": 7021
+  },
+  {
+   "name": "Arachite Vakt",
+   "at": [
+    34096,
+    35156,
+    16106
+   ],
+   "walk": 7182
+  },
+  {
+   "name": "Spindel",
+   "at": [
+    34176,
+    33600,
+    16013
+   ],
+   "walk": 7398
+  },
+  {
+   "name": "Spindel",
+   "at": [
+    33600,
+    36096,
+    16030
+   ],
+   "walk": 7716
+  },
+  {
+   "name": "Spindel",
+   "at": [
+    33728,
+    33888,
+    16006
+   ],
+   "walk": 7910
+  },
+  {
+   "name": "Spindel",
+   "at": [
+    33984,
+    29760,
+    15999
+   ],
+   "walk": 8586
+  },
+  {
+   "name": "Svartalf Arbetare",
+   "at": [
+    34368,
+    29568,
+    15999
+   ],
+   "walk": 8898
+  },
+  {
+   "name": "Svartalf Arbetare",
+   "at": [
+    30709,
+    28985,
+    15026
+   ],
+   "walk": 9249
+  },
+  {
+   "name": "Svartalf Arbetare",
+   "at": [
+    32052,
+    28971,
+    14985
+   ],
+   "walk": 9482
+  },
+  {
+   "name": "Svartalf Arbetare",
+   "at": [
+    34944,
+    29760,
+    15932
+   ],
+   "walk": 9794
+  },
+  {
+   "name": "Spindel Layer",
+   "at": [
+    35136,
+    37632,
+    16005
+   ],
+   "walk": 10013
+  },
+  {
+   "name": "Spindel Layer",
+   "at": [
+    29787,
+    28653,
+    14997
+   ],
+   "walk": 10169
+  },
+  {
+   "name": "Spindel Layer",
+   "at": [
+    35328,
+    38016,
+    15994
+   ],
+   "walk": 10350
+  },
+  {
+   "name": "Spindel Layer",
+   "at": [
+    35520,
+    37440,
+    15934
+   ],
+   "walk": 10435
+  },
+  {
+   "name": "Arachite Prelate",
+   "at": [
+    29395,
+    28958,
+    14985
+   ],
+   "walk": 10532
+  },
+  {
+   "name": "Arachite Prelate",
+   "at": [
+    35503,
+    37011,
+    15951
+   ],
+   "walk": 10685
+  },
+  {
+   "name": "Arachite Prelate",
+   "at": [
+    35167,
+    34777,
+    16706
+   ],
+   "walk": 10784
+  },
+  {
+   "name": "Arachite Prelate",
+   "at": [
+    33024,
+    37632,
+    16009
+   ],
+   "walk": 10935
+  },
+  {
+   "name": "Spindel Silkster",
+   "at": [
+    36008,
+    37085,
+    15849
+   ],
+   "walk": 11051
+  },
+  {
+   "name": "Spindel Silkster",
+   "at": [
+    34918,
+    31101,
+    15574
+   ],
+   "walk": 11181
+  },
+  {
+   "name": "Spindel Silkster",
+   "at": [
+    34692,
+    35308,
+    16531
+   ],
+   "walk": 11502
+  },
+  {
+   "name": "Spindel Silkster",
+   "at": [
+    32832,
+    38592,
+    16006
+   ],
+   "walk": 11821
+  },
+  {
+   "name": "Svartalf Foreman",
+   "at": [
+    34560,
+    34560,
+    16517
+   ],
+   "walk": 12219
+  },
+  {
+   "name": "Svartalf Foreman",
+   "at": [
+    35328,
+    39744,
+    16004
+   ],
+   "walk": 12412
+  },
+  {
+   "name": "Svartalf Foreman",
+   "at": [
+    36288,
+    39744,
+    16014
+   ],
+   "walk": 12838
+  },
+  {
+   "name": "Svartalf Foreman",
+   "at": [
+    36703,
+    39494,
+    16002
+   ],
+   "walk": 13332
+  },
+  {
+   "name": "Arachite Krigare",
+   "at": [
+    35136,
+    33216,
+    16515
+   ],
+   "walk": 13710
+  },
+  {
+   "name": "Arachite Krigare",
+   "at": [
+    35328,
+    41280,
+    16011
+   ],
+   "walk": 14014
+  },
+  {
+   "name": "Arachite Krigare",
+   "at": [
+    37248,
+    38784,
+    16005
+   ],
+   "walk": 14292
+  },
+  {
+   "name": "Arachite Krigare",
+   "at": [
+    35199,
+    41904,
+    16044
+   ],
+   "walk": 14709
+  },
+  {
+   "name": "Arachite Grymherre",
+   "at": [
+    35218,
+    42333,
+    16012
+   ],
+   "walk": 15165
+  },
+  {
+   "name": "Arachite Grymherre",
+   "at": [
+    35237,
+    42807,
+    16020
+   ],
+   "walk": 15638
+  },
+  {
+   "name": "Arachite Grymherre",
+   "at": [
+    35136,
+    43776,
+    16917
+   ],
+   "walk": 17725
+  },
+  {
+   "name": "Arachite Grymherre",
+   "at": [
+    34370,
+    43216,
+    17055
+   ],
+   "walk": 18317
+  },
+  {
+   "name": "Matlal Grymherre",
+   "boss": true,
+   "level": 48,
+   "at": [
+    33794,
+    44746,
+    17038
+   ],
+   "walk": 20048
+  }
+ ]
+}

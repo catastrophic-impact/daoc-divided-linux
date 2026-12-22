@@ -25,8 +25,8 @@ public static class AutonomousRouteRecoveryPolicy
     public static bool ShouldAbandon(int attemptedRecoveries) =>
         attemptedRecoveries > MaximumLocalAttempts;
 
-    public static bool ShouldRetainMovementOrder(bool isMoving, long nowTick, long retryAfterTick) =>
-        isMoving || nowTick < retryAfterTick;
+    public static bool ShouldRetainMovementOrder(bool isMoving, long nowTick, long retryAfterTick, bool freshDetour = false) =>
+        !freshDetour && (isMoving || nowTick < retryAfterTick);
 
     // A collision-stopped actor reports IsMoving=false. Route ownership is
     // established by the controller before this policy is called, so elapsed

@@ -263,8 +263,9 @@ namespace DOL.GS.Keeps
 									create = true;
 								break;
 							case "DOL.GS.Keeps.Patrol":
+                                // Patrols are registered once per keep by path template. ChangeLevel updates the existing group.
 								if ((position.KeepType == (int)AbstractGameKeep.eKeepType.Any || position.KeepType == (int)Keep.KeepType)
-									&& Keep.Patrols.ContainsKey(sKey) == false)
+									&& !Keep.Patrols.ContainsKey(position.TemplateID))
 								{
 									Patrol p = new Patrol(this);
 									p.SpawnPosition = position;

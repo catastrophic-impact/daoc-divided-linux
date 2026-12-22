@@ -1,0 +1,21 @@
+[
+ {"table": "Spell", "copy": "local-class-live-v1-75175", "key": "local-line-audit-v1-77822",
+  "set": {"SpellID": 77822, "Name": "Dazzling Flash", "Damage": 152.3, "Power": 35, "TooltipId": 65314,
+          "PackageID": "local-line-audit-v1",
+          "Description": "Dazzling Flash (live 1.130a Enchantments).",
+          "Message1": "You are affected by Dazzling Flash.", "Message2": "{0} is affected by Dazzling Flash.",
+          "Message3": "Dazzling Flash ends.", "Message4": "Dazzling Flash ends on {0}."}},
+ {"table": "LineXSpell", "insert": {"LineXSpell_ID": "local-line-audit-v1-77822", "LineName": "Enchantment Mastery (1.130)",
+                                    "SpellID": 77822, "Level": 34}},
+
+ {"table": "Spell", "key": "local-warlock-test-v1-66015",
+  "set": {"Name": "Unshakable Cast",
+          "Message1": "You are affected by Unshakable Cast.", "Message2": "{0} is affected by Unshakable Cast.",
+          "Message3": "Unshakable Cast ends.", "Message4": "Unshakable Cast ends on {0}."}},
+ {"table": "LineXSpell", "insert": {"LineXSpell_ID": "local-line-audit-v1-66015", "LineName": "Hexing",
+                                    "SpellID": 66015, "Level": 48}},
+
+ {"table": "Spell", "where": {"SpellID": 69027}, "set": {"Name": "Wither Defenses"}},
+
+ {"table": "SpecXAbility", "where": {"Spec": "Magnetism", "AbilityKey": "Climbing Spikes"}, "set": {"SpecLevel": 35}}
+]

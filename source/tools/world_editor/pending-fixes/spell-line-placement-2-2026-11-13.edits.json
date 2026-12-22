@@ -1,0 +1,602 @@
+[
+ {
+  "table": "SpellLine",
+  "insert": {
+   "KeyName": "Warden Nurture",
+   "Name": "Nurture",
+   "Spec": "Nurture",
+   "IsBaseLine": 1,
+   "ClassIDHint": 46
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5011",
+   "LineName": "Warden Nurture",
+   "SpellID": 5011,
+   "Level": 1
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5001",
+   "LineName": "Warden Nurture",
+   "SpellID": 5001,
+   "Level": 3
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5012",
+   "LineName": "Warden Nurture",
+   "SpellID": 5012,
+   "Level": 4
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5031",
+   "LineName": "Warden Nurture",
+   "SpellID": 5031,
+   "Level": 5
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5013",
+   "LineName": "Warden Nurture",
+   "SpellID": 5013,
+   "Level": 6
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5002",
+   "LineName": "Warden Nurture",
+   "SpellID": 5002,
+   "Level": 7
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5021",
+   "LineName": "Warden Nurture",
+   "SpellID": 5021,
+   "Level": 8
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5014",
+   "LineName": "Warden Nurture",
+   "SpellID": 5014,
+   "Level": 9
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5032",
+   "LineName": "Warden Nurture",
+   "SpellID": 5032,
+   "Level": 11
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5015",
+   "LineName": "Warden Nurture",
+   "SpellID": 5015,
+   "Level": 12
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5022",
+   "LineName": "Warden Nurture",
+   "SpellID": 5022,
+   "Level": 13
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5003",
+   "LineName": "Warden Nurture",
+   "SpellID": 5003,
+   "Level": 14
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5033",
+   "LineName": "Warden Nurture",
+   "SpellID": 5033,
+   "Level": 15
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5016",
+   "LineName": "Warden Nurture",
+   "SpellID": 5016,
+   "Level": 17
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5023",
+   "LineName": "Warden Nurture",
+   "SpellID": 5023,
+   "Level": 19
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5004",
+   "LineName": "Warden Nurture",
+   "SpellID": 5004,
+   "Level": 20
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5017",
+   "LineName": "Warden Nurture",
+   "SpellID": 5017,
+   "Level": 21
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5034",
+   "LineName": "Warden Nurture",
+   "SpellID": 5034,
+   "Level": 24
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5018",
+   "LineName": "Warden Nurture",
+   "SpellID": 5018,
+   "Level": 26
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5024",
+   "LineName": "Warden Nurture",
+   "SpellID": 5024,
+   "Level": 28
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5005",
+   "LineName": "Warden Nurture",
+   "SpellID": 5005,
+   "Level": 30
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5035",
+   "LineName": "Warden Nurture",
+   "SpellID": 5035,
+   "Level": 32
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5019",
+   "LineName": "Warden Nurture",
+   "SpellID": 5019,
+   "Level": 34
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5025",
+   "LineName": "Warden Nurture",
+   "SpellID": 5025,
+   "Level": 38
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-75090",
+   "LineName": "Warden Nurture",
+   "SpellID": 75090,
+   "Level": 39
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5006",
+   "LineName": "Warden Nurture",
+   "SpellID": 5006,
+   "Level": 41
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5036",
+   "LineName": "Warden Nurture",
+   "SpellID": 5036,
+   "Level": 43
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5020",
+   "LineName": "Warden Nurture",
+   "SpellID": 5020,
+   "Level": 45
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5026",
+   "LineName": "Warden Nurture",
+   "SpellID": 5026,
+   "Level": 48
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warden-nurture-5007",
+   "LineName": "Warden Nurture",
+   "SpellID": 5007,
+   "Level": 50
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Pacification Spec",
+   "SpellID": 3375
+  },
+  "set": {
+   "LineName": "Pacification"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Pacification Spec",
+   "SpellID": 77590
+  },
+  "set": {
+   "LineName": "Pacification"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Pacification Spec",
+   "SpellID": 77592
+  },
+  "set": {
+   "LineName": "Pacification"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Pacification Spec",
+   "SpellID": 77594
+  },
+  "set": {
+   "LineName": "Pacification"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Pacification Spec",
+   "SpellID": 77596
+  },
+  "set": {
+   "LineName": "Pacification"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Pacification Spec",
+   "SpellID": 77598
+  },
+  "set": {
+   "LineName": "Pacification"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Pacification Spec",
+   "SpellID": 77600
+  },
+  "set": {
+   "LineName": "Pacification"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Subterranean Spec",
+   "SpellID": 3452
+  },
+  "set": {
+   "LineName": "Subterranean Incantations"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Subterranean Spec",
+   "SpellID": 3454
+  },
+  "set": {
+   "LineName": "Subterranean Incantations"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Subterranean Spec",
+   "SpellID": 3455
+  },
+  "set": {
+   "LineName": "Subterranean Incantations"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Subterranean Spec",
+   "SpellID": 3456
+  },
+  "set": {
+   "LineName": "Subterranean Incantations"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Subterranean Spec",
+   "SpellID": 3457
+  },
+  "set": {
+   "LineName": "Subterranean Incantations"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Bedazzling",
+   "SpellID": 4251
+  },
+  "set": {
+   "LineName": "Empowering"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Bedazzling",
+   "SpellID": 4253
+  },
+  "set": {
+   "LineName": "Empowering"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Bedazzling",
+   "SpellID": 4254
+  },
+  "set": {
+   "LineName": "Empowering"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Bedazzling",
+   "SpellID": 4255
+  },
+  "set": {
+   "LineName": "Empowering"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Bedazzling",
+   "SpellID": 4256
+  },
+  "set": {
+   "LineName": "Empowering"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Mind Mastery (Live)",
+   "SpellID": 77751
+  },
+  "set": {
+   "LineName": "Mentalism"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Pyromancy (Live)",
+   "SpellID": 77755
+  },
+  "set": {
+   "LineName": "Path of Fire"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Mind Twisting (Live)",
+   "SpellID": 77698
+  },
+  "set": {
+   "LineName": "Domination (Live)"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Ethereal Shriek",
+   "SpellID": 68100
+  },
+  "set": {
+   "LineName": "Phantasmal Wail"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Bard Nurture Spec",
+   "SpellID": 5151
+  },
+  "set": {
+   "LineName": "Bard Music"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Bard Nurture Spec",
+   "SpellID": 5152
+  },
+  "set": {
+   "LineName": "Bard Music"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Bard Nurture Spec",
+   "SpellID": 5153
+  },
+  "set": {
+   "LineName": "Bard Music"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Bard Nurture Spec",
+   "SpellID": 5154
+  },
+  "set": {
+   "LineName": "Bard Music"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Bard Nurture Spec",
+   "SpellID": 5155
+  },
+  "set": {
+   "LineName": "Bard Music"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Nurture Warden Spec",
+   "SpellID": 5131
+  },
+  "set": {
+   "LineName": "Warden Nurture"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Nurture Warden Spec",
+   "SpellID": 5132
+  },
+  "set": {
+   "LineName": "Warden Nurture"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Nurture Warden Spec",
+   "SpellID": 5133
+  },
+  "set": {
+   "LineName": "Warden Nurture"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Nurture Warden Spec",
+   "SpellID": 5134
+  },
+  "set": {
+   "LineName": "Warden Nurture"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Nurture Warden Spec",
+   "SpellID": 5135
+  },
+  "set": {
+   "LineName": "Warden Nurture"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Bedazzling",
+   "SpellID": 4280
+  },
+  "set": {
+   "Level": 11
+  }
+ }
+]

@@ -63,7 +63,8 @@ namespace DOL.UnitTests
         {
             var actor = New(); var ability = new ModernViper(Def("viper"), 4); actor.AddAbility(ability, false);
             Assert.That(ability.MaxLevel, Is.EqualTo(5)); Assert.That(ability, Is.Not.InstanceOf<TimedRealmAbility>());
-            Assert.That(ModernViper.PoisonMultiplier(actor, true), Is.EqualTo(1.75));
+            Assert.That(ModernViper.PoisonMultiplier(actor, true), Is.EqualTo(1.45), "1.125 rank 4");
+            Assert.That(Enumerable.Range(1, 5).Select(ability.GetAmountForLevel), Is.EqualTo(new[] { 10, 20, 30, 45, 60 }));
             Assert.That(ModernViper.PoisonMultiplier(actor, false), Is.EqualTo(1));
         }
         [Test]
@@ -74,9 +75,10 @@ namespace DOL.UnitTests
             hit.AttackResult = eAttackResult.Missed; Assert.That(ModernReflexAttack.Eligible(hit), Is.False);
             hit.AttackResult = eAttackResult.HitUnstyled; hit.AttackType = AttackData.eAttackType.Spell;
             Assert.That(ModernReflexAttack.Eligible(hit), Is.False);
-            Assert.That(new ModernReflexAttack(Def("reflex"), 5).GetAmountForLevel(5), Is.EqualTo(50));
+            Assert.That(Enumerable.Range(1, 5).Select(new ModernReflexAttack(Def("reflex"), 5).GetAmountForLevel), Is.EqualTo(new[] { 6, 12, 19, 26, 33 }), "1.125");
         }
-        [TestCase(45, 1, 55)][TestCase(60, 5, 70)][TestCase(75, 5, 75)]
+        // Live 1.113: 5/10/15/20/25 levels.
+        [TestCase(45, 1, 50)][TestCase(50, 5, 70)][TestCase(60, 5, 70)][TestCase(75, 5, 75)]
         public void JuggernautRestoresExactLevelAndSizeAfterItsCap(int level, int rank, int boosted)
         {
             var pet = New(); pet.Level = (byte)level; pet.Size = 250;
@@ -90,8 +92,8 @@ namespace DOL.UnitTests
         public void StrikePredictionProvidesAMinimumInsteadOfStackingEvade()
         {
             var actor = New(); new ModernStrikePrediction(Def("strike"), 5).Execute(actor); actor.effectListComponent.BeginTick();
-            Assert.That(ModernStrikePrediction.MinimumChance(actor, 0), Is.EqualTo(200));
-            Assert.That(ModernStrikePrediction.MinimumChance(actor, 100), Is.EqualTo(200));
+            Assert.That(ModernStrikePrediction.MinimumChance(actor, 0), Is.EqualTo(250), "daoc.gg rank 5: 25%");
+            Assert.That(ModernStrikePrediction.MinimumChance(actor, 100), Is.EqualTo(250));
             Assert.That(ModernStrikePrediction.MinimumChance(actor, 300), Is.EqualTo(300));
             Assert.That(actor.AbilityBonus[eProperty.EvadeChance], Is.Zero);
         }

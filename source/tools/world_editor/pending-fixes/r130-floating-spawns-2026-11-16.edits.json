@@ -1,0 +1,98 @@
+[
+ {
+  "table": "Mob",
+  "key": "100007515",
+  "set": {
+   "Z": 8640
+  },
+  "why": "sobekite khu rager floating 109 above the navmesh (spawncheck r130 2026-11-16; chase NoPathFound overnight)"
+ },
+ {
+  "table": "Mob",
+  "key": "100007845",
+  "set": {
+   "Z": 7604
+  },
+  "why": "large desert scorpion floating 774 above the navmesh (spawncheck r130 2026-11-16; chase NoPathFound overnight)"
+ },
+ {
+  "table": "Mob",
+  "key": "100007947",
+  "set": {
+   "Z": 8064
+  },
+  "why": "large desert scorpion floating 143 above the navmesh (spawncheck r130 2026-11-16; chase NoPathFound overnight)"
+ },
+ {
+  "table": "Mob",
+  "key": "100009738",
+  "set": {
+   "Z": 7977
+  },
+  "why": "large desert scorpion floating 230 above the navmesh (spawncheck r130 2026-11-16; chase NoPathFound overnight)"
+ },
+ {
+  "table": "Mob",
+  "key": "100010459",
+  "set": {
+   "Z": 8103
+  },
+  "why": "large desert scorpion floating 104 above the navmesh (spawncheck r130 2026-11-16; chase NoPathFound overnight)"
+ },
+ {
+  "table": "Mob",
+  "key": "100011758",
+  "set": {
+   "Z": 8510
+  },
+  "why": "sobekite khu rager floating 108 above the navmesh (spawncheck r130 2026-11-16; chase NoPathFound overnight)"
+ },
+ {
+  "table": "Mob",
+  "key": "100012501",
+  "set": {
+   "Z": 7994
+  },
+  "why": "sobekite khu rager floating 624 above the navmesh (spawncheck r130 2026-11-16; chase NoPathFound overnight)"
+ },
+ {
+  "table": "Mob",
+  "key": "100015237",
+  "set": {
+   "Z": 8072
+  },
+  "why": "sobekite khu rager floating 546 above the navmesh (spawncheck r130 2026-11-16; chase NoPathFound overnight)"
+ },
+ {
+  "table": "Mob",
+  "key": "100015295",
+  "set": {
+   "Z": 7761
+  },
+  "why": "large desert scorpion floating 446 above the navmesh (spawncheck r130 2026-11-16; chase NoPathFound overnight)"
+ },
+ {
+  "table": "Mob",
+  "key": "100015323",
+  "set": {
+   "Z": 8065
+  },
+  "why": "large desert scorpion floating 142 above the navmesh (spawncheck r130 2026-11-16; chase NoPathFound overnight)"
+ },
+ {
+  "table": "Mob",
+  "key": "100015414",
+  "set": {
+   "Z": 8075
+  },
+  "why": "large desert scorpion floating 132 above the navmesh (spawncheck r130 2026-11-16; chase NoPathFound overnight)"
+ },
+ {
+  "table": "Mob",
+  "key": "100016030",
+  "set": {
+   "Z": 8364
+  },
+  "why": "sobekite khu rager floating 385 above the navmesh (spawncheck r130 2026-11-16; chase NoPathFound overnight)"
+ }
+]

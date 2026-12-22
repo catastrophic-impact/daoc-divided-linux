@@ -12,30 +12,12 @@ namespace DOL.UnitTests;
 [TestFixture]
 public class UT_RulesAuditMajors
 {
-    [TestCase(eCharacterClass.Armsman, 40, 0)]
-    [TestCase(eCharacterClass.Armsman, 41, 2)]
-    [TestCase(eCharacterClass.Warrior, 45, 8)]
-    [TestCase(eCharacterClass.Hero, 49, 14)]
-    [TestCase(eCharacterClass.Hero, 50, 15)]
-    [TestCase(eCharacterClass.Warrior, 60, 15)]
-    [TestCase(eCharacterClass.Paladin, 50, 0)]
-    [TestCase(eCharacterClass.Wizard, 50, 0)]
-    public void PureTanksGainSpellDamageResistanceFrom41To50(eCharacterClass characterClass, int level, int expected)
-    {
-        Assert.That(TankMagicResistance.Percent(characterClass, level), Is.EqualTo(expected));
-    }
-
+    // DR-189 / DR-648: the pure tanks' magic resistance from 41 to 50 is Memories of War alone (UT_SiegeDefense);
+    // the separate class-based 15% absorption counted the same 1.81 rule twice and was removed.
     [Test]
-    public void TankResistanceNeverDropsAsLevelsRise()
+    public void NoClassBasedMagicAbsorptionIsLeft()
     {
-        int previous = 0;
-        for (int level = 1; level <= 50; level++)
-        {
-            int now = TankMagicResistance.Percent(eCharacterClass.Armsman, level);
-            Assert.That(now, Is.GreaterThanOrEqualTo(previous), $"level {level}");
-            Assert.That(now - previous, Is.LessThanOrEqualTo(2), $"level {level}");
-            previous = now;
-        }
+        Assert.That(typeof(MagicAbsorptionCalculator).Assembly.GetTypes().Any(type => type.Name == "TankMagicResistance"), Is.False);
     }
 
     [Test]

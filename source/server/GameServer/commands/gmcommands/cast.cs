@@ -10,6 +10,7 @@ namespace DOL.GS.Commands
 		ePrivLevel.GM,
 		"GMCommands.Cast.Description",
 		"/cast loadspell <spellid> Load a spell from the DB into the global spell cache",
+		"/cast npcspell <spellid> Your targeted NPC casts the spell at you",
 		"GMCommands.Cast.Usage")]
 	public class CastCommandHandler : AbstractCommandHandler, ICommandHandler
 	{
@@ -54,6 +55,32 @@ namespace DOL.GS.Commands
 				}
 
 				DisplayMessage(client, "Error loading Spell ID {0}!", id);
+				return;
+			}
+
+			// /cast npcspell <id>: the targeted NPC casts the spell at you, as if it had chosen to (the companion
+			// scenarios use it to have a monster mesmerize their leader; a mez the GM casts on itself never lands).
+			if (type == "npcspell")
+			{
+				Spell npcSpell = SkillBase.GetSpellByID(id);
+				if (client.Player.TargetObject is not GameNPC caster)
+				{
+					DisplayMessage(client, "Target the NPC that should cast, then type /cast npcspell <spellid>.");
+					return;
+				}
+				if (npcSpell == null)
+				{
+					DisplayMessage(client, LanguageMgr.GetTranslation(client.Account.Language, "GMCommands.Cast.Spell.Inexistent", id.ToString()));
+					return;
+				}
+				ISpellHandler npcHandler = ScriptMgr.CreateSpellHandler(caster, npcSpell, new SpellLine("GMCast", "GM Cast", "unknown", false));
+				if (npcHandler == null)
+				{
+					DisplayMessage(client, $"{npcSpell.Name} has no spell handler.");
+					return;
+				}
+				npcHandler.StartSpell(client.Player);
+				DisplayMessage(client, $"{caster.Name} casts {npcSpell.Name} on you.");
 				return;
 			}
 

@@ -24,6 +24,9 @@ namespace DOL.GS
         [ServerProperty("bot_tester", "bot_tester_log_verbose", "Also write every bot spell cast, spell hit and style execution to the bot tester event log (large).", false)]
         public static bool VERBOSE = false;
 
+        [ServerProperty("bot_tester", "bot_tester_keep_days", "Days of logs/bot-tester/events-*.jsonl to keep; older files are deleted (0 keeps all).", 7)]
+        public static int KEEP_DAYS = 7;
+
         [ServerProperty("bot_tester", "bot_tester_report_minutes", "Minutes between bot tester reports (REPORT.txt and summary JSON).", 10)]
         public static int REPORT_MINUTES = 10;
     }
@@ -57,6 +60,7 @@ namespace DOL.GS
         private static Timer _reportTimer;
         private static int _writing;
         private static bool _eventFileFull;
+        private static string _prunedDay;
 
         public static bool Enabled => BotTesterProperties.ENABLED;
         public static bool Verbose => BotTesterProperties.ENABLED && BotTesterProperties.VERBOSE;
@@ -507,7 +511,13 @@ namespace DOL.GS
             try
             {
                 Directory.CreateDirectory(Folder);
-                string path = Path.Combine(Folder, $"events-{DateTime.UtcNow:yyyyMMdd}.jsonl");
+                string day = DateTime.UtcNow.ToString("yyyyMMdd");
+                string path = Path.Combine(Folder, $"events-{day}.jsonl");
+                if (day != _prunedDay)
+                {
+                    _prunedDay = day;
+                    PruneOldEventFiles(DateTime.UtcNow);
+                }
                 if (File.Exists(path) && new FileInfo(path).Length > EventFileLimitBytes)
                 {
                     _eventFileFull = true;
@@ -528,6 +538,33 @@ namespace DOL.GS
             {
                 Interlocked.Exchange(ref _writing, 0);
             }
+        }
+
+        // DR-574: the event files were never deleted (28 days, 663 MB on the developer's install).
+        private static void PruneOldEventFiles(DateTime nowUtc)
+        {
+            int keep = BotTesterProperties.KEEP_DAYS;
+            if (keep <= 0)
+                return;
+            foreach (string file in Directory.EnumerateFiles(Folder, "events-*.jsonl"))
+            {
+                if (!IsExpiredEventFile(Path.GetFileName(file), nowUtc, keep))
+                    continue;
+                try { File.Delete(file); }
+                catch (IOException) { }
+                catch (UnauthorizedAccessException) { }
+            }
+        }
+
+        /// <summary>Whether an events-YYYYMMDD.jsonl file is from more than <paramref name="keepDays"/> days ago. Pure.</summary>
+        public static bool IsExpiredEventFile(string fileName, DateTime nowUtc, int keepDays)
+        {
+            if (keepDays <= 0 || fileName is null || fileName.Length != "events-yyyyMMdd.jsonl".Length ||
+                !fileName.StartsWith("events-") || !fileName.EndsWith(".jsonl"))
+                return false;
+            return DateTime.TryParseExact(fileName.Substring(7, 8), "yyyyMMdd", System.Globalization.CultureInfo.InvariantCulture,
+                       System.Globalization.DateTimeStyles.None, out DateTime day)
+                   && day < nowUtc.Date.AddDays(-keepDays);
         }
 
         /// <summary>The report: findings first, then per-class spell and style statistics.</summary>

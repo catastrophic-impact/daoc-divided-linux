@@ -1,0 +1,11 @@
+[
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 2882
+  },
+  "set": {
+   "Name": "Indomitable Warrior Spirit"
+  }
+ }
+]

@@ -6,7 +6,9 @@ using System.Reflection;
 using System.Runtime.CompilerServices;
 using DOL.AI.Brain;
 using DOL.Database;
+using DOL.Events;
 using DOL.GS;
+using DOL.GS.RealmAbilities.Statics;
 using DOL.GS.ServerRules;
 using NUnit.Framework;
 
@@ -137,10 +139,127 @@ namespace DOL.UnitTests
             Field(typeof(GameObject), "_objectsInRadiusCaches").SetValue(monster, Field(typeof(GameObject), "_objectsInRadiusCaches").FieldType
                 .GetConstructor(Type.EmptyTypes).Invoke(null));
             typeof(GameLiving).GetProperty("LastInterrupter").SetValue(monster, other);
+            typeof(GameLiving).GetProperty("InterruptTime").SetValue(monster, GameLoop.GameLoopTime + 60_000);
 
             monster.ForgetDeparted();
 
-            Assert.That(monster.LastInterrupter, Is.SameAs(other));
+            Assert.That(monster.LastInterrupter, Is.SameAs(other), "an interrupt still running keeps its interrupter");
+        }
+
+        /// <summary>Port of OpenDAoC-Core 08c896ac0: an expired interrupt no longer holds its interrupter.</summary>
+        [Test]
+        public void AnExpiredInterruptForgetsItsInterrupter()
+        {
+            GameNPC monster = Bare<GameNPC>(GameObject.eObjectState.Active);
+            GameNPC other = Bare<GameNPC>(GameObject.eObjectState.Active);
+            Field(typeof(GameLiving), "XpGainersLock").SetValue(monster, new System.Threading.Lock());
+            Field(typeof(GameLiving), "m_xpGainers").SetValue(monster, new Dictionary<GameLiving, double>());
+            Field(typeof(GameObject), "_objectInRadiusCachesLock").SetValue(monster, new System.Threading.Lock());
+            Field(typeof(GameObject), "_objectsInRadiusCaches").SetValue(monster, Field(typeof(GameObject), "_objectsInRadiusCaches").FieldType
+                .GetConstructor(Type.EmptyTypes).Invoke(null));
+            typeof(GameLiving).GetProperty("LastInterrupter").SetValue(monster, other);
+            typeof(GameLiving).GetProperty("InterruptTime").SetValue(monster, GameLoop.GameLoopTime - 1);
+
+            monster.ForgetDeparted();
+
+            Assert.That(monster.LastInterrupter, Is.Null);
+        }
+
+        [TestCase(false, false, false)]
+        [TestCase(true, false, true)]
+        [TestCase(false, true, true)]
+        public void SweepOnlyReleasesAnIdleAttack(bool attacking, bool requested, bool retained)
+        {
+            var owner = Bare<GameNPC>(GameObject.eObjectState.Active);
+            var other = Bare<GameNPC>(GameObject.eObjectState.Active);
+            var component = new AttackComponent(owner) { AttackState = attacking };
+            var weapon = new WeaponAction(owner, other, null, null, 1, 1000, null);
+            component.weaponAction = weapon;
+            var startTarget = Field(typeof(AttackComponent), "_startAttackTarget");
+            startTarget.SetValue(component, other);
+            Field(typeof(AttackComponent), "_startAttackRequested").SetValue(component, requested);
+
+            component.ForgetDeparted();
+
+            Assert.That(startTarget.GetValue(component), Is.SameAs(retained ? other : null));
+            Assert.That(component.weaponAction, Is.SameAs(retained ? weapon : null));
+            Assert.That(weapon.Target, Is.SameAs(other), "a delayed hit still owns its target");
+        }
+
+        private sealed class TestStatic : GenericBase
+        {
+            public TestStatic(GamePlayer caster)
+            {
+                m_caster = caster;
+                m_lifeTime = 1;
+                m_pulseFrequency = 1;
+                m_radius = 100;
+                // Private test region, no live zone service.
+                SubZoneObject = null;
+                CurrentRegion = new Region(new RegionData { Id = 79, Name = "test", Description = "test", Mobs = [] });
+                CurrentRegion.Zones.Add(new Zone(CurrentRegion, 81, "test", 0, 0, 65536, 65536, 81, false, 0, false, 0, 0, 0, 0, 0));
+                X = Y = 5000;
+            }
+
+            protected override string GetStaticName() => "test";
+            protected override ushort GetStaticModel() => 1;
+            protected override ushort GetStaticEffect() => 1;
+            protected override void CastSpell(GameLiving target) { }
+            public int Pulses => getCurrentPulse();
+            public ECSGameTimer Timer => (ECSGameTimer)Field(typeof(GenericBase), "m_pulseTimer").GetValue(this);
+            public int Handlers => GameEventMgr.Census(o => ReferenceEquals(o, this)).DetachedTargets;
+        }
+
+        [TestCase("expire")]
+        [TestCase("delete")]
+        [TestCase("remove")]
+        [TestCase("caster")]
+        [NonParallelizable]
+        public void StaticReleasesItsTimerAndCasterHandler(string end)
+        {
+            var caster = Bare<GamePlayer>(GameObject.eObjectState.Active);
+            var field = new TestStatic(caster);
+            try
+            {
+                Assert.That(field.AddToWorld(), Is.True);
+                ECSGameTimer timer = field.Timer;
+                Assert.That(timer.IsAlive, Is.True);
+                Assert.That(timer.Interval, Is.EqualTo(1000));
+                Assert.That(field.AddToWorld(), Is.False, "duplicate add must not register anything");
+                Assert.That(field.Timer, Is.SameAs(timer));
+                Assert.That(field.Handlers, Is.EqualTo(1));
+
+                switch (end)
+                {
+                    case "expire":
+                        timer.Tick();
+                        Assert.That(field.Pulses, Is.EqualTo(1));
+                        timer.Tick();
+                        break;
+                    case "delete":
+                        field.Delete();
+                        break;
+                    case "remove":
+                        Assert.That(field.RemoveFromWorld(), Is.True);
+                        break;
+                    case "caster":
+                        GameEventMgr.Notify(GamePlayerEvent.RemoveFromWorld, caster);
+                        timer.Tick();
+                        break;
+                }
+
+                Assert.That(field.Timer, Is.Null);
+                Assert.That(timer.IsAlive, Is.False);
+                Assert.That(field.Handlers, Is.Zero);
+                Assert.That(field.RemoveFromWorld(), Is.False);
+                timer.Tick(); // Already queued when removal occurred.
+                Assert.That(field.Pulses, Is.EqualTo(end == "expire" ? 1 : 0));
+            }
+            finally
+            {
+                field.RemoveFromWorld();
+                GameEventMgr.RemoveAllHandlersForObject(caster);
+            }
         }
 
         [Test]

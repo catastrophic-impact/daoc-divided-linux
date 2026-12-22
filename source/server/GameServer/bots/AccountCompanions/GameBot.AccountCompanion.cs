@@ -36,6 +36,13 @@ namespace DOL.GS
         /// <summary>The character's bounty points, earned in RvR beside its owner and saved back to it.</summary>
         public long CompanionBountyPoints { get; private set; }
 
+        // DR-494: the character's Master Level and Champion progress, earned beside its owner at level 50.
+        public int CompanionMLLevel { get; private set; }
+        public long CompanionMLExperience { get; private set; }
+        public bool CompanionChampion { get; private set; }
+        public int CompanionChampionLevel { get; private set; }
+        public long CompanionChampionExperience { get; private set; }
+
         public GameBot(GamePlayer owner, DbCoreCharacter character, AccountCompanionRecord record)
         {
             Owner = owner ?? throw new ArgumentNullException(nameof(owner));
@@ -77,6 +84,11 @@ namespace DOL.GS
             Experience = Math.Max(0, character.Experience);
             CompanionRealmPoints = Math.Max(0, character.RealmPoints);
             CompanionBountyPoints = Math.Max(0, character.BountyPoints);
+            CompanionMLLevel = Math.Clamp(character.MLLevel, 0, GamePlayer.ML_MAX_LEVEL);
+            CompanionMLExperience = Math.Max(0, character.MLExperience);
+            CompanionChampion = character.Champion;
+            CompanionChampionLevel = Math.Clamp(character.ChampionLevel, 0, GamePlayer.CL_MAX_LEVEL);
+            CompanionChampionExperience = Math.Max(0, character.ChampionExperience);
             RealmLevel = Math.Max(Math.Max(0, character.RealmLevel), AutonomousBotRealmPointRewards.RealmLevelFor(CompanionRealmPoints));
             RefreshSpecDependantSkills(false);
             SetBotSpells();
@@ -88,6 +100,7 @@ namespace DOL.GS
             var inventory = new BotInventory(character.ObjectId);
             inventory.LoadFromDatabase(character.ObjectId);
             Inventory = inventory;
+            DrawCompanionEquipmentOnLoad();
             RefreshItemBonuses();
 
             Health = character.Health > 0 ? Math.Min(character.Health, MaxHealth) : MaxHealth;
@@ -397,28 +410,42 @@ namespace DOL.GS
                     eChatType.CT_System, eChatLoc.CL_SystemWindow);
         }
 
+        /// <summary>
+        /// A kill's experience for an account companion, by the player rules (GamePlayer.GainExperience): the zone bonus
+        /// is the base times the zone's bonus percent at the level rate, without the RvR rate (DR-641: companions had no
+        /// zone bonus); the base is times the level rate (xp_rate, or xp_rate_by_level), the RvR rate, then the item XP
+        /// bonus. Camp, group and other bonuses in the total are kept as they are. Pure.
+        /// </summary>
+        public static long CompanionKillExperience(long total, long baseExperience, double levelRate, double rvrRate,
+            int zoneBonusPercent, long itemBonusPercent)
+        {
+            long gained = total - baseExperience;
+            long zoneBonus = baseExperience * zoneBonusPercent / 100;
+            if (zoneBonus > 0)
+                gained += (long)(zoneBonus * levelRate);
+            long scaled = (long)(baseExperience * (levelRate * rvrRate));
+            if (itemBonusPercent != 0)
+                scaled += scaled * itemBonusPercent / 100;
+            return gained + scaled;
+        }
+
         private void GainAccountCompanionExperience(GainedExperienceEventArgs arguments)
         {
-            if (Level >= AccountCompanionRules.MaxLevel)
-                return;
-
-            long gained = arguments.ExpTotal;
-            if (arguments.AllowMultiply)
-            {
-                // The same multipliers a player character gets for the same kill.
-                long baseExperience = arguments.ExpBase;
-                gained -= baseExperience;
-                double rate = ServerProperties.Properties.XP_RATE;
-                if (CurrentRegion?.IsRvR == true || CurrentZone?.IsRvR == true)
-                    rate *= ServerProperties.Properties.RvR_XP_RATE;
-                baseExperience = (long)(baseExperience * rate);
-                long itemBonus = GetModified(eProperty.XpPoints);
-                if (itemBonus != 0)
-                    baseExperience += baseExperience * itemBonus / 100;
-                gained += baseExperience;
-            }
+            long gained = arguments.AllowMultiply
+                ? CompanionKillExperience(arguments.ExpTotal, arguments.ExpBase,
+                    LevelRangeXpRates.PlayerRate(Level),
+                    CurrentRegion?.IsRvR == true || CurrentZone?.IsRvR == true ? ServerProperties.Properties.RvR_XP_RATE : 1.0,
+                    ServerProperties.Properties.ENABLE_ZONE_BONUSES ? CurrentZone?.BonusExperience ?? 0 : 0,
+                    GetModified(eProperty.XpPoints))
+                : arguments.ExpTotal;
             if (gained <= 0)
                 return;
+
+            if (Level >= AccountCompanionRules.MaxLevel)
+            {
+                GainAccountCompanionMasterExperience(gained);
+                return;
+            }
 
             byte previousLevel = Level;
             Experience += gained;
@@ -448,12 +475,55 @@ namespace DOL.GS
         /// Realm points for an RvR kill beside the owner: kept on the character as a player's are, with the
         /// realm rank they reach. The owner sees what the companion got.
         /// </summary>
+        /// <summary>DR-494: kill experience at level 50 fills the character's Master Level bar, as a player's does.</summary>
+        private void GainAccountCompanionMasterExperience(long experience)
+        {
+            AccountCompanionEndgame.Progress progress = AccountCompanionEndgame.AddMasterExperience(CompanionMLLevel,
+                CompanionMLExperience, experience, MasterLevelRules.LevelSpan, ServerProperties.Properties.ML_XP_RATE);
+            if (progress.Level == CompanionMLLevel && progress.Experience == CompanionMLExperience)
+                return;
+
+            CompanionMLLevel = progress.Level;
+            CompanionMLExperience = progress.Experience;
+            _companionDirty = true;
+            if (progress.LevelsGained <= 0)
+                return;
+
+            if (Owner?.Client?.ClientState is GameClient.eClientState.Playing)
+                Owner.Out.SendMessage($"{Name} has reached Master Level {CompanionMLLevel}!", eChatType.CT_Important, eChatLoc.CL_SystemWindow);
+            SaveAccountCompanion("master level");
+        }
+
+        /// <summary>DR-494: realm points at level 50 fill a Champion's bar, as a player's do (ChampionRules).</summary>
+        private void GainAccountCompanionChampionExperience(long realmPoints)
+        {
+            if (Level < AccountCompanionRules.MaxLevel)
+                return;
+
+            AccountCompanionEndgame.Progress progress = AccountCompanionEndgame.AddChampionExperience(CompanionChampion,
+                CompanionChampionLevel, CompanionChampionExperience, realmPoints, ServerProperties.Properties.CL_RP_RATE);
+            if (progress.Experience == CompanionChampionExperience)
+                return;
+
+            CompanionChampionLevel = progress.Level;
+            CompanionChampionExperience = progress.Experience;
+            _companionDirty = true;
+            if (progress.LevelsGained > 0 && Owner?.Client?.ClientState is GameClient.eClientState.Playing)
+                Owner.Out.SendMessage($"{Name} has reached Champion Level {CompanionChampionLevel}!", eChatType.CT_Important, eChatLoc.CL_SystemWindow);
+        }
+
         private void GainAccountCompanionRealmPoints(long amount)
         {
             int previousRealmLevel = RealmLevel;
             CompanionRealmPoints += amount;
+            GainAccountCompanionChampionExperience(amount);
             RealmLevel = Math.Max(RealmLevel, AutonomousBotRealmPointRewards.RealmLevelFor(CompanionRealmPoints));
             _companionDirty = true;
+
+            // DR-668: the companion's own guild gets its earned share even when the owner uses Make Me GM.
+            Guild guild = CompanionGuildFor(CompanionCharacter?.GuildID, GuildMgr.GetGuildByGuildID);
+            if (guild != null)
+                guild.RealmPoints += amount;
 
             if (Owner?.Client?.ClientState is not GameClient.eClientState.Playing)
                 return;
@@ -465,6 +535,10 @@ namespace DOL.GS
                 Owner.Out.SendMessage($"{Name} has reached realm rank {rank}!", eChatType.CT_ScreenCenter, eChatLoc.CL_SystemWindow);
             }
         }
+
+        /// <summary>The guild an account companion's character belongs to, or null. Pure apart from the lookup.</summary>
+        public static Guild CompanionGuildFor(string guildId, Func<string, Guild> lookup) =>
+            string.IsNullOrEmpty(guildId) || lookup == null ? null : lookup(guildId);
 
         private void GainAccountCompanionBountyPoints(long amount)
         {
@@ -599,15 +673,33 @@ namespace DOL.GS
             }
 
             target.Class = ClassId;
-            target.Level = Level;
-            target.Experience = Experience;
+            // DR-509: a character stored above the companion cap (a GM /player level 255 alt) loads clamped to 50 with
+            // its specs clamped too. Writing that back cost the character its level, and at its next login the
+            // over-spent specs were all reset to 1. Such a save keeps the stored level, experience and higher specs.
+            bool storedAboveCompanion = AccountCompanionRules.StoredAboveCompanion(previousLevel, Level);
+            if (!storedAboveCompanion)
+            {
+                target.Level = Level;
+                target.Experience = Experience;
+            }
             // Only ever raised: a character's RvR progress is never taken away by a companion save.
             target.RealmPoints = Math.Max(target.RealmPoints, CompanionRealmPoints);
             target.RealmLevel = Math.Max(target.RealmLevel, RealmLevel);
             target.BountyPoints = CompanionBountyPoints;
-            target.IsLevelSecondStage = CompanionSecondStage;
+            // DR-494: Master Level and Champion progress are only ever raised by a companion save.
+            if (CompanionMLLevel > target.MLLevel || CompanionMLLevel == target.MLLevel && CompanionMLExperience > target.MLExperience)
+            {
+                target.MLLevel = CompanionMLLevel;
+                target.MLExperience = CompanionMLExperience;
+                target.MLGranted = true;
+            }
+            target.ChampionLevel = Math.Max(target.ChampionLevel, CompanionChampionLevel);
+            target.ChampionExperience = Math.Max(target.ChampionExperience, CompanionChampionExperience);
+            if (!storedAboveCompanion)
+                target.IsLevelSecondStage = CompanionSecondStage;
             target.SerializedSpecs = AccountCompanionRules.MergeSerializedSpecs(target.SerializedSpecs,
-                GetSpecList().Where(spec => spec.Trainable && spec.AllowSave).Select(spec => (spec.KeyName, spec.Level)));
+                GetSpecList().Where(spec => spec.Trainable && spec.AllowSave).Select(spec => (spec.KeyName, spec.Level)),
+                raiseOnly: storedAboveCompanion);
 
             if (IsAlive && CurrentRegion != null && !CurrentRegion.IsInstance)
             {
@@ -650,13 +742,17 @@ namespace DOL.GS
         }
 
         /// <summary>
-        /// Takes a dropped item only when it is a real upgrade for this companion, and wears it.
-        /// The item it replaces goes into its backpack. Nothing is taken when the backpack is full.
+        /// Takes a dropped item only when it fits an empty equipment slot this companion can use, and wears it.
+        /// Nothing is taken when the backpack is full.
+        /// Discord 2026-11-17 (BornToReignGamingYT): companions the player had dressed by hand took off that armour for
+        /// random drops the gear score rated higher. The player chooses what an account companion wears; a drop for a
+        /// slot that is already filled goes into its backpack instead (TryCompanionAutoPickUpItem: "keeps").
         /// </summary>
         internal bool TryTakeCompanionUpgrade(DbInventoryItem item)
         {
             if (!IsAccountCompanion || !IsAlive || Inventory == null || item == null || item.IsStackable ||
-                !AutonomousBotEconomy.TryGetEquipmentUpgrade(this, item, out eInventorySlot equipSlot))
+                !AutonomousBotEconomy.TryGetEquipmentUpgrade(this, item, out eInventorySlot equipSlot) ||
+                !CompanionWearsInto(Inventory.GetItem(equipSlot)))
                 return false;
 
             eInventorySlot backpack = Inventory.FindFirstEmptySlot(eInventorySlot.FirstBackpack, eInventorySlot.LastBackpack);
@@ -718,11 +814,15 @@ namespace DOL.GS
             return store() ? TryPickUpResult.Success : TryPickUpResult.Blocked;
         }
 
+        /// <summary>An account companion puts a drop on only into an empty slot; it never replaces what it wears.</summary>
+        public static bool CompanionWearsInto(DbInventoryItem worn) => worn == null;
+
         internal static int CompanionUpgradeValue(GameBot bot, DbInventoryItem item)
         {
-            if (!AutonomousBotEconomy.TryGetEquipmentUpgrade(bot, item, out eInventorySlot slot))
+            if (!AutonomousBotEconomy.TryGetEquipmentUpgrade(bot, item, out eInventorySlot slot) ||
+                !CompanionWearsInto(bot.Inventory.GetItem(slot)))
                 return int.MinValue;
-            return AutonomousBotEconomy.EquipmentValue(item) - AutonomousBotEconomy.EquipmentValue(bot.Inventory.GetItem(slot));
+            return AutonomousBotEconomy.EquipmentGain(bot, item, bot.Inventory.GetItem(slot));
         }
     }
 }

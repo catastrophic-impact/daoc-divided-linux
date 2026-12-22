@@ -32,6 +32,80 @@ namespace DOL.GS
         /// </summary>
         public const long EpicTrashPhaseMilliseconds = 60 * 60_000;
 
+        /// <summary>
+        /// The monster came back to life after this route began (pure): its SpawnTick, set by every respawn
+        /// (GameNPC.RespawnTimerCallback) and 0 for a monster still on its first life, is later than the route's start.
+        /// </summary>
+        public static bool RespawnedSinceRouteStart(long spawnTick, long routeStartTick) =>
+            routeStartTick > 0 && spawnTick > routeStartTick;
+
+        /// <summary>
+        /// The first-hour sweep takes this monster (pure): the sweep is on, and the monster has not come back since the route
+        /// began. Owner's PC, 2026-11-15 (build 1dc66b6, Krondon): after Drihten Elreden died at 03:35 the raid killed only
+        /// thrawn ogre bocere in his rooms (42 bocere spawns, 180 s respawn) until the log ended at 03:48: 101 kills in 12
+        /// minutes, every one the walk-nearest monster to the front, because the ones it had killed were back before it had
+        /// finished the rest. A monster that came back is no sweep target: it is fought when it attacks, and it is still a
+        /// target as a boss's clear-first monster, an encounter's add or an objective.
+        /// Except on the way back (owner, 2026-11-15): one that came back on the walk from where the raid comes in from its
+        /// staging post to the current target, or within its aggro range of that walk (<see cref="OnWalkBack"/>), is cleared
+        /// again, because raiders coming back after a wipe walk that way. Only the ones off that walk are left out.
+        /// </summary>
+        public static bool SweepTarget(long now, long routeStartTick, long spawnTick, IReadOnlyList<Vector3> walkBack = null,
+            Vector3 at = default, int aggroRange = 0) =>
+            now - routeStartTick < EpicTrashPhaseMilliseconds &&
+            (!RespawnedSinceRouteStart(spawnTick, routeStartTick) || OnWalkBack(walkBack, at, aggroRange));
+
+        /// <summary>
+        /// A monster at <paramref name="at"/> stands on the walk (within <see cref="RealmRaidRouteGate.Margin"/> of it, on its
+        /// floor) or within its <paramref name="aggroRange"/> of it (pure; <see cref="RealmRaidRouteGate.Blocks"/>). A monster
+        /// that does not aggro counts only when it stands on the walk.
+        /// </summary>
+        public static bool OnWalkBack(IReadOnlyList<Vector3> walkBack, Vector3 at, int aggroRange) =>
+            RealmRaidRouteGate.Blocks(walkBack, at, Math.Max(aggroRange, 1));
+
+        /// <summary>
+        /// The walk from <paramref name="arrival"/> (where raiders come in from their staging post) to <paramref name="front"/>
+        /// (the current target's approach), pure: the path's corners between the two ends. Without a path (none found, or the
+        /// ends in different zones) it is the straight line, so a monster near it is cleared rather than left in the way.
+        /// </summary>
+        public static Vector3[] WalkBackOf(Vector3 arrival, Vector3 front, IReadOnlyList<Vector3> corners)
+        {
+            var walk = new List<Vector3> { arrival };
+            if (corners != null)
+                foreach (Vector3 corner in corners)
+                    if (Vector3.DistanceSquared(walk[^1], corner) > 1f) walk.Add(corner);
+            if (Vector3.DistanceSquared(walk[^1], front) > 64 * 64) walk.Add(front);
+            return walk.ToArray();
+        }
+
+        /// <summary>The walk back to the front (<see cref="WalkBackOf"/>), found again only once the front has moved.</summary>
+        private Vector3[] WalkBack(IPathfindingMgr nav)
+        {
+            if (_walkBack != null && Vector3.DistanceSquared(_walkBackFront, Front) <= 64 * 64) return _walkBack;
+            _walkBackFront = Front;
+            Region region = WorldMgr.GetRegion(_region);
+            Zone from = region?.GetZone((int)_arrival.X, (int)_arrival.Y), to = region?.GetZone((int)Front.X, (int)Front.Y);
+            Vector3[] corners = null;
+            if (from != null && from == to && nav.IsAvailable && nav.HasNavmesh(from))
+            {
+                Span<WrappedPathfindingNode> nodes = stackalloc WrappedPathfindingNode[256];
+                PathfindingResult path = nav.GetPathStraight(from, _arrival, Front, nav.DefaultFilters, nodes);
+                if (path.Status is PathfindingStatus.PathFound or PathfindingStatus.PartialPathFound)
+                {
+                    corners = new Vector3[Math.Min(path.NodeCount, nodes.Length)];
+                    for (int i = 0; i < corners.Length; i++) corners[i] = nodes[i].Position;
+                }
+            }
+            return _walkBack = WalkBackOf(_arrival, Front, corners);
+        }
+
+        // Where raiders come in (the route's first front, the inside arrival of the crossing from the staging post), and the
+        // walk from there to the front, worked out again when the front moves (WalkBack).
+        private readonly Vector3 _arrival;
+        private Vector3[] _walkBack;
+        private Vector3 _walkBackFront;
+        private long _nextRespawnsLeftLog;
+
         // Run 14 (2026-10-16): Galladoria's Corrupt Primal of Earth took no damage for five minutes from 30 raiders and was
         // skipped: its four Earthmenders (script-spawned, not named) healed it, and after the first hour the raid only
         // targets named encounters. Adds a script spawns beside the front are part of the fight; they come first.
@@ -46,6 +120,29 @@ namespace DOL.GS
              // A boss's death burst (Spindler Broodmother's brood) is cleared at its body although the boss is dead.
              EpicEncounterTactics.IsDeathAdd(npc));
         private readonly Dictionary<GameNPC, long> _routeRetry = new();
+        // When a tactic first held each monster's pull (EpicEncounterTactics.PullWait). A hold that lasts longer than
+        // PullWaitLimitMilliseconds is dropped, so an add the raid can never reach can't keep a boss waiting for ever.
+        private readonly Dictionary<GameNPC, long> _pullWaitSince = new();
+        public const long PullWaitLimitMilliseconds = 20 * 60_000;
+
+        /// <summary>The tactic's reason to hold <paramref name="npc"/>'s pull (EpicEncounterTactics.PullWait), or null once
+        /// it has held for <see cref="PullWaitLimitMilliseconds"/>: the raid then pulls as it would without the tactic.</summary>
+        private string HeldByTactic(GameNPC npc, IReadOnlyList<GameNPC> live, long now)
+        {
+            string why = EpicEncounterTactics.PullWait(npc, live, now);
+            if (why == null) { _pullWaitSince.Remove(npc); return null; }
+            if (!_pullWaitSince.TryGetValue(npc, out long since)) { _pullWaitSince[npc] = now; return why; }
+            if (!PullWaitExpired(since, now)) return why;
+            if (since != long.MinValue)
+            {
+                _pullWaitSince[npc] = long.MinValue;
+                log.Info($"REALM_EXPEDITION_PULL_WAIT_EXPIRED region={_region} target=\"{npc.Name}\" minutes={(now - since) / 60_000} reason=\"{why}\"");
+            }
+            return null;
+        }
+
+        /// <summary>A tactic's hold that began at <paramref name="since"/> no longer holds (pure; long.MinValue = already expired).</summary>
+        public static bool PullWaitExpired(long since, long now) => since == long.MinValue || now - since >= PullWaitLimitMilliseconds;
         private readonly Dictionary<string, GameNPC> _finals = new();
         private GameNPC _target;
         private int _probeCursor;
@@ -61,9 +158,15 @@ namespace DOL.GS
         /// <summary>The next-encounter search has used its time for this pass (pure).</summary>
         public static bool ProbeBudgetSpent(double elapsedMilliseconds) => elapsedMilliseconds >= ProbeBudgetMilliseconds;
 
-        /// <summary>The anchor a candidate's search starts from: where it stopped last pass for the same candidate, else the first (pure).</summary>
+        /// <summary>The anchor a candidate's search starts from: where it stopped last pass for the same candidate, else the
+        /// first (pure).</summary>
         public static int FirstProbeAnchor(bool sameCandidate, int resumeAnchor, int anchors) =>
             sameCandidate ? Math.Clamp(resumeAnchor, 0, anchors) : 0;
+        private long _nextClearFirstLog;
+        /// <summary>When the raid began mustering for its final encounter (0: not yet; Darkness Falls' late objectives).</summary>
+        private long _finalMusterSince;
+        private long _nextReclearCheck;
+        private readonly HashSet<GameNPC> _lateObjectivesLogged = new();
         private static readonly Logging.Logger log = Logging.LoggerManager.Create(System.Reflection.MethodBase.GetCurrentMethod().DeclaringType);
         private long _targetProgressTick, _targetStartTick, _holdSince, _nextHoldLog;
         // Lowest health points seen (not percent: a percent of Galladoria's 125,000-health Corrupt Primal of Fire is 1,250
@@ -100,6 +203,7 @@ namespace DOL.GS
         private int _quietEarlyPulls;
         // Per encounter, kept while the raid turns to another one and back (Krondon's Beran and Scurceol, 2026-11-05).
         private readonly Dictionary<GameNPC, MusterProgress> _musterProgress = new();
+        private readonly ShortMuster _shortMuster = new();
         // The log line of the reason a muster set its encounter aside (pull unreached, stalled); null for an empty muster.
         private string _setAsideLine;
         /// <summary>This raid has a Leeroy (AutonomousRaidLeeroy): he charges the first final encounter early, once.</summary>
@@ -153,12 +257,40 @@ namespace DOL.GS
         {
             public int Best { get; private set; } = -1;
             public long BestSince { get; private set; }
+            public long LastSeen { get; private set; }
+            public bool StaleAt(long now) => Best >= 0 && now - LastSeen >= MusterStalledMilliseconds;
             /// <summary>The muster now has <paramref name="mustered"/> of <paramref name="needed"/>; true when it has stalled
             /// (short of what it needs, and no better than its best for <see cref="MusterStalledMilliseconds"/>).</summary>
             public bool Observe(int mustered, int needed, long now)
             {
+                LastSeen = now;
                 if (mustered > Best) { Best = mustered; BestSince = now; }
                 return mustered < needed && now - BestSince >= MusterStalledMilliseconds;
+            }
+        }
+
+        // Living Server #843. The last few missing raiders no longer strand a nearly full first muster.
+        public const long ShortMusterMilliseconds = 10 * 60_000;
+        public static int ShortMusterFloor(int needed) => needed <= 0 ? 0 : (needed * 90 + 99) / 100;
+
+        public sealed class ShortMuster
+        {
+            public long? Since { get; private set; }
+            public void Reset() => Since = null;
+
+            // Keep the encounter's stall history across brief interruptions. Only continuous time in
+            // the current muster counts towards starting short. A regroup keeps its full quorum and rest.
+            public (bool StartShort, bool SetAside) Observe(MusterProgress progress, int present, int needed,
+                long now, bool regrouping)
+            {
+                bool stalled = progress.Observe(present, needed, now);
+                if (regrouping || needed <= 0 || present >= needed || present < ShortMusterFloor(needed))
+                {
+                    Reset();
+                    return (false, stalled);
+                }
+                Since ??= now;
+                return (now - Since.Value >= ShortMusterMilliseconds, false);
             }
         }
 
@@ -199,16 +331,23 @@ namespace DOL.GS
         private readonly Dictionary<string, int> _failedAttempts = new(StringComparer.Ordinal);
         // Everyone who stood in the current attempt (raiders arriving during the fight join it).
         private readonly HashSet<GameLiving> _engaged = new();
+        // Everyone in the attempt seen fallen during it (dead, released or gone), though rezzed or sent back in since.
+        private readonly HashSet<GameLiving> _fellInAttempt = new();
         private int _attemptLowestPercent = 100;
         private bool _regrouping;
         private long _regroupSince;
-        private readonly Queue<(string Name, int Failures)> _wipes = new();
+        private readonly Queue<(string Name, int Failures, int Engaged, int Fallen)> _wipes = new();
         /// <summary>The encounter that defeated the raid (two failed attempts); null while it can still win.</summary>
         public string DefeatedAt { get; private set; }
         public bool Defeated => DefeatedAt != null;
         /// <summary>Named encounters this expedition killed (partial success when it is defeated later).</summary>
         public IReadOnlyCollection<string> NamedDefeated => _clearedNames;
         public int FailedAttempts(string name) => _failedAttempts.GetValueOrDefault(name);
+
+        /// <summary>Named and bosses down, wipes so far, and the named or boss the raid fights now (the raid's stall rule).</summary>
+        public int NamedDefeatedCount => _clearedNames.Count;
+        public int WipesSoFar => _failedAttempts.Values.Sum();
+        public GameNPC NamedTarget => _target is IGameEpicNpc && _target.IsAlive ? _target : null;
 
         /// <summary>
         /// An attempt on a named encounter failed when at least eight raiders were in it and half of them fell (dead,
@@ -234,16 +373,65 @@ namespace DOL.GS
             IsWipe(engaged, fallen, healthPercent, lowestPercent) &&
             (raidAtStart <= 0 || engaged * 2 >= raidAtStart || fallen * 2 >= raidAtStart);
 
+        /// <summary>
+        /// The raid's size for <see cref="IsWipe(int, int, int, int, int)"/>: its living members wherever they are, not only
+        /// those inside the dungeon. Caer Sidi, 2026-11-12 (owner's PC, 152 raiders): after a real wipe at Host most of the
+        /// raid had released and was walking back, so only a few stood inside; eight of them pulled Host early, six fell,
+        /// and against the handful inside that was "half the raid": it was scored as the second failed attempt and the raid
+        /// was defeated with 141 of 152 alive. Raiders on their way back are still the raid.
+        /// </summary>
+        public static int AttemptRaidSize(int livingInside, int livingAnywhere) => Math.Max(livingInside, livingAnywhere);
+
+        /// <summary>
+        /// How many of an attempt's raiders fell in it (pure): those fallen now and those seen fallen during it. Tuscaran
+        /// Glacier, 2026-11-15 (owner's PC, build 1dc66b6, 100 Midgard raiders): 85 raiders died 104 times on Icelord Kvasir in
+        /// 18 minutes, but the return waves had sent the released ones back in by the time he reset (82% to 100%), so the
+        /// count at the end found almost nobody fallen and the attempt ended with no wipe and no line at all.
+        /// </summary>
+        public static int AttemptFallen<T>(IEnumerable<T> engaged, ICollection<T> fellDuring, Func<T, bool> fallenNow) =>
+            engaged?.Count(p => fellDuring?.Contains(p) == true || fallenNow(p)) ?? 0;
+
+        private bool FallenNow(GameLiving p) =>
+            !p.IsAlive || p.CurrentRegionID != _region || p is GameBot { IsReturningAfterRelease: true };
+
+        /// <summary>Remembers the attempt's raiders who are fallen this turn.</summary>
+        private void NoteFallen()
+        {
+            foreach (GameLiving p in _engaged)
+                if (FallenNow(p)) _fellInAttempt.Add(p);
+        }
+
+        /// <summary>
+        /// The encounter reset while the raid still stood: it healed back to 95% after being taken to
+        /// <see cref="ResetWipeLowestPercent"/> or lower, and fewer than a quarter of the raiders in the attempt fell.
+        /// Darkness Falls, 2026-11-12 (owner's PC, Midgard, 80 raiders): High Lord Oro was taken to 59% while the raid
+        /// fought the inquisitors and knights around him, nobody stayed on him and he reset; three raiders had fallen and
+        /// it was scored as the raid's first wipe of two. The first <see cref="FreeEncounterResets"/> such resets of an
+        /// encounter use no attempt: the raid musters again and goes in together. After that they count, so an encounter
+        /// the raid can never hold still ends the raid.
+        /// </summary>
+        public static bool IsResetWithRaidStanding(int engaged, int fallen, int healthPercent, int lowestPercent) =>
+            engaged >= MinimumRaidersAtTarget && fallen * 4 < engaged && healthPercent >= 95 && lowestPercent <= ResetWipeLowestPercent;
+        public const int FreeEncounterResets = 2;
+        private readonly Dictionary<string, int> _freeResets = new(StringComparer.Ordinal);
+
         /// <summary>Raiders a regroup waits for: 70% of the raid's roster (40% after 20 minutes), 8 to 150.</summary>
         public static int RegroupNeeded(int roster, long regroupMilliseconds) =>
             Math.Max(MinimumRaidersAtTarget, Math.Min(FinalMusterMaximum, (int)Math.Ceiling(roster *
                 (regroupMilliseconds >= FinalMusterPatienceMilliseconds ? RegroupPatientShare : RegroupShare))));
 
         /// <summary>The next wipe the raid has not reacted to yet (announcement, reinforcements).</summary>
-        public bool TryTakeWipe(out string name, out int failures)
+        public bool TryTakeWipe(out string name, out int failures) => TryTakeWipe(out name, out failures, out _, out _);
+
+        /// <summary>The next wipe, with the raiders who were in it and how many of them fell (the REALM_RAID_WIPE line).</summary>
+        public bool TryTakeWipe(out string name, out int failures, out int engaged, out int fallen)
         {
-            if (_wipes.TryDequeue(out var wipe)) { name = wipe.Name; failures = wipe.Failures; return true; }
-            name = null; failures = 0;
+            if (_wipes.TryDequeue(out var wipe))
+            {
+                name = wipe.Name; failures = wipe.Failures; engaged = wipe.Engaged; fallen = wipe.Fallen;
+                return true;
+            }
+            name = null; failures = 0; engaged = 0; fallen = 0;
             return false;
         }
 
@@ -278,17 +466,43 @@ namespace DOL.GS
         // The region's NPCs as of this turn (AdvanceCore), for the tactic checks.
         private IReadOnlyList<GameNPC> _live = [];
 
-        // The raid's living members inside when the attempt began (IsWipe's raid share), and the participants of this turn.
+        // The raid's living members when the attempt began (IsWipe's raid share; AttemptRaidSize), and the participants of this turn.
         private int _attemptRaidSize;
         private GameLiving[] _attemptParticipants;
 
+        /// <summary>The boss is fighting the few raiders it caught before the muster (EpicEncounterTactics.EarlyPull.Hold):
+        /// they fight it, the rest of the raid gathers at the muster and nobody else is sent in until enough are there.</summary>
+        private bool _skirmishHeld;
+
+        private void HoldForSkirmish(long now)
+        {
+            Destination = _musterPoint; Hold = true;
+            Status = $"Holding at the muster while {_target.Name} fights the raiders it caught";
+            // It is in a fight: the pull reached it. Waiting for the raid is not a stalled fight.
+            _pulls.SawCombat();
+            _targetProgressTick = now;
+        }
+
+        // A counted wipe grants exactly one retry. A free reset or a lost skirmish grants none.
+        private bool _retryArmed;
+        public int RetriesBegun { get; private set; }
+
         private void BeginAttempt(GameLiving[] raiders, long now)
         {
+            _skirmishHeld = false;
+            if (_retryArmed)
+            {
+                _retryArmed = false;
+                RetriesBegun++;
+            }
+            _shortMuster.Reset();
             _musterEngaged = true;
             _musterEngagedTick = now;
             _engaged.Clear();
+            _fellInAttempt.Clear();
             _engaged.UnionWith(raiders);
-            _attemptRaidSize = _attemptParticipants?.Count(p => p.IsAlive && p.CurrentRegionID == _region) ?? 0;
+            _attemptRaidSize = AttemptRaidSize(_attemptParticipants?.Count(p => p.IsAlive && p.CurrentRegionID == _region) ?? 0,
+                _attemptParticipants?.Count(p => p.IsAlive) ?? 0);
             _attemptLowestPercent = _target.HealthPercent;
             _pulls.Begin();
             // A pull is progress: the next muster for this encounter starts its own count.
@@ -304,11 +518,30 @@ namespace DOL.GS
         private bool EndAttempt(long now, string how)
         {
             _musterEngaged = false;
+            _skirmishHeld = false;
             int engaged = _engaged.Count;
-            int fallen = _engaged.Count(p => !p.IsAlive || p.CurrentRegionID != _region || p is GameBot { IsReturningAfterRelease: true });
+            int fallen = AttemptFallen(_engaged, _fellInAttempt, FallenNow);
             _engaged.Clear();
+            _fellInAttempt.Clear();
             if (!IsWipe(engaged, fallen, _target.HealthPercent, _attemptLowestPercent))
+            {
+                // Not a wipe: said so, with the counts (2026-11-15: Kvasir's attempt ended with no line at all).
+                log.Info($"REALM_EXPEDITION_ATTEMPT_ENDED region={_region} target=\"{_target.Name}\" engaged={engaged} fallen={fallen} " +
+                         $"health={_target.HealthPercent} lowest={_attemptLowestPercent} how=\"{how}\" wipe=False");
                 return false;
+            }
+            if (IsResetWithRaidStanding(engaged, fallen, _target.HealthPercent, _attemptLowestPercent) &&
+                _freeResets.GetValueOrDefault(_target.Name) < FreeEncounterResets)
+            {
+                int resets = _freeResets[_target.Name] = _freeResets.GetValueOrDefault(_target.Name) + 1;
+                log.Warn($"REALM_EXPEDITION_ENCOUNTER_RESET region={_region} target=\"{_target.Name}\" engaged={engaged} fallen={fallen} " +
+                         $"health={_target.HealthPercent} lowest={_attemptLowestPercent} how=\"{how}\" resets={resets} of={FreeEncounterResets} " +
+                         $"reason=\"the encounter reset while the raid still stood; the raid musters again and no attempt is used\"");
+                _regrouping = true;
+                _regroupSince = _musterSince = now;
+                _targetProgressTick = now;
+                return false;
+            }
             if (!IsWipe(engaged, fallen, _target.HealthPercent, _attemptLowestPercent, _attemptRaidSize))
             {
                 // Lost skirmish: rest and muster again, but it was not the raid's attempt.
@@ -321,7 +554,7 @@ namespace DOL.GS
                 return false;
             }
             int failures = _failedAttempts[_target.Name] = FailedAttempts(_target.Name) + 1;
-            _wipes.Enqueue((_target.Name, failures));
+            _wipes.Enqueue((_target.Name, failures, engaged, fallen));
             log.Warn($"REALM_EXPEDITION_WIPE region={_region} target=\"{_target.Name}\" level={_target.Level} failures={failures} " +
                      $"of={MaximumFailedAttempts} engaged={engaged} fallen={fallen} health={_target.HealthPercent} lowest={_attemptLowestPercent} how=\"{how}\"");
             if (failures >= MaximumFailedAttempts)
@@ -332,6 +565,7 @@ namespace DOL.GS
                 return true;
             }
             _regrouping = true;
+            _retryArmed = true;
             _regroupSince = _musterSince = now;
             _targetProgressTick = now;
             return true;
@@ -360,6 +594,25 @@ namespace DOL.GS
         /// </summary>
         public static bool ShouldSkipTarget(bool finalBoss, long sinceProgressMilliseconds) =>
             !finalBoss && sinceProgressMilliseconds >= TargetNoProgressMilliseconds;
+
+        /// <summary>
+        /// Owner's PC, 2026-11-11 (build e90bf21, Krondon): for 75 minutes only 2-11 raiders stood near Scurceol Hyrde's orbs,
+        /// none took damage, and every five minutes the route skipped the orb "no damage for five minutes" (near=11, 8, 6),
+        /// took the next one and moved the raid's stand, so the raid never gathered at any. An add of a boss whose adds die
+        /// in order (EpicEncounterTactics AddsInOrder) is the whole raid's target: the no-damage clock waits until a third of
+        /// the raiders inside (at least a party) stand near it (at most 20 minutes, TargetAbsencePauseLimitMilliseconds).
+        /// </summary>
+        public static bool RequiredAddMusterShort(int near, int inside) =>
+            near < Math.Max(MinimumRaidersAtTarget, (int)Math.Ceiling(inside / 3.0));
+
+        /// <summary>A stalled add of a boss whose adds die in order is not swapped for the next one: the boss's encounter is
+        /// set aside instead, and the raid comes back to the same add (pure).</summary>
+        public static bool RequiredAddStays(bool addOfOrderedBoss) => addOfOrderedBoss;
+
+        /// <summary>The living boss whose adds die in order and of which <paramref name="target"/> is one, or null.</summary>
+        private static GameNPC OrderedAddOwner(GameNPC target, IReadOnlyList<GameNPC> live) =>
+            EpicEncounterTactics.RequiredAddOwner(target, live) is { } owner && EpicEncounterTactics.For(owner)?.AddsInOrder == true
+                ? owner : null;
         /// <summary>
         /// The front plus up to <paramref name="max"/> party positions, skipping any within
         /// 150 units across and 64 up/down of one already kept (a party standing 96 units
@@ -386,6 +639,9 @@ namespace DOL.GS
         public string TargetName { get; private set; } = "Encounter staging";
         public int TargetLevel { get; private set; } = 50;
         public bool Hold { get; private set; } = true;
+        /// <summary>Set by the raid each pulse: raiders stand at the way in, waiting to come back in together
+        /// (RealmRaidReturnWave). The muster's "nobody reached it" clock waits for them.</summary>
+        public bool ReturnGathering { get; set; }
         public bool Complete { get; private set; }
         public string Status { get; private set; } = "Entering dungeon";
         public GameNPC[] FinalBosses => _finals.Values.ToArray();
@@ -536,10 +792,89 @@ namespace DOL.GS
         }
 
         private RealmRaidDungeonRoute(ushort region, DbZonePoint entrance, Vector3 entry, Vector3 trigger, string[] finals,
-            string[] objectives = null, eRealm realm = eRealm.None)
+            string[] objectives = null, eRealm realm = eRealm.None) : this(region, entrance, entry, trigger, finals, objectives, realm, null, null)
         {
-            _region = region; Entrance = entrance; Front = Destination = entry; _trigger = trigger; _finalTypes = finals;
-            _objectives = objectives; _realm = realm;
+        }
+
+        private RealmRaidDungeonRoute(ushort region, DbZonePoint entrance, Vector3 entry, Vector3 trigger, string[] finals,
+            string[] objectives, eRealm realm, DbZonePoint inner, GameNPC[] gates)
+        {
+            _region = region; Entrance = entrance; Front = Destination = _arrival = entry; _trigger = trigger; _finalTypes = finals;
+            _objectives = objectives; _realm = realm; InnerEntrance = inner ?? entrance; _gates = gates;
+        }
+
+        /// <summary>The zone point into the raid's own dungeon: <see cref="Entrance"/> itself, or for a raid that walks
+        /// through another dungeon (Summoner's Hall, Crystal Cave) the way out of that one into its own.</summary>
+        public DbZonePoint InnerEntrance { get; }
+
+        // A route gate (RealmRaidRouteGate): the living bosses on the raid's walk through another dungeon. The route is then
+        // that dungeon's, its objectives are these bosses and it is complete once they are all dead.
+        private readonly GameNPC[] _gates;
+        public bool IsGate => _gates != null;
+        public IReadOnlyList<GameNPC> Gates => _gates ?? [];
+        private bool FinalsDown() => _gates != null
+            ? _gates.All(g => !g.IsAlive)
+            : _finalTypes.All(type => _finals.TryGetValue(type, out var boss) && !boss.IsAlive);
+
+        /// <summary>
+        /// The bosses on <paramref name="main"/>'s walk through the dungeon its way in leads through (RealmRaidRouteGate), as
+        /// a route of their own in that dungeon; false when the raid walks through no other dungeon or nothing living blocks
+        /// the walk. <paramref name="detail"/> says what was found (or why nothing was looked at).
+        /// </summary>
+        public static bool TryCreateGate(RealmRaidDungeonRoute main, out RealmRaidDungeonRoute gate, out string detail)
+        {
+            gate = null;
+            DbZonePoint outer = main?.Entrance, inner = main?.InnerEntrance;
+            if (outer == null || inner == null || outer.TargetRegion == main._region || inner.SourceRegion != outer.TargetRegion)
+            { detail = "no dungeon on the way in"; return false; }
+            ushort through = outer.TargetRegion;
+            Region region = WorldMgr.GetRegion(through);
+            var nav = PathfindingProvider.Instance;
+            Vector3 arrival = new(outer.TargetX, outer.TargetY, outer.TargetZ), exit = new(inner.SourceX, inner.SourceY, inner.SourceZ);
+            Zone zone = region?.GetZone((int)arrival.X, (int)arrival.Y), exitZone = region?.GetZone((int)exit.X, (int)exit.Y);
+            if (zone == null || !nav.IsAvailable || !nav.HasNavmesh(zone)) { detail = "no navigation mesh on the way"; return false; }
+            Vector3 from = nav.GetClosestPoint(zone, arrival, 48, 48, 64, nav.DefaultFilters) ?? arrival;
+            Vector3 to = exitZone != null && nav.HasNavmesh(exitZone)
+                ? nav.GetClosestPoint(exitZone, exit, 128, 128, 256, nav.DefaultFilters) ?? exit : exit;
+            var walk = new List<Vector3> { from };
+            if (exitZone == zone)
+            {
+                Span<WrappedPathfindingNode> nodes = stackalloc WrappedPathfindingNode[256];
+                PathfindingResult path = nav.GetPathStraight(zone, from, to, nav.DefaultFilters, nodes);
+                if (path.Status is PathfindingStatus.PathFound or PathfindingStatus.PartialPathFound)
+                    for (int i = 0; i < Math.Min(path.NodeCount, nodes.Length); i++) walk.Add(nodes[i].Position);
+            }
+            if (Vector3.DistanceSquared(walk[^1], to) > 64 * 64) walk.Add(to);
+            var blocking = new List<GameNPC>();
+            foreach (GameNPC npc in region.Objects.OfType<GameNPC>())
+            {
+                if (npc is not GameEpicBoss || !npc.IsAlive || npc.ObjectState != GameObject.eObjectState.Active || npc.Realm != eRealm.None ||
+                    (npc.Flags & (GameNPC.eFlags.PEACE | GameNPC.eFlags.CANTTARGET)) != 0 ||
+                    npc.Brain is not StandardMobBrain { AggroRange: > 0 } brain)
+                    continue;
+                if (RealmRaidRouteGate.Blocks(walk, new(npc.SpawnPoint.X, npc.SpawnPoint.Y, npc.SpawnPoint.Z), brain.AggroRange) ||
+                    RealmRaidRouteGate.Blocks(walk, new(npc.X, npc.Y, npc.Z), brain.AggroRange))
+                    blocking.Add(npc);
+            }
+            detail = $"walk={walk.Count} points from {(int)from.X},{(int)from.Y},{(int)from.Z} to {(int)to.X},{(int)to.Y},{(int)to.Z}";
+            if (blocking.Count == 0) return false;
+            GameNPC[] gates = blocking.ToArray();
+            gate = new(through, outer, from, to, [], gates.Select(g => g.Name).Distinct(StringComparer.Ordinal).ToArray(), main._realm,
+                inner, gates) { Focus = null };
+            detail += $" bosses=\"{string.Join(",", gates.Select(g => $"{g.Name}@{g.X},{g.Y},{g.Z}"))}\"";
+            return true;
+        }
+
+        /// <summary>The raid comes back to this route after fighting a gate on its way (RealmRaidRouteGate): the clocks that
+        /// measure waiting and stalls start again, so the time spent at the gate is not counted against this route.</summary>
+        public void Resumed(long now)
+        {
+            _frontAbsentSince = 0; _musterEmptySince = 0; _formedWaitSince = 0; _holdSince = 0; _blockedSince = 0;
+            _targetProgressTick = _targetApproachTick = _musterSince = now;
+            if (_regrouping) _regroupSince = now;
+            _musterProgress.Clear();
+            _routeDeaths.Clear();
+            _standingInside.Clear();
         }
 
         /// <summary>
@@ -595,7 +930,7 @@ namespace DOL.GS
                 if ((homeRegion == 0 || !RealmRaidNeutralEvents.IsNeutralRegion(region)) &&
                     !AutonomousZonePointApproach.TryResolve(nav, inside, floor.Value, trigger, 220, out _))
                 { why.Add($"{id}: no approach to the encounter"); continue; }
-                route = new(region, outer, floor.Value, trigger, finals, objectives, realm);
+                route = new(region, outer, floor.Value, trigger, finals, objectives, realm, inner, null);
                 route.ObserveCompletion();
                 LastFailure = "";
                 return true;
@@ -714,7 +1049,10 @@ namespace DOL.GS
                     Route: proof.Routes.FirstOrDefault(route => route.Realm == _realm && route.InWaypoints is { Length: >= 2 })))
                 .Where(item => item.Route != null && Vector3.DistanceSquared(item.Approach, encounter) <=
                     DarknessFallsChainReach * DarknessFallsChainReach)
-                .OrderBy(item => Vector3.DistanceSquared(item.Approach, encounter))
+                // Floors first (1.2 DF raid wave): a proof on the post's own floor before a nearer one on the floor above. By
+                // plain distance Prince Asmoien's nearest proofs (2,418) stood 2,353 above him and High Lord Baln's (4,856)
+                // 4,838 above; a proof on Asmoien's own floor (an umbral aegis 3,014 away, 197 up) came last.
+                .OrderBy(item => WalkEstimate(encounter, item.Approach))
                 .Take(8);
             foreach (var (_, approach, route) in nearest)
             {
@@ -748,12 +1086,15 @@ namespace DOL.GS
         }
 
         /// <summary>
-        /// Raiders a final encounter waits for before it is pulled: half of the living raid, at least
-        /// <see cref="MinimumRaidersAtTarget"/> and at most 150; after 20 minutes of mustering a third will do.
+        /// Raiders a final encounter waits for before it is pulled: 70% of the living raid, at least
+        /// <see cref="MinimumRaidersAtTarget"/> and at most 150; after 20 minutes of mustering half will do.
+        /// It was half, and a third after 20 minutes, until 1.2 build 2. Owner's PC, 2026-11-12: raids sized at 125% of
+        /// the period's went in with half of themselves and the rest arrived during the fight (Summoner Roesia 35 of 80,
+        /// Torst 30, Norsob the Annihilator 20, High Lord Baln 40): each attempt was a smaller raid than the one sent.
         /// </summary>
         public static int FinalMusterNeeded(int livingRaiders, long musterMilliseconds) =>
             Math.Max(MinimumRaidersAtTarget, Math.Min(FinalMusterMaximum,
-                (int)(livingRaiders * (musterMilliseconds >= FinalMusterPatienceMilliseconds ? 0.33 : 0.5))));
+                musterMilliseconds >= FinalMusterPatienceMilliseconds ? livingRaiders / 2 : livingRaiders * 7 / 10));
         public const int FinalMusterMaximum = 150;
         public const long FinalMusterPatienceMilliseconds = 20 * 60_000;
         public const int FinalMusterRadius = 1_500;
@@ -781,7 +1122,7 @@ namespace DOL.GS
             {
                 Vector3 old = _musterPoint;
                 if (TryPointApproach(home, participants, out Vector3 approach)) Front = approach;
-                _musterPoint = EpicEncounterTactics.KeepInsideFor(_target, MusterPoint(participants));
+                _musterPoint = GuardedMuster(participants);
                 log.Info($"REALM_EXPEDITION_MUSTER_MOVED region={_region} target=\"{_target.Name}\" " +
                          $"from={(int)old.X},{(int)old.Y},{(int)old.Z} to={(int)_musterPoint.X},{(int)_musterPoint.Y},{(int)_musterPoint.Z} " +
                          $"reason=\"the encounter is back at {(int)home.X},{(int)home.Y},{(int)home.Z}\"");
@@ -799,19 +1140,22 @@ namespace DOL.GS
             {
                 _musterTarget = _target;
                 _musterSince = now;
+                if (_finalMusterSince == 0 && _finalTypes.Contains(_target.GetType().Name)) _finalMusterSince = now;
                 _musterEngaged = false;
+                _skirmishHeld = false;
                 _regrouping = false;
                 _engaged.Clear();
                 _musterEmptySince = 0;
                 _musterUnreachable = false;
                 _setAsideLine = null;
                 _pulls.Reset();
+                _shortMuster.Reset();
                 // Away from its home (out chasing raiders), the raid musters for it at home: the front is the approach there.
                 Vector3 reference = MusterReference(_target);
                 if (Vector3.Distance(reference, new Vector3(_target.X, _target.Y, _target.Z)) > 1 &&
                     TryPointApproach(reference, participants, out Vector3 homeApproach))
                     Front = homeApproach;
-                _musterPoint = EpicEncounterTactics.KeepInsideFor(_target, MusterPoint(participants));
+                _musterPoint = GuardedMuster(participants);
             }
             // While the raid regroups, the survivors may still be fighting: arrivals wait at the muster point rather than
             // going in by twos and threes, and the whole regroup goes in together.
@@ -835,7 +1179,7 @@ namespace DOL.GS
                 // or everyone back to the muster, never piecemeal (Aidon the Archwizard, 2026-11-05).
                 GameLiving[] inside = participants.Where(p => p.IsAlive && p.CurrentRegionID == _region).ToArray();
                 GameLiving[] fighting = inside.Where(p => p.IsWithinRadius(_target, TargetPresenceRadius)).ToArray();
-                if (!_musterEngaged)
+                if (!_musterEngaged || _skirmishHeld)
                 {
                     bool resets = EpicEncounterTactics.ResetsWhenLeft(_target);
                     // Pulling back only shakes it off when the muster lies past its tether (Fuladl, Krondon 2026-11-06: tether
@@ -843,20 +1187,48 @@ namespace DOL.GS
                     int tether = EpicEncounterTactics.LeashOf(_target)?.TetherRange is int t && t > 0 ? t : _target.TetherRange;
                     float musterFromSpawn = Vector3.Distance(_musterPoint, new Vector3(_target.SpawnPoint.X, _target.SpawnPoint.Y, _target.SpawnPoint.Z));
                     bool shakesOff = EpicEncounterTactics.BreakOffShakesOff(resets, tether, musterFromSpawn);
-                    var choice = EpicEncounterTactics.ChooseEarlyPull(fighting.Length, inside.Length, shakesOff);
-                    // Pulled back from it a moment ago and it is still on the raid: it chases, so everyone commits now.
-                    if (choice == EpicEncounterTactics.EarlyPull.Disengage && _lastBreakOff.TryGetValue(_target, out long last) &&
-                        now - last < BreakOffRepeatMilliseconds)
-                        choice = EpicEncounterTactics.EarlyPull.Commit;
+                    // Pulled back from it a moment ago and it is still on the raid: it chases.
+                    bool pulledBack = _lastBreakOff.TryGetValue(_target, out long last) && now - last < BreakOffRepeatMilliseconds;
+                    // The whole living raid, raiders walking back after a wipe included (AttemptRaidSize), and the muster it
+                    // would wait for (70%; half after 20 minutes): a handful inside is never "the raid".
+                    int livingRaid = participants.Count(p => p.IsAlive);
+                    int musterNeeded = FinalMusterNeeded(livingRaid, now - _musterSince);
+                    var choice = EpicEncounterTactics.ChooseEarlyPull(fighting.Length, inside.Length, livingRaid, shakesOff, pulledBack,
+                        musterNeeded, PlayerFighting(_target, _realm));
+                    if (_skirmishHeld)
+                    {
+                        _attemptLowestPercent = Math.Min(_attemptLowestPercent, _target.HealthPercent);
+                        if (choice != EpicEncounterTactics.EarlyPull.Commit)
+                        {
+                            // Still too few: whoever it reaches fights it, the rest keep gathering at the muster.
+                            _engaged.UnionWith(fighting);
+                            NoteFallen();
+                            HoldForSkirmish(now);
+                            return true;
+                        }
+                        // Enough of the raid has gathered while it fought the few it caught: everyone goes in now.
+                        _skirmishHeld = false;
+                        _engaged.UnionWith(inside);
+                        _attemptRaidSize = Math.Max(_attemptRaidSize, livingRaid);
+                        Destination = Front; Hold = false;
+                        _nextTargetCall = 0;
+                        log.Warn($"REALM_EXPEDITION_EARLY_PULL region={_region} target=\"{_target.Name}\" near={fighting.Length} " +
+                                 $"inside={inside.Length} raid={livingRaid} needed={musterNeeded} decision=Commit health={_target.HealthPercent} " +
+                                 $"reason=\"the raid gathered while the few it caught held it; everyone goes in\"");
+                        _pulls.SawCombat();
+                        return false;
+                    }
                     // Logged for a raid's final or a catalogued boss (at most every ten minutes each), and for every pull-back;
                     // a Darkness Falls named or an epic trash pack that is simply fought goes to the debug log (2026-11-06: 53
                     // lines in four hours, one per named).
                     bool isFinal = _finalTypes.Contains(_target.GetType().Name);
                     long since = _earlyPullLogged.TryGetValue(_target.Name, out long logged) ? now - logged : -1;
                     string line = $"REALM_EXPEDITION_EARLY_PULL region={_region} target=\"{_target.Name}\" near={fighting.Length} " +
-                                  $"inside={inside.Length} resets={resets} tether={tether} musterFromSpawn={(int)musterFromSpawn} decision={choice} health={_target.HealthPercent} " +
+                                  $"inside={inside.Length} raid={livingRaid} needed={musterNeeded} resets={resets} tether={tether} " +
+                                  $"musterFromSpawn={(int)musterFromSpawn} decision={choice} health={_target.HealthPercent} " +
                                   $"muster={(int)_musterPoint.X},{(int)_musterPoint.Y},{(int)_musterPoint.Z}";
-                    if (EpicEncounterTactics.EarlyPullWorthLogging(choice, isFinal, EpicEncounterTactics.LeashOf(_target) != null, since))
+                    if (choice == EpicEncounterTactics.EarlyPull.Hold ||
+                        EpicEncounterTactics.EarlyPullWorthLogging(choice, isFinal, EpicEncounterTactics.LeashOf(_target) != null, since))
                     {
                         _earlyPullLogged[_target.Name] = now;
                         log.Warn(line + $" final={isFinal} quietSinceLast={_quietEarlyPulls}");
@@ -876,6 +1248,15 @@ namespace DOL.GS
                         _targetProgressTick = now;
                         return true;
                     }
+                    if (choice == EpicEncounterTactics.EarlyPull.Hold)
+                    {
+                        // The raiders it caught are in this fight (scored as a skirmish unless half the raid falls in it); the rest
+                        // are not fed in by twos and threes, they gather at the muster.
+                        BeginAttempt(fighting, now);
+                        _skirmishHeld = true;
+                        HoldForSkirmish(now);
+                        return true;
+                    }
                     // Commit: the whole raid is in this attempt, and goes to the fight now.
                     BeginAttempt(inside, now);
                     Destination = Front; Hold = false;
@@ -883,13 +1264,15 @@ namespace DOL.GS
                 }
                 else
                     _engaged.UnionWith(fighting);
+                NoteFallen();
                 _pulls.SawCombat();
                 _attemptLowestPercent = Math.Min(_attemptLowestPercent, _target.HealthPercent);
                 return false;
             }
             // The raid needs time to cross from the muster point to the boss (run 5: the engage repeated every ten
             // seconds while Govannon was still out of combat); only after that is "out of combat" a wipe.
-            if (_musterEngaged && now - _musterEngagedTick < FinalEngageGraceMilliseconds)
+            // A held skirmish sent nobody across: its end is judged at once.
+            if (_musterEngaged && !_skirmishHeld && now - _musterEngagedTick < FinalEngageGraceMilliseconds)
                 return false;
             if (_musterEngaged)
             {
@@ -918,16 +1301,21 @@ namespace DOL.GS
             GameLiving[] musteredRaiders = participants.Where(p => p.IsAlive && p.CurrentRegionID == _region &&
                                                    (p.IsWithinRadius(point, FinalMusterRadius) || p.IsWithinRadius(_target, TargetPresenceRadius))).ToArray();
             int mustered = musteredRaiders.Length;
-            if (mustered > 0) _musterEmptySince = 0;
+            // Raiders waiting at the way in for their return wave are on their way: the muster is not unreachable.
+            if (mustered > 0 || ReturnGathering) _musterEmptySince = 0;
             else if (_musterEmptySince == 0) _musterEmptySince = now;
             else if (MusterUnreachable(_musterEmptySince, now))
             {
                 _musterUnreachable = true;
                 return true;
             }
-            if (!_musterProgress.TryGetValue(_target, out MusterProgress progress))
+            if (!_musterProgress.TryGetValue(_target, out MusterProgress progress) || progress.StaleAt(now))
+            {
                 _musterProgress[_target] = progress = new();
-            if (progress.Observe(mustered, needed, now))
+                _shortMuster.Reset();
+            }
+            var (shortStart, setAside) = _shortMuster.Observe(progress, mustered, needed, now, _regrouping);
+            if (setAside)
             {
                 _setAsideLine = $"REALM_EXPEDITION_MUSTER_STALLED region={_region} target=\"{_target.Name}\" mustered={mustered} needed={needed} " +
                     $"best={progress.Best} minutes={(now - progress.BestSince) / 60_000} living={living} " +
@@ -942,6 +1330,34 @@ namespace DOL.GS
             // Leeroy (bot_living_leeroy): part of the raid is here, not all of it, and he can't wait. The boss is in the fight,
             // so the whole muster goes in after him now, as an attempt like any other. A raid that arrives all at once gets
             // him too: he jumps its pull.
+            // The tactic holds the pull (EpicEncounterTactics.PullWait): the raid waits at the muster; waiting is no stall.
+            if (HeldByTactic(_target, _live, now) is string pullWait)
+            {
+                Destination = _musterPoint; Hold = true; _targetProgressTick = now;
+                Status = $"Waiting to pull {_target.Name}: {pullWait} ({mustered}/{needed})";
+                if (now >= _nextMusterLog)
+                {
+                    _nextMusterLog = now + 2 * 60_000;
+                    log.Info($"REALM_EXPEDITION_PULL_WAIT region={_region} target=\"{_target.Name}\" mustered={mustered} needed={needed} " +
+                             $"at={(int)_musterPoint.X},{(int)_musterPoint.Y},{(int)_musterPoint.Z} reason=\"{pullWait}\"");
+                }
+                return true;
+            }
+            // Darkness Falls (1.2 DF raid wave): a monster that would join this fight came back while the raid mustered
+            // (Legion's antechamber respawns in 20-30 minutes; Hibernia's muster for him took 100): it is cleared before the pull.
+            // So for a boss whose rule says so anywhere (EpicEncounterTactics.ClearsAgainBeforePull): owner's PC, build 1dc66b6,
+            // 2026-11-15, the Crypt Lord joined a court fight at 02:56, and after that skirmish the raid mustered for him again
+            // with most of his court alive (every court monster joins him) until two wipes ended the raid (03:00, 03:04).
+            if ((_region == AutonomousDarknessFallsPolicy.RegionId || EpicEncounterTactics.ClearsAgainBeforePull(_target)) &&
+                !_target.InCombat && now >= _nextReclearCheck &&
+                (_nextReclearCheck = now + 10_000) > 0 &&
+                (_live ?? []).Where(n => n != _target && _routeRetry.GetValueOrDefault(n) <= now &&
+                                         EpicEncounterTactics.ClearFirstOwner(n, _live) == _target)
+                    .OrderBy(n => WalkEstimate(Front, new(n.X, n.Y, n.Z))).FirstOrDefault() is { } back)
+            {
+                SwitchByTactic(back, $"clear-first of \"{_target.Name}\" is up again: cleared before the pull", participants, now);
+                return true;
+            }
             if (LeeroyRolled && !_leeroyDone &&
                 AutonomousRaidLeeroy.GoesNow(AutonomousRaidLeeroy.ShouldCharge(mustered, needed, now - _musterSince, FailedAttempts(_target.Name), _regrouping) ||
                                              rested && AutonomousRaidLeeroy.JumpsThePull(mustered, needed, FailedAttempts(_target.Name), _regrouping), mustered))
@@ -958,8 +1374,12 @@ namespace DOL.GS
                     return false;
                 }
             }
-            if (mustered >= needed && rested)
+            if ((mustered >= needed || shortStart) && rested)
             {
+                if (shortStart)
+                    log.Info($"REALM_EXPEDITION_SHORT_MUSTER_START region={_region} target=\"{_target.Name}\" present={mustered} " +
+                             $"required={needed} floor={ShortMusterFloor(needed)} living={living} " +
+                             $"shortMinutes={(now - _shortMuster.Since.Value) / 60_000} attempt={FailedAttempts(_target.Name) + 1}");
                 bool retry = _regrouping;
                 BeginAttempt(musteredRaiders, now);
                 Destination = Front;
@@ -1012,7 +1432,7 @@ namespace DOL.GS
             {
                 Front = approach;
                 if (_musterEngaged) Destination = Front;
-                else _musterPoint = EpicEncounterTactics.KeepInsideFor(_target, MusterPoint(participants));
+                else _musterPoint = GuardedMuster(participants);
             }
             else _nextFrontCheck = now + 5 * FrontRefreshMilliseconds;
             int unreached = _pulls.PullsWithoutContact;
@@ -1038,9 +1458,16 @@ namespace DOL.GS
             resets && tetherRange > 0 && Vector3.Distance(position, spawn) > Math.Min(tetherRange / 2f, MusterFollowDistance)
                 ? spawn : position;
 
-        private static Vector3 MusterReference(GameNPC npc) => MusterReference(new(npc.X, npc.Y, npc.Z),
+        private static Vector3 MusterReference(GameNPC npc) => EpicEncounterTactics.MusterAnchor(npc) ?? MusterReference(new(npc.X, npc.Y, npc.Z),
             new(npc.SpawnPoint.X, npc.SpawnPoint.Y, npc.SpawnPoint.Z),
             EpicEncounterTactics.LeashOf(npc)?.TetherRange is int t && t > 0 ? t : npc.TetherRange, EpicEncounterTactics.ResetsWhenLeft(npc));
+
+        /// <summary>The muster for the current target: inside its barrier room (EpicEncounterTactics.KeepInsideFor), and
+        /// never behind a living boss's barrier (Easmarach's falls, owner's PC 2026-11-15: a muster at 37,086,55,050 behind
+        /// his push held the raid for eight minutes with nobody able to reach it): then in front of it, where the barrier
+        /// puts raiders (EpicEncounterTactics.OutOfLiveBarrier).</summary>
+        private Vector3 GuardedMuster(GameLiving[] participants) =>
+            EpicEncounterTactics.OutOfLiveBarrier(_region, EpicEncounterTactics.KeepInsideFor(_target, MusterPoint(participants)), _live);
 
         /// <summary>
         /// The point on the walked path from the raid's main body to the encounter's approach that lies
@@ -1054,19 +1481,23 @@ namespace DOL.GS
             GameLiving[] inside = participants.Where(p => p.IsAlive && p.CurrentRegionID == _region).ToArray();
             Zone zone = WorldMgr.GetRegion(_region)?.GetZone((int)Front.X, (int)Front.Y);
             if (!TryRegroupFront(inside, out Vector3 body) || zone == null || !nav.IsAvailable || !nav.HasNavmesh(zone))
-                return Front;
-            if (Vector3.Distance(body, boss) <= FinalMusterStandOff + 200)
-                return body;
+                return GuardMuster(Front, null, boss);
             // Searched from the encounter's approach toward the raid, so the path always starts at the encounter even
             // when it is too long to finish. From the raid's side a partial path ended wherever the search gave up:
             // Legion's muster in Darkness Falls was placed 19,000 units from him and nobody ever reached it (run 9).
             Span<WrappedPathfindingNode> nodes = stackalloc WrappedPathfindingNode[256];
             PathfindingResult path = nav.GetPathStraight(zone, Front, body, nav.DefaultFilters, nodes);
-            if (path.Status == PathfindingStatus.PathFound || path.Status == PathfindingStatus.PartialPathFound)
+            bool found = path.Status == PathfindingStatus.PathFound || path.Status == PathfindingStatus.PartialPathFound;
+            Vector3[] walk = found ? new Vector3[Math.Min(path.NodeCount, nodes.Length)] : [];
+            for (int i = 0; i < walk.Length; i++) walk[i] = nodes[i].Position;
+            Vector3? Floor(Vector3 p) => nav.GetClosestPoint(zone, p, 64, 64, 128, nav.DefaultFilters);
+            if (Vector3.Distance(body, boss) <= FinalMusterStandOff + 200)
+                return GuardMuster(body, walk, boss, Floor);
+            if (found)
             {
-                for (int i = 1; i < path.NodeCount; i++)
+                for (int i = 1; i < walk.Length; i++)
                 {
-                    Vector3 a = nodes[i - 1].Position, b = nodes[i].Position;
+                    Vector3 a = walk[i - 1], b = walk[i];
                     if (Vector3.Distance(b, boss) < FinalMusterStandOff) continue;
                     // a inside the stand-off circle, b outside: the crossing point on a-b.
                     float lo = 0, hi = 1;
@@ -1075,12 +1506,160 @@ namespace DOL.GS
                         float mid = (lo + hi) / 2;
                         if (Vector3.Distance(Vector3.Lerp(a, b, mid), boss) >= FinalMusterStandOff) hi = mid; else lo = mid;
                     }
-                    Vector3? floor = nav.GetClosestPoint(zone, Vector3.Lerp(a, b, hi), 64, 64, 128, nav.DefaultFilters);
-                    return floor ?? b;
+                    return GuardMuster(Floor(Vector3.Lerp(a, b, hi)) ?? b, walk, boss, Floor);
                 }
-                if (path.NodeCount > 0) return nodes[path.NodeCount - 1].Position;
+                if (walk.Length > 0) return GuardMuster(walk[^1], walk, boss, Floor);
             }
-            return Front;
+            return GuardMuster(Front, walk, boss, Floor);
+        }
+
+        /// <summary>How far outside a living boss's aggro range (other than the encounter mustered for) a muster must lie.</summary>
+        public const float UntargetedBossMargin = 300f;
+        /// <summary>The walk from the encounter towards the raid is sampled this often for a safe muster.</summary>
+        public const float MusterSafeStep = 150f;
+
+        /// <summary>A living boss's aggro sphere (<see cref="UntargetedBossMargin"/> included) a muster must stay out of.</summary>
+        public readonly record struct BossDanger(string Name, Vector3 At, float Radius);
+
+        // Living Server #852. Check the final floor point as well as the muster centre. The 64-unit
+        // tolerance accommodates the floor snap just as it does for a regroup at the edge of aggro.
+        public sealed class PostGuard(IReadOnlyList<BossDanger> dangers, IReadOnlyList<BossDanger> bounds)
+        {
+            public bool Refuses(Vector3 point)
+            {
+                for (int i = 0; i < dangers.Count; i++)
+                {
+                    BossDanger danger = dangers[i];
+                    float radius = danger.Radius - 64;
+                    if (radius > 0 && Vector3.DistanceSquared(point, danger.At) < radius * radius) return true;
+                }
+                for (int i = 0; i < bounds.Count; i++)
+                {
+                    BossDanger bound = bounds[i];
+                    if (Vector3.DistanceSquared(point, bound.At) > bound.Radius * bound.Radius) return true;
+                }
+                return false;
+            }
+        }
+
+        private PostGuard _postGuard;
+
+        // The same route snapshot serves every party. Do not rescan the region for each formation slot.
+        public PostGuard GuardForPosts()
+        {
+            if (!Hold || _target == null) return null;
+            if (_postGuard != null) return _postGuard;
+            List<BossDanger> dangers = UntargetedBossDangers();
+            List<BossDanger> bounds = new();
+            if (_regrouping)
+            {
+                string own = _target.GetType().Name, first = EpicEncounterTactics.For(_target)?.After;
+                var partners = _live.Where(n => n != _target && n.IsAlive && n.ObjectState == GameObject.eObjectState.Active &&
+                    (EpicEncounterTactics.For(n)?.After == own || first != null && n.GetType().Name == first));
+                foreach (GameNPC npc in partners.Prepend(_target).Concat(EpicEncounterTactics.LiveRequiredAdds(_target, _live)))
+                {
+                    Vector3 home = new(npc.SpawnPoint.X, npc.SpawnPoint.Y, npc.SpawnPoint.Z);
+                    float fromHome = Vector3.Distance(Destination, home);
+                    if (npc.Brain is StandardMobBrain { AggroRange: > 0 } brain)
+                        dangers.Add(new(npc.Name, home, Math.Min(fromHome, brain.AggroRange + UntargetedBossMargin)));
+
+                    // Preserve DR's per-encounter switches and its existing muster point. Where the
+                    // centre is already inside a spawn-bound fight, keep the party posts inside too.
+                    var rule = EpicEncounterTactics.AttackRules.FirstOrDefault(r => r.FromSpawn && r.Boss == npc.GetType().Name);
+                    if (rule != null && (string.IsNullOrEmpty(rule.Switch) || EpicEncounterMechanics.On(rule.Switch, rule.Boss)))
+                        bounds.Add(new(npc.Name, home, Math.Max(fromHome, rule.Radius - UntargetedBossMargin)));
+                }
+            }
+            return _postGuard = new PostGuard(dangers, bounds);
+        }
+
+        public static bool InBossDanger(Vector3 point, IEnumerable<BossDanger> dangers) =>
+            dangers.Any(d => Vector3.DistanceSquared(point, d.At) <= d.Radius * d.Radius);
+
+        /// <summary>
+        /// The first point along <paramref name="walk"/> (the path from the encounter's approach towards the raid's main body),
+        /// at least <paramref name="standOff"/> from the encounter and every <see cref="MusterSafeStep"/>, that lies outside
+        /// every danger; then <paramref name="fallback"/> (the main body) when that is safe; else null.
+        /// </summary>
+        public static Vector3? SafeMusterAlong(IReadOnlyList<Vector3> walk, Vector3 encounter, float standOff,
+            IReadOnlyList<BossDanger> dangers, Vector3? fallback, Func<Vector3, Vector3?> floor = null)
+        {
+            if (walk != null)
+                for (int i = 1; i < walk.Count; i++)
+                {
+                    Vector3 a = walk[i - 1], b = walk[i];
+                    float length = Vector3.Distance(a, b);
+                    int steps = Math.Max(1, (int)MathF.Ceiling(length / MusterSafeStep));
+                    for (int k = 0; k <= steps; k++)
+                    {
+                        Vector3 raw = Vector3.Lerp(a, b, k / (float)steps);
+                        if (Vector3.Distance(raw, encounter) < standOff) continue;
+                        Vector3 p = floor?.Invoke(raw) ?? raw;
+                        if (!InBossDanger(p, dangers)) return p;
+                    }
+                }
+            return fallback is Vector3 f && !InBossDanger(f, dangers) ? f : null;
+        }
+
+        /// <summary>
+        /// Every living boss in the dungeon other than the encounter mustered for (its own adds, the encounters it is linked
+        /// with and ground hazards are part of its fight) and its aggro sphere: at its spawn, and where it stands if elsewhere.
+        /// </summary>
+        private List<BossDanger> UntargetedBossDangers()
+        {
+            var dangers = new List<BossDanger>();
+            foreach (GameNPC npc in _live)
+            {
+                if (npc is not GameEpicBoss || npc == _target || !npc.IsAlive || npc.ObjectState != GameObject.eObjectState.Active ||
+                    npc.Realm != eRealm.None || (npc.Flags & (GameNPC.eFlags.PEACE | GameNPC.eFlags.CANTTARGET)) != 0 ||
+                    npc.Brain is not DOL.AI.Brain.StandardMobBrain { AggroRange: > 0 } brain || IsEncounterHazard(npc) ||
+                    EpicEncounterTactics.Covers(npc, _target, _live) || EpicEncounterTactics.IsRequiredAddOfLiveBoss(npc, _live))
+                    continue;
+                float radius = brain.AggroRange + UntargetedBossMargin;
+                var spawn = new Vector3(npc.SpawnPoint.X, npc.SpawnPoint.Y, npc.SpawnPoint.Z);
+                dangers.Add(new(npc.Name, spawn, radius));
+                var at = new Vector3(npc.X, npc.Y, npc.Z);
+                if (Vector3.DistanceSquared(at, spawn) > 64 * 64) dangers.Add(new(npc.Name, at, radius));
+            }
+            dangers.AddRange(RuleMusterDangers(_live));
+            return dangers;
+        }
+
+        /// <summary>
+        /// The spots a dungeon rule keeps musters from (EpicEncounterTactics.MusterDangersOf), the encounter mustered for
+        /// included: owner's PC, build 1dc66b6, 2026-11-15, the raid's muster for the Crypt Lord was 27,960,40,280, 115 from his
+        /// patrol and 194 from one of his court, and he and his court walked into it (wipes at 03:00 and 03:04).
+        /// </summary>
+        public static IEnumerable<BossDanger> RuleMusterDangers(IReadOnlyList<GameNPC> live)
+        {
+            foreach (GameNPC npc in live ?? [])
+                foreach ((Vector3 at, float radius) in EpicEncounterTactics.MusterDangersOf(npc, live))
+                    yield return new(npc.Name, at, radius);
+        }
+
+        /// <summary>
+        /// A muster is never placed in a living boss's aggro range (plus <see cref="UntargetedBossMargin"/>) unless it is the
+        /// encounter the raid musters for. Owner's PC, 2026-11-14 (build e3b8238): Tuscaran Glacier's muster for a hrimthursa
+        /// harrower went to 15025,50189, 76 units from Icelord Agmundr's spawn (aggro 600), after he had been set aside; 69
+        /// raiders gathered there and 80 died to him and 29 to his adds. Moved further back along the walk to the raid when
+        /// it lands in one; kept (with a warning) only when no point of the walk is safe.
+        /// </summary>
+        private Vector3 GuardMuster(Vector3 chosen, IReadOnlyList<Vector3> walk, Vector3 encounter, Func<Vector3, Vector3?> floor = null)
+        {
+            List<BossDanger> dangers = UntargetedBossDangers();
+            if (!InBossDanger(chosen, dangers)) return chosen;
+            string by = string.Join(",", dangers.Where(d => InBossDanger(chosen, [d])).Select(d => d.Name).Distinct());
+            Vector3? safe = SafeMusterAlong(walk, encounter, FinalMusterStandOff, dangers, null, floor);
+            if (safe is Vector3 moved)
+            {
+                log.Warn($"REALM_EXPEDITION_MUSTER_GUARDED region={_region} target=\"{_target?.Name}\" " +
+                         $"from={(int)chosen.X},{(int)chosen.Y},{(int)chosen.Z} to={(int)moved.X},{(int)moved.Y},{(int)moved.Z} " +
+                         $"reason=\"the muster was in the aggro range of {by}; moved back along the walk to the raid\"");
+                return moved;
+            }
+            log.Warn($"REALM_EXPEDITION_MUSTER_UNSAFE region={_region} target=\"{_target?.Name}\" at={(int)chosen.X},{(int)chosen.Y},{(int)chosen.Z} " +
+                     $"reason=\"in the aggro range of {by} and no point of the walk to the raid is clear of it\"");
+            return chosen;
         }
 
         public const long CallTargetAfterMilliseconds = 90_000;
@@ -1108,8 +1687,21 @@ namespace DOL.GS
         public static float WalkEstimate(Vector3 from, Vector3 to) =>
             Vector2.Distance(new(from.X, from.Y), new(to.X, to.Y)) + FloorChangeWeight * Math.Max(0f, MathF.Abs(to.Z - from.Z) - SameFloorBand);
 
+        /// <summary>How long the route waits for formed parties at its front before it goes on from the raid's main body.</summary>
+        public const long FormedPartiesWaitMilliseconds = 6 * 60_000;
+        /// <summary>After that wait a main body of this many will do (a party), instead of <see cref="MinimumRaidersAtTarget"/>.</summary>
+        public const int FormedWaitMinimumBody = 4;
+        private long _formedWaitSince, _formedWaitLast, _nextFormedWaitLog;
+        public const long FormedWaitGapMilliseconds = 30_000;
+
+        public static bool FormedWaitTooLong(long waitingSince, long now) =>
+            waitingSince > 0 && now - waitingSince >= FormedPartiesWaitMilliseconds;
+
         /// <summary>The living raider with the most living raiders within 1,000 units (the raid's main body).</summary>
-        private static bool TryRegroupFront(GameLiving[] inside, out Vector3 front)
+        private static bool TryRegroupFront(GameLiving[] inside, out Vector3 front) =>
+            TryRegroupFront(inside, out front, MinimumRaidersAtTarget);
+
+        private static bool TryRegroupFront(GameLiving[] inside, out Vector3 front, int minimum)
         {
             front = default;
             GameLiving best = null;
@@ -1119,7 +1711,7 @@ namespace DOL.GS
                 int count = inside.Count(p => p.IsWithinRadius(candidate, 1000));
                 if (count > bestCount) { best = candidate; bestCount = count; }
             }
-            if (best == null || bestCount < MinimumRaidersAtTarget) return false;
+            if (best == null || bestCount < minimum) return false;
             front = new(best.X, best.Y, best.Z);
             return true;
         }
@@ -1131,6 +1723,13 @@ namespace DOL.GS
         // (Nahemah's spawn moved off her unconnected dais onto the floor in front of it on 2026-10-13.)
         public const float DarknessFallsChainReach = 8_000f;
         public const int TargetPresenceRadius = 2_000;
+
+        /// <summary>A living player of <paramref name="realm"/> is in the fight with <paramref name="target"/>: its target, or
+        /// near it, in combat and targeting it (DR-608).</summary>
+        private static bool PlayerFighting(GameNPC target, eRealm realm) =>
+            target?.TargetObject is GamePlayer { IsAlive: true } held && held.Realm == realm ||
+            target != null && target.GetPlayersInRadius(TargetPresenceRadius).Any(p =>
+                p.IsAlive && p.Realm == realm && p.InCombat && p.TargetObject == target);
         public const int MinimumRaidersAtTarget = 8;
         public const long TargetAbsencePauseLimitMilliseconds = 20 * 60_000;
         public const float TargetApproachStepUnits = 300f;
@@ -1245,18 +1844,49 @@ namespace DOL.GS
             foreach (var npc in WorldMgr.GetRegion(_region)?.Objects.OfType<GameNPC>() ?? [])
                 if (_finalTypes.Contains(npc.GetType().Name) && (!_finals.TryGetValue(npc.GetType().Name, out var old) || old.IsAlive))
                     _finals[npc.GetType().Name] = npc;
-            if (_finalTypes.All(type => _finals.TryGetValue(type, out var boss) && !boss.IsAlive))
-            { Complete = true; Status = "Final encounter defeated"; }
+            if (FinalsDown())
+            { Complete = true; Status = IsGate ? "The way is clear" : "Final encounter defeated"; }
         }
 
         // Run 21 (2026-10-17): 70+ raiders fought Spindler Broodmother for over 30 minutes and nothing showed how she
         // fared. Once a minute: the current target's health, whether it is in combat, and the raiders around it.
         private long _nextTargetStatusLog;
 
+        /// <summary>How many raiders could not act (mesmerized, stunned) over the samples of one report (diagnostics;
+        /// pure). Play test duo29, 2026-11-10: in the second minute at Spindler Broodmother 25 of about 110 living raiders
+        /// hit her and 11 hit a newborn, with 87 targeting her; she mesmerizes everyone within 300 of a random raider for
+        /// 60 seconds every half minute, and nothing in the log counted it.</summary>
+        public struct ControlTally
+        {
+            public int Samples, MezzedPeak, MezzedSum, StunnedPeak;
+            public void Add(int mezzed, int stunned)
+            {
+                Samples++;
+                MezzedSum += mezzed;
+                if (mezzed > MezzedPeak) MezzedPeak = mezzed;
+                if (stunned > StunnedPeak) StunnedPeak = stunned;
+            }
+            public readonly int MezzedAverage => Samples == 0 ? 0 : (int)Math.Round(MezzedSum / (double)Samples);
+        }
+        /// <summary>The raid's mesmerized and stunned are counted this often while its target fights.</summary>
+        public const long ControlSampleMilliseconds = 5_000;
+        private ControlTally _control;
+        private long _nextControlSample;
+
         public void Advance(GameLiving[] participants, long now)
         {
             AdvanceCore(participants, now);
+            // Darkness Falls (1.2): the way the raid walked, for late members with no certified chain to their post.
+            if (_region == AutonomousDarknessFallsPolicy.RegionId && _objectives != null && !Complete && !Defeated)
+                AutonomousDarknessFallsRaidTrail.Observe(this, _realm, participants, Front, now);
+            if (!Complete && !Defeated) ObserveRouteDeaths(participants, now);
             GameNPC target = _target;
+            if (target != null && target.IsAlive && target.InCombat && now >= _nextControlSample)
+            {
+                _nextControlSample = now + ControlSampleMilliseconds;
+                _control.Add(participants.Count(p => p.IsAlive && p.CurrentRegionID == target.CurrentRegionID && p.IsMezzed),
+                    participants.Count(p => p.IsAlive && p.CurrentRegionID == target.CurrentRegionID && p.IsStunned));
+            }
             if (target != null && target.IsAlive && now >= _nextTargetStatusLog)
             {
                 _nextTargetStatusLog = now + 60_000;
@@ -1268,7 +1898,11 @@ namespace DOL.GS
                     .GroupBy(p => p.TargetObject.Name).OrderByDescending(g => g.Count()).Take(4).Select(g => $"{g.Key}:{g.Count()}"));
                 log.Info($"REALM_EXPEDITION_TARGET_STATUS region={_region} target=\"{target.Name}\" level={target.Level} " +
                          $"health={target.HealthPercent}% inCombat={target.InCombat} raidersWithin1000={near} targeting={onIt} " +
-                         $"at={target.X},{target.Y},{target.Z} spawnDistance={(int)target.GetDistanceTo(target.SpawnPoint)} busyWith=\"{busyWith}\"");
+                         $"at={target.X},{target.Y},{target.Z} spawnDistance={(int)target.GetDistanceTo(target.SpawnPoint)} busyWith=\"{busyWith}\" " +
+                         $"mezzedAvg={_control.MezzedAverage} mezzedPeak={_control.MezzedPeak} stunnedPeak={_control.StunnedPeak} samples={_control.Samples}");
+                _control = default;
+                // Where the raid's damage went in that minute, and what hurt it (diagnostics).
+                EpicFightLedger.Report(_region, target.Name, 60);
             }
             if (!Hold || Complete) { _holdSince = 0; return; }
             if (_holdSince == 0) { _holdSince = now; return; }
@@ -1281,6 +1915,76 @@ namespace DOL.GS
                      // Every raid dungeon (Krondon 2026-11-05: were Scurceol Hyrde's orbs alive, and why weren't they targets?).
                      (_region == 191 ? $" galladoria={DescribeLiveEncounters()}" : $" encounters={DescribeLiveEncounters()}") +
                      $" pinnedBy=\"{PinnedBy(participants)}\"");
+        }
+
+        /// <summary>Raid-wide deaths outside an attempt are judged over this window.</summary>
+        public const long RouteDeathWindowMilliseconds = 4 * 60_000;
+        /// <summary>A boss this close to where the raiders fell (their centre) is the one that killed them.</summary>
+        public const float RouteKillerRadius = 2_500f;
+        private readonly HashSet<GameLiving> _standingInside = new();
+        private readonly Queue<(long At, Vector3 Where)> _routeDeaths = new();
+
+        /// <summary>
+        /// Raiders falling outside an attempt (at a muster, on the walk) are the raid's wipe when, within
+        /// <see cref="RouteDeathWindowMilliseconds"/>, half of those inside fell and it was the raid's fight by PR #193's rule
+        /// (half the living raid was there, or half of it fell). <paramref name="standingInside"/>: raiders alive inside now;
+        /// <paramref name="livingRaid"/>: alive anywhere now.
+        /// </summary>
+        public static bool IsRouteWipe(int fallen, int standingInside, int livingRaid) =>
+            IsWipe(standingInside + fallen, fallen, 100, 100, livingRaid + fallen);
+
+        /// <summary>
+        /// Owner's PC, 2026-11-14 (build e3b8238): Icelord Agmundr, set aside after a stalled muster, killed 80 raiders at the
+        /// harrower's muster beside his spawn in two minutes, and nothing scored it: no attempt was open, so the raid ended on
+        /// the stall clock with "wipes=1". Deaths of raiders inside while no attempt is open are now counted; a raid-wide
+        /// loss to a boss (the living boss in combat nearest to where they fell) is a wipe at that boss, with its regroup and
+        /// Special Forces call, and a second one defeats the raid as any second wipe does.
+        /// </summary>
+        private void ObserveRouteDeaths(GameLiving[] participants, long now)
+        {
+            foreach (GameLiving p in _standingInside)
+                if (!p.IsAlive && !_musterEngaged) _routeDeaths.Enqueue((now, new Vector3(p.X, p.Y, p.Z)));
+            _standingInside.Clear();
+            foreach (GameLiving p in participants)
+                if (p.IsAlive && p.CurrentRegionID == _region) _standingInside.Add(p);
+            while (_routeDeaths.Count > 0 && now - _routeDeaths.Peek().At > RouteDeathWindowMilliseconds) _routeDeaths.Dequeue();
+            if (_musterEngaged) { _routeDeaths.Clear(); return; }
+            int fallen = _routeDeaths.Count;
+            if (fallen < MinimumRaidersAtTarget) return;
+            int livingRaid = participants.Count(p => p.IsAlive);
+            if (!IsRouteWipe(fallen, _standingInside.Count, livingRaid)) return;
+            Vector3 centre = default;
+            foreach (var d in _routeDeaths) centre += d.Where;
+            centre /= fallen;
+            GameNPC killer = _live.OfType<GameEpicBoss>()
+                .Where(n => n.IsAlive && n.InCombat && n.Realm == eRealm.None && n.CurrentRegionID == _region &&
+                            Vector3.Distance(new Vector3(n.X, n.Y, n.Z), centre) <= RouteKillerRadius)
+                .OrderBy(n => Vector3.DistanceSquared(new Vector3(n.X, n.Y, n.Z), centre)).FirstOrDefault();
+            _routeDeaths.Clear();
+            if (killer == null)
+            {
+                log.Warn($"REALM_EXPEDITION_ROUTE_LOSSES region={_region} fallen={fallen} inside={_standingInside.Count} raid={livingRaid} " +
+                         $"at={(int)centre.X},{(int)centre.Y},{(int)centre.Z} target=\"{TargetName}\" " +
+                         $"reason=\"half the raid inside fell outside an attempt and no boss was fighting there; no attempt used\"");
+                return;
+            }
+            int failures = _failedAttempts[killer.Name] = FailedAttempts(killer.Name) + 1;
+            _wipes.Enqueue((killer.Name, failures, _standingInside.Count + fallen, fallen));
+            log.Warn($"REALM_EXPEDITION_WIPE region={_region} target=\"{killer.Name}\" level={killer.Level} failures={failures} " +
+                     $"of={MaximumFailedAttempts} engaged={_standingInside.Count + fallen} fallen={fallen} health={killer.HealthPercent} " +
+                     $"lowest={killer.HealthPercent} how=\"raid-wide deaths outside an attempt\" raidTarget=\"{TargetName}\" " +
+                     $"at={(int)centre.X},{(int)centre.Y},{(int)centre.Z}");
+            if (failures >= MaximumFailedAttempts)
+            {
+                DefeatedAt = killer.Name;
+                Hold = true;
+                Status = $"Defeated at {killer.Name}";
+                return;
+            }
+            _regrouping = true;
+            _retryArmed = true;
+            _regroupSince = _musterSince = now;
+            _targetProgressTick = now;
         }
 
         /// <summary>The raid's main body (the leader with most raiders within 1,000), or "-" when it has none.</summary>
@@ -1342,6 +2046,51 @@ namespace DOL.GS
 
         /// <summary>The current target's tactic sends the raid to another encounter (EpicEncounterTactics): a required add
         /// of the boss, or the boss an encounter dies with. Logged as REALM_EXPEDITION_TACTIC for the run reports.</summary>
+        private long _nextTrailGateCheck;
+        public const long TrailGateCheckMilliseconds = 60_000;
+
+        /// <summary>
+        /// Darkness Falls (1.2, build 4): an epic monster the raid has killed that is alive again on the raid's own trail
+        /// (AutonomousDarknessFallsRaidTrail, the way every late member, return wave and Special Force walks) is the raid's
+        /// next target while it is not fighting,
+        /// so the raid clears it with a muster instead of its late members meeting it a few at a time. Owner's PC,
+        /// 2026-11-14 (build e3b8238): Gatekeeper Dommel (level 65, aggro 500, 40-minute respawn) at the central crossing
+        /// 39793,32004 killed 108 Hibernian raiders in seven batches (08:11, 10:04, 11:09, 11:18, 12:06, 12:47, 13:05),
+        /// each after he had come back behind the raid, all at his own spot while the raid's target was High Lord Oro or
+        /// Legion. The epic-respawn hold (RealmRaidRouteGate.HoldEpicRespawn) now keeps him down once the raid has killed
+        /// him; this covers one that came back anyway (a respawn under ten minutes, or the hold switched off). True when
+        /// the raid turned on one this turn.
+        /// </summary>
+        private bool TrailGate(GameNPC[] live, GameLiving[] participants, long now)
+        {
+            if (_region != AutonomousDarknessFallsPolicy.RegionId || _realm == eRealm.None || !RealmRaidRouteGate.On ||
+                now < _nextTrailGateCheck || _target?.InCombat == true) return false;
+            _nextTrailGateCheck = now + TrailGateCheckMilliseconds;
+            if (!AutonomousDarknessFallsRaidTrail.TryPoints(_realm, out Vector3[] trail)) return false;
+            GameNPC gate = null;
+            foreach (GameNPC npc in live)
+            {
+                // Only one the raid has already killed (it came back behind the raid): a monster alive since before the raid
+                // came stood where the lead raider walked and was answered then, or it is not on the walk.
+                if (npc == _target || npc is not IGameEpicNpc || !_clearedNames.Contains(npc.Name) || !npc.IsAlive || npc.InCombat ||
+                    npc.ObjectState != GameObject.eObjectState.Active || npc.Realm != eRealm.None ||
+                    (npc.Flags & (GameNPC.eFlags.PEACE | GameNPC.eFlags.CANTTARGET)) != 0 ||
+                    npc.Brain is not StandardMobBrain { AggroRange: > 0 } brain ||
+                    _finalTypes.Contains(npc.GetType().Name) || IsEncounterHazard(npc) ||
+                    EpicEncounterTactics.IsRequiredAddOfLiveBoss(npc, live) || _routeRetry.GetValueOrDefault(npc) > now)
+                    continue;
+                if (!RealmRaidRouteGate.Blocks(trail, new Vector3(npc.X, npc.Y, npc.Z), brain.AggroRange)) continue;
+                gate = npc;
+                break;
+            }
+            if (gate == null) return false;
+            log.Warn($"REALM_EXPEDITION_TRAIL_GATE region={_region} target=\"{gate.Name}\" level={gate.Level} at={gate.X},{gate.Y},{gate.Z} " +
+                     $"aggro={((StandardMobBrain)gate.Brain).AggroRange} trail={trail.Length} from=\"{TargetName}\" " +
+                     $"reason=\"a living epic stands on the raid's trail; the raid clears it before its late members walk past it\"");
+            TurnOn(gate, participants, now, "it stands on the raid's trail, where late members walk");
+            return true;
+        }
+
         private void TurnOn(GameNPC attacking, GameLiving[] participants, long now, string reason)
         {
             bool resolved = TryEncounterApproach(attacking, participants, out Vector3 approach);
@@ -1446,12 +2195,32 @@ namespace DOL.GS
             if (_target == boss || EpicEncounterTactics.RequiredAddOwner(_target, _live ?? []) == boss) _target = null;
         }
 
+        /// <summary>
+        /// Darkness Falls (1.2): once the raid musters for its final encounter, an objective out of combat that is far from
+        /// the front (one that respawned or came up since) is left (AutonomousDarknessFallsRaidRoute.LeavesForFinal).
+        /// Hibernia's raid, 2026-11-14: Prince Asmoien came up while it mustered for Legion and High Lord Oro's copy respawned;
+        /// it walked to both and back (10:39-11:30) and was then still mustering at 13:09.
+        /// </summary>
+        private bool LeftForTheFinal(GameNPC n, long now)
+        {
+            if (_region != AutonomousDarknessFallsPolicy.RegionId || _objectives == null || _finalTypes.Contains(n.GetType().Name) ||
+                !RealmRaidNeutralEvents.IsObjective(_objectives, n.Name)) return false;
+            if (!AutonomousDarknessFallsRaidRoute.LeavesForFinal(_finalMusterSince > 0, n.InCombat,
+                    WalkEstimate(Front, new Vector3(n.X, n.Y, n.Z)))) return false;
+            if (_lateObjectivesLogged.Add(n))
+                log.Info($"REALM_EXPEDITION_LATE_OBJECTIVE_LEFT region={_region} target=\"{n.Name}\" at={n.X},{n.Y},{n.Z} " +
+                         $"front={(int)Front.X},{(int)Front.Y},{(int)Front.Z} reason=\"the raid musters for its final; it came up since\"");
+            return true;
+        }
+
         private void AdvanceCore(GameLiving[] participants, long now)
         {
+            _postGuard = null;
             if (Complete || Defeated) return;
             if (_routeStartTick == 0) _routeStartTick = now;
             GameNPC[] live = WorldMgr.GetRegion(_region)?.Objects.OfType<GameNPC>().ToArray() ?? [];
             _live = live;
+            EpicFightLedger.Watch(_region, now);
             // Raiders step out of a ground hazard and no battle post goes in one (EpicEncounterTactics.ObserveHazards).
             EpicEncounterTactics.ObserveHazards(live);
             foreach (GameNPC stale in _routeRetry.Keys.Where(n => !n.IsAlive || n.ObjectState != GameObject.eObjectState.Active).ToArray())
@@ -1467,8 +2236,8 @@ namespace DOL.GS
                 if (_target is IGameEpicNpc) _clearedNames.Add(_target.Name);
                 _target = null;
             }
-            bool finalDeaths = _finalTypes.All(type => _finals.TryGetValue(type, out var boss) && !boss.IsAlive);
-            if (finalDeaths) { Complete = true; Status = "Final encounter defeated"; return; }
+            if (FinalsDown()) { Complete = true; Status = IsGate ? "The way is clear" : "Final encounter defeated"; return; }
+            if (TrailGate(live, participants, now)) return;
             if (_target?.IsAlive == true && _target.ObjectState == GameObject.eObjectState.Active &&
                 EpicEncounterTactics.RouteTarget(_target, live, Front, out string tacticReason) is { } tacticTarget && tacticTarget != _target)
             {
@@ -1507,7 +2276,12 @@ namespace DOL.GS
                     .Select(p => (float)p.GetDistanceTo(_target)).DefaultIfEmpty(float.MaxValue).Min();
                 if (closest < _targetClosest - TargetApproachStepUnits) { _targetClosest = closest; _targetApproachTick = now; }
                 bool approaching = now - _targetApproachTick < TargetApproachStallMilliseconds;
-                if (near < MinimumRaidersAtTarget && (now - _targetStartTick < TargetAbsencePauseLimitMilliseconds || approaching))
+                // One of a boss's adds that die in order (Scurceol Hyrde's orbs): the whole raid commits to it, so the clock
+                // waits for a third of the raiders inside to stand near it, not only for a party (RequiredAddMusterShort).
+                GameNPC orderedOwner = OrderedAddOwner(_target, live);
+                int insideNow = orderedOwner == null ? 0 : participants.Count(p => p.IsAlive && p.CurrentRegionID == _region);
+                if ((near < MinimumRaidersAtTarget || orderedOwner != null && RequiredAddMusterShort(near, insideNow)) &&
+                    (now - _targetStartTick < TargetAbsencePauseLimitMilliseconds || approaching))
                     _targetProgressTick = Math.Max(_targetProgressTick, now - 1_000);
                 // A tethered boss outside its tether is immune while the raid leads it home: not a stall.
                 if (_target is GameNPC tethered && (AutonomousTetherReset.IsOutOfTether(tethered) || EpicEncounterTactics.OutsideHome(tethered)))
@@ -1521,6 +2295,9 @@ namespace DOL.GS
                 if (!_target.InCombat && HostileEncounter(live, participants) is { } hostile)
                 {
                     GameNPC attacker = EpicEncounterTactics.RouteTarget(hostile, live, Front, out string hostileTactic);
+                    // Never a switch to the target itself: the monster fighting the raid is answered (PC log e3b8238: "Crypt
+                    // Lord -> Crypt Lord" every 10 s while his dark lights killed the raid).
+                    if (attacker == _target) attacker = hostile;
                     if (attacker != hostile)
                         log.Info($"REALM_EXPEDITION_TACTIC region={_region} encounter=\"{hostile.Name}\" fights=\"{attacker.Name}\" " +
                                  $"reason=\"{hostileTactic}\" tactic={EpicEncounterTactics.For(hostile)?.Encounter}");
@@ -1564,6 +2341,17 @@ namespace DOL.GS
                 {
                     CallTarget(participants, now);
                     Hold = false; Status = $"Clearing {_target.Name} ({_target.HealthPercent}%)"; return;
+                }
+                // An add of a boss whose adds die in order is never swapped for the next one (each swap moved the raid's
+                // stand): the boss's whole fight is set aside, and the raid comes back to this same add (RequiredAddStays).
+                if (RequiredAddStays(orderedOwner != null))
+                {
+                    log.Warn($"REALM_EXPEDITION_TARGET_SKIPPED region={_region} target=\"{_target.Name}\" at={_target.X},{_target.Y},{_target.Z} " +
+                             $"health={_target.HealthPercent} front={(int)Front.X},{(int)Front.Y},{(int)Front.Z} near={near} inside={insideNow} " +
+                             $"encounter=\"{orderedOwner.Name}\" reason=\"no damage for five minutes with the raid at it; its encounter is set " +
+                             $"aside and the raid comes back to this add, not the next one\"");
+                    SetTacticAside(orderedOwner, $"no damage to {_target.Name} for five minutes ({near} raiders near it)", now);
+                    return;
                 }
                 log.Warn($"REALM_EXPEDITION_TARGET_SKIPPED region={_region} target=\"{_target.Name}\" at={_target.X},{_target.Y},{_target.Z} " +
                          $"health={_target.HealthPercent} front={(int)Front.X},{(int)Front.Y},{(int)Front.Z} near={near} reason=\"no damage for five minutes\"");
@@ -1613,12 +2401,51 @@ namespace DOL.GS
             }
             else _frontAbsentSince = 0;
             if (inside.Length < 8 || !atFront)
-            { Hold = true; Destination = Front; Status = "Waiting for formed parties inside"; return; }
+            {
+                // One unbroken wait: a pulse that went elsewhere in between (a target, a fight) starts it again.
+                if (_formedWaitSince == 0 || now - _formedWaitLast > FormedWaitGapMilliseconds) _formedWaitSince = now;
+                _formedWaitLast = now;
+                // Bounded (owner's PC, 2026-11-14, build e3b8238): Tuscaran Glacier held "Waiting for formed parties inside"
+                // from 07:45 to 07:57 with 83 raiders inside and none at the front, because the three-minute regroup above
+                // starts again whenever someone gets a little closer. After the limit the front moves to the raid's main body
+                // (any party's worth there), and the route goes on from where the raid stands.
+                if (FormedWaitTooLong(_formedWaitSince, now) && inside.Length >= MinimumRaidersAtTarget &&
+                    TryRegroupFront(inside, out Vector3 body, FormedWaitMinimumBody))
+                {
+                    log.Warn($"REALM_EXPEDITION_FRONT_REGROUP region={_region} from={(int)Front.X},{(int)Front.Y},{(int)Front.Z} " +
+                             $"to={(int)body.X},{(int)body.Y},{(int)body.Z} inside={inside.Length} " +
+                             $"reason=\"waited {(now - _formedWaitSince) / 60_000} minutes for formed parties at the front; the route goes on from the main body\"");
+                    Front = Destination = body;
+                    _frontAbsentSince = 0;
+                    _formedWaitSince = 0;
+                }
+                else
+                {
+                    if (FormedWaitTooLong(_formedWaitSince, now) && now >= _nextFormedWaitLog)
+                    {
+                        _nextFormedWaitLog = now + FormedPartiesWaitMilliseconds;
+                        int living = participants.Count(p => p.IsAlive);
+                        log.Warn($"REALM_EXPEDITION_FORMED_WAIT region={_region} minutes={(now - _formedWaitSince) / 60_000} inside={inside.Length} " +
+                                 $"living={living} outside={participants.Count(p => p.IsAlive && p.CurrentRegionID != _region)} " +
+                                 $"front={(int)Front.X},{(int)Front.Y},{(int)Front.Z} " +
+                                 $"reason=\"too few raiders inside to go on; the rest are outside or on their way back\"");
+                    }
+                    Hold = true; Destination = Front; Status = "Waiting for formed parties inside"; return;
+                }
+            }
+            _formedWaitSince = 0;
             var nav = PathfindingProvider.Instance;
             Zone zone = WorldMgr.GetRegion(_region)?.GetZone((int)Front.X, (int)Front.Y);
             if (zone == null || !nav.IsAvailable || !nav.HasNavmesh(zone))
             { Hold = true; Status = "Blocked: dungeon navigation unavailable"; return; }
             GameNPC[] encounters = live.Where(n => n is IGameEpicNpc && n.IsAlive && n.ObjectState == GameObject.eObjectState.Active).ToArray();
+            // Monsters that would join a boss's fight (EpicEncounterTactics.ClearFirst: Spindler Broodmother's adult spindlers)
+            // are killed before that boss: each is a target although another of its name is already dead, and although a play
+            // test's focus names only the boss.
+            Dictionary<GameNPC, GameNPC> clearFirst = live.Select(n => (Add: n, Boss: EpicEncounterTactics.ClearFirstOwner(n, live)))
+                .Where(pair => pair.Boss != null).ToDictionary(pair => pair.Add, pair => pair.Boss);
+            // The first hour's sweep clears again what came back on the raid's walk back to the front (SweepTarget).
+            Vector3[] walkBack = _objectives == null && now - _routeStartTick < EpicTrashPhaseMilliseconds ? WalkBack(nav) : null;
             GameNPC[] candidates = live.Where(n => n.IsAlive && n.ObjectState == GameObject.eObjectState.Active && n.Realm == eRealm.None &&
                 n.Level > 0 && n is not GameBot && n is not GameSummonedPet && n.Brain is not IControlledBrain &&
                 n is not GameMerchant && n is not GameTrainer && n is not GameTeleporter && n is not GameTaxi &&
@@ -1628,7 +2455,12 @@ namespace DOL.GS
                 // Hibernian raid stood four minutes by a "grogan" in Galladoria that none of it could attack (run 22).
                 n.TempProperties.GetProperty<bool>(AutonomousPetSupport.SyntheticCharmPetProperty) != true &&
                 !IsEncounterHazard(n) &&
-                !(n is IGameEpicNpc && _clearedNames.Contains(n.Name) && !_finalTypes.Contains(n.GetType().Name)) &&
+                // An objective raid's cleared objective is done by name, whatever its class: High Lord Oro's copies share his
+                // name and are no epic NPCs, so a respawned copy was taken for the objective again (Hibernia's Darkness Falls
+                // raid, 2026-11-14: "High Lord Oro" three times, each a walk of the whole raid back down).
+                !((n is IGameEpicNpc || _objectives != null && RealmRaidNeutralEvents.IsObjective(_objectives, n.Name)) &&
+                  _clearedNames.Contains(n.Name) && !_finalTypes.Contains(n.GetType().Name) && !clearFirst.ContainsKey(n)) &&
+                !LeftForTheFinal(n, now) &&
                 // A neutral expedition goes for its named encounters only; monsters on the way are
                 // fought when they attack (Darkness Falls holds 2,465 spawns).
                 // A play test's focus leaves out the other named encounters (and the final, unless named) while they are out of
@@ -1636,13 +2468,47 @@ namespace DOL.GS
                 // fighting the entrance's monsters and never reaching the horsemen's room), and a named that fights the raid is
                 // fought (the Host killed 159 raiders on the way up while the focus left him out, 2026-11-07).
                 !(Focus != null && (n is IGameEpicNpc || _finalTypes.Contains(n.GetType().Name)) && !n.InCombat &&
-                  !InFocus(Focus, n.Name, n.GetType().Name)) &&
-                (_objectives == null ? now - _routeStartTick < EpicTrashPhaseMilliseconds || n is IGameEpicNpc || _finalTypes.Contains(n.GetType().Name) ||
-                        IsEncounterAdd(n, Front, encounters)
-                    : RealmRaidNeutralEvents.IsObjective(_objectives, n.Name)))
+                  !InFocus(Focus, n.Name, n.GetType().Name) &&
+                  !(clearFirst.TryGetValue(n, out GameNPC focusBoss) && InFocus(Focus, focusBoss.Name, focusBoss.GetType().Name))) &&
+                // The first hour's sweep never clears a monster that came back since the route began, unless it stands on
+                // (or within its aggro of) the walk back from the way in to the front (SweepTarget).
+                (_objectives == null ? SweepTarget(now, _routeStartTick, n.SpawnTick, walkBack, new(n.X, n.Y, n.Z),
+                        n.Brain is StandardMobBrain { AggroRange: var aggro } ? aggro : 0) || n is IGameEpicNpc || _finalTypes.Contains(n.GetType().Name) ||
+                        IsEncounterAdd(n, Front, encounters) || clearFirst.ContainsKey(n)
+                    // A monster that would join an objective's fight (High Lord Baln's wing) is killed first in an objective
+                    // raid too: without it among the targets the objective waited for it for ever.
+                    : RealmRaidNeutralEvents.IsObjective(_objectives, n.Name) || clearFirst.ContainsKey(n)))
                 .OrderBy(n => _finalTypes.Contains(n.GetType().Name) ? 1 : 0)
-                .ThenBy(n => IsEncounterAdd(n, Front, encounters) ? 0 : 1)
+                // An objective raid takes a boss's clear-first monsters in its walk order (they stand by the boss), not before
+                // everything else: High Lord Baln's Dukes would have drawn the Darkness Falls raid straight to his wing.
+                .ThenBy(n => IsEncounterAdd(n, Front, encounters) || _objectives == null && clearFirst.ContainsKey(n) ? 0 : 1)
                 .ThenBy(n => WalkEstimate(Front, new(n.X, n.Y, n.Z))).ToArray();
+            // Once a minute while the sweep runs: the monsters it left out because they came back (SweepTarget).
+            if (_objectives == null && now >= _nextRespawnsLeftLog && now - _routeStartTick < EpicTrashPhaseMilliseconds)
+            {
+                _nextRespawnsLeftLog = now + 60_000;
+                var picked = candidates.ToHashSet();
+                GameNPC[] back = live.Where(n => n.IsAlive && n.ObjectState == GameObject.eObjectState.Active && n.Realm == eRealm.None &&
+                        n is not IGameEpicNpc && n is not GameBot && n is not GameSummonedPet && !picked.Contains(n) &&
+                        RespawnedSinceRouteStart(n.SpawnTick, _routeStartTick))
+                    .OrderBy(n => WalkEstimate(Front, new(n.X, n.Y, n.Z))).ToArray();
+                // Came back too but still targets: on the walk back, or a clear-first monster or an encounter add.
+                int onWalk = candidates.Count(n => n is not IGameEpicNpc && RespawnedSinceRouteStart(n.SpawnTick, _routeStartTick));
+                if (back.Length > 0)
+                    log.Info($"REALM_EXPEDITION_RESPAWNS_LEFT region={_region} left={back.Length} nearest=\"{back[0].Name}\" " +
+                             $"at={back[0].X},{back[0].Y},{back[0].Z} candidates={candidates.Length} keptRespawned={onWalk} " +
+                             $"walk={walkBack?.Length ?? 0} " +
+                             $"reason=\"came back since the route began, off the walk from the way in to the front; the first-hour sweep does not clear them again (fought if they attack)\"");
+            }
+            // A gate whose bosses can't be taken as targets (gone, or no longer attackable) has nothing left to fight: the
+            // raid goes on to its own dungeon instead of waiting at the way out.
+            if (IsGate && candidates.Length == 0 && !Blocked)
+            {
+                Blocked = true;
+                log.Warn($"REALM_EXPEDITION_ROUTE_GATE_EMPTY region={_region} gates=\"{string.Join(",", Gates.Select(g => g.Name))}\" " +
+                         $"reason=\"no boss of the gate is a target; the raid goes on\"");
+                return;
+            }
             // Probe from the front and from where the parties actually stand, near or far:
             // Tuscaran's front once sat on a pad under the floor its parties stood on.
             Vector3[] anchors = DistinctAnchors(Front, inside
@@ -1660,6 +2526,20 @@ namespace DOL.GS
                 GameNPC npc = candidates[_probeCursor % candidates.Length];
                 _probeCursor = (_probeCursor + 1) % candidates.Length;
                 if (_routeRetry.GetValueOrDefault(npc) > now) continue;
+                // Not now by its tactic (the Crypt Lord's patrol near this court monster, the Host off his ambush, a perched
+                // flyer): another target is taken meanwhile (EpicEncounterTactics.PullWait).
+                if (HeldByTactic(npc, live, now) != null) continue;
+                // A boss waits while a monster that would join its fight can still be killed first (unless it is fighting already).
+                if (!npc.InCombat && clearFirst.Any(pair => pair.Value == npc && _routeRetry.GetValueOrDefault(pair.Key) <= now))
+                {
+                    if (now >= _nextClearFirstLog)
+                    {
+                        _nextClearFirstLog = now + 60_000;
+                        log.Info($"REALM_EXPEDITION_CLEAR_FIRST region={_region} boss=\"{npc.Name}\" left={clearFirst.Count(pair => pair.Value == npc)} " +
+                                 $"names=\"{string.Join(",", clearFirst.Where(pair => pair.Value == npc).Select(pair => pair.Key.Name).Distinct())}\"");
+                    }
+                    continue;
+                }
                 // A boss shielded by its adds, or one that dies with another, is fought through its tactic (EpicEncounterTactics).
                 if (EpicEncounterTactics.RouteTarget(npc, live, Front, out string candidateTactic) is { } tactical && tactical != npc)
                 {
@@ -1736,6 +2616,16 @@ namespace DOL.GS
                 // fights; skipped, it never died, and Olcasgean wakes only when all four primals are dead).
                 if (IsOutOfRangedReach(npc.Flags, npc.Z, (int)approach.Z))
                 { _routeRetry[npc] = now + BlockedTargetRetryMilliseconds; continue; }
+                // Never a target behind a living boss's barrier (Easmarach's falls): the walk there ends in the barrier's push,
+                // again and again (owner's PC, 2026-11-15). One the dungeon rule did not turn into the boss (it fights already)
+                // waits until the barrier is down; the boss itself is a target in front of it.
+                if (EpicEncounterTactics.BehindLiveBarrier(_region, approach, live) || EpicEncounterTactics.BehindLiveBarrier(_region, raw, live))
+                {
+                    log.Info($"REALM_EXPEDITION_BARRED region={_region} target=\"{npc.Name}\" at={(int)raw.X},{(int)raw.Y},{(int)raw.Z} " +
+                             $"reason=\"behind a living boss's barrier; fought once it is down\"");
+                    _routeRetry[npc] = now + 60_000;
+                    continue;
+                }
                 _target = npc; Front = Destination = approach; TargetName = npc.Name; TargetLevel = npc.Level;
                 _targetProgressTick = _targetStartTick = now; _targetLowestHealth = _targetLastHealth = npc.Health;
                 _targetClosest = float.MaxValue; _targetApproachTick = now;
@@ -1759,7 +2649,9 @@ namespace DOL.GS
             _blockedSince = 0;
             // The encounter controller must see a real party at its native trigger.
             // Waiting through dialogue/phase timers is not an empty-camp failure.
-            if (AutonomousZonePointApproach.TryResolve(nav, zone, Front, _trigger, 220, out Vector3 trigger))
+            // Not while the trigger lies behind a living boss's barrier (Galladoria's bridge, past Easmarach's falls).
+            if (!EpicEncounterTactics.BehindLiveBarrier(_region, _trigger, live) &&
+                AutonomousZonePointApproach.TryResolve(nav, zone, Front, _trigger, 220, out Vector3 trigger))
                 Front = Destination = trigger;
             TargetName = "Final encounter staging";
             Status = candidates.Length == 0 ? "Waiting for the next scripted encounter phase" :

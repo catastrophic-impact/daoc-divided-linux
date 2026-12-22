@@ -57,18 +57,13 @@ public static class AutonomousBotGuildEconomy
         return total;
     }
 
-    /// <summary>
-    /// Merit points for reaching a realm level (GuildEvents.RealmRankUp's formula, realm level = 10 x (rank - 1) + level):
-    /// (3 x (rank - 1))^2 for each realm level above RR2L0 except the round ranks RR2-RR5 (L0), which earn none.
-    /// </summary>
+    /// <summary>Players and autonomous bots earn the same guild merit at each realm rank.</summary>
     public static int MeritForRealmLevel(int realmLevel)
     {
-        int rankAboveOne = realmLevel / 10;
-        bool counts = realmLevel % 10 == 0 ? realmLevel > 45 : realmLevel > 10;
-        return counts ? 9 * rankAboveOne * rankAboveOne : 0;
+        return GuildEventHandler.MeritForRealmLevel(realmLevel);
     }
 
-    /// <summary>Merit points for going from one realm level to another, one award per realm level gained.</summary>
+    /// <summary>Include each rank crossed by a single realm point award.</summary>
     public static long MeritForRealmLevels(int fromRealmLevel, int toRealmLevel)
     {
         long total = 0;
@@ -201,7 +196,7 @@ public static class AutonomousBotGuildEconomy
             Notices.Add(guild.GuildID, bot.Name, merit);
     }
 
-    /// <summary>Called by GameBot when its realm level rises; earns the guild the realm rank merit points of each level gained.</summary>
+    /// <summary>GameBot awards guild merit for each new realm rank.</summary>
     public static void OnBotRealmLevelsGained(GameBot bot, int previousRealmLevel)
     {
         Guild guild = EconomyGuildOf(bot);

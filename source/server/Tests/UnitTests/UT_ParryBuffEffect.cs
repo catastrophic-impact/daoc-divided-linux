@@ -22,5 +22,15 @@ namespace DOL.UnitTests
             var spell = new Spell(new DbSpell { SpellID = 1, Type = "SavageParryBuff", Target = "Self", Value = 10, Duration = 30 }, 20);
             Assert.That(EffectHelper.GetEffectFromSpell(spell), Is.EqualTo(eEffect.SavageBuff));
         }
+
+        [Test]
+        public void SavageBuffsRefreshTheCharacterSheet()
+        {
+            // DR-573: Ignore Attacks raised the resists but the sheet never showed it.
+            EffectHelper.PlayerUpdate update = EffectHelper.GetPlayerUpdateFromEffect(eEffect.SavageBuff);
+            Assert.That(update.HasFlag(EffectHelper.PlayerUpdate.Resists), Is.True);
+            Assert.That(update.HasFlag(EffectHelper.PlayerUpdate.Stats), Is.True);
+            Assert.That(update.HasFlag(EffectHelper.PlayerUpdate.WeaponArmor), Is.True);
+        }
     }
 }

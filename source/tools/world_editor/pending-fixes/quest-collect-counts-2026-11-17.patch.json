@@ -1,0 +1,1141 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-17T19:09:56.116568+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "DataQuest",
+   "key": 20010,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_damp_skeleton_bone|cq_potion_of_healing"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_damp_skeleton_bone;2|cq_potion_of_healing"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20040,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_metal_sphere||cq_brishene_s_pendant|cq_brishene_s_report|"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_metal_sphere;2||cq_brishene_s_pendant|cq_brishene_s_report|"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20059,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_seed_pouch"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_seed_pouch;2"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20096,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||cq_bear_claw"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||cq_bear_claw;5"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20099,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||||cq_tawny_lynx_pelt"
+   },
+   "after": {
+    "CollectItemTemplate": "||||||cq_tawny_lynx_pelt;5"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20104,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||cq_sjora_ear"
+   },
+   "after": {
+    "CollectItemTemplate": "||||cq_sjora_ear;3"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20109,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_tomte_bracer"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_tomte_bracer;3"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20143,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||cq_map_piece||cq_eye_of_griffon_frostwing|"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||cq_map_piece;5||cq_eye_of_griffon_frostwing|"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20309,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||cq_spraggoncle_cloak|cq_note_for_reidie|cq_dye"
+   },
+   "after": {
+    "CollectItemTemplate": "||||cq_spraggoncle_cloak;4|cq_note_for_reidie|cq_dye"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20310,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||cq_river_beetle_drone_carapace|||||||cq_boss_s_corpse|cq_blackthorn_leaves|"
+   },
+   "after": {
+    "CollectItemTemplate": "||cq_river_beetle_drone_carapace;2|||||||cq_boss_s_corpse|cq_blackthorn_leaves|"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20645,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_vial_of_sea_slime||cq_vial_of_inishail_fly_venom||cq_vial_of_tidal_mongrel_saliva"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_vial_of_sea_slime;3||cq_vial_of_inishail_fly_venom||cq_vial_of_tidal_mongrel_saliva"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20646,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_vial_of_sea_slime||cq_vial_of_inishail_fly_venom||cq_vial_of_tidal_mongrel_saliva"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_vial_of_sea_slime;3||cq_vial_of_inishail_fly_venom||cq_vial_of_tidal_mongrel_saliva"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20647,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_vial_of_sea_slime||cq_vial_of_inishail_fly_venom||cq_vial_of_tidal_mongrel_saliva"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_vial_of_sea_slime;3||cq_vial_of_inishail_fly_venom||cq_vial_of_tidal_mongrel_saliva"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20648,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_vial_of_sea_slime||cq_vial_of_inishail_fly_venom||cq_vial_of_tidal_mongrel_saliva"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_vial_of_sea_slime;3||cq_vial_of_inishail_fly_venom||cq_vial_of_tidal_mongrel_saliva"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20649,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_vial_of_sea_slime||cq_vial_of_inishail_fly_venom||cq_vial_of_tidal_mongrel_saliva"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_vial_of_sea_slime;3||cq_vial_of_inishail_fly_venom||cq_vial_of_tidal_mongrel_saliva"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20819,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||||||||cq_bit_of_mud"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||||||||cq_bit_of_mud;10"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20820,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail;10"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20821,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail;10"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20822,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail;10"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20823,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail;10"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20824,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail;10"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20825,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail;10"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20826,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail;10"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20827,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail;10"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20828,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail;10"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20829,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail;10"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20830,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail;10"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20831,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail;10"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20832,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||||||||cq_rat_tail;10"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20833,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||cq_bantam_shrouder_tentacle||"
+   },
+   "after": {
+    "CollectItemTemplate": "||||cq_bantam_shrouder_tentacle;3||"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20834,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||cq_tangleweed||"
+   },
+   "after": {
+    "CollectItemTemplate": "||||cq_tangleweed;2||"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20852,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar|cq_pouch_for_niara|cq_note_for_anraoi"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar;2|cq_pouch_for_niara|cq_note_for_anraoi"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20853,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar|cq_pouch_for_niara|cq_note_for_anraoi"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar;2|cq_pouch_for_niara|cq_note_for_anraoi"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20854,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar|cq_pouch_for_niara|cq_note_for_anraoi"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar;2|cq_pouch_for_niara|cq_note_for_anraoi"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20855,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar|cq_pouch_for_niara|cq_note_for_anraoi"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar;2|cq_pouch_for_niara|cq_note_for_anraoi"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20856,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar|cq_pouch_for_niara|cq_note_for_anraoi"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar;2|cq_pouch_for_niara|cq_note_for_anraoi"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20857,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar|cq_pouch_for_niara|cq_note_for_anraoi"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar;2|cq_pouch_for_niara|cq_note_for_anraoi"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20858,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar|cq_pouch_for_niara|cq_note_for_anraoi"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar;2|cq_pouch_for_niara|cq_note_for_anraoi"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20859,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar|cq_pouch_for_niara|cq_note_for_anraoi"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar;2|cq_pouch_for_niara|cq_note_for_anraoi"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20860,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar|cq_pouch_for_niara|cq_note_for_anraoi"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar;2|cq_pouch_for_niara|cq_note_for_anraoi"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20861,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar|cq_pouch_for_niara|cq_note_for_anraoi"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar;2|cq_pouch_for_niara|cq_note_for_anraoi"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20862,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar|cq_pouch_for_niara|cq_note_for_anraoi"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar;2|cq_pouch_for_niara|cq_note_for_anraoi"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20863,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar|cq_pouch_for_niara|cq_note_for_anraoi"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar;2|cq_pouch_for_niara|cq_note_for_anraoi"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20864,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar|cq_pouch_for_niara|cq_note_for_anraoi"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar;2|cq_pouch_for_niara|cq_note_for_anraoi"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20865,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar|cq_pouch_for_niara|cq_note_for_anraoi"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_scrolls_of_information|||cq_fomorian_collar;2|cq_pouch_for_niara|cq_note_for_anraoi"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20939,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||cq_bag_of_eitn_ot_pyrk||cq_complete_waterstrider_hatchling_carcass||cq_fearann_wyvern_hatchling_stomach"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||cq_bag_of_eitn_ot_pyrk;5||cq_complete_waterstrider_hatchling_carcass||cq_fearann_wyvern_hatchling_stomach"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20940,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||cq_bag_of_eitn_ot_pyrk||cq_complete_waterstrider_hatchling_carcass||cq_fearann_wyvern_hatchling_stomach"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||cq_bag_of_eitn_ot_pyrk;5||cq_complete_waterstrider_hatchling_carcass||cq_fearann_wyvern_hatchling_stomach"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20941,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||cq_bag_of_eitn_ot_pyrk||cq_complete_waterstrider_hatchling_carcass||cq_fearann_wyvern_hatchling_stomach"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||cq_bag_of_eitn_ot_pyrk;5||cq_complete_waterstrider_hatchling_carcass||cq_fearann_wyvern_hatchling_stomach"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20942,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||cq_bag_of_eitn_ot_pyrk||cq_complete_waterstrider_hatchling_carcass||cq_fearann_wyvern_hatchling_stomach"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||cq_bag_of_eitn_ot_pyrk;5||cq_complete_waterstrider_hatchling_carcass||cq_fearann_wyvern_hatchling_stomach"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20943,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||cq_bag_of_eitn_ot_pyrk||cq_complete_waterstrider_hatchling_carcass||cq_fearann_wyvern_hatchling_stomach"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||cq_bag_of_eitn_ot_pyrk;5||cq_complete_waterstrider_hatchling_carcass||cq_fearann_wyvern_hatchling_stomach"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20944,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||cq_bag_of_eitn_ot_pyrk||cq_complete_waterstrider_hatchling_carcass||cq_fearann_wyvern_hatchling_stomach"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||cq_bag_of_eitn_ot_pyrk;5||cq_complete_waterstrider_hatchling_carcass||cq_fearann_wyvern_hatchling_stomach"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20945,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||cq_bag_of_eitn_ot_pyrk||cq_complete_waterstrider_hatchling_carcass||cq_fearann_wyvern_hatchling_stomach"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||cq_bag_of_eitn_ot_pyrk;5||cq_complete_waterstrider_hatchling_carcass||cq_fearann_wyvern_hatchling_stomach"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20946,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||cq_bag_of_eitn_ot_pyrk||cq_complete_waterstrider_hatchling_carcass||cq_fearann_wyvern_hatchling_stomach"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||cq_bag_of_eitn_ot_pyrk;5||cq_complete_waterstrider_hatchling_carcass||cq_fearann_wyvern_hatchling_stomach"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 20947,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||||cq_bag_of_eitn_ot_pyrk||cq_complete_waterstrider_hatchling_carcass||cq_fearann_wyvern_hatchling_stomach"
+   },
+   "after": {
+    "CollectItemTemplate": "|||||cq_bag_of_eitn_ot_pyrk;5||cq_complete_waterstrider_hatchling_carcass||cq_fearann_wyvern_hatchling_stomach"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21102,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom"
+   },
+   "after": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom;5"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21103,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom"
+   },
+   "after": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom;5"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21104,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom"
+   },
+   "after": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom;5"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21105,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom"
+   },
+   "after": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom;5"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21106,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom"
+   },
+   "after": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom;5"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21107,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom"
+   },
+   "after": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom;5"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21108,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom"
+   },
+   "after": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom;5"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21109,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom"
+   },
+   "after": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom;5"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21110,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom"
+   },
+   "after": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom;5"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21111,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom"
+   },
+   "after": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom;5"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21112,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom"
+   },
+   "after": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom;5"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21113,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom"
+   },
+   "after": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom;5"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21114,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom"
+   },
+   "after": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom;5"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21115,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom"
+   },
+   "after": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom;5"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21116,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom"
+   },
+   "after": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom;5"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21117,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom"
+   },
+   "after": {
+    "CollectItemTemplate": "||||||cq_vial_of_water_snake_venom;5"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21140,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_thrall_chains|"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_thrall_chains;3|"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21238,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_skadedjur_remains||"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_skadedjur_remains;3||"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21239,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_skadedjur_remains||"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_skadedjur_remains;3||"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21240,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_skadedjur_remains||"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_skadedjur_remains;3||"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21241,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_skadedjur_remains||"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_skadedjur_remains;3||"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21242,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_skadedjur_remains||"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_skadedjur_remains;3||"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21243,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_skadedjur_remains||"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_skadedjur_remains;3||"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21244,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_skadedjur_remains||"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_skadedjur_remains;3||"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21407,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword|||cq_smidget_s_gem||"
+   },
+   "after": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword;2|||cq_smidget_s_gem||"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21408,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword|||cq_smidget_s_gem||"
+   },
+   "after": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword;2|||cq_smidget_s_gem||"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21409,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword|||cq_smidget_s_gem||"
+   },
+   "after": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword;2|||cq_smidget_s_gem||"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21410,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword|||cq_smidget_s_gem||"
+   },
+   "after": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword;2|||cq_smidget_s_gem||"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21411,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword|||cq_smidget_s_gem||"
+   },
+   "after": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword;2|||cq_smidget_s_gem||"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21412,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword|||cq_smidget_s_gem||"
+   },
+   "after": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword;2|||cq_smidget_s_gem||"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21413,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword|||cq_smidget_s_gem||"
+   },
+   "after": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword;2|||cq_smidget_s_gem||"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21414,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword|||cq_smidget_s_gem||"
+   },
+   "after": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword;2|||cq_smidget_s_gem||"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21415,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword|||cq_smidget_s_gem||"
+   },
+   "after": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword;2|||cq_smidget_s_gem||"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21416,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword|||cq_smidget_s_gem||"
+   },
+   "after": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword;2|||cq_smidget_s_gem||"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21417,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword|||cq_smidget_s_gem||"
+   },
+   "after": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword;2|||cq_smidget_s_gem||"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21418,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword|||cq_smidget_s_gem||"
+   },
+   "after": {
+    "CollectItemTemplate": "||||cq_empyrean_keeper_sword;2|||cq_smidget_s_gem||"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21463,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|||cq_wildling_ear"
+   },
+   "after": {
+    "CollectItemTemplate": "|||cq_wildling_ear;3"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21515,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   },
+   "after": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger;2||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21516,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   },
+   "after": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger;2||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21517,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   },
+   "after": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger;2||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21518,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   },
+   "after": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger;2||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21519,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   },
+   "after": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger;2||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21520,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   },
+   "after": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger;2||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21521,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   },
+   "after": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger;2||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21522,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   },
+   "after": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger;2||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21523,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   },
+   "after": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger;2||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21524,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   },
+   "after": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger;2||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21525,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   },
+   "after": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger;2||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   }
+  },
+  {
+   "table": "DataQuest",
+   "key": 21526,
+   "op": "update",
+   "before": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   },
+   "after": {
+    "CollectItemTemplate": "|cq_curmudgeon_fighter_head|||cq_druid_dagger;2||cq_smirky_s_ring|cq_smirky_s_ring||cq_sack_of_rotting_fish|"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

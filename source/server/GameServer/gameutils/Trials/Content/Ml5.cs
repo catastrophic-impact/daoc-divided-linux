@@ -19,6 +19,42 @@ namespace DOL.GS.Trials
         public const int JudgementWarningSeconds = 8;
         public const int JarReturnSeconds = 90;
         public const int FountainReach = 300;
+        /// <summary>The imported bound ones in the 5.6-5.8 chambers are the live encounter; the trial brings its own (DR-151).</summary>
+        public const int ChamberClearRadius = 1000;
+        /// <summary>
+        /// Live: a copy only needs "damaging a bit". At 60% a full bot group wore down two of six copies in the 25 s
+        /// window, the other four flowed back for 16%, and Hapy climbed back over her split mark every cycle (bot
+        /// playtest 2026-11-14).
+        /// </summary>
+        /// <summary>
+        /// The boot clear (<see cref="ChamberClearRadius"/>) left a world bound one standing beside the Keeper of the Mask, and the
+        /// packs at 1,100-1,250 roam in: a full bot group fought five trial mobs plus a world zauemia and wiped (bot playtest
+        /// 2026-11-14). Every bound one this close leaves the world while a run lasts and comes back after.
+        /// </summary>
+        public const int ChamberHushRadius = 1600;
+
+        /// <summary>
+        /// The bound zaubak of 5.6-5.8 hit as hard as a named echo (1.0). Four level 65s at once wiped a full bot group in
+        /// 80 s twice in 5.7 and in 5.8 (companions spread their blows over all of them); 0.8 keeps them level 65 and
+        /// dangerous (bot playtest 2026-11-14). The hardened, masked and wrapped ones keep their strength.
+        /// </summary>
+        public const double BoundDamage = 0.8;
+
+        /// <summary>
+        /// The fountain room holds sixteen world eternal lost at level 65, and anubites stand at the bier and the snake
+        /// stair, and two an-uat hesen neteri and two merzaue hold the river bridge (with them a full bot group wiped at the
+        /// bridge, bot playtest 2026-11-14); the trial brings its own of each. They stand aside while a 5.9 run lasts.
+        /// </summary>
+        public static TrialPoint[] TokenHushPoints => new[] { Fountain, new TrialPoint(32686, 30074, 15502), new TrialPoint(36938, 28007, 15504), new TrialPoint(35348, 34189, 15012), new TrialPoint(35520, 37538, 13456) };
+        public const int TokenHushRadius = 1200;
+
+        private static void HushChamber(TrialRun run) => Ml4.Hush(run, new[] { run.Definition.Anchor }, ChamberHushRadius);
+
+        public const int HapyCopyFadePercent = 85;
+        public const int LionStrikeSeconds = 8;
+        public const int LionStrikeDamage = 300;
+        public const int AddSecondsNearUnjudged = 20;
+        public const int AddSecondsAllMummies = 45;
 
         public static readonly int[] DuamutefSplits = { 65, 35 };
         public static readonly int[] HapySplits = { 75, 50, 25 };
@@ -26,6 +62,8 @@ namespace DOL.GS.Trials
         private static readonly TrialPoint Fountain = new(32166, 28385, 15610);
         private static readonly TrialPoint Dock = new(37735, 30124, 15507, 750);
         private static readonly TrialPoint AmmutRow = new(50466, 36712, 17104, 1036);
+        public static readonly TrialPoint ReflectionNorth = new(234262, 400048, 9108, 3060);
+        public static readonly TrialPoint ReflectionSouth = new(234229, 403299, 9108, 3072);
         private static readonly TrialPoint TempleLanding = new(49766, 36712, 17104, 1024);
 
         private static readonly TrialMobSpec Scarab = new()
@@ -36,7 +74,7 @@ namespace DOL.GS.Trials
 
         private static readonly TrialMobSpec HapyCopy = new()
         {
-            Name = "Echo of Hapy", Model = 1177, Level = 60, Size = 50, Health = 1200, DamageFactor = 0.6,
+            Name = "Echo of Hapy", Model = 1177, Level = 60, Size = 50, Health = 3000, DamageFactor = 0.6,
             Count = HapyCopyCount, Spread = 400, Required = false, Tag = "hapycopy", MeleeDamage = eDamageType.Slash,
         };
 
@@ -181,10 +219,6 @@ namespace DOL.GS.Trials
                     {
                         new TrialMobSpec { Name = "Echo of Imsety", Model = 1172, Level = 65, Size = 50, Health = 16000, DamageFactor = 1.0, Spread = 200, Tag = "imsety" },
                     },
-                    Pulses =
-                    {
-                        new TrialPulse { IntervalSeconds = 5, Damage = 140, Radius = 400, SourceTag = "lion", DamageType = eDamageType.Heat },
-                    },
                     OnTick = ImsetyTick,
                 },
             },
@@ -195,7 +229,7 @@ namespace DOL.GS.Trials
             ML = 5, Step = 5, Name = "Ma'ati's Reflection", Scope = TrialScope.Group, Zone = TrialZone.Oceanus,
             Anchor = new TrialPoint(234262, 400048, 9108, 3060),
             StarterName = "Mirror Seeker", StarterModel = MauModel,
-            Intro = "Two great crocodiles lie either side of the Necropolis door. The mirror of Ra was fed to one of them long ago, and it still throws back what strikes it. Open up the first, then cross the entrance and find the second.",
+            Intro = "Two great crocodiles lie either side of the Necropolis door, one to the north and one to the south. The mirror of Ra was swallowed long ago, and either of them will give it up. Pull one away from the door and open it up.",
             Victory = "The mirror of Ra comes free, and the light on the sand goes still.",
             Replaces = new[] { "Cau Surae" },
             TimeLimitSeconds = 1200,
@@ -203,18 +237,12 @@ namespace DOL.GS.Trials
             {
                 new TrialPhase
                 {
-                    Announce = "Cau Surae rises from the sand.",
+                    Announce = "The crocodiles either side of the door rise from the sand. Either one will do.",
+                    KillCount = 1,
                     Mobs =
                     {
-                        new TrialMobSpec { Name = "Cau Surae", Model = 1260, Level = 64, Size = 200, Health = 15000, DamageFactor = 1.0, Spread = 400, MeleeDamage = eDamageType.Crush },
-                    },
-                },
-                new TrialPhase
-                {
-                    Announce = "Nothing in its belly. The second crocodile stirs south of the door, and light glints between its teeth.",
-                    Mobs =
-                    {
-                        new TrialMobSpec { Name = "Cau Surae", Model = 1260, Level = 64, Size = 200, Health = 15000, DamageFactor = 1.0, At = new TrialPoint(234229, 403299, 9108, 3072), Reflect = 0.1, MeleeDamage = eDamageType.Crush },
+                        new TrialMobSpec { Name = "Cau Surae", Model = 1260, Level = 64, Size = 200, Health = 15000, DamageFactor = 1.0, At = ReflectionNorth, MeleeDamage = eDamageType.Crush, Tag = "cau" },
+                        new TrialMobSpec { Name = "Cau Surae", Model = 1260, Level = 64, Size = 200, Health = 15000, DamageFactor = 1.0, At = ReflectionSouth, MeleeDamage = eDamageType.Crush, Tag = "cau" },
                     },
                 },
             },
@@ -225,6 +253,8 @@ namespace DOL.GS.Trials
             ML = 5, Step = 6, Name = "Ma'atis' Preservation", Scope = TrialScope.Group, Zone = TrialZone.Maati,
             Anchor = new TrialPoint(31227, 55077, 8848),
             StarterName = "Keeper of the Resin", StarterModel = MummyModel,
+            ClearRadius = ChamberClearRadius,
+            OnEnd = (run, _) => Ml4.Unhush(run),
             Intro = "The bound ones here were sealed with the resin that preserves. It passes from each that falls to the next, and whichever stands last holds all of it and fights with all of its strength. Finish them and the resin is yours.",
             Victory = "The last of the bound ones falls and you take up the Resin of the Ways. Its keeping is recorded, and Mahaf will know it.",
             TimeLimitSeconds = 1200,
@@ -235,9 +265,10 @@ namespace DOL.GS.Trials
                     Announce = "The bound ones stir and turn their wrapped faces to you.",
                     Mobs =
                     {
-                        new TrialMobSpec { Name = "bound zaubak", Model = MummyModel, Level = 65, Health = 5000, DamageFactor = 1.0, Count = 4, Spread = 250, Tag = "bound" },
+                        new TrialMobSpec { Name = "bound zaubak", Model = MummyModel, Level = 65, Health = 5000, DamageFactor = BoundDamage, Count = 4, Spread = 250, Tag = "bound" },
                         new TrialMobSpec { Name = "bound zauemia ruinetu", Model = MummyModel, Level = 65, Health = 6000, DamageFactor = 1.0, Spread = 100, Tag = "bound" },
                     },
+                    OnStart = HushChamber,
                     OnTick = ResinTick,
                 },
             },
@@ -248,6 +279,8 @@ namespace DOL.GS.Trials
             ML = 5, Step = 7, Name = "Ma'atis' Mask", Scope = TrialScope.Group, Zone = TrialZone.Maati,
             Anchor = new TrialPoint(35213, 58989, 8848),
             StarterName = "Keeper of the Mask", StarterModel = MummyModel,
+            ClearRadius = ChamberClearRadius,
+            OnEnd = (run, _) => Ml4.Unhush(run),
             Intro = "The one who wears the mask cannot be touched while the bound ones around it stand. Break the ring around it first. You will need that mask before you can face Ammut.",
             Victory = "The mask lifts away in your hands: the Mask of the Ways. Its keeping is recorded, and Mahaf will know it.",
             TimeLimitSeconds = 1200,
@@ -258,8 +291,14 @@ namespace DOL.GS.Trials
                     Announce = "The masked one stands untouched while its circle closes on you.",
                     Mobs =
                     {
-                        new TrialMobSpec { Name = "bound zaubak", Model = MummyModel, Level = 65, Health = 5000, DamageFactor = 1.0, Count = 4, Spread = 300, Tag = "bound" },
-                        new TrialMobSpec { Name = "bound zauemia ruinetu", Model = MummyModel, Level = 66, Size = 60, Health = 8000, DamageFactor = 1.1, Spread = 100, Immune = true, Tag = "mask" },
+                        new TrialMobSpec { Name = "bound zaubak", Model = MummyModel, Level = 65, Health = 5000, DamageFactor = BoundDamage, Count = 4, Spread = 300, Tag = "bound" },
+                        new TrialMobSpec { Name = "bound zauemia ruinetu", Model = MummyModel, Level = 66, Size = 60, Health = 8000, DamageFactor = 1.1, Spread = 100, Immune = true, AggroRange = 0, Tag = "mask" },
+                    },
+                    OnStart = run =>
+                    {
+                        HushChamber(run);
+                        foreach (TrialMob masked in run.Mobs("mask"))
+                            masked.Flags |= GameNPC.eFlags.PEACE;
                     },
                     OnTick = MaskTick,
                 },
@@ -271,6 +310,8 @@ namespace DOL.GS.Trials
             ML = 5, Step = 8, Name = "Ma'atis' Wrap", Scope = TrialScope.Group, Zone = TrialZone.Maati,
             Anchor = new TrialPoint(39723, 55141, 8848),
             StarterName = "Keeper of the Wrap", StarterModel = MummyModel,
+            ClearRadius = ChamberClearRadius,
+            OnEnd = (run, _) => Ml4.Unhush(run),
             Intro = "The wrappings you need are wound around the one at the back of this chamber, and the others will not let you reach it. They come in two waves. Hold together until it steps forward.",
             Victory = "You unwind the Wrap of the Ways from what is left. Its keeping is recorded, and Mahaf will know it.",
             TimeLimitSeconds = 1200,
@@ -279,9 +320,10 @@ namespace DOL.GS.Trials
                 new TrialPhase
                 {
                     Announce = "The first of the bound ones lurch forward.",
+                    OnStart = HushChamber,
                     Mobs =
                     {
-                        new TrialMobSpec { Name = "bound zaubak", Model = MummyModel, Level = 65, Health = 4500, DamageFactor = 1.0, Count = 3, Spread = 250 },
+                        new TrialMobSpec { Name = "bound zaubak", Model = MummyModel, Level = 65, Health = 4500, DamageFactor = BoundDamage, Count = 3, Spread = 250 },
                     },
                 },
                 new TrialPhase
@@ -289,7 +331,7 @@ namespace DOL.GS.Trials
                     Announce = "More of them drag themselves out of the dark.",
                     Mobs =
                     {
-                        new TrialMobSpec { Name = "bound zaubak", Model = MummyModel, Level = 65, Health = 4500, DamageFactor = 1.0, Count = 3, Spread = 250 },
+                        new TrialMobSpec { Name = "bound zaubak", Model = MummyModel, Level = 65, Health = 4500, DamageFactor = BoundDamage, Count = 3, Spread = 250 },
                     },
                 },
                 new TrialPhase
@@ -311,6 +353,7 @@ namespace DOL.GS.Trials
             Intro = "I ferry only the dead, or those who pass for them. You carry the resin, the mask and the wrap; your deeds speak for them. Go back past the Fire Guardian and the lost, down the stair of snakes, and lie on the bier. Then come and drink from my river, and carry the poison to the fountain before it finishes you.",
             Victory = "The fountain draws the poison out of you, and the token of the river is yours.",
             RequiresSteps = new[] { 6, 7, 8 },
+            OnEnd = (run, _) => Ml4.Unhush(run),
             Replaces = new[] { "Mahaf" },
             TimeLimitSeconds = 2400,
             LeashRange = 12000,
@@ -319,6 +362,7 @@ namespace DOL.GS.Trials
                 new TrialPhase
                 {
                     Announce = "The Fire Guardian bars the way by the entrance.",
+                    OnStart = run => Ml4.Hush(run, TokenHushPoints, TokenHushRadius),
                     Mobs =
                     {
                         new TrialMobSpec { Name = "Fire Guardian", Model = 1047, Level = 66, Size = 87, Health = 12000, DamageFactor = 1.1, At = new TrialPoint(32686, 30074, 15502), Tag = "guardian", MeleeDamage = eDamageType.Slash },
@@ -404,7 +448,7 @@ namespace DOL.GS.Trials
             ML = 5, Step = 10, Name = "Ammut's Appetite", Scope = TrialScope.Raid, Zone = TrialZone.Maati,
             Anchor = Dock,
             StarterName = "Aken", StarterModel = MummyModel,
-            Intro = "You bear the river's token, so I will row you to the one who eats the unworthy. The four canopic jars you stole wait for you in her temple, for your deeds carried them there. Break the liver to heal, the lungs to turn aside her judgement, the stomach to clear crocodiles, the intestines to clear anubites. When she names someone, stand clear of them.",
+            Intro = "You bear the river's token, so I will row you to the one who eats the unworthy. The four canopic jars you stole wait for you in her temple, for your deeds carried them there. Break the liver to heal, the lungs to turn aside her judgement, the stomach to clear crocodiles, the intestines to clear anubites. When she names someone, stand clear of them. Those who walk as the dead are beneath her notice: she judges only the living, and the living draw her servants faster.",
             Victory = "Ammut falls, and the river carries you back in silence.",
             Replaces = new[] { "Ammut", "Aken" },
             TimeLimitSeconds = 2100,
@@ -442,6 +486,29 @@ namespace DOL.GS.Trials
         /// <summary>Health a swarm feeds Duamutef each second.</summary>
         public static int ScarabHeal(int scarabs, int maxHealth) => scarabs * maxHealth / 400;
 
+        /// <summary>Live: hitting Duamutef while he is shrunk stops the scarabs feeding him that second.</summary>
+        public static int SwarmHeal(int scarabs, int maxHealth, bool struck) => struck ? 0 : ScarabHeal(scarabs, maxHealth);
+
+        /// <summary>Live: a copy only has to be hurt a little before its strength runs out and it vanishes.</summary>
+        public static bool CopyFades(int healthPercent) => healthPercent <= HapyCopyFadePercent;
+
+        /// <summary>
+        /// Live: Ammut judges only those not in mummy form, and anyone who has finished 5.9 (or is past Master Level 5)
+        /// may take that form again. Bots and pets count as their owning player; a bot with no owner counts as a mummy.
+        /// </summary>
+        public static bool IsMummy(GameLiving living) => living switch
+        {
+            GamePlayer player => MummyFor(player.MLLevel, player.HasFinishedMLStep(5, 9)),
+            GameBot { Owner: GamePlayer owner } => IsMummy(owner),
+            GameNPC { Brain: DOL.AI.Brain.IControlledBrain controlled } when controlled.GetPlayerOwner() is GamePlayer owner => IsMummy(owner),
+            _ => true,
+        };
+
+        public static bool MummyFor(int masterLevel, bool finishedToken) => masterLevel >= 5 || finishedToken;
+
+        /// <summary>Live: the adds dropped off once only mummies stood near Ammut.</summary>
+        public static int AddSeconds(bool unjudgedNear) => unjudgedNear ? AddSecondsNearUnjudged : AddSecondsAllMummies;
+
         /// <summary>Health each copy that outlasts its strength gives back to Hapy.</summary>
         public static int HapyCopyHeal(int maxHealth) => maxHealth * 4 / 100;
 
@@ -461,7 +528,7 @@ namespace DOL.GS.Trials
         }
 
         public static IEnumerable<GameLiving> Party(TrialRun run) =>
-            run.Players.Cast<GameLiving>().Concat(run.Leader.Group?.GetMembersInTheGroup() ?? Enumerable.Empty<GameLiving>()).Distinct().ToList();
+            run.PartyMembers.ToList();
 
         public static void MoveParty(TrialRun run, TrialPoint point)
         {
@@ -476,12 +543,35 @@ namespace DOL.GS.Trials
         }
 
         public static void Strike(TrialRun run, GameLiving source, GameLiving target, int damage, eDamageType type) =>
-            target.TakeDamage(source, type, (int)(damage * run.DamageScale), 0);
+            target.TrialDamage(source, type, (int)(damage * run.DamageScale));
 
         public static void Clear(TrialRun run, string tag)
         {
             foreach (TrialMob mob in run.Mobs(tag).ToList())
                 mob.Delete();
+        }
+
+        /// <summary>
+        /// Adds come out beside the echo that calls them, not on a ring round the trial anchor: in the Halls the ring
+        /// put a scarab inside a wall where neither player nor bots could reach it, and with one scarab left alive
+        /// Duamutef never split again (bot playtest 2026-11-14). The echo stands where the party can reach.
+        /// </summary>
+        public const int BesideRadius = 120;
+
+        public static void SpawnBeside(TrialRun run, TrialMobSpec spec, GameObject center)
+        {
+            for (int i = 0; i < spec.Count; i++)
+            {
+                double angle = 2 * Math.PI * i / Math.Max(1, spec.Count);
+                TrialPoint at = new(center.X + (int)(BesideRadius * Math.Cos(angle)), center.Y + (int)(BesideRadius * Math.Sin(angle)), center.Z, center.Heading);
+                run.Spawn(new TrialMobSpec
+                {
+                    Name = spec.Name, Model = spec.Model, Level = spec.Level, Size = spec.Size, Health = spec.Health, DamageFactor = spec.DamageFactor,
+                    Count = 1, At = at, Spread = spec.Spread, MeleeDamage = spec.MeleeDamage, AggroRange = spec.AggroRange, Immune = spec.Immune,
+                    Hurts = spec.Hurts, Reflect = spec.Reflect, Required = spec.Required, Objective = spec.Objective, ObjectiveText = spec.ObjectiveText,
+                    Tag = spec.Tag, OnDeath = spec.OnDeath, OnHit = spec.OnHit,
+                });
+            }
         }
 
         private static TrialMobSpec Jar(string name, string tag, TrialPoint at, string text, Action<TrialRun, TrialMob> use) => new()
@@ -511,23 +601,26 @@ namespace DOL.GS.Trials
                 if (PassedThresholds(echo.HealthPercent, DuamutefSplits) <= run.Get<int>("splits"))
                     return;
                 run.Set("swarm", true);
-                echo.Immune = true;
+                run.Set("swarmHealth", echo.Health);
                 echo.Size = 30;
-                run.Tell("The Echo of Duamutef shrinks away into a swarm of scarabs!");
-                run.Spawn(Scarab);
+                run.Tell("The Echo of Duamutef shrinks away into a swarm of scarabs! Keep striking him and they cannot feed him.");
+                SpawnBeside(run, Scarab, echo);
                 return;
             }
 
             int scarabs = run.Mobs("scarab").Count();
             if (scarabs > 0)
             {
-                echo.ChangeHealth(echo, eHealthChangeType.Regenerate, ScarabHeal(scarabs, echo.MaxHealth));
+                bool struck = echo.Health < run.Get("swarmHealth", echo.Health);
+                int heal = SwarmHeal(scarabs, echo.MaxHealth, struck);
+                if (heal > 0)
+                    echo.ChangeHealth(echo, eHealthChangeType.Regenerate, heal);
+                run.Set("swarmHealth", echo.Health);
                 return;
             }
 
             run.Set("swarm", false);
             run.Set("splits", PassedThresholds(echo.HealthPercent, DuamutefSplits));
-            echo.Immune = false;
             echo.Size = 100;
             run.Tell("With its swarm gone, the Echo of Duamutef swells back to full size.");
         }
@@ -547,9 +640,15 @@ namespace DOL.GS.Trials
                 hapy.Immune = true;
                 hapy.Flags |= GameNPC.eFlags.GHOST;
                 run.Tell("The Echo of Hapy fades, and hollow copies of her step out of the air!");
-                run.Spawn(HapyCopy);
+                SpawnBeside(run, HapyCopy, hapy);
                 return;
             }
+
+            List<TrialMob> faded = run.Mobs("hapycopy").Where(copy => CopyFades(copy.HealthPercent)).ToList();
+            foreach (TrialMob copy in faded)
+                copy.Delete();
+            if (faded.Count > 0)
+                run.Tell(faded.Count == 1 ? "A wounded copy of Hapy runs out of strength and vanishes." : $"{faded.Count} wounded copies of Hapy run out of strength and vanish.");
 
             List<TrialMob> copies = run.Mobs("hapycopy").ToList();
             int age = run.Get<int>("copyAge") + 1;
@@ -576,7 +675,20 @@ namespace DOL.GS.Trials
             if (Every(run, "lion", 18) && run.Mobs("lion").Count() < 4)
             {
                 run.Tell("A lion pads out of the wall at the Echo of Imsety's call.");
-                run.Spawn(Lion);
+                if (run.Mobs("imsety").FirstOrDefault() is TrialMob imsety)
+                    SpawnBeside(run, Lion, imsety);
+                else
+                    run.Spawn(Lion);
+            }
+            if (!Every(run, "lionStrike", LionStrikeSeconds))
+                return;
+            foreach (TrialMob lion in run.Mobs("lion").ToList())
+            {
+                if (RandomHostile(run, lion, 1500) is GameLiving target)
+                {
+                    run.Tell($"A lion of Imsety breathes fire at {target.Name}!");
+                    Strike(run, lion, target, LionStrikeDamage, eDamageType.Heat);
+                }
             }
         }
 
@@ -596,6 +708,14 @@ namespace DOL.GS.Trials
                 return;
             run.Set("unmasked", true);
             run.SetImmune("mask", false);
+            foreach (TrialMob masked in run.Mobs("mask"))
+            {
+                masked.Flags &= ~GameNPC.eFlags.PEACE;
+                if (masked.Brain is DOL.AI.Brain.StandardMobBrain brain)
+                    brain.AggroRange = 1500;
+                if (RandomHostile(run, masked, 1500) is GameLiving target)
+                    masked.StartAttack(target);
+            }
             run.Tell("The circle is broken. The masked one can be hurt!");
         }
 
@@ -623,7 +743,8 @@ namespace DOL.GS.Trials
                 return;
             }
 
-            if (Every(run, "adds", 20))
+            bool unjudgedNear = run.Hostiles(ammut, 3000).Any(living => !IsMummy(living));
+            if (Every(run, "adds", AddSeconds(unjudgedNear)))
             {
                 if (run.Mobs("anubis").Count() < 3)
                     run.Spawn(Anubis);
@@ -647,9 +768,10 @@ namespace DOL.GS.Trials
             {
                 if (!Every(run, "judgement", JudgementSeconds))
                     return;
-                judged = RandomHostile(run, ammut, 3000);
-                if (judged == null)
+                List<GameLiving> unjudged = run.Hostiles(ammut, 3000).Where(target => !IsMummy(target)).ToList();
+                if (unjudged.Count == 0)
                     return;
+                judged = unjudged[Util.Random(unjudged.Count - 1)];
                 run.Set("judged", judged);
                 run.Set("sentence", JudgementWarningSeconds);
                 run.Tell($"Ammut weighs {judged.Name} and finds them wanting! Stand clear of {judged.Name}!");

@@ -65,6 +65,34 @@ namespace DOL.GS
             rows[artifactId] = row;
         }
 
+        /// <summary>
+        /// Marks an encounter done for a character that is not logged in as a player (an account companion, DR-245).
+        /// False when it was already done.
+        /// </summary>
+        public static bool MarkEncounterDone(string characterId, string artifactId)
+        {
+            if (string.IsNullOrEmpty(characterId) || string.IsNullOrEmpty(artifactId))
+                return false;
+
+            OfflineArtifactProgress row = DOLDB<OfflineArtifactProgress>.SelectObjects(
+                    DB.Column("CharacterID").IsEqualTo(characterId).And(DB.Column("ArtifactID").IsEqualTo(artifactId)))
+                .FirstOrDefault();
+
+            if (row != null)
+            {
+                if (row.EncounterDone)
+                    return false;
+
+                row.EncounterDone = true;
+                row.Dirty = true;
+                GameServer.Database.SaveObject(row);
+                return true;
+            }
+
+            GameServer.Database.AddObject(new OfflineArtifactProgress { CharacterID = characterId, ArtifactID = artifactId, EncounterDone = true });
+            return true;
+        }
+
         public static void RememberLevel(GamePlayer player, ArtifactItem item)
         {
             string artifactId = ArtifactCatalog.ArtifactOf(item.Id_nb);
@@ -153,7 +181,7 @@ namespace DOL.GS
 
         /// <summary>
         /// Whether the scholar should offer this version: the right realm and class, a weapon or armour type of the
-        /// player's own realm, a left-hand weapon only for classes that fight with one, and a skill the class has
+        /// player's own realm, a left axe only for classes that fight with one in the off hand, and a skill the class has
         /// (a Warrior was offered nine Crocodile's Tooth versions, one of them usable).
         /// </summary>
         public static bool CanUse(GamePlayer player, DbItemTemplate template)
@@ -185,7 +213,10 @@ namespace DOL.GS
             if (type is eObjectType.Studded or eObjectType.Chain && realm == eRealm.Hibernia)
                 return false;
 
-            if (template.Item_Type == (int) eInventorySlot.LeftHandWeapon && type != eObjectType.Shield && !canUseLeftHand)
+            // A weapon made for the left hand also fits the main hand (GamePlayerInventory lets it), so only a left axe,
+            // which has no main-hand use, needs a dual wielder. Live let Armsmen, Paladins and Warriors use the
+            // left-hand Crocodile's Tooth daggers in the main hand.
+            if (type == eObjectType.LeftAxe && !canUseLeftHand)
                 return false;
 
             return true;

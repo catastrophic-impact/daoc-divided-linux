@@ -1,0 +1,5 @@
+[
+ {"table": "StyleXSpell", "delete": "clans might multi"},
+ {"table": "Spell", "where": {"SpellID": 991341}, "set": {"Value": 4, "Name": "Hit 5 targets"}},
+ {"table": "Spell", "where": {"SpellID": 991342}, "set": {"Value": 5, "Name": "Hit 6 targets"}}
+]

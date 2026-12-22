@@ -1,0 +1,2126 @@
+[
+ {
+  "Id_nb": "Snow_Diamond",
+  "name": "Snow Diamond",
+  "live_id": 2564,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "2_rwc_bracer",
+  "name": "Rigid Wight Claw",
+  "live_id": 5209,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count"
+  ]
+ },
+ {
+  "Id_nb": "Frozen_Tundra_Walker's_Mantle",
+  "name": "Frozen Tundra Walker's Mantle",
+  "live_id": 5258,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count"
+  ]
+ },
+ {
+  "Id_nb": "bounty_midwinter_s_frozen_medal_of_honor_all",
+  "name": "Midwinter's Frozen Medal of Honor",
+  "live_id": 7521,
+  "package": "OfflineBountycraft",
+  "why": "Bountycraft product (own system)",
+  "issues": [
+   "missing charge/use"
+  ]
+ },
+ {
+  "Id_nb": "Ring_of_Protection",
+  "name": "Ring of Protection",
+  "live_id": 7768,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Stout_Leather_Belt",
+  "name": "Stout Leather Belt",
+  "live_id": 7772,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Ring_of_Elements",
+  "name": "Ring of Elements",
+  "live_id": 7786,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "missing charge/use"
+  ]
+ },
+ {
+  "Id_nb": "Book_of_Arcane_Dealings",
+  "name": "Book of Arcane Dealings",
+  "live_id": 9006,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points"
+  ]
+ },
+ {
+  "Id_nb": "Pooka_Lords_Mantle",
+  "name": "Pooka Lord's Mantle",
+  "live_id": 10054,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Glimmer_Spirit_Band",
+  "name": "Glimmer Spirit Band",
+  "live_id": 12231,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "extra bonus",
+   "extra bonus",
+   "extra bonus",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "Shadowstrike_Ring",
+  "name": "Shadowstrike Ring",
+  "live_id": 12296,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "value",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "Glimmer_Striker_Ring",
+  "name": "Glimmer Striker Ring",
+  "live_id": 12297,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "value",
+   "value",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "Deathshadow_Bracer",
+  "name": "Deathshadow Bracer",
+  "live_id": 12299,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "extra bonus",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "value",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "Warshadow_Bracer",
+  "name": "Warshadow Bracer",
+  "live_id": 12300,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "extra bonus",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "Glimmershade_Bracer",
+  "name": "Glimmershade Bracer",
+  "live_id": 12301,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "extra bonus",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "value",
+   "value",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "Flame_Wrought_Ring",
+  "name": "Flame Wrought Ring",
+  "live_id": 12477,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "missing bonus",
+   "value",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "Flame_Wrought_Belt",
+  "name": "Flame Wrought Belt",
+  "live_id": 12478,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points",
+   "missing bonus",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "Soulbound_Necklace",
+  "name": "Soulbound Necklace",
+  "live_id": 12491,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "extra bonus",
+   "extra bonus",
+   "extra bonus",
+   "value",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "Bracer_of_Embodiment",
+  "name": "Bracer of Embodiment",
+  "live_id": 12492,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "extra bonus",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "Jade_Moonshone_Cloak",
+  "name": "Jade Moonshone Cloak",
+  "live_id": 12500,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "missing bonus",
+   "extra bonus",
+   "value",
+   "missing bonus",
+   "missing bonus",
+   "value",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "bounty_sulphurous_demon_necklace_all",
+  "name": "Sulphurous Demon Necklace",
+  "live_id": 15174,
+  "package": "OfflineBountycraft",
+  "why": "Bountycraft product (own system)",
+  "issues": [
+   "charge does something else"
+  ]
+ },
+ {
+  "Id_nb": "Insidious_Velvet_Cord",
+  "name": "Insidious Velvet Cord",
+  "live_id": 15279,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "missing bonus",
+   "extra bonus"
+  ]
+ },
+ {
+  "Id_nb": "Verdant_Ornate_Necklace",
+  "name": "Verdant Ornate Necklace",
+  "live_id": 15606,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points",
+   "extra bonus",
+   "missing bonus",
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Luminescent Drakescale Bracer2",
+  "name": "Luminescent Drakescale Bracer",
+  "live_id": 15625,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Ethereal Drakescale Bracer",
+  "name": "Ethereal Drakescale Bracer",
+  "live_id": 15630,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "bounty_midsummer_s_medal_of_valor_all",
+  "name": "Midsummer's Medal of Valor",
+  "live_id": 15906,
+  "package": "OfflineBountycraft",
+  "why": "Bountycraft product (own system)",
+  "issues": [
+   "missing charge/use"
+  ]
+ },
+ {
+  "Id_nb": "bounty_otherworldly_arcane_necklace_all",
+  "name": "Otherworldly Arcane Necklace",
+  "live_id": 16235,
+  "package": "OfflineBountycraft",
+  "why": "Bountycraft product (own system)",
+  "issues": [
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "bounty_otherworldly_mighty_necklace_all",
+  "name": "Otherworldly Mighty Necklace",
+  "live_id": 16236,
+  "package": "OfflineBountycraft",
+  "why": "Bountycraft product (own system)",
+  "issues": [
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "bounty_otherworldly_tempered_necklace_all",
+  "name": "Otherworldly Tempered Necklace",
+  "live_id": 16630,
+  "package": "OfflineBountycraft",
+  "why": "Bountycraft product (own system)",
+  "issues": [
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "bounty_otherworldly_agile_necklace_all",
+  "name": "Otherworldly Agile Necklace",
+  "live_id": 16659,
+  "package": "OfflineBountycraft",
+  "why": "Bountycraft product (own system)",
+  "issues": [
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "bounty_otherworldly_mercurial_necklace_all",
+  "name": "Otherworldly Mercurial Necklace",
+  "live_id": 16693,
+  "package": "OfflineBountycraft",
+  "why": "Bountycraft product (own system)",
+  "issues": [
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "bounty_uther_s_otherworldly_resilient_cloak_all",
+  "name": "Uther's Otherworldly Resilient Cloak",
+  "live_id": 16986,
+  "package": "OfflineBountycraft",
+  "why": "Bountycraft product (own system)",
+  "issues": [
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "bounty_ymir_s_otherworldly_resilient_cloak_all",
+  "name": "Ymir's Otherworldly Resilient Cloak",
+  "live_id": 16987,
+  "package": "OfflineBountycraft",
+  "why": "Bountycraft product (own system)",
+  "issues": [
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "bounty_cliodna_s_otherworldly_resilient_cloak_all",
+  "name": "Cliodna's Otherworldly Resilient Cloak",
+  "live_id": 16988,
+  "package": "OfflineBountycraft",
+  "why": "Bountycraft product (own system)",
+  "issues": [
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "bounty_uther_s_otherworldly_stalwart_cloak_all",
+  "name": "Uther's Otherworldly Stalwart Cloak",
+  "live_id": 17097,
+  "package": "OfflineBountycraft",
+  "why": "Bountycraft product (own system)",
+  "issues": [
+   "missing bonus",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "bounty_ymir_s_otherworldly_stalwart_cloak_all",
+  "name": "Ymir's Otherworldly Stalwart Cloak",
+  "live_id": 17098,
+  "package": "OfflineBountycraft",
+  "why": "Bountycraft product (own system)",
+  "issues": [
+   "missing bonus",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "bounty_cliodna_s_otherworldly_stalwart_cloak_all",
+  "name": "Cliodna's Otherworldly Stalwart Cloak",
+  "live_id": 17099,
+  "package": "OfflineBountycraft",
+  "why": "Bountycraft product (own system)",
+  "issues": [
+   "missing bonus",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "bounty_uther_s_otherworldly_hardy_cloak_all",
+  "name": "Uther's Otherworldly Hardy Cloak",
+  "live_id": 17190,
+  "package": "OfflineBountycraft",
+  "why": "Bountycraft product (own system)",
+  "issues": [
+   "missing bonus",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "bounty_ymir_s_otherworldly_hardy_cloak_all",
+  "name": "Ymir's Otherworldly Hardy Cloak",
+  "live_id": 17191,
+  "package": "OfflineBountycraft",
+  "why": "Bountycraft product (own system)",
+  "issues": [
+   "missing bonus",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "bounty_cliodna_s_otherworldly_hardy_cloak_all",
+  "name": "Cliodna's Otherworldly Hardy Cloak",
+  "live_id": 17192,
+  "package": "OfflineBountycraft",
+  "why": "Bountycraft product (own system)",
+  "issues": [
+   "missing bonus",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "Glacial_Diamond_Ring",
+  "name": "Glacial Diamond Ring",
+  "live_id": 18261,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points"
+  ]
+ },
+ {
+  "Id_nb": "Etched_Ice_Bracer",
+  "name": "Etched Ice Bracer",
+  "live_id": 18262,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points"
+  ]
+ },
+ {
+  "Id_nb": "Icy_Chain",
+  "name": "Icy Chain",
+  "live_id": 18267,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points"
+  ]
+ },
+ {
+  "Id_nb": "Carved_Ice_Belt",
+  "name": "Carved Ice Belt",
+  "live_id": 18273,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points"
+  ]
+ },
+ {
+  "Id_nb": "Prismatic_Opal_Ring",
+  "name": "Prismatic Opal Ring",
+  "live_id": 18363,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points"
+  ]
+ },
+ {
+  "Id_nb": "Bedizened_Bracer_of_Discord",
+  "name": "Bedizened Bracer of Discord",
+  "live_id": 18364,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points"
+  ]
+ },
+ {
+  "Id_nb": "Hurikas_Shadowed_Eye",
+  "name": "Hurika's Shadowed Eye",
+  "live_id": 21156,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points",
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Hurikas_Quill",
+  "name": "Hurika's Quill",
+  "live_id": 21157,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "2_Frozen_Griffon_Mantle",
+  "name": "Frozen Griffon Mantle",
+  "live_id": 21158,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Wind_Blown_Griffon_Mantle",
+  "name": "Wind Blown Griffon Mantle",
+  "live_id": 21159,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "2_Hords_Braided_Belt",
+  "name": "Hord's Braided Belt",
+  "live_id": 21160,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Hord's Blood-Stained Belt",
+  "name": "Hord's Blood-Stained Belt",
+  "live_id": 21161,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "2_Ozurs_Skull_Ring",
+  "name": "Ozur's Skull Ring",
+  "live_id": 21162,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points",
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "2_Ozurs_Shadow_Ring",
+  "name": "Ozur's Shadow Ring",
+  "live_id": 21163,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "2_Otryggs_Darkened_Cloak",
+  "name": "Otrygg's Darkened Cloak",
+  "live_id": 21164,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "2_Otryggs_Jewel",
+  "name": "Otrygg's Jewel",
+  "live_id": 21165,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points",
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Vagns_Mantle",
+  "name": "Vagn's Mantle",
+  "live_id": 21166,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "2_Jewel_of_Vanity",
+  "name": "Jewel of Vanity",
+  "live_id": 21167,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "2_Ice_Bone_Choker",
+  "name": "Ice Bone Choker",
+  "live_id": 21196,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "missing bonus",
+   "missing charge/use",
+   "charge does something else",
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "2_Fervent_Defenders_Choker",
+  "name": "Fervent Defender's Choker",
+  "live_id": 21198,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "missing bonus",
+   "missing charge/use",
+   "charge does something else",
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "2_Dire_Medallion",
+  "name": "Dire Medallion",
+  "live_id": 21199,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "missing bonus",
+   "missing charge/use",
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "2_Eye_of_Fornfrusenen",
+  "name": "Eye of Fornfrusenen",
+  "live_id": 21215,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "1_Blood_Spire_Belt",
+  "name": "Blood Spire Belt",
+  "live_id": 21401,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points",
+   "value",
+   "extra ability"
+  ]
+ },
+ {
+  "Id_nb": "Stone_Boned_Choker",
+  "name": "Stone Boned Choker",
+  "live_id": 21442,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "missing bonus",
+   "missing charge/use",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Medallion_of_Dark_Beauty",
+  "name": "Medallion of Dark Beauty",
+  "live_id": 21443,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "missing bonus",
+   "missing charge/use",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Shadow_Templar_Medallion",
+  "name": "Shadow Templar Medallion",
+  "live_id": 21445,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "missing bonus",
+   "missing charge/use",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Eloquent_Chain_Necklace",
+  "name": "Eloquent Chain Necklace",
+  "live_id": 21446,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "extra bonus",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing charge/use",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Medallion_of_Avoidance",
+  "name": "Medallion of Avoidance",
+  "live_id": 21447,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "missing bonus",
+   "missing charge/use",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Symbiotic Wrap",
+  "name": "Symbiotic Wrap",
+  "live_id": 21466,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Arcane Symbiotic Wrap",
+  "name": "Arcane Symbiotic Wrap",
+  "live_id": 21467,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "1_Banes_Ring",
+  "name": "Bane's Ring",
+  "live_id": 21469,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Sacristan Coward`s Belt",
+  "name": "Sacristan Coward's Belt",
+  "live_id": 21478,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Sacristan_Belt",
+  "name": "Sacristan Belt",
+  "live_id": 21479,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Tome_of_Lichdom",
+  "name": "Tome of Lichdom",
+  "live_id": 21480,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Conservators_Ring",
+  "name": "Conservator's Ring",
+  "live_id": 21717,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points",
+   "extra bonus",
+   "missing bonus",
+   "charge count",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Conservators_Bracer",
+  "name": "Conservator's Bracer",
+  "live_id": 21718,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points",
+   "extra bonus",
+   "missing bonus",
+   "charge count",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "transmogrifying_jewel",
+  "name": "Transmogrifying Jewel",
+  "live_id": 21721,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Ancient_Spore_Clusters_Cloak",
+  "name": "Ancient Spore Cluster's Cloak",
+  "live_id": 21727,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Giant_Spore_Cluster",
+  "name": "Giant Spore Cluster",
+  "live_id": 21728,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Hurionthexs_Belt_of_Intellect",
+  "name": "Hurionthex's Belt of Intellect",
+  "live_id": 21731,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Primal_Ring_of_Earth",
+  "name": "Primal Ring of Earth",
+  "live_id": 21740,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Primal_Ring_of_Air",
+  "name": "Primal Ring of Air",
+  "live_id": 21744,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Primal_Ring_of_Fire",
+  "name": "Primal Ring of Fire",
+  "live_id": 21748,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Primal Watershed Stone",
+  "name": "Primal Watershed Stone",
+  "live_id": 21751,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Primal_Ring_of_Water",
+  "name": "Primal Ring of Water",
+  "live_id": 21752,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Blackthorn_Pendant",
+  "name": "Blackthorn Pendant",
+  "live_id": 21764,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "missing bonus",
+   "missing charge/use",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Dire_Vine_Choker",
+  "name": "Dire Vine Choker",
+  "live_id": 21765,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "missing bonus",
+   "missing charge/use",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Pendant_of_Adroitness",
+  "name": "Pendant of Adroitness",
+  "live_id": 21768,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "missing bonus",
+   "missing charge/use",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Jaralas_Mug",
+  "name": "Jarala's Mug",
+  "live_id": 23101,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Nesnuirs_Pendant",
+  "name": "Nesnuir's Pendant",
+  "live_id": 23128,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Remadun_den_Laerds_Hooded_Mantle",
+  "name": "Remadun den Laerd's Hooded Mantle",
+  "live_id": 23180,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points",
+   "extra bonus",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Duraeks_Cloak_of_the_Embrace",
+  "name": "Dura'ek's Cloak of the Embrace",
+  "live_id": 23228,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Wenoiaks_Ring",
+  "name": "Weno'iak's Ring",
+  "live_id": 23234,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Wenoiaks_Pendant",
+  "name": "Weno'iak's Pendant",
+  "live_id": 23237,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Krackenschteins_Cloak",
+  "name": "Krackenschtein's Cloak",
+  "live_id": 23267,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Anurigundas_Choker",
+  "name": "Anurigunda's Choker",
+  "live_id": 23275,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Anurigunda's Bracer of Nature",
+  "name": "Anurigunda's Bracer of Nature",
+  "live_id": 23276,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Anurigundas_Belt",
+  "name": "Anurigunda's Belt",
+  "live_id": 23278,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Cauldron_of_Clarity",
+  "name": "Cauldron of Clarity",
+  "live_id": 23531,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Fatal_Stone",
+  "name": "Fatal Stone",
+  "live_id": 23533,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Balor's_Blood",
+  "name": "Balor's Blood",
+  "live_id": 23535,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Evil_Eye",
+  "name": "Evil Eye",
+  "live_id": 23536,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "bounty_freezing_obsidian_mythirian_all",
+  "name": "Freezing Obsidian Mythirian",
+  "live_id": 23574,
+  "package": "OfflineBountycraft",
+  "why": "Bountycraft product (own system)",
+  "issues": [
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "Skolls_Sunstone_Collar",
+  "name": "Skoll's Sunstone Collar",
+  "live_id": 23845,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "bounty_dark_dragon_locket_all",
+  "name": "Dark Dragon Locket",
+  "live_id": 26193,
+  "package": "OfflineBountycraft",
+  "why": "Bountycraft product (own system)",
+  "issues": [
+   "missing charge/use"
+  ]
+ },
+ {
+  "Id_nb": "bounty_dark_dragon_crest_all",
+  "name": "Dark Dragon Crest",
+  "live_id": 26195,
+  "package": "OfflineBountycraft",
+  "why": "Bountycraft product (own system)",
+  "issues": [
+   "charge does something else"
+  ]
+ },
+ {
+  "Id_nb": "Fiosrach_Bann",
+  "name": "Fiosrach Bann",
+  "live_id": 27049,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "extra bonus",
+   "value",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Fiosrach_Crios",
+  "name": "Fiosrach Crios",
+  "live_id": 27068,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "extra bonus",
+   "value",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Cliste_Cleoca",
+  "name": "Cliste Cleoca",
+  "live_id": 27080,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Fiosrach_Sgath_Bracer",
+  "name": "Fiosrach Sgath Bracer",
+  "live_id": 27083,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "extra bonus",
+   "missing bonus",
+   "value",
+   "value",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Fairich_Sgath_Bracer",
+  "name": "Fairich Sgath Bracer",
+  "live_id": 27084,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "missing bonus",
+   "value",
+   "missing bonus",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count"
+  ]
+ },
+ {
+  "Id_nb": "Bracer_of_Astute_Deduction",
+  "name": "Bracer of Astute Deduction",
+  "live_id": 33164,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "extra bonus",
+   "value",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Belt_of_Technique",
+  "name": "Belt of Technique",
+  "live_id": 33166,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "missing bonus",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count"
+  ]
+ },
+ {
+  "Id_nb": "Gem_of_the_Skulking_Assassin",
+  "name": "Gem of the Skulking Assassin",
+  "live_id": 33173,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "value",
+   "value",
+   "missing bonus",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Ring_of_the_Pumice",
+  "name": "Ring of the Pumice",
+  "live_id": 33195,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Ring_of_the_Obsidian",
+  "name": "Ring of the Obsidian",
+  "live_id": 33196,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Cloak_of_Intrigue",
+  "name": "Cloak of Intrigue",
+  "live_id": 33197,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Cloak_of_the_Maelstrom",
+  "name": "Cloak of the Maelstrom",
+  "live_id": 33198,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Cloak_of_the_Earth",
+  "name": "Cloak of the Earth",
+  "live_id": 33199,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Cape_of_the_Devout",
+  "name": "Cape of the Devout",
+  "live_id": 33200,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Wulfen_Mystic_Pendant",
+  "name": "Wulfen Mystic Pendant",
+  "live_id": 33335,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "missing bonus",
+   "extra bonus",
+   "extra bonus",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count"
+  ]
+ },
+ {
+  "Id_nb": "Ring_of_Pulverizing",
+  "name": "Ring of Pulverizing",
+  "live_id": 33337,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "extra bonus",
+   "extra bonus",
+   "missing bonus",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count"
+  ]
+ },
+ {
+  "Id_nb": "Necklace_of_the_Body",
+  "name": "Necklace of the Body",
+  "live_id": 33339,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "value",
+   "value",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count"
+  ]
+ },
+ {
+  "Id_nb": "Ring_of_Prey_Skewering",
+  "name": "Ring of Prey Skewering",
+  "live_id": 33341,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "extra bonus",
+   "value",
+   "value",
+   "missing bonus",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count"
+  ]
+ },
+ {
+  "Id_nb": "Ring_of_the_Butcher",
+  "name": "Ring of the Butcher",
+  "live_id": 33342,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "value",
+   "value",
+   "value",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count"
+  ]
+ },
+ {
+  "Id_nb": "Cloak_of_Physical_Buffering",
+  "name": "Cloak of Physical Buffering",
+  "live_id": 33344,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "value",
+   "missing bonus",
+   "value",
+   "missing bonus",
+   "value",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "Limb_Carvers_Ring",
+  "name": "Limb Carver's Ring",
+  "live_id": 33345,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "value",
+   "value",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count"
+  ]
+ },
+ {
+  "Id_nb": "Cloak_of_Elemental_Buffering",
+  "name": "Cloak of Elemental Buffering",
+  "live_id": 33348,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "missing bonus",
+   "value",
+   "missing bonus",
+   "value",
+   "value",
+   "missing bonus",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "Ring_of_the_Cleaver",
+  "name": "Ring of the Cleaver",
+  "live_id": 33349,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "value",
+   "value",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count"
+  ]
+ },
+ {
+  "Id_nb": "Greater_Obstruction_Ring",
+  "name": "Greater Obstruction Ring",
+  "live_id": 33350,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "missing bonus",
+   "missing bonus",
+   "value",
+   "value",
+   "missing bonus",
+   "missing bonus",
+   "missing charge/use"
+  ]
+ },
+ {
+  "Id_nb": "Bloodstained_Silken_Sash",
+  "name": "Bloodstained Silk Sash",
+  "live_id": 33371,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "missing bonus",
+   "value",
+   "missing bonus",
+   "missing bonus",
+   "missing charge/use",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Cloak_of_the_Vicious",
+  "name": "Cloak of the Vicious",
+  "live_id": 33389,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "missing bonus",
+   "missing bonus",
+   "value",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Cloak_of_the_Wicked",
+  "name": "Cloak of the Wicked",
+  "live_id": 33391,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "value",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Bracer_of_the_Blaze",
+  "name": "Bracer of the Blaze",
+  "live_id": 33393,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "extra bonus",
+   "value",
+   "value",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Bracer_of_Shattering",
+  "name": "Bracer of Shattering",
+  "live_id": 33394,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "value",
+   "value",
+   "value",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Wulfen-fur_Trimmed_Cloak",
+  "name": "Wulfen-fur Trimmed Cloak",
+  "live_id": 33396,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "value",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Flawless_Ring_of_Malice",
+  "name": "Flawless Ring of Malice",
+  "live_id": 34532,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "charge count"
+  ]
+ },
+ {
+  "Id_nb": "Shimmering_Satin_Sash",
+  "name": "Shimmering Satin Sash",
+  "live_id": 39601,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "power % stored as flat points",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing charge/use"
+  ]
+ },
+ {
+  "Id_nb": "Gem_Covered_Belt",
+  "name": "Gem Covered Belt",
+  "live_id": 41675,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "missing bonus"
+  ]
+ },
+ {
+  "Id_nb": "Bracer of Arcane Commands",
+  "name": "Bracer of Arcane Commands",
+  "live_id": 49011,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Olcasgean_Bark",
+  "name": "Olcasgean Bark",
+  "live_id": 50023,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "missing bonus",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "extra bonus",
+   "missing bonus",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Olcasgean_Moss_Cloak",
+  "name": "Olcasgean Moss Cloak",
+  "live_id": 50024,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "missing bonus",
+   "value",
+   "missing bonus",
+   "value",
+   "extra bonus",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Defiled_Cowl",
+  "name": "Defiled Cowl",
+  "live_id": 50049,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "extra bonus",
+   "value",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Sanguine Cowl",
+  "name": "Sanguine Cowl",
+  "live_id": 50050,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count",
+   "level requirement",
+   "realm lock"
+  ]
+ },
+ {
+  "Id_nb": "Unearthly_Cowl",
+  "name": "Unearthly Cowl",
+  "live_id": 50051,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "missing bonus",
+   "extra bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "charge count",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Ring_of_Tarkaoz",
+  "name": "Ring of Tarka'oz",
+  "live_id": 63409,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "extra bonus",
+   "value",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing charge/use",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Dragonscale_Bracelet",
+  "name": "Dragonscale Bracelet",
+  "live_id": 63442,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "value",
+   "extra bonus",
+   "value",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "value",
+   "missing bonus",
+   "missing bonus",
+   "missing bonus",
+   "missing charge/use",
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Ring_of_Arcane_Strength",
+  "name": "Ring of Arcane Strength",
+  "live_id": 63469,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Ring_of_Arcane_Gestures",
+  "name": "Ring of Arcane Gestures",
+  "live_id": 63481,
+  "package": "atlas_orbs_item",
+  "why": "Atlas orb gear (own system, Atlas stats on purpose)",
+  "issues": [
+   "level requirement"
+  ]
+ },
+ {
+  "Id_nb": "Bracer_of_the_Deep",
+  "why": "matched by two live versions with different stats (level versions): left",
+  "versions": [
+   {
+    "SpellID": 803851,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   },
+   {
+    "SpellID": 803852,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  ]
+ },
+ {
+  "Id_nb": "toa_arxem_s_wristguard_all",
+  "why": "matched by two live versions with different stats (level versions): left",
+  "versions": [
+   {
+    "SpellID": 803851
+   },
+   {
+    "SpellID": 803852
+   }
+  ]
+ },
+ {
+  "Id_nb": "Zahur's_Necklace",
+  "why": "matched by two live versions with different stats (level versions): left",
+  "versions": [
+   {
+    "SpellID": 803851
+   },
+   {
+    "SpellID": 803852
+   }
+  ]
+ },
+ {
+  "Id_nb": "Preserved_Crocodile_Eye",
+  "why": "matched by two live versions with different stats (level versions): left",
+  "versions": [
+   {
+    "SpellID": 803851
+   },
+   {
+    "SpellID": 803852
+   }
+  ]
+ },
+ {
+  "Id_nb": "Necklace_of_the_Twilight",
+  "why": "matched by two live versions with different stats (level versions): left",
+  "versions": [
+   {
+    "SpellID": 803851
+   },
+   {
+    "SpellID": 803852
+   }
+  ]
+ },
+ {
+  "Id_nb": "Choker_of_the_Zephyr",
+  "why": "matched by two live versions with different stats (level versions): left",
+  "versions": [
+   {
+    "SpellID": 803851
+   },
+   {
+    "SpellID": 803852
+   }
+  ]
+ },
+ {
+  "Id_nb": "Choker_of_Thunder",
+  "why": "matched by two live versions with different stats (level versions): left",
+  "versions": [
+   {
+    "SpellID": 803851
+   },
+   {
+    "SpellID": 803852
+   }
+  ]
+ }
+]

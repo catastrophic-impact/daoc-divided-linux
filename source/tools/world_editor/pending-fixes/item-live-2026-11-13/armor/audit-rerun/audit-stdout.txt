@@ -1,0 +1,459 @@
+{
+ "world": "opendaoc.sqlite3.db",
+ "live_records_armor_shield": 10071,
+ "artifacts_excluded": 166,
+ "test_room_only_excluded": 485,
+ "live_distinct_versions": 9348,
+ "live_distinct_by_realm": {
+  "Albion": 3342,
+  "Midgard": 2868,
+  "All": 179,
+  "Hibernia": 2959
+ },
+ "matched": 6340,
+ "matched_by_realm": {
+  "Albion": 2317,
+  "Midgard": 1990,
+  "All": 55,
+  "Hibernia": 1978
+ },
+ "missing_total": 3015,
+ "missing_post_1126": 7,
+ "missing_by_realm": {
+  "Albion": 1025,
+  "Hibernia": 981,
+  "Midgard": 878,
+  "All": 131
+ },
+ "missing_by_kind_slot": {
+  "armor | torso": 573,
+  "armor | legs": 475,
+  "armor | arms": 441,
+  "armor | hands": 426,
+  "armor | feet": 416,
+  "armor | helm": 409,
+  "shield | shield": 275
+ },
+ "missing_by_why": {
+  "missing entirely": 2748,
+  "this version missing (name exists at another level/stats, already paired)": 189,
+  "name exists as another type/slot": 56,
+  "exists only on another realm": 15,
+  "post-1.126 live item (DAoC.gg/Buddy only), missing": 7
+ },
+ "missing_by_source": {
+  "store": 2025,
+  "drop: monster we lack": 374,
+  "drop: monster we have": 286,
+  "drop: monster only as NpcTemplate": 193,
+  "quest": 134,
+  "no source listed": 3
+ },
+ "missing_by_era": {
+  "RvR / Battlegrounds": 836,
+  "New player hubs / tutorial": 666,
+  "Trials of Atlantis": 590,
+  "Classic": 313,
+  "Drop, monster location unknown": 183,
+  "Quest": 134,
+  "Store (classic/other)": 98,
+  "Shrouded Isles": 86,
+  "Catacombs / Labyrinth / later": 49,
+  "Darkness Falls": 17,
+  "Gem-tier store sets (era unclear)": 17,
+  "Dragon / Dragonsworn": 13,
+  "Live events": 7,
+  "Epic class armour (store/quest)": 6
+ },
+ "missing_by_band": {
+  "41-50": 664,
+  "51 (ToA/ML material)": 618,
+  "21-30": 523,
+  "31-40": 491,
+  "11-20": 478,
+  "1-10": 241
+ },
+ "missing_by_realm_source": {
+  "Albion | store": 711,
+  "Hibernia | store": 643,
+  "Midgard | store": 583,
+  "Midgard | drop: monster we lack": 136,
+  "Hibernia | drop: monster we lack": 126,
+  "Albion | drop: monster we have": 114,
+  "Albion | drop: monster we lack": 98,
+  "All | store": 88,
+  "Hibernia | drop: monster we have": 86,
+  "Hibernia | drop: monster only as NpcTemplate": 72,
+  "Midgard | drop: monster we have": 71,
+  "Albion | drop: monster only as NpcTemplate": 68,
+  "Hibernia | quest": 54,
+  "Midgard | drop: monster only as NpcTemplate": 48,
+  "Midgard | quest": 40,
+  "Albion | quest": 34,
+  "All | drop: monster we have": 15,
+  "All | drop: monster we lack": 14,
+  "All | quest": 6,
+  "All | drop: monster only as NpcTemplate": 5,
+  "All | no source listed": 3
+ },
+ "missing_by_realm_slot": {
+  "Albion | torso": 251,
+  "Hibernia | torso": 164,
+  "Albion | legs": 162,
+  "Hibernia | legs": 156,
+  "Midgard | legs": 154,
+  "Midgard | torso": 153,
+  "Albion | arms": 152,
+  "Hibernia | arms": 151,
+  "Albion | helm": 145,
+  "Albion | hands": 142,
+  "Hibernia | hands": 141,
+  "Midgard | feet": 139,
+  "Midgard | arms": 137,
+  "Albion | feet": 136,
+  "Hibernia | feet": 133,
+  "Hibernia | helm": 128,
+  "Midgard | hands": 127,
+  "Midgard | helm": 123,
+  "Hibernia | shield": 108,
+  "All | shield": 85,
+  "Midgard | shield": 45,
+  "Albion | shield": 37,
+  "All | hands": 16,
+  "All | helm": 13,
+  "All | feet": 8,
+  "All | torso": 5,
+  "All | legs": 3,
+  "All | arms": 1
+ },
+ "missing_by_realm_band": {
+  "Albion | 41-50": 231,
+  "Hibernia | 51 (ToA/ML material)": 228,
+  "Hibernia | 41-50": 209,
+  "Albion | 21-30": 203,
+  "Midgard | 41-50": 202,
+  "Albion | 11-20": 188,
+  "Midgard | 51 (ToA/ML material)": 182,
+  "Albion | 31-40": 173,
+  "Hibernia | 31-40": 163,
+  "Hibernia | 21-30": 163,
+  "Albion | 51 (ToA/ML material)": 161,
+  "Hibernia | 11-20": 147,
+  "Midgard | 21-30": 140,
+  "Midgard | 31-40": 140,
+  "Midgard | 11-20": 130,
+  "Midgard | 1-10": 84,
+  "Hibernia | 1-10": 71,
+  "Albion | 1-10": 69,
+  "All | 51 (ToA/ML material)": 47,
+  "All | 41-50": 22,
+  "All | 1-10": 17,
+  "All | 21-30": 17,
+  "All | 31-40": 15,
+  "All | 11-20": 13
+ },
+ "missing_by_realm_era": {
+  "Hibernia | RvR / Battlegrounds": 288,
+  "Albion | RvR / Battlegrounds": 286,
+  "Albion | New player hubs / tutorial": 233,
+  "Midgard | RvR / Battlegrounds": 227,
+  "Albion | Trials of Atlantis": 226,
+  "Midgard | New player hubs / tutorial": 215,
+  "Hibernia | New player hubs / tutorial": 200,
+  "Hibernia | Trials of Atlantis": 183,
+  "Midgard | Trials of Atlantis": 181,
+  "Hibernia | Classic": 125,
+  "Albion | Classic": 92,
+  "Midgard | Drop, monster location unknown": 89,
+  "Midgard | Classic": 76,
+  "Albion | Shrouded Isles": 59,
+  "Hibernia | Drop, monster location unknown": 58,
+  "Hibernia | Quest": 54,
+  "Hibernia | Store (classic/other)": 42,
+  "Midgard | Quest": 40,
+  "Albion | Drop, monster location unknown": 36,
+  "All | RvR / Battlegrounds": 35,
+  "Albion | Quest": 34,
+  "All | Store (classic/other)": 24,
+  "All | Classic": 20,
+  "Albion | Store (classic/other)": 20,
+  "Albion | Catacombs / Labyrinth / later": 20,
+  "All | New player hubs / tutorial": 18,
+  "Hibernia | Shrouded Isles": 15,
+  "All | Catacombs / Labyrinth / later": 15,
+  "Albion | Gem-tier store sets (era unclear)": 13,
+  "Midgard | Store (classic/other)": 12,
+  "Midgard | Dragon / Dragonsworn": 11,
+  "Midgard | Shrouded Isles": 11,
+  "Midgard | Catacombs / Labyrinth / later": 9,
+  "Midgard | Darkness Falls": 7,
+  "All | Live events": 7,
+  "All | Quest": 6,
+  "Albion | Darkness Falls": 5,
+  "Hibernia | Catacombs / Labyrinth / later": 5,
+  "Hibernia | Gem-tier store sets (era unclear)": 4,
+  "Hibernia | Darkness Falls": 3,
+  "Hibernia | Epic class armour (store/quest)": 3,
+  "All | Epic class armour (store/quest)": 3,
+  "All | Darkness Falls": 2,
+  "Hibernia | Dragon / Dragonsworn": 1,
+  "All | Shrouded Isles": 1,
+  "Albion | Dragon / Dragonsworn": 1
+ },
+ "missing_by_kind_source": {
+  "armor | store": 1855,
+  "armor | drop: monster we lack": 335,
+  "armor | drop: monster we have": 277,
+  "armor | drop: monster only as NpcTemplate": 190,
+  "shield | store": 170,
+  "armor | quest": 83,
+  "shield | quest": 51,
+  "shield | drop: monster we lack": 39,
+  "shield | drop: monster we have": 9,
+  "shield | drop: monster only as NpcTemplate": 3,
+  "shield | no source listed": 3
+ },
+ "missing_by_set": {
+  "Bounty point \"Hero\" gear": 695,
+  "Battleground / hub quest gear": 679,
+  "ToA Aurulite / Atlantean merchant": 493,
+  "Labyrinth / Minotaur": 99,
+  "ToA named drops (material template)": 83,
+  "Dragonslayer": 33,
+  "Darkness Rising": 24,
+  "Gem-tier store sets (Sapphire/Emerald/Diamond lists)": 17,
+  "Dragon raid drops": 12,
+  "Darkness Falls / Legion": 12,
+  "Epic class armour": 9,
+  "Master Level step armour (ToA)": 7,
+  "post-1.126 live additions": 7,
+  "Catacombs Good/Possessed & Inconnu": 6
+ },
+ "wrong_total": 2123,
+ "wrong_by_severity": {
+  "minor": 1262,
+  "major": 861
+ },
+ "wrong_by_realm": {
+  "Albion | minor": 467,
+  "Midgard | minor": 418,
+  "Hibernia | minor": 368,
+  "Hibernia | major": 301,
+  "Albion | major": 275,
+  "Midgard | major": 266,
+  "All | major": 19,
+  "All | minor": 9
+ },
+ "wrong_by_field": {
+  "level": 1447,
+  "bonuses": 614,
+  "AF": 429,
+  "spells_other_id": 330,
+  "bonus_level": 330,
+  "spells_missing": 282,
+  "speed_x10": 75,
+  "dps_x10": 69,
+  "shield_size": 58,
+  "absorb": 19
+ },
+ "wrong_major_by_slot": {
+  "armor | torso": 203,
+  "shield | shield": 151,
+  "armor | helm": 145,
+  "armor | feet": 94,
+  "armor | hands": 94,
+  "armor | legs": 90,
+  "armor | arms": 84
+ },
+ "unobtainable_total": 665,
+ "matched_unobtainable_but_sibling_version_obtainable": 118,
+ "unobtainable_by_fix": {
+  "monster not spawned": 334,
+  "quest reward: quest needed": 141,
+  "no live source listed": 110,
+  "add to a merchant list": 63,
+  "add loot row: live monster is spawned": 17
+ },
+ "unobtainable_by_realm": {
+  "Albion": 184,
+  "Hibernia": 164,
+  "Midgard": 160,
+  "All": 157
+ },
+ "unobtainable_by_slot": {
+  "armor | torso": 135,
+  "armor | legs": 108,
+  "armor | feet": 97,
+  "armor | hands": 95,
+  "armor | arms": 95,
+  "armor | helm": 79,
+  "shield | shield": 56
+ },
+ "unobtainable_by_band": {
+  "51 (ToA/ML material)": 361,
+  "41-50": 181,
+  "31-40": 54,
+  "11-20": 28,
+  "21-30": 27,
+  "1-10": 14
+ },
+ "unobtainable_by_era": {
+  "Classic": 227,
+  "Quest": 132,
+  "Drop, monster location unknown": 110,
+  "Trials of Atlantis": 78,
+  "Gem-tier store sets (era unclear)": 41,
+  "Catacombs / Labyrinth / later": 35,
+  "Shrouded Isles": 22,
+  "RvR / Battlegrounds": 14,
+  "no source listed": 3,
+  "Darkness Falls": 1,
+  "Dragon / Dragonsworn": 1,
+  "New player hubs / tutorial": 1
+ },
+ "unobtainable_loot_rows_but_mob_not_spawned": 397,
+ "unobtainable_merchant_list_unattached": 134,
+ "world_armor_rows": 14272,
+ "world_armor_rows_without_live_twin": 7932,
+ "world_unmatched_rows_routes": {
+  "obtainable": 6273,
+  "no route": 1634,
+  "custom (Stormforged/Sovereign/Regalia)": 25
+ },
+ "crafted_recipes_armor_shield": 3921,
+ "crafted_by_status": {
+  "Armorcraft | in world": 1687,
+  "Tailoring | in world": 1517,
+  "Bountycraft | in world": 482,
+  "Armorcraft | missing": 133,
+  "Tailoring | missing": 101,
+  "Bountycraft | missing": 1
+ },
+ "crafted_level_differs_from_client_recipe_basic_tiers": 180,
+ "crafted_tier_completeness": {
+  "Albion | Armorcraft | Chain Jester Hats": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | Chain Tarbooshes": {
+   "in world": 9,
+   "missing": 1
+  },
+  "Albion | Armorcraft | Chain Woodsman's Caps": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | Dragonsworn Chain Armor": {
+   "in world": 14
+  },
+  "Albion | Armorcraft | Dragonsworn Plate Armor": {
+   "in world": 8
+  },
+  "Albion | Armorcraft | Dragonsworn Studded Armor": {
+   "in world": 8
+  },
+  "Albion | Armorcraft | Inconnu Crypt Chain": {
+   "missing": 5
+  },
+  "Albion | Armorcraft | Inconnu Crypt Plate": {
+   "missing": 5
+  },
+  "Albion | Armorcraft | Inconnu Crypt Studded": {
+   "missing": 5
+  },
+  "Albion | Armorcraft | Plate Jester Hats": {
+   "in world": 7,
+   "missing": 1
+  },
+  "Albion | Armorcraft | Plate Tarbooshes": {
+   "in world": 8
+  },
+  "Albion | Armorcraft | Plate Woodsman's Caps": {
+   "in world": 8
+  },
+  "Albion | Armorcraft | Sigil Chain Armor": {
+   "in world": 14
+  },
+  "Albion | Armorcraft | Sigil Plate Armor": {
+   "in world": 8,
+   "missing": 2
+  },
+  "Albion | Armorcraft | Sigil Studded Armor": {
+   "in world": 7,
+   "missing": 1
+  },
+  "Albion | Armorcraft | Studded Jester Hats": {
+   "in world": 7
+  },
+  "Albion | Armorcraft | Studded Tarbooshes": {
+   "in world": 6,
+   "missing": 1
+  },
+  "Albion | Armorcraft | Studded Woodsman's Caps": {
+   "in world": 7
+  },
+  "Albion | Armorcraft | boned arms": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | boned boots": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | boned gauntlets": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | boned helm": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | boned legs": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | boned vest": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | breastplate": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | chain boots": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | chain coif": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | chain hauberk": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | chain legs": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | chain mittens": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | chain sleeves": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | fluted breastplate": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | fluted helm": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | fluted plate arms": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | fluted plate boots": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | fluted plate gauntlets": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | fluted plate legs": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | full helm": {
+   "in world": 10
+  },
+  "Albion | Armorcraft | full plate boots": {
+   "in world": 6
+  },
+  "Albion | Armorcraft | full plate breastplate": {
+   "in world": 6
+  },
+  "Albion | Armorcraf

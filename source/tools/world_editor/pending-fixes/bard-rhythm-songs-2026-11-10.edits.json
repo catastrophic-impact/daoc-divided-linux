@@ -1,0 +1,47 @@
+[
+ {
+  "table": "LineXSpell",
+  "key": "bard-rhythm-5161",
+  "insert": {
+   "LineName": "Bard Nurture Spec",
+   "SpellID": 5161,
+   "Level": 2
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "bard-rhythm-5162",
+  "insert": {
+   "LineName": "Bard Nurture Spec",
+   "SpellID": 5162,
+   "Level": 12
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "bard-rhythm-5163",
+  "insert": {
+   "LineName": "Bard Nurture Spec",
+   "SpellID": 5163,
+   "Level": 22
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "bard-rhythm-5164",
+  "insert": {
+   "LineName": "Bard Nurture Spec",
+   "SpellID": 5164,
+   "Level": 32
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "key": "bard-rhythm-5165",
+  "insert": {
+   "LineName": "Bard Nurture Spec",
+   "SpellID": 5165,
+   "Level": 42
+  }
+ }
+]

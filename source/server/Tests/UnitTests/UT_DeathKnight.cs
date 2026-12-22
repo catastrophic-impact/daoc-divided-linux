@@ -37,6 +37,15 @@ namespace DOL.UnitTests
             new(new DbSpell { Name = type.ToString(), Type = type.ToString(), Target = target, Value = value, Duration = duration }, 50);
 
         [Test]
+        public void DeathKnightTrainsAtDiscipleTrainers()
+        {
+            // DR-582: the class does not inherit ClassDisciple, so its base class is found by its attribute's name.
+            Assert.That(ScriptMgr.FindCharacterBaseClass((int)eCharacterClass.DeathKnight)?.ID, Is.EqualTo((int)eCharacterClass.Disciple));
+            Assert.That(ScriptMgr.FindCharacterBaseClass((int)eCharacterClass.Necromancer)?.ID, Is.EqualTo((int)eCharacterClass.Disciple));
+            Assert.That(ScriptMgr.FindCharacterBaseClass((int)eCharacterClass.Disciple)?.ID, Is.EqualTo((int)eCharacterClass.Disciple));
+        }
+
+        [Test]
         public void ChthonicArmorFollowsTheLevelBands()
         {
             Assert.That(DeathKnight.ChthonicArmor(50), Is.EqualTo(125), "1.123B");

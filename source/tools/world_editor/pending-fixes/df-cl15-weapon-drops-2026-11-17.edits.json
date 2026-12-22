@@ -1,0 +1,8 @@
+[
+  {"table": "LootGenerator", "insert": {
+    "LootGenerator_ID": "local-df-cl15-weapon-drops",
+    "LootGeneratorClass": "DOL.GS.LootGeneratorDarknessFallsWeapons",
+    "RegionID": 249,
+    "ExclusivePriority": 0
+  }}
+]

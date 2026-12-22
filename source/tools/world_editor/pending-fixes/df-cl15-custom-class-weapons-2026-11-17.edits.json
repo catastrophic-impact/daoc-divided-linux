@@ -1,0 +1,866 @@
+[
+ {
+  "table": "ItemTemplate",
+  "copy": "bounty_glacial_thane_axe_mid",
+  "key": "bounty_glacial_stormforged_axe_mid",
+  "set": {
+   "Name": "Glacial Stormforged Axe",
+   "AllowedClasses": "64",
+   "Description": "Divided Realms CL15 Darkness Falls weapon for the Stormforged (DR-463)",
+   "Bonus1Type": 164,
+   "Bonus1": 6,
+   "Bonus2Type": 1,
+   "Bonus2": 23,
+   "Bonus3Type": 6,
+   "Bonus3": 20,
+   "Bonus4Type": 3,
+   "Bonus4": 20,
+   "Bonus5Type": 201,
+   "Bonus5": 9,
+   "Bonus6Type": 206,
+   "Bonus6": 9,
+   "Bonus7Type": 173,
+   "Bonus7": 6,
+   "Bonus8Type": 200,
+   "Bonus8": 6,
+   "Bonus9Type": 155,
+   "Bonus9": 6,
+   "Bonus10Type": 198,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "MerchantItem_ID": "cl15_blood_weapons_mid-dr463-bounty_glacial_stormforged_axe_mid",
+   "ItemListID": "cl15_blood_weapons_mid",
+   "ItemTemplateID": "bounty_glacial_stormforged_axe_mid",
+   "PageNumber": 2,
+   "SlotPosition": 9
+  }
+ },
+ {
+  "table": "CraftedItem",
+  "insert": {
+   "CraftedItem_ID": "30016",
+   "CraftedItemID": "30016",
+   "Id_nb": "bounty_glacial_stormforged_axe_mid",
+   "CraftingLevel": 0,
+   "CraftingSkillType": 5,
+   "MakeTemplated": 1
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "5e5461f7-d3a7-5f05-ad61-e11482dafc59",
+   "CraftedItemId_nb": "bounty_glacial_stormforged_axe_mid",
+   "IngredientId_nb": "Ancient_Lich_Tooth",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "0cd8d988-6256-57be-9bd1-b456a666daf9",
+   "CraftedItemId_nb": "bounty_glacial_stormforged_axe_mid",
+   "IngredientId_nb": "Ancient_Necrotic_Brain_Fluid",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "da90b851-e043-53e8-9008-a74e60162fc1",
+   "CraftedItemId_nb": "bounty_glacial_stormforged_axe_mid",
+   "IngredientId_nb": "bounty_recipe_darkness_falls",
+   "Count": 1
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "e5cf5563-8012-5a3e-b908-d53161790a8e",
+   "CraftedItemId_nb": "bounty_glacial_stormforged_axe_mid",
+   "IngredientId_nb": "bounty_weapon_mold",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "d85797d0-8d0a-56a8-b2de-57351eef6538",
+   "CraftedItemId_nb": "bounty_glacial_stormforged_axe_mid",
+   "IngredientId_nb": "stardust",
+   "Count": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "copy": "bounty_glacial_thane_hammer_mid",
+  "key": "bounty_glacial_stormforged_hammer_mid",
+  "set": {
+   "Name": "Glacial Stormforged Hammer",
+   "AllowedClasses": "64",
+   "Description": "Divided Realms CL15 Darkness Falls weapon for the Stormforged (DR-463)",
+   "Bonus1Type": 164,
+   "Bonus1": 6,
+   "Bonus2Type": 1,
+   "Bonus2": 23,
+   "Bonus3Type": 6,
+   "Bonus3": 20,
+   "Bonus4Type": 3,
+   "Bonus4": 20,
+   "Bonus5Type": 201,
+   "Bonus5": 9,
+   "Bonus6Type": 206,
+   "Bonus6": 9,
+   "Bonus7Type": 173,
+   "Bonus7": 6,
+   "Bonus8Type": 200,
+   "Bonus8": 6,
+   "Bonus9Type": 155,
+   "Bonus9": 6,
+   "Bonus10Type": 198,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "MerchantItem_ID": "cl15_blood_weapons_mid-dr463-bounty_glacial_stormforged_hammer_mid",
+   "ItemListID": "cl15_blood_weapons_mid",
+   "ItemTemplateID": "bounty_glacial_stormforged_hammer_mid",
+   "PageNumber": 2,
+   "SlotPosition": 10
+  }
+ },
+ {
+  "table": "CraftedItem",
+  "insert": {
+   "CraftedItem_ID": "30017",
+   "CraftedItemID": "30017",
+   "Id_nb": "bounty_glacial_stormforged_hammer_mid",
+   "CraftingLevel": 0,
+   "CraftingSkillType": 5,
+   "MakeTemplated": 1
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "69252233-1a18-56eb-855b-52a64b1cc46d",
+   "CraftedItemId_nb": "bounty_glacial_stormforged_hammer_mid",
+   "IngredientId_nb": "Ancient_Lich_Tooth",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "d90a768b-82e8-5a0a-aa0e-ae220f71abbb",
+   "CraftedItemId_nb": "bounty_glacial_stormforged_hammer_mid",
+   "IngredientId_nb": "Ancient_Necrotic_Brain_Fluid",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "1446ba1c-17cc-5443-b1f1-9975ff7f2c2e",
+   "CraftedItemId_nb": "bounty_glacial_stormforged_hammer_mid",
+   "IngredientId_nb": "bounty_recipe_darkness_falls",
+   "Count": 1
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "135ed52e-e0ce-53a4-9ecb-f6da6c2e1d17",
+   "CraftedItemId_nb": "bounty_glacial_stormforged_hammer_mid",
+   "IngredientId_nb": "bounty_weapon_mold",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "24ccc952-ebfe-5b1a-a4e0-cbd0e42b08e3",
+   "CraftedItemId_nb": "bounty_glacial_stormforged_hammer_mid",
+   "IngredientId_nb": "stardust",
+   "Count": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "copy": "bounty_blighted_thane_heavy_axe_mid",
+  "key": "bounty_blighted_stormforged_heavy_axe_mid",
+  "set": {
+   "Name": "Blighted Stormforged Heavy Axe",
+   "AllowedClasses": "64",
+   "Description": "Divided Realms CL15 Darkness Falls weapon for the Stormforged (DR-463)",
+   "Bonus1Type": 164,
+   "Bonus1": 6,
+   "Bonus2Type": 1,
+   "Bonus2": 23,
+   "Bonus3Type": 6,
+   "Bonus3": 20,
+   "Bonus4Type": 3,
+   "Bonus4": 20,
+   "Bonus5Type": 201,
+   "Bonus5": 9,
+   "Bonus6Type": 206,
+   "Bonus6": 9,
+   "Bonus7Type": 173,
+   "Bonus7": 6,
+   "Bonus8Type": 200,
+   "Bonus8": 6,
+   "Bonus9Type": 155,
+   "Bonus9": 6,
+   "Bonus10Type": 198,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "MerchantItem_ID": "cl15_blood_weapons_mid-dr463-bounty_blighted_stormforged_heavy_axe_mid",
+   "ItemListID": "cl15_blood_weapons_mid",
+   "ItemTemplateID": "bounty_blighted_stormforged_heavy_axe_mid",
+   "PageNumber": 2,
+   "SlotPosition": 11
+  }
+ },
+ {
+  "table": "CraftedItem",
+  "insert": {
+   "CraftedItem_ID": "30018",
+   "CraftedItemID": "30018",
+   "Id_nb": "bounty_blighted_stormforged_heavy_axe_mid",
+   "CraftingLevel": 0,
+   "CraftingSkillType": 5,
+   "MakeTemplated": 1
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "4fe081a6-f36a-51c1-b13d-a5310528400b",
+   "CraftedItemId_nb": "bounty_blighted_stormforged_heavy_axe_mid",
+   "IngredientId_nb": "Ancient_Lich_Tooth",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "9cb3065d-07e9-58a5-b7ce-704e5fa4a619",
+   "CraftedItemId_nb": "bounty_blighted_stormforged_heavy_axe_mid",
+   "IngredientId_nb": "Ancient_Necrotic_Brain_Fluid",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "5a801058-24b5-57cf-8803-a4b346ef2565",
+   "CraftedItemId_nb": "bounty_blighted_stormforged_heavy_axe_mid",
+   "IngredientId_nb": "bounty_recipe_darkness_falls",
+   "Count": 1
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "52d24075-b033-5654-b675-e0f076b7b95c",
+   "CraftedItemId_nb": "bounty_blighted_stormforged_heavy_axe_mid",
+   "IngredientId_nb": "bounty_weapon_mold",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "0a71b695-aabd-58cc-9a65-27a1b3658798",
+   "CraftedItemId_nb": "bounty_blighted_stormforged_heavy_axe_mid",
+   "IngredientId_nb": "stardust",
+   "Count": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "copy": "bounty_blighted_thane_heavy_hammer_mid",
+  "key": "bounty_blighted_stormforged_heavy_hammer_mid",
+  "set": {
+   "Name": "Blighted Stormforged Heavy Hammer",
+   "AllowedClasses": "64",
+   "Description": "Divided Realms CL15 Darkness Falls weapon for the Stormforged (DR-463)",
+   "Bonus1Type": 164,
+   "Bonus1": 6,
+   "Bonus2Type": 1,
+   "Bonus2": 23,
+   "Bonus3Type": 6,
+   "Bonus3": 20,
+   "Bonus4Type": 3,
+   "Bonus4": 20,
+   "Bonus5Type": 201,
+   "Bonus5": 9,
+   "Bonus6Type": 206,
+   "Bonus6": 9,
+   "Bonus7Type": 173,
+   "Bonus7": 6,
+   "Bonus8Type": 200,
+   "Bonus8": 6,
+   "Bonus9Type": 155,
+   "Bonus9": 6,
+   "Bonus10Type": 198,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "MerchantItem_ID": "cl15_blood_weapons_mid-dr463-bounty_blighted_stormforged_heavy_hammer_mid",
+   "ItemListID": "cl15_blood_weapons_mid",
+   "ItemTemplateID": "bounty_blighted_stormforged_heavy_hammer_mid",
+   "PageNumber": 2,
+   "SlotPosition": 12
+  }
+ },
+ {
+  "table": "CraftedItem",
+  "insert": {
+   "CraftedItem_ID": "30019",
+   "CraftedItemID": "30019",
+   "Id_nb": "bounty_blighted_stormforged_heavy_hammer_mid",
+   "CraftingLevel": 0,
+   "CraftingSkillType": 5,
+   "MakeTemplated": 1
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "7a1f1be6-90b3-5a93-a225-9c30ea4ab2b2",
+   "CraftedItemId_nb": "bounty_blighted_stormforged_heavy_hammer_mid",
+   "IngredientId_nb": "Ancient_Lich_Tooth",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "1ecd433c-3098-51f9-8c0b-bc802cc07ec7",
+   "CraftedItemId_nb": "bounty_blighted_stormforged_heavy_hammer_mid",
+   "IngredientId_nb": "Ancient_Necrotic_Brain_Fluid",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "4bac6c55-6284-5943-a894-8cc74112ee73",
+   "CraftedItemId_nb": "bounty_blighted_stormforged_heavy_hammer_mid",
+   "IngredientId_nb": "bounty_recipe_darkness_falls",
+   "Count": 1
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "f73a931b-7d81-504d-97e5-d2f3c4689388",
+   "CraftedItemId_nb": "bounty_blighted_stormforged_heavy_hammer_mid",
+   "IngredientId_nb": "bounty_weapon_mold",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "c4c8d6c0-0dcb-58f6-87d7-46428dca5381",
+   "CraftedItemId_nb": "bounty_blighted_stormforged_heavy_hammer_mid",
+   "IngredientId_nb": "stardust",
+   "Count": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "copy": "bounty_darkflame_armsman_blade_alb",
+  "key": "bounty_darkflame_pendragon_blade_alb",
+  "set": {
+   "Name": "Darkflame Pendragon Blade",
+   "AllowedClasses": "65",
+   "Description": "Divided Realms CL15 Darkness Falls weapon for the Pendragon Sovereign (DR-463)",
+   "Bonus1Type": 164,
+   "Bonus1": 6,
+   "Bonus2Type": 1,
+   "Bonus2": 23,
+   "Bonus3Type": 6,
+   "Bonus3": 20,
+   "Bonus4Type": 3,
+   "Bonus4": 20,
+   "Bonus5Type": 201,
+   "Bonus5": 9,
+   "Bonus6Type": 206,
+   "Bonus6": 9,
+   "Bonus7Type": 173,
+   "Bonus7": 6,
+   "Bonus8Type": 200,
+   "Bonus8": 6,
+   "Bonus9Type": 155,
+   "Bonus9": 6,
+   "Bonus10Type": 198,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "MerchantItem_ID": "cl15_blood_weapons_alb-dr463-bounty_darkflame_pendragon_blade_alb",
+   "ItemListID": "cl15_blood_weapons_alb",
+   "ItemTemplateID": "bounty_darkflame_pendragon_blade_alb",
+   "PageNumber": 2,
+   "SlotPosition": 0
+  }
+ },
+ {
+  "table": "CraftedItem",
+  "insert": {
+   "CraftedItem_ID": "30020",
+   "CraftedItemID": "30020",
+   "Id_nb": "bounty_darkflame_pendragon_blade_alb",
+   "CraftingLevel": 0,
+   "CraftingSkillType": 5,
+   "MakeTemplated": 1
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "065843c1-a6e5-5fc4-9cd3-e80ef06559d6",
+   "CraftedItemId_nb": "bounty_darkflame_pendragon_blade_alb",
+   "IngredientId_nb": "Ancient_Lich_Tooth",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "f7a12cfa-8c2b-5b87-aa96-951ec1a97c6f",
+   "CraftedItemId_nb": "bounty_darkflame_pendragon_blade_alb",
+   "IngredientId_nb": "Ancient_Necrotic_Brain_Fluid",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "c07888d5-e332-504e-840d-043a730f26d1",
+   "CraftedItemId_nb": "bounty_darkflame_pendragon_blade_alb",
+   "IngredientId_nb": "bounty_recipe_darkness_falls",
+   "Count": 1
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "39cb426f-25e0-5e45-aa21-f4cdad8adf9b",
+   "CraftedItemId_nb": "bounty_darkflame_pendragon_blade_alb",
+   "IngredientId_nb": "bounty_weapon_mold",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "0be8bd55-a5b2-541d-bc30-53f4f4775b16",
+   "CraftedItemId_nb": "bounty_darkflame_pendragon_blade_alb",
+   "IngredientId_nb": "stardust",
+   "Count": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "copy": "bounty_chthonian_armsman_halberd_alb",
+  "key": "bounty_chthonian_pendragon_halberd_alb",
+  "set": {
+   "Name": "Chthonian Pendragon Halberd",
+   "AllowedClasses": "65",
+   "Description": "Divided Realms CL15 Darkness Falls weapon for the Pendragon Sovereign (DR-463)",
+   "Bonus1Type": 164,
+   "Bonus1": 6,
+   "Bonus2Type": 1,
+   "Bonus2": 23,
+   "Bonus3Type": 6,
+   "Bonus3": 20,
+   "Bonus4Type": 3,
+   "Bonus4": 20,
+   "Bonus5Type": 201,
+   "Bonus5": 9,
+   "Bonus6Type": 206,
+   "Bonus6": 9,
+   "Bonus7Type": 173,
+   "Bonus7": 6,
+   "Bonus8Type": 200,
+   "Bonus8": 6,
+   "Bonus9Type": 155,
+   "Bonus9": 6,
+   "Bonus10Type": 198,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "MerchantItem_ID": "cl15_blood_weapons_alb-dr463-bounty_chthonian_pendragon_halberd_alb",
+   "ItemListID": "cl15_blood_weapons_alb",
+   "ItemTemplateID": "bounty_chthonian_pendragon_halberd_alb",
+   "PageNumber": 2,
+   "SlotPosition": 1
+  }
+ },
+ {
+  "table": "CraftedItem",
+  "insert": {
+   "CraftedItem_ID": "30021",
+   "CraftedItemID": "30021",
+   "Id_nb": "bounty_chthonian_pendragon_halberd_alb",
+   "CraftingLevel": 0,
+   "CraftingSkillType": 5,
+   "MakeTemplated": 1
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "aabdd488-8537-55c5-818b-a730c996e026",
+   "CraftedItemId_nb": "bounty_chthonian_pendragon_halberd_alb",
+   "IngredientId_nb": "Ancient_Lich_Tooth",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "d39479e6-e0be-5f7d-8524-a38e63cc31d4",
+   "CraftedItemId_nb": "bounty_chthonian_pendragon_halberd_alb",
+   "IngredientId_nb": "Ancient_Necrotic_Brain_Fluid",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "a683b463-c490-53b5-bb11-d1d40347c536",
+   "CraftedItemId_nb": "bounty_chthonian_pendragon_halberd_alb",
+   "IngredientId_nb": "bounty_recipe_darkness_falls",
+   "Count": 1
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "4c20576b-5bf9-506e-a9ef-978b6c5e41c0",
+   "CraftedItemId_nb": "bounty_chthonian_pendragon_halberd_alb",
+   "IngredientId_nb": "bounty_weapon_mold",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "0d749f4d-6827-57c1-9e4e-221d65209e64",
+   "CraftedItemId_nb": "bounty_chthonian_pendragon_halberd_alb",
+   "IngredientId_nb": "stardust",
+   "Count": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "copy": "bounty_venomous_blademaster_blade_hib",
+  "key": "bounty_venomous_tuatha_blade_hib",
+  "set": {
+   "Name": "Venomous Tuatha Blade",
+   "AllowedClasses": "67",
+   "Description": "Divided Realms CL15 Darkness Falls weapon for the Tuatha Sovereign (DR-463)",
+   "Bonus1Type": 164,
+   "Bonus1": 6,
+   "Bonus2Type": 1,
+   "Bonus2": 23,
+   "Bonus3Type": 6,
+   "Bonus3": 20,
+   "Bonus4Type": 3,
+   "Bonus4": 20,
+   "Bonus5Type": 201,
+   "Bonus5": 9,
+   "Bonus6Type": 206,
+   "Bonus6": 9,
+   "Bonus7Type": 173,
+   "Bonus7": 6,
+   "Bonus8Type": 200,
+   "Bonus8": 6,
+   "Bonus9Type": 155,
+   "Bonus9": 6,
+   "Bonus10Type": 198,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "MerchantItem_ID": "cl15_blood_weapons_hib-dr463-bounty_venomous_tuatha_blade_hib",
+   "ItemListID": "cl15_blood_weapons_hib",
+   "ItemTemplateID": "bounty_venomous_tuatha_blade_hib",
+   "PageNumber": 1,
+   "SlotPosition": 28
+  }
+ },
+ {
+  "table": "CraftedItem",
+  "insert": {
+   "CraftedItem_ID": "30022",
+   "CraftedItemID": "30022",
+   "Id_nb": "bounty_venomous_tuatha_blade_hib",
+   "CraftingLevel": 0,
+   "CraftingSkillType": 5,
+   "MakeTemplated": 1
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "a579f8a8-6581-533d-a294-18b8e7fec38b",
+   "CraftedItemId_nb": "bounty_venomous_tuatha_blade_hib",
+   "IngredientId_nb": "Ancient_Lich_Tooth",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "29a25f42-ce53-5a66-af3c-735c79eb2bc6",
+   "CraftedItemId_nb": "bounty_venomous_tuatha_blade_hib",
+   "IngredientId_nb": "Ancient_Necrotic_Brain_Fluid",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "95ba4232-f76c-5aa0-8352-a4edca53b92f",
+   "CraftedItemId_nb": "bounty_venomous_tuatha_blade_hib",
+   "IngredientId_nb": "bounty_recipe_darkness_falls",
+   "Count": 1
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "2377f586-a5b3-5f1b-9fd3-e7ac67c7d4ff",
+   "CraftedItemId_nb": "bounty_venomous_tuatha_blade_hib",
+   "IngredientId_nb": "bounty_weapon_mold",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "0d26ee79-63fb-5498-97a8-81a7c5cea654",
+   "CraftedItemId_nb": "bounty_venomous_tuatha_blade_hib",
+   "IngredientId_nb": "stardust",
+   "Count": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "copy": "bounty_malignant_valewalker_scythe_hib",
+  "key": "bounty_malignant_tuatha_scythe_hib",
+  "set": {
+   "Name": "Malignant Tuatha Scythe",
+   "AllowedClasses": "67",
+   "Description": "Divided Realms CL15 Darkness Falls weapon for the Tuatha Sovereign (DR-463)",
+   "Bonus1Type": 164,
+   "Bonus1": 6,
+   "Bonus2Type": 1,
+   "Bonus2": 23,
+   "Bonus3Type": 6,
+   "Bonus3": 20,
+   "Bonus4Type": 3,
+   "Bonus4": 20,
+   "Bonus5Type": 201,
+   "Bonus5": 9,
+   "Bonus6Type": 206,
+   "Bonus6": 9,
+   "Bonus7Type": 173,
+   "Bonus7": 6,
+   "Bonus8Type": 200,
+   "Bonus8": 6,
+   "Bonus9Type": 155,
+   "Bonus9": 6,
+   "Bonus10Type": 198,
+   "Bonus10": 6
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "MerchantItem_ID": "cl15_blood_weapons_hib-dr463-bounty_malignant_tuatha_scythe_hib",
+   "ItemListID": "cl15_blood_weapons_hib",
+   "ItemTemplateID": "bounty_malignant_tuatha_scythe_hib",
+   "PageNumber": 1,
+   "SlotPosition": 29
+  }
+ },
+ {
+  "table": "CraftedItem",
+  "insert": {
+   "CraftedItem_ID": "30023",
+   "CraftedItemID": "30023",
+   "Id_nb": "bounty_malignant_tuatha_scythe_hib",
+   "CraftingLevel": 0,
+   "CraftingSkillType": 5,
+   "MakeTemplated": 1
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "3e387ab5-3b11-53b5-bdb7-72da10355cae",
+   "CraftedItemId_nb": "bounty_malignant_tuatha_scythe_hib",
+   "IngredientId_nb": "Ancient_Lich_Tooth",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "edfd762e-5cb4-534d-9401-e11c783c7d52",
+   "CraftedItemId_nb": "bounty_malignant_tuatha_scythe_hib",
+   "IngredientId_nb": "Ancient_Necrotic_Brain_Fluid",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "52217c09-19c3-5959-81fe-f463f23c4f8d",
+   "CraftedItemId_nb": "bounty_malignant_tuatha_scythe_hib",
+   "IngredientId_nb": "bounty_recipe_darkness_falls",
+   "Count": 1
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "58777017-a93e-55c9-bf2c-ed2682a6599f",
+   "CraftedItemId_nb": "bounty_malignant_tuatha_scythe_hib",
+   "IngredientId_nb": "bounty_weapon_mold",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "ac33712d-5072-5573-a37f-efa109cfa5d7",
+   "CraftedItemId_nb": "bounty_malignant_tuatha_scythe_hib",
+   "IngredientId_nb": "stardust",
+   "Count": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "copy": "bounty_abyssal_necromancer_staff_alb",
+  "key": "bounty_abyssal_death_knight_staff_alb",
+  "set": {
+   "Name": "Abyssal Death Knight Staff",
+   "AllowedClasses": "66",
+   "Description": "Divided Realms CL15 Darkness Falls weapon for the Death Knight (DR-463)",
+   "Bonus1Type": 163,
+   "Bonus1": 6,
+   "Bonus2Type": 156,
+   "Bonus2": 23,
+   "Bonus3Type": 2,
+   "Bonus3": 23,
+   "Bonus4Type": 209,
+   "Bonus4": 9,
+   "Bonus5Type": 202,
+   "Bonus5": 9,
+   "Bonus6Type": 198,
+   "Bonus6": 6,
+   "Bonus7Type": 191,
+   "Bonus7": 6,
+   "Bonus8Type": 199,
+   "Bonus8": 8,
+   "Bonus9Type": 254,
+   "Bonus9": 15,
+   "Bonus10Type": 165,
+   "Bonus10": 50
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "MerchantItem_ID": "cl15_blood_weapons_alb-dr463-bounty_abyssal_death_knight_staff_alb",
+   "ItemListID": "cl15_blood_weapons_alb",
+   "ItemTemplateID": "bounty_abyssal_death_knight_staff_alb",
+   "PageNumber": 2,
+   "SlotPosition": 2
+  }
+ },
+ {
+  "table": "CraftedItem",
+  "insert": {
+   "CraftedItem_ID": "30024",
+   "CraftedItemID": "30024",
+   "Id_nb": "bounty_abyssal_death_knight_staff_alb",
+   "CraftingLevel": 0,
+   "CraftingSkillType": 5,
+   "MakeTemplated": 1
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "e854b064-2a6d-5570-8d47-07080edfbc92",
+   "CraftedItemId_nb": "bounty_abyssal_death_knight_staff_alb",
+   "IngredientId_nb": "Ancient_Lich_Tooth",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "40c49cbb-4efb-55dd-b060-ccc984113504",
+   "CraftedItemId_nb": "bounty_abyssal_death_knight_staff_alb",
+   "IngredientId_nb": "Ancient_Necrotic_Brain_Fluid",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "66c7e978-93b1-5064-b575-13a260b1596d",
+   "CraftedItemId_nb": "bounty_abyssal_death_knight_staff_alb",
+   "IngredientId_nb": "bounty_recipe_darkness_falls",
+   "Count": 1
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "419f1811-93dc-55b1-9304-e18e13a61f48",
+   "CraftedItemId_nb": "bounty_abyssal_death_knight_staff_alb",
+   "IngredientId_nb": "bounty_weapon_mold",
+   "Count": 2
+  }
+ },
+ {
+  "table": "CraftedXItem",
+  "insert": {
+   "CraftedXItem_ID": "a08e17c1-47d5-5186-a047-8befd4922af0",
+   "CraftedItemId_nb": "bounty_abyssal_death_knight_staff_alb",
+   "IngredientId_nb": "stardust",
+   "Count": 1
+  }
+ }
+]

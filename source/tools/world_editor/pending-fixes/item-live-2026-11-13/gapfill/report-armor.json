@@ -1,0 +1,7058 @@
+{
+ "items": [
+  {
+   "ref_id": 2115,
+   "name": "Berserker's Gloves of Skill",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Berserker Gloves of Skill\"",
+   "world": "cq_mid_berserker_gloves_of_skill"
+  },
+  {
+   "ref_id": 7892,
+   "name": "Avalon's Defender boots",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Avalon Defender's Boots\"",
+   "world": "cq_alb_avalon_defender_s_boots"
+  },
+  {
+   "ref_id": 7895,
+   "name": "Recondite Defender boots",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Recondite Defenders Boots\"",
+   "world": "cq_alb_recondite_defenders_boots"
+  },
+  {
+   "ref_id": 7897,
+   "name": "Realm's Defender boots",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Realm Defender Boots\"",
+   "world": "cq_alb_realm_defender_boots"
+  },
+  {
+   "ref_id": 11126,
+   "name": "Sable Leggings of Dementia",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "created",
+   "Id_nb": "lv11126",
+   "Level": 42,
+   "Object_Type": 33,
+   "Item_Type": 27,
+   "DPS_AF": 84,
+   "SPD_ABS": 10,
+   "Model": 37,
+   "spells": [],
+   "live_sources": {
+    "stores": [
+     "Albion Tester Armor, lvl 40"
+    ]
+   },
+   "notes": []
+  },
+  {
+   "ref_id": 11146,
+   "name": "Ebony Corrupt Gauntlets",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "created",
+   "Id_nb": "lv11146",
+   "Level": 42,
+   "Object_Type": 36,
+   "Item_Type": 22,
+   "DPS_AF": 84,
+   "SPD_ABS": 34,
+   "Model": 89,
+   "spells": [],
+   "live_sources": {
+    "stores": [
+     "Albion Tester Armor, lvl 40"
+    ]
+   },
+   "notes": []
+  },
+  {
+   "ref_id": 11950,
+   "name": "Accursed Avernal Defender",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "created",
+   "Id_nb": "lv11950",
+   "Level": 45,
+   "Object_Type": 42,
+   "Item_Type": 11,
+   "DPS_AF": 147,
+   "SPD_ABS": 35,
+   "Model": 60,
+   "spells": [
+    803771
+   ],
+   "live_sources": {
+    "stores": [
+     "Midgard Tester Weapons lvl 47"
+    ]
+   },
+   "notes": []
+  },
+  {
+   "ref_id": 12350,
+   "name": "Old Netherworldy Scale Hauberk",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv12350",
+   "Level": 51,
+   "Object_Type": 38,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 27,
+   "Model": 428,
+   "spells": [
+    803852
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Hibernia Scale"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Netherworldy_Scale_Hauberk (None)"
+   ]
+  },
+  {
+   "ref_id": 12355,
+   "name": "Old Ring of Zo'arkat",
+   "realm": "Hibernia",
+   "category": "Jewelry",
+   "slot": "Ring",
+   "status": "created",
+   "Id_nb": "lv12355",
+   "Level": 50,
+   "Object_Type": 41,
+   "Item_Type": 35,
+   "DPS_AF": 0,
+   "SPD_ABS": 0,
+   "Model": 103,
+   "spells": [
+    803852
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Hibernia Cloak & Rin"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Ring of Zo`arkat (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 15893,
+   "name": "Renvek's Armorcrafting Helm",
+   "realm": "All",
+   "category": "Other",
+   "slot": "Helm",
+   "status": "created",
+   "Id_nb": "lv15893",
+   "Level": 5,
+   "Object_Type": 32,
+   "Item_Type": 21,
+   "DPS_AF": 0,
+   "SPD_ABS": 0,
+   "Model": 1289,
+   "spells": [],
+   "live_sources": {
+    "quests": [
+     "[For Renvek] Finders Seekers",
+     "[For Renvek] Finders Seekers",
+     "[For Renvek] Finders Seekers"
+    ]
+   },
+   "notes": [
+    "no server property for live bonus ['Crafting Skill Gain/Armorcraft 100', 'Crafting Min Quality 2', 'Crafting Speed/Armorcraft 25'] (left out)",
+    "crafting/cosmetic hat: cloth helm, AF 0 (Herald has no armour data)"
+   ]
+  },
+  {
+   "ref_id": 15894,
+   "name": "Renvek's Weaponcrafting Hat",
+   "realm": "All",
+   "category": "Other",
+   "slot": "Helm",
+   "status": "created",
+   "Id_nb": "lv15894",
+   "Level": 5,
+   "Object_Type": 32,
+   "Item_Type": 21,
+   "DPS_AF": 0,
+   "SPD_ABS": 0,
+   "Model": 1283,
+   "spells": [],
+   "live_sources": {
+    "quests": [
+     "[For Renvek] Finders Seekers",
+     "[For Renvek] Finders Seekers",
+     "[For Renvek] Finders Seekers"
+    ]
+   },
+   "notes": [
+    "no server property for live bonus ['Crafting Skill Gain/Weaponcraft 100', 'Crafting Min Quality 2', 'Crafting Speed/Weaponcraft 25'] (left out)",
+    "crafting/cosmetic hat: cloth helm, AF 0 (Herald has no armour data)"
+   ]
+  },
+  {
+   "ref_id": 15895,
+   "name": "Renvek's Tailoring Steeple Hat",
+   "realm": "All",
+   "category": "Other",
+   "slot": "Helm",
+   "status": "created",
+   "Id_nb": "lv15895",
+   "Level": 5,
+   "Object_Type": 32,
+   "Item_Type": 21,
+   "DPS_AF": 0,
+   "SPD_ABS": 0,
+   "Model": 1278,
+   "spells": [],
+   "live_sources": {
+    "quests": [
+     "[For Renvek] Finders Seekers",
+     "[For Renvek] Finders Seekers",
+     "[For Renvek] Finders Seekers"
+    ]
+   },
+   "notes": [
+    "no server property for live bonus ['Crafting Skill Gain/Tailoring 100', 'Crafting Min Quality 2', 'Crafting Speed/Tailoring 25'] (left out)",
+    "crafting/cosmetic hat: cloth helm, AF 0 (Herald has no armour data)"
+   ]
+  },
+  {
+   "ref_id": 15896,
+   "name": "Renvek's Fletching Cap",
+   "realm": "All",
+   "category": "Other",
+   "slot": "Helm",
+   "status": "created",
+   "Id_nb": "lv15896",
+   "Level": 5,
+   "Object_Type": 32,
+   "Item_Type": 21,
+   "DPS_AF": 0,
+   "SPD_ABS": 0,
+   "Model": 1281,
+   "spells": [],
+   "live_sources": {
+    "quests": [
+     "[For Renvek] Finders Seekers",
+     "[For Renvek] Finders Seekers",
+     "[For Renvek] Finders Seekers"
+    ]
+   },
+   "notes": [
+    "no server property for live bonus ['Crafting Skill Gain/Fletching 100', 'Crafting Min Quality 2', 'Crafting Speed/Fletching 25'] (left out)",
+    "crafting/cosmetic hat: cloth helm, AF 0 (Herald has no armour data)"
+   ]
+  },
+  {
+   "ref_id": 15897,
+   "name": "Renvek's Spellcrafting Helm",
+   "realm": "All",
+   "category": "Other",
+   "slot": "Helm",
+   "status": "created",
+   "Id_nb": "lv15897",
+   "Level": 5,
+   "Object_Type": 32,
+   "Item_Type": 21,
+   "DPS_AF": 0,
+   "SPD_ABS": 0,
+   "Model": 1288,
+   "spells": [],
+   "live_sources": {
+    "quests": [
+     "[For Renvek] Finders Seekers",
+     "[For Renvek] Finders Seekers",
+     "[For Renvek] Finders Seekers"
+    ]
+   },
+   "notes": [
+    "no server property for live bonus ['Crafting Skill Gain/Spellcrafting 100', 'Crafting Speed/Spellcrafting 25'] (left out)",
+    "crafting/cosmetic hat: cloth helm, AF 0 (Herald has no armour data)"
+   ]
+  },
+  {
+   "ref_id": 15898,
+   "name": "Renvek's Alchemy Tarboosh",
+   "realm": "All",
+   "category": "Other",
+   "slot": "Helm",
+   "status": "created",
+   "Id_nb": "lv15898",
+   "Level": 5,
+   "Object_Type": 32,
+   "Item_Type": 21,
+   "DPS_AF": 0,
+   "SPD_ABS": 0,
+   "Model": 1284,
+   "spells": [],
+   "live_sources": {
+    "quests": [
+     "[For Renvek] Finders Seekers",
+     "[For Renvek] Finders Seekers",
+     "[For Renvek] Finders Seekers"
+    ]
+   },
+   "notes": [
+    "no server property for live bonus ['Crafting Skill Gain/Alchemy 100', 'Crafting Speed/Alchemy 25'] (left out)",
+    "crafting/cosmetic hat: cloth helm, AF 0 (Herald has no armour data)"
+   ]
+  },
+  {
+   "ref_id": 15899,
+   "name": "Renvek's Siegecrafting Cap",
+   "realm": "All",
+   "category": "Other",
+   "slot": "Helm",
+   "status": "created",
+   "Id_nb": "lv15899",
+   "Level": 5,
+   "Object_Type": 32,
+   "Item_Type": 21,
+   "DPS_AF": 0,
+   "SPD_ABS": 0,
+   "Model": 1287,
+   "spells": [],
+   "live_sources": {
+    "quests": [
+     "[For Renvek] Finders Seekers",
+     "[For Renvek] Finders Seekers",
+     "[For Renvek] Finders Seekers"
+    ]
+   },
+   "notes": [
+    "no server property for live bonus ['Crafting Skill Gain/Siegecraft 100', 'Crafting Speed/Siegecraft 25'] (left out)",
+    "crafting/cosmetic hat: cloth helm, AF 0 (Herald has no armour data)"
+   ]
+  },
+  {
+   "ref_id": 20734,
+   "name": "Dwarf Skullcap",
+   "realm": "All",
+   "category": "Other",
+   "slot": "Helm",
+   "status": "created",
+   "Id_nb": "lv20734",
+   "Level": 4,
+   "Object_Type": 32,
+   "Item_Type": 21,
+   "DPS_AF": 0,
+   "SPD_ABS": 0,
+   "Model": 540,
+   "spells": [],
+   "live_sources": {
+    "monsters": {
+     "normal_drop": [
+      "dwarf brawler",
+      "dwarf pillager",
+      "dwarf raider",
+      "Nain Dwarf",
+      "Dwarf Raider Leader"
+     ]
+    }
+   },
+   "notes": [
+    "model 540 \"Skull\" has no Helm column (live model kept)",
+    "crafting/cosmetic hat: cloth helm, AF 0 (Herald has no armour data)"
+   ]
+  },
+  {
+   "ref_id": 21195,
+   "name": "Old Tuscar's Runic Grave",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "created",
+   "Id_nb": "lv21195",
+   "Level": 51,
+   "Object_Type": 42,
+   "Item_Type": 11,
+   "DPS_AF": 165,
+   "SPD_ABS": 30,
+   "Model": 1136,
+   "spells": [
+    803775
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Midgard Crush"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Tuscars_Runic_Grave (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 21221,
+   "name": "Old Tuscar's Runic Buckler",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "created",
+   "Id_nb": "lv21221",
+   "Level": 51,
+   "Object_Type": 42,
+   "Item_Type": 11,
+   "DPS_AF": 165,
+   "SPD_ABS": 30,
+   "Model": 1130,
+   "spells": [
+    803823
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Midgard Crush"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "2_Tuscars_Runic_Buckler (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 21222,
+   "name": "Old Tuscar's Runic Defender",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "created",
+   "Id_nb": "lv21222",
+   "Level": 51,
+   "Object_Type": 42,
+   "Item_Type": 11,
+   "DPS_AF": 165,
+   "SPD_ABS": 35,
+   "Model": 1127,
+   "spells": [
+    803788
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Midgard Crush"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "2_Tuscars_Runic_Defender (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 21947,
+   "name": "Blood Ash Sleeves",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Blood Ash Sleeves\"",
+   "world": "Tempered_Blood_Ash_Sleeves"
+  },
+  {
+   "ref_id": 24865,
+   "name": "Naxos Abalone Bracer",
+   "realm": "All",
+   "category": "Jewelry",
+   "slot": "Bracer",
+   "status": "created",
+   "Id_nb": "lv24865",
+   "Level": 32,
+   "Object_Type": 41,
+   "Item_Type": 33,
+   "DPS_AF": 0,
+   "SPD_ABS": 0,
+   "Model": 598,
+   "spells": [],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Midgard Belt & Wrist",
+     "TL Test Room - Albion Belt & Wrist"
+    ]
+   },
+   "notes": []
+  },
+  {
+   "ref_id": 25238,
+   "name": "Sun Ruby",
+   "realm": "All",
+   "category": "Jewelry",
+   "slot": "Jewel",
+   "status": "created",
+   "Id_nb": "lv25238",
+   "Level": 28,
+   "Object_Type": 41,
+   "Item_Type": 24,
+   "DPS_AF": 0,
+   "SPD_ABS": 0,
+   "Model": 110,
+   "spells": [],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Albion Gem & Neck"
+    ]
+   },
+   "notes": []
+  },
+  {
+   "ref_id": 25240,
+   "name": "Sun Diamond",
+   "realm": "All",
+   "category": "Jewelry",
+   "slot": "Jewel",
+   "status": "created",
+   "Id_nb": "lv25240",
+   "Level": 26,
+   "Object_Type": 41,
+   "Item_Type": 24,
+   "DPS_AF": 0,
+   "SPD_ABS": 0,
+   "Model": 117,
+   "spells": [],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Albion Gem & Neck"
+    ]
+   },
+   "notes": []
+  },
+  {
+   "ref_id": 25241,
+   "name": "Sun Emerald",
+   "realm": "All",
+   "category": "Jewelry",
+   "slot": "Jewel",
+   "status": "created",
+   "Id_nb": "lv25241",
+   "Level": 26,
+   "Object_Type": 41,
+   "Item_Type": 24,
+   "DPS_AF": 0,
+   "SPD_ABS": 0,
+   "Model": 113,
+   "spells": [],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Albion Gem & Neck"
+    ]
+   },
+   "notes": []
+  },
+  {
+   "ref_id": 25248,
+   "name": "Ebon Hide Bracer",
+   "realm": "All",
+   "category": "Jewelry",
+   "slot": "Bracer",
+   "status": "created",
+   "Id_nb": "lv25248",
+   "Level": 30,
+   "Object_Type": 41,
+   "Item_Type": 33,
+   "DPS_AF": 0,
+   "SPD_ABS": 0,
+   "Model": 598,
+   "spells": [],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Midgard Belt & Wrist",
+     "TL Test Room - Hibernia Belt & Wris",
+     "TL Test Room - Albion Belt & Wrist"
+    ]
+   },
+   "notes": []
+  },
+  {
+   "ref_id": 25671,
+   "name": "Cursed Ash Sleeves",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Cursed Ash Sleeves\"",
+   "world": "Silksteel_Cursed_Ash_Sleeves"
+  },
+  {
+   "ref_id": 25674,
+   "name": "Snake-Lord's Bewitched Boots",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Snake-Lord's Bewitched Boots\"",
+   "world": "Silksteel_Snake-Lords_Bewitched_Boots"
+  },
+  {
+   "ref_id": 26082,
+   "name": "Sinovia's Protector",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Sinovia's Protector\" (AF/DPS 159)",
+   "world": "Arcanium_Sinovias_Protector"
+  },
+  {
+   "ref_id": 26085,
+   "name": "Petrified Robe",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Petrified Robe\"",
+   "world": "Silksteel_Petrified_Robe1"
+  },
+  {
+   "ref_id": 26086,
+   "name": "Robe of Demise",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Robe of Demise\"",
+   "world": "Silksteel_Robe_of_Demise"
+  },
+  {
+   "ref_id": 26088,
+   "name": "Studded Terror",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Studded Terror\"",
+   "world": "Arcanium_Studded_Terror1"
+  },
+  {
+   "ref_id": 26089,
+   "name": "Linked Vest of Blindness",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Linked Vest of Blindness\"",
+   "world": "Arcanium_Linked_Vest_of_Blindness"
+  },
+  {
+   "ref_id": 26090,
+   "name": "Snake Scale Hauberk",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Snake Scale Hauberk\"",
+   "world": "Arcanium_Snake_Scale_Hauberk"
+  },
+  {
+   "ref_id": 26091,
+   "name": "Hammered Metal Vest",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Hammered Metal Vest\"",
+   "world": "Arcanium_Hammered_Metal_Vest1"
+  },
+  {
+   "ref_id": 26115,
+   "name": "Antioos' Protector",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Antioos' Protector\" (AF/DPS 159)",
+   "world": "Arcanium_Antioos_Protector"
+  },
+  {
+   "ref_id": 26116,
+   "name": "Antioos' Block",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Antioos' Block\" (AF/DPS 159)",
+   "world": "Arcanium_Antioos_Block1"
+  },
+  {
+   "ref_id": 26117,
+   "name": "Antioos' Shield",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Antioos' Shield\" (AF/DPS 159)",
+   "world": "Arcanium_Antioos_Shield"
+  },
+  {
+   "ref_id": 26128,
+   "name": "Petrified Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Petrified Vest\"",
+   "world": "Silksteel_Petrified_Vest2"
+  },
+  {
+   "ref_id": 26129,
+   "name": "Vest of Demise",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Vest of Demise\"",
+   "world": "Arcanium_Vest_of_Demise"
+  },
+  {
+   "ref_id": 26131,
+   "name": "Studded Terror",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Studded Terror\"",
+   "world": "Arcanium_Studded_Terror"
+  },
+  {
+   "ref_id": 26132,
+   "name": "Linked Vest of Blindness",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Linked Vest of Blindness\"",
+   "world": "Arcanium_Linked_Vest_of_Blindness1"
+  },
+  {
+   "ref_id": 26133,
+   "name": "Snake Scale Hauberk",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Snake Scale Hauberk\"",
+   "world": "Arcanium_Snake_Scale_Hauberk1"
+  },
+  {
+   "ref_id": 26134,
+   "name": "Hammered Metal Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Hammered Metal Vest\"",
+   "world": "Arcanium_Hammered_Metal_Vest"
+  },
+  {
+   "ref_id": 26168,
+   "name": "Sinovia's Protector",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Sinovia's Protector\" (AF/DPS 159)",
+   "world": "Arcanite_Sinovias_Protector"
+  },
+  {
+   "ref_id": 26169,
+   "name": "Sinovia's Block",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Sinovia's Block\" (AF/DPS 159)",
+   "world": "Arcanite_Sinovias_Block"
+  },
+  {
+   "ref_id": 26170,
+   "name": "Sinovia's Shield",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Sinovia's Shield\" (AF/DPS 159)",
+   "world": "Arcanite_Sinovias_Shield"
+  },
+  {
+   "ref_id": 26171,
+   "name": "Snakeskin Robe",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Snakeskin Robe\"",
+   "world": "Silksteel_Snakeskin_Robe"
+  },
+  {
+   "ref_id": 26172,
+   "name": "Petrified Vest",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Petrified Vest\"",
+   "world": "Silksteel_Petrified_Vest"
+  },
+  {
+   "ref_id": 26175,
+   "name": "Linked Vest of Blindness",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Linked Vest of Blindness\"",
+   "world": "Arcanite_Linked_Vest_of_Blindness"
+  },
+  {
+   "ref_id": 26176,
+   "name": "Snake Scale Vest",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Snake Scale Vest\"",
+   "world": "Arcanite_Snake_Scale_Vest"
+  },
+  {
+   "ref_id": 26178,
+   "name": "Embedded Bone Vest",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Embedded Bone Vest\"",
+   "world": "Arcanite_Embedded_Bone_Vest"
+  },
+  {
+   "ref_id": 26187,
+   "name": "Snakeskin Robe",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Snakeskin Robe\"",
+   "world": "Tempered_Snakeskin_Robe"
+  },
+  {
+   "ref_id": 26189,
+   "name": "Sinovia's Sinister Block",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Sinovia's Sinister Block\" (AF/DPS 159)",
+   "world": "Arcanium_Sinovias_Sinister_Block"
+  },
+  {
+   "ref_id": 26190,
+   "name": "Sinovia's Sinister Shield",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Sinovia's Sinister Shield\" (AF/DPS 159)",
+   "world": "Arcanium_Sinovias_Sinister_Shield"
+  },
+  {
+   "ref_id": 29461,
+   "name": "Neriad Chitin Chestpiece",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Neriad Chitin Chestpiece\"",
+   "world": "Arcanium_Neriad_Chitin_Chestpiece"
+  },
+  {
+   "ref_id": 29470,
+   "name": "Fiery Protector",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Fiery Protector\" (AF/DPS 159)",
+   "world": "Arcanium_Fiery_Protector1"
+  },
+  {
+   "ref_id": 29471,
+   "name": "Fiery Defender",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Fiery Defender\" (AF/DPS 159)",
+   "world": "Arcanium_Fiery_Defender"
+  },
+  {
+   "ref_id": 29472,
+   "name": "Fiery Bladeblocker",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Fiery Bladeblocker\" (AF/DPS 159)",
+   "world": "Arcanium_Fiery_Bladeblocker1"
+  },
+  {
+   "ref_id": 29488,
+   "name": "Traitors Helm",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Traitors Helm\"",
+   "world": "Arcanium_Traitors_Helm"
+  },
+  {
+   "ref_id": 29496,
+   "name": "Golden Shield",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Golden Shield\" (AF/DPS 159)",
+   "world": "Arcanium_Golden_Shield"
+  },
+  {
+   "ref_id": 29505,
+   "name": "Sobekite Cap",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Sobekite Cap\"",
+   "world": "Silksteel_Sobekite_Cap"
+  },
+  {
+   "ref_id": 29519,
+   "name": "Xalarian's Robe",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Xalarian's Robe\"",
+   "world": "Silksteel_Xalarians_Robe1"
+  },
+  {
+   "ref_id": 29523,
+   "name": "Acaeus Skin Robe",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Acaeus Skin Robe\"",
+   "world": "Tempered_Acaeus_Skin_Robe"
+  },
+  {
+   "ref_id": 29534,
+   "name": "Traldor's Robe",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Traldor's Robe\"",
+   "world": "Silksteel_Traldor's_Robe"
+  },
+  {
+   "ref_id": 29539,
+   "name": "Sobekhotep's Sleeves",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Sobekhotep's Sleeves\"",
+   "world": "1_Arcanium_Sobekhoteps_Sleeves"
+  },
+  {
+   "ref_id": 29540,
+   "name": "Hermes Golden Chestpiece",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Hermes Golden Chestpiece\"",
+   "world": "Arcanium_Hermes_Golden_Chestpiece"
+  },
+  {
+   "ref_id": 29542,
+   "name": "Hermes Golden Shield",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Hermes Golden Shield\" (AF/DPS 159)",
+   "world": "Arcanium_Hermes_Golden_Shield"
+  },
+  {
+   "ref_id": 29550,
+   "name": "Rougart's Vest",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Rougart's Vest\"",
+   "world": "Silksteel_Rougarts_Vest2"
+  },
+  {
+   "ref_id": 29551,
+   "name": "Rougart's Sleeves",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Rougart's Sleeves\"",
+   "world": "Silksteel_Rougarts_Sleeves2"
+  },
+  {
+   "ref_id": 29580,
+   "name": "Fiery Protector",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Fiery Protector\" (AF/DPS 159)",
+   "world": "Arcanium_Fiery_Protector"
+  },
+  {
+   "ref_id": 29581,
+   "name": "Fiery Defender",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Fiery Defender\" (AF/DPS 159)",
+   "world": "Arcanium_Fiery_Defender1"
+  },
+  {
+   "ref_id": 29582,
+   "name": "Fiery Bladeblocker",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Fiery Bladeblocker\" (AF/DPS 159)",
+   "world": "Arcanium_Fiery_Bladeblocker"
+  },
+  {
+   "ref_id": 29598,
+   "name": "Traitors Helm",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Traitors Helm\"",
+   "world": "Arcanium_Traitors_Helm1"
+  },
+  {
+   "ref_id": 29606,
+   "name": "Golden Shield",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Golden Shield\" (AF/DPS 159)",
+   "world": "Arcanium_Golden_Shield1"
+  },
+  {
+   "ref_id": 29619,
+   "name": "Borjad's Gauntlets",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Borjad's Gauntlets\" (AF/DPS 98)",
+   "world": "Arcanium_Borjads_Gauntlets"
+  },
+  {
+   "ref_id": 29629,
+   "name": "Xalarian's Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Xalarian's Vest\"",
+   "world": "Arcanium_Xalarians_Vest"
+  },
+  {
+   "ref_id": 29633,
+   "name": "Acaeus Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Acaeus Vest\"",
+   "world": "Arcanium_Acaeus_Vest"
+  },
+  {
+   "ref_id": 29644,
+   "name": "Traldor's Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Traldor's Vest\"",
+   "world": "Silksteel_Traldor's_Vest"
+  },
+  {
+   "ref_id": 29649,
+   "name": "Sobekhotep's Sleeves",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Sobekhotep's Sleeves\"",
+   "world": "Arcanium_Sobekhoteps_Sleeves"
+  },
+  {
+   "ref_id": 29652,
+   "name": "Hermes Golden Shield",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Hermes Golden Shield\" (AF/DPS 159)",
+   "world": "Arcanium_Hermes_Golden_Shield1"
+  },
+  {
+   "ref_id": 29660,
+   "name": "Rougart's Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Rougart's Vest\"",
+   "world": "Silksteel_Rougarts_Vest3"
+  },
+  {
+   "ref_id": 29661,
+   "name": "Rougart's Sleeves",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Rougart's Sleeves\"",
+   "world": "Silksteel_Rougarts_Sleeves"
+  },
+  {
+   "ref_id": 29690,
+   "name": "Fiery Protector",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Fiery Protector\" (AF/DPS 159)",
+   "world": "Arcanite_Fiery_Protector"
+  },
+  {
+   "ref_id": 29691,
+   "name": "Fiery Defender",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Fiery Defender\" (AF/DPS 159)",
+   "world": "Arcanite_Fiery_Defender"
+  },
+  {
+   "ref_id": 29692,
+   "name": "Fiery Bladeblocker",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Fiery Bladeblocker\" (AF/DPS 159)",
+   "world": "Arcanite_Fiery_Bladeblocker"
+  },
+  {
+   "ref_id": 29708,
+   "name": "Traitors Helm",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Traitors Helm\"",
+   "world": "Arcanite_Traitors_Helm"
+  },
+  {
+   "ref_id": 29716,
+   "name": "Golden Shield",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Golden Shield\" (AF/DPS 159)",
+   "world": "Arcanite_Golden_Shield"
+  },
+  {
+   "ref_id": 29725,
+   "name": "Sobekite Cap",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Silksteel Sobekite Cap\" (AF/DPS 51)",
+   "world": "Silksteel_Sobekite_Cap1"
+  },
+  {
+   "ref_id": 29739,
+   "name": "Xalarian's Robe",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Xalarian's Robe\"",
+   "world": "Silksteel_Xalarians_Robe"
+  },
+  {
+   "ref_id": 29743,
+   "name": "Acaeus Vest",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Acaeus Vest\"",
+   "world": "Tempered_Acaeus_Vest"
+  },
+  {
+   "ref_id": 29754,
+   "name": "Traldor's Robe",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Traldor's Robe\"",
+   "world": "Silksteel_Traldors_Robe1"
+  },
+  {
+   "ref_id": 29759,
+   "name": "Sobekhotep's Sleeves",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Sobekhotep's Sleeves\"",
+   "world": "Arcanite_Sobekhoteps_Sleeves"
+  },
+  {
+   "ref_id": 29762,
+   "name": "Hermes Golden Shield",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Hermes Golden Shield\" (AF/DPS 159)",
+   "world": "Arcanite_Hermes_Golden_Shield"
+  },
+  {
+   "ref_id": 29770,
+   "name": "Rougart's Vest",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Rougart's Vest\"",
+   "world": "Silksteel_Rougarts_Vest"
+  },
+  {
+   "ref_id": 29771,
+   "name": "Rougart's Sleeves",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Rougart's Sleeves\"",
+   "world": "Silksteel_Rougarts_Sleeves1"
+  },
+  {
+   "ref_id": 29790,
+   "name": "Sobekite Cap",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Sobekite Cap\"",
+   "world": "Silksteel_Sobekite_Cap2"
+  },
+  {
+   "ref_id": 30202,
+   "name": "Qebehsenuef's Gauntlets of Dread",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Qebehsenuef's Gauntlets of Dread\"",
+   "world": "Arcanium_Qebehsenuefs_Gauntlets_of_Dread"
+  },
+  {
+   "ref_id": 30205,
+   "name": "Qebehsenuef's Shield of Dread",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Qebehsenuef's Shield of Dread\"",
+   "world": "Arcanium_Qebehsenuefs_Shield_of_Dread"
+  },
+  {
+   "ref_id": 30214,
+   "name": "Hapy's Shield of Dread",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Hapy's Shield of Dread\" (AF/DPS 162)",
+   "world": "Arcanium_Hapys_Shield_of_Dread"
+  },
+  {
+   "ref_id": 30215,
+   "name": "Hapy's Greaves of Dread",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Hapy's Greaves of Dread\"",
+   "world": "Arcanium_Hapys_Greaves_of_Dread"
+  },
+  {
+   "ref_id": 30216,
+   "name": "Imsety's Leggings of Dread",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Imsety's Leggings of Dread\"",
+   "world": "Arcanium_Imsetys_Leggings_of_Dread1"
+  },
+  {
+   "ref_id": 30217,
+   "name": "Imsety's Gloves of Dread",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Imsety's Gloves of Dread\"",
+   "world": "Silksteel_Imsetys_Gloves_of_Dread1"
+  },
+  {
+   "ref_id": 30219,
+   "name": "Imsety's Shield of Dread",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Imsety's Shield of Dread\"",
+   "world": "Arcanium_Imsetys_Shield_of_Dread1"
+  },
+  {
+   "ref_id": 30220,
+   "name": "Imsety's Gauntlets of Dread",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Imsety's Gauntlets of Dread\"",
+   "world": "Arcanium_Imsetys_Gauntlets_of_Dread"
+  },
+  {
+   "ref_id": 30228,
+   "name": "Armguards of Silent Oblivion",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Armguards of Silent Oblivion\"",
+   "world": "1_Arcanium_Armguards_of_Silent_Oblivion"
+  },
+  {
+   "ref_id": 30229,
+   "name": "Sleeves of Silent Oblivion",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Sleeves of Silent Oblivion\"",
+   "world": "Silksteel_Sleeves_of_Silent_Oblivion1"
+  },
+  {
+   "ref_id": 30235,
+   "name": "Qebehsenuef's Gauntlets of Dread",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Qebehsenuef's Gauntlets of Dread\"",
+   "world": "Arcanium_Qebehsenuefs_Gauntlets_of_Dread1"
+  },
+  {
+   "ref_id": 30238,
+   "name": "Qebehsenuef's Shield of Dread",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Qebehsenuef's Shield of Dread\"",
+   "world": "Arcanium_Qebehsenuefs_Shield_of_Dread1"
+  },
+  {
+   "ref_id": 30247,
+   "name": "Hapy's Shield of Dread",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Hapy's Shield of Dread\"",
+   "world": "Arcanium_Hapys_Shield_of_Dread1"
+  },
+  {
+   "ref_id": 30249,
+   "name": "Imsety's Leggings of Dread",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Imsety's Leggings of Dread\"",
+   "world": "Arcanium_Imsetys_Leggings_of_Dread"
+  },
+  {
+   "ref_id": 30250,
+   "name": "Imsety's Gloves of Dread",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Imsety's Gloves of Dread\"",
+   "world": "Silksteel_Imsetys_Gloves_of_Dread"
+  },
+  {
+   "ref_id": 30252,
+   "name": "Imsety's Shield of Dread",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Imsety's Shield of Dread\"",
+   "world": "Arcanium_Imsetys_Shield_of_Dread"
+  },
+  {
+   "ref_id": 30262,
+   "name": "Sleeves of Silent Oblivion",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Sleeves of Silent Oblivion\"",
+   "world": "Silksteel_Sleeves_of_Silent_Oblivion2"
+  },
+  {
+   "ref_id": 30268,
+   "name": "Qebehsenuef's Gauntlets of Dread",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Qebehsenuef's Gauntlets of Dread\"",
+   "world": "Arcanite_Qebehsenuefs_Gauntlets_of_Dread"
+  },
+  {
+   "ref_id": 30271,
+   "name": "Qebehsenuef's Shield of Dread",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Qebehsenuef's Shield of Dread\" (AF/DPS 162)",
+   "world": "Arcanite_Qebehsenuefs_Shield_of_Dread"
+  },
+  {
+   "ref_id": 30280,
+   "name": "Hapy's Shield of Dread",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Hapy's Shield of Dread\"",
+   "world": "Arcanite_Hapys_Shield_of_Dread"
+  },
+  {
+   "ref_id": 30282,
+   "name": "Imsety's Leggings of Dread",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Imsety's Leggings of Dread\"",
+   "world": "Arcanite_Imsetys_Leggings_of_Dread"
+  },
+  {
+   "ref_id": 30283,
+   "name": "Imsety's Gloves of Dread",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Imsety's Gloves of Dread\"",
+   "world": "Silksteel_Imsetys_Gloves_of_Dread2"
+  },
+  {
+   "ref_id": 30285,
+   "name": "Imsety's Shield of Dread",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Imsety's Shield of Dread\"",
+   "world": "Arcanite_Imsetys_Shield_of_Dread"
+  },
+  {
+   "ref_id": 30294,
+   "name": "Shield of Silent Oblivion",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Shield of Silent Oblivion\" (AF/DPS 162)",
+   "world": "Arcanite_Shield_of_Silent_Oblivion"
+  },
+  {
+   "ref_id": 30295,
+   "name": "Sleeves of Silent Oblivion",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Sleeves of Silent Oblivion\"",
+   "world": "Silksteel_Sleeves_of_Silent_Oblivion"
+  },
+  {
+   "ref_id": 30703,
+   "name": "Shadow-bound Pants",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Shadow-bound Pants\"",
+   "world": "Silksteel_Shadow-bound_Pants2"
+  },
+  {
+   "ref_id": 30707,
+   "name": "Shadow-bound Greaves",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Shadow-bound Greaves\"",
+   "world": "Arcanium_Shadow-bound_Greaves"
+  },
+  {
+   "ref_id": 30712,
+   "name": "Aegis of Shadow",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Aegis of Shadow\"",
+   "world": "Arcanium_Aegis_of_Shadow"
+  },
+  {
+   "ref_id": 30738,
+   "name": "Shadow-bound Gloves",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Shadow-bound Gloves\"",
+   "world": "Silksteel_Shadow-bound_Gloves"
+  },
+  {
+   "ref_id": 30739,
+   "name": "Shadow-bound Gauntlets",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Shadow-bound Gauntlets\"",
+   "world": "Tempered_Shadow-bound_Gauntlets1"
+  },
+  {
+   "ref_id": 30741,
+   "name": "Shadow-tainted Gauntlets",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Shadow-tainted Gauntlets\"",
+   "world": "Arcanium_Shadow-tainted_Gauntlets"
+  },
+  {
+   "ref_id": 30761,
+   "name": "Shadow-bound Pants",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Shadow-bound Pants\"",
+   "world": "Silksteel_Shadow-bound_Pants1"
+  },
+  {
+   "ref_id": 30770,
+   "name": "Aegis of Shadow",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Aegis of Shadow\" (AF/DPS 162)",
+   "world": "Arcanium_Aegis_of_Shadow1"
+  },
+  {
+   "ref_id": 30796,
+   "name": "Shadow-bound Gloves",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Shadow-bound Gloves\"",
+   "world": "Silksteel_Shadow-bound_Gloves2"
+  },
+  {
+   "ref_id": 30797,
+   "name": "Shadow-bound Gauntlets",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Shadow-bound Gauntlets\"",
+   "world": "Tempered_Shadow-bound_Gauntlets"
+  },
+  {
+   "ref_id": 30819,
+   "name": "Shadow-bound Pants",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Shadow-bound Pants\"",
+   "world": "Silksteel_Shadow-bound_Pants"
+  },
+  {
+   "ref_id": 30828,
+   "name": "Aegis of Shadow",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Aegis of Shadow\" (AF/DPS 162)",
+   "world": "Arcanite_Aegis_of_Shadow"
+  },
+  {
+   "ref_id": 30854,
+   "name": "Shadow-bound Gloves",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Shadow-bound Gloves\"",
+   "world": "Silksteel_Shadow-bound_Gloves1"
+  },
+  {
+   "ref_id": 30855,
+   "name": "Shadow-bound Gauntlets",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Shadow-bound Gauntlets\"",
+   "world": "Arcanite_Shadow-bound_Gauntlets1"
+  },
+  {
+   "ref_id": 30875,
+   "name": "Shadow-tainted Vest",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Shadow-tainted Vest\"",
+   "world": "Silksteel_Shadow-tainted_Vest1"
+  },
+  {
+   "ref_id": 30879,
+   "name": "Shadow-bound Hauberk",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Shadow-bound Hauberk\"",
+   "world": "Arcanium_Shadow-bound_Hauberk"
+  },
+  {
+   "ref_id": 30880,
+   "name": "Shadow-tainted Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Shadow-tainted Vest\"",
+   "world": "Silksteel_Shadow-tainted_Vest2"
+  },
+  {
+   "ref_id": 30884,
+   "name": "Shadow-bound Hauberk",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Shadow-bound Hauberk\"",
+   "world": "Arcanium_Shadow-bound_Hauberk1"
+  },
+  {
+   "ref_id": 30885,
+   "name": "Shadow-tainted Vest",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Shadow-tainted Vest\"",
+   "world": "Silksteel_Shadow-tainted_Vest"
+  },
+  {
+   "ref_id": 30889,
+   "name": "Shadow-bound Hauberk",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Shadow-bound Hauberk\"",
+   "world": "Arcanite_Shadow-bound_Hauberk"
+  },
+  {
+   "ref_id": 30890,
+   "name": "Shadow-twisted Hauberk",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Shadow-twisted Hauberk\"",
+   "world": "Arcanium_Shadow-twisted_Hauberk"
+  },
+  {
+   "ref_id": 31605,
+   "name": "Soot Blackened Boots",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Soot Blackened Boots\"",
+   "world": "Arcanium_Soot_Blackened_Boots"
+  },
+  {
+   "ref_id": 31606,
+   "name": "Soot Smudged Boots",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Soot Smudged Boots\"",
+   "world": "Arcanium_Soot_Smudged_Boots1"
+  },
+  {
+   "ref_id": 31621,
+   "name": "Ash Tainted Sleeves",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Ash Tainted Sleeves\"",
+   "world": "Silksteel_Ash_Tainted_Sleeves2"
+  },
+  {
+   "ref_id": 31622,
+   "name": "Cinder Tainted Sleeves",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Cinder Tainted Sleeves\"",
+   "world": "Silksteel_Cinder_Tainted_Sleeves1"
+  },
+  {
+   "ref_id": 31626,
+   "name": "Smoldering Cinder Sleeves",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Smoldering Cinder Sleeves\"",
+   "world": "1_Arcanium_Smoldering_Cinder_Sleeves"
+  },
+  {
+   "ref_id": 31627,
+   "name": "Smoldering Vambraces",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Smoldering Vambraces\"",
+   "world": "1_Arcanium_Smoldering_Vambraces"
+  },
+  {
+   "ref_id": 31632,
+   "name": "Conundrum Gant",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Conundrum Gant\"",
+   "world": "Silksteel_Conundrum_Gant1"
+  },
+  {
+   "ref_id": 31639,
+   "name": "Mysterium Gantelet",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Mysterium Gantelet\"",
+   "world": "Arcanium_Mysterium_Gantelet2"
+  },
+  {
+   "ref_id": 31640,
+   "name": "Shield of Azar",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Shield of Azar\" (AF/DPS 159)",
+   "world": "Arcanium_Shield_of_Azar1"
+  },
+  {
+   "ref_id": 31642,
+   "name": "Azar's Defense",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Azar's Defense\" (AF/DPS 159)",
+   "world": "Arcanium_Azars_Defense1"
+  },
+  {
+   "ref_id": 31648,
+   "name": "Corroded Helm of Sutekh",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Corroded Helm of Sutekh\"",
+   "world": "Silksteel_Corroded_Helm_of_Sutekh1"
+  },
+  {
+   "ref_id": 31650,
+   "name": "Defiled Helm of Sutekh",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Defiled Helm of Sutekh\"",
+   "world": "Tempered_Defiled_Helm_of_Sutekh"
+  },
+  {
+   "ref_id": 31652,
+   "name": "Defiled Circlet of Sutekh",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Defiled Circlet of Sutekh\"",
+   "world": "Arcanium_Defiled_Circlet_of_Sutekh"
+  },
+  {
+   "ref_id": 31678,
+   "name": "Ember Befouled Leggings",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Ember Befouled Leggings\"",
+   "world": "Arcanium_Ember_Befouled_Leggings"
+  },
+  {
+   "ref_id": 31688,
+   "name": "Robe of Delusions",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Robe of Delusions\"",
+   "world": "Silksteel_Robe_of_Delusions1"
+  },
+  {
+   "ref_id": 31689,
+   "name": "Robe of Aberrations",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Robe of Aberrations\"",
+   "world": "Silksteel_Robe_of_Aberrations"
+  },
+  {
+   "ref_id": 31691,
+   "name": "Vest of Delusions",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Vest of Delusions\"",
+   "world": "Tempered_Vest_of_Delusions"
+  },
+  {
+   "ref_id": 31693,
+   "name": "Hauberk of Vagaries",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Hauberk of Vagaries\"",
+   "world": "Arcanium_Hauberk_of_Vagaries"
+  },
+  {
+   "ref_id": 31695,
+   "name": "Hauberk of Anomalies",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Hauberk of Anomalies\"",
+   "world": "Arcanium_Hauberk_of_Anomalies"
+  },
+  {
+   "ref_id": 31704,
+   "name": "Soot Blackened Boots",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Soot Blackened Boots\"",
+   "world": "Arcanium_Soot_Blackened_Boots1"
+  },
+  {
+   "ref_id": 31705,
+   "name": "Soot Smudged Boots",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Soot Smudged Boots\"",
+   "world": "Arcanium_Soot_Smudged_Boots"
+  },
+  {
+   "ref_id": 31720,
+   "name": "Ash Tainted Sleeves",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Ash Tainted Sleeves\"",
+   "world": "Silksteel_Ash_Tainted_Sleeves1"
+  },
+  {
+   "ref_id": 31721,
+   "name": "Cinder Tainted Sleeves",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Cinder Tainted Sleeves\"",
+   "world": "Arcanium_Cinder_Tainted_Sleeves"
+  },
+  {
+   "ref_id": 31725,
+   "name": "Smoldering Cinder Sleeves",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Smoldering Cinder Sleeves\"",
+   "world": "Arcanium_Smoldering_Cinder_Sleeves"
+  },
+  {
+   "ref_id": 31731,
+   "name": "Conundrum Gant",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Conundrum Gant\"",
+   "world": "Silksteel_Conundrum_Gant2"
+  },
+  {
+   "ref_id": 31738,
+   "name": "Mysterium Gantelet",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Mysterium Gantelet\"",
+   "world": "Arcanium_Mysterium_Gantelet"
+  },
+  {
+   "ref_id": 31739,
+   "name": "Shield of Azar",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Shield of Azar\" (AF/DPS 159)",
+   "world": "Arcanium_Shield_of_Azar"
+  },
+  {
+   "ref_id": 31740,
+   "name": "Azar's Guard",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Azar's Guard\" (AF/DPS 159)",
+   "world": "Arcanium_Azars_Guard1"
+  },
+  {
+   "ref_id": 31741,
+   "name": "Azar's Defense",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Azar's Defense\" (AF/DPS 159)",
+   "world": "Arcanium_Azars_Defense"
+  },
+  {
+   "ref_id": 31747,
+   "name": "Corroded Helm of Sutekh",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Corroded Helm of Sutekh\"",
+   "world": "Silksteel_Corroded_Helm_of_Sutekh2"
+  },
+  {
+   "ref_id": 31777,
+   "name": "Ember Befouled Leggings",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Ember Befouled Leggings\"",
+   "world": "Arcanium_Ember_Befouled_Leggings1"
+  },
+  {
+   "ref_id": 31787,
+   "name": "Tunic of Delusions",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Tunic of Delusions\"",
+   "world": "Silksteel_Tunic_of_Delusions"
+  },
+  {
+   "ref_id": 31788,
+   "name": "Azar's Guard",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Azar's Guard\" (AF/DPS 159)",
+   "world": "Arcanium_Azars_Guard"
+  },
+  {
+   "ref_id": 31790,
+   "name": "Vest of Delusions",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Vest of Delusions\"",
+   "world": "Tempered_Vest_of_Delusions2"
+  },
+  {
+   "ref_id": 31792,
+   "name": "Hauberk of Vagaries",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Hauberk of Vagaries\"",
+   "world": "Arcanium_Hauberk_of_Vagaries1"
+  },
+  {
+   "ref_id": 31794,
+   "name": "Hauberk of Anomalies",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Hauberk of Anomalies\"",
+   "world": "Arcanium_Hauberk_of_Anomalies1"
+  },
+  {
+   "ref_id": 31803,
+   "name": "Soot Blackened Boots",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Soot Blackened Boots\"",
+   "world": "Arcanite_Soot_Blackened_Boots"
+  },
+  {
+   "ref_id": 31804,
+   "name": "Soot Smudged Boots",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Soot Blackened Boots\"",
+   "world": "Arcanite_Soot_Blackened_Boots"
+  },
+  {
+   "ref_id": 31819,
+   "name": "Ash Tainted Sleeves",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Silksteel Ash Tainted Sleeves\" (AF/DPS 50)",
+   "world": "Silksteel_Ash_Tainted_Sleeves"
+  },
+  {
+   "ref_id": 31820,
+   "name": "Cinder Tainted Sleeves",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Cinder Tainted Sleeves\"",
+   "world": "Silksteel_Cinder_Tainted_Sleeves"
+  },
+  {
+   "ref_id": 31824,
+   "name": "Smoldering Cinder Sleeves",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Smoldering Cinder Sleeves\"",
+   "world": "Arcanite_Smoldering_Cinder_Sleeves"
+  },
+  {
+   "ref_id": 31830,
+   "name": "Conundrum Gant",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Conundrum Gant\"",
+   "world": "Silksteel_Conundrum_Gant"
+  },
+  {
+   "ref_id": 31837,
+   "name": "Mysterium Gantelet",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Mysterium Gantelet\"",
+   "world": "Arcanite_Mysterium_Gantelet"
+  },
+  {
+   "ref_id": 31838,
+   "name": "Shield of Azar",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Shield of Azar\" (AF/DPS 159)",
+   "world": "Arcanite_Shield_of_Azar"
+  },
+  {
+   "ref_id": 31839,
+   "name": "Azar's Guard",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Azar's Guard\" (AF/DPS 159)",
+   "world": "Arcanite_Azars_Guard"
+  },
+  {
+   "ref_id": 31840,
+   "name": "Azar's Defense",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Azar's Defense\" (AF/DPS 159)",
+   "world": "Arcanite_Azars_Defense"
+  },
+  {
+   "ref_id": 31846,
+   "name": "Corroded Helm of Sutekh",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Silksteel Corroded Helm of Sutekh\" (AF/DPS 51)",
+   "world": "Silksteel_Corroded_Helm_of_Sutekh"
+  },
+  {
+   "ref_id": 31876,
+   "name": "Ember Befouled Leggings",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Ember Befouled Leggings\"",
+   "world": "Arcanite_Ember_Befouled_Leggings"
+  },
+  {
+   "ref_id": 31886,
+   "name": "Robe of Delusions",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Robe of Delusions\"",
+   "world": "Silksteel_Robe_of_Delusions"
+  },
+  {
+   "ref_id": 31887,
+   "name": "Vest of Aberrations",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Vest of Aberrations\"",
+   "world": "Silksteel_Vest_of_Aberrations"
+  },
+  {
+   "ref_id": 31889,
+   "name": "Vest of Delusions",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Vest of Delusions\"",
+   "world": "Tempered_Vest_of_Delusions1"
+  },
+  {
+   "ref_id": 31891,
+   "name": "Hauberk of Vagaries",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Hauberk of Vagaries\"",
+   "world": "Arcanite_Hauberk_of_Vagaries"
+  },
+  {
+   "ref_id": 31893,
+   "name": "Hauberk of Anomalies",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Hauberk of Anomalies\"",
+   "world": "Arcanite_Hauberk_of_Anomalies"
+  },
+  {
+   "ref_id": 31899,
+   "name": "Robe of Casuistry",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Robe of Casuistry\"",
+   "world": "Tempered_Robe_of_Casuistry"
+  },
+  {
+   "ref_id": 32122,
+   "name": "Buffeting Buckler",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Buffeting Buckler\" (AF/DPS 159)",
+   "world": "Arcanium_Buffeting_Buckler"
+  },
+  {
+   "ref_id": 32123,
+   "name": "Howling Kite Shield",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Howling Kite Shield\" (AF/DPS 159)",
+   "world": "Arcanium_Howling_Kite_Shield"
+  },
+  {
+   "ref_id": 32124,
+   "name": "Gusting Great Kite Shield",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Gusting Great Grave Shield\"",
+   "world": "Arcanium Gusting Great Grave Shield"
+  },
+  {
+   "ref_id": 32145,
+   "name": "Buffeting Buckler",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Buffeting Buckler\" (AF/DPS 159)",
+   "world": "Arcanium_Buffeting_Buckler1"
+  },
+  {
+   "ref_id": 32146,
+   "name": "Howling Grave Shield",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Howling Grave Shield\" (AF/DPS 159)",
+   "world": "Arcanium_Howling_Grave_Shield"
+  },
+  {
+   "ref_id": 32147,
+   "name": "Gusting Great Grave Shield",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Gusting Great Grave Shield\"",
+   "world": "Arcanium Gusting Great Grave Shield"
+  },
+  {
+   "ref_id": 32165,
+   "name": "Buffeting Buckler",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Buffeting Buckler\" (AF/DPS 159)",
+   "world": "Arcanite_Buffeting_Buckler"
+  },
+  {
+   "ref_id": 32166,
+   "name": "Howling Leaf Point Shield",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Howling Leaf Point Shield\" (AF/DPS 159)",
+   "world": "Arcanite_Howling_Leaf_Point_Shield"
+  },
+  {
+   "ref_id": 32167,
+   "name": "Gusting Great Leaf Shield",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Gusting Great Grave Shield\"",
+   "world": "Arcanium Gusting Great Grave Shield"
+  },
+  {
+   "ref_id": 32172,
+   "name": "Lightning Etched Plate Gauntlets",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Lightning Etched Plate Gauntlets\"",
+   "world": "Arcanium_Lightning_Etched_Plate_Gauntlets"
+  },
+  {
+   "ref_id": 32178,
+   "name": "Lightning Etched Plate Boots",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Lightning Etched Plate Boots\"",
+   "world": "Arcanium_Lightning_Etched_Plate_Boots"
+  },
+  {
+   "ref_id": 32181,
+   "name": "Lightning Embossed Studded Boots",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Lightning Embossed Studded Boots\"",
+   "world": "Arcanium_Lightning_Embossed_Studded_Boots"
+  },
+  {
+   "ref_id": 32184,
+   "name": "Lightning Etched Plate Helm",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Lightning Etched Plate Helm\"",
+   "world": "Arcanium_Lightning_Etched_Plate_Helm"
+  },
+  {
+   "ref_id": 32185,
+   "name": "Lightning Etched Chain Helm",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Lightning Etched Chain Helm\"",
+   "world": "Arcanium_Lightning_Etched_Chain_Helm1"
+  },
+  {
+   "ref_id": 32202,
+   "name": "Lightning Etched Studded Gloves",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Lightning Etched Studded Gloves\"",
+   "world": "Arcanium_Lightning_Etched_Studded_Gloves"
+  },
+  {
+   "ref_id": 32208,
+   "name": "Lightning Etched Studded Boots",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Lightning Embossed Studded Boots\"",
+   "world": "Arcanium_Lightning_Embossed_Studded_Boots1"
+  },
+  {
+   "ref_id": 32211,
+   "name": "Lightning Embossed Studded Boots",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Lightning Embossed Studded Boots\"",
+   "world": "Arcanium_Lightning_Embossed_Studded_Boots1"
+  },
+  {
+   "ref_id": 32215,
+   "name": "Lightning Etched Chain Helm",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Lightning Etched Chain Helm\"",
+   "world": "Arcanium_Lightning_Etched_Chain_Helm"
+  },
+  {
+   "ref_id": 32232,
+   "name": "Lightning Etched Scale Gauntlets",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Lightning Etched Scale Gauntlets\"",
+   "world": "Arcanite_Lightning_Etched_Scale_Gauntlets"
+  },
+  {
+   "ref_id": 32244,
+   "name": "Lightning Etched Scale Helm",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Lightning Etched Scale Helm\"",
+   "world": "Arcanite_Lightning_Etched_Scale_Helm"
+  },
+  {
+   "ref_id": 32245,
+   "name": "Lightning Embossed Scale Helm",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Lightning Embossed Scale Helm\"",
+   "world": "Arcanite_Lightning_Embossed_Scale_Helm"
+  },
+  {
+   "ref_id": 32285,
+   "name": "Lightning Etched Chain Leggings",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Lightning Etched Chain Leggings\"",
+   "world": "Arcanium_Lightning_Etched_Chain_Leggings1"
+  },
+  {
+   "ref_id": 32286,
+   "name": "Lightning Etched Plate Hauberk",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Lightning Etched Plate Hauberk\"",
+   "world": "Arcanium_Lightning_Etched_Plate_Hauberk"
+  },
+  {
+   "ref_id": 32292,
+   "name": "Lightning Etched Chain Hauberk",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Lightning Etched Chain Hauberk\"",
+   "world": "Arcanium_Lightning_Etched_Chain_Hauberk1"
+  },
+  {
+   "ref_id": 32297,
+   "name": "Lightning Etched Mail Hauberk",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Lightning Etched Mail Hauberk\"",
+   "world": "Arcanium_Lightning_Etched_Mail_Hauberk1"
+  },
+  {
+   "ref_id": 32315,
+   "name": "Lightning Etched Chain Leggings",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Lightning Etched Chain Leggings\"",
+   "world": "Arcanium_Lightning_Etched_Chain_Leggings"
+  },
+  {
+   "ref_id": 32322,
+   "name": "Lightning Etched Chain Hauberk",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Lightning Etched Chain Hauberk\"",
+   "world": "Arcanium_Lightning_Etched_Chain_Hauberk"
+  },
+  {
+   "ref_id": 32327,
+   "name": "Lightning Etched Mail Hauberk",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Lightning Etched Mail Hauberk\"",
+   "world": "Arcanium_Lightning_Etched_Mail_Hauberk"
+  },
+  {
+   "ref_id": 32426,
+   "name": "Aerial Defender",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Aerial Defender\" (AF/DPS 159)",
+   "world": "Arcanium_Aerial_Defender1"
+  },
+  {
+   "ref_id": 32456,
+   "name": "Aerial Defender",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Aerial Defender\" (AF/DPS 159)",
+   "world": "Arcanium_Aerial_Defender"
+  },
+  {
+   "ref_id": 32489,
+   "name": "Aerial Defender",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Aerial Defender\" (AF/DPS 159)",
+   "world": "Arcanite_Aerial_Defender"
+  },
+  {
+   "ref_id": 32905,
+   "name": "Old Black Velvet-lined Armguards",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "created",
+   "Id_nb": "lv32905",
+   "Level": 51,
+   "Object_Type": 38,
+   "Item_Type": 28,
+   "DPS_AF": 102,
+   "SPD_ABS": 27,
+   "Model": 430,
+   "spells": [
+    803787
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Hibernia Scale"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "3_Black_Velvet-lined_Armguards (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 32906,
+   "name": "Old Blue Suede Boots",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "created",
+   "Id_nb": "lv32906",
+   "Level": 51,
+   "Object_Type": 33,
+   "Item_Type": 23,
+   "DPS_AF": 102,
+   "SPD_ABS": 10,
+   "Model": 437,
+   "spells": [
+    803787
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Hibernia Leather"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "3_Blue_Suede_Boots (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 32922,
+   "name": "Old Buckler of Crystalline Mist",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "created",
+   "Id_nb": "lv32922",
+   "Level": 51,
+   "Object_Type": 42,
+   "Item_Type": 11,
+   "DPS_AF": 165,
+   "SPD_ABS": 25,
+   "Model": 1046,
+   "spells": [
+    803820
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Hibernia Slash"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ]
+  },
+  {
+   "ref_id": 33451,
+   "name": "Old Robe of Wailing Vines",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv33451",
+   "Level": 51,
+   "Object_Type": 32,
+   "Item_Type": 25,
+   "DPS_AF": 51,
+   "SPD_ABS": 0,
+   "Model": 2922,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Hibernia Leather"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "robe_of_wailing_vines (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 33457,
+   "name": "Old Jerkin of Blood Embrace",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv33457",
+   "Level": 51,
+   "Object_Type": 33,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 10,
+   "Model": 2923,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Hibernia Leather"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ]
+  },
+  {
+   "ref_id": 33463,
+   "name": "Old Vest of Glacial Curses",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv33463",
+   "Level": 51,
+   "Object_Type": 32,
+   "Item_Type": 25,
+   "DPS_AF": 51,
+   "SPD_ABS": 0,
+   "Model": 2933,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Midgard Cloth"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ]
+  },
+  {
+   "ref_id": 33469,
+   "name": "Old Hauberk of Frigid Valor",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv33469",
+   "Level": 51,
+   "Object_Type": 35,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 27,
+   "Model": 2928,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Midgard Leather"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ]
+  },
+  {
+   "ref_id": 33475,
+   "name": "Old Robe of the Infidel",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv33475",
+   "Level": 51,
+   "Object_Type": 32,
+   "Item_Type": 25,
+   "DPS_AF": 51,
+   "SPD_ABS": 0,
+   "Model": 2921,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Albion Plate & Misc"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ]
+  },
+  {
+   "ref_id": 36046,
+   "name": "Scaly Heater Shield",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Scaly Heater Shield\"",
+   "world": "Arcanium_Scaly_Heater_Shield1"
+  },
+  {
+   "ref_id": 36049,
+   "name": "Scaly Block Shield",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Scaly Block Shield\"",
+   "world": "Arcanium_Scaly_Block_Shield"
+  },
+  {
+   "ref_id": 36064,
+   "name": "Hissing Runed Hauberk",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Hissing Runed Hauberk\"",
+   "world": "Arcanium_Hissing_Runed_Hauberk"
+  },
+  {
+   "ref_id": 36065,
+   "name": "Hissing Runed Pants",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Hissing Runed Pants\"",
+   "world": "Arcanium_Hissing_Runed_Pants1"
+  },
+  {
+   "ref_id": 36068,
+   "name": "Runed Serpent-Blood Legs",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Runed Serpent-Blood Legs\"",
+   "world": "Tempered_Runed_Serpent-Blood_Legs"
+  },
+  {
+   "ref_id": 36071,
+   "name": "Legs of the Cobra",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Legs of the Cobra\"",
+   "world": "Tempered_Legs_of_the_Cobra2"
+  },
+  {
+   "ref_id": 36091,
+   "name": "Vest of Murky Water",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Vest of Murky Water\"",
+   "world": "Tempered_Vest_of_Murky_Water2"
+  },
+  {
+   "ref_id": 36103,
+   "name": "Snake-Lord's Runed Hauberk",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Snake-Lord's Runed Hauberk\"",
+   "world": "Arcanium_Snake-Lords_Runed_Hauberk1"
+  },
+  {
+   "ref_id": 36104,
+   "name": "Snake-Lord's Runed Hauberk",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Snake-Lord's Runed Hauberk\"",
+   "world": "Arcanium_Snake-Lords_Runed_Hauberk3"
+  },
+  {
+   "ref_id": 36106,
+   "name": "Snake-Lord's Runed Robe",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Snake-Lord's Runed Robe\"",
+   "world": "Tempered_Snake-Lords_Runed_Robe"
+  },
+  {
+   "ref_id": 36121,
+   "name": "Scaly Heater Shield",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Scaly Heater Shield\"",
+   "world": "Arcanium_Scaly_Heater_Shield"
+  },
+  {
+   "ref_id": 36124,
+   "name": "Scaly Block Shield",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Scaly Block Shield\"",
+   "world": "Arcanium_Scaly_Block_Shield1"
+  },
+  {
+   "ref_id": 36135,
+   "name": "Scaly Runed Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Scaly Runed Vest\"",
+   "world": "Arcanium_Scaly_Runed_Vest"
+  },
+  {
+   "ref_id": 36139,
+   "name": "Hissing Runed Hauberk",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Hissing Runed Hauberk\"",
+   "world": "Arcanium_Hissing_Runed_Hauberk1"
+  },
+  {
+   "ref_id": 36140,
+   "name": "Hissing Runed Pants",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Hissing Runed Pants\"",
+   "world": "Arcanium_Hissing_Runed_Pants"
+  },
+  {
+   "ref_id": 36143,
+   "name": "Runed Serpent-Blood Legs",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Runed Serpent-Blood Legs\"",
+   "world": "Arcanium_Runed_Serpent-Blood_Legs"
+  },
+  {
+   "ref_id": 36146,
+   "name": "Legs of the Cobra",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Legs of the Cobra\"",
+   "world": "Tempered_Legs_of_the_Cobra1"
+  },
+  {
+   "ref_id": 36166,
+   "name": "Vest of Murky Water",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Vest of Murky Water\"",
+   "world": "Tempered_Vest_of_Murky_Water1"
+  },
+  {
+   "ref_id": 36178,
+   "name": "Snake-Lord's Runed Hauberk",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Snake-Lord's Runed Hauberk\"",
+   "world": "Arcanium_Snake-Lords_Runed_Hauberk"
+  },
+  {
+   "ref_id": 36179,
+   "name": "Snake-Lord's Runic Hauberk",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Snake-Lord's Runic Hauberk\"",
+   "world": "Arcanium_Snake-Lords_Runic_Hauberk"
+  },
+  {
+   "ref_id": 36196,
+   "name": "Scaly Heater Shield",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Scaly Heater Shield\"",
+   "world": "Arcanite_Scaly_Heater_Shield"
+  },
+  {
+   "ref_id": 36199,
+   "name": "Scaly Block Shield",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Scaly Block Shield\"",
+   "world": "Arcanite_Scaly_Block_Shield"
+  },
+  {
+   "ref_id": 36214,
+   "name": "Hissing Runed Hauberk",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Hissing Runed Hauberk\"",
+   "world": "Arcanite_Hissing_Runed_Hauberk"
+  },
+  {
+   "ref_id": 36215,
+   "name": "Hissing Runed Pants",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Hissing Runed Pants\"",
+   "world": "Arcanite_Hissing_Runed_Pants"
+  },
+  {
+   "ref_id": 36221,
+   "name": "Legs of the Cobra",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Legs of the Cobra\"",
+   "world": "Tempered_Legs_of_the_Cobra"
+  },
+  {
+   "ref_id": 36231,
+   "name": "Crackling Wind Greaves",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Crackling Wind Greaves\"",
+   "world": "Arcanite_Crackling_Wind_Greaves"
+  },
+  {
+   "ref_id": 36233,
+   "name": "Statuesque Chestpiece",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Statuesque Chestpiece\"",
+   "world": "Arcanite_Statuesque_Chestpiece"
+  },
+  {
+   "ref_id": 36241,
+   "name": "Vest of Murky Water",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Vest of Murky Water\"",
+   "world": "Tempered_Vest_of_Murky_Water"
+  },
+  {
+   "ref_id": 36254,
+   "name": "Snake-Lord's Runed Hauberk",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Snake-Lord's Runed Hauberk\"",
+   "world": "Arcanite_Snake-Lords_Runed_Hauberk"
+  },
+  {
+   "ref_id": 36256,
+   "name": "Snake-Lord's Runed Robe",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Snake-Lord's Runed Robe\"",
+   "world": "Silksteel_Snake-Lords_Runed_Robe"
+  },
+  {
+   "ref_id": 36605,
+   "name": "Shaitan Charged Gloves",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Shaitan Charged Gloves\"",
+   "world": "Silksteel_Shaitan_Charged_Gloves1"
+  },
+  {
+   "ref_id": 36608,
+   "name": "Molten Hephaestian Helm",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Molten Hephaestian Helm\"",
+   "world": "Arcanium_Molten_Hephaestian_Helm1"
+  },
+  {
+   "ref_id": 36630,
+   "name": "Shaitan Charged Gloves",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Shaitan Charged Gloves\"",
+   "world": "Silksteel_Shaitan_Charged_Gloves"
+  },
+  {
+   "ref_id": 36633,
+   "name": "Molten Hephaestian Helm",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Molten Hephaestian Helm\"",
+   "world": "Arcanium_Molten_Hephaestian_Helm"
+  },
+  {
+   "ref_id": 36655,
+   "name": "Shaitan Charged Gloves",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Shaitan Charged Gloves\"",
+   "world": "Silksteel_Shaitan_Charged_Gloves2"
+  },
+  {
+   "ref_id": 36658,
+   "name": "Molten Hephaestian Coif",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Molten Hephaestian Coif\"",
+   "world": "Arcanite_Molten_Hephaestian_Coif"
+  },
+  {
+   "ref_id": 36675,
+   "name": "Magma Infused Buckler",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Magma Infused Buckler\" (AF/DPS 159)",
+   "world": "Arcanium_Magma_Infused_Buckler"
+  },
+  {
+   "ref_id": 36676,
+   "name": "Magma Infused Heater Shield",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Magma Infused Heater Shield\" (AF/DPS 159)",
+   "world": "Arcanium_Magma_Infused_Heater_Shield1"
+  },
+  {
+   "ref_id": 36677,
+   "name": "Magma Infused Defender",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Magma Infused Defender\" (AF/DPS 159)",
+   "world": "Arcanium_Magma_Infused_Defender1"
+  },
+  {
+   "ref_id": 36680,
+   "name": "Magma Infused Buckler",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Magma Infused Buckler\" (AF/DPS 159)",
+   "world": "Arcanium_Magma_Infused_Buckler1"
+  },
+  {
+   "ref_id": 36681,
+   "name": "Magma Infused Heater Shield",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Magma Infused Heater Shield\" (AF/DPS 159)",
+   "world": "Arcanium_Magma_Infused_Heater_Shield"
+  },
+  {
+   "ref_id": 36682,
+   "name": "Magma Infused Defender",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Magma Infused Defender\" (AF/DPS 159)",
+   "world": "Arcanium_Magma_Infused_Defender"
+  },
+  {
+   "ref_id": 36685,
+   "name": "Magma Infused Buckler",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Magma Infused Buckler\" (AF/DPS 159)",
+   "world": "Arcanite_Magma_Infused_Buckler"
+  },
+  {
+   "ref_id": 36686,
+   "name": "Magma Infused Heater Shield",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Magma Infused Heater Shield\" (AF/DPS 159)",
+   "world": "Arcanite_Magma_Infused_Heater_Shield"
+  },
+  {
+   "ref_id": 36687,
+   "name": "Magma Infused Defender",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Magma Infused Defender\" (AF/DPS 159)",
+   "world": "Arcanite_Magma_Infused_Defender"
+  },
+  {
+   "ref_id": 37397,
+   "name": "Cloak of the Outrider",
+   "realm": "All",
+   "category": "Jewelry",
+   "slot": "Cloak",
+   "status": "created",
+   "Id_nb": "lv37397",
+   "Level": 50,
+   "Object_Type": 41,
+   "Item_Type": 26,
+   "DPS_AF": 0,
+   "SPD_ABS": 0,
+   "Model": 4115,
+   "spells": [
+    803793
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Room - ML 10 Cloak & Belt"
+    ]
+   },
+   "notes": [
+    "use ability 3793 has no charges on live: -1/-1 + reuse timer (accessories convention)"
+   ]
+  },
+  {
+   "ref_id": 37418,
+   "name": "Astral Robe of Virulence",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Astral Robe of Virulence\"",
+   "world": "Silksteel_Astral_Robe_of_Virulence"
+  },
+  {
+   "ref_id": 37421,
+   "name": "Astral Robe of Withering",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Astral Robe of Withering\"",
+   "world": "Tempered_Astral_Robe_of_Withering"
+  },
+  {
+   "ref_id": 37422,
+   "name": "Astral Torporific Leggings",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Astral Torporific Leggings\"",
+   "world": "Tempered_Astral_Torporific_Leggings"
+  },
+  {
+   "ref_id": 37425,
+   "name": "Astral Hauberk of the Favored",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Astral Hauberk of the Favored\"",
+   "world": "Arcanium_Astral_Hauberk_of_the_Favored"
+  },
+  {
+   "ref_id": 37427,
+   "name": "Astral Breastplate of the Favored",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Astral Breastplate of the Favored\"",
+   "world": "Arcanium_Astral_Breastplate_of_the_Favored"
+  },
+  {
+   "ref_id": 37428,
+   "name": "Astral Greaves of Fortification",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Astral Greaves of Fortification\"",
+   "world": "Arcanium_Astral_Greaves_of_Fortification"
+  },
+  {
+   "ref_id": 37450,
+   "name": "Astral Torporific Leggings",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Astral Torporific Leggings\"",
+   "world": "Tempered_Astral_Torporific_Leggings1"
+  },
+  {
+   "ref_id": 37453,
+   "name": "Astral Hauberk of the Favored",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Astral Hauberk of the Favored\"",
+   "world": "Arcanium_Astral_Hauberk_of_the_Favored1"
+  },
+  {
+   "ref_id": 37472,
+   "name": "Astral Robe of Virulence",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Astral Robe of Virulence\"",
+   "world": "Silksteel_Astral_Robe_of_Virulence1"
+  },
+  {
+   "ref_id": 37475,
+   "name": "Astral Torporific Leggings",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Astral Torporific Leggings\"",
+   "world": "Tempered_Astral_Torporific_Leggings2"
+  },
+  {
+   "ref_id": 37478,
+   "name": "Astral Hauberk of the Favored",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Astral Hauberk of the Favored\"",
+   "world": "Arcanite_Astral_Hauberk_of_the_Favored"
+  },
+  {
+   "ref_id": 38113,
+   "name": "Mystic Runed Defender",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Mystic Runed Defender\" (AF/DPS 159)",
+   "world": "Arcanium_Mystic_Runed_Defender"
+  },
+  {
+   "ref_id": 38114,
+   "name": "Golden Runed Defender",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Golden Runed Defender\" (AF/DPS 159)",
+   "world": "Arcanium_Golden_Runed_Defender"
+  },
+  {
+   "ref_id": 38115,
+   "name": "Enchanted Runed Defender",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Enchanted Runed Defender\" (AF/DPS 159)",
+   "world": "Arcanium_Enchanted_Runed_Defender"
+  },
+  {
+   "ref_id": 38118,
+   "name": "Rathell Chain Helm",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Rathell Chain Helm\"",
+   "world": "Arcanium_Rathell_Chain_Helm"
+  },
+  {
+   "ref_id": 38128,
+   "name": "Rathell Chain Sleeves",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Rathell Chain Sleeves\"",
+   "world": "1_Arcanium_Rathell_Chain_Sleeves"
+  },
+  {
+   "ref_id": 38130,
+   "name": "Sleeves of the Rebirth",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Sleeves of the Rebirth\"",
+   "world": "1_Arcanium_Sleeves_of_the_Rebirth"
+  },
+  {
+   "ref_id": 38136,
+   "name": "Gloves of the Rebirth",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Gloves of the Rebirth\"",
+   "world": "Arcanium_Gloves_of_the_Rebirth1"
+  },
+  {
+   "ref_id": 38137,
+   "name": "Rathell Chain Gloves",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Rathell Chain Gloves\"",
+   "world": "Arcanium_Rathell_Chain_Gloves1"
+  },
+  {
+   "ref_id": 38156,
+   "name": "Mystic Runed Defender",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Mystic Runed Defender\" (AF/DPS 159)",
+   "world": "Arcanium_Mystic_Runed_Defender1"
+  },
+  {
+   "ref_id": 38157,
+   "name": "Golden Runed Defender",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Golden Runed Defender\" (AF/DPS 159)",
+   "world": "Arcanium_Golden_Runed_Defender1"
+  },
+  {
+   "ref_id": 38158,
+   "name": "Enchanted Runed Defender",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Enchanted Runed Defender\" (AF/DPS 159)",
+   "world": "Arcanium_Enchanted_Runed_Defender1"
+  },
+  {
+   "ref_id": 38161,
+   "name": "Rathell Chain Helm",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Rathell Chain Helm\"",
+   "world": "Arcanium_Rathell_Chain_Helm1"
+  },
+  {
+   "ref_id": 38171,
+   "name": "Rathell Chain Sleeves",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Rathell Chain Sleeves\"",
+   "world": "Arcanium_Rathell_Chain_Sleeves1"
+  },
+  {
+   "ref_id": 38173,
+   "name": "Sleeves of the Rebirth",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Sleeves of the Rebirth\"",
+   "world": "Arcanium_Sleeves_of_the_Rebirth"
+  },
+  {
+   "ref_id": 38179,
+   "name": "Gloves of the Rebirth",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Gloves of the Rebirth\"",
+   "world": "Arcanium_Gloves_of_the_Rebirth"
+  },
+  {
+   "ref_id": 38180,
+   "name": "Rathell Chain Gloves",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Rathell Chain Gloves\"",
+   "world": "Arcanium_Rathell_Chain_Gloves"
+  },
+  {
+   "ref_id": 38199,
+   "name": "Mystic Runed Defender",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Mystic Runed Defender\" (AF/DPS 159)",
+   "world": "Arcanite_Mystic_Runed_Defender"
+  },
+  {
+   "ref_id": 38200,
+   "name": "Golden Runed Defender",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Golden Runed Defender\" (AF/DPS 159)",
+   "world": "Arcanite_Golden_Runed_Defender"
+  },
+  {
+   "ref_id": 38201,
+   "name": "Enchanted Runed Defender",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanite Enchanted Runed Defender\" (AF/DPS 159)",
+   "world": "Arcanite_Enchanted_Runed_Defender"
+  },
+  {
+   "ref_id": 38204,
+   "name": "Rathell Chain Helm",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Rathell Chain Helm\"",
+   "world": "Arcanite_Rathell_Chain_Helm"
+  },
+  {
+   "ref_id": 38214,
+   "name": "Rathell Chain Sleeves",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Rathell Chain Sleeves\"",
+   "world": "Arcanite_Rathell_Chain_Sleeves"
+  },
+  {
+   "ref_id": 38216,
+   "name": "Sleeves of the Rebirth",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Sleeves of the Rebirth\"",
+   "world": "Arcanite_Sleeves_of_the_Rebirth"
+  },
+  {
+   "ref_id": 38222,
+   "name": "Gloves of the Rebirth",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Gloves of the Rebirth\"",
+   "world": "Arcanite_Gloves_of_the_Rebirth"
+  },
+  {
+   "ref_id": 38223,
+   "name": "Rathell Chain Gloves",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Rathell Chain Gloves\"",
+   "world": "Arcanite_Rathell_Chain_Gloves"
+  },
+  {
+   "ref_id": 38267,
+   "name": "Legs of the Unrepentant",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Legs of the Unrepentant\"",
+   "world": "Tempered_Legs_of_the_Unrepentant"
+  },
+  {
+   "ref_id": 38270,
+   "name": "Legs of the Aggressor",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Legs of the Aggressor\"",
+   "world": "Arcanium_Legs_of_the_Aggressor1"
+  },
+  {
+   "ref_id": 38274,
+   "name": "Rathell Chain Hauberk",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Rathell Chain Hauberk\"",
+   "world": "Arcanium_Rathell_Chain_Hauberk"
+  },
+  {
+   "ref_id": 38282,
+   "name": "Hauberk of Rebirth",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Hauberk of Rebirth\"",
+   "world": "Arcanium_Hauberk_of_Rebirth1"
+  },
+  {
+   "ref_id": 38287,
+   "name": "Rathell Chain Boots",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Rathell Chain Boots\"",
+   "world": "Arcanium_Rathell_Chain_Boots"
+  },
+  {
+   "ref_id": 38294,
+   "name": "Woven Feather Robe",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Woven Feather Robe\"",
+   "world": "Silksteel_Woven_Feather_Robe"
+  },
+  {
+   "ref_id": 38295,
+   "name": "Boots of the Rebirth",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Boots of the Rebirth\"",
+   "world": "Arcanium_Boots_of_the_Rebirth1"
+  },
+  {
+   "ref_id": 38309,
+   "name": "Legs of the Vehement",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Legs of the Vehement\"",
+   "world": "Arcanium_Legs_of_the_Vehement"
+  },
+  {
+   "ref_id": 38310,
+   "name": "Legs of the Mutilator",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Legs of the Mutilator\"",
+   "world": "Arcanium_Legs_of_the_Mutilator"
+  },
+  {
+   "ref_id": 38313,
+   "name": "Legs of the Unrepentant",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Legs of the Unrepentant\"",
+   "world": "Tempered_Legs_of_the_Unrepentant1"
+  },
+  {
+   "ref_id": 38316,
+   "name": "Legs of the Aggressor",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Legs of the Aggressor\"",
+   "world": "Arcanium_Legs_of_the_Aggressor"
+  },
+  {
+   "ref_id": 38320,
+   "name": "Rathell Chain Hauberk",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Rathell Chain Hauberk\"",
+   "world": "Arcanium_Rathell_Chain_Hauberk1"
+  },
+  {
+   "ref_id": 38324,
+   "name": "Vest of the Transfixer",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Vest of the Transfixer\"",
+   "world": "Arcanium_Vest_of_the_Transfixer"
+  },
+  {
+   "ref_id": 38328,
+   "name": "Hauberk of Rebirth",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Hauberk of Rebirth\"",
+   "world": "Arcanium_Hauberk_of_Rebirth"
+  },
+  {
+   "ref_id": 38333,
+   "name": "Rathell Chain Boots",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Rathell Chain Boots\"",
+   "world": "Arcanium_Rathell_Chain_Boots1"
+  },
+  {
+   "ref_id": 38340,
+   "name": "Woven Feather Tunic",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Woven Feather Tunic\"",
+   "world": "Silksteel_Woven_Feather_Tunic"
+  },
+  {
+   "ref_id": 38341,
+   "name": "Boots of the Rebirth",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Boots of the Rebirth\"",
+   "world": "Arcanium_Boots_of_the_Rebirth"
+  },
+  {
+   "ref_id": 38355,
+   "name": "Legs of the Transcendent",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Legs of the Transcendent\"",
+   "world": "Silksteel_Legs_of_the_Transcendent"
+  },
+  {
+   "ref_id": 38357,
+   "name": "Legs of the Unrepentant",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Tempered Legs of the Unrepentant\"",
+   "world": "Tempered_Legs_of_the_Unrepentant2"
+  },
+  {
+   "ref_id": 38361,
+   "name": "Legs of the Sentinel",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Legs of the Sentinel\"",
+   "world": "Arcanite_Legs_of_the_Sentinel"
+  },
+  {
+   "ref_id": 38362,
+   "name": "Legs of the Vanquisher",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Legs of the Vanquisher\"",
+   "world": "Arcanite_Legs_of_the_Vanquisher"
+  },
+  {
+   "ref_id": 38366,
+   "name": "Rathell Scale Hauberk",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Rathell Scale Hauberk\"",
+   "world": "Arcanite_Rathell_Scale_Hauberk"
+  },
+  {
+   "ref_id": 38374,
+   "name": "Hauberk of Rebirth",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Hauberk of Rebirth\"",
+   "world": "Arcanite_Hauberk_of_Rebirth"
+  },
+  {
+   "ref_id": 38379,
+   "name": "Rathell Scale Boots",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Rathell Scale Boots\"",
+   "world": "Arcanite_Rathell_Scale_Boots"
+  },
+  {
+   "ref_id": 38386,
+   "name": "Woven Feather Robe",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Woven Feather Robe\"",
+   "world": "Silksteel_Woven_Feather_Robe1"
+  },
+  {
+   "ref_id": 38387,
+   "name": "Boots of the Rebirth",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanite Boots of the Rebirth\"",
+   "world": "Arcanite_Boots_of_the_Rebirth"
+  },
+  {
+   "ref_id": 41001,
+   "name": "Drevaul's Guard",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Drevaul's Guard\"",
+   "world": "Arcanium_Drevauls_Guard"
+  },
+  {
+   "ref_id": 41005,
+   "name": "Rheton's Guard",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Rheton's Guard\" (AF/DPS 162)",
+   "world": "Arcanium_Rhetons_Guard"
+  },
+  {
+   "ref_id": 41009,
+   "name": "Busiv's Guard",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Busiv's Guard\"",
+   "world": "Arcanium_Busivs_Guard"
+  },
+  {
+   "ref_id": 41022,
+   "name": "Drevaul's Guard",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Drevaul's Guard\"",
+   "world": "Arcanium_Drevauls_Guard1"
+  },
+  {
+   "ref_id": 41026,
+   "name": "Rheton's Guard",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Rheton's Guard\" (AF/DPS 162)",
+   "world": "Arcanium_Rhetons_Guard1"
+  },
+  {
+   "ref_id": 41030,
+   "name": "Busiv's Guard",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Busiv's Guard\"",
+   "world": "Arcanium_Busivs_Guard1"
+  },
+  {
+   "ref_id": 41043,
+   "name": "Drevaul's Guard",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Drevaul's Guard\"",
+   "world": "Arcanium_Drevauls_Guard2"
+  },
+  {
+   "ref_id": 41047,
+   "name": "Rheton's Guard",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Rheton's Guard\" (AF/DPS 162)",
+   "world": "Arcanium_Rhetons_Guard2"
+  },
+  {
+   "ref_id": 41051,
+   "name": "Busiv's Guard",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Busiv's Guard\"",
+   "world": "Arcanium_Busivs_Guard2"
+  },
+  {
+   "ref_id": 42701,
+   "name": "Old Runed Tuscarian Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42701",
+   "Level": 51,
+   "Object_Type": 32,
+   "Item_Type": 25,
+   "DPS_AF": 51,
+   "SPD_ABS": 0,
+   "Model": 265,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Midgard Cloth"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ]
+  },
+  {
+   "ref_id": 42707,
+   "name": "Old Soul-scarred Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42707",
+   "Level": 51,
+   "Object_Type": 32,
+   "Item_Type": 25,
+   "DPS_AF": 51,
+   "SPD_ABS": 0,
+   "Model": 265,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Midgard Cloth"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "2_Soul_Scarred_Vest (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42713,
+   "name": "Old Brittle Bone Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42713",
+   "Level": 51,
+   "Object_Type": 32,
+   "Item_Type": 25,
+   "DPS_AF": 51,
+   "SPD_ABS": 0,
+   "Model": 265,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Midgard Cloth"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ]
+  },
+  {
+   "ref_id": 42719,
+   "name": "Old Ice-shadow Jerkin",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42719",
+   "Level": 51,
+   "Object_Type": 33,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 10,
+   "Model": 761,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Midgard Leather"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "2_Ice_Shadow_Jerkin (atlas_orbs_item)",
+    "Ice-Shadow_Jerkin (Public_DB)"
+   ]
+  },
+  {
+   "ref_id": 42725,
+   "name": "Old Wintery Seeker's Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42725",
+   "Level": 51,
+   "Object_Type": 34,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 19,
+   "Model": 270,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Midgard Leather",
+     "TL Test Room - Midgard Studded"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ]
+  },
+  {
+   "ref_id": 42731,
+   "name": "Old Tuscarian Clan Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42731",
+   "Level": 51,
+   "Object_Type": 34,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 19,
+   "Model": 270,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Midgard Studded"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "2_Tuscarian_Clan_Vest (atlas_orbs_item)",
+    "Tuscarian_Clan_Vest ()"
+   ]
+  },
+  {
+   "ref_id": 42737,
+   "name": "Old Dragon-shadow Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42737",
+   "Level": 51,
+   "Object_Type": 34,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 19,
+   "Model": 270,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Midgard Studded"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Dragon-shadow_Vest (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42743,
+   "name": "Old Tuscarian Oracle Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42743",
+   "Level": 51,
+   "Object_Type": 35,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 27,
+   "Model": 275,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Midgard Chain"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Tuscarian_Oracle_Vest (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42749,
+   "name": "Old Tuscarian Monitor Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42749",
+   "Level": 51,
+   "Object_Type": 35,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 27,
+   "Model": 275,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Midgard Chain"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ]
+  },
+  {
+   "ref_id": 42755,
+   "name": "Old Foe Hammer's Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42755",
+   "Level": 51,
+   "Object_Type": 35,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 27,
+   "Model": 275,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Midgard Chain"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "2_Foe_Hammers_Vest (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42761,
+   "name": "Old Tuscarian Discordant Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42761",
+   "Level": 51,
+   "Object_Type": 35,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 27,
+   "Model": 275,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Midgard Chain"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ]
+  },
+  {
+   "ref_id": 42767,
+   "name": "Old Tuscarian Bloodforged Hauberk",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42767",
+   "Level": 51,
+   "Object_Type": 35,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 27,
+   "Model": 275,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Midgard Chain"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Tuscarian_Bloodforged_Hauberk (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42776,
+   "name": "Old Sanguine Silk Robe",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42776",
+   "Level": 51,
+   "Object_Type": 32,
+   "Item_Type": 25,
+   "DPS_AF": 51,
+   "SPD_ABS": 0,
+   "Model": 98,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Albion Cloth"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Sanguine_Silk_Robe (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42782,
+   "name": "Old Robe of Forebearance",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42782",
+   "Level": 51,
+   "Object_Type": 32,
+   "Item_Type": 25,
+   "DPS_AF": 51,
+   "SPD_ABS": 0,
+   "Model": 98,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Albion Cloth"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Robe_of_Forebearance (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42788,
+   "name": "Old Defiled Petulant Robe",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42788",
+   "Level": 51,
+   "Object_Type": 32,
+   "Item_Type": 25,
+   "DPS_AF": 51,
+   "SPD_ABS": 0,
+   "Model": 98,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Albion Cloth"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Defiled_Petulant_Robe (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42794,
+   "name": "Old Sable Warlock's Robe",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42794",
+   "Level": 51,
+   "Object_Type": 32,
+   "Item_Type": 25,
+   "DPS_AF": 51,
+   "SPD_ABS": 0,
+   "Model": 98,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Albion Cloth"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Sable Warlock`s Robe (atlas_orbs_item)",
+    "Sable_Warlocks_Robe (Public_DB)"
+   ]
+  },
+  {
+   "ref_id": 42800,
+   "name": "Old Shadowed Fatebinder's Robe",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42800",
+   "Level": 51,
+   "Object_Type": 32,
+   "Item_Type": 25,
+   "DPS_AF": 51,
+   "SPD_ABS": 0,
+   "Model": 98,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Albion Cloth"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Shadowed Fatebinder`s Robe (atlas_orbs_item)",
+    "Shadowed_Fatebinder's_Robe (Public_DB)"
+   ]
+  },
+  {
+   "ref_id": 42806,
+   "name": "Old Azure Prayerbound Robe",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42806",
+   "Level": 51,
+   "Object_Type": 33,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 10,
+   "Model": 687,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Alb Leather & Studde"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Azure Prayerbound Robe (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42812,
+   "name": "Old Royal Assassin's Vest",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42812",
+   "Level": 51,
+   "Object_Type": 33,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 10,
+   "Model": 134,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Alb Leather & Studde"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Royal Assassin`s Vest (atlas_orbs_item)",
+    "Royal_Assassins_Vest (Public_DB)"
+   ]
+  },
+  {
+   "ref_id": 42818,
+   "name": "Old Sanguine Bowyers Vest",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42818",
+   "Level": 51,
+   "Object_Type": 34,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 19,
+   "Model": 156,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Alb Leather & Studde"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Sanguine Bowyers Vest (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42824,
+   "name": "Old Azure Hauberk of Notes",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42824",
+   "Level": 51,
+   "Object_Type": 35,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 27,
+   "Model": 181,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Albion Chain"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "1_Azure_Hauberk_of_Notes (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42830,
+   "name": "Old Celestial Warchain Hauberk",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42830",
+   "Level": 51,
+   "Object_Type": 35,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 27,
+   "Model": 181,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Albion Chain"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ]
+  },
+  {
+   "ref_id": 42836,
+   "name": "Old Ebon Vanquisher's Warchain",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42836",
+   "Level": 51,
+   "Object_Type": 35,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 27,
+   "Model": 181,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Albion Chain"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Ebon Vanquishers Warchain (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42842,
+   "name": "Old Livid Deceiver's Warchain",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42842",
+   "Level": 51,
+   "Object_Type": 35,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 27,
+   "Model": 181,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Albion Chain"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Livid_Deceiver's_Warchain (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42848,
+   "name": "Old Vigilant Oathbinder Warplate",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42848",
+   "Level": 51,
+   "Object_Type": 36,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 34,
+   "Model": 1272,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Albion Plate & Misc"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Vigilant Oathbinder Warplate (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42854,
+   "name": "Old Defiled Sanquine Warplate",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42854",
+   "Level": 51,
+   "Object_Type": 36,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 34,
+   "Model": 1272,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Albion Plate & Misc"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Defiled_Sanquine_Warplate (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42866,
+   "name": "Old Striated Blood Vine Robe",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42866",
+   "Level": 51,
+   "Object_Type": 32,
+   "Item_Type": 25,
+   "DPS_AF": 51,
+   "SPD_ABS": 0,
+   "Model": 685,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Hibernia Cloth"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Striated Blood Vine Robe (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42872,
+   "name": "Old Globule Covered Robe",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42872",
+   "Level": 51,
+   "Object_Type": 32,
+   "Item_Type": 25,
+   "DPS_AF": 51,
+   "SPD_ABS": 0,
+   "Model": 685,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Hibernia Cloth"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Globule Covered Robe (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42878,
+   "name": "Old Virulent Sporite Robe",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42878",
+   "Level": 51,
+   "Object_Type": 32,
+   "Item_Type": 25,
+   "DPS_AF": 51,
+   "SPD_ABS": 0,
+   "Model": 685,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Hibernia Cloth"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ]
+  },
+  {
+   "ref_id": 42884,
+   "name": "Old Writhing Blackthorn Robe",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42884",
+   "Level": 51,
+   "Object_Type": 32,
+   "Item_Type": 25,
+   "DPS_AF": 51,
+   "SPD_ABS": 0,
+   "Model": 685,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Hibernia Cloth"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ]
+  },
+  {
+   "ref_id": 42890,
+   "name": "Old Azure Incandescent Robe",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42890",
+   "Level": 51,
+   "Object_Type": 32,
+   "Item_Type": 25,
+   "DPS_AF": 51,
+   "SPD_ABS": 0,
+   "Model": 685,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Hibernia Cloth"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Azure Incandescent Robe (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42896,
+   "name": "Old Cured Blackthorn Vest",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42896",
+   "Level": 51,
+   "Object_Type": 33,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 10,
+   "Model": 433,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Hibernia Leather"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Cured Blackthorn Vest (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42902,
+   "name": "Old Phosphorescent Galite Jerkin",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42902",
+   "Level": 51,
+   "Object_Type": 37,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 19,
+   "Model": 423,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Hibernia Reinforced"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ]
+  },
+  {
+   "ref_id": 42908,
+   "name": "Old Rigid Razorback Jerkin",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42908",
+   "Level": 51,
+   "Object_Type": 37,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 19,
+   "Model": 423,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Hibernia Reinforced"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "rigid_razorback_jerkin (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42914,
+   "name": "Old Encrusted Cave Crystal Jerkin",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42914",
+   "Level": 51,
+   "Object_Type": 37,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 19,
+   "Model": 423,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Hibernia Reinforced"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Encrusted_Cave_Crystal_Jerkin (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42920,
+   "name": "Old Galite Cave Chitin Chestplate",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42920",
+   "Level": 51,
+   "Object_Type": 38,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 27,
+   "Model": 428,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Hibernia Scale"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "galite_cave_chitin_chestplate (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42926,
+   "name": "Old Vine Covered Chestplate",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42926",
+   "Level": 51,
+   "Object_Type": 38,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 27,
+   "Model": 428,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Hibernia Scale"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "vine_covered_chestplate (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42932,
+   "name": "Old Bladed Crystal Chestplate",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42932",
+   "Level": 51,
+   "Object_Type": 38,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 27,
+   "Model": 428,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Hibernia Scale"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "bladed_crystal_chestplate (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 42938,
+   "name": "Old Primal Spore Covered Chestplate",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv42938",
+   "Level": 51,
+   "Object_Type": 38,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 27,
+   "Model": 428,
+   "spells": [
+    803789
+   ],
+   "live_sources": {
+    "stores": [
+     "TL Test Room - Hibernia Scale"
+    ]
+   },
+   "notes": [
+    "\"Old\" pre-revamp version: separate live item; the current version keeps its own row"
+   ],
+   "old_stats_also_on": [
+    "Primal_Spore_Covered_Chestplate (atlas_orbs_item)"
+   ]
+  },
+  {
+   "ref_id": 43954,
+   "name": "Bellum's Rune-Etched Legs",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Bellam's Rune-Etched Legs\"",
+   "world": "Arcanium Bellam`s Rune-Etched Legs"
+  },
+  {
+   "ref_id": 43956,
+   "name": "Bellum's Wall",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Bellum's Wall\"",
+   "world": "Arcanium Bellum`s Wall"
+  },
+  {
+   "ref_id": 43968,
+   "name": "Stout-heart Buckler",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Stout-heart Buckler\" (AF/DPS 153)",
+   "world": "Arcanium_Stout-heart_Buckler"
+  },
+  {
+   "ref_id": 44046,
+   "name": "Sentient Kite Shield",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Sentient Kite Shield\" (AF/DPS 159)",
+   "world": "Arcanium_Sentient_Kite_Shield"
+  },
+  {
+   "ref_id": 44057,
+   "name": "Sentient Tower Shield",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "same live bonus lines, material version \"Arcanium Sentient Tower Shield\" (AF/DPS 159)",
+   "world": "Arcanium_Sentient_Tower_Shield"
+  },
+  {
+   "ref_id": 44059,
+   "name": "Vanjorndor's Cap",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Vanjorndor's Cap\"",
+   "world": "Silksteel_Vanjorndors_Cap"
+  },
+  {
+   "ref_id": 44060,
+   "name": "Vanjorndor's Helm",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "ToA template; our finished material version \"Tempered Vanjorndor's Helm\" is this item, but its bonus lines differ (ours {2: 30, 4: 15, 12: 1, 15: 2, 195: 5}, live {183: 5, 2: 30, 4: 15, 202: 5, 15: 2, 12: 1}): left for the armour fix pass",
+   "world": "Tempered_Vanjorndors_Helm"
+  },
+  {
+   "ref_id": 44061,
+   "name": "Vanjorndor's Helm",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "ToA template; our finished material version \"Arcanium Vanjorndor's Helm\" is this item, but its bonus lines differ (ours {1: 30, 4: 15, 12: 1, 15: 2, 194: 5}, live {183: 5, 1: 30, 4: 15, 201: 5, 15: 2, 12: 1}): left for the armour fix pass",
+   "world": "Arcanium_Vanjorndors_Helm"
+  },
+  {
+   "ref_id": 44062,
+   "name": "Vanjorndor's Coif",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Vanjorndor's Coif\"",
+   "world": "Arcanium_Vanjorndors_Coif"
+  },
+  {
+   "ref_id": 44064,
+   "name": "Hrundun's Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Hrundun's Vest\"",
+   "world": "Silksteel_Hrunduns_Vest"
+  },
+  {
+   "ref_id": 44065,
+   "name": "Hrundun's Jerkin",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "ToA template; our finished material version \"Tempered Hrundun's Jerkin\" is this item, but its bonus lines differ (ours {2: 15, 17: 3, 19: 2, 10: 40, 195: 5}, live {183: 5, 2: 15, 10: 40, 202: 5, 17: 3, 19: 2}): left for the armour fix pass",
+   "world": "Tempered_Hrunduns_Jerkin"
+  },
+  {
+   "ref_id": 44066,
+   "name": "Hrundun's Jerkin",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "ToA template; our finished material version \"Arcanium Hrundun's Jerkin\" is this item, but its bonus lines differ (ours {1: 15, 13: 2, 19: 3, 10: 40, 194: 5}, live {183: 5, 1: 15, 10: 40, 201: 5, 19: 3, 13: 2}): left for the armour fix pass",
+   "world": "Arcanium_Hrunduns_Jerkin"
+  },
+  {
+   "ref_id": 44067,
+   "name": "Hrundun's Hauberk",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Hrundun's Hauberk\"",
+   "world": "Arcanium_Hrunduns_Hauberk"
+  },
+  {
+   "ref_id": 48111,
+   "name": "Shraogh's Flayed Skin Boots",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Feet",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Shraogh's Flayed Skin Boots\"",
+   "world": "Silksteel_Shraoghs_Flayed_Skin_Boots"
+  },
+  {
+   "ref_id": 48113,
+   "name": "Xalarian's Robe of Heretic Artifice",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Xalarian's Robe of Heretic Artifice\"",
+   "world": "Silksteel_Xalarians_Robe_of_Heretic_Artifice"
+  },
+  {
+   "ref_id": 48114,
+   "name": "Rougart's Vest of Heresy",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Rougart's Vest of Heresy\"",
+   "world": "Silksteel_Rougarts_Vest_of_Heresy"
+  },
+  {
+   "ref_id": 48115,
+   "name": "Rougart's Sleeves of Heresy",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Rougart's Sleeves of Heresy\"",
+   "world": "Silksteel_Rougarts_Sleeves_of_Heresy"
+  },
+  {
+   "ref_id": 48118,
+   "name": "Sleeves of Soundless Oblivion",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Sleeves of Soundless Oblivion\"",
+   "world": "Silksteel_Sleeves_of_Soundless_Oblivion"
+  },
+  {
+   "ref_id": 48121,
+   "name": "Ash Stained Sleeves",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Arms",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Ash Stained Sleeves\"",
+   "world": "Silksteel_Ash_Stained_Sleeves1"
+  },
+  {
+   "ref_id": 48122,
+   "name": "Paradoxical Gloves",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Hands",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Paradoxical Gloves\"",
+   "world": "Silksteel_Paradoxical_Gloves"
+  },
+  {
+   "ref_id": 48124,
+   "name": "Ash Befouled Pants",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Legs",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Silksteel Ash Befouled Pants\"",
+   "world": "Silksteel_Ash_Befouled_Pants"
+  },
+  {
+   "ref_id": 54182,
+   "name": "Belt of Oglidarsh",
+   "realm": "Albion",
+   "category": "Jewelry",
+   "slot": "Belt",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1040 is the same artifact under our names",
+   "world": [
+    "Oglidarshs_Belt \"Oglidarsh's Belt\" v0"
+   ]
+  },
+  {
+   "ref_id": 54183,
+   "name": "Belt of Oglidarsh",
+   "realm": "Midgard",
+   "category": "Jewelry",
+   "slot": "Belt",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1040 is the same artifact under our names",
+   "world": [
+    "Oglidarshs_Belt \"Oglidarsh's Belt\" v0"
+   ]
+  },
+  {
+   "ref_id": 54184,
+   "name": "Belt of Oglidarsh",
+   "realm": "Hibernia",
+   "category": "Jewelry",
+   "slot": "Belt",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1040 is the same artifact under our names",
+   "world": [
+    "Oglidarshs_Belt \"Oglidarsh's Belt\" v0"
+   ]
+  },
+  {
+   "ref_id": 54326,
+   "name": "The Winged Helm",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1058 is the same artifact under our names",
+   "world": [
+    "Winged_Helm_Chain \"Winged Helm\" v0",
+    "Winged_Helm_Plate \"Winged Helm\" v1",
+    "Winged_Helm_Reinforced \"Winged Helm\" v2",
+    "Winged_Helm_Scale \"Winged Helm\" v3",
+    "Winged_Helm_Studded \"Winged Helm\" v4"
+   ]
+  },
+  {
+   "ref_id": 54327,
+   "name": "The Winged Helm",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1058 is the same artifact under our names",
+   "world": [
+    "Winged_Helm_Chain \"Winged Helm\" v0",
+    "Winged_Helm_Plate \"Winged Helm\" v1",
+    "Winged_Helm_Reinforced \"Winged Helm\" v2",
+    "Winged_Helm_Scale \"Winged Helm\" v3",
+    "Winged_Helm_Studded \"Winged Helm\" v4"
+   ]
+  },
+  {
+   "ref_id": 54328,
+   "name": "The Winged Helm",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1058 is the same artifact under our names",
+   "world": [
+    "Winged_Helm_Chain \"Winged Helm\" v0",
+    "Winged_Helm_Plate \"Winged Helm\" v1",
+    "Winged_Helm_Reinforced \"Winged Helm\" v2",
+    "Winged_Helm_Scale \"Winged Helm\" v3",
+    "Winged_Helm_Studded \"Winged Helm\" v4"
+   ]
+  },
+  {
+   "ref_id": 54329,
+   "name": "The Winged Helm",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1058 is the same artifact under our names",
+   "world": [
+    "Winged_Helm_Chain \"Winged Helm\" v0",
+    "Winged_Helm_Plate \"Winged Helm\" v1",
+    "Winged_Helm_Reinforced \"Winged Helm\" v2",
+    "Winged_Helm_Scale \"Winged Helm\" v3",
+    "Winged_Helm_Studded \"Winged Helm\" v4"
+   ]
+  },
+  {
+   "ref_id": 54383,
+   "name": "Phoebus Harp Necklace",
+   "realm": "Albion",
+   "category": "Jewelry",
+   "slot": "Necklace",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1042 is the same artifact under our names",
+   "world": [
+    "Phoebus_Harp \"Phoebus' Harp\" v0"
+   ]
+  },
+  {
+   "ref_id": 54384,
+   "name": "Phoebus Harp Necklace",
+   "realm": "Midgard",
+   "category": "Jewelry",
+   "slot": "Necklace",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1042 is the same artifact under our names",
+   "world": [
+    "Phoebus_Harp \"Phoebus' Harp\" v0"
+   ]
+  },
+  {
+   "ref_id": 54385,
+   "name": "Phoebus Harp Necklace",
+   "realm": "Hibernia",
+   "category": "Jewelry",
+   "slot": "Necklace",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1042 is the same artifact under our names",
+   "world": [
+    "Phoebus_Harp \"Phoebus' Harp\" v0"
+   ]
+  },
+  {
+   "ref_id": 54415,
+   "name": "Bracelet of Zo'arkat",
+   "realm": "Albion",
+   "category": "Jewelry",
+   "slot": "Bracer",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1009 is the same artifact under our names",
+   "world": [
+    "Bracer_Of_Zoarkat \"Bracer of Zo'arkat\" v0"
+   ]
+  },
+  {
+   "ref_id": 54416,
+   "name": "Bracelet of Zo'arkat",
+   "realm": "Midgard",
+   "category": "Jewelry",
+   "slot": "Bracer",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1009 is the same artifact under our names",
+   "world": [
+    "Bracer_Of_Zoarkat \"Bracer of Zo'arkat\" v0"
+   ]
+  },
+  {
+   "ref_id": 54417,
+   "name": "Bracelet of Zo'arkat",
+   "realm": "Hibernia",
+   "category": "Jewelry",
+   "slot": "Bracer",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1009 is the same artifact under our names",
+   "world": [
+    "Bracer_Of_Zoarkat \"Bracer of Zo'arkat\" v0"
+   ]
+  },
+  {
+   "ref_id": 54418,
+   "name": "Eirene's Chestpiece",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1021 is the same artifact under our names",
+   "world": [
+    "Eirenes_Hauberk_Chain \"Eirene's Hauberk\" v0",
+    "Eirenes_Hauberk_Plate \"Eirene's Hauberk\" v1",
+    "Eirenes_Hauberk_Scale \"Eirene's Hauberk\" v2",
+    "Eirenes_Hauberk_Chain_Caster \"Eirene's Hauberk\" v3",
+    "Eirenes_Hauberk_Chain_Healer \"Eirene's Hauberk\" v4",
+    "Eirenes_Hauberk_Scale_Healer \"Eirene's Hauberk\" v5",
+    "Eirenes_Hauberk_Scale_Caster \"Eirene's Hauberk\" v6"
+   ]
+  },
+  {
+   "ref_id": 54419,
+   "name": "Eirene's Chestpiece",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1021 is the same artifact under our names",
+   "world": [
+    "Eirenes_Hauberk_Chain \"Eirene's Hauberk\" v0",
+    "Eirenes_Hauberk_Plate \"Eirene's Hauberk\" v1",
+    "Eirenes_Hauberk_Scale \"Eirene's Hauberk\" v2",
+    "Eirenes_Hauberk_Chain_Caster \"Eirene's Hauberk\" v3",
+    "Eirenes_Hauberk_Chain_Healer \"Eirene's Hauberk\" v4",
+    "Eirenes_Hauberk_Scale_Healer \"Eirene's Hauberk\" v5",
+    "Eirenes_Hauberk_Scale_Caster \"Eirene's Hauberk\" v6"
+   ]
+  },
+  {
+   "ref_id": 54420,
+   "name": "Eirene's Chestpiece",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1021 is the same artifact under our names",
+   "world": [
+    "Eirenes_Hauberk_Chain \"Eirene's Hauberk\" v0",
+    "Eirenes_Hauberk_Plate \"Eirene's Hauberk\" v1",
+    "Eirenes_Hauberk_Scale \"Eirene's Hauberk\" v2",
+    "Eirenes_Hauberk_Chain_Caster \"Eirene's Hauberk\" v3",
+    "Eirenes_Hauberk_Chain_Healer \"Eirene's Hauberk\" v4",
+    "Eirenes_Hauberk_Scale_Healer \"Eirene's Hauberk\" v5",
+    "Eirenes_Hauberk_Scale_Caster \"Eirene's Hauberk\" v6"
+   ]
+  },
+  {
+   "ref_id": 54421,
+   "name": "Eirene's Chestpiece",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1021 is the same artifact under our names",
+   "world": [
+    "Eirenes_Hauberk_Chain \"Eirene's Hauberk\" v0",
+    "Eirenes_Hauberk_Plate \"Eirene's Hauberk\" v1",
+    "Eirenes_Hauberk_Scale \"Eirene's Hauberk\" v2",
+    "Eirenes_Hauberk_Chain_Caster \"Eirene's Hauberk\" v3",
+    "Eirenes_Hauberk_Chain_Healer \"Eirene's Hauberk\" v4",
+    "Eirenes_Hauberk_Scale_Healer \"Eirene's Hauberk\" v5",
+    "Eirenes_Hauberk_Scale_Caster \"Eirene's Hauberk\" v6"
+   ]
+  },
+  {
+   "ref_id": 54422,
+   "name": "Eirene's Chestpiece",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1021 is the same artifact under our names",
+   "world": [
+    "Eirenes_Hauberk_Chain \"Eirene's Hauberk\" v0",
+    "Eirenes_Hauberk_Plate \"Eirene's Hauberk\" v1",
+    "Eirenes_Hauberk_Scale \"Eirene's Hauberk\" v2",
+    "Eirenes_Hauberk_Chain_Caster \"Eirene's Hauberk\" v3",
+    "Eirenes_Hauberk_Chain_Healer \"Eirene's Hauberk\" v4",
+    "Eirenes_Hauberk_Scale_Healer \"Eirene's Hauberk\" v5",
+    "Eirenes_Hauberk_Scale_Caster \"Eirene's Hauberk\" v6"
+   ]
+  },
+  {
+   "ref_id": 54423,
+   "name": "Eirene's Chestpiece",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1021 is the same artifact under our names",
+   "world": [
+    "Eirenes_Hauberk_Chain \"Eirene's Hauberk\" v0",
+    "Eirenes_Hauberk_Plate \"Eirene's Hauberk\" v1",
+    "Eirenes_Hauberk_Scale \"Eirene's Hauberk\" v2",
+    "Eirenes_Hauberk_Chain_Caster \"Eirene's Hauberk\" v3",
+    "Eirenes_Hauberk_Chain_Healer \"Eirene's Hauberk\" v4",
+    "Eirenes_Hauberk_Scale_Healer \"Eirene's Hauberk\" v5",
+    "Eirenes_Hauberk_Scale_Caster \"Eirene's Hauberk\" v6"
+   ]
+  },
+  {
+   "ref_id": 54424,
+   "name": "Eirene's Chestpiece",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1021 is the same artifact under our names",
+   "world": [
+    "Eirenes_Hauberk_Chain \"Eirene's Hauberk\" v0",
+    "Eirenes_Hauberk_Plate \"Eirene's Hauberk\" v1",
+    "Eirenes_Hauberk_Scale \"Eirene's Hauberk\" v2",
+    "Eirenes_Hauberk_Chain_Caster \"Eirene's Hauberk\" v3",
+    "Eirenes_Hauberk_Chain_Healer \"Eirene's Hauberk\" v4",
+    "Eirenes_Hauberk_Scale_Healer \"Eirene's Hauberk\" v5",
+    "Eirenes_Hauberk_Scale_Caster \"Eirene's Hauberk\" v6"
+   ]
+  },
+  {
+   "ref_id": 54425,
+   "name": "Eirene's Chestpiece",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1021 is the same artifact under our names",
+   "world": [
+    "Eirenes_Hauberk_Chain \"Eirene's Hauberk\" v0",
+    "Eirenes_Hauberk_Plate \"Eirene's Hauberk\" v1",
+    "Eirenes_Hauberk_Scale \"Eirene's Hauberk\" v2",
+    "Eirenes_Hauberk_Chain_Caster \"Eirene's Hauberk\" v3",
+    "Eirenes_Hauberk_Chain_Healer \"Eirene's Hauberk\" v4",
+    "Eirenes_Hauberk_Scale_Healer \"Eirene's Hauberk\" v5",
+    "Eirenes_Hauberk_Scale_Caster \"Eirene's Hauberk\" v6"
+   ]
+  },
+  {
+   "ref_id": 54426,
+   "name": "Eirene's Chestpiece",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1021 is the same artifact under our names",
+   "world": [
+    "Eirenes_Hauberk_Chain \"Eirene's Hauberk\" v0",
+    "Eirenes_Hauberk_Plate \"Eirene's Hauberk\" v1",
+    "Eirenes_Hauberk_Scale \"Eirene's Hauberk\" v2",
+    "Eirenes_Hauberk_Chain_Caster \"Eirene's Hauberk\" v3",
+    "Eirenes_Hauberk_Chain_Healer \"Eirene's Hauberk\" v4",
+    "Eirenes_Hauberk_Scale_Healer \"Eirene's Hauberk\" v5",
+    "Eirenes_Hauberk_Scale_Caster \"Eirene's Hauberk\" v6"
+   ]
+  },
+  {
+   "ref_id": 54427,
+   "name": "Eirene's Chestpiece",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1021 is the same artifact under our names",
+   "world": [
+    "Eirenes_Hauberk_Chain \"Eirene's Hauberk\" v0",
+    "Eirenes_Hauberk_Plate \"Eirene's Hauberk\" v1",
+    "Eirenes_Hauberk_Scale \"Eirene's Hauberk\" v2",
+    "Eirenes_Hauberk_Chain_Caster \"Eirene's Hauberk\" v3",
+    "Eirenes_Hauberk_Chain_Healer \"Eirene's Hauberk\" v4",
+    "Eirenes_Hauberk_Scale_Healer \"Eirene's Hauberk\" v5",
+    "Eirenes_Hauberk_Scale_Caster \"Eirene's Hauberk\" v6"
+   ]
+  },
+  {
+   "ref_id": 54428,
+   "name": "Eirene's Chestpiece",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1021 is the same artifact under our names",
+   "world": [
+    "Eirenes_Hauberk_Chain \"Eirene's Hauberk\" v0",
+    "Eirenes_Hauberk_Plate \"Eirene's Hauberk\" v1",
+    "Eirenes_Hauberk_Scale \"Eirene's Hauberk\" v2",
+    "Eirenes_Hauberk_Chain_Caster \"Eirene's Hauberk\" v3",
+    "Eirenes_Hauberk_Chain_Healer \"Eirene's Hauberk\" v4",
+    "Eirenes_Hauberk_Scale_Healer \"Eirene's Hauberk\" v5",
+    "Eirenes_Hauberk_Scale_Caster \"Eirene's Hauberk\" v6"
+   ]
+  },
+  {
+   "ref_id": 54429,
+   "name": "Eirene's Chestpiece",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1021 is the same artifact under our names",
+   "world": [
+    "Eirenes_Hauberk_Chain \"Eirene's Hauberk\" v0",
+    "Eirenes_Hauberk_Plate \"Eirene's Hauberk\" v1",
+    "Eirenes_Hauberk_Scale \"Eirene's Hauberk\" v2",
+    "Eirenes_Hauberk_Chain_Caster \"Eirene's Hauberk\" v3",
+    "Eirenes_Hauberk_Chain_Healer \"Eirene's Hauberk\" v4",
+    "Eirenes_Hauberk_Scale_Healer \"Eirene's Hauberk\" v5",
+    "Eirenes_Hauberk_Scale_Caster \"Eirene's Hauberk\" v6"
+   ]
+  },
+  {
+   "ref_id": 54430,
+   "name": "Eirene's Chestpiece",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1021 is the same artifact under our names",
+   "world": [
+    "Eirenes_Hauberk_Chain \"Eirene's Hauberk\" v0",
+    "Eirenes_Hauberk_Plate \"Eirene's Hauberk\" v1",
+    "Eirenes_Hauberk_Scale \"Eirene's Hauberk\" v2",
+    "Eirenes_Hauberk_Chain_Caster \"Eirene's Hauberk\" v3",
+    "Eirenes_Hauberk_Chain_Healer \"Eirene's Hauberk\" v4",
+    "Eirenes_Hauberk_Scale_Healer \"Eirene's Hauberk\" v5",
+    "Eirenes_Hauberk_Scale_Caster \"Eirene's Hauberk\" v6"
+   ]
+  },
+  {
+   "ref_id": 54431,
+   "name": "Eirene's Chestpiece",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1021 is the same artifact under our names",
+   "world": [
+    "Eirenes_Hauberk_Chain \"Eirene's Hauberk\" v0",
+    "Eirenes_Hauberk_Plate \"Eirene's Hauberk\" v1",
+    "Eirenes_Hauberk_Scale \"Eirene's Hauberk\" v2",
+    "Eirenes_Hauberk_Chain_Caster \"Eirene's Hauberk\" v3",
+    "Eirenes_Hauberk_Chain_Healer \"Eirene's Hauberk\" v4",
+    "Eirenes_Hauberk_Scale_Healer \"Eirene's Hauberk\" v5",
+    "Eirenes_Hauberk_Scale_Caster \"Eirene's Hauberk\" v6"
+   ]
+  },
+  {
+   "ref_id": 54432,
+   "name": "Eirene's Chestpiece",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1021 is the same artifact under our names",
+   "world": [
+    "Eirenes_Hauberk_Chain \"Eirene's Hauberk\" v0",
+    "Eirenes_Hauberk_Plate \"Eirene's Hauberk\" v1",
+    "Eirenes_Hauberk_Scale \"Eirene's Hauberk\" v2",
+    "Eirenes_Hauberk_Chain_Caster \"Eirene's Hauberk\" v3",
+    "Eirenes_Hauberk_Chain_Healer \"Eirene's Hauberk\" v4",
+    "Eirenes_Hauberk_Scale_Healer \"Eirene's Hauberk\" v5",
+    "Eirenes_Hauberk_Scale_Caster \"Eirene's Hauberk\" v6"
+   ]
+  },
+  {
+   "ref_id": 54433,
+   "name": "The Scorpions Tail",
+   "realm": "Albion",
+   "category": "Jewelry",
+   "slot": "Ring",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1046 is the same artifact under our names",
+   "world": [
+    "Scorpions_Tail_Ring \"Scorpion's Tail Ring\" v0"
+   ]
+  },
+  {
+   "ref_id": 54434,
+   "name": "The Scorpions Tail",
+   "realm": "Midgard",
+   "category": "Jewelry",
+   "slot": "Ring",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1046 is the same artifact under our names",
+   "world": [
+    "Scorpions_Tail_Ring \"Scorpion's Tail Ring\" v0"
+   ]
+  },
+  {
+   "ref_id": 54435,
+   "name": "The Scorpions Tail",
+   "realm": "Hibernia",
+   "category": "Jewelry",
+   "slot": "Ring",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1046 is the same artifact under our names",
+   "world": [
+    "Scorpions_Tail_Ring \"Scorpion's Tail Ring\" v0"
+   ]
+  },
+  {
+   "ref_id": 54439,
+   "name": "Nailah's Robe",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1038 is the same artifact under our names",
+   "world": [
+    "Nailahs_Robe_Cloth \"Nailah's Robes\" v0",
+    "Nailah_Robe_Leather \"Nailah's Robes\" v1"
+   ]
+  },
+  {
+   "ref_id": 54440,
+   "name": "Nailah's Robe",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1038 is the same artifact under our names",
+   "world": [
+    "Nailahs_Robe_Cloth \"Nailah's Robes\" v0",
+    "Nailah_Robe_Leather \"Nailah's Robes\" v1"
+   ]
+  },
+  {
+   "ref_id": 54441,
+   "name": "Nailah's Robe",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1038 is the same artifact under our names",
+   "world": [
+    "Nailahs_Robe_Cloth \"Nailah's Robes\" v0",
+    "Nailah_Robe_Leather \"Nailah's Robes\" v1"
+   ]
+  },
+  {
+   "ref_id": 54442,
+   "name": "Nailah's Robe",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1038 is the same artifact under our names",
+   "world": [
+    "Nailahs_Robe_Cloth \"Nailah's Robes\" v0",
+    "Nailah_Robe_Leather \"Nailah's Robes\" v1"
+   ]
+  },
+  {
+   "ref_id": 54443,
+   "name": "Nailah's Robe",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1038 is the same artifact under our names",
+   "world": [
+    "Nailahs_Robe_Cloth \"Nailah's Robes\" v0",
+    "Nailah_Robe_Leather \"Nailah's Robes\" v1"
+   ]
+  },
+  {
+   "ref_id": 54444,
+   "name": "Nailah's Robe",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1038 is the same artifact under our names",
+   "world": [
+    "Nailahs_Robe_Cloth \"Nailah's Robes\" v0",
+    "Nailah_Robe_Leather \"Nailah's Robes\" v1"
+   ]
+  },
+  {
+   "ref_id": 54445,
+   "name": "Nailah's Robe",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1038 is the same artifact under our names",
+   "world": [
+    "Nailahs_Robe_Cloth \"Nailah's Robes\" v0",
+    "Nailah_Robe_Leather \"Nailah's Robes\" v1"
+   ]
+  },
+  {
+   "ref_id": 54446,
+   "name": "Nailah's Robe",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1038 is the same artifact under our names",
+   "world": [
+    "Nailahs_Robe_Cloth \"Nailah's Robes\" v0",
+    "Nailah_Robe_Leather \"Nailah's Robes\" v1"
+   ]
+  },
+  {
+   "ref_id": 54447,
+   "name": "Nailah's Robe",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1038 is the same artifact under our names",
+   "world": [
+    "Nailahs_Robe_Cloth \"Nailah's Robes\" v0",
+    "Nailah_Robe_Leather \"Nailah's Robes\" v1"
+   ]
+  },
+  {
+   "ref_id": 54448,
+   "name": "Nailah's Robe",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1038 is the same artifact under our names",
+   "world": [
+    "Nailahs_Robe_Cloth \"Nailah's Robes\" v0",
+    "Nailah_Robe_Leather \"Nailah's Robes\" v1"
+   ]
+  },
+  {
+   "ref_id": 54449,
+   "name": "Nailah's Robe",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1038 is the same artifact under our names",
+   "world": [
+    "Nailahs_Robe_Cloth \"Nailah's Robes\" v0",
+    "Nailah_Robe_Leather \"Nailah's Robes\" v1"
+   ]
+  },
+  {
+   "ref_id": 54450,
+   "name": "Nailah's Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1038 is the same artifact under our names",
+   "world": [
+    "Nailahs_Robe_Cloth \"Nailah's Robes\" v0",
+    "Nailah_Robe_Leather \"Nailah's Robes\" v1"
+   ]
+  },
+  {
+   "ref_id": 54451,
+   "name": "Nailah's Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1038 is the same artifact under our names",
+   "world": [
+    "Nailahs_Robe_Cloth \"Nailah's Robes\" v0",
+    "Nailah_Robe_Leather \"Nailah's Robes\" v1"
+   ]
+  },
+  {
+   "ref_id": 54452,
+   "name": "Nailah's Vest",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1038 is the same artifact under our names",
+   "world": [
+    "Nailahs_Robe_Cloth \"Nailah's Robes\" v0",
+    "Nailah_Robe_Leather \"Nailah's Robes\" v1"
+   ]
+  },
+  {
+   "ref_id": 54465,
+   "name": "A Healers Embrace",
+   "realm": "Albion",
+   "category": "Jewelry",
+   "slot": "Cloak",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1032 is the same artifact under our names",
+   "world": [
+    "Healers_Embrace \"Healer's Embrace Cloak\" v0"
+   ]
+  },
+  {
+   "ref_id": 54466,
+   "name": "A Healers Embrace",
+   "realm": "Midgard",
+   "category": "Jewelry",
+   "slot": "Cloak",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1032 is the same artifact under our names",
+   "world": [
+    "Healers_Embrace \"Healer's Embrace Cloak\" v0"
+   ]
+  },
+  {
+   "ref_id": 54467,
+   "name": "A Healers Embrace",
+   "realm": "Hibernia",
+   "category": "Jewelry",
+   "slot": "Cloak",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1032 is the same artifact under our names",
+   "world": [
+    "Healers_Embrace \"Healer's Embrace Cloak\" v0"
+   ]
+  },
+  {
+   "ref_id": 55409,
+   "name": "Cycloptic Shield",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "live artifact; our artifact 1017 is the same artifact under our names",
+   "world": [
+    "Cyclops_Eye_Shield_Large \"Cyclops Eye Shield\" v0",
+    "Cyclops_Eye_Shield_Medium \"Cyclops Eye Shield\" v1",
+    "Cyclops_Eye_Shield_Small \"Cyclops Eye Shield\" v2"
+   ]
+  },
+  {
+   "ref_id": 55410,
+   "name": "Cycloptic Shield",
+   "realm": "Albion",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "live artifact; our artifact 1017 is the same artifact under our names",
+   "world": [
+    "Cyclops_Eye_Shield_Large \"Cyclops Eye Shield\" v0",
+    "Cyclops_Eye_Shield_Medium \"Cyclops Eye Shield\" v1",
+    "Cyclops_Eye_Shield_Small \"Cyclops Eye Shield\" v2"
+   ]
+  },
+  {
+   "ref_id": 55411,
+   "name": "Cycloptic Shield",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "live artifact; our artifact 1017 is the same artifact under our names",
+   "world": [
+    "Cyclops_Eye_Shield_Large \"Cyclops Eye Shield\" v0",
+    "Cyclops_Eye_Shield_Medium \"Cyclops Eye Shield\" v1",
+    "Cyclops_Eye_Shield_Small \"Cyclops Eye Shield\" v2"
+   ]
+  },
+  {
+   "ref_id": 55412,
+   "name": "Cycloptic Shield",
+   "realm": "Midgard",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "live artifact; our artifact 1017 is the same artifact under our names",
+   "world": [
+    "Cyclops_Eye_Shield_Large \"Cyclops Eye Shield\" v0",
+    "Cyclops_Eye_Shield_Medium \"Cyclops Eye Shield\" v1",
+    "Cyclops_Eye_Shield_Small \"Cyclops Eye Shield\" v2"
+   ]
+  },
+  {
+   "ref_id": 55413,
+   "name": "Cycloptic Shield",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "live artifact; our artifact 1017 is the same artifact under our names",
+   "world": [
+    "Cyclops_Eye_Shield_Large \"Cyclops Eye Shield\" v0",
+    "Cyclops_Eye_Shield_Medium \"Cyclops Eye Shield\" v1",
+    "Cyclops_Eye_Shield_Small \"Cyclops Eye Shield\" v2"
+   ]
+  },
+  {
+   "ref_id": 55414,
+   "name": "Cycloptic Shield",
+   "realm": "Hibernia",
+   "category": "Shield",
+   "slot": null,
+   "status": "skipped",
+   "why": "live artifact; our artifact 1017 is the same artifact under our names",
+   "world": [
+    "Cyclops_Eye_Shield_Large \"Cyclops Eye Shield\" v0",
+    "Cyclops_Eye_Shield_Medium \"Cyclops Eye Shield\" v1",
+    "Cyclops_Eye_Shield_Small \"Cyclops Eye Shield\" v2"
+   ]
+  },
+  {
+   "ref_id": 55431,
+   "name": "The Winged Helm",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1058 is the same artifact under our names",
+   "world": [
+    "Winged_Helm_Chain \"Winged Helm\" v0",
+    "Winged_Helm_Plate \"Winged Helm\" v1",
+    "Winged_Helm_Reinforced \"Winged Helm\" v2",
+    "Winged_Helm_Scale \"Winged Helm\" v3",
+    "Winged_Helm_Studded \"Winged Helm\" v4"
+   ]
+  },
+  {
+   "ref_id": 55432,
+   "name": "The Winged Helm",
+   "realm": "Midgard",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1058 is the same artifact under our names",
+   "world": [
+    "Winged_Helm_Chain \"Winged Helm\" v0",
+    "Winged_Helm_Plate \"Winged Helm\" v1",
+    "Winged_Helm_Reinforced \"Winged Helm\" v2",
+    "Winged_Helm_Scale \"Winged Helm\" v3",
+    "Winged_Helm_Studded \"Winged Helm\" v4"
+   ]
+  },
+  {
+   "ref_id": 55433,
+   "name": "The Winged Helm",
+   "realm": "Hibernia",
+   "category": "Armor",
+   "slot": "Helm",
+   "status": "skipped",
+   "why": "live artifact; our artifact 1058 is the same artifact under our names",
+   "world": [
+    "Winged_Helm_Chain \"Winged Helm\" v0",
+    "Winged_Helm_Plate \"Winged Helm\" v1",
+    "Winged_Helm_Reinforced \"Winged Helm\" v2",
+    "Winged_Helm_Scale \"Winged Helm\" v3",
+    "Winged_Helm_Studded \"Winged Helm\" v4"
+   ]
+  },
+  {
+   "ref_id": 59705,
+   "name": "Astral Breastplate of the Favored",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Arcanium Astral Breastplate of the Favored\"",
+   "world": "Arcanium_Astral_Breastplate_of_the_Favored"
+  },
+  {
+   "ref_id": 63179,
+   "name": "Archaic Assassin's Vest",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv63179",
+   "Level": 51,
+   "Object_Type": 33,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 10,
+   "Model": 3990,
+   "spells": [
+    803788,
+    812921
+   ],
+   "live_sources": {
+    "monsters": {
+     "normal_drop": [
+      "Albion Dragon Loot - Kill Me"
+     ]
+    }
+   },
+   "notes": []
+  },
+  {
+   "ref_id": 63479,
+   "name": "Archaic Assassin's Vest",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Archaic Assassin Vest\"",
+   "world": "Archaic_Assassin_Vest"
+  },
+  {
+   "ref_id": 63679,
+   "name": "Archaic Assassin's Vest",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "skipped",
+   "why": "same live stats (bonus lines + AF/DPS), close name \"Archaic Assassin Vest\"",
+   "world": "Archaic_Assassin_Vest"
+  },
+  {
+   "ref_id": 64993,
+   "name": "Archaic Assassin's Vest",
+   "realm": "Albion",
+   "category": "Armor",
+   "slot": "Torso",
+   "status": "created",
+   "Id_nb": "lv64993",
+   "Level": 51,
+   "Object_Type": 33,
+   "Item_Type": 25,
+   "DPS_AF": 102,
+   "SPD_ABS": 10,
+   "Model": 3990,
+   "spells": [
+    811955
+   ],
+   "live_sources": {
+    "monsters": {
+     "normal_drop": [
+      "Albion Dragon Loot Origins - Kill Me"
+     ]
+    }
+   },
+   "notes": []
+  }
+ ],
+ "art_problems": [
+  {
+   "Id_nb": "lv20734",
+   "name": "Dwarf Skullcap",
+   "live_model": 540,
+   "problem": "model 540 \"Skull\" has no Helm column",
+   "used_instead": null,
+   "note": "live model kept"
+  }
+ ],
+ "not_obtainable_here": [
+  {
+   "Id_nb": "lv11126",
+   "name": "Sable Leggings of Dementia",
+   "realm": "Albion",
+   "live_stores": [
+    "Albion Tester Armor, lvl 40"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv11146",
+   "name": "Ebony Corrupt Gauntlets",
+   "realm": "Albion",
+   "live_stores": [
+    "Albion Tester Armor, lvl 40"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv11950",
+   "name": "Accursed Avernal Defender",
+   "realm": "Midgard",
+   "live_stores": [
+    "Midgard Tester Weapons lvl 47"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv12350",
+   "name": "Old Netherworldy Scale Hauberk",
+   "realm": "Hibernia",
+   "live_stores": [
+    "TL Test Room - Hibernia Scale"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv12355",
+   "name": "Old Ring of Zo'arkat",
+   "realm": "Hibernia",
+   "live_stores": [
+    "TL Test Room - Hibernia Cloak & Rin"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv15893",
+   "name": "Renvek's Armorcrafting Helm",
+   "realm": "All",
+   "live_stores": [],
+   "live_quests": [
+    "[For Renvek] Finders Seekers"
+   ],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv15894",
+   "name": "Renvek's Weaponcrafting Hat",
+   "realm": "All",
+   "live_stores": [],
+   "live_quests": [
+    "[For Renvek] Finders Seekers"
+   ],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv15895",
+   "name": "Renvek's Tailoring Steeple Hat",
+   "realm": "All",
+   "live_stores": [],
+   "live_quests": [
+    "[For Renvek] Finders Seekers"
+   ],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv15896",
+   "name": "Renvek's Fletching Cap",
+   "realm": "All",
+   "live_stores": [],
+   "live_quests": [
+    "[For Renvek] Finders Seekers"
+   ],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv15897",
+   "name": "Renvek's Spellcrafting Helm",
+   "realm": "All",
+   "live_stores": [],
+   "live_quests": [
+    "[For Renvek] Finders Seekers"
+   ],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv15898",
+   "name": "Renvek's Alchemy Tarboosh",
+   "realm": "All",
+   "live_stores": [],
+   "live_quests": [
+    "[For Renvek] Finders Seekers"
+   ],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv15899",
+   "name": "Renvek's Siegecrafting Cap",
+   "realm": "All",
+   "live_stores": [],
+   "live_quests": [
+    "[For Renvek] Finders Seekers"
+   ],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv21195",
+   "name": "Old Tuscar's Runic Grave",
+   "realm": "Midgard",
+   "live_stores": [
+    "TL Test Room - Midgard Crush"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv21221",
+   "name": "Old Tuscar's Runic Buckler",
+   "realm": "Midgard",
+   "live_stores": [
+    "TL Test Room - Midgard Crush"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv21222",
+   "name": "Old Tuscar's Runic Defender",
+   "realm": "Midgard",
+   "live_stores": [
+    "TL Test Room - Midgard Crush"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv24865",
+   "name": "Naxos Abalone Bracer",
+   "realm": "All",
+   "live_stores": [
+    "TL Test Room - Midgard Belt & Wrist",
+    "TL Test Room - Albion Belt & Wrist"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv25238",
+   "name": "Sun Ruby",
+   "realm": "All",
+   "live_stores": [
+    "TL Test Room - Albion Gem & Neck"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv25240",
+   "name": "Sun Diamond",
+   "realm": "All",
+   "live_stores": [
+    "TL Test Room - Albion Gem & Neck"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv25241",
+   "name": "Sun Emerald",
+   "realm": "All",
+   "live_stores": [
+    "TL Test Room - Albion Gem & Neck"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv25248",
+   "name": "Ebon Hide Bracer",
+   "realm": "All",
+   "live_stores": [
+    "TL Test Room - Midgard Belt & Wrist",
+    "TL Test Room - Hibernia Belt & Wris",
+    "TL Test Room - Albion Belt & Wrist"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv32905",
+   "name": "Old Black Velvet-lined Armguards",
+   "realm": "Hibernia",
+   "live_stores": [
+    "TL Test Room - Hibernia Scale"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv32906",
+   "name": "Old Blue Suede Boots",
+   "realm": "Hibernia",
+   "live_stores": [
+    "TL Test Room - Hibernia Leather"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv32922",
+   "name": "Old Buckler of Crystalline Mist",
+   "realm": "Hibernia",
+   "live_stores": [
+    "TL Test Room - Hibernia Slash"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv33451",
+   "name": "Old Robe of Wailing Vines",
+   "realm": "Hibernia",
+   "live_stores": [
+    "TL Test Room - Hibernia Leather"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv33457",
+   "name": "Old Jerkin of Blood Embrace",
+   "realm": "Hibernia",
+   "live_stores": [
+    "TL Test Room - Hibernia Leather"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv33463",
+   "name": "Old Vest of Glacial Curses",
+   "realm": "Midgard",
+   "live_stores": [
+    "TL Test Room - Midgard Cloth"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv33469",
+   "name": "Old Hauberk of Frigid Valor",
+   "realm": "Midgard",
+   "live_stores": [
+    "TL Test Room - Midgard Leather"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv33475",
+   "name": "Old Robe of the Infidel",
+   "realm": "Albion",
+   "live_stores": [
+    "TL Test Room - Albion Plate & Misc"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv37397",
+   "name": "Cloak of the Outrider",
+   "realm": "All",
+   "live_stores": [
+    "TL Room - ML 10 Cloak & Belt"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42701",
+   "name": "Old Runed Tuscarian Vest",
+   "realm": "Midgard",
+   "live_stores": [
+    "TL Test Room - Midgard Cloth"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42707",
+   "name": "Old Soul-scarred Vest",
+   "realm": "Midgard",
+   "live_stores": [
+    "TL Test Room - Midgard Cloth"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42713",
+   "name": "Old Brittle Bone Vest",
+   "realm": "Midgard",
+   "live_stores": [
+    "TL Test Room - Midgard Cloth"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42719",
+   "name": "Old Ice-shadow Jerkin",
+   "realm": "Midgard",
+   "live_stores": [
+    "TL Test Room - Midgard Leather"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42725",
+   "name": "Old Wintery Seeker's Vest",
+   "realm": "Midgard",
+   "live_stores": [
+    "TL Test Room - Midgard Leather",
+    "TL Test Room - Midgard Studded"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42731",
+   "name": "Old Tuscarian Clan Vest",
+   "realm": "Midgard",
+   "live_stores": [
+    "TL Test Room - Midgard Studded"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42737",
+   "name": "Old Dragon-shadow Vest",
+   "realm": "Midgard",
+   "live_stores": [
+    "TL Test Room - Midgard Studded"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42743",
+   "name": "Old Tuscarian Oracle Vest",
+   "realm": "Midgard",
+   "live_stores": [
+    "TL Test Room - Midgard Chain"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42749",
+   "name": "Old Tuscarian Monitor Vest",
+   "realm": "Midgard",
+   "live_stores": [
+    "TL Test Room - Midgard Chain"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42755",
+   "name": "Old Foe Hammer's Vest",
+   "realm": "Midgard",
+   "live_stores": [
+    "TL Test Room - Midgard Chain"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42761",
+   "name": "Old Tuscarian Discordant Vest",
+   "realm": "Midgard",
+   "live_stores": [
+    "TL Test Room - Midgard Chain"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42767",
+   "name": "Old Tuscarian Bloodforged Hauberk",
+   "realm": "Midgard",
+   "live_stores": [
+    "TL Test Room - Midgard Chain"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42776",
+   "name": "Old Sanguine Silk Robe",
+   "realm": "Albion",
+   "live_stores": [
+    "TL Test Room - Albion Cloth"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42782",
+   "name": "Old Robe of Forebearance",
+   "realm": "Albion",
+   "live_stores": [
+    "TL Test Room - Albion Cloth"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42788",
+   "name": "Old Defiled Petulant Robe",
+   "realm": "Albion",
+   "live_stores": [
+    "TL Test Room - Albion Cloth"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42794",
+   "name": "Old Sable Warlock's Robe",
+   "realm": "Albion",
+   "live_stores": [
+    "TL Test Room - Albion Cloth"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42800",
+   "name": "Old Shadowed Fatebinder's Robe",
+   "realm": "Albion",
+   "live_stores": [
+    "TL Test Room - Albion Cloth"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42806",
+   "name": "Old Azure Prayerbound Robe",
+   "realm": "Albion",
+   "live_stores": [
+    "TL Test Room - Alb Leather & Studde"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42812",
+   "name": "Old Royal Assassin's Vest",
+   "realm": "Albion",
+   "live_stores": [
+    "TL Test Room - Alb Leather & Studde"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42818",
+   "name": "Old Sanguine Bowyers Vest",
+   "realm": "Albion",
+   "live_stores": [
+    "TL Test Room - Alb Leather & Studde"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42824",
+   "name": "Old Azure Hauberk of Notes",
+   "realm": "Albion",
+   "live_stores": [
+    "TL Test Room - Albion Chain"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42830",
+   "name": "Old Celestial Warchain Hauberk",
+   "realm": "Albion",
+   "live_stores": [
+    "TL Test Room - Albion Chain"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42836",
+   "name": "Old Ebon Vanquisher's Warchain",
+   "realm": "Albion",
+   "live_stores": [
+    "TL Test Room - Albion Chain"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42842",
+   "name": "Old Livid Deceiver's Warchain",
+   "realm": "Albion",
+   "live_stores": [
+    "TL Test Room - Albion Chain"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42848",
+   "name": "Old Vigilant Oathbinder Warplate",
+   "realm": "Albion",
+   "live_stores": [
+    "TL Test Room - Albion Plate & Misc"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42854",
+   "name": "Old Defiled Sanquine Warplate",
+   "realm": "Albion",
+   "live_stores": [
+    "TL Test Room - Albion Plate & Misc"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42866",
+   "name": "Old Striated Blood Vine Robe",
+   "realm": "Hibernia",
+   "live_stores": [
+    "TL Test Room - Hibernia Cloth"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42872",
+   "name": "Old Globule Covered Robe",
+   "realm": "Hibernia",
+   "live_stores": [
+    "TL Test Room - Hibernia Cloth"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42878",
+   "name": "Old Virulent Sporite Robe",
+   "realm": "Hibernia",
+   "live_stores": [
+    "TL Test Room - Hibernia Cloth"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42884",
+   "name": "Old Writhing Blackthorn Robe",
+   "realm": "Hibernia",
+   "live_stores": [
+    "TL Test Room - Hibernia Cloth"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42890",
+   "name": "Old Azure Incandescent Robe",
+   "realm": "Hibernia",
+   "live_stores": [
+    "TL Test Room - Hibernia Cloth"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42896",
+   "name": "Old Cured Blackthorn Vest",
+   "realm": "Hibernia",
+   "live_stores": [
+    "TL Test Room - Hibernia Leather"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42902",
+   "name": "Old Phosphorescent Galite Jerkin",
+   "realm": "Hibernia",
+   "live_stores": [
+    "TL Test Room - Hibernia Reinforced"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42908",
+   "name": "Old Rigid Razorback Jerkin",
+   "realm": "Hibernia",
+   "live_stores": [
+    "TL Test Room - Hibernia Reinforced"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42914",
+   "name": "Old Encrusted Cave Crystal Jerkin",
+   "realm": "Hibernia",
+   "live_stores": [
+    "TL Test Room - Hibernia Reinforced"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42920",
+   "name": "Old Galite Cave Chitin Chestplate",
+   "realm": "Hibernia",
+   "live_stores": [
+    "TL Test Room - Hibernia Scale"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42926",
+   "name": "Old Vine Covered Chestplate",
+   "realm": "Hibernia",
+   "live_stores": [
+    "TL Test Room - Hibernia Scale"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42932",
+   "name": "Old Bladed Crystal Chestplate",
+   "realm": "Hibernia",
+   "live_stores": [
+    "TL Test Room - Hibernia Scale"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv42938",
+   "name": "Old Primal Spore Covered Chestplate",
+   "realm": "Hibernia",
+   "live_stores": [
+    "TL Test Room - Hibernia Scale"
+   ],
+   "live_quests": [],
+   "live_monsters_not_spawned": []
+  },
+  {
+   "Id_nb": "lv63179",
+   "name": "Archaic Assassin's Vest",
+   "realm": "Albion",
+   "live_stores": [],
+   "live_quests": [],
+   "live_monsters_not_spawned": [
+    "Albion Dragon Loot - Kill Me"
+   ]
+  },
+  {
+   "Id_nb": "lv64993",
+   "name": "Archaic Assassin's Vest",
+   "realm": "Albion",
+   "live_stores": [],
+   "live_quests": [],
+   "live_monsters_not_spawned": [
+    "Albion Dragon Loot Origins - Kill Me"
+   ]
+  }
+ ],
+ "drops_pending": [
+  {
+   "Id_nb": "lv63179",
+   "name": "Archaic Assassin's Vest",
+   "monsters_not_spawned": [
+    "Albion Dragon Loot - Kill Me"
+   ]
+  },
+  {
+   "Id_nb": "lv64993",
+   "name": "Archaic Assassin's Vest",
+   "monsters_not_spawned": [
+    "Albion Dragon Loot Origins - Kill Me"
+   ]
+  }
+ ],
+ "spells_zeroed": [],
+ "spells_needed": {
+  "803771": [
+   "lv11950"
+  ],
+  "803775": [
+   "lv21195"
+  ],
+  "803787": [
+   "lv32905",
+   "lv32906"
+  ],
+  "803788": [
+   "lv21222",
+   "lv63179"
+  ],
+  "803789": [
+   "lv33451",
+   "lv33457",
+   "lv33463",
+   "lv33469",
+   "lv33475",
+   "lv42701",
+   "lv42707",
+   "lv42713",
+   "lv42719",
+   "lv42725",
+   "lv42731",
+   "lv42737",
+   "lv42743",
+   "lv42749",
+   "lv42755",
+   "lv42761",
+   "lv42767",
+   "lv42776",
+   "lv42782",
+   "lv42788",
+   "lv42794",
+   "lv42800",
+   "lv42806",
+   "lv42812",
+   "lv42818",
+   "lv42824",
+   "lv42830",
+   "lv42836",
+   "lv42842",
+   "lv42848",
+   "lv42854",
+   "lv42866",
+   "lv42872",
+   "lv42878",
+   "lv42884",
+   "lv42890",
+   "lv42896",
+   "lv42902",
+   "lv42908",
+   "lv42914",
+   "lv42920",
+   "lv42926",
+   "lv42932",
+   "lv42938"
+  ],
+  "803793": [
+   "lv37397"
+  ],
+  "803820": [
+   "lv32922"
+  ],
+  "803823": [
+   "lv21221"
+  ],
+  "803852": [
+   "lv12350",
+   "lv12355"
+  ],
+  "811955": [
+   "lv64993"
+  ],
+  "812921": [
+   "lv63179"
+  ]
+ }
+}

@@ -1,0 +1,1394 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-05T12:40:07.625465+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Mob",
+   "key": "alb_100009827",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100009827",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100009827",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100009656",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100009656",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100009656",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100012093",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100012093",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100012093",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100016166",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100016166",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100016166",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100008226",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100008226",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100008226",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100014073",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100014073",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100014073",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100012010",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100012010",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100012010",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100006687",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100006687",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100006687",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100012683",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100012683",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100012683",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100009969",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100009969",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100009969",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100014645",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100014645",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100014645",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100006489",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100006489",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100006489",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100013781",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100013781",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100013781",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100009182",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100009182",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100009182",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100008445",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100008445",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100008445",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100016610",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100016610",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100016610",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100015365",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100015365",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100015365",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100011948",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100011948",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100011948",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100009575",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100009575",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100009575",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100013356",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100013356",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100013356",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100009995",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100009995",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100009995",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100007578",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100007578",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100007578",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100006940",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100006940",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100006940",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100014624",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100014624",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100014624",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100009757",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100009757",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100009757",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100013237",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100013237",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100013237",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100014127",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100014127",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100014127",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100008194",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100008194",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100008194",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100006512",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100006512",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100006512",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100009641",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100009641",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100009641",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100016362",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100016362",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100016362",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100012969",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100012969",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100012969",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100014095",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100014095",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100014095",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100011418",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100011418",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100011418",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100014945",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100014945",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100014945",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100015046",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100015046",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100015046",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100010575",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100010575",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100010575",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100009485",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100009485",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100009485",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100011205",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100011205",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100011205",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100016432",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100016432",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100016432",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100010049",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100010049",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100010049",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "alb_100015605",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "mid_100015605",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "100015605",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

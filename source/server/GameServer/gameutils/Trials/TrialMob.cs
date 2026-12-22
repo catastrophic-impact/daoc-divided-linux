@@ -9,6 +9,8 @@ namespace DOL.GS.Trials
         public TrialMobSpec Spec { get; }
         public bool Immune { get; set; }
         public bool Finished { get; private set; }
+        /// <summary>The player who clicked this objective; null when it was finished another way.</summary>
+        public GamePlayer CompletedBy { get; private set; }
 
         private readonly int _maxHealth;
 
@@ -34,15 +36,35 @@ namespace DOL.GS.Trials
 
         public override bool CanDropLoot => Rewards && base.CanDropLoot;
 
+        /// <summary>
+        /// An immune trial monster does not regenerate: its health only moves through the trial's own hooks (Zopureo's
+        /// purros, the azure shark). Out of combat an idle monster refills an eighth of its health a tick, which undid every
+        /// purros (bot playtest 2026-11-14, 1.1). Regeneration starts again with the next change of health.
+        /// </summary>
+        protected override int HealthRegenerationTimerCallback(ECSGameTimer callingTimer) =>
+            Immune ? 0 : base.HealthRegenerationTimerCallback(callingTimer);
+
         public override void TakeDamage(GameObject source, eDamageType damageType, int damageAmount, int criticalAmount)
         {
             if (Spec.Objective || Immune || !Run.MayHurt(source) || !Spec.Hurts.HasFlag(KindOf(source, damageType)))
                 return;
 
+            if (Spec.OnHit != null)
+            {
+                int adjusted = Spec.OnHit(this, source, damageType, damageAmount + criticalAmount);
+                if (adjusted <= 0)
+                    return;
+                if (adjusted != damageAmount + criticalAmount)
+                {
+                    damageAmount = adjusted;
+                    criticalAmount = 0;
+                }
+            }
+
             base.TakeDamage(source, damageType, damageAmount, criticalAmount);
 
             if (Spec.Reflect > 0 && source is GameLiving attacker && attacker.IsAlive)
-                attacker.TakeDamage(this, damageType, (int)(damageAmount * Spec.Reflect), 0);
+                attacker.TrialDamage(this, damageType, (int)(damageAmount * Spec.Reflect));
         }
 
         public static TrialDamageKind KindOf(GameObject source, eDamageType damageType)
@@ -79,8 +101,26 @@ namespace DOL.GS.Trials
             }
             if (!string.IsNullOrEmpty(Spec.ObjectiveText))
                 player.Out.SendMessage(Spec.ObjectiveText, eChatType.CT_Important, eChatLoc.CL_SystemWindow);
+            CompletedBy = player;
             Complete();
             return true;
         }
+    }
+
+    /// <summary>
+    /// Damage a trial deals outside a normal attack (fireballs, pulses, spikes, falls). TakeDamage alone writes nothing
+    /// to the combat log, so players watched their health drop with no line saying what hit them (DR-397).
+    /// </summary>
+    public static class TrialHits
+    {
+        public static void TrialDamage(this GameLiving target, GameObject source, eDamageType type, int amount)
+        {
+            if (amount > 0 && target is GamePlayer { IsAlive: true, ObjectState: GameObject.eObjectState.Active } player)
+                player.Out.SendMessage(HitLine(source is GamePlayer ? null : source?.Name, amount, type), eChatType.CT_Damaged, eChatLoc.CL_SystemWindow);
+            target.TakeDamage(source, type, amount, 0);
+        }
+
+        public static string HitLine(string source, int amount, eDamageType type) =>
+            $"{(string.IsNullOrEmpty(source) ? "The trial" : source)} hits you for {amount} {type.ToString().ToLowerInvariant()} damage!";
     }
 }

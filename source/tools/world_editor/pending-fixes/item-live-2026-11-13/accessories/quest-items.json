@@ -1,0 +1,2263 @@
+[
+ {
+  "Id_nb": "lv10695",
+  "name": "Pictslayer Medal of Honor",
+  "realm": "All",
+  "slot": "Necklace",
+  "live_id": 10695,
+  "live_quests": [
+   "Laying the Trap",
+   "Laying the Trap",
+   "Laying the Trap"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv13795",
+  "name": "Midwinter's Frozen Cloak of the Past",
+  "realm": "All",
+  "slot": "Cloak",
+  "live_id": 13795,
+  "live_quests": [
+   "Saving Midwinter (1)",
+   "Saving Midwinter (2)",
+   "Saving Midwinter (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv14698",
+  "name": "Muire Fanatic's Magic Mythirian",
+  "realm": "All",
+  "slot": "Mythirian",
+  "live_id": 14698,
+  "live_quests": [
+   "Destroy the Fanatics",
+   "Quillan's Legacy"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv14699",
+  "name": "Muire Fanatic's Mighty Mythirian",
+  "realm": "All",
+  "slot": "Mythirian",
+  "live_id": 14699,
+  "live_quests": [
+   "Destroy the Fanatics",
+   "Quillan's Legacy"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv15093",
+  "name": "Muire Fanatic's Curative Mythirian",
+  "realm": "All",
+  "slot": "Mythirian",
+  "live_id": 15093,
+  "live_quests": [
+   "Destroy the Fanatics",
+   "Quillan's Legacy"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv15094",
+  "name": "Tomte Slayer's Magic Mythirian",
+  "realm": "All",
+  "slot": "Mythirian",
+  "live_id": 15094,
+  "live_quests": [
+   "Bringing Down the Tomte"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv15095",
+  "name": "Tomte Slayer's Mighty Mythirian",
+  "realm": "All",
+  "slot": "Mythirian",
+  "live_id": 15095,
+  "live_quests": [
+   "Bringing Down the Tomte"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv15138",
+  "name": "Tomte Slayer's Curative Mythirian",
+  "realm": "All",
+  "slot": "Mythirian",
+  "live_id": 15138,
+  "live_quests": [
+   "Bringing Down the Tomte"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv24458",
+  "name": "Ring of the Summoned",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 24458,
+  "live_quests": [
+   "[Ghost Keep] A Gift From Beyond (1)",
+   "[Ghost Keep] A Gift From Beyond (2)",
+   "[Ghost Keep] A Gift From Beyond (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33686",
+  "name": "Tournament Ring",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 33686,
+  "live_quests": [
+   "4 Year Veteran Reward",
+   "4 Year Veteran Reward",
+   "4 Year Veteran Reward",
+   "4 Year Veteran Reward",
+   "4 Year Veteran Reward",
+   "4 Year Veteran Reward",
+   "4 Year Veteran Reward",
+   "4 Year Veteran Reward",
+   "4 Year Veteran Reward",
+   "4 Year Veteran Reward",
+   "4 Year Veteran Reward",
+   "4 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward (2)",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33687",
+  "name": "Triumphant Wristguard",
+  "realm": "All",
+  "slot": "Bracer",
+  "live_id": 33687,
+  "live_quests": [
+   "3 Year Veteran Reward",
+   "3 Year Veteran Reward",
+   "3 Year Veteran Reward",
+   "3 Year Veteran Reward",
+   "3 Year Veteran Reward",
+   "3 Year Veteran Reward",
+   "3 Year Veteran Reward",
+   "3 Year Veteran Reward",
+   "3 Year Veteran Reward",
+   "3 Year Veteran Reward",
+   "3 Year Veteran Reward",
+   "3 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward (2)",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33688",
+  "name": "Pendragon's Ring",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 33688,
+  "live_quests": [
+   "5 Year Veteran Reward",
+   "5 Year Veteran Reward",
+   "5 Year Veteran Reward",
+   "5 Year Veteran Reward",
+   "5 Year Veteran Reward",
+   "5 Year Veteran Reward",
+   "5 Year Veteran Reward",
+   "5 Year Veteran Reward",
+   "5 Year Veteran Reward",
+   "5 Year Veteran Reward",
+   "5 Year Veteran Reward",
+   "5 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward (2)",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv33689",
+  "name": "Pendragon's Bracer",
+  "realm": "All",
+  "slot": "Bracer",
+  "live_id": 33689,
+  "live_quests": [
+   "6 Year Veteran Reward",
+   "6 Year Veteran Reward",
+   "6 Year Veteran Reward",
+   "6 Year Veteran Reward",
+   "6 Year Veteran Reward",
+   "6 Year Veteran Reward",
+   "6 Year Veteran Reward",
+   "6 Year Veteran Reward",
+   "6 Year Veteran Reward",
+   "6 Year Veteran Reward",
+   "6 Year Veteran Reward",
+   "6 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward (2)",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward",
+   "10 Year Veteran Reward"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39406",
+  "name": "Recruit's Silvered Bracelet",
+  "realm": "Midgard",
+  "slot": "Bracer",
+  "live_id": 39406,
+  "live_quests": [
+   "The State of Mularn (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39421",
+  "name": "Recruit's Cloak",
+  "realm": "Hibernia",
+  "slot": "Cloak",
+  "live_id": 39421,
+  "live_quests": [
+   "Search for Knowledge (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39423",
+  "name": "Recruit's Silvered Bracelet",
+  "realm": "Hibernia",
+  "slot": "Bracer",
+  "live_id": 39423,
+  "live_quests": [
+   "Changeling Times (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39449",
+  "name": "Recruit's Silver Bracelet",
+  "realm": "Hibernia",
+  "slot": "Bracer",
+  "live_id": 39449,
+  "live_quests": [
+   "Caravan of Trouble (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv39454",
+  "name": "Recruit's Clouded Jewel",
+  "realm": "Hibernia",
+  "slot": "Jewel",
+  "live_id": 39454,
+  "live_quests": [
+   "Pawns of Research (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv41953",
+  "name": "Recruit's Silver Bracer",
+  "realm": "Albion",
+  "slot": "Bracer",
+  "live_id": 41953,
+  "live_quests": [
+   "Putting Two and Two Together (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv41970",
+  "name": "Recruit's Cloak",
+  "realm": "Midgard",
+  "slot": "Cloak",
+  "live_id": 41970,
+  "live_quests": [
+   "The State of Midgard (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv53102",
+  "name": "Worn Albion Cloak of Might",
+  "realm": "Albion",
+  "slot": "Cloak",
+  "live_id": 53102,
+  "live_quests": [
+   "Blood in the Water (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv53103",
+  "name": "Worn Albion Cloak of Magic",
+  "realm": "Albion",
+  "slot": "Cloak",
+  "live_id": 53103,
+  "live_quests": [
+   "Blood in the Water (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv53104",
+  "name": "Worn Midgard Cloak of Might",
+  "realm": "Midgard",
+  "slot": "Cloak",
+  "live_id": 53104,
+  "live_quests": [
+   "Blood in the Water (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv53105",
+  "name": "Worn Midgard Cloak of Magic",
+  "realm": "Midgard",
+  "slot": "Cloak",
+  "live_id": 53105,
+  "live_quests": [
+   "Blood in the Water (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv53106",
+  "name": "Worn Hibernian Cloak of Might",
+  "realm": "Hibernia",
+  "slot": "Cloak",
+  "live_id": 53106,
+  "live_quests": [
+   "Blood in the Water (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv53107",
+  "name": "Worn Hibernian Cloak of Magic",
+  "realm": "Hibernia",
+  "slot": "Cloak",
+  "live_id": 53107,
+  "live_quests": [
+   "Blood in the Water (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv53131",
+  "name": "Demonslayer Medal of Honor",
+  "realm": "All",
+  "slot": "Necklace",
+  "live_id": 53131,
+  "live_quests": [
+   "The Demon Queen (1)",
+   "The Demon Queen (2)",
+   "The Demon Queen (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv55336",
+  "name": "Regal Albion Cloak of Might",
+  "realm": "Albion",
+  "slot": "Cloak",
+  "live_id": 55336,
+  "live_quests": [
+   "Part of the Problem (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv55337",
+  "name": "Regal Albion Cloak of Magic",
+  "realm": "Albion",
+  "slot": "Cloak",
+  "live_id": 55337,
+  "live_quests": [
+   "Part of the Problem (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv55338",
+  "name": "Regal Midgard Cloak of Might",
+  "realm": "Midgard",
+  "slot": "Cloak",
+  "live_id": 55338,
+  "live_quests": [
+   "Part of the Problem (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv55339",
+  "name": "Regal Midgard Cloak of Magic",
+  "realm": "Midgard",
+  "slot": "Cloak",
+  "live_id": 55339,
+  "live_quests": [
+   "Part of the Problem (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv55340",
+  "name": "Regal Hibernian Cloak of Might",
+  "realm": "Hibernia",
+  "slot": "Cloak",
+  "live_id": 55340,
+  "live_quests": [
+   "Part of the Problem (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv55341",
+  "name": "Regal Hibernian Cloak of Magic",
+  "realm": "Hibernia",
+  "slot": "Cloak",
+  "live_id": 55341,
+  "live_quests": [
+   "Part of the Problem (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56962",
+  "name": "Recruit's Insightful Ring",
+  "realm": "Hibernia",
+  "slot": "Ring",
+  "live_id": 56962,
+  "live_quests": [
+   "Bitter Rivalry (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56963",
+  "name": "Recruit's Burly Ring",
+  "realm": "Hibernia",
+  "slot": "Ring",
+  "live_id": 56963,
+  "live_quests": [
+   "Bitter Rivalry (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56964",
+  "name": "Recruit's Empathic Ring",
+  "realm": "Hibernia",
+  "slot": "Ring",
+  "live_id": 56964,
+  "live_quests": [
+   "Bitter Rivalry (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56965",
+  "name": "Recruit's Insightful Belt",
+  "realm": "Hibernia",
+  "slot": "Belt",
+  "live_id": 56965,
+  "live_quests": [
+   "To Reach the Breach (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56966",
+  "name": "Recruit's Burly Belt",
+  "realm": "Hibernia",
+  "slot": "Belt",
+  "live_id": 56966,
+  "live_quests": [
+   "To Reach the Breach (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56967",
+  "name": "Recruit's Empathic Belt",
+  "realm": "Hibernia",
+  "slot": "Belt",
+  "live_id": 56967,
+  "live_quests": [
+   "To Reach the Breach (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56968",
+  "name": "Recruit's Insightful Necklace",
+  "realm": "Hibernia",
+  "slot": "Necklace",
+  "live_id": 56968,
+  "live_quests": [
+   "Harans' Dilemma (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56969",
+  "name": "Recruit's Burly Necklace",
+  "realm": "Hibernia",
+  "slot": "Necklace",
+  "live_id": 56969,
+  "live_quests": [
+   "Harans' Dilemma (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56970",
+  "name": "Recruit's Empathic Necklace",
+  "realm": "Hibernia",
+  "slot": "Necklace",
+  "live_id": 56970,
+  "live_quests": [
+   "Harans' Dilemma (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56971",
+  "name": "Recruit's Insightful Cloak",
+  "realm": "Hibernia",
+  "slot": "Cloak",
+  "live_id": 56971,
+  "live_quests": [
+   "[Mag Mell] Victim of the Siabra Ways (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56972",
+  "name": "Recruit's Burly Cloak",
+  "realm": "Hibernia",
+  "slot": "Cloak",
+  "live_id": 56972,
+  "live_quests": [
+   "[Mag Mell] Victim of the Siabra Ways (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56973",
+  "name": "Recruit's Subtle Cloak",
+  "realm": "Hibernia",
+  "slot": "Cloak",
+  "live_id": 56973,
+  "live_quests": [
+   "[Mag Mell] Victim of the Siabra Ways (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56983",
+  "name": "Recruit's Intelligent Cloak",
+  "realm": "Albion",
+  "slot": "Cloak",
+  "live_id": 56983,
+  "live_quests": [
+   "Cure for the Wounded (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56984",
+  "name": "Recruit's Mighty Cloak",
+  "realm": "Albion",
+  "slot": "Cloak",
+  "live_id": 56984,
+  "live_quests": [
+   "Cure for the Wounded (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56985",
+  "name": "Recruit's Pious Cloak",
+  "realm": "Albion",
+  "slot": "Cloak",
+  "live_id": 56985,
+  "live_quests": [
+   "Cure for the Wounded (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56986",
+  "name": "Recruit's Bracelet of Acuity",
+  "realm": "Midgard",
+  "slot": "Bracer",
+  "live_id": 56986,
+  "live_quests": [
+   "A Quick Peek (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56987",
+  "name": "Recruit's Bracelet of Strength",
+  "realm": "Midgard",
+  "slot": "Bracer",
+  "live_id": 56987,
+  "live_quests": [
+   "A Quick Peek (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56988",
+  "name": "Recruit's Bracelet of Fortitude",
+  "realm": "Midgard",
+  "slot": "Bracer",
+  "live_id": 56988,
+  "live_quests": [
+   "A Quick Peek (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56989",
+  "name": "Recruit's Wise Belt",
+  "realm": "Midgard",
+  "slot": "Belt",
+  "live_id": 56989,
+  "live_quests": [
+   "About Damp Caverns (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56990",
+  "name": "Recruit's Hardy Belt",
+  "realm": "Midgard",
+  "slot": "Belt",
+  "live_id": 56990,
+  "live_quests": [
+   "About Damp Caverns (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56991",
+  "name": "Recruit's Belt",
+  "realm": "Midgard",
+  "slot": "Belt",
+  "live_id": 56991,
+  "live_quests": [
+   "About Damp Caverns (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56992",
+  "name": "Recruit's Wise Necklace",
+  "realm": "Midgard",
+  "slot": "Necklace",
+  "live_id": 56992,
+  "live_quests": [
+   "The Blodfelag Problem (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56993",
+  "name": "Recruit's Hardy Necklace",
+  "realm": "Midgard",
+  "slot": "Necklace",
+  "live_id": 56993,
+  "live_quests": [
+   "The Blodfelag Problem (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56994",
+  "name": "Recruit's Spry Necklace",
+  "realm": "Midgard",
+  "slot": "Necklace",
+  "live_id": 56994,
+  "live_quests": [
+   "The Blodfelag Problem (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56995",
+  "name": "Recruit's Wise Cloak",
+  "realm": "Midgard",
+  "slot": "Cloak",
+  "live_id": 56995,
+  "live_quests": [
+   "Collecting for Sybil (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56996",
+  "name": "Recruit's Hardy Cloak",
+  "realm": "Midgard",
+  "slot": "Cloak",
+  "live_id": 56996,
+  "live_quests": [
+   "Collecting for Sybil (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv56997",
+  "name": "Recruit's Spry Cloak",
+  "realm": "Midgard",
+  "slot": "Cloak",
+  "live_id": 56997,
+  "live_quests": [
+   "Collecting for Sybil (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57630",
+  "name": "Protector's Charm of Temperance",
+  "realm": "All",
+  "slot": "Jewel",
+  "live_id": 57630,
+  "live_quests": [
+   "Poison Doesn't Always Kill? (2)",
+   "Respecting Territory (3)",
+   "Sign of Things to Come (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57703",
+  "name": "Protector's Ring of Fortitude",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 57703,
+  "live_quests": [
+   "Home Is Where The Heart Is (1)",
+   "Importing Nothing But Trouble (2)",
+   "Pryde's Gifts (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57704",
+  "name": "Protector's Ring of Control",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 57704,
+  "live_quests": [
+   "Home Is Where The Heart Is (1)",
+   "Importing Nothing But Trouble (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57705",
+  "name": "Protector's Ring of Temperance",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 57705,
+  "live_quests": [
+   "Home Is Where The Heart Is (1)",
+   "Importing Nothing But Trouble (2)",
+   "Pryde's Gifts (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57706",
+  "name": "Protector's Ring of Subtlety",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 57706,
+  "live_quests": [
+   "Home Is Where The Heart Is (1)",
+   "Importing Nothing But Trouble (2)",
+   "Pryde's Gifts (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57707",
+  "name": "Protector's Bracer of Fortitude",
+  "realm": "All",
+  "slot": "Bracer",
+  "live_id": 57707,
+  "live_quests": [
+   "A Second Chance at Valhalla (2)",
+   "Better Safe Than Sorry (3)",
+   "Seedy Recovery Mission (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57708",
+  "name": "Protector's Bracer of Control",
+  "realm": "All",
+  "slot": "Bracer",
+  "live_id": 57708,
+  "live_quests": [
+   "A Second Chance at Valhalla (2)",
+   "Better Safe Than Sorry (3)",
+   "Seedy Recovery Mission (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57709",
+  "name": "Protector's Bracer of Temperance",
+  "realm": "All",
+  "slot": "Bracer",
+  "live_id": 57709,
+  "live_quests": [
+   "A Second Chance at Valhalla (2)",
+   "Better Safe Than Sorry (3)",
+   "Seedy Recovery Mission (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57710",
+  "name": "Protector's Bracer of Subtlety",
+  "realm": "All",
+  "slot": "Bracer",
+  "live_id": 57710,
+  "live_quests": [
+   "A Second Chance at Valhalla (2)",
+   "Better Safe Than Sorry (3)",
+   "Seedy Recovery Mission (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57711",
+  "name": "Protector's Belt of Fortitude",
+  "realm": "All",
+  "slot": "Belt",
+  "live_id": 57711,
+  "live_quests": [
+   "Blodfelag, Demons, and Tomte, Oh My! (2)",
+   "Skeleton from the Past (1)",
+   "Stolen Weapons Retrieval (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57712",
+  "name": "Protector's Belt of Control",
+  "realm": "All",
+  "slot": "Belt",
+  "live_id": 57712,
+  "live_quests": [
+   "Blodfelag, Demons, and Tomte, Oh My! (2)",
+   "Skeleton from the Past (1)",
+   "Stolen Weapons Retrieval (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57713",
+  "name": "Protector's Belt of Temperance",
+  "realm": "All",
+  "slot": "Belt",
+  "live_id": 57713,
+  "live_quests": [
+   "Blodfelag, Demons, and Tomte, Oh My! (2)",
+   "Skeleton from the Past (1)",
+   "Stolen Weapons Retrieval (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57714",
+  "name": "Protector's Belt of Subtlety",
+  "realm": "All",
+  "slot": "Belt",
+  "live_id": 57714,
+  "live_quests": [
+   "Blodfelag, Demons, and Tomte, Oh My! (2)",
+   "Skeleton from the Past (1)",
+   "Stolen Weapons Retrieval (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57715",
+  "name": "Protector's Pendant of Fortitude",
+  "realm": "All",
+  "slot": "Necklace",
+  "live_id": 57715,
+  "live_quests": [
+   "Blodfelag Inquiry (2)",
+   "Get My Tack Back (3)",
+   "Locating the Paychest (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57716",
+  "name": "Protector's Pendant of Control",
+  "realm": "All",
+  "slot": "Necklace",
+  "live_id": 57716,
+  "live_quests": [
+   "Blodfelag Inquiry (2)",
+   "Get My Tack Back (3)",
+   "Locating the Paychest (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57717",
+  "name": "Protector's Pendant of Temperance",
+  "realm": "All",
+  "slot": "Necklace",
+  "live_id": 57717,
+  "live_quests": [
+   "Blodfelag Inquiry (2)",
+   "Get My Tack Back (3)",
+   "Locating the Paychest (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57718",
+  "name": "Protector's Pendant of Subtlety",
+  "realm": "All",
+  "slot": "Necklace",
+  "live_id": 57718,
+  "live_quests": [
+   "Blodfelag Inquiry (2)",
+   "Get My Tack Back (3)",
+   "Locating the Paychest (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57719",
+  "name": "Protector's Band of Fortitude",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 57719,
+  "live_quests": [
+   "Bitten By a Loki-bug (2)",
+   "Haskis' Dilemma (1)",
+   "Intercepting the Runner (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57720",
+  "name": "Protector's Band of Control",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 57720,
+  "live_quests": [
+   "Bitten By a Loki-bug (2)",
+   "Haskis' Dilemma (1)",
+   "Intercepting the Runner (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57721",
+  "name": "Protector's Band of Temperance",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 57721,
+  "live_quests": [
+   "Bitten By a Loki-bug (2)",
+   "Haskis' Dilemma (1)",
+   "Intercepting the Runner (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57722",
+  "name": "Protector's Band of Subtelty",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 57722,
+  "live_quests": [
+   "Bitten By a Loki-bug (2)",
+   "Haskis' Dilemma (1)",
+   "Intercepting the Runner (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57723",
+  "name": "Protector's Charm of Fortitude",
+  "realm": "All",
+  "slot": "Jewel",
+  "live_id": 57723,
+  "live_quests": [
+   "Poison Doesn't Always Kill? (2)",
+   "Respecting Territory (3)",
+   "Sign of Things to Come (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57724",
+  "name": "Protector's Charm of Control",
+  "realm": "All",
+  "slot": "Jewel",
+  "live_id": 57724,
+  "live_quests": [
+   "Poison Doesn't Always Kill? (2)",
+   "Respecting Territory (3)",
+   "Sign of Things to Come (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57726",
+  "name": "Protector's Charm of Subtlety",
+  "realm": "All",
+  "slot": "Jewel",
+  "live_id": 57726,
+  "live_quests": [
+   "Poison Doesn't Always Kill? (2)",
+   "Respecting Territory (3)",
+   "Sign of Things to Come (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57731",
+  "name": "Protector's Bracelet of Fortitude",
+  "realm": "All",
+  "slot": "Bracer",
+  "live_id": 57731,
+  "live_quests": [
+   "Distancing the Alliance (1)",
+   "Parting a Tomte From His Cap (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57733",
+  "name": "Protector's Bracelet of Temperance",
+  "realm": "All",
+  "slot": "Bracer",
+  "live_id": 57733,
+  "live_quests": [
+   "Distancing the Alliance (1)",
+   "Parting a Tomte From His Cap (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57734",
+  "name": "Protector's Bracelet of Subtlety",
+  "realm": "All",
+  "slot": "Bracer",
+  "live_id": 57734,
+  "live_quests": [
+   "Distancing the Alliance (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57736",
+  "name": "Protector's Ring of Control",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 57736,
+  "live_quests": [
+   "Pryde's Gifts (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57763",
+  "name": "Protector's Bracelet of Fortitude",
+  "realm": "All",
+  "slot": "Bracer",
+  "live_id": 57763,
+  "live_quests": [
+   "Search for Answers (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57764",
+  "name": "Protector's Bracelet of Control",
+  "realm": "All",
+  "slot": "Bracer",
+  "live_id": 57764,
+  "live_quests": [
+   "Search for Answers (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57765",
+  "name": "Protector's Bracelet of Temperance",
+  "realm": "All",
+  "slot": "Bracer",
+  "live_id": 57765,
+  "live_quests": [
+   "Search for Answers (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57766",
+  "name": "Protector's Bracelet of Subtlety",
+  "realm": "All",
+  "slot": "Bracer",
+  "live_id": 57766,
+  "live_quests": [
+   "Search for Answers (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57796",
+  "name": "Protector's Bracelet of Control",
+  "realm": "All",
+  "slot": "Bracer",
+  "live_id": 57796,
+  "live_quests": [
+   "Distancing the Alliance (1)",
+   "Parting a Tomte From His Cap (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv57798",
+  "name": "Protector's Bracelet of Subtlety",
+  "realm": "All",
+  "slot": "Bracer",
+  "live_id": 57798,
+  "live_quests": [
+   "Parting a Tomte From His Cap (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv59924",
+  "name": "Curse Breaker's Cloak",
+  "realm": "Midgard",
+  "slot": "Cloak",
+  "live_id": 59924,
+  "live_quests": [
+   "There's Always a Catch"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv59925",
+  "name": "Curse Breaker's Cloak",
+  "realm": "Hibernia",
+  "slot": "Cloak",
+  "live_id": 59925,
+  "live_quests": [
+   "Bad Habits"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv60063",
+  "name": "Silvery Ring of Vitality",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 60063,
+  "live_quests": [
+   "Return Correspondence"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv60073",
+  "name": "Glossy Black Gem",
+  "realm": "All",
+  "slot": "Jewel",
+  "live_id": 60073,
+  "live_quests": [
+   "Argus' Arrows"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv60074",
+  "name": "Glittering Black Gem",
+  "realm": "All",
+  "slot": "Jewel",
+  "live_id": 60074,
+  "live_quests": [
+   "Argus' Arrows"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv60075",
+  "name": "Matte Black Gem",
+  "realm": "All",
+  "slot": "Jewel",
+  "live_id": 60075,
+  "live_quests": [
+   "Argus' Arrows"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv60076",
+  "name": "Smoky Black Gem",
+  "realm": "All",
+  "slot": "Jewel",
+  "live_id": 60076,
+  "live_quests": [
+   "Argus' Arrows"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv60077",
+  "name": "Humberton Bracer",
+  "realm": "Albion",
+  "slot": "Bracer",
+  "live_id": 60077,
+  "live_quests": [
+   "Grilo and Fusnup (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv60078",
+  "name": "Humberton Signet",
+  "realm": "Albion",
+  "slot": "Ring",
+  "live_id": 60078,
+  "live_quests": [
+   "Grilo and Fusnup (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv60081",
+  "name": "Silverlaced Bracer",
+  "realm": "Albion",
+  "slot": "Bracer",
+  "live_id": 60081,
+  "live_quests": [
+   "Father Hulgrath",
+   "Father Hugrath"
+  ],
+  "quest_in_our_world": [
+   "Father Hugrath"
+  ],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv60086",
+  "name": "Bearskin Cloak",
+  "realm": "All",
+  "slot": "Cloak",
+  "live_id": 60086,
+  "live_quests": [
+   "Andrew's Payment"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv60087",
+  "name": "Bearhide Bracer",
+  "realm": "Albion",
+  "slot": "Bracer",
+  "live_id": 60087,
+  "live_quests": [
+   "Andrew's Payment"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv60735",
+  "name": "Mark of Dissension",
+  "realm": "All",
+  "slot": "Necklace",
+  "live_id": 60735,
+  "live_quests": [
+   "A well deserved reward. (1, 2, 3)",
+   "A Demonic Reward (1, 2, 3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv62838",
+  "name": "Harvest Medal of Honor",
+  "realm": "All",
+  "slot": "Necklace",
+  "live_id": 62838,
+  "live_quests": [
+   "Blood in the Water (1)",
+   "Blood in the Water (2)",
+   "Blood in the Water (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63512",
+  "name": "Curse Breaker's Cloak",
+  "realm": "All",
+  "slot": "Cloak",
+  "live_id": 63512,
+  "live_quests": [
+   "Why Are the Trejure's Always Cursed?"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63541",
+  "name": "Bracer of Shadow",
+  "realm": "All",
+  "slot": "Bracer",
+  "live_id": 63541,
+  "live_quests": [
+   "The Alchemist",
+   "The Alchemist",
+   "The Alchemist"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63542",
+  "name": "Bracer of the Quick",
+  "realm": "Hibernia",
+  "slot": "Bracer",
+  "live_id": 63542,
+  "live_quests": [
+   "The Alchemist"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63543",
+  "name": "Bracer of the Deft",
+  "realm": "Albion",
+  "slot": "Bracer",
+  "live_id": 63543,
+  "live_quests": [
+   "The Alchemist"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63544",
+  "name": "Bracer of the Swift",
+  "realm": "Midgard",
+  "slot": "Bracer",
+  "live_id": 63544,
+  "live_quests": [
+   "The Alchemist"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63545",
+  "name": "Bracer of the Wise",
+  "realm": "All",
+  "slot": "Bracer",
+  "live_id": 63545,
+  "live_quests": [
+   "The Alchemist",
+   "The Alchemist",
+   "The Alchemist"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63704",
+  "name": "Ring of the Oak",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 63704,
+  "live_quests": [
+   "Callida's Grudge",
+   "In Service to Arawn",
+   "Silent Hatred",
+   "At Any Cost",
+   "A Rebellious Youth",
+   "The Depraved Sylvan"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63705",
+  "name": "Ring of the Maple",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 63705,
+  "live_quests": [
+   "Callida's Grudge",
+   "In Service to Arawn",
+   "Silent Hatred",
+   "At Any Cost",
+   "A Rebellious Youth",
+   "The Depraved Sylvan"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63706",
+  "name": "Ring of the North",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 63706,
+  "live_quests": [
+   "Mindweaver",
+   "Jurryl's Wounded Pride",
+   "A Dangerous Game",
+   "The Scent of Blood",
+   "An Unwanted Betrothal",
+   "The Queen's Agent"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63707",
+  "name": "Ring of the West",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 63707,
+  "live_quests": [
+   "Mindweaver",
+   "Jurryl's Wounded Pride",
+   "A Dangerous Game",
+   "The Scent of Blood",
+   "An Unwanted Betrothal",
+   "The Queen's Agent"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63708",
+  "name": "Ring of the River",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 63708,
+  "live_quests": [
+   "The Fugitive",
+   "Broken-hearted Vengeance",
+   "Priorities",
+   "Misplaced Blame",
+   "This Land Is My Land",
+   "The Arrogant Eldritch"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63709",
+  "name": "Ring of the Lake",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 63709,
+  "live_quests": [
+   "The Fugitive",
+   "Broken-hearted Vengeance",
+   "Priorities",
+   "Misplaced Blame",
+   "This Land Is My Land",
+   "The Arrogant Eldritch"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63710",
+  "name": "Ring of the Equinox",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 63710,
+  "live_quests": [
+   "Burning Desire",
+   "The Missing Sister",
+   "Wolf Daughter",
+   "Taken Away",
+   "The Discontented Soldier",
+   "A Father's Choice"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63711",
+  "name": "Ring of the Solstice",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 63711,
+  "live_quests": [
+   "Burning Desire",
+   "The Missing Sister",
+   "Wolf Daughter",
+   "Taken Away",
+   "The Discontented Soldier",
+   "A Father's Choice"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63712",
+  "name": "Frostryder Signet",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 63712,
+  "live_quests": [
+   "Unfortunate Circumstances",
+   "Child of Rage",
+   "Your Enemies Closer",
+   "Absolute Power",
+   "The Battlelord",
+   "Lord of Deception"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63713",
+  "name": "Tempest's Fury Signet",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 63713,
+  "live_quests": [
+   "Unfortunate Circumstances",
+   "Child of Rage",
+   "Your Enemies Closer",
+   "Absolute Power",
+   "The Battlelord",
+   "Lord of Deception"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63725",
+  "name": "Greater Cat's Claw Pendant",
+  "realm": "All",
+  "slot": "Necklace",
+  "live_id": 63725,
+  "live_quests": [
+   "Saving Zarees (3)",
+   "Saving Zarees (1)",
+   "Saving Zarees (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63783",
+  "name": "Lucky Bracelet",
+  "realm": "All",
+  "slot": "Bracer",
+  "live_id": 63783,
+  "live_quests": [
+   "Emma's Doll",
+   "Lilja's Doll",
+   "Darby's Doll"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63796",
+  "name": "Threadbare Belt",
+  "realm": "All",
+  "slot": "Belt",
+  "live_id": 63796,
+  "live_quests": [
+   "One Man's Salvage",
+   "One Dwarf's Salvage",
+   "One Taur's Salvage"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63797",
+  "name": "Defender's Gem",
+  "realm": "All",
+  "slot": "Jewel",
+  "live_id": 63797,
+  "live_quests": [
+   "Convoy",
+   "To Be Tested and Found Worthy",
+   "Special Delivery"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63798",
+  "name": "Strategist's Ring of Might",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 63798,
+  "live_quests": [
+   "Bad Moon Rising",
+   "The Hunter Becomes Hunted",
+   "The Package"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv63799",
+  "name": "Strategist's Ring of Magic",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 63799,
+  "live_quests": [
+   "Bad Moon Rising",
+   "The Hunter Becomes Hunted",
+   "The Package"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64308",
+  "name": "Cat's Claw Pendant",
+  "realm": "All",
+  "slot": "Necklace",
+  "live_id": 64308,
+  "live_quests": [
+   "Saving Zarees (1)",
+   "Saving Zarees (2)",
+   "Saving Zarees (3)",
+   "Saving Zarees (1)",
+   "Saving Zarees (3)",
+   "Saving Zarees (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64483",
+  "name": "Doppelganger Heart Shard",
+  "realm": "All",
+  "slot": "Necklace",
+  "live_id": 64483,
+  "live_quests": [
+   "Anatomy of an Ancient Foe (1)",
+   "Anatomy of an Ancient Foe (2)",
+   "Anatomy of an Ancient Foe (3)",
+   "Anatomy of an Ancient Foe (1)",
+   "Anatomy of an Ancient Foe (2)",
+   "Anatomy of an Ancient Foe (3)",
+   "The Dark Princess"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64551",
+  "name": "Band of the Sound",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 64551,
+  "live_quests": [
+   "Leadership Laid Low (1)",
+   "Leadership Laid Low (2)",
+   "Leadership Laid Low (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64552",
+  "name": "Ring of the Sound",
+  "realm": "All",
+  "slot": "Ring",
+  "live_id": 64552,
+  "live_quests": [
+   "Leadership Laid Low (1)",
+   "Leadership Laid Low (2)",
+   "Leadership Laid Low (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64617",
+  "name": "Midwinter Medal of Honor",
+  "realm": "All",
+  "slot": "Necklace",
+  "live_id": 64617,
+  "live_quests": [
+   "A Midwinter Madrigal"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "lv64620",
+  "name": "Tiny Compatriot Crate",
+  "realm": "All",
+  "slot": "Jewel",
+  "live_id": 64620,
+  "live_quests": [
+   "Keeping Company",
+   "Keeping Company",
+   "Keeping Company"
+  ],
+  "quest_in_our_world": [],
+  "new_row": true
+ },
+ {
+  "Id_nb": "recruits_pewter_ring",
+  "name": "Recruit's Pewter Ring",
+  "realm": "Midgard",
+  "slot": "Ring",
+  "live_id": 39403,
+  "live_quests": [
+   "Reconnaissance for Reilder (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "recruits_silver_ring",
+  "name": "Recruit's Silver Ring",
+  "realm": "Hibernia",
+  "slot": "Ring",
+  "live_id": 39444,
+  "live_quests": [
+   "Pawns of Research (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "recruits_tarnished_bauble",
+  "name": "Recruit's Tarnished Bauble",
+  "realm": "Midgard",
+  "slot": "Jewel",
+  "live_id": 39493,
+  "live_quests": [
+   "Reconnaissance for Reilder (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "recruits_silver_ring",
+  "name": "Recruit's Silver Ring",
+  "realm": "Albion",
+  "slot": "Ring",
+  "live_id": 41949,
+  "live_quests": [
+   "Unendaldan's New Weapon: Materials (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "recruits_silver_bracer",
+  "name": "Recruit's Silver Bracer",
+  "realm": "All",
+  "slot": "Bracer",
+  "live_id": 41950,
+  "live_quests": [
+   "So This is Cotswold (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "silverringofhealth",
+  "name": "Silver Ring of Health",
+  "realm": "Midgard",
+  "slot": "Ring",
+  "live_id": 41994,
+  "live_quests": [
+   "A Bear-y Bad Problem (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "silver_ring_of_health",
+  "name": "Silver Ring of Health",
+  "realm": "Midgard",
+  "slot": "Ring",
+  "live_id": 41994,
+  "live_quests": [
+   "A Bear-y Bad Problem (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Heart of Agramon",
+  "name": "Heart of Agramon",
+  "realm": "All",
+  "slot": "Jewel",
+  "live_id": 55546,
+  "live_quests": [
+   "In Recognition"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "RecruitsIntelligentBelt",
+  "name": "Recruit's Intelligent Belt",
+  "realm": "Albion",
+  "slot": "Belt",
+  "live_id": 56977,
+  "live_quests": [
+   "To Reach the Breach (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "RecruitsMightyBelt",
+  "name": "Recruit's Mighty Belt",
+  "realm": "Albion",
+  "slot": "Belt",
+  "live_id": 56978,
+  "live_quests": [
+   "To Reach the Breach (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "RecruitsPiousBelt",
+  "name": "Recruit's Pious Belt",
+  "realm": "Albion",
+  "slot": "Belt",
+  "live_id": 56979,
+  "live_quests": [
+   "To Reach the Breach (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "recruits_necklace_of_insight",
+  "name": "Recruit's Necklace of Insight",
+  "realm": "Albion",
+  "slot": "Necklace",
+  "live_id": 56980,
+  "live_quests": [
+   "After the Accident (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "recruits_necklace_of_might",
+  "name": "Recruit's Necklace of Might",
+  "realm": "Albion",
+  "slot": "Necklace",
+  "live_id": 56981,
+  "live_quests": [
+   "After the Accident (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "recruits_necklace_of_faith",
+  "name": "Recruit's Necklace of Faith",
+  "realm": "Albion",
+  "slot": "Necklace",
+  "live_id": 56982,
+  "live_quests": [
+   "After the Accident (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Protector's_Cloak_of_Fortitude",
+  "name": "Protector's Cloak of Fortitude",
+  "realm": "All",
+  "slot": "Cloak",
+  "live_id": 57727,
+  "live_quests": [
+   "Curmudgeon Campaign (3)",
+   "Highway Robbery (1)",
+   "Hook, Line and Sinker (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Protectors_Cloak_of_Control",
+  "name": "Protector's Cloak of Control",
+  "realm": "All",
+  "slot": "Cloak",
+  "live_id": 57728,
+  "live_quests": [
+   "Curmudgeon Campaign (3)",
+   "Highway Robbery (1)",
+   "Hook, Line and Sinker (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Protectors_Cloak_of_Temerance",
+  "name": "Protector's Cloak of Temperance",
+  "realm": "All",
+  "slot": "Cloak",
+  "live_id": 57729,
+  "live_quests": [
+   "Curmudgeon Campaign (3)",
+   "Highway Robbery (1)",
+   "Hook, Line and Sinker (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Protectors_Cloak_of_Subtlety",
+  "name": "Protector's Cloak of Subtlety",
+  "realm": "All",
+  "slot": "Cloak",
+  "live_id": 57730,
+  "live_quests": [
+   "Curmudgeon Campaign (3)",
+   "Highway Robbery (1)",
+   "Hook, Line and Sinker (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "cq_alb_beartooth_pendant_of_might",
+  "name": "Beartooth Pendant of Might",
+  "realm": "Albion",
+  "slot": "Necklace",
+  "live_id": 60070,
+  "live_quests": [
+   "Dunan's Bear Tooth"
+  ],
+  "quest_in_our_world": [
+   "Dunan's Bear Tooth"
+  ],
+  "new_row": false
+ },
+ {
+  "Id_nb": "cq_alb_beartooth_pendant_of_power",
+  "name": "Beartooth Pendant of Power",
+  "realm": "Albion",
+  "slot": "Necklace",
+  "live_id": 60071,
+  "live_quests": [
+   "Dunan's Bear Tooth"
+  ],
+  "quest_in_our_world": [
+   "Dunan's Bear Tooth"
+  ],
+  "new_row": false
+ },
+ {
+  "Id_nb": "cq_alb_beartooth_pendant_of_alacrity",
+  "name": "Beartooth Pendant of Alacrity",
+  "realm": "Albion",
+  "slot": "Necklace",
+  "live_id": 60072,
+  "live_quests": [
+   "Dunan's Bear Tooth"
+  ],
+  "quest_in_our_world": [
+   "Dunan's Bear Tooth"
+  ],
+  "new_row": false
+ },
+ {
+  "Id_nb": "cq_alb_crystallized_heart_pendant",
+  "name": "Crystallized Heart Pendant",
+  "realm": "Albion",
+  "slot": "Necklace",
+  "live_id": 60083,
+  "live_quests": [
+   "Heart of Sephucoth"
+  ],
+  "quest_in_our_world": [
+   "Heart of Sephucoth"
+  ],
+  "new_row": false
+ },
+ {
+  "Id_nb": "cq_alb_crystallized_heart_talisman",
+  "name": "Crystallized Heart Talisman",
+  "realm": "Albion",
+  "slot": "Necklace",
+  "live_id": 60084,
+  "live_quests": [
+   "Heart of Sephucoth"
+  ],
+  "quest_in_our_world": [
+   "Heart of Sephucoth"
+  ],
+  "new_row": false
+ },
+ {
+  "Id_nb": "cq_alb_crystallized_heart_necklace",
+  "name": "Crystallized Heart Necklace",
+  "realm": "Albion",
+  "slot": "Necklace",
+  "live_id": 60085,
+  "live_quests": [
+   "Heart of Sephucoth"
+  ],
+  "quest_in_our_world": [
+   "Heart of Sephucoth"
+  ],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Albion_Medal_of_Honor",
+  "name": "Albion Medal of Honor",
+  "realm": "Albion",
+  "slot": "Necklace",
+  "live_id": 62581,
+  "live_quests": [
+   "Albion Medal of Honor",
+   "Medal of Honor Proxy (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Midgard_Medal_of_Honor",
+  "name": "Midgard Medal of Honor",
+  "realm": "Midgard",
+  "slot": "Necklace",
+  "live_id": 62582,
+  "live_quests": [
+   "Midgard Medal of Honor",
+   "Medal of Honor Proxy (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Hibernia_Medal_of_Honor",
+  "name": "Hibernia Medal of Honor",
+  "realm": "Hibernia",
+  "slot": "Necklace",
+  "live_id": 62583,
+  "live_quests": [
+   "Arm Yourself! (3)",
+   "Hibernia Medal of Honor",
+   "Medal of Honor Proxy (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Albion_Cloak_of_Magic",
+  "name": "Albion Cloak of Magic",
+  "realm": "Albion",
+  "slot": "Cloak",
+  "live_id": 62585,
+  "live_quests": [
+   "Honoring the Hardworking",
+   "Might or Magic Proxy (1)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Midgard_Cloak_of_Magic",
+  "name": "Midgard Cloak of Magic",
+  "realm": "Midgard",
+  "slot": "Cloak",
+  "live_id": 62587,
+  "live_quests": [
+   "Honoring the Hardworking",
+   "Might or Magic Proxy (2)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ },
+ {
+  "Id_nb": "Hibernian_Cloak_of_Magic",
+  "name": "Hibernian Cloak of Magic",
+  "realm": "Hibernia",
+  "slot": "Cloak",
+  "live_id": 62589,
+  "live_quests": [
+   "Honoring the Hardworking",
+   "Might or Magic Proxy (3)"
+  ],
+  "quest_in_our_world": [],
+  "new_row": false
+ }
+]

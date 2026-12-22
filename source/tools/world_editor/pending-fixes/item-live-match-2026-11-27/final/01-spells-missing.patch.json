@@ -1,0 +1,686 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-28T13:32:24.933844+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg35286",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 801821
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg35287",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 801821
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg35288",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 801821
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg35289",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 803425
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg35291",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803407,
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 720
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg35292",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 802340
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg35294",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 802340
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg35296",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 803425
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg35679",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 813796
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg35681",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 813796
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38469",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 814871
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38470",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 810180
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38471",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 803406
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38472",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 803406
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38473",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 802340
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38475",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 803406
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38476",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 802340
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38477",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 802340
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38478",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 802340
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38480",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 802340
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38481",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 802340
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38482",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 802340
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38488",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 802340
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38833",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 802340
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38834",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 802340
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38836",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 802340
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38837",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0,
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID": 809720,
+    "ProcSpellID1": 813796
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38839",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 803386
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38847",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803828,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38849",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 810180
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38850",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 803406
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38851",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 802340
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38853",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 802340
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38855",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 803406
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38856",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 802340
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38857",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 814871
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38858",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 803406
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38862",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 802340
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38877",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 809735,
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 720
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38878",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 813796
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38879",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 803425
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38880",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 803425
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38881",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 803425
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38956",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 807710
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38958",
+   "op": "update",
+   "before": {
+    "ProcSpellID": 0
+   },
+   "after": {
+    "ProcSpellID": 801899
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg38959",
+   "op": "update",
+   "before": {
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID1": 808751,
+    "Charges1": -1,
+    "MaxCharges1": -1,
+    "CanUseEvery": 900
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg39114",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 802340
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg39179",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 802340
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg39195",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803657,
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg39198",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803657,
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg39309",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 802340
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg39397",
+   "op": "update",
+   "before": {
+    "ProcSpellID1": 0
+   },
+   "after": {
+    "ProcSpellID1": 802340
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg39561",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803657,
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg39564",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803657,
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg39565",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803657,
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lvgg39568",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803657,
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 600
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

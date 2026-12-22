@@ -1,0 +1,524 @@
+[
+ {
+  "table": "Spell",
+  "insert": {
+   "SpellID": 809638,
+   "ClientEffect": 13158,
+   "Icon": 13158,
+   "Name": "Swarm of Insects",
+   "Description": "The target's combat effectiveness is reduced by 25%.",
+   "Target": "Enemy",
+   "Range": 2500,
+   "Power": 0,
+   "CastTime": 0.0,
+   "Damage": 0.0,
+   "DamageType": 12,
+   "Type": "VampiirEffectivenessDeBuff",
+   "Duration": 10,
+   "Frequency": 0,
+   "Pulse": 0,
+   "PulsePower": 0,
+   "Radius": 0,
+   "RecastDelay": 0,
+   "ResurrectHealth": 0,
+   "ResurrectMana": 0,
+   "Value": 25.0,
+   "Concentration": 0,
+   "LifeDrainReturn": 0,
+   "AmnesiaChance": 0,
+   "Message1": "Your combat effectiveness is reduced!",
+   "Message2": "",
+   "Message3": "Your combat effectiveness returns to normal.",
+   "Message4": "",
+   "InstrumentRequirement": 0,
+   "SpellGroup": 0,
+   "EffectGroup": 0,
+   "SubSpellID": 0,
+   "MoveCast": 0,
+   "Uninterruptible": 0,
+   "IsFocus": 0,
+   "SharedTimerGroup": 0,
+   "IsPrimary": 0,
+   "IsSecondary": 0,
+   "AllowBolt": 0,
+   "PackageID": "DR item leftovers 2026-11-28",
+   "TooltipId": 0,
+   "Spell_ID": "dr-live-item-809638",
+   "LastTimeRowUpdated": "2026-11-28 00:00:00"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "4d2dba58-9f4e-5bd2-95db-ff7526318cb9",
+   "LineName": "Item Effects",
+   "SpellID": 809638,
+   "Level": 1
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv37416",
+  "set": {
+   "ProcSpellID": 809638
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv37457",
+  "set": {
+   "ProcSpellID": 809638
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv37469",
+  "set": {
+   "ProcSpellID": 809638
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lv60224",
+  "set": {
+   "ProcSpellID": 809638
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg35286",
+  "set": {
+   "ProcSpellID": 801821
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg35287",
+  "set": {
+   "ProcSpellID": 801821
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg35288",
+  "set": {
+   "ProcSpellID": 801821
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg35289",
+  "set": {
+   "ProcSpellID": 803425
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg35291",
+  "set": {
+   "SpellID": 803407,
+   "Charges": -1,
+   "MaxCharges": -1,
+   "CanUseEvery": 720
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg35292",
+  "set": {
+   "ProcSpellID1": 802340
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg35294",
+  "set": {
+   "ProcSpellID1": 802340
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg35296",
+  "set": {
+   "ProcSpellID": 803425
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg35679",
+  "set": {
+   "ProcSpellID1": 813796
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg35681",
+  "set": {
+   "ProcSpellID1": 813796
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38469",
+  "set": {
+   "ProcSpellID": 814871
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38470",
+  "set": {
+   "ProcSpellID": 810180
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38471",
+  "set": {
+   "ProcSpellID": 803406
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38472",
+  "set": {
+   "ProcSpellID": 803406
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38473",
+  "set": {
+   "ProcSpellID1": 802340
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38474",
+  "set": {
+   "ProcSpellID": 809638
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38475",
+  "set": {
+   "ProcSpellID": 803406
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38476",
+  "set": {
+   "ProcSpellID1": 802340
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38477",
+  "set": {
+   "ProcSpellID1": 802340
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38478",
+  "set": {
+   "ProcSpellID1": 802340
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38480",
+  "set": {
+   "ProcSpellID1": 802340
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38481",
+  "set": {
+   "ProcSpellID1": 802340
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38482",
+  "set": {
+   "ProcSpellID1": 802340
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38488",
+  "set": {
+   "ProcSpellID1": 802340
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38833",
+  "set": {
+   "ProcSpellID1": 802340
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38834",
+  "set": {
+   "ProcSpellID1": 802340
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38836",
+  "set": {
+   "ProcSpellID": 802340
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38837",
+  "set": {
+   "ProcSpellID": 809720,
+   "ProcSpellID1": 813796
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38839",
+  "set": {
+   "ProcSpellID1": 803386
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38847",
+  "set": {
+   "SpellID": 803828,
+   "Charges": 30,
+   "MaxCharges": 30,
+   "CanUseEvery": 90
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38849",
+  "set": {
+   "ProcSpellID": 810180
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38850",
+  "set": {
+   "ProcSpellID": 803406
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38851",
+  "set": {
+   "ProcSpellID1": 802340
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38853",
+  "set": {
+   "ProcSpellID1": 802340
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38854",
+  "set": {
+   "ProcSpellID": 809638
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38855",
+  "set": {
+   "ProcSpellID": 803406
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38856",
+  "set": {
+   "ProcSpellID1": 802340
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38857",
+  "set": {
+   "ProcSpellID": 814871
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38858",
+  "set": {
+   "ProcSpellID": 803406
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38862",
+  "set": {
+   "ProcSpellID1": 802340
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38877",
+  "set": {
+   "SpellID": 809735,
+   "Charges": -1,
+   "MaxCharges": -1,
+   "CanUseEvery": 720
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38878",
+  "set": {
+   "ProcSpellID1": 813796
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38879",
+  "set": {
+   "ProcSpellID1": 803425
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38880",
+  "set": {
+   "ProcSpellID1": 803425
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38881",
+  "set": {
+   "ProcSpellID1": 803425
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38956",
+  "set": {
+   "ProcSpellID1": 807710
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38958",
+  "set": {
+   "ProcSpellID": 801899
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg38959",
+  "set": {
+   "SpellID1": 808751,
+   "Charges1": -1,
+   "MaxCharges1": -1,
+   "CanUseEvery": 900
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg39114",
+  "set": {
+   "ProcSpellID1": 802340
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg39179",
+  "set": {
+   "ProcSpellID1": 802340
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg39195",
+  "set": {
+   "SpellID": 803657,
+   "Charges": -1,
+   "MaxCharges": -1,
+   "CanUseEvery": 600
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg39198",
+  "set": {
+   "SpellID": 803657,
+   "Charges": -1,
+   "MaxCharges": -1,
+   "CanUseEvery": 600
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg39309",
+  "set": {
+   "ProcSpellID1": 802340
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg39397",
+  "set": {
+   "ProcSpellID1": 802340
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg39561",
+  "set": {
+   "SpellID": 803657,
+   "Charges": -1,
+   "MaxCharges": -1,
+   "CanUseEvery": 600
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg39564",
+  "set": {
+   "SpellID": 803657,
+   "Charges": -1,
+   "MaxCharges": -1,
+   "CanUseEvery": 600
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg39565",
+  "set": {
+   "SpellID": 803657,
+   "Charges": -1,
+   "MaxCharges": -1,
+   "CanUseEvery": 600
+  }
+ },
+ {
+  "table": "ItemTemplate",
+  "key": "lvgg39568",
+  "set": {
+   "SpellID": 803657,
+   "Charges": -1,
+   "MaxCharges": -1,
+   "CanUseEvery": 600
+  }
+ }
+]

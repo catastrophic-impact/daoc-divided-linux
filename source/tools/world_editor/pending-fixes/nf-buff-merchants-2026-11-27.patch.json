@@ -1,0 +1,30 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-27T12:42:01.713402+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Mob",
+   "key": "b02b68ab-fd2f-435f-9a51-435ccf9f40de",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameNPC"
+   },
+   "after": {
+    "ClassType": "DOL.GS.BuffMerchant"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "f84fde31-bf9a-4bf1-b8bc-26f14ab4480f",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameNPC"
+   },
+   "after": {
+    "ClassType": "DOL.GS.BuffMerchant"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

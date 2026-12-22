@@ -7,7 +7,8 @@ classic auto-fire (classes / allow_old_archery) are unchanged, and gains a class
 spells. The three bow specs become live hybrid specializations, so the list shows the best rank of each shot.
 
 archery_data.py is made by the scratch generator gen_archery.py from daoc.gg's 1.130a data:
-  - Shot damage at the scale of the server's own Critical Shot ranks (same Archery handler): x0.178 of live's figure.
+  - Shot damage: the data was written at x0.178 of live's figure (archery_data.SCALE, default 0.178); daoc.gg gives
+    damage in tenths, so definitions() rewrites it at live / 10 (dd_scale.to_tenths; DR-031: x0.178 hit 1.78x live).
   - Draw times are live's timer + 2 s (the Archery handler keeps Power Shot's own 6 s).
   - Endurance costs are live's percentages; recasts, ranges and radii are live's.
   - Self buffs are left out where the class already has a line of that kind.
@@ -22,10 +23,12 @@ Invincibility, Sharpened Senses..Perfect Acuity, Forest Shadow..Forest Phantom):
 families into Hunter Archery (after the generated rows, so their IDs stay put) and the classic Beastcraft AF, Dex/Qui
 and speed buffs leave the Beastcraft line.
 Standard Solo Shot (Scout, Hunter and Ranger, Archery 49): live's record has only its damage (1,910); here it is Standard Shot 9
-with that damage at the shots' scale (340.0).
+with that damage in tenths (191.4; daoc.gg's record is 1,914).
 """
 import sqlite3
+import archery_data
 from archery_data import LINES
+from dd_scale import to_tenths
 import hybrid_lines
 
 PACKAGE = 'local-archery-live-v1'
@@ -35,7 +38,9 @@ GROUP_BASE = 76000
 SHOT_ART = 7427  # the local Critical Shot 1
 HYBRID = 'DOL.GS.LiveSpellHybridSpecialization'
 HUNTER_BUFFS = ('BaseArmorFactorBuff', 'DexterityQuicknessBuff', 'SpeedEnhancement')
-SOLO_SHOT_DAMAGE = 340.0  # live's 1,910 at x0.178
+DATA_SCALE = getattr(archery_data, 'SCALE', 0.178)  # the scale archery_data.py was generated at
+SHOT_TYPES = ('Archery', 'SiegeArrow')
+SOLO_SHOT_DAMAGE = 191.4  # daoc.gg's 1,914 in tenths (was 340.0 at x0.178)
 
 
 def definitions():
@@ -44,6 +49,8 @@ def definitions():
         for family, type_, ranks in line['families']:
             for level, name, fields in ranks:
                 fields = dict(fields)
+                if type_ in SHOT_TYPES and 'Damage' in fields:
+                    fields['Damage'] = to_tenths(fields['Damage'], DATA_SCALE)
                 key = line['line'] + ' Abilities' if fields.pop('BASE', False) else line['line']
                 rows.append((key, level, dict(fields, Type=type_, SpellGroup=group,
                                               EffectGroup=group if type_ in ('Archery', 'SiegeArrow', 'ArcheryDamageBuff') else 0,

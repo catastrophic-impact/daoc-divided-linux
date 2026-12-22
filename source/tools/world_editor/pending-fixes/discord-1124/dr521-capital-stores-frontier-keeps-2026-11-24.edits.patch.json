@@ -1,0 +1,1601 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-24T20:38:08.873226+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Mob",
+   "key": "7e7f8a51-680f-5704-998c-bdd5ae76b7c4",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 32929,
+    "Y": 30080,
+    "Z": 8009,
+    "Heading": 566
+   },
+   "after": {
+    "Region": 1,
+    "X": 583524,
+    "Y": 488410,
+    "Z": 2179,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "43f426f0-3f92-5695-9b24-590f408059f5",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 32909,
+    "Y": 30190,
+    "Z": 8009
+   },
+   "after": {
+    "Region": 1,
+    "X": 584364,
+    "Y": 488410,
+    "Z": 2184
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "e64adead-4f9b-5067-9e48-15beeb455692",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 32095,
+    "Y": 27757,
+    "Z": 8000,
+    "Heading": 0
+   },
+   "after": {
+    "Region": 1,
+    "X": 583524,
+    "Y": 488730,
+    "Z": 2173,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "68459806-501d-531c-ad55-a71638a8b12d",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 31007,
+    "Y": 31484,
+    "Z": 8524,
+    "Heading": 254
+   },
+   "after": {
+    "Region": 1,
+    "X": 584364,
+    "Y": 488570,
+    "Z": 2182,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "ea4ce71d-2352-590d-bfc8-268c0b655491",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 35450,
+    "Y": 28786,
+    "Z": 8256,
+    "Heading": 0
+   },
+   "after": {
+    "Region": 1,
+    "X": 583524,
+    "Y": 488890,
+    "Z": 2176,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "3c756e43-1a8f-5c36-b909-f29052989b0b",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 35212,
+    "Y": 28863,
+    "Z": 8258,
+    "Heading": 2564
+   },
+   "after": {
+    "Region": 1,
+    "X": 584364,
+    "Y": 488730,
+    "Z": 2178,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "555a546e-5072-584a-b6ba-edb378b87987",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 35130,
+    "Y": 28786,
+    "Z": 8256,
+    "Heading": 0
+   },
+   "after": {
+    "Region": 1,
+    "X": 583524,
+    "Y": 489050,
+    "Z": 2172,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "37dd0267-5156-5f4d-bb30-a535bb2c38bc",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 32828,
+    "Y": 30357,
+    "Z": 8012,
+    "Heading": 1936
+   },
+   "after": {
+    "Region": 1,
+    "X": 584364,
+    "Y": 488890,
+    "Z": 2177,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "efd3050a-196d-53ea-9d44-38c7066c2692",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 35989,
+    "Y": 31227,
+    "Z": 8006,
+    "Heading": 111
+   },
+   "after": {
+    "Region": 1,
+    "X": 583684,
+    "Y": 489210,
+    "Z": 2158,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "bf1018a7-1c78-5602-9d91-6646e664d91d",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 36318,
+    "Y": 31613,
+    "Z": 8019,
+    "Heading": 1381
+   },
+   "after": {
+    "Region": 1,
+    "X": 584204,
+    "Y": 489050,
+    "Z": 2167,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "b82aa5cc-7adb-5702-af53-519cd6353b47",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 31127,
+    "Y": 31752,
+    "Z": 8524,
+    "Heading": 1024
+   },
+   "after": {
+    "Region": 1,
+    "X": 583524,
+    "Y": 489210,
+    "Z": 2162,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "1871496c-379c-52d9-bcbc-db063508753b",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 30819,
+    "Y": 31674,
+    "Z": 8524,
+    "Heading": 3584
+   },
+   "after": {
+    "Region": 1,
+    "X": 584364,
+    "Y": 489050,
+    "Z": 2174,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "e781c21c-8794-5f51-9354-bad9e5c6a1bc",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 31027,
+    "Y": 31642,
+    "Z": 8524,
+    "Heading": 566
+   },
+   "after": {
+    "Region": 1,
+    "X": 583684,
+    "Y": 489370,
+    "Z": 2161,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "50faeeab-fb15-5623-aab9-c1cb9ff01f77",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 31935,
+    "Y": 27867,
+    "Z": 8002,
+    "Heading": 2048
+   },
+   "after": {
+    "Region": 1,
+    "X": 584204,
+    "Y": 489210,
+    "Z": 2165,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "0f4f0b96-82a6-51a4-b2ee-1c42b3c02d7f",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 31825,
+    "Y": 27757,
+    "Z": 8002
+   },
+   "after": {
+    "Region": 1,
+    "X": 583524,
+    "Y": 489370,
+    "Z": 2165
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "72bf1af9-4994-5565-a894-3e17a8b57bfc",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 31850,
+    "Y": 27904,
+    "Z": 8010,
+    "Heading": 2390
+   },
+   "after": {
+    "Region": 1,
+    "X": 584364,
+    "Y": 489210,
+    "Z": 2174,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "ddf7fb22-a152-5ab1-b509-e8e9c8b57b82",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 31711,
+    "Y": 27701,
+    "Z": 8002,
+    "Heading": 3232
+   },
+   "after": {
+    "Region": 1,
+    "X": 583684,
+    "Y": 489530,
+    "Z": 2168,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "9903bbae-49c2-5a1c-b24f-75fdd03c0c94",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 32140,
+    "Y": 27962,
+    "Z": 8015,
+    "Heading": 1536
+   },
+   "after": {
+    "Region": 1,
+    "X": 584204,
+    "Y": 489370,
+    "Z": 2174,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "cf329f14-8acd-515c-a2e6-9ab513ec43b1",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 32065,
+    "Y": 27567,
+    "Z": 8002,
+    "Heading": 391
+   },
+   "after": {
+    "Region": 1,
+    "X": 583524,
+    "Y": 489530,
+    "Z": 2172,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "13a5a597-5304-559d-824f-63f29d3eeaf5",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 32225,
+    "Y": 27757,
+    "Z": 8018
+   },
+   "after": {
+    "Region": 1,
+    "X": 584364,
+    "Y": 489370,
+    "Z": 2186
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "6e261d4a-ea96-5412-8ce8-7d1e581e624c",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 32202,
+    "Y": 27867,
+    "Z": 8015,
+    "Heading": 1279
+   },
+   "after": {
+    "Region": 1,
+    "X": 583684,
+    "Y": 489690,
+    "Z": 2177,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "44b70eb0-0b82-5950-8641-3777999c98c7",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 36364,
+    "Y": 31508,
+    "Z": 8018,
+    "Heading": 1202
+   },
+   "after": {
+    "Region": 1,
+    "X": 584204,
+    "Y": 489530,
+    "Z": 2175,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "c807d64a-318a-55c8-9383-1c50f01cd01d",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 35290,
+    "Y": 28946,
+    "Z": 8256,
+    "Heading": 0
+   },
+   "after": {
+    "Region": 1,
+    "X": 583524,
+    "Y": 489690,
+    "Z": 2180,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "ac9cda87-3519-5bc3-88e4-2c9b05076918",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 35290,
+    "Y": 28626,
+    "Z": 8256,
+    "Heading": 0
+   },
+   "after": {
+    "Region": 1,
+    "X": 584364,
+    "Y": 489530,
+    "Z": 2190,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "d13a6f9f-4a9f-5b53-9a06-7e9bdb85f94a",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 32961,
+    "Y": 26843,
+    "Z": 7833,
+    "Heading": 2048
+   },
+   "after": {
+    "Region": 1,
+    "X": 583684,
+    "Y": 489850,
+    "Z": 2181,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "54f8fd45-d1f1-5822-9d8b-adf55421fe99",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 30607,
+    "Y": 31752,
+    "Z": 8520,
+    "Heading": 3072
+   },
+   "after": {
+    "Region": 1,
+    "X": 584204,
+    "Y": 489690,
+    "Z": 2160,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "0303a231-d0c6-5905-9e8a-09a7a3a05123",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 36310,
+    "Y": 31395,
+    "Z": 8008,
+    "Heading": 1024
+   },
+   "after": {
+    "Region": 1,
+    "X": 583524,
+    "Y": 489850,
+    "Z": 2187,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "1ce7d64c-8805-5dc8-86b2-2af2dad8d1e3",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 35405,
+    "Y": 28901,
+    "Z": 8256,
+    "Heading": 0
+   },
+   "after": {
+    "Region": 1,
+    "X": 584364,
+    "Y": 489690,
+    "Z": 2184,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "99f6196c-4798-5cff-89a5-fdebea39b05a",
+   "op": "update",
+   "before": {
+    "Region": 10,
+    "X": 35290,
+    "Y": 28786,
+    "Z": 8256,
+    "Heading": 0
+   },
+   "after": {
+    "Region": 1,
+    "X": 583684,
+    "Y": 490010,
+    "Z": 2188,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "9fed195d-059a-5ec5-8cf0-e2e9b6b3006f",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 35113,
+    "Y": 32765,
+    "Z": 8030,
+    "Heading": 2048
+   },
+   "after": {
+    "Region": 100,
+    "X": 764660,
+    "Y": 675280,
+    "Z": 5714,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "1fe49678-7960-54ba-8038-62992f69d33a",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 35223,
+    "Y": 32655,
+    "Z": 8009
+   },
+   "after": {
+    "Region": 100,
+    "X": 765500,
+    "Y": 675280,
+    "Z": 5739
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "1e0b2cce-90d1-54c7-8a79-eb16c7eb3769",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 34850,
+    "Y": 33902,
+    "Z": 8002,
+    "Heading": 0
+   },
+   "after": {
+    "Region": 100,
+    "X": 764660,
+    "Y": 675440,
+    "Z": 5698,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "94c61e40-bb58-57cf-92c8-87b2ff1ecfe5",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 31342,
+    "Y": 27479,
+    "Z": 8819,
+    "Heading": 0
+   },
+   "after": {
+    "Region": 100,
+    "X": 765500,
+    "Y": 675440,
+    "Z": 5731,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "f628ab9e-d4c0-5d15-9e19-a50bfa6f74d8",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 35357,
+    "Y": 30201,
+    "Z": 8337,
+    "Heading": 2390
+   },
+   "after": {
+    "Region": 100,
+    "X": 764660,
+    "Y": 675600,
+    "Z": 5688,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "31b1e261-31a7-571b-8479-b0390e38f584",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 35010,
+    "Y": 33902,
+    "Z": 8002,
+    "Heading": 0
+   },
+   "after": {
+    "Region": 100,
+    "X": 765500,
+    "Y": 675600,
+    "Z": 5725,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "dc7b1123-3f14-5989-93db-2b815964b95b",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 34927,
+    "Y": 33979,
+    "Z": 8007,
+    "Heading": 1536
+   },
+   "after": {
+    "Region": 100,
+    "X": 764660,
+    "Y": 675760,
+    "Z": 5686,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "da31263f-20d4-5c52-94b1-fc8940b50c58",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 34690,
+    "Y": 33902,
+    "Z": 8002,
+    "Heading": 0
+   },
+   "after": {
+    "Region": 100,
+    "X": 765500,
+    "Y": 675760,
+    "Z": 5720,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "a4ead0de-5e1d-5239-8d45-81254e184351",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 35003,
+    "Y": 32655,
+    "Z": 8030
+   },
+   "after": {
+    "Region": 100,
+    "X": 764820,
+    "Y": 675920,
+    "Z": 5661
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "bec07679-f14d-5453-b09d-a7eb4d83f855",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 29793,
+    "Y": 33830,
+    "Z": 8010,
+    "Heading": 3584
+   },
+   "after": {
+    "Region": 100,
+    "X": 765340,
+    "Y": 675920,
+    "Z": 5708,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "95f14588-6aff-5af8-afc2-5e1448366a87",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 29871,
+    "Y": 34198,
+    "Z": 8007,
+    "Heading": 2048
+   },
+   "after": {
+    "Region": 100,
+    "X": 764660,
+    "Y": 675920,
+    "Z": 5686,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "e2885cb9-92f2-5bb5-b7be-972be0cae7d9",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 35442,
+    "Y": 30164,
+    "Z": 8337,
+    "Heading": 2048
+   },
+   "after": {
+    "Region": 100,
+    "X": 765500,
+    "Y": 675920,
+    "Z": 5718,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "fe014ca5-bd94-5564-8d24-6b4ef4059b05",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 35332,
+    "Y": 30054,
+    "Z": 8378
+   },
+   "after": {
+    "Region": 100,
+    "X": 764660,
+    "Y": 676080,
+    "Z": 5686
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "6a785268-19f9-5394-8827-f59c5dbf3b12",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 35572,
+    "Y": 29944,
+    "Z": 8320,
+    "Heading": 566
+   },
+   "after": {
+    "Region": 100,
+    "X": 765340,
+    "Y": 676080,
+    "Z": 5706,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "f7e22ccb-979b-5746-b171-bd487091cbe6",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 31104,
+    "Y": 27556,
+    "Z": 8766,
+    "Heading": 2564
+   },
+   "after": {
+    "Region": 100,
+    "X": 764820,
+    "Y": 676240,
+    "Z": 5664,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "c0c97756-12b2-5885-b853-a3c537937c6b",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 31104,
+    "Y": 27401,
+    "Z": 8766,
+    "Heading": 3584
+   },
+   "after": {
+    "Region": 100,
+    "X": 765500,
+    "Y": 676080,
+    "Z": 5712,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "7e58df43-93d5-501e-8a4d-060afb929060",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 31259,
+    "Y": 27401,
+    "Z": 8801,
+    "Heading": 508
+   },
+   "after": {
+    "Region": 100,
+    "X": 764660,
+    "Y": 676240,
+    "Z": 5660,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "6eda14bd-b780-5f48-8371-14e72ed6c1c0",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 31211,
+    "Y": 27646,
+    "Z": 8802,
+    "Heading": 1936
+   },
+   "after": {
+    "Region": 100,
+    "X": 765340,
+    "Y": 676240,
+    "Z": 5706,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "a256281a-de48-5f31-943e-2d9340d37f75",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 31259,
+    "Y": 27556,
+    "Z": 8801,
+    "Heading": 1536
+   },
+   "after": {
+    "Region": 100,
+    "X": 764820,
+    "Y": 676400,
+    "Z": 5624,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "a42a8697-766d-5767-84de-a5ebbaa07a69",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 31385,
+    "Y": 27585,
+    "Z": 8803,
+    "Heading": 1338
+   },
+   "after": {
+    "Region": 100,
+    "X": 765500,
+    "Y": 676240,
+    "Z": 5716,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "0f9f775c-d267-538b-bc2b-8d9b5c49791d",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 31312,
+    "Y": 27668,
+    "Z": 8801,
+    "Heading": 1655
+   },
+   "after": {
+    "Region": 100,
+    "X": 764660,
+    "Y": 676400,
+    "Z": 5623,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "ca6eb93f-95f7-5d01-979c-95df6984a29e",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 31009,
+    "Y": 27631,
+    "Z": 8766,
+    "Heading": 2602
+   },
+   "after": {
+    "Region": 100,
+    "X": 765340,
+    "Y": 676400,
+    "Z": 5675,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "c8fcf24f-3e2c-5474-972c-d0614e89be47",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 29981,
+    "Y": 33908,
+    "Z": 8007,
+    "Heading": 1024
+   },
+   "after": {
+    "Region": 100,
+    "X": 764820,
+    "Y": 676560,
+    "Z": 5562,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "a1fa7858-df1f-5352-8728-4854e32523f1",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 34850,
+    "Y": 34062,
+    "Z": 8002,
+    "Heading": 0
+   },
+   "after": {
+    "Region": 100,
+    "X": 765500,
+    "Y": 676400,
+    "Z": 5695,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "f1646955-fa1e-50f0-b3f2-6281dfa0e3fe",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 34850,
+    "Y": 33742,
+    "Z": 8002,
+    "Heading": 0
+   },
+   "after": {
+    "Region": 100,
+    "X": 764660,
+    "Y": 676560,
+    "Z": 5559,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "f6d349c6-1569-552e-a10a-84db38ec80e2",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 35357,
+    "Y": 29906,
+    "Z": 8377,
+    "Heading": 3756
+   },
+   "after": {
+    "Region": 100,
+    "X": 765340,
+    "Y": 676560,
+    "Z": 5578,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "d0063e16-d86e-55ec-889b-a265a5da1ff5",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 35572,
+    "Y": 30163,
+    "Z": 8337,
+    "Heading": 1479
+   },
+   "after": {
+    "Region": 100,
+    "X": 764820,
+    "Y": 676720,
+    "Z": 5499,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "ee42fa1d-00e5-51ac-83ce-97a18ed0afa4",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 30076,
+    "Y": 34113,
+    "Z": 8007,
+    "Heading": 1536
+   },
+   "after": {
+    "Region": 100,
+    "X": 765500,
+    "Y": 676560,
+    "Z": 5609,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "ce6a0009-1f08-535f-948a-7bffc5ca87aa",
+   "op": "update",
+   "before": {
+    "Region": 101,
+    "X": 29612,
+    "Y": 27743,
+    "Z": 8839,
+    "Heading": 0
+   },
+   "after": {
+    "Region": 100,
+    "X": 764660,
+    "Y": 676720,
+    "Z": 5493,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "45fced8b-7523-5213-a49d-2d781a5ea1d4",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 26628,
+    "Y": 35358,
+    "Z": 7499,
+    "Heading": 2048
+   },
+   "after": {
+    "Region": 200,
+    "X": 334380,
+    "Y": 422360,
+    "Z": 5209,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "ce6c3e98-725d-5dd2-a733-3cb219890dbe",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 26738,
+    "Y": 35248,
+    "Z": 7498
+   },
+   "after": {
+    "Region": 200,
+    "X": 335220,
+    "Y": 422360,
+    "Z": 5222
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "81c3924a-6335-514f-b43e-7c313e2da54e",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 33676,
+    "Y": 37331,
+    "Z": 8024,
+    "Heading": 0
+   },
+   "after": {
+    "Region": 200,
+    "X": 334380,
+    "Y": 422520,
+    "Z": 5210,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "4f9b7fc2-2449-5bcd-b146-f20ef0477289",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 25831,
+    "Y": 31000,
+    "Z": 7047
+   },
+   "after": {
+    "Region": 200,
+    "X": 335220,
+    "Y": 422520,
+    "Z": 5229
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "531570ef-afc7-55a5-9f57-f5776c66a2bf",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 31417,
+    "Y": 33186,
+    "Z": 7968,
+    "Heading": 0
+   },
+   "after": {
+    "Region": 200,
+    "X": 334380,
+    "Y": 422680,
+    "Z": 5204,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "58220b36-dfee-5d35-85a0-6f27a2126dbc",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 31334,
+    "Y": 33263,
+    "Z": 7987,
+    "Heading": 1536
+   },
+   "after": {
+    "Region": 200,
+    "X": 335220,
+    "Y": 422840,
+    "Z": 5235,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "cf1eafcf-22a2-5836-96cf-c45c4bf7eddb",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 31097,
+    "Y": 33186,
+    "Z": 7968,
+    "Heading": 0
+   },
+   "after": {
+    "Region": 200,
+    "X": 334380,
+    "Y": 422840,
+    "Z": 5195,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "ac081849-4f75-5386-a2b7-acf5748b9337",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 27905,
+    "Y": 33675,
+    "Z": 7023
+   },
+   "after": {
+    "Region": 200,
+    "X": 335060,
+    "Y": 423000,
+    "Z": 5230
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "79525db7-4344-500a-93b4-6ff69192be66",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 28035,
+    "Y": 34307,
+    "Z": 6986,
+    "Heading": 1759
+   },
+   "after": {
+    "Region": 200,
+    "X": 334380,
+    "Y": 423000,
+    "Z": 5189,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "f76d7a2f-951e-5061-9c91-8d4bdff1ffe4",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 25731,
+    "Y": 31109,
+    "Z": 7032,
+    "Heading": 1479
+   },
+   "after": {
+    "Region": 200,
+    "X": 335220,
+    "Y": 423000,
+    "Z": 5226,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "35a4a22a-e63f-5b4f-9bfa-e92885364bdd",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 25491,
+    "Y": 31000,
+    "Z": 7077
+   },
+   "after": {
+    "Region": 200,
+    "X": 334540,
+    "Y": 423160,
+    "Z": 5195
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "7c842b70-0d6d-5c2e-baf8-15ae778db733",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 25516,
+    "Y": 30852,
+    "Z": 7074,
+    "Heading": 3756
+   },
+   "after": {
+    "Region": 200,
+    "X": 335060,
+    "Y": 423160,
+    "Z": 5218,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "335f320b-b7dc-5507-bfb7-41b9e982e146",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 33516,
+    "Y": 37441,
+    "Z": 8026,
+    "Heading": 2048
+   },
+   "after": {
+    "Region": 200,
+    "X": 334380,
+    "Y": 423160,
+    "Z": 5192,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "84966d02-24c8-553e-96ae-ca8bd6d11859",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 33406,
+    "Y": 37331,
+    "Z": 8039,
+    "Heading": 3072
+   },
+   "after": {
+    "Region": 200,
+    "X": 335220,
+    "Y": 423160,
+    "Z": 5226,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "35372f53-d0bd-5644-beef-72e876069c26",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 33516,
+    "Y": 37221,
+    "Z": 8026,
+    "Heading": 0
+   },
+   "after": {
+    "Region": 200,
+    "X": 334540,
+    "Y": 423320,
+    "Z": 5184,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "c428c46e-f23b-5605-8481-667b975031f1",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 33431,
+    "Y": 37478,
+    "Z": 8027,
+    "Heading": 2390
+   },
+   "after": {
+    "Region": 200,
+    "X": 335060,
+    "Y": 423320,
+    "Z": 5204,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "75832ef0-cfa0-5616-af15-b8da5caf0d7b",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 33431,
+    "Y": 37183,
+    "Z": 8027,
+    "Heading": 3756
+   },
+   "after": {
+    "Region": 200,
+    "X": 334380,
+    "Y": 423320,
+    "Z": 5179,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "89a0a227-69d3-5670-9e66-4935df257dbe",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 33719,
+    "Y": 37437,
+    "Z": 8025,
+    "Heading": 1338
+   },
+   "after": {
+    "Region": 200,
+    "X": 335220,
+    "Y": 423320,
+    "Z": 5207,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "151653e6-da26-59bd-817b-2c939cb273b1",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 33646,
+    "Y": 37520,
+    "Z": 8025,
+    "Heading": 1655
+   },
+   "after": {
+    "Region": 200,
+    "X": 334540,
+    "Y": 423480,
+    "Z": 5173,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "c9d95acb-99f0-569a-a177-f1cad87e4351",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 33543,
+    "Y": 37559,
+    "Z": 8025,
+    "Heading": 1971
+   },
+   "after": {
+    "Region": 200,
+    "X": 335060,
+    "Y": 423480,
+    "Z": 5189,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "2fda4e0f-a0ca-5d71-8470-078636dfbade",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 28132,
+    "Y": 34251,
+    "Z": 6978,
+    "Heading": 1655
+   },
+   "after": {
+    "Region": 200,
+    "X": 334380,
+    "Y": 423480,
+    "Z": 5170,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "854ef2b6-72db-5472-8b6a-c4b39968ebc0",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 31257,
+    "Y": 33346,
+    "Z": 7968,
+    "Heading": 0
+   },
+   "after": {
+    "Region": 200,
+    "X": 335220,
+    "Y": 423480,
+    "Z": 5194,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "ed9c3418-f522-54ff-8db6-0de25013c340",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 31257,
+    "Y": 33026,
+    "Z": 7968,
+    "Heading": 0
+   },
+   "after": {
+    "Region": 200,
+    "X": 334540,
+    "Y": 423640,
+    "Z": 5152,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "1f6398e7-27bd-5756-a6e1-a9739af2bc5d",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 30508,
+    "Y": 32061,
+    "Z": 8111,
+    "Heading": 1536
+   },
+   "after": {
+    "Region": 200,
+    "X": 335060,
+    "Y": 423640,
+    "Z": 5167,
+    "Heading": 1024
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "f49fc0d8-c6da-58e8-96a2-84689bb48a32",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 25630,
+    "Y": 31167,
+    "Z": 7014,
+    "Heading": 1936
+   },
+   "after": {
+    "Region": 200,
+    "X": 334380,
+    "Y": 423640,
+    "Z": 5152,
+    "Heading": 3072
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "785f28ab-3dd0-5fd0-a54c-54abd14a45e1",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 28435,
+    "Y": 33675,
+    "Z": 7019
+   },
+   "after": {
+    "Region": 200,
+    "X": 335220,
+    "Y": 423640,
+    "Z": 5173
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "d935fded-3b77-5449-9b9e-70fbdc8139f4",
+   "op": "update",
+   "before": {
+    "Region": 201,
+    "X": 31257,
+    "Y": 33186,
+    "Z": 7968,
+    "Heading": 0
+   },
+   "after": {
+    "Region": 200,
+    "X": 334540,
+    "Y": 423800,
+    "Z": 5132,
+    "Heading": 3072
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

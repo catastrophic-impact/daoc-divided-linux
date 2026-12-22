@@ -256,6 +256,36 @@ namespace DOL.GS
 		/// Creates the gameserver instance
 		/// </summary>
 		/// <param name="config"></param>
+		/// <summary>The line in the shipped logconfig.xml that marks the current version (audit 2026-11-13).</summary>
+		public const string LogConfigMarker = "living-server-logconfig 2";
+
+		/// <summary>
+		/// The log settings are written once, so an install kept the old ones forever. An older copy (without
+		/// <see cref="LogConfigMarker"/>) is kept as logconfig.xml.before-2 and replaced with the shipped one: three days of
+		/// logs, routine bot lines in their own two-day file, and a limit on every file (audit 2026-11-13: 2-3 GB).
+		/// The logger isn't up yet, so the result goes to the console.
+		/// </summary>
+		public static bool UpgradeLogConfig(FileInfo logConfig)
+		{
+			try
+			{
+				if (File.ReadAllText(logConfig.FullName).Contains(LogConfigMarker, StringComparison.Ordinal))
+					return false;
+
+				string backup = logConfig.FullName + ".before-2";
+				if (!File.Exists(backup))
+					File.Copy(logConfig.FullName, backup);
+				ResourceUtil.ExtractResource("logconfig.xml", logConfig.FullName);
+				Console.WriteLine($"LOG_CONFIG upgraded to {LogConfigMarker}; the old settings are in {backup}");
+				return true;
+			}
+			catch (Exception e) when (e is IOException or UnauthorizedAccessException)
+			{
+				Console.WriteLine($"LOG_CONFIG could not be upgraded ({e.Message}); the old settings stay");
+				return false;
+			}
+		}
+
 		public static void CreateInstance(GameServerConfiguration config)
 		{
 			//Only one intance
@@ -266,6 +296,8 @@ namespace DOL.GS
 
 			if (!logConfig.Exists)
 				ResourceUtil.ExtractResource("logconfig.xml", logConfig.FullName);
+			else
+				UpgradeLogConfig(logConfig);
 
 			if (!LoggerManager.Initialize(logConfig.FullName))
 				return;
@@ -1026,14 +1058,7 @@ namespace DOL.GS
 			Scheduler = null;
 			m_serverRules = null;
 
-			// Stop the save timer and save manually.
-			if (m_timer != null)
-			{
-				m_timer.Change(Timeout.Infinite, Timeout.Infinite);
-				m_timer.Dispose();
-				m_timer = null;
-				SaveTimerProc(null);
-			}
+			FinishDatabaseSaves(() => SaveTimerProc(null));
 
 			// Living Server 1.1.2: the last saves go from the WAL into the database file.
 			WorldDatabaseSafety.CheckpointAtStop();
@@ -1046,6 +1071,26 @@ namespace DOL.GS
 			// Stop the logger manager last, so that all logs are flushed.
 			LoggerManager.Stop();
 			Environment.Exit(0);
+		}
+
+		// DR-681: the world save queues bot snapshots. Drain them after that last
+		// sweep and before the SQLite checkpoint, including any pending inventory.
+		protected void FinishDatabaseSaves(Action saveWorld)
+		{
+			Timer timer = Interlocked.Exchange(ref m_timer, null);
+			try
+			{
+				if (timer != null)
+				{
+					// A callback already running must finish before the manual save.
+					timer.DisposeAsync().AsTask().GetAwaiter().GetResult();
+					saveWorld();
+				}
+			}
+			finally
+			{
+				AutonomousBotStatusPersistence.FlushAll();
+			}
 		}
 
 		#endregion
@@ -1307,8 +1352,15 @@ namespace DOL.GS
 			}
 			finally
 			{
-				m_timer?.Change(SaveInterval * MINUTE_CONV, Timeout.Infinite);
 				Thread.CurrentThread.Priority = oldPriority;
+				try
+				{
+					m_timer?.Change(SaveInterval * MINUTE_CONV, Timeout.Infinite);
+				}
+				catch (ObjectDisposedException) when (m_timer == null)
+				{
+					// Shutdown detached the timer while the callback was rearming it.
+				}
 			}
 
 			static void Save(Func<int> save, ref (int count, long elapsed) result)

@@ -1,0 +1,15 @@
+[
+ {"table": "LineXSpell", "where": {"LineName": "Spectral Guard", "SpellID": 68129}, "set": {"Level": 50}},
+ {"table": "LineXSpell", "where": {"LineName": "Bone Army", "SpellID": 10112}, "set": {"Level": 2}},
+ {"table": "LineXSpell", "where": {"LineName": "Bone Army", "SpellID": 10131}, "set": {"Level": 5}},
+ {"table": "LineXSpell", "where": {"LineName": "Bone Army", "SpellID": 10134}, "set": {"Level": 15}},
+ {"table": "LineXSpell", "where": {"LineName": "Bone Army", "SpellID": 10118}, "set": {"Level": 22}},
+ {"table": "LineXSpell", "where": {"LineName": "Bone Mystics", "SpellID": 10023}, "set": {"Level": 1}},
+ {"table": "LineXSpell", "where": {"LineName": "Bone Mystics", "SpellID": 10026}, "set": {"Level": 21}},
+ {"table": "LineXSpell", "where": {"LineName": "Bone Guardians", "SpellID": 10078}, "set": {"Level": 19}},
+ {"table": "LineXSpell", "where": {"LineName": "Spirit Enhancement", "SpellID": 2880}, "set": {"Level": 20}},
+ {"table": "LineXSpell", "where": {"LineName": "Vapormancy", "SpellID": 451}, "set": {"Level": 2}},
+ {"table": "LineXSpell", "where": {"LineName": "Valewalker Arb Path Spec", "SpellID": 11202}, "set": {"Level": 2}},
+ {"table": "LineXSpell", "where": {"LineName": "Valewalker Arb Path Spec", "SpellID": 11204}, "set": {"Level": 11}},
+ {"table": "LineXSpell", "where": {"LineName": "Valewalker Arb Path Spec", "SpellID": 11207}, "set": {"Level": 32}}
+]

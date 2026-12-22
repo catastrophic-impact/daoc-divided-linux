@@ -34,6 +34,8 @@ namespace DOL.UnitTests
         [TestCase(typeof(MobsCommandHandler), "&mobs")]
         [TestCase(typeof(TeleportToBotCommandHandler), "&tele")]
         [TestCase(typeof(SpawnTemporaryGroupBotCommandHandler), "&spawn")]
+        [TestCase(typeof(PlayerBotOrdersCommand), "&bots")]
+        [TestCase(typeof(GroupOrderCommand), "&order")]
         public void RetainedPlayerCommandsRemainRegistered(Type handlerType, string command)
         {
             Assert.That(CommandsOn(handlerType), Does.Contain(command));

@@ -1,0 +1,83 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-28T01:48:19.757092+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Spell",
+   "key": "9006",
+   "op": "update",
+   "before": {
+    "DamageType": 14
+   },
+   "after": {
+    "DamageType": 15
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "9222",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "SpellID": 9222,
+    "ClientEffect": 9222,
+    "Icon": 9222,
+    "Name": "Dead Awakening",
+    "Description": "All mesmerization effects are removed from the target.",
+    "Target": "Pet",
+    "Range": 1000,
+    "Power": -6,
+    "CastTime": 2.0,
+    "Damage": 0,
+    "DamageType": 0,
+    "Type": "CureMezz",
+    "Duration": 0,
+    "Frequency": 0,
+    "Pulse": 0,
+    "PulsePower": 0,
+    "Radius": 0,
+    "RecastDelay": 0,
+    "ResurrectHealth": 0,
+    "ResurrectMana": 0,
+    "Value": 0,
+    "Concentration": 0,
+    "LifeDrainReturn": 0,
+    "AmnesiaChance": 0,
+    "Message1": null,
+    "Message2": null,
+    "Message3": null,
+    "Message4": null,
+    "InstrumentRequirement": 0,
+    "SpellGroup": 0,
+    "EffectGroup": 0,
+    "SubSpellID": 0,
+    "MoveCast": 0,
+    "Uninterruptible": 0,
+    "IsFocus": 0,
+    "SharedTimerGroup": 0,
+    "IsPrimary": 0,
+    "IsSecondary": 0,
+    "AllowBolt": 0,
+    "PackageID": "DR-554",
+    "TooltipId": 9222,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "Spell_ID": "9222"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Painworking_25",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Painworking",
+    "SpellID": 9222,
+    "Level": 25,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Painworking_25"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

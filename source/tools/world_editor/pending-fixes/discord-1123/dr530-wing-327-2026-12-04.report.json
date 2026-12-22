@@ -1,0 +1,283 @@
+{
+ "zone": "Caverns of Madness",
+ "floor_points": 1127,
+ "spots": 258,
+ "spawns": 29,
+ "bosses": [
+  "Hrundun"
+ ],
+ "unplaced": [
+  "Crazed Spiritmancer",
+  "Crazed Monitor of Ymir",
+  "Crazed Runemancer",
+  "Maniacal Warmonger",
+  "Crazed Trobal Elder",
+  "Ball of Energy"
+ ],
+ "deepest_walk": 21706,
+ "spawn_list": [
+  {
+   "name": "Crazed Marauder",
+   "at": [
+    34064,
+    31266,
+    17815
+   ],
+   "walk": 319
+  },
+  {
+   "name": "Crazed Marauder",
+   "at": [
+    33024,
+    31872,
+    17606
+   ],
+   "walk": 1219
+  },
+  {
+   "name": "Crazed Marauder",
+   "at": [
+    32256,
+    32256,
+    17622
+   ],
+   "walk": 2076
+  },
+  {
+   "name": "Crazed Marauder",
+   "at": [
+    32409,
+    32687,
+    16279
+   ],
+   "walk": 6072
+  },
+  {
+   "name": "Crazed Deceptor",
+   "at": [
+    31097,
+    32597,
+    16676
+   ],
+   "walk": 7512
+  },
+  {
+   "name": "Crazed Deceptor",
+   "at": [
+    31026,
+    30910,
+    16321
+   ],
+   "walk": 7925
+  },
+  {
+   "name": "Crazed Deceptor",
+   "at": [
+    30128,
+    33408,
+    16252
+   ],
+   "walk": 8506
+  },
+  {
+   "name": "Crazed Deceptor",
+   "at": [
+    30977,
+    30040,
+    16477
+   ],
+   "walk": 8843
+  },
+  {
+   "name": "Crazed Tale-Spinner",
+   "at": [
+    30336,
+    29568,
+    16002
+   ],
+   "walk": 9364
+  },
+  {
+   "name": "Crazed Tale-Spinner",
+   "at": [
+    28527,
+    31215,
+    16555
+   ],
+   "walk": 9866
+  },
+  {
+   "name": "Crazed Tale-Spinner",
+   "at": [
+    28592,
+    31119,
+    17041
+   ],
+   "walk": 10249
+  },
+  {
+   "name": "Crazed Tale-Spinner",
+   "at": [
+    30720,
+    28416,
+    16575
+   ],
+   "walk": 10569
+  },
+  {
+   "name": "Crazed Tribal Warrior",
+   "at": [
+    29376,
+    28224,
+    16047
+   ],
+   "walk": 11182
+  },
+  {
+   "name": "Crazed Tribal Warrior",
+   "at": [
+    28800,
+    29184,
+    16160
+   ],
+   "walk": 11626
+  },
+  {
+   "name": "Crazed Tribal Warrior",
+   "at": [
+    27264,
+    29184,
+    16082
+   ],
+   "walk": 13106
+  },
+  {
+   "name": "Crazed Tribal Warrior",
+   "at": [
+    30377,
+    37250,
+    16087
+   ],
+   "walk": 14423
+  },
+  {
+   "name": "Crazed Huntsman",
+   "at": [
+    26496,
+    27456,
+    16094
+   ],
+   "walk": 15053
+  },
+  {
+   "name": "Crazed Huntsman",
+   "at": [
+    24768,
+    28992,
+    16007
+   ],
+   "walk": 15592
+  },
+  {
+   "name": "Crazed Huntsman",
+   "at": [
+    29206,
+    36786,
+    15345
+   ],
+   "walk": 15992
+  },
+  {
+   "name": "Crazed Huntsman",
+   "at": [
+    28800,
+    37248,
+    15360
+   ],
+   "walk": 16447
+  },
+  {
+   "name": "Maniacal Spiritist Adept",
+   "at": [
+    28224,
+    37056,
+    15240
+   ],
+   "walk": 16889
+  },
+  {
+   "name": "Maniacal Spiritist Adept",
+   "at": [
+    24521,
+    32421,
+    14513
+   ],
+   "walk": 17485
+  },
+  {
+   "name": "Maniacal Spiritist Adept",
+   "at": [
+    27165,
+    36828,
+    15341
+   ],
+   "walk": 18002
+  },
+  {
+   "name": "Maniacal Spiritist Adept",
+   "at": [
+    28032,
+    34944,
+    15186
+   ],
+   "walk": 18762
+  },
+  {
+   "name": "Maniacal Lord of Sagas",
+   "at": [
+    27648,
+    34752,
+    15183
+   ],
+   "walk": 19160
+  },
+  {
+   "name": "Maniacal Lord of Sagas",
+   "at": [
+    26192,
+    35842,
+    15293
+   ],
+   "walk": 19694
+  },
+  {
+   "name": "Maniacal Lord of Sagas",
+   "at": [
+    25344,
+    34176,
+    15406
+   ],
+   "walk": 20207
+  },
+  {
+   "name": "Maniacal Lord of Sagas",
+   "at": [
+    23507,
+    34840,
+    15274
+   ],
+   "walk": 20733
+  },
+  {
+   "name": "Hrundun",
+   "boss": true,
+   "level": 50,
+   "at": [
+    21312,
+    24000,
+    16102
+   ],
+   "walk": 21706
+  }
+ ]
+}

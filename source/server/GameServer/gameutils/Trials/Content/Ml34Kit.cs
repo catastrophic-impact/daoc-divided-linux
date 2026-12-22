@@ -181,8 +181,7 @@ namespace DOL.GS.Trials
         /// <summary>Everyone in the leader's party, bots too, wherever they stand.</summary>
         public static List<GameLiving> Party(TrialRun run)
         {
-            IEnumerable<GameLiving> group = run.Leader.Group?.GetMembersInTheGroup() ?? Enumerable.Empty<GameLiving>();
-            return run.Players.Cast<GameLiving>().Concat(group).Distinct()
+            return run.PartyMembers
                 .Where(living => living.IsAlive && living.CurrentRegion == run.Starter.CurrentRegion).ToList();
         }
 
@@ -194,7 +193,7 @@ namespace DOL.GS.Trials
         {
             int scaled = (int)(damage * run.DamageScale);
             foreach (GameLiving target in targets.ToList())
-                target.TakeDamage(source, type, scaled, 0);
+                target.TrialDamage(source, type, scaled);
         }
 
         /// <summary>For a starter who turns into the monster: she leaves while the run lasts and comes back with the next.</summary>

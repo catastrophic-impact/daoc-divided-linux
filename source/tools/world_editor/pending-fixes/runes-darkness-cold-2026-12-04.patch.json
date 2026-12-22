@@ -1,0 +1,118 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-04T22:26:38.283890+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Spell",
+   "key": "2561",
+   "op": "update",
+   "before": {
+    "DamageType": 12
+   },
+   "after": {
+    "DamageType": 11
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2562",
+   "op": "update",
+   "before": {
+    "DamageType": 12
+   },
+   "after": {
+    "DamageType": 11
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2563",
+   "op": "update",
+   "before": {
+    "DamageType": 12
+   },
+   "after": {
+    "DamageType": 11
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2564",
+   "op": "update",
+   "before": {
+    "DamageType": 12
+   },
+   "after": {
+    "DamageType": 11
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2565",
+   "op": "update",
+   "before": {
+    "DamageType": 12
+   },
+   "after": {
+    "DamageType": 11
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2566",
+   "op": "update",
+   "before": {
+    "DamageType": 12
+   },
+   "after": {
+    "DamageType": 11
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2567",
+   "op": "update",
+   "before": {
+    "DamageType": 12
+   },
+   "after": {
+    "DamageType": 11
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2568",
+   "op": "update",
+   "before": {
+    "DamageType": 12
+   },
+   "after": {
+    "DamageType": 11
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2569",
+   "op": "update",
+   "before": {
+    "DamageType": 12
+   },
+   "after": {
+    "DamageType": 11
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "2570",
+   "op": "update",
+   "before": {
+    "DamageType": 12
+   },
+   "after": {
+    "DamageType": 11
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

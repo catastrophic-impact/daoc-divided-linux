@@ -1,0 +1,303 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-08T22:39:42.516575+00:00",
+ "clientWorld": "bb01d5e0ea8847ce322f77ff0f61fa511cdd4b62aee99f583e39db36b54983dc",
+ "changes": [
+  {
+   "table": "LineXSpell",
+   "key": "Calefaction_23",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Calefaction",
+    "SpellID": 88,
+    "Level": 23,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Calefaction_23"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Creeping Path Spec_2",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Creeping Path Spec",
+    "SpellID": 11462,
+    "Level": 2,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Creeping Path Spec_2"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Liquifaction_39",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Liquifaction",
+    "SpellID": 207,
+    "Level": 39,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Liquifaction_39"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Path of Air_9",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Path of Air",
+    "SpellID": 402,
+    "Level": 9,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Path of Air_9"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Path of Fire_14",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Path of Fire",
+    "SpellID": 315,
+    "Level": 14,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Path of Fire_14"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Path of Fire_17",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Path of Fire",
+    "SpellID": 306,
+    "Level": 17,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Path of Fire_17"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Path of Fire_28",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Path of Fire",
+    "SpellID": 318,
+    "Level": 28,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Path of Fire_28"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Path of Fire_37",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Path of Fire",
+    "SpellID": 309,
+    "Level": 37,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Path of Fire_37"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Pyromancy_24",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Pyromancy",
+    "SpellID": 366,
+    "Level": 24,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Pyromancy_24"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Vapormancy_13",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Vapormancy",
+    "SpellID": 462,
+    "Level": 13,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Vapormancy_13"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Vapormancy_39",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Vapormancy",
+    "SpellID": 465,
+    "Level": 39,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Vapormancy_39"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-warlock-test-v1-66150",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Witchcraft",
+    "SpellID": 66150,
+    "Level": 15,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "local-warlock-test-v1-66150"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-mauler-test-v1-67134",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Magnetism",
+    "SpellID": 67134,
+    "Level": 26,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "local-mauler-test-v1-67134"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-mauler-test-v1-67136",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Magnetism",
+    "SpellID": 67136,
+    "Level": 40,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "local-mauler-test-v1-67136"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-vampiir-test-v1-69027",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Dementia",
+    "SpellID": 69027,
+    "Level": 5,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "local-vampiir-test-v1-69027"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-heretic-test-v1-70070",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Heretic Enhancement Spec",
+    "SpellID": 70070,
+    "Level": 50,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "local-heretic-test-v1-70070"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-heretic-test-v1-70106",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Heretic Enhancement Spec",
+    "SpellID": 70106,
+    "Level": 25,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "local-heretic-test-v1-70106"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-deathknight-test-v1-71127",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Death Knight Death Servant Spec",
+    "SpellID": 71127,
+    "Level": 31,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "local-deathknight-test-v1-71127"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "local-class-live-v1-75462",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "LineName": "Subterranean Spec",
+    "SpellID": 75462,
+    "Level": 26,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "local-class-live-v1-75462"
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "11462",
+   "op": "update",
+   "before": {
+    "Damage": -88.0,
+    "Value": 45.0,
+    "Name": "Grove's Assaillant"
+   },
+   "after": {
+    "Damage": -100.0,
+    "Value": 50.0,
+    "Name": "Grove's Assailant"
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "11427",
+   "op": "update",
+   "before": {
+    "Name": "Grove's Assaillant"
+   },
+   "after": {
+    "Name": "Grove's Assailant"
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70106",
+   "op": "update",
+   "before": {
+    "Name": "Heal Swell"
+   },
+   "after": {
+    "Name": "Heat Swell"
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-heretic-test-v1-70070",
+   "op": "update",
+   "before": {
+    "Name": "Cthonic Might"
+   },
+   "after": {
+    "Name": "Chthonic Might"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

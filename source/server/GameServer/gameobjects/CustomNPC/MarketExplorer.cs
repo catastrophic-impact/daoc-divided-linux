@@ -176,6 +176,17 @@ namespace DOL.GS
 
         public virtual void BuyItem(DbInventoryItem item, GamePlayer player)
         {
+            if (item == null)
+                return;
+
+            // Realm Exchange listings have no consignment merchant (DR-161); FindItems no longer returns them, but a
+            // search list kept from before the fix still can.
+            if (RealmExchangeBroker.IsExchangeOwnerLot(item.OwnerLot))
+            {
+                player.Out.SendMessage("That item is sold at the Realm Exchange. Speak with a Realm Exchange broker to buy it.", eChatType.CT_Merchant, eChatLoc.CL_ChatWindow);
+                return;
+            }
+
             GameConsignmentMerchant consignmentMerchant = HouseMgr.GetConsignmentByHouseNumber(item.OwnerLot);
 
             if (consignmentMerchant == null)

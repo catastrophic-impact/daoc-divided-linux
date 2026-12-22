@@ -1,0 +1,4251 @@
+{
+ "edits": 64,
+ "spell_rows_built": [
+  809638
+ ],
+ "item_rows_changed": 62,
+ "item_rows_part_A": 4,
+ "item_rows_part_B": 58,
+ "A_built": {
+  "809638": {
+   "row": {
+    "SpellID": 809638,
+    "ClientEffect": 13158,
+    "Icon": 13158,
+    "Name": "Swarm of Insects",
+    "Description": "The target's combat effectiveness is reduced by 25%.",
+    "Target": "Enemy",
+    "Range": 2500,
+    "Power": 0,
+    "CastTime": 0.0,
+    "Damage": 0.0,
+    "DamageType": 12,
+    "Type": "VampiirEffectivenessDeBuff",
+    "Duration": 10,
+    "Frequency": 0,
+    "Pulse": 0,
+    "PulsePower": 0,
+    "Radius": 0,
+    "RecastDelay": 0,
+    "ResurrectHealth": 0,
+    "ResurrectMana": 0,
+    "Value": 25.0,
+    "Concentration": 0,
+    "LifeDrainReturn": 0,
+    "AmnesiaChance": 0,
+    "Message1": "Your combat effectiveness is reduced!",
+    "Message2": "",
+    "Message3": "Your combat effectiveness returns to normal.",
+    "Message4": "",
+    "InstrumentRequirement": 0,
+    "SpellGroup": 0,
+    "EffectGroup": 0,
+    "SubSpellID": 0,
+    "MoveCast": 0,
+    "Uninterruptible": 0,
+    "IsFocus": 0,
+    "SharedTimerGroup": 0,
+    "IsPrimary": 0,
+    "IsSecondary": 0,
+    "AllowBolt": 0,
+    "PackageID": "DR item leftovers 2026-11-28",
+    "TooltipId": 0,
+    "Spell_ID": "dr-live-item-809638",
+    "LastTimeRowUpdated": "2026-11-28 00:00:00"
+   },
+   "live_delve": "Function: Effectiveness debuff\n \nTarget's combat effectiveness is reduced.\nTarget: Targeted\nRange: 2500\nDuration: 10 sec\nCasting time: instant\nDamage: Essence\n \n- Spell has a chance of casting when this weapon strikes an enemy.\n ",
+   "live_text": "The target's combat effectiveness is reduced by 25%."
+  }
+ },
+ "A_item_columns_set": [
+  {
+   "Id_nb": "lv37416",
+   "name": "Astral Staff of Swarms",
+   "package": "DR live items 2026-11-13 weapons",
+   "column": "ProcSpellID",
+   "ours": 0,
+   "live_spell": 9638,
+   "live": [
+    37416
+   ],
+   "matched_by": [
+    "lv id"
+   ]
+  },
+  {
+   "Id_nb": "lv37457",
+   "name": "Astral Spear of Swarms",
+   "package": "DR live items 2026-11-13 weapons",
+   "column": "ProcSpellID",
+   "ours": 0,
+   "live_spell": 9638,
+   "live": [
+    37457
+   ],
+   "matched_by": [
+    "lv id"
+   ]
+  },
+  {
+   "Id_nb": "lv37469",
+   "name": "Astral Scythe of Swarms",
+   "package": "DR live items 2026-11-13 weapons",
+   "column": "ProcSpellID",
+   "ours": 0,
+   "live_spell": 9638,
+   "live": [
+    37469
+   ],
+   "matched_by": [
+    "lv id"
+   ]
+  },
+  {
+   "Id_nb": "lv60224",
+   "name": "Astral Mauler Staff of Swarms",
+   "package": "DR live items 2026-11-13 weapons",
+   "column": "ProcSpellID",
+   "ours": 0,
+   "live_spell": 9638,
+   "live": [
+    60224
+   ],
+   "matched_by": [
+    "lv id"
+   ]
+  }
+ ],
+ "A_not_built": {
+  "1": {
+   "why": "Path of Earth (Lady Elisha's Vessel): live prints only \"Target: Self, Casting time 2.0 sec\". No effect to build",
+   "rows_waiting": [
+    {
+     "Id_nb": "lv25198",
+     "name": "Lady Elisha's Vessel",
+     "package": "DR live items 2026-11-13 accessories",
+     "column": "SpellID",
+     "ours": 0,
+     "live_spell": 1,
+     "live": [
+      25198
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    }
+   ]
+  },
+  "1985": {
+   "why": "Pendragon's Gift: \"Reward Bonus\" (+3% coin) with haste and stat buffs. No reward-bonus handler",
+   "rows_waiting": [
+    {
+     "Id_nb": "lv33688",
+     "name": "Pendragon's Ring",
+     "package": "DR live items 2026-11-13 accessories",
+     "column": "SpellID",
+     "ours": 0,
+     "live_spell": 1985,
+     "live": [
+      33688
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    }
+   ]
+  },
+  "3427": {
+   "why": "debuff-resist chance (Bountycraft jerkins: custom rows, not touched here)",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_jerkin_of_demonic_intent_all2",
+     "name": "Jerkin of Demonic Intent",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 3427,
+     "live": [
+      10906
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_jerkin_of_demonic_intent_mid",
+     "name": "Jerkin of Demonic Intent",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 3427,
+     "live": [
+      10918
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    }
+   ]
+  },
+  "3430": {
+   "why": "Weariness: -35 to every stat and +5% melee vulnerability for 20 s. No handler does both; no all-stat flat debuff type",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_midsummer_s_medal_of_valor_all",
+     "name": "Midsummer's Medal of Valor",
+     "package": "OfflineBountycraft",
+     "column": "SpellID1",
+     "ours": 0,
+     "live_spell": 3430,
+     "live": [
+      15906
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_midwinter_s_frozen_medal_of_honor_all",
+     "name": "Midwinter's Frozen Medal of Honor",
+     "package": "OfflineBountycraft",
+     "column": "SpellID1",
+     "ours": 0,
+     "live_spell": 3430,
+     "live": [
+      7521
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    },
+    {
+     "Id_nb": "lv15196",
+     "name": "Merchant's Frozen Medal of Honor",
+     "package": "DR live items 2026-11-13 accessories",
+     "column": "SpellID1",
+     "ours": 0,
+     "live_spell": 3430,
+     "live": [
+      15196
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    }
+   ]
+  },
+  "4014": {
+   "why": "summon turret (Bountycraft vests: custom rows)",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_freezing_forest_vest_hib",
+     "name": "Freezing Forest Vest",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 4014,
+     "live": [
+      22398
+     ],
+     "matched_by": [
+      "hibernia: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_shrouded_forest_robe_hib",
+     "name": "Shrouded Forest Robe",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 4014,
+     "live": [
+      24316
+     ],
+     "matched_by": [
+      "hibernia: name"
+     ]
+    }
+   ]
+  },
+  "7670": {
+   "why": "Underhill pet buff (Bountycraft: custom rows)",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_freezing_enchanted_vest_hib",
+     "name": "Freezing Enchanted Vest",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7670,
+     "live": [
+      22217
+     ],
+     "matched_by": [
+      "hibernia: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_shrouded_enchanted_robe_hib",
+     "name": "Shrouded Enchanted Robe",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7670,
+     "live": [
+      24236
+     ],
+     "matched_by": [
+      "hibernia: name"
+     ]
+    }
+   ]
+  },
+  "7673": {
+   "why": "100% melee reflect with no duration (Bountycraft: custom rows)",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_freezing_illusion_vest_hib",
+     "name": "Freezing Illusion Vest",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7673,
+     "live": [
+      22218
+     ],
+     "matched_by": [
+      "hibernia: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_shrouded_illusion_robe_hib",
+     "name": "Shrouded Illusion Robe",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7673,
+     "live": [
+      24300
+     ],
+     "matched_by": [
+      "hibernia: name"
+     ]
+    }
+   ]
+  },
+  "7682": {
+   "why": "remove stat debuffs (Bountycraft: custom rows)",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_freezing_symphonious_vest_hib",
+     "name": "Freezing Symphonious Vest",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7682,
+     "live": [
+      22395
+     ],
+     "matched_by": [
+      "hibernia: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_shrouded_symphonious_vest_hib",
+     "name": "Shrouded Symphonious Vest",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7682,
+     "live": [
+      24325
+     ],
+     "matched_by": [
+      "hibernia: name"
+     ]
+    }
+   ]
+  },
+  "7700": {
+   "why": "speed with no duration (Bountycraft: custom rows)",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_freezing_soldier_vest_alb",
+     "name": "Freezing Soldier Vest",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7700,
+     "live": [
+      23032
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_unyielding_soldier_hauberk_alb",
+     "name": "Unyielding Soldier Hauberk",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7700,
+     "live": [
+      24023
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    }
+   ]
+  },
+  "7701": {
+   "why": "melee damage with no duration (Bountycraft: custom rows)",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_freezing_sniper_vest_alb",
+     "name": "Freezing Sniper Vest",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7701,
+     "live": [
+      23033
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_unyielding_sniper_vest_alb",
+     "name": "Unyielding Sniper Vest",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7701,
+     "live": [
+      24034
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    }
+   ]
+  },
+  "7704": {
+   "why": "damage reduction with no duration (Bountycraft: custom rows)",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_freezing_iridescent_vest_alb",
+     "name": "Freezing Iridescent Vest",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7704,
+     "live": [
+      23100
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_unyielding_iridescent_hauberk_alb",
+     "name": "Unyielding Iridescent Hauberk",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7704,
+     "live": [
+      24055
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    }
+   ]
+  },
+  "7707": {
+   "why": "resist enhancement with no type (Bountycraft: custom rows)",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_freezing_majestic_vest_alb",
+     "name": "Freezing Majestic Vest",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7707,
+     "live": [
+      23290
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_unyielding_majestic_robe_alb",
+     "name": "Unyielding Majestic Robe",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7707,
+     "live": [
+      24081
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    }
+   ]
+  },
+  "7711": {
+   "why": "Arcane Leadership aura (Bountycraft vests: custom rows)",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_freezing_thunderous_vest_mid",
+     "name": "Freezing Thunderous Vest",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7711,
+     "live": [
+      23500
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_howling_thunderous_vest_mid",
+     "name": "Howling Thunderous Vest",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7711,
+     "live": [
+      24086
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    }
+   ]
+  },
+  "7717": {
+   "why": "Illusion (Bountycraft vests: custom rows)",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_freezing_ghostly_vest_mid",
+     "name": "Freezing Ghostly Vest",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7717,
+     "live": [
+      23544
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_howling_ghostly_vest_mid",
+     "name": "Howling Ghostly Vest",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7717,
+     "live": [
+      24096
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    }
+   ]
+  },
+  "7721": {
+   "why": "effective-level debuff (Bountycraft vests: custom rows)",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_freezing_direwolf_vest_mid",
+     "name": "Freezing Direwolf Vest",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7721,
+     "live": [
+      23557
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_howling_direwolf_vest_mid",
+     "name": "Howling Direwolf Vest",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7721,
+     "live": [
+      24098
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    }
+   ]
+  },
+  "7723": {
+   "why": "self \"stun\" (Bountycraft vests: custom rows)",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_freezing_titan_vest_mid",
+     "name": "Freezing Titan Vest",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7723,
+     "live": [
+      23525
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_howling_titan_vest_mid",
+     "name": "Howling Titan Vest",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 7723,
+     "live": [
+      24087
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    }
+   ]
+  },
+  "7876": {
+   "why": "Bravado: +25% RP / BP \"Reward Bonus\" for 60 min. No reward-bonus handler",
+   "rows_waiting": [
+    {
+     "Id_nb": "lv24458",
+     "name": "Ring of the Summoned",
+     "package": "DR live items 2026-11-13 accessories",
+     "column": "SpellID",
+     "ours": 0,
+     "live_spell": 7876,
+     "live": [
+      24458
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    }
+   ]
+  },
+  "8558": {
+   "why": "Cost Reduction (Bountycraft staff: custom row)",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_drakulv_war_staff_mid",
+     "name": "Drakulv War Staff",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 8558,
+     "live": [
+      25720
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_glimmer_war_staff_hib",
+     "name": "Glimmer War Staff",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 8558,
+     "live": [
+      25718
+     ],
+     "matched_by": [
+      "hibernia: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_granite_war_staff_alb",
+     "name": "Granite War Staff",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 8558,
+     "live": [
+      25719
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    }
+   ]
+  },
+  "8770": {
+   "why": "Protection of the Stars: live text only (\"calls down the protection of the stars\"), no numbers",
+   "rows_waiting": [
+    {
+     "Id_nb": "lv37448",
+     "name": "Astral Pants of Stellar Warding",
+     "package": "DR live items 2026-11-13 armor",
+     "column": "SpellID",
+     "ours": 0,
+     "live_spell": 8770,
+     "live": [
+      37448
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    },
+    {
+     "Id_nb": "Silksteel_Astral_Pants_of_Stellar_Warding",
+     "name": "Silksteel Astral Pants of Stellar Warding",
+     "package": null,
+     "column": "SpellID",
+     "ours": 0,
+     "live_spell": 8770,
+     "live": [
+      37419
+     ],
+     "matched_by": [
+      "albion: name without the ToA material prefix"
+     ]
+    }
+   ]
+  },
+  "8969": {
+   "why": "pet damage (Bountycraft: custom rows)",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_freezing_vagabond_vest_alb",
+     "name": "Freezing Vagabond Vest",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 8969,
+     "live": [
+      23034
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_unyielding_vagabond_hauberk_alb",
+     "name": "Unyielding Vagabond Hauberk",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 8969,
+     "live": [
+      24041
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    }
+   ]
+  },
+  "9568": {
+   "why": "Soul Healing: a worn heal over time (live magic type 4). The item table has no column for a worn spell, and ProcSpellID1 (the audit's fix) would make it a reactive proc instead",
+   "rows_waiting": [
+    {
+     "Id_nb": "lv25775",
+     "name": "Soul Infused Greaves",
+     "package": "DR live items 2026-11-13 armor",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 9568,
+     "live": [
+      25775
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    }
+   ]
+  },
+  "9609": {
+   "why": "Soothing Wisp: \"A soothing wisp will be summoned to follow and heal\": no numbers, no pet template",
+   "rows_waiting": [
+    {
+     "Id_nb": "Astral_Belt_of_Positive_Energy",
+     "name": "Astral Belt of Positive Energy",
+     "package": "",
+     "column": "SpellID",
+     "ours": 0,
+     "live_spell": 9609,
+     "live": [
+      37429,
+      37480
+     ],
+     "matched_by": [
+      "midgard: name",
+      "midgard: shared"
+     ]
+    }
+   ]
+  },
+  "9611": {
+   "why": "Dispel Enhancements: \"removes shields and stat buffs off of enemy targets\": no strength, range or radius",
+   "rows_waiting": [
+    {
+     "Id_nb": "lv17063",
+     "name": "Astral Cloak of Whispers",
+     "package": "DR live items 2026-11-13 accessories",
+     "column": "SpellID",
+     "ours": 0,
+     "live_spell": 9611,
+     "live": [
+      17063
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    },
+    {
+     "Id_nb": "lv17064",
+     "name": "Astral Cloak of the Outrider",
+     "package": "DR live items 2026-11-13 accessories",
+     "column": "SpellID",
+     "ours": 0,
+     "live_spell": 9611,
+     "live": [
+      17064
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    }
+   ]
+  },
+  "9653": {
+   "why": "Celestial Toll: Str/Con/Dex/Qui 60 moved from target to wearer for 30 s. The DexStrConQuiTap handler exists but keeps its work in the legacy OnEffectStart and gets a plain ECS effect (icon only). Needs code first",
+   "rows_waiting": [
+    {
+     "Id_nb": "Arcanium_Astral_Leggings_of_the_Leech",
+     "name": "Arcanium Astral Leggings of the Leech",
+     "package": null,
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 9653,
+     "live": [
+      37424
+     ],
+     "matched_by": [
+      "albion: name without the ToA material prefix"
+     ]
+    },
+    {
+     "Id_nb": "lv37477",
+     "name": "Astral Leggings of the Leech",
+     "package": "DR live items 2026-11-13 armor",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 9653,
+     "live": [
+      37477
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    }
+   ]
+  },
+  "9722": {
+   "why": "Enter the Storm: lightning storm, live text only, no numbers",
+   "rows_waiting": [
+    {
+     "Id_nb": "Arcanium_Astral_Voltaic_Great_Hammer",
+     "name": "Arcanium Astral Voltaic Great Hammer",
+     "package": null,
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 9722,
+     "live": [
+      37407
+     ],
+     "matched_by": [
+      "albion: name without the ToA material prefix"
+     ]
+    },
+    {
+     "Id_nb": "Arcanium_Astral_Voltaic_Great_Sword",
+     "name": "Arcanium Astral Voltaic Great Sword",
+     "package": null,
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 9722,
+     "live": [
+      37408
+     ],
+     "matched_by": [
+      "albion: name without the ToA material prefix"
+     ]
+    },
+    {
+     "Id_nb": "Arcanium_Astral_Voltaic_War_Pick",
+     "name": "Arcanium Astral Voltaic War Pick",
+     "package": null,
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 9722,
+     "live": [
+      37409
+     ],
+     "matched_by": [
+      "albion: name without the ToA material prefix"
+     ]
+    },
+    {
+     "Id_nb": "lv12572",
+     "name": "Astral Voltaic Great Sword",
+     "package": "DR live items 2026-11-13 weapons",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 9722,
+     "live": [
+      12572
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    },
+    {
+     "Id_nb": "lv12573",
+     "name": "Astral Voltaic Great Sword",
+     "package": "DR live items 2026-11-13 weapons",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 9722,
+     "live": [
+      12573
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    },
+    {
+     "Id_nb": "lv12574",
+     "name": "Astral Voltaic Great Hammer",
+     "package": "DR live items 2026-11-13 weapons",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 9722,
+     "live": [
+      12574
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    },
+    {
+     "Id_nb": "lv12575",
+     "name": "Astral Voltaic Great Hammer",
+     "package": "DR live items 2026-11-13 weapons",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 9722,
+     "live": [
+      12575
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    },
+    {
+     "Id_nb": "lv13193",
+     "name": "Astral Voltaic Polearm",
+     "package": "DR live items 2026-11-13 weapons",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 9722,
+     "live": [
+      13193
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    },
+    {
+     "Id_nb": "lv37444",
+     "name": "Astral Voltaic Hooked Spear",
+     "package": "DR live items 2026-11-13 weapons",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 9722,
+     "live": [
+      37444
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    }
+   ]
+  },
+  "10534": {
+   "why": "speed enhancement with no value (Bountycraft locket: custom row)",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_dark_dragon_locket_all",
+     "name": "Dark Dragon Locket",
+     "package": "OfflineBountycraft",
+     "column": "SpellID1",
+     "ours": 0,
+     "live_spell": 10534,
+     "live": [
+      26193
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    }
+   ]
+  },
+  "10577": {
+   "why": "Great Crescendo (Tournament Ring): speed enhancement, 9 s, no value printed",
+   "rows_waiting": [
+    {
+     "Id_nb": "lv33686",
+     "name": "Tournament Ring",
+     "package": "DR live items 2026-11-13 accessories",
+     "column": "SpellID",
+     "ours": 0,
+     "live_spell": 10577,
+     "live": [
+      33686
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    }
+   ]
+  },
+  "10672": {
+   "why": "Curse of the Soul Stone: \"pierce enemy defenses in PvE\" (Darkspire), text only",
+   "rows_waiting": [
+    {
+     "Id_nb": "lv26196",
+     "name": "Soul Sword",
+     "package": "DR live items 2026-11-13 weapons",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 10672,
+     "live": [
+      26196
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    },
+    {
+     "Id_nb": "lv26250",
+     "name": "Soul Sword",
+     "package": "DR live items 2026-11-13 weapons",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 10672,
+     "live": [
+      26250
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    },
+    {
+     "Id_nb": "lv26251",
+     "name": "Soul Spear",
+     "package": "DR live items 2026-11-13 weapons",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 10672,
+     "live": [
+      26251
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    },
+    {
+     "Id_nb": "lv30193",
+     "name": "Soul Greatsword",
+     "package": "DR live items 2026-11-13 weapons",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 10672,
+     "live": [
+      30193
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    }
+   ]
+  },
+  "11441": {
+   "why": "resurrection-sickness cure, no handler (Bountycraft locket: custom row)",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_dark_dragon_locket_all",
+     "name": "Dark Dragon Locket",
+     "package": "OfflineBountycraft",
+     "column": "SpellID",
+     "ours": 0,
+     "live_spell": 11441,
+     "live": [
+      26193
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    }
+   ]
+  },
+  "12833": {
+   "why": "The Blood Stone omni heal (Bountycraft gauntlets: custom rows), no percent on any source",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_cursed_blood_gauntlets_alb",
+     "name": "Cursed Blood Gauntlets",
+     "package": "OfflineBountycraft",
+     "column": "SpellID1",
+     "ours": 0,
+     "live_spell": 12833,
+     "live": [
+      30691,
+      30692,
+      30693,
+      30694,
+      30695
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_cursed_blood_gauntlets_alb2",
+     "name": "Cursed Blood Gauntlets",
+     "package": "OfflineBountycraft",
+     "column": "SpellID1",
+     "ours": 0,
+     "live_spell": 12833,
+     "live": [
+      30691,
+      30692,
+      30693,
+      30694,
+      30695
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_cursed_blood_gauntlets_alb3",
+     "name": "Cursed Blood Gauntlets",
+     "package": "OfflineBountycraft",
+     "column": "SpellID1",
+     "ours": 0,
+     "live_spell": 12833,
+     "live": [
+      30691,
+      30692,
+      30693,
+      30694,
+      30695
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_cursed_blood_gauntlets_alb4",
+     "name": "Cursed Blood Gauntlets",
+     "package": "OfflineBountycraft",
+     "column": "SpellID1",
+     "ours": 0,
+     "live_spell": 12833,
+     "live": [
+      30691,
+      30692,
+      30693,
+      30694,
+      30695
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_cursed_blood_gauntlets_alb5",
+     "name": "Cursed Blood Gauntlets",
+     "package": "OfflineBountycraft",
+     "column": "SpellID1",
+     "ours": 0,
+     "live_spell": 12833,
+     "live": [
+      30691,
+      30692,
+      30693,
+      30694,
+      30695
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_cursed_blood_gauntlets_hib",
+     "name": "Cursed Blood Gauntlets",
+     "package": "OfflineBountycraft",
+     "column": "SpellID1",
+     "ours": 0,
+     "live_spell": 12833,
+     "live": [
+      30266
+     ],
+     "matched_by": [
+      "hibernia: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_cursed_blood_gauntlets_hib2",
+     "name": "Cursed Blood Gauntlets",
+     "package": "OfflineBountycraft",
+     "column": "SpellID1",
+     "ours": 0,
+     "live_spell": 12833,
+     "live": [
+      30233
+     ],
+     "matched_by": [
+      "hibernia: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_cursed_blood_gauntlets_hib3",
+     "name": "Cursed Blood Gauntlets",
+     "package": "OfflineBountycraft",
+     "column": "SpellID1",
+     "ours": 0,
+     "live_spell": 12833,
+     "live": [
+      30400
+     ],
+     "matched_by": [
+      "hibernia: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_cursed_blood_gauntlets_hib4",
+     "name": "Cursed Blood Gauntlets",
+     "package": "OfflineBountycraft",
+     "column": "SpellID1",
+     "ours": 0,
+     "live_spell": 12833,
+     "live": [
+      30474
+     ],
+     "matched_by": [
+      "hibernia: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_cursed_blood_gauntlets_mid",
+     "name": "Cursed Blood Gauntlets",
+     "package": "OfflineBountycraft",
+     "column": "SpellID1",
+     "ours": 0,
+     "live_spell": 12833,
+     "live": [
+      30924
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_cursed_blood_gauntlets_mid2",
+     "name": "Cursed Blood Gauntlets",
+     "package": "OfflineBountycraft",
+     "column": "SpellID1",
+     "ours": 0,
+     "live_spell": 12833,
+     "live": [
+      30925
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_cursed_blood_gauntlets_mid3",
+     "name": "Cursed Blood Gauntlets",
+     "package": "OfflineBountycraft",
+     "column": "SpellID1",
+     "ours": 0,
+     "live_spell": 12833,
+     "live": [
+      30926
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_cursed_blood_gauntlets_mid4",
+     "name": "Cursed Blood Gauntlets",
+     "package": "OfflineBountycraft",
+     "column": "SpellID1",
+     "ours": 0,
+     "live_spell": 12833,
+     "live": [
+      30927
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    }
+   ]
+  },
+  "13604": {
+   "why": "Illusion (Bountycraft caps: custom rows)",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_battled_cap_of_the_hallowed_alb",
+     "name": "Battled Cap of the Hallowed",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13604,
+     "live": [
+      64269
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_empowering_cap_of_the_hallowed_alb",
+     "name": "Empowering Cap of the Hallowed",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13604,
+     "live": [
+      64267
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_fierce_cap_of_the_hallowed_alb",
+     "name": "Fierce Cap of the Hallowed",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13604,
+     "live": [
+      64264
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_hardened_cap_of_the_hallowed_alb",
+     "name": "Hardened Cap of the Hallowed",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13604,
+     "live": [
+      64266
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_majestic_cap_of_the_hallowed_alb",
+     "name": "Majestic Cap of the Hallowed",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13604,
+     "live": [
+      64263
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_shimmering_cap_of_the_hallowed_alb",
+     "name": "Shimmering Cap of the Hallowed",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13604,
+     "live": [
+      64268
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_striking_cap_of_the_hallowed_alb",
+     "name": "Striking Cap of the Hallowed",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13604,
+     "live": [
+      64265
+     ],
+     "matched_by": [
+      "reference: exact name"
+     ]
+    }
+   ]
+  },
+  "13605": {
+   "why": "Illusion (Bountycraft steeples: custom rows)",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_feallan_steeple_of_the_arcane_mid",
+     "name": "Feallan Steeple of the Arcane",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13605,
+     "live": [
+      64306
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_feallan_steeple_of_the_brawler_mid",
+     "name": "Feallan Steeple of the Brawler",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13605,
+     "live": [
+      64304
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_feallan_steeple_of_the_mindful_mid",
+     "name": "Feallan Steeple of the Mindful",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13605,
+     "live": [
+      64307
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_feallan_steeple_of_the_revered_mid",
+     "name": "Feallan Steeple of the Revered",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13605,
+     "live": [
+      64301
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_feallan_steeple_of_the_sword_mid",
+     "name": "Feallan Steeple of the Sword",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13605,
+     "live": [
+      64300
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_feallan_steeple_of_the_tactful_mid",
+     "name": "Feallan Steeple of the Tactful",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13605,
+     "live": [
+      64303
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_feallan_steeple_of_the_unseen_mid",
+     "name": "Feallan Steeple of the Unseen",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13605,
+     "live": [
+      64305
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_feallan_studded_steeple_of_the_sword_mid",
+     "name": "Feallan Studded Steeple of the Sword",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13605,
+     "live": [
+      64302
+     ],
+     "matched_by": [
+      "midgard: name"
+     ]
+    }
+   ]
+  },
+  "13606": {
+   "why": "Illusion (Bountycraft mantles: custom rows)",
+   "rows_waiting": [
+    {
+     "Id_nb": "bounty_battled_mantle_of_samhain_hib",
+     "name": "Battled Mantle of Samhain",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13606,
+     "live": [
+      64262
+     ],
+     "matched_by": [
+      "hibernia: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_empowering_mantle_of_samhain_hib",
+     "name": "Empowering Mantle of Samhain",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13606,
+     "live": [
+      64260
+     ],
+     "matched_by": [
+      "hibernia: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_fierce_mantle_of_samhain_hib",
+     "name": "Fierce Mantle of Samhain",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13606,
+     "live": [
+      64261
+     ],
+     "matched_by": [
+      "hibernia: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_glittering_mantle_of_samhain_hib",
+     "name": "Glittering Mantle of Samhain",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13606,
+     "live": [
+      64259
+     ],
+     "matched_by": [
+      "hibernia: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_majestic_mantle_of_samhain_hib",
+     "name": "Majestic Mantle of Samhain",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13606,
+     "live": [
+      64257
+     ],
+     "matched_by": [
+      "hibernia: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_melodic_mantle_of_samhain_hib",
+     "name": "Melodic Mantle of Samhain",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13606,
+     "live": [
+      10999
+     ],
+     "matched_by": [
+      "hibernia: name"
+     ]
+    },
+    {
+     "Id_nb": "bounty_striking_mantle_of_samhain_hib",
+     "name": "Striking Mantle of Samhain",
+     "package": "OfflineBountycraft",
+     "column": "ProcSpellID1",
+     "ours": 0,
+     "live_spell": 13606,
+     "live": [
+      64258
+     ],
+     "matched_by": [
+      "hibernia: name"
+     ]
+    }
+   ]
+  },
+  "13631": {
+   "why": "Honor of the Realm: +10% RP / BP \"Reward Bonus\". No reward-bonus handler",
+   "rows_waiting": [
+    {
+     "Id_nb": "lv62402",
+     "name": "Badge of Honor",
+     "package": "DR live items 2026-11-13 accessories",
+     "column": "SpellID",
+     "ours": 0,
+     "live_spell": 13631,
+     "live": [
+      62402
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    }
+   ]
+  },
+  "13780": {
+   "why": "Mordant Strike: \"Armor wither\", 20 s, range 500, no amount. The ArmorReducingEffectiveness handler exists (AF + absorb debuff by Value) but live gives no value to put in it",
+   "rows_waiting": [
+    {
+     "Id_nb": "Arcanium_Astral_Mordant_Bardiche",
+     "name": "Arcanium Astral Mordant Bardiche",
+     "package": null,
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 13780,
+     "live": [
+      37411
+     ],
+     "matched_by": [
+      "albion: name without the ToA material prefix"
+     ]
+    },
+    {
+     "Id_nb": "lv37410",
+     "name": "Astral Mordant Lucerne Hammer",
+     "package": "DR live items 2026-11-13 weapons",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 13780,
+     "live": [
+      37410
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    },
+    {
+     "Id_nb": "lv37412",
+     "name": "Astral Mordant Partisan",
+     "package": "DR live items 2026-11-13 weapons",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 13780,
+     "live": [
+      37412
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    },
+    {
+     "Id_nb": "lv37440",
+     "name": "Astral Mordant Battleaxe",
+     "package": "DR live items 2026-11-13 weapons",
+     "column": "ProcSpellID",
+     "ours": 0,
+     "live_spell": 13780,
+     "live": [
+      37440
+     ],
+     "matched_by": [
+      "lv id"
+     ]
+    }
+   ]
+  }
+ },
+ "A_built_but_row_left": {},
+ "B_item_columns_set": [
+  {
+   "Id_nb": "lvgg35286",
+   "name": "Anvil of Ice",
+   "position": 1,
+   "trigger": "proc",
+   "delve": "Function: direct damage | Damages the target. | Damage: 204 | Target: Targeted | Range: 1350 | Power cost: 28 | Casting time: instant | Damage: Cold",
+   "candidates": [
+    1821
+   ],
+   "live_spell": 1821,
+   "gg_name": "Deals 204 cold damage to the target.",
+   "official_names": [
+    "Cold DD 7"
+   ],
+   "set": {
+    "ProcSpellID": 801821
+   },
+   "spell_row": "Direct Damage (1821) / DirectDamage"
+  },
+  {
+   "Id_nb": "lvgg35287",
+   "name": "Anvil of Ice",
+   "position": 1,
+   "trigger": "proc",
+   "delve": "Function: direct damage | Damages the target. | Damage: 204 | Target: Targeted | Range: 1350 | Power cost: 28 | Casting time: instant | Damage: Cold",
+   "candidates": [
+    1821
+   ],
+   "live_spell": 1821,
+   "gg_name": "Deals 204 cold damage to the target.",
+   "official_names": [
+    "Cold DD 7"
+   ],
+   "set": {
+    "ProcSpellID": 801821
+   },
+   "spell_row": "Direct Damage (1821) / DirectDamage"
+  },
+  {
+   "Id_nb": "lvgg35288",
+   "name": "Anvil of Ice",
+   "position": 1,
+   "trigger": "proc",
+   "delve": "Function: direct damage | Damages the target. | Damage: 204 | Target: Targeted | Range: 1350 | Power cost: 28 | Casting time: instant | Damage: Cold",
+   "candidates": [
+    1821
+   ],
+   "live_spell": 1821,
+   "gg_name": "Deals 204 cold damage to the target.",
+   "official_names": [
+    "Cold DD 7"
+   ],
+   "set": {
+    "ProcSpellID": 801821
+   },
+   "spell_row": "Direct Damage (1821) / DirectDamage"
+  },
+  {
+   "Id_nb": "lvgg35289",
+   "name": "Icewind",
+   "position": 1,
+   "trigger": "proc",
+   "delve": "Function: disease | Inflicts a wasting disease on the target that slows it, weakens it, and inhibits heal spells. | Target: Targeted | Range: 1500 | Duration: 10 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    3425
+   ],
+   "live_spell": 3425,
+   "gg_name": "Diseases the target for 10 seconds: slowed, weakened and heals inhibited.",
+   "official_names": [
+    "Infernal Disease"
+   ],
+   "set": {
+    "ProcSpellID": 803425
+   },
+   "spell_row": "Disease (3425) / Disease"
+  },
+  {
+   "Id_nb": "lvgg35291",
+   "name": "Wintertime",
+   "position": 1,
+   "trigger": "use",
+   "delve": "(Function: Arrogance | You gain a 10% immunity to melee damage and a 50 bonus to all stats with no subsequent penalty. | Level: 50 | Duration: 30 seconds)",
+   "candidates": [
+    3407
+   ],
+   "live_spell": 3407,
+   "gg_name": "Arrogance: 10% immunity to melee damage and +50 to all stats for 30 seconds, no penalty after.",
+   "official_names": [
+    "Dark Gift"
+   ],
+   "set": {
+    "SpellID": 803407,
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 720
+   },
+   "spell_row": "Arrogance (3407) / ArtifactAllStats"
+  },
+  {
+   "Id_nb": "lvgg35292",
+   "name": "Frost",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 300 | Duration: 30 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    2340
+   ],
+   "live_spell": 2340,
+   "gg_name": "Reduces the target's absorption (ABS) by 15% for 30 seconds.",
+   "official_names": [
+    "Armor Dampen"
+   ],
+   "set": {
+    "ProcSpellID1": 802340
+   },
+   "spell_row": "Melee Absorption Debuff (2340) / ArmorAbsorptionDebuff"
+  },
+  {
+   "Id_nb": "lvgg35294",
+   "name": "Frost",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 300 | Duration: 30 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    2340
+   ],
+   "live_spell": 2340,
+   "gg_name": "Reduces the target's absorption (ABS) by 15% for 30 seconds.",
+   "official_names": [
+    "Armor Dampen"
+   ],
+   "set": {
+    "ProcSpellID1": 802340
+   },
+   "spell_row": "Melee Absorption Debuff (2340) / ArmorAbsorptionDebuff"
+  },
+  {
+   "Id_nb": "lvgg35296",
+   "name": "Icewind",
+   "position": 1,
+   "trigger": "proc",
+   "delve": "Function: disease | Inflicts a wasting disease on the target that slows it, weakens it, and inhibits heal spells. | Target: Targeted | Range: 1500 | Duration: 10 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    3425
+   ],
+   "live_spell": 3425,
+   "gg_name": "Diseases the target for 10 seconds: slowed, weakened and heals inhibited.",
+   "official_names": [
+    "Infernal Disease"
+   ],
+   "set": {
+    "ProcSpellID": 803425
+   },
+   "spell_row": "Disease (3425) / Disease"
+  },
+  {
+   "Id_nb": "lvgg35679",
+   "name": "Ghostly Pole",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: direct damage | Damages the target. | Damage: 150 | Target: Targeted | Range: 1500 | Power cost: 28 | Casting time: 3.0 sec | Damage: Essence",
+   "candidates": [
+    13796
+   ],
+   "live_spell": 13796,
+   "gg_name": "Astral DD Proc 8",
+   "official_names": [
+    "Astral DD Proc 8"
+   ],
+   "set": {
+    "ProcSpellID1": 813796
+   },
+   "spell_row": "Astral DD Proc 8 / DirectDamage"
+  },
+  {
+   "Id_nb": "lvgg35681",
+   "name": "Ghostly Celtic Spear",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: direct damage | Damages the target. | Damage: 150 | Target: Targeted | Range: 1500 | Power cost: 28 | Casting time: 3.0 sec | Damage: Essence",
+   "candidates": [
+    13796
+   ],
+   "live_spell": 13796,
+   "gg_name": "Astral DD Proc 8",
+   "official_names": [
+    "Astral DD Proc 8"
+   ],
+   "set": {
+    "ProcSpellID1": 813796
+   },
+   "spell_row": "Astral DD Proc 8 / DirectDamage"
+  },
+  {
+   "Id_nb": "lvgg38469",
+   "name": "Forged Starlight Rapier",
+   "position": 1,
+   "trigger": "proc",
+   "delve": "Function: shield debuff | Lowers the target's Armor Factor (AF), resulting in worse protection against some forms of attack. | Value: 100 | Target: Targeted | Range: 500 | Duration: 30 sec | Casting time: 2.0 sec | Damage: Spirit",
+   "candidates": [
+    14871
+   ],
+   "live_spell": 14871,
+   "gg_name": "Lowers the target's armor factor by 100 for 30 seconds.",
+   "official_names": [
+    "Wither Defenses"
+   ],
+   "set": {
+    "ProcSpellID": 814871
+   },
+   "spell_row": "Wither Defenses / ArmorFactorDebuff"
+  },
+  {
+   "Id_nb": "lvgg38470",
+   "name": "Forged Starlight Falchion",
+   "position": 1,
+   "trigger": "proc",
+   "delve": "Function: attack speed decrease | Target's attacks are slower for the spell's duration. | Value: 40% | Target: Targeted | Range: 1500 | Duration: 1:00 min | Casting time: instant | Recast time: 5 sec | Damage: Heat",
+   "candidates": [
+    10180
+   ],
+   "live_spell": 10180,
+   "gg_name": "Slows the target's attacks by 40% for 1 minute.",
+   "official_names": [
+    "Languishing"
+   ],
+   "set": {
+    "ProcSpellID": 810180
+   },
+   "spell_row": "Attack Speed Decrease (10180) / CombatSpeedDebuff"
+  },
+  {
+   "Id_nb": "lvgg38471",
+   "name": "Forged Starlight Dagger",
+   "position": 1,
+   "trigger": "proc",
+   "delve": "(15% Accuracy bonus granted to the player for landing all melee attacks. | Duration: 30 seconds)",
+   "candidates": [
+    3406
+   ],
+   "live_spell": 3406,
+   "gg_name": "Raises your melee accuracy by 15% for 30 seconds.",
+   "official_names": [
+    "Infernal Accuracy"
+   ],
+   "set": {
+    "ProcSpellID": 803406
+   },
+   "spell_row": "Tohitbuff (3406) / ToHitBuff"
+  },
+  {
+   "Id_nb": "lvgg38472",
+   "name": "Forged Starlight Cinquedea",
+   "position": 1,
+   "trigger": "proc",
+   "delve": "(15% Accuracy bonus granted to the player for landing all melee attacks. | Duration: 30 seconds)",
+   "candidates": [
+    3406
+   ],
+   "live_spell": 3406,
+   "gg_name": "Raises your melee accuracy by 15% for 30 seconds.",
+   "official_names": [
+    "Infernal Accuracy"
+   ],
+   "set": {
+    "ProcSpellID": 803406
+   },
+   "spell_row": "Tohitbuff (3406) / ToHitBuff"
+  },
+  {
+   "Id_nb": "lvgg38473",
+   "name": "Forged Starlight Royal Scimitar",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 300 | Duration: 30 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    2340
+   ],
+   "live_spell": 2340,
+   "gg_name": "Reduces the target's absorption (ABS) by 15% for 30 seconds.",
+   "official_names": [
+    "Armor Dampen"
+   ],
+   "set": {
+    "ProcSpellID1": 802340
+   },
+   "spell_row": "Melee Absorption Debuff (2340) / ArmorAbsorptionDebuff"
+  },
+  {
+   "Id_nb": "lvgg38474",
+   "name": "Forged Starlight Flanged Mace",
+   "position": 1,
+   "trigger": "proc",
+   "delve": "Function: Effectiveness debuff | Target's combat effectiveness is reduced. | Target: Targeted | Range: 2500 | Duration: 10 sec | Casting time: instant | Damage: Essence",
+   "candidates": [
+    9638
+   ],
+   "live_spell": 9638,
+   "gg_name": "Lowers the target's combat effectiveness for 10 seconds.",
+   "official_names": [
+    "Swarm of Insects"
+   ],
+   "set": {
+    "ProcSpellID": 809638
+   },
+   "spell_row": "Swarm of Insects / VampiirEffectivenessDeBuff"
+  },
+  {
+   "Id_nb": "lvgg38475",
+   "name": "Forged Starlight Mace",
+   "position": 1,
+   "trigger": "proc",
+   "delve": "(15% Accuracy bonus granted to the player for landing all melee attacks. | Duration: 30 seconds)",
+   "candidates": [
+    3406
+   ],
+   "live_spell": 3406,
+   "gg_name": "Raises your melee accuracy by 15% for 30 seconds.",
+   "official_names": [
+    "Infernal Accuracy"
+   ],
+   "set": {
+    "ProcSpellID": 803406
+   },
+   "spell_row": "Tohitbuff (3406) / ToHitBuff"
+  },
+  {
+   "Id_nb": "lvgg38476",
+   "name": "Forged Starlight Great Pick",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 300 | Duration: 30 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    2340
+   ],
+   "live_spell": 2340,
+   "gg_name": "Reduces the target's absorption (ABS) by 15% for 30 seconds.",
+   "official_names": [
+    "Armor Dampen"
+   ],
+   "set": {
+    "ProcSpellID1": 802340
+   },
+   "spell_row": "Melee Absorption Debuff (2340) / ArmorAbsorptionDebuff"
+  },
+  {
+   "Id_nb": "lvgg38477",
+   "name": "Forged Starlight Coffin Hammer",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 300 | Duration: 30 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    2340
+   ],
+   "live_spell": 2340,
+   "gg_name": "Reduces the target's absorption (ABS) by 15% for 30 seconds.",
+   "official_names": [
+    "Armor Dampen"
+   ],
+   "set": {
+    "ProcSpellID1": 802340
+   },
+   "spell_row": "Melee Absorption Debuff (2340) / ArmorAbsorptionDebuff"
+  },
+  {
+   "Id_nb": "lvgg38478",
+   "name": "Forged Starlight Glaive",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 300 | Duration: 30 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    2340
+   ],
+   "live_spell": 2340,
+   "gg_name": "Reduces the target's absorption (ABS) by 15% for 30 seconds.",
+   "official_names": [
+    "Armor Dampen"
+   ],
+   "set": {
+    "ProcSpellID1": 802340
+   },
+   "spell_row": "Melee Absorption Debuff (2340) / ArmorAbsorptionDebuff"
+  },
+  {
+   "Id_nb": "lvgg38480",
+   "name": "Forged Starlight Military Fork",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 300 | Duration: 30 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    2340
+   ],
+   "live_spell": 2340,
+   "gg_name": "Reduces the target's absorption (ABS) by 15% for 30 seconds.",
+   "official_names": [
+    "Armor Dampen"
+   ],
+   "set": {
+    "ProcSpellID1": 802340
+   },
+   "spell_row": "Melee Absorption Debuff (2340) / ArmorAbsorptionDebuff"
+  },
+  {
+   "Id_nb": "lvgg38481",
+   "name": "Forged Starlight Tall Hammer",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 300 | Duration: 30 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    2340
+   ],
+   "live_spell": 2340,
+   "gg_name": "Reduces the target's absorption (ABS) by 15% for 30 seconds.",
+   "official_names": [
+    "Armor Dampen"
+   ],
+   "set": {
+    "ProcSpellID1": 802340
+   },
+   "spell_row": "Melee Absorption Debuff (2340) / ArmorAbsorptionDebuff"
+  },
+  {
+   "Id_nb": "lvgg38482",
+   "name": "Forged Starlight Quarterstaff",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 300 | Duration: 30 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    2340
+   ],
+   "live_spell": 2340,
+   "gg_name": "Reduces the target's absorption (ABS) by 15% for 30 seconds.",
+   "official_names": [
+    "Armor Dampen"
+   ],
+   "set": {
+    "ProcSpellID1": 802340
+   },
+   "spell_row": "Melee Absorption Debuff (2340) / ArmorAbsorptionDebuff"
+  },
+  {
+   "Id_nb": "lvgg38488",
+   "name": "Forged Starlight Fist Wrap",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 300 | Duration: 30 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    2340
+   ],
+   "live_spell": 2340,
+   "gg_name": "Reduces the target's absorption (ABS) by 15% for 30 seconds.",
+   "official_names": [
+    "Armor Dampen"
+   ],
+   "set": {
+    "ProcSpellID1": 802340
+   },
+   "spell_row": "Melee Absorption Debuff (2340) / ArmorAbsorptionDebuff"
+  },
+  {
+   "Id_nb": "lvgg38833",
+   "name": "Worked Starlight Great Hammer",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 300 | Duration: 30 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    2340
+   ],
+   "live_spell": 2340,
+   "gg_name": "Reduces the target's absorption (ABS) by 15% for 30 seconds.",
+   "official_names": [
+    "Armor Dampen"
+   ],
+   "set": {
+    "ProcSpellID1": 802340
+   },
+   "spell_row": "Melee Absorption Debuff (2340) / ArmorAbsorptionDebuff"
+  },
+  {
+   "Id_nb": "lvgg38834",
+   "name": "Worked Starlight Great Sword",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 300 | Duration: 30 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    2340
+   ],
+   "live_spell": 2340,
+   "gg_name": "Reduces the target's absorption (ABS) by 15% for 30 seconds.",
+   "official_names": [
+    "Armor Dampen"
+   ],
+   "set": {
+    "ProcSpellID1": 802340
+   },
+   "spell_row": "Melee Absorption Debuff (2340) / ArmorAbsorptionDebuff"
+  },
+  {
+   "Id_nb": "lvgg38836",
+   "name": "Worked Starlight Fang",
+   "position": 1,
+   "trigger": "proc",
+   "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 300 | Duration: 30 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    2340
+   ],
+   "live_spell": 2340,
+   "gg_name": "Reduces the target's absorption (ABS) by 15% for 30 seconds.",
+   "official_names": [
+    "Armor Dampen"
+   ],
+   "set": {
+    "ProcSpellID": 802340
+   },
+   "spell_row": "Melee Absorption Debuff (2340) / ArmorAbsorptionDebuff"
+  },
+  {
+   "Id_nb": "lvgg38837",
+   "name": "Worked Starlight Claw",
+   "position": 1,
+   "trigger": "proc",
+   "delve": "Function: disease | Inflicts a wasting disease on the target that slows it, weakens it, and inhibits heal spells. | Target: Targeted | Range: 1000 | Duration: 20 sec | Casting time: 2.0 sec | Damage: Essence",
+   "candidates": [
+    9720
+   ],
+   "live_spell": 9720,
+   "gg_name": "Diseases the target for 20 seconds: slowed, weakened and heals inhibited.",
+   "official_names": [
+    "Mephitic Cloud"
+   ],
+   "set": {
+    "ProcSpellID": 809720
+   },
+   "spell_row": "Mephitic Cloud / Disease"
+  },
+  {
+   "Id_nb": "lvgg38837",
+   "name": "Worked Starlight Claw",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: direct damage | Damages the target. | Damage: 150 | Target: Targeted | Range: 1500 | Power cost: 28 | Casting time: 3.0 sec | Damage: Essence",
+   "candidates": [
+    13796
+   ],
+   "live_spell": 13796,
+   "gg_name": "Deals 150 essence damage to the target.",
+   "official_names": [
+    "Astral DD Proc 8"
+   ],
+   "set": {
+    "ProcSpellID1": 813796
+   },
+   "spell_row": "Astral DD Proc 8 / DirectDamage"
+  },
+  {
+   "Id_nb": "lvgg38839",
+   "name": "Worked Starlight Spear",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: Skill buff | Raises the target's ability in a given skill. | Skill raised: Spear | Bonus: 10% | Target: Self | Duration: 1:00 min | Casting time: instant",
+   "candidates": [
+    3386
+   ],
+   "live_spell": 3386,
+   "gg_name": "Raises your Spear skill by 10% for 1 minute.",
+   "official_names": [
+    "Abyssal Skill (Spear)"
+   ],
+   "set": {
+    "ProcSpellID1": 803386
+   },
+   "spell_row": "Skill Buff (3386) / SpecSkillBuff"
+  },
+  {
+   "Id_nb": "lvgg38847",
+   "name": "Greater Stardrop",
+   "position": 1,
+   "trigger": "use",
+   "delve": "Function: dmg-over-time | Inflicts damage to the target repeatedly over a given time period. | Damage per tick: 64 | Target: Targeted | Range: 300 | Duration: 20 sec | Frequency: 4.0 sec | Casting time: instant | Damage: Energy",
+   "candidates": [
+    3828
+   ],
+   "live_spell": 3828,
+   "gg_name": "Warrior's Bane",
+   "official_names": [
+    "Warrior's Bane"
+   ],
+   "set": {
+    "SpellID": 803828,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   },
+   "spell_row": "Dmg-Over-Time (3828) / DamageOverTime"
+  },
+  {
+   "Id_nb": "lvgg38849",
+   "name": "Woven Starlight Longsword",
+   "position": 1,
+   "trigger": "proc",
+   "delve": "Function: attack speed decrease | Target's attacks are slower for the spell's duration. | Value: 40% | Target: Targeted | Range: 1500 | Duration: 1:00 min | Casting time: instant | Recast time: 5 sec | Damage: Heat",
+   "candidates": [
+    10180
+   ],
+   "live_spell": 10180,
+   "gg_name": "Slows the target's attacks by 40% for 1 minute.",
+   "official_names": [
+    "Languishing"
+   ],
+   "set": {
+    "ProcSpellID": 810180
+   },
+   "spell_row": "Attack Speed Decrease (10180) / CombatSpeedDebuff"
+  },
+  {
+   "Id_nb": "lvgg38850",
+   "name": "Woven Starlight Short Blade",
+   "position": 1,
+   "trigger": "proc",
+   "delve": "(15% Accuracy bonus granted to the player for landing all melee attacks. | Duration: 30 seconds)",
+   "candidates": [
+    3406
+   ],
+   "live_spell": 3406,
+   "gg_name": "Raises your melee accuracy by 15% for 30 seconds.",
+   "official_names": [
+    "Infernal Accuracy"
+   ],
+   "set": {
+    "ProcSpellID": 803406
+   },
+   "spell_row": "Tohitbuff (3406) / ToHitBuff"
+  },
+  {
+   "Id_nb": "lvgg38851",
+   "name": "Woven Starlight Great Blade",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 300 | Duration: 30 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    2340
+   ],
+   "live_spell": 2340,
+   "gg_name": "Reduces the target's absorption (ABS) by 15% for 30 seconds.",
+   "official_names": [
+    "Armor Dampen"
+   ],
+   "set": {
+    "ProcSpellID1": 802340
+   },
+   "spell_row": "Melee Absorption Debuff (2340) / ArmorAbsorptionDebuff"
+  },
+  {
+   "Id_nb": "lvgg38853",
+   "name": "Woven Starlight Great Club",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 300 | Duration: 30 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    2340
+   ],
+   "live_spell": 2340,
+   "gg_name": "Reduces the target's absorption (ABS) by 15% for 30 seconds.",
+   "official_names": [
+    "Armor Dampen"
+   ],
+   "set": {
+    "ProcSpellID1": 802340
+   },
+   "spell_row": "Melee Absorption Debuff (2340) / ArmorAbsorptionDebuff"
+  },
+  {
+   "Id_nb": "lvgg38854",
+   "name": "Woven Starlight Club",
+   "position": 1,
+   "trigger": "proc",
+   "delve": "Function: Effectiveness debuff | Target's combat effectiveness is reduced. | Target: Targeted | Range: 2500 | Duration: 10 sec | Casting time: instant | Damage: Essence",
+   "candidates": [
+    9638
+   ],
+   "live_spell": 9638,
+   "gg_name": "Lowers the target's combat effectiveness for 10 seconds.",
+   "official_names": [
+    "Swarm of Insects"
+   ],
+   "set": {
+    "ProcSpellID": 809638
+   },
+   "spell_row": "Swarm of Insects / VampiirEffectivenessDeBuff"
+  },
+  {
+   "Id_nb": "lvgg38855",
+   "name": "Woven Starlight Mallet",
+   "position": 1,
+   "trigger": "proc",
+   "delve": "(15% Accuracy bonus granted to the player for landing all melee attacks. | Duration: 30 seconds)",
+   "candidates": [
+    3406
+   ],
+   "live_spell": 3406,
+   "gg_name": "Raises your melee accuracy by 15% for 30 seconds.",
+   "official_names": [
+    "Infernal Accuracy"
+   ],
+   "set": {
+    "ProcSpellID": 803406
+   },
+   "spell_row": "Tohitbuff (3406) / ToHitBuff"
+  },
+  {
+   "Id_nb": "lvgg38856",
+   "name": "Woven Starlight Scythe",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 300 | Duration: 30 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    2340
+   ],
+   "live_spell": 2340,
+   "gg_name": "Reduces the target's absorption (ABS) by 15% for 30 seconds.",
+   "official_names": [
+    "Armor Dampen"
+   ],
+   "set": {
+    "ProcSpellID1": 802340
+   },
+   "spell_row": "Melee Absorption Debuff (2340) / ArmorAbsorptionDebuff"
+  },
+  {
+   "Id_nb": "lvgg38857",
+   "name": "Woven Starlight Adze",
+   "position": 1,
+   "trigger": "proc",
+   "delve": "Function: shield debuff | Lowers the target's Armor Factor (AF), resulting in worse protection against some forms of attack. | Value: 100 | Target: Targeted | Range: 500 | Duration: 30 sec | Casting time: 2.0 sec | Damage: Spirit",
+   "candidates": [
+    14871
+   ],
+   "live_spell": 14871,
+   "gg_name": "Lowers the target's armor factor by 100 for 30 seconds.",
+   "official_names": [
+    "Wither Defenses"
+   ],
+   "set": {
+    "ProcSpellID": 814871
+   },
+   "spell_row": "Wither Defenses / ArmorFactorDebuff"
+  },
+  {
+   "Id_nb": "lvgg38858",
+   "name": "Woven Starlight Small Adze",
+   "position": 1,
+   "trigger": "proc",
+   "delve": "(15% Accuracy bonus granted to the player for landing all melee attacks. | Duration: 30 seconds)",
+   "candidates": [
+    3406
+   ],
+   "live_spell": 3406,
+   "gg_name": "Raises your melee accuracy by 15% for 30 seconds.",
+   "official_names": [
+    "Infernal Accuracy"
+   ],
+   "set": {
+    "ProcSpellID": 803406
+   },
+   "spell_row": "Tohitbuff (3406) / ToHitBuff"
+  },
+  {
+   "Id_nb": "lvgg38862",
+   "name": "Woven Starlight Fist Wrap",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 300 | Duration: 30 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    2340
+   ],
+   "live_spell": 2340,
+   "gg_name": "Reduces the target's absorption (ABS) by 15% for 30 seconds.",
+   "official_names": [
+    "Armor Dampen"
+   ],
+   "set": {
+    "ProcSpellID1": 802340
+   },
+   "spell_row": "Melee Absorption Debuff (2340) / ArmorAbsorptionDebuff"
+  },
+  {
+   "Id_nb": "lvgg38877",
+   "name": "Dark Hallowed Staff",
+   "position": 1,
+   "trigger": "use",
+   "delve": "Function: cure mesmerize | All mesmerization effects are removed from the target. | Target: Realm | Range: 1500 | Casting time: 3.0 sec | Radius: 150",
+   "candidates": [
+    9735
+   ],
+   "live_spell": 9735,
+   "gg_name": "Removes all mesmerize effects from the realm target and anyone within 150 units. Requires Liberate Spirits.",
+   "official_names": [
+    "Liberate Spirits"
+   ],
+   "set": {
+    "SpellID": 809735,
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 720
+   },
+   "spell_row": "Morning Light / CureMezz"
+  },
+  {
+   "Id_nb": "lvgg38878",
+   "name": "Dark Hallowed Bow",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: direct damage | Damages the target. | Damage: 150 | Target: Targeted | Range: 1500 | Power cost: 28 | Casting time: 3.0 sec | Damage: Essence",
+   "candidates": [
+    13796
+   ],
+   "live_spell": 13796,
+   "gg_name": "Deals 150 essence damage to the target.",
+   "official_names": [
+    "Astral DD Proc 8"
+   ],
+   "set": {
+    "ProcSpellID1": 813796
+   },
+   "spell_row": "Astral DD Proc 8 / DirectDamage"
+  },
+  {
+   "Id_nb": "lvgg38879",
+   "name": "Dark Hallowed Ripper",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: disease | Inflicts a wasting disease on the target that slows it, weakens it, and inhibits heal spells. | Target: Targeted | Range: 1500 | Duration: 10 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    3425
+   ],
+   "live_spell": 3425,
+   "gg_name": "Diseases the target for 10 seconds: slowed, weakened and heals inhibited.",
+   "official_names": [
+    "Infernal Disease"
+   ],
+   "set": {
+    "ProcSpellID1": 803425
+   },
+   "spell_row": "Disease (3425) / Disease"
+  },
+  {
+   "Id_nb": "lvgg38880",
+   "name": "Dark Hallowed Axe",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: disease | Inflicts a wasting disease on the target that slows it, weakens it, and inhibits heal spells. | Target: Targeted | Range: 1500 | Duration: 10 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    3425
+   ],
+   "live_spell": 3425,
+   "gg_name": "Diseases the target for 10 seconds: slowed, weakened and heals inhibited.",
+   "official_names": [
+    "Infernal Disease"
+   ],
+   "set": {
+    "ProcSpellID1": 803425
+   },
+   "spell_row": "Disease (3425) / Disease"
+  },
+  {
+   "Id_nb": "lvgg38881",
+   "name": "Dark Hallowed Blade",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: disease | Inflicts a wasting disease on the target that slows it, weakens it, and inhibits heal spells. | Target: Targeted | Range: 1500 | Duration: 10 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    3425
+   ],
+   "live_spell": 3425,
+   "gg_name": "Diseases the target for 10 seconds: slowed, weakened and heals inhibited.",
+   "official_names": [
+    "Infernal Disease"
+   ],
+   "set": {
+    "ProcSpellID1": 803425
+   },
+   "spell_row": "Disease (3425) / Disease"
+  },
+  {
+   "Id_nb": "lvgg38956",
+   "name": "Aegis of Dominion",
+   "position": 2,
+   "trigger": "reactive",
+   "delve": "Function: style damage shield | Reduces the amount of damage the target takes from melee combat styles. | Value: 30% | Target: Self | Duration: 10 sec | Casting time: instant",
+   "candidates": [
+    7710
+   ],
+   "live_spell": 7710,
+   "gg_name": "Forbidden Barrier",
+   "official_names": [
+    "Forbidden Barrier"
+   ],
+   "set": {
+    "ProcSpellID1": 807710
+   },
+   "spell_row": "Style Damage Shield (7710) / StyleAbsorbBuff"
+  },
+  {
+   "Id_nb": "lvgg38958",
+   "name": "Vanguard Shield of Dominion",
+   "position": 1,
+   "trigger": "proc",
+   "delve": "Function: disease | Inflicts a wasting disease on the target that slows it, weakens it, and inhibits heal spells. | Target: Targeted | Range: 1500 | Duration: 20 sec | Casting time: 2.0 sec | Damage: Body",
+   "candidates": [
+    1899
+   ],
+   "live_spell": 1899,
+   "gg_name": "Lingering Disease",
+   "official_names": [
+    "Lingering Disease"
+   ],
+   "set": {
+    "ProcSpellID": 801899
+   },
+   "spell_row": "Lingering Disease / Disease"
+  },
+  {
+   "Id_nb": "lvgg38959",
+   "name": "Bulwark of Dominion",
+   "position": 2,
+   "trigger": "use",
+   "delve": "Function: Arcane Leadership | Target has improved spell range and ability to penetrate spell resists while within range of this aura. | Bonus: 5% | Target: Realm | Duration: 6 sec | Frequency: 5.0 sec | Casting time: instant | Radius: 1000",
+   "candidates": [
+    8751
+   ],
+   "live_spell": 8751,
+   "gg_name": "Aura of Magic Power",
+   "official_names": [
+    "Aura of Magic Power"
+   ],
+   "set": {
+    "SpellID1": 808751,
+    "Charges1": -1,
+    "MaxCharges1": -1,
+    "CanUseEvery": 900
+   },
+   "spell_row": "Arcane Leadership (8751) / PowerRegenBuff"
+  },
+  {
+   "Id_nb": "lvgg39114",
+   "name": "Dark Hallowed Ravager",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 300 | Duration: 30 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    2340
+   ],
+   "live_spell": 2340,
+   "gg_name": "Reduces the target's absorption (ABS) by 15% for 30 seconds.",
+   "official_names": [
+    "Armor Dampen"
+   ],
+   "set": {
+    "ProcSpellID1": 802340
+   },
+   "spell_row": "Melee Absorption Debuff (2340) / ArmorAbsorptionDebuff"
+  },
+  {
+   "Id_nb": "lvgg39179",
+   "name": "Dark Hallowed Punisher",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 300 | Duration: 30 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    2340
+   ],
+   "live_spell": 2340,
+   "gg_name": "Reduces the target's absorption (ABS) by 15% for 30 seconds.",
+   "official_names": [
+    "Armor Dampen"
+   ],
+   "set": {
+    "ProcSpellID1": 802340
+   },
+   "spell_row": "Melee Absorption Debuff (2340) / ArmorAbsorptionDebuff"
+  },
+  {
+   "Id_nb": "lvgg39195",
+   "name": "25th Anniversary Cloak of Might",
+   "position": 1,
+   "trigger": "use",
+   "delve": "Function: defensive proc | Target: Self | Duration: 7:00 min | Casting time: instant | Sub-spell: | Adds a shield to the recipient which will temporarily absorb some of the damage type specified. | Absorption: 100% | Value: 150 | Target: Self | Duration: 45 sec | Casting time: instant",
+   "candidates": [
+    3657
+   ],
+   "live_spell": 3657,
+   "gg_name": "Adds a shield to the recipient which absorbs 100% of damage, up to 150, for 45 seconds.",
+   "official_names": [
+    "Otherworldly Skin"
+   ],
+   "set": {
+    "SpellID": 803657,
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 600
+   },
+   "spell_row": "Defensive Proc (3657) / DefensiveProc"
+  },
+  {
+   "Id_nb": "lvgg39198",
+   "name": "25th Anniversary Cloak of Subterfuge",
+   "position": 1,
+   "trigger": "use",
+   "delve": "Function: defensive proc | Target: Self | Duration: 7:00 min | Casting time: instant | Sub-spell: | Adds a shield to the recipient which will temporarily absorb some of the damage type specified. | Absorption: 100% | Value: 150 | Target: Self | Duration: 45 sec | Casting time: instant",
+   "candidates": [
+    3657
+   ],
+   "live_spell": 3657,
+   "gg_name": "Adds a shield to the recipient which absorbs 100% of damage, up to 150, for 45 seconds.",
+   "official_names": [
+    "Otherworldly Skin"
+   ],
+   "set": {
+    "SpellID": 803657,
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 600
+   },
+   "spell_row": "Defensive Proc (3657) / DefensiveProc"
+  },
+  {
+   "Id_nb": "lvgg39309",
+   "name": "Dark Hallowed Ravager",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 300 | Duration: 30 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    2340
+   ],
+   "live_spell": 2340,
+   "gg_name": "Reduces the target's absorption (ABS) by 15% for 30 seconds.",
+   "official_names": [
+    "Armor Dampen"
+   ],
+   "set": {
+    "ProcSpellID1": 802340
+   },
+   "spell_row": "Melee Absorption Debuff (2340) / ArmorAbsorptionDebuff"
+  },
+  {
+   "Id_nb": "lvgg39397",
+   "name": "Dark Hallowed Ravager",
+   "position": 2,
+   "trigger": "proc",
+   "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 300 | Duration: 30 sec | Casting time: instant | Damage: Body",
+   "candidates": [
+    2340
+   ],
+   "live_spell": 2340,
+   "gg_name": "Reduces the target's absorption (ABS) by 15% for 30 seconds.",
+   "official_names": [
+    "Armor Dampen"
+   ],
+   "set": {
+    "ProcSpellID1": 802340
+   },
+   "spell_row": "Melee Absorption Debuff (2340) / ArmorAbsorptionDebuff"
+  },
+  {
+   "Id_nb": "lvgg39561",
+   "name": "25th Anniversary Cloak of Might",
+   "position": 1,
+   "trigger": "use",
+   "delve": "Function: defensive proc | Target: Self | Duration: 7:00 min | Casting time: instant | Sub-spell: | Adds a shield to the recipient which will temporarily absorb some of the damage type specified. | Absorption: 100% | Value: 150 | Target: Self | Duration: 45 sec | Casting time: instant",
+   "candidates": [
+    3657
+   ],
+   "live_spell": 3657,
+   "gg_name": "Adds a shield to the recipient which absorbs 100% of damage, up to 150, for 45 seconds.",
+   "official_names": [
+    "Otherworldly Skin"
+   ],
+   "set": {
+    "SpellID": 803657,
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 600
+   },
+   "spell_row": "Defensive Proc (3657) / DefensiveProc"
+  },
+  {
+   "Id_nb": "lvgg39564",
+   "name": "25th Anniversary Cloak of Subterfuge",
+   "position": 1,
+   "trigger": "use",
+   "delve": "Function: defensive proc | Target: Self | Duration: 7:00 min | Casting time: instant | Sub-spell: | Adds a shield to the recipient which will temporarily absorb some of the damage type specified. | Absorption: 100% | Value: 150 | Target: Self | Duration: 45 sec | Casting time: instant",
+   "candidates": [
+    3657
+   ],
+   "live_spell": 3657,
+   "gg_name": "Adds a shield to the recipient which absorbs 100% of damage, up to 150, for 45 seconds.",
+   "official_names": [
+    "Otherworldly Skin"
+   ],
+   "set": {
+    "SpellID": 803657,
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 600
+   },
+   "spell_row": "Defensive Proc (3657) / DefensiveProc"
+  },
+  {
+   "Id_nb": "lvgg39565",
+   "name": "25th Anniversary Cloak of Might",
+   "position": 1,
+   "trigger": "use",
+   "delve": "Function: defensive proc | Target: Self | Duration: 7:00 min | Casting time: instant | Sub-spell: | Adds a shield to the recipient which will temporarily absorb some of the damage type specified. | Absorption: 100% | Value: 150 | Target: Self | Duration: 45 sec | Casting time: instant",
+   "candidates": [
+    3657
+   ],
+   "live_spell": 3657,
+   "gg_name": "Adds a shield to the recipient which absorbs 100% of damage, up to 150, for 45 seconds.",
+   "official_names": [
+    "Otherworldly Skin"
+   ],
+   "set": {
+    "SpellID": 803657,
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 600
+   },
+   "spell_row": "Defensive Proc (3657) / DefensiveProc"
+  },
+  {
+   "Id_nb": "lvgg39568",
+   "name": "25th Anniversary Cloak of Subterfuge",
+   "position": 1,
+   "trigger": "use",
+   "delve": "Function: defensive proc | Target: Self | Duration: 7:00 min | Casting time: instant | Sub-spell: | Adds a shield to the recipient which will temporarily absorb some of the damage type specified. | Absorption: 100% | Value: 150 | Target: Self | Duration: 45 sec | Casting time: instant",
+   "candidates": [
+    3657
+   ],
+   "live_spell": 3657,
+   "gg_name": "Adds a shield to the recipient which absorbs 100% of damage, up to 150, for 45 seconds.",
+   "official_names": [
+    "Otherworldly Skin"
+   ],
+   "set": {
+    "SpellID": 803657,
+    "Charges": -1,
+    "MaxCharges": -1,
+    "CanUseEvery": 600
+   },
+   "spell_row": "Defensive Proc (3657) / DefensiveProc"
+  }
+ ],
+ "B_left": {
+  "lvbd row: Buddy gives ability text only, no delve and no spell id": 16,
+  "the same delve block belongs to several live spell ids": 52,
+  "no official record has this delve block": 58,
+  "live spell found, but it has no Spell row": 4
+ },
+ "B_left_rows": {
+  "lvbd row: Buddy gives ability text only, no delve and no spell id": [
+   {
+    "Id_nb": "lvbd100422",
+    "name": "Woven Starlight Spear",
+    "live_abilities": 2,
+    "ours": 0,
+    "texts": [
+     "Vision of Malice - Every stat of the target is decreased by 10% for the duration of the spell.",
+     "Raises the target's celtic spear ability by 10%."
+    ]
+   },
+   {
+    "Id_nb": "lvbd100434",
+    "name": "Worked Starlight Sword",
+    "live_abilities": 2,
+    "ours": 0,
+    "texts": [
+     "Target's attacks are slower by 40% for the spell's duration.",
+     "Vision of Malice - Every stat of the target is decreased by 10% for the duration of the spell."
+    ]
+   },
+   {
+    "Id_nb": "lvbd100435",
+    "name": "Worked Starlight Hunting Bow",
+    "live_abilities": 2,
+    "ours": 0,
+    "texts": [
+     "Lowers the value of the target's resistance buffs or items to the listed damage type. Slash, Thrust, and Crush: 20%",
+     "Reduces the target\u2019s absorption (ABS) factor by 15%, resulting in worse protection against melee attacks."
+    ]
+   },
+   {
+    "Id_nb": "lvbd100436",
+    "name": "Worked Starlight Hammer",
+    "live_abilities": 2,
+    "ours": 0,
+    "texts": [
+     "Target\u2019s combat effectiveness is reduced.",
+     "Lowers the value of the target's resistance buffs or items to the listed damage type. Crush: 20%"
+    ]
+   },
+   {
+    "Id_nb": "lvbd100437",
+    "name": "Worked Starlight Axe",
+    "live_abilities": 2,
+    "ours": 0,
+    "texts": [
+     "Target's attacks are slower by 40% for the spell's duration.",
+     "Vision of Malice - Every stat of the target is decreased by 10% for the duration of the spell."
+    ]
+   },
+   {
+    "Id_nb": "lvbd100438",
+    "name": "Worked Starlight Great Axe",
+    "live_abilities": 2,
+    "ours": 0,
+    "texts": [
+     "Lowers the value of the target's resistance buffs or items to the listed damage type. Slash: 20%",
+     "Reduces the target\u2019s absorption (ABS) factor by 15%, resulting in worse protection against melee attacks."
+    ]
+   },
+   {
+    "Id_nb": "lvbd100441",
+    "name": "Worked Starlight Hatchet",
+    "live_abilities": 2,
+    "ours": 0,
+    "texts": [
+     "15% Accuracy bonus granted to the player for landing all melee attacks.",
+     "Lowers the value of the target's resistance buffs or items to the listed damage type. Slash: 20%"
+    ]
+   },
+   {
+    "Id_nb": "lvbd100446",
+    "name": "Worked Starlight Fist Wrap",
+    "live_abilities": 2,
+    "ours": 0,
+    "texts": [
+     "Increases the target's melee attack speed by 25%.",
+     "Reduces the target\u2019s absorption (ABS) factor by 15%, resulting in worse protection against melee attacks."
+    ]
+   },
+   {
+    "Id_nb": "lvbd100447",
+    "name": "Worked Starlight Mauler Staff",
+    "live_abilities": 2,
+    "ours": 0,
+    "texts": [
+     "Cure nearsight and silence.",
+     "Resist crush/slash/thrust: 10"
+    ]
+   },
+   {
+    "Id_nb": "lvbd100448",
+    "name": "Worked Starlight Arch Hammer",
+    "live_abilities": 2,
+    "ours": 0,
+    "texts": [
+     "Replenishes the target's power pool by 50%.",
+     "Resist crush/slash/thrust: 10"
+    ]
+   },
+   {
+    "Id_nb": "lvbd100500",
+    "name": "Cauldron of Dagda Fragment",
+    "live_abilities": 2,
+    "ours": 0,
+    "texts": [
+     "Target's spells have an enhanced effectiveness. Against enemies of higher level than the target, this will reduce the chance of a resisted spell. (50%)",
+     "Target does more damage to keep doors and siege weapons. (x20)"
+    ]
+   },
+   {
+    "Id_nb": "lvbd100501",
+    "name": "Excalibur's Scabard Fragment",
+    "live_abilities": 2,
+    "ours": 0,
+    "texts": [
+     "Adds a shield to the recipient which will temporarily absorb some of the damage type specified. Absorption: 100%. Value: 2000",
+     "Target does more damage to keep doors and siege weapons. (x20)"
+    ]
+   },
+   {
+    "Id_nb": "lvbd100502",
+    "name": "Horn of Valhalla Fragment",
+    "live_abilities": 2,
+    "ours": 0,
+    "texts": [
+     "Target's spells have an enhanced effectiveness. Against enemies of higher level than the target, this will reduce the chance of a resisted spell. (50%)",
+     "Target does more damage to keep doors and siege weapons. (x20)"
+    ]
+   },
+   {
+    "Id_nb": "lvbd100503",
+    "name": "Thor's Hammer Fragment",
+    "live_abilities": 2,
+    "ours": 0,
+    "texts": [
+     "Adds a shield to the recipient which will temporarily absorb some of the damage type specified. Absorption: 100%. Value: 2000",
+     "Target does more damage to keep doors and siege weapons. (x20)"
+    ]
+   },
+   {
+    "Id_nb": "lvbd100504",
+    "name": "Lug's Spear Fragment",
+    "live_abilities": 2,
+    "ours": 0,
+    "texts": [
+     "Adds a shield to the recipient which will temporarily absorb some of the damage type specified. Absorption: 100%. Value: 2000",
+     "Target does more damage to keep doors and siege weapons. (x20)"
+    ]
+   },
+   {
+    "Id_nb": "lvbd100505",
+    "name": "Merlin's Staff Fragment",
+    "live_abilities": 2,
+    "ours": 0,
+    "texts": [
+     "Target's spells have an enhanced effectiveness. Against enemies of higher level than the target, this will reduce the chance of a resisted spell. (50%)",
+     "Target does more damage to keep doors and siege weapons. (x20)"
+    ]
+   }
+  ],
+  "the same delve block belongs to several live spell ids": [
+   {
+    "Id_nb": "lvgg35286",
+    "name": "Anvil of Ice",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Crush | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | Du",
+    "candidates": [
+     11095,
+     12926,
+     12929,
+     12932
+    ]
+   },
+   {
+    "Id_nb": "lvgg35287",
+    "name": "Anvil of Ice",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Crush | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | Du",
+    "candidates": [
+     11095,
+     12926,
+     12929,
+     12932
+    ]
+   },
+   {
+    "Id_nb": "lvgg35288",
+    "name": "Anvil of Ice",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Crush | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | Du",
+    "candidates": [
+     11095,
+     12926,
+     12929,
+     12932
+    ]
+   },
+   {
+    "Id_nb": "lvgg35291",
+    "name": "Wintertime",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: resistance enhancement | Enhances the target's resistance to the listed damage type. | Resist crush/slash/thrust: 10 | Target: Self | Duration: 10:00 min | Casting time: 3.0 sec",
+    "candidates": [
+     3483,
+     12901
+    ]
+   },
+   {
+    "Id_nb": "lvgg35292",
+    "name": "Frost",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Slash | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | Du",
+    "candidates": [
+     11079,
+     12924,
+     12927,
+     12930
+    ]
+   },
+   {
+    "Id_nb": "lvgg35294",
+    "name": "Frost",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Slash | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | Du",
+    "candidates": [
+     11079,
+     12924,
+     12927,
+     12930
+    ]
+   },
+   {
+    "Id_nb": "lvgg37594",
+    "name": "Frostbreaker",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Crush | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | Du",
+    "candidates": [
+     11095,
+     12926,
+     12929,
+     12932
+    ]
+   },
+   {
+    "Id_nb": "lvgg37595",
+    "name": "Frostbreaker",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Crush | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | Du",
+    "candidates": [
+     11095,
+     12926,
+     12929,
+     12932
+    ]
+   },
+   {
+    "Id_nb": "lvgg38471",
+    "name": "Forged Starlight Dagger",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Thrust | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | D",
+    "candidates": [
+     11091,
+     12925,
+     12928,
+     12931
+    ]
+   },
+   {
+    "Id_nb": "lvgg38472",
+    "name": "Forged Starlight Cinquedea",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Slash | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | Du",
+    "candidates": [
+     11079,
+     12924,
+     12927,
+     12930
+    ]
+   },
+   {
+    "Id_nb": "lvgg38474",
+    "name": "Forged Starlight Flanged Mace",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Crush | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | Du",
+    "candidates": [
+     11095,
+     12926,
+     12929,
+     12932
+    ]
+   },
+   {
+    "Id_nb": "lvgg38475",
+    "name": "Forged Starlight Mace",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Crush | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | Du",
+    "candidates": [
+     11095,
+     12926,
+     12929,
+     12932
+    ]
+   },
+   {
+    "Id_nb": "lvgg38477",
+    "name": "Forged Starlight Coffin Hammer",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Crush | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | Du",
+    "candidates": [
+     11095,
+     12926,
+     12929,
+     12932
+    ]
+   },
+   {
+    "Id_nb": "lvgg38479",
+    "name": "Forged Starlight Staff",
+    "position": 1,
+    "trigger": "use",
+    "delve": "(Function: cure nearsight and silence. | Target: Target | Range: 2000 | Casting time: 6.0 seconds | Power cost: 15)",
+    "candidates": [
+     2887,
+     14615
+    ]
+   },
+   {
+    "Id_nb": "lvgg38479",
+    "name": "Forged Starlight Staff",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: resistance enhancement | Enhances the target's resistance to the listed damage type. | Resist crush/slash/thrust: 10 | Target: Self | Duration: 10:00 min | Casting time: 3.0 sec",
+    "candidates": [
+     3483,
+     12901
+    ]
+   },
+   {
+    "Id_nb": "lvgg38482",
+    "name": "Forged Starlight Quarterstaff",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Crush | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | Du",
+    "candidates": [
+     11095,
+     12926,
+     12929,
+     12932
+    ]
+   },
+   {
+    "Id_nb": "lvgg38485",
+    "name": "Forged Starlight Chain",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Slash | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | Du",
+    "candidates": [
+     11079,
+     12924,
+     12927,
+     12930
+    ]
+   },
+   {
+    "Id_nb": "lvgg38485",
+    "name": "Forged Starlight Chain",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: omni-lifedrain | Damages the target. A portion of damage is returned to the caster as health, power, and endurance. | Damage: 100 | Health returned: 100% of damage dealt | Power returned: 60% of damage dealt | Endurance returned: 40% of damage dealt | Target: Targeted | Range: 1350 | Casti",
+    "candidates": [
+     9603,
+     13795
+    ]
+   },
+   {
+    "Id_nb": "lvgg38487",
+    "name": "Forged Starlight Mauler Staff",
+    "position": 1,
+    "trigger": "use",
+    "delve": "(Function: cure nearsight and silence. | Target: Target | Range: 2000 | Casting time: 6.0 seconds | Power cost: 15)",
+    "candidates": [
+     2887,
+     14615
+    ]
+   },
+   {
+    "Id_nb": "lvgg38487",
+    "name": "Forged Starlight Mauler Staff",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: resistance enhancement | Enhances the target's resistance to the listed damage type. | Resist crush/slash/thrust: 10 | Target: Self | Duration: 10:00 min | Casting time: 3.0 sec",
+    "candidates": [
+     3483,
+     12901
+    ]
+   },
+   {
+    "Id_nb": "lvgg38488",
+    "name": "Forged Starlight Fist Wrap",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: increase attack speed | Increases the target's melee attack speed. | Value: 25% | Target: Self | Duration: 1:00 min | Casting time: instant",
+    "candidates": [
+     2096,
+     3424,
+     12907,
+     12908,
+     12909
+    ]
+   },
+   {
+    "Id_nb": "lvgg38489",
+    "name": "Forged Starlight Baton",
+    "position": 1,
+    "trigger": "use",
+    "delve": "Function: replenish power | Replenishes the target's power pool. | Amount: 50% | Target: Self | Casting time: instant",
+    "candidates": [
+     1242,
+     1260,
+     1263,
+     1269,
+     1579,
+     1591,
+     3370,
+     11092,
+     12902,
+     13797
+    ]
+   },
+   {
+    "Id_nb": "lvgg38489",
+    "name": "Forged Starlight Baton",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: resistance enhancement | Enhances the target's resistance to the listed damage type. | Resist crush/slash/thrust: 10 | Target: Self | Duration: 10:00 min | Casting time: 3.0 sec",
+    "candidates": [
+     3483,
+     12901
+    ]
+   },
+   {
+    "Id_nb": "lvgg38833",
+    "name": "Worked Starlight Great Hammer",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Crush | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | Du",
+    "candidates": [
+     11095,
+     12926,
+     12929,
+     12932
+    ]
+   },
+   {
+    "Id_nb": "lvgg38836",
+    "name": "Worked Starlight Fang",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: shield debuff | Lowers the target's Armor Factor (AF), resulting in worse protection against some forms of attack. | Value: 40 | Target: Targeted | Range: 1500 | Duration: 30 sec | Casting time: 2.0 sec | Damage: Spirit",
+    "candidates": [
+     10179,
+     12916,
+     12918,
+     12920
+    ]
+   },
+   {
+    "Id_nb": "lvgg38838",
+    "name": "Worked Starlight Staff",
+    "position": 1,
+    "trigger": "use",
+    "delve": "(Function: cure nearsight and silence. | Target: Target | Range: 2000 | Casting time: 6.0 seconds | Power cost: 15)",
+    "candidates": [
+     2887,
+     14615
+    ]
+   },
+   {
+    "Id_nb": "lvgg38838",
+    "name": "Worked Starlight Staff",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: resistance enhancement | Enhances the target's resistance to the listed damage type. | Resist crush/slash/thrust: 10 | Target: Self | Duration: 10:00 min | Casting time: 3.0 sec",
+    "candidates": [
+     3483,
+     12901
+    ]
+   },
+   {
+    "Id_nb": "lvgg38850",
+    "name": "Woven Starlight Short Blade",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Slash | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | Du",
+    "candidates": [
+     11079,
+     12924,
+     12927,
+     12930
+    ]
+   },
+   {
+    "Id_nb": "lvgg38854",
+    "name": "Woven Starlight Club",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Crush | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | Du",
+    "candidates": [
+     11095,
+     12926,
+     12929,
+     12932
+    ]
+   },
+   {
+    "Id_nb": "lvgg38855",
+    "name": "Woven Starlight Mallet",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Crush | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | Du",
+    "candidates": [
+     11095,
+     12926,
+     12929,
+     12932
+    ]
+   },
+   {
+    "Id_nb": "lvgg38856",
+    "name": "Woven Starlight Scythe",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: Skill buff | Raises the target's ability in a given skill. | Skill raised: Scythe | Bonus: 10% | Target: Self | Duration: 1:00 min | Casting time: instant",
+    "candidates": [
+     3387,
+     10337
+    ]
+   },
+   {
+    "Id_nb": "lvgg38858",
+    "name": "Woven Starlight Small Adze",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Thrust | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | D",
+    "candidates": [
+     11091,
+     12925,
+     12928,
+     12931
+    ]
+   },
+   {
+    "Id_nb": "lvgg38859",
+    "name": "Woven Starlight Staff",
+    "position": 1,
+    "trigger": "use",
+    "delve": "(Function: cure nearsight and silence. | Target: Target | Range: 2000 | Casting time: 6.0 seconds | Power cost: 15)",
+    "candidates": [
+     2887,
+     14615
+    ]
+   },
+   {
+    "Id_nb": "lvgg38859",
+    "name": "Woven Starlight Staff",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: resistance enhancement | Enhances the target's resistance to the listed damage type. | Resist crush/slash/thrust: 10 | Target: Self | Duration: 10:00 min | Casting time: 3.0 sec",
+    "candidates": [
+     3483,
+     12901
+    ]
+   },
+   {
+    "Id_nb": "lvgg38861",
+    "name": "Woven Starlight Mauler Staff",
+    "position": 1,
+    "trigger": "use",
+    "delve": "(Function: cure nearsight and silence. | Target: Target | Range: 2000 | Casting time: 6.0 seconds | Power cost: 15)",
+    "candidates": [
+     2887,
+     14615
+    ]
+   },
+   {
+    "Id_nb": "lvgg38861",
+    "name": "Woven Starlight Mauler Staff",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: resistance enhancement | Enhances the target's resistance to the listed damage type. | Resist crush/slash/thrust: 10 | Target: Self | Duration: 10:00 min | Casting time: 3.0 sec",
+    "candidates": [
+     3483,
+     12901
+    ]
+   },
+   {
+    "Id_nb": "lvgg38862",
+    "name": "Woven Starlight Fist Wrap",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: increase attack speed | Increases the target's melee attack speed. | Value: 25% | Target: Self | Duration: 1:00 min | Casting time: instant",
+    "candidates": [
+     2096,
+     3424,
+     12907,
+     12908,
+     12909
+    ]
+   },
+   {
+    "Id_nb": "lvgg38863",
+    "name": "Woven Starlight Sap",
+    "position": 1,
+    "trigger": "use",
+    "delve": "Function: replenish power | Replenishes the target's power pool. | Amount: 50% | Target: Self | Casting time: instant",
+    "candidates": [
+     1242,
+     1260,
+     1263,
+     1269,
+     1579,
+     1591,
+     3370,
+     11092,
+     12902,
+     13797
+    ]
+   },
+   {
+    "Id_nb": "lvgg38863",
+    "name": "Woven Starlight Sap",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: resistance enhancement | Enhances the target's resistance to the listed damage type. | Resist crush/slash/thrust: 10 | Target: Self | Duration: 10:00 min | Casting time: 3.0 sec",
+    "candidates": [
+     3483,
+     12901
+    ]
+   },
+   {
+    "Id_nb": "lvgg38874",
+    "name": "Dark Hallowed Sword",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: omni-lifedrain | Damages the target. A portion of damage is returned to the caster as health, power, and endurance. | Damage: 100 | Health returned: 100% of damage dealt | Power returned: 60% of damage dealt | Endurance returned: 40% of damage dealt | Target: Targeted | Range: 1350 | Casti",
+    "candidates": [
+     9603,
+     13795
+    ]
+   },
+   {
+    "Id_nb": "lvgg38876",
+    "name": "Dark Hallowed Sword",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: omni-lifedrain | Damages the target. A portion of damage is returned to the caster as health, power, and endurance. | Damage: 100 | Health returned: 100% of damage dealt | Power returned: 60% of damage dealt | Endurance returned: 40% of damage dealt | Target: Targeted | Range: 1350 | Casti",
+    "candidates": [
+     9603,
+     13795
+    ]
+   },
+   {
+    "Id_nb": "lvgg38877",
+    "name": "Dark Hallowed Staff",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: replenish power | Replenishes the target's power pool. | Amount: 50% | Target: Self | Casting time: instant",
+    "candidates": [
+     1242,
+     1260,
+     1263,
+     1269,
+     1579,
+     1591,
+     3370,
+     11092,
+     12902,
+     13797
+    ]
+   },
+   {
+    "Id_nb": "lvgg38878",
+    "name": "Dark Hallowed Bow",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: omni-lifedrain | Damages the target. A portion of damage is returned to the caster as health, power, and endurance. | Damage: 100 | Health returned: 100% of damage dealt | Power returned: 60% of damage dealt | Endurance returned: 40% of damage dealt | Target: Targeted | Range: 1350 | Casti",
+    "candidates": [
+     9603,
+     13795
+    ]
+   },
+   {
+    "Id_nb": "lvgg38879",
+    "name": "Dark Hallowed Ripper",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Slash | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | Du",
+    "candidates": [
+     11079,
+     12924,
+     12927,
+     12930
+    ]
+   },
+   {
+    "Id_nb": "lvgg38880",
+    "name": "Dark Hallowed Axe",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: omni-lifedrain | Damages the target. A portion of damage is returned to the caster as health, power, and endurance. | Damage: 100 | Health returned: 100% of damage dealt | Power returned: 60% of damage dealt | Endurance returned: 40% of damage dealt | Target: Targeted | Range: 1350 | Casti",
+    "candidates": [
+     9603,
+     13795
+    ]
+   },
+   {
+    "Id_nb": "lvgg38881",
+    "name": "Dark Hallowed Blade",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Slash | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | Du",
+    "candidates": [
+     11079,
+     12924,
+     12927,
+     12930
+    ]
+   },
+   {
+    "Id_nb": "lvgg38883",
+    "name": "Dark Hallowed Claymore",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Slash | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | Du",
+    "candidates": [
+     11079,
+     12924,
+     12927,
+     12930
+    ]
+   },
+   {
+    "Id_nb": "lvgg38883",
+    "name": "Dark Hallowed Claymore",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: summon elemental | Summons an elemental spirit to attack the target. | Target: Targeted | Range: 1000 | Duration: 15 sec | Casting time: instant",
+    "candidates": [
+     5880,
+     5881,
+     5882
+    ]
+   },
+   {
+    "Id_nb": "lvgg38956",
+    "name": "Aegis of Dominion",
+    "position": 1,
+    "trigger": "use",
+    "delve": "Function: replenish power | Replenishes the target's power pool. | Amount: 50% | Target: Self | Casting time: instant",
+    "candidates": [
+     1242,
+     1260,
+     1263,
+     1269,
+     1579,
+     1591,
+     3370,
+     11092,
+     12902,
+     13797
+    ]
+   },
+   {
+    "Id_nb": "lvgg38958",
+    "name": "Vanguard Shield of Dominion",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: increase attack speed | Increases the target's melee attack speed. | Value: 25% | Target: Self | Duration: 1:00 min | Casting time: instant",
+    "candidates": [
+     2096,
+     3424,
+     12907,
+     12908,
+     12909
+    ]
+   },
+   {
+    "Id_nb": "lvgg39178",
+    "name": "Dark Hallowed Scourge",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: omni-lifedrain | Damages the target. A portion of damage is returned to the caster as health, power, and endurance. | Damage: 100 | Health returned: 100% of damage dealt | Power returned: 60% of damage dealt | Endurance returned: 40% of damage dealt | Target: Targeted | Range: 1350 | Casti",
+    "candidates": [
+     9603,
+     13795
+    ]
+   },
+   {
+    "Id_nb": "lvgg39179",
+    "name": "Dark Hallowed Punisher",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Thrust | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 150 | D",
+    "candidates": [
+     11091,
+     12925,
+     12928,
+     12931
+    ]
+   }
+  ],
+  "no official record has this delve block": [
+   {
+    "Id_nb": "lvgg35289",
+    "name": "Icewind",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: direct damage | Damages the target. | Damage: 200 | Target: Targeted | Range: 1250 | Casting time: instant | Damage: Cold",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg35290",
+    "name": "Snowlight",
+    "position": 1,
+    "trigger": "use",
+    "delve": "Arrogance | 10% melee immunity and +50 to all stats for 30 sec.",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg35290",
+    "name": "Snowlight",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: resistance enhancement | All magic resistances: 10 | Target: Self | Duration: 10:00 min | Casting time: 3.0 sec",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg35296",
+    "name": "Icewind",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: direct damage | Damages the target. | Damage: 200 | Target: Targeted | Range: 1250 | Casting time: instant | Damage: Cold",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg35679",
+    "name": "Ghostly Pole",
+    "position": 1,
+    "trigger": "use",
+    "delve": "Effect: Stealth Lore | Target has a greater chance of uncovering stealthed opponents. If the target has the Stealth skill, their ability to remain hidden is greater as well. | Coexists, but does not stack with other stealth bonus types. The greater value will always be used if two similar spells are",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg35681",
+    "name": "Ghostly Celtic Spear",
+    "position": 1,
+    "trigger": "use",
+    "delve": "Effect: Stealth Lore | Target has a greater chance of uncovering stealthed opponents. If the target has the Stealth skill, their ability to remain hidden is greater as well. | Coexists, but does not stack with other stealth bonus types. The greater value will always be used if two similar spells are",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg35691",
+    "name": "Ghostly Dagger",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: Skill buff | Raises the target's ability in a given skill. | Skill raised: Piercing | Bonus: 10% | Target: Self | Duration: 1:00 min | Casting time: instant",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg36591",
+    "name": "Ghostly Fang",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: summon elemental | Summons an elemental spirit to attack the target. | Target: Targeted | Range: 1000 | Duration: 20 sec | Casting time: instant",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg36593",
+    "name": "Ghostly Drum",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: Damage Conversion | A portion of any damage done to the target is converted to heal the target instead. | Value: 10% | Target: Self | Duration: 5:00 min | Casting time: instant",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg36594",
+    "name": "Ghostly Drum",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: Damage Conversion | A portion of any damage done to the target is converted to heal the target instead. | Value: 10% | Target: Self | Duration: 5:00 min | Casting time: instant",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg37594",
+    "name": "Frostbreaker",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 20% | Target: Targeted | Range: 1500 | Duration: 1:00 min | Casting time: 2.0 sec | Damage: Spirit",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg37595",
+    "name": "Frostbreaker",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 20% | Target: Targeted | Range: 1500 | Duration: 1:00 min | Casting time: 2.0 sec | Damage: Spirit",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38469",
+    "name": "Forged Starlight Rapier",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: Vision of Malice | Every stat of the target is decreased for the duration of the spell. | Value: 10% | Target: Targeted | Range: 350 | Duration: 30 sec | Casting time: instant | Damage: Body",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38470",
+    "name": "Forged Starlight Falchion",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: Vision of Malice | Every stat of the target is decreased for the duration of the spell. | Value: 10% | Target: Targeted | Range: 350 | Duration: 30 sec | Casting time: instant | Damage: Body",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38473",
+    "name": "Forged Starlight Royal Scimitar",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: Vision of Malice | Every stat of the target is decreased for the duration of the spell. | Value: 10% | Target: Targeted | Range: 350 | Duration: 30 sec | Casting time: instant | Damage: Body",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38476",
+    "name": "Forged Starlight Great Pick",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: Vision of Malice | Every stat of the target is decreased for the duration of the spell. | Value: 10% | Target: Targeted | Range: 350 | Duration: 30 sec | Casting time: instant | Damage: Body",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38478",
+    "name": "Forged Starlight Glaive",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: Vision of Malice | Every stat of the target is decreased for the duration of the spell. | Value: 10% | Target: Targeted | Range: 350 | Duration: 30 sec | Casting time: instant | Damage: Body",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38480",
+    "name": "Forged Starlight Military Fork",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: Vision of Malice | Every stat of the target is decreased for the duration of the spell. | Value: 10% | Target: Targeted | Range: 350 | Duration: 30 sec | Casting time: instant | Damage: Body",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38481",
+    "name": "Forged Starlight Tall Hammer",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: Vision of Malice | Every stat of the target is decreased for the duration of the spell. | Value: 10% | Target: Targeted | Range: 350 | Duration: 30 sec | Casting time: instant | Damage: Body",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38486",
+    "name": "Forged Starlight Longbow",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Slash | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 1750 | D",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38486",
+    "name": "Forged Starlight Longbow",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 1750 | Duration: 30 sec | Casting time: instant | Damage: Body",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38834",
+    "name": "Worked Starlight Great Sword",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: Vision of Malice | Every stat of the target is decreased for the duration of the spell. | Value: 10% | Target: Targeted | Range: 350 | Duration: 30 sec | Casting time: instant | Damage: Body",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38839",
+    "name": "Worked Starlight Spear",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: Vision of Malice | Every stat of the target is decreased for the duration of the spell. | Value: 10% | Target: Targeted | Range: 350 | Duration: 30 sec | Casting time: instant | Damage: Body",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38849",
+    "name": "Woven Starlight Longsword",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: Vision of Malice | Every stat of the target is decreased for the duration of the spell. | Value: 10% | Target: Targeted | Range: 350 | Duration: 30 sec | Casting time: instant | Damage: Body",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38851",
+    "name": "Woven Starlight Great Blade",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: Vision of Malice | Every stat of the target is decreased for the duration of the spell. | Value: 10% | Target: Targeted | Range: 350 | Duration: 30 sec | Casting time: instant | Damage: Body",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38853",
+    "name": "Woven Starlight Great Club",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: Vision of Malice | Every stat of the target is decreased for the duration of the spell. | Value: 10% | Target: Targeted | Range: 350 | Duration: 30 sec | Casting time: instant | Damage: Body",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38857",
+    "name": "Woven Starlight Adze",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: Vision of Malice | Every stat of the target is decreased for the duration of the spell. | Value: 10% | Target: Targeted | Range: 350 | Duration: 30 sec | Casting time: instant | Damage: Body",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38860",
+    "name": "Woven Starlight Recurve Bow",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Slash | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 1750 | D",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38860",
+    "name": "Woven Starlight Recurve Bow",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: melee absorption debuff | Reduces the target's absorption (ABS) factor, resulting in worse protection against melee attacks. | Value: 15% | Target: Targeted | Range: 1750 | Duration: 30 sec | Casting time: instant | Damage: Body",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38874",
+    "name": "Dark Hallowed Sword",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "(Target suffers a penalty to every stat and a weakness to melee damage. | Penalty to all stats: 35 | Vulnerability to melee: 5% | Target: Targeted | Range: 500 | Duration: 20s | Casting time: instant | Damage: Body)",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38876",
+    "name": "Dark Hallowed Sword",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "(Target suffers a penalty to every stat and a weakness to melee damage. | Penalty to all stats: 35 | Vulnerability to melee: 5% | Target: Targeted | Range: 500 | Duration: 20s | Casting time: instant | Damage: Body)",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38957",
+    "name": "Sentinel Shield of Dominion",
+    "position": 1,
+    "trigger": "use",
+    "delve": "(Increases magic damage and melee damage by 5%.)",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38957",
+    "name": "Sentinel Shield of Dominion",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: Heal Bonus | Enhances the effectiveness of heal spells by the caster. | Modifier: +5.0% | Target: Group | Range: 1500 | Duration: 6 sec | Frequency: 5.0 sec | Casting time: instant",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg38959",
+    "name": "Bulwark of Dominion",
+    "position": 1,
+    "trigger": "use",
+    "delve": "(Increases magic damage and melee damage by 5%.)",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39113",
+    "name": "Dark Hallowed Soul Collector",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "(Increases Melee and Magic Damage by 10%. Increases Damage Taken by 25% | Duration: 60 Seconds)",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39113",
+    "name": "Dark Hallowed Soul Collector",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "(Function: resistance decrease Lowers the value of the target's resistance buffs or items to the listed damage type. | Resistances lowered: | Slash 20%, Spirit 30%, Heat 30% | Duration: 10 seconds | Damage: Essence | Target: Target)",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39114",
+    "name": "Dark Hallowed Ravager",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Slash | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 1750 | D",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39178",
+    "name": "Dark Hallowed Scourge",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 30 | Resist decreased: Cold | -- Resists from spell-based buffs reduced 22% | -- Resists from item-based buffs reduced 11% | Target: Targeted | Range: 1500 | D",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39195",
+    "name": "25th Anniversary Cloak of Might",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: combat bonus | Target does more damage with weapon styles. All damage done with weapon styles is converted to healing the target's group (not the target him/herself). | Style multipler: 3 | Target: Self | Duration: 15 sec | Casting time: 2.0 sec",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39196",
+    "name": "25th Anniversary Cloak of Magic",
+    "position": 1,
+    "trigger": "use",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 50 | Resist decreased: Heat | -- Resists from spell-based buffs reduced 37% | -- Resists from item-based buffs reduced 18% | Target: Targeted | Range: 1500 | D",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39196",
+    "name": "25th Anniversary Cloak of Magic",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 50 | Resist decreased: Body | -- Resists from spell-based buffs reduced 37% | -- Resists from item-based buffs reduced 18% | Target: Targeted | Range: 1500 | D",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39197",
+    "name": "25th Anniversary Cloak of Revival",
+    "position": 1,
+    "trigger": "use",
+    "delve": "(Reduces all damage taken by 15%.)",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39197",
+    "name": "25th Anniversary Cloak of Revival",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: heal | Heals the target. | Value: 75% | Target: Group | Range: 2000 | Casting time: instant | Recast time: 10:00 min",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39198",
+    "name": "25th Anniversary Cloak of Subterfuge",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: melee damage boost | Target does additional damage with melee attacks. | Value: 15% | Target: Self | Duration: 15 sec | Casting time: instant | Also casts: | Target: Realm | Range: 1500 | Casting time: instant",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39309",
+    "name": "Dark Hallowed Ravager",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Slash | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 1750 | D",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39397",
+    "name": "Dark Hallowed Ravager",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 20 | Resist decreased: Slash | -- Resists from spell-based buffs reduced 15% | -- Resists from item-based buffs reduced 7% | Target: Targeted | Range: 1750 | D",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39561",
+    "name": "25th Anniversary Cloak of Might",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: combat bonus | Target does more damage with weapon styles. All damage done with weapon styles is converted to healing the target's group (not the target him/herself). | Style multipler: 3 | Target: Self | Duration: 15 sec | Casting time: 2.0 sec",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39562",
+    "name": "25th Anniversary Cloak of Magic",
+    "position": 1,
+    "trigger": "use",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 50 | Resist decreased: Heat | -- Resists from spell-based buffs reduced 37% | -- Resists from item-based buffs reduced 18% | Target: Targeted | Range: 1500 | D",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39562",
+    "name": "25th Anniversary Cloak of Magic",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 50 | Resist decreased: Body | -- Resists from spell-based buffs reduced 37% | -- Resists from item-based buffs reduced 18% | Target: Targeted | Range: 1500 | D",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39563",
+    "name": "25th Anniversary Cloak of Revival",
+    "position": 1,
+    "trigger": "use",
+    "delve": "(Reduces all damage taken by 15%.)",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39563",
+    "name": "25th Anniversary Cloak of Revival",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: heal | Heals the target. | Value: 75% | Target: Group | Range: 2000 | Casting time: instant | Recast time: 10:00 min",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39564",
+    "name": "25th Anniversary Cloak of Subterfuge",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: melee damage boost | Target does additional damage with melee attacks. | Value: 15% | Target: Self | Duration: 15 sec | Casting time: instant | Also casts: | Target: Realm | Range: 1500 | Casting time: instant",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39565",
+    "name": "25th Anniversary Cloak of Might",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: combat bonus | Target does more damage with weapon styles. All damage done with weapon styles is converted to healing the target's group (not the target him/herself). | Style multipler: 3 | Target: Self | Duration: 15 sec | Casting time: 2.0 sec",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39566",
+    "name": "25th Anniversary Cloak of Magic",
+    "position": 1,
+    "trigger": "use",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 50 | Resist decreased: Heat | -- Resists from spell-based buffs reduced 37% | -- Resists from item-based buffs reduced 18% | Target: Targeted | Range: 1500 | D",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39566",
+    "name": "25th Anniversary Cloak of Magic",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: resistance decrease | Lowers the value of the target's resistance buffs or items to the listed damage type. | Base value of spell: 50 | Resist decreased: Body | -- Resists from spell-based buffs reduced 37% | -- Resists from item-based buffs reduced 18% | Target: Targeted | Range: 1500 | D",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39567",
+    "name": "25th Anniversary Cloak of Revival",
+    "position": 1,
+    "trigger": "use",
+    "delve": "(Reduces all damage taken by 15%.)",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39567",
+    "name": "25th Anniversary Cloak of Revival",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: heal | Heals the target. | Value: 75% | Target: Group | Range: 2000 | Casting time: instant | Recast time: 10:00 min",
+    "candidates": []
+   },
+   {
+    "Id_nb": "lvgg39568",
+    "name": "25th Anniversary Cloak of Subterfuge",
+    "position": 2,
+    "trigger": "use",
+    "delve": "Function: melee damage boost | Target does additional damage with melee attacks. | Value: 15% | Target: Self | Duration: 15 sec | Casting time: instant | Also casts: | Target: Realm | Range: 1500 | Casting time: instant",
+    "candidates": []
+   }
+  ],
+  "live spell found, but it has no Spell row": [
+   {
+    "Id_nb": "lvgg35676",
+    "name": "Ghostly War Chain",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: Armor wither | Causes a piece of the target's armor to wither, reducing its effectiveness. | Target: Targeted | Range: 500 | Duration: 20 sec | Casting time: instant | Damage: Essence",
+    "candidates": [
+     13780
+    ],
+    "live_spell": 13780,
+    "gg_name": "Mordant Strike",
+    "official_names": [
+     "Mordant Strike"
+    ],
+    "why": "Mordant Strike: \"Armor wither\", 20 s, range 500, no amount. The ArmorReducingEffectiveness handler exists (AF + absorb debuff by Value) but live gives no value to put in it"
+   },
+   {
+    "Id_nb": "lvgg35685",
+    "name": "Ghostly Scythe",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "(Lightning Storm | A bolt of lightning initially strikes the target, then a lightning storm forms. | Lightning from the storm can strike the target multiple times until the storm dissipates.)",
+    "candidates": [
+     9722
+    ],
+    "live_spell": 9722,
+    "gg_name": "Enter the Storm",
+    "official_names": [
+     "Enter the Storm"
+    ],
+    "why": "Enter the Storm: lightning storm, live text only, no numbers"
+   },
+   {
+    "Id_nb": "lvgg35685",
+    "name": "Ghostly Scythe",
+    "position": 2,
+    "trigger": "proc",
+    "delve": "Function: Armor wither | Causes a piece of the target's armor to wither, reducing its effectiveness. | Target: Targeted | Range: 500 | Duration: 20 sec | Casting time: instant | Damage: Essence",
+    "candidates": [
+     13780
+    ],
+    "live_spell": 13780,
+    "gg_name": "Mordant Strike",
+    "official_names": [
+     "Mordant Strike"
+    ],
+    "why": "Mordant Strike: \"Armor wither\", 20 s, range 500, no amount. The ArmorReducingEffectiveness handler exists (AF + absorb debuff by Value) but live gives no value to put in it"
+   },
+   {
+    "Id_nb": "lvgg35690",
+    "name": "Ghostly Grandslicer",
+    "position": 1,
+    "trigger": "proc",
+    "delve": "Function: Armor wither | Causes a piece of the target's armor to wither, reducing its effectiveness. | Target: Targeted | Range: 500 | Duration: 20 sec | Casting time: instant | Damage: Essence",
+    "candidates": [
+     13780
+    ],
+    "live_spell": 13780,
+    "gg_name": "Mordant Strike",
+    "official_names": [
+     "Mordant Strike"
+    ],
+    "why": "Mordant Strike: \"Armor wither\", 20 s, range 500, no amount. The ArmorReducingEffectiveness handler exists (AF + absorb debuff by Value) but live gives no value to put in it"
+   }
+  ]
+ }
+}

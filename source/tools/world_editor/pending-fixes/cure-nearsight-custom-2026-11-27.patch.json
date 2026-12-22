@@ -1,0 +1,112 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-28T00:21:42.163712+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "LineXSpell",
+   "key": "cleric_curens",
+   "op": "delete",
+   "before": {
+    "LineName": "Rebirth (Cleric)",
+    "SpellID": 14382,
+    "Level": 20,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "cleric_curens"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "cleric_curens2",
+   "op": "delete",
+   "before": {
+    "LineName": "Rebirth (Cleric)",
+    "SpellID": 14383,
+    "Level": 35,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "cleric_curens2"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "healer cns1",
+   "op": "delete",
+   "before": {
+    "LineName": "Healer Mending Spec",
+    "SpellID": 14382,
+    "Level": 20,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "healer cns1"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "healer cns2",
+   "op": "delete",
+   "before": {
+    "LineName": "Healer Mending Spec",
+    "SpellID": 14383,
+    "Level": 35,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "healer cns2"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Rebirth_20",
+   "op": "delete",
+   "before": {
+    "LineName": "Rebirth",
+    "SpellID": 14382,
+    "Level": 20,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Rebirth_20"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Rebirth_35",
+   "op": "delete",
+   "before": {
+    "LineName": "Rebirth",
+    "SpellID": 14383,
+    "Level": 35,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "Rebirth_35"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "shaman cns1",
+   "op": "delete",
+   "before": {
+    "LineName": "Shaman Mend Spec",
+    "SpellID": 14382,
+    "Level": 20,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "shaman cns1"
+   },
+   "after": {}
+  },
+  {
+   "table": "LineXSpell",
+   "key": "shaman cns2",
+   "op": "delete",
+   "before": {
+    "LineName": "Shaman Mend Spec",
+    "SpellID": 14383,
+    "Level": 35,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "LineXSpell_ID": "shaman cns2"
+   },
+   "after": {}
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

@@ -1,0 +1,678 @@
+{
+ "A": [
+  [
+   "9aabbc54-e289-4ef6-895d-b3e2147da62a",
+   "Kendris",
+   0,
+   51,
+   null,
+   "AlbSlashing2",
+   30,
+   "Allakhazam goods (Clifton slashing weapons) = AlbSlashing2 29/30; Raemilla beside him sells it"
+  ],
+  [
+   "e82ccd2a-4c1c-40cb-9139-194b1eb2be04",
+   "Kuz",
+   1,
+   1,
+   null,
+   "lv_store_faction_alb",
+   21,
+   "Allakhazam goods (Grimspound Dragonbane weapons) = lv_store_faction_alb 15/16 (no Arch Mace)"
+  ],
+  [
+   "100033303",
+   "Perry",
+   2,
+   242,
+   null,
+   "MidArrows",
+   28,
+   "Allakhazam goods (28 arrows) = MidArrows 28/28"
+  ],
+  [
+   "100032966",
+   "Siegemaster Salendar",
+   1,
+   238,
+   null,
+   "SiegeMerchantAlb",
+   5,
+   "same NPC in Lion's Den/Abermenai (252/253) sells SiegeMerchant<realm>; Allakhazam: siege tokens"
+  ],
+  [
+   "100033202",
+   "Siegemaster Wyllam",
+   1,
+   241,
+   null,
+   "SiegeMerchantAlb",
+   5,
+   "same NPC in Lion's Den/Abermenai (252/253) sells SiegeMerchant<realm>; Allakhazam: siege tokens"
+  ],
+  [
+   "100032981",
+   "Siegemaster Ordrand",
+   2,
+   238,
+   null,
+   "SiegeMerchantMid",
+   5,
+   "same NPC in Lion's Den/Abermenai (252/253) sells SiegeMerchant<realm>; Allakhazam: siege tokens"
+  ],
+  [
+   "100032982",
+   "Siegemaster Sigfreid",
+   2,
+   238,
+   null,
+   "SiegeMerchantMid",
+   5,
+   "same NPC in Lion's Den/Abermenai (252/253) sells SiegeMerchant<realm>; Allakhazam: siege tokens"
+  ],
+  [
+   "100033000",
+   "Siegemaster Camey",
+   3,
+   238,
+   null,
+   "SiegeMerchantHib",
+   5,
+   "same NPC in Lion's Den/Abermenai (252/253) sells SiegeMerchant<realm>; Allakhazam: siege tokens"
+  ],
+  [
+   "c9a83d56-6ce2-4b0d-b879-3c3c59b42aad",
+   "Alchemist apprentice",
+   1,
+   2,
+   "fadeb120-b4a0-4b27-8d77-0c483d01064d",
+   "fadeb120-b4a0-4b27-8d77-0c483d01064d",
+   36,
+   "already holds the list but is GameNPC; the other 6 Albion and 9 Midgard copies are GameMerchant"
+  ],
+  [
+   "0f4f4a1d-c1f6-5c59-b62d-242d2f2d4139",
+   "Mercal",
+   1,
+   51,
+   "54b8e407-8ceb-4246-90f2-6c668cb7dfb8",
+   "54b8e407-8ceb-4246-90f2-6c668cb7dfb8",
+   24,
+   "already holds the instrument list but is GameNPC (Marlin Thuler, same list, is a merchant via template)"
+  ],
+  [
+   "1332a00c-8b6e-4ab4-ad8b-bb9d80dba6ed",
+   "Loremaster Jorn",
+   2,
+   30,
+   "",
+   {
+    "Guild": ""
+   },
+   "DR-527 for Midgard/Albion: live stock was 61 ML encounter items that exist in no source; Hibernia's Sages already lost the title (world 20261123-103003-ea7a09d4)"
+  ],
+  [
+   "3fce024e-5715-4670-ab27-eae21f3c2daa",
+   "Loremistress Skarna",
+   2,
+   30,
+   "",
+   {
+    "Guild": ""
+   },
+   "DR-527 for Midgard/Albion: live stock was 61 ML encounter items that exist in no source; Hibernia's Sages already lost the title (world 20261123-103003-ea7a09d4)"
+  ],
+  [
+   "bc359593-fb68-482b-8333-2fb7c504e51f",
+   "Loremaster Gren",
+   2,
+   30,
+   "",
+   {
+    "Guild": ""
+   },
+   "DR-527 for Midgard/Albion: live stock was 61 ML encounter items that exist in no source; Hibernia's Sages already lost the title (world 20261123-103003-ea7a09d4)"
+  ],
+  [
+   "fc42f60d-864d-4355-90f3-ea551016f372",
+   "Loremistress Helga",
+   2,
+   30,
+   "a8f55388-4880-40c3-8eb1-90a90f2b0452",
+   {
+    "ClassType": "DOL.GS.GameNPC",
+    "ItemsListTemplateID": "",
+    "Guild": ""
+   },
+   "DR-527 for Midgard/Albion: live stock was 61 ML encounter items that exist in no source; Hibernia's Sages already lost the title (world 20261123-103003-ea7a09d4)"
+  ],
+  [
+   "137a6c1f-fd03-4458-82a3-a4a9f93037f9",
+   "Scholar MacKail",
+   1,
+   73,
+   "",
+   {
+    "Guild": ""
+   },
+   "DR-527 for Midgard/Albion: live stock was 61 ML encounter items that exist in no source; Hibernia's Sages already lost the title (world 20261123-103003-ea7a09d4)"
+  ],
+  [
+   "35d2faa5-666e-4b9d-86d5-0bf92e5e988d",
+   "Scholar Aldwin",
+   1,
+   73,
+   "",
+   {
+    "Guild": ""
+   },
+   "DR-527 for Midgard/Albion: live stock was 61 ML encounter items that exist in no source; Hibernia's Sages already lost the title (world 20261123-103003-ea7a09d4)"
+  ],
+  [
+   "6298da21-d9ee-4881-9ec0-0feb061fd2d4",
+   "Scholar Zha'lrae",
+   1,
+   73,
+   "",
+   {
+    "Guild": ""
+   },
+   "DR-527 for Midgard/Albion: live stock was 61 ML encounter items that exist in no source; Hibernia's Sages already lost the title (world 20261123-103003-ea7a09d4)"
+  ],
+  [
+   "e109012a-bb7d-4d94-bca3-e743cc9442d2",
+   "Scholar Waeleen",
+   1,
+   73,
+   "",
+   {
+    "Guild": ""
+   },
+   "DR-527 for Midgard/Albion: live stock was 61 ML encounter items that exist in no source; Hibernia's Sages already lost the title (world 20261123-103003-ea7a09d4)"
+  ]
+ ],
+ "B": [
+  [
+   "0038b1cd-d8bb-4610-8243-9cf9aa73000a",
+   "Riber",
+   0,
+   27,
+   "HibPoison2",
+   "dr587-poisons-all-hib",
+   32,
+   "realm-0 poison merchant: Tutorial hub, Hibernian copy (Riber is Hib elsewhere)"
+  ],
+  [
+   "7316c6f2-9b8e-4408-b1ab-9b8894bf3cd0",
+   "Serani",
+   0,
+   27,
+   "c95ecb0c-fbaa-45d2-a6b2-04954bd045af",
+   "dr587-poisons-all-alb",
+   32,
+   "realm-0 poison merchant: Tutorial hub, Albion copy (Serani is Alb elsewhere)"
+  ],
+  [
+   "a52b0033-a46a-4b43-aded-a01f572d1f8b",
+   "Oilibhear",
+   0,
+   27,
+   "c95ecb0c-fbaa-45d2-a6b2-04954bd045af",
+   "dr587-poisons-all-mid",
+   32,
+   "realm-0 poison merchant: Tutorial hub, Midgard copy (Oilibhear is Mid elsewhere)"
+  ],
+  [
+   "1cf20b0e-fe08-459b-9671-cb6752c08681",
+   "Krazckz",
+   0,
+   181,
+   "HibPoison2",
+   "dr587-poisons-all-hib",
+   32,
+   "realm-0 poison merchant: Hy Brasil camp; list id HibPoison2, camp sells Hib lists"
+  ],
+  [
+   "1ecc83be-0f50-4e1e-a399-e449d42e5209",
+   "Halwyn",
+   0,
+   181,
+   "HibPoison2",
+   "dr587-poisons-all-hib",
+   32,
+   "realm-0 poison merchant: Hy Brasil camp; list id HibPoison2, camp sells Hib lists"
+  ],
+  [
+   "cad28cd0-9c52-4e03-b549-88196258a1d2",
+   "Poisonbot-3000",
+   0,
+   165,
+   "c95ecb0c-fbaa-45d2-a6b2-04954bd045af",
+   "dr587-poisons-all-mid",
+   32,
+   "realm-0 poison merchant: Cathal Valley, beside Potion Gremlin (Mid potions)"
+  ],
+  [
+   "2990675f-a3f3-5a51-b9c7-b2b7c7b1d9b9",
+   "Keapi",
+   2,
+   100,
+   null,
+   "dr587-poisons-all-mid",
+   32,
+   "Midgard poison merchant, template makes it a GameMerchant with no list; Allakhazam goods 31/32 of it"
+  ],
+  [
+   "7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+   2,
+   [
+    [
+     "Domarr",
+     30
+    ],
+    [
+     "Priska",
+     30
+    ],
+    [
+     "Teklan",
+     30
+    ],
+    [
+     "Sevald",
+     30
+    ]
+   ],
+   "32 rows added from EoD list 7a8042f4-87ee-4c1b-b4e8-83d0cadc66af",
+   "not in our world: "
+  ],
+  [
+   "ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+   2,
+   [
+    [
+     "Yaroslav",
+     71
+    ]
+   ],
+   "32 rows added from EoD list ef3624f6-0e1c-4686-a510-0c4bd531dcc1",
+   "not in our world: "
+  ],
+  [
+   "06970370-98d5-4a60-8e1f-e11c780c4313",
+   3,
+   [
+    [
+     "Baetain",
+     72
+    ],
+    [
+     "Kyne",
+     130
+    ],
+    [
+     "Torcaill",
+     130
+    ]
+   ],
+   "32 rows added from EoD list 06970370-98d5-4a60-8e1f-e11c780c4313",
+   "not in our world: Copy_of_Alrians_Missing_Page2"
+  ],
+  [
+   "b0f88536-8bdb-481b-b229-71fc282572e9",
+   1,
+   [
+    [
+     "Amabelle",
+     73
+    ],
+    [
+     "Colsen",
+     73
+    ],
+    [
+     "Mouna",
+     73
+    ],
+    [
+     "Teyrn",
+     73
+    ]
+   ],
+   "32 rows added from EoD list b0f88536-8bdb-481b-b229-71fc282572e9",
+   "not in our world: "
+  ],
+  [
+   "83c49e3d-9170-4acf-863c-08474b09398a",
+   3,
+   [
+    [
+     "Bylana",
+     130
+    ],
+    [
+     "Peggy",
+     130
+    ]
+   ],
+   "32 rows added from EoD list 83c49e3d-9170-4acf-863c-08474b09398a",
+   "not in our world: "
+  ]
+ ],
+ "C": [
+  [
+   "8c4bd84b-5297-4b07-98a4-6b0e324d3e88",
+   "Demyphon",
+   3,
+   72,
+   null,
+   {
+    "ClassType": "DOL.GS.GameNPC"
+   },
+   "Hib copy is a glass merchant with no list; Alb/Mid copies are GameNPC. Its ML tokens (Master Level Credits) have no use in our code (no spell, nothing reads them)"
+  ],
+  [
+   "a5fa551e-c1eb-4afe-a8b4-48b2297bae6e",
+   "Mnosus",
+   3,
+   72,
+   null,
+   {
+    "ClassType": "DOL.GS.GameNPC"
+   },
+   "artifact scroll seller; Alb copy is GameNPC, no Mid copy; live 1.126 removed scroll merchants and our artifact design uses no scrolls"
+  ],
+  [
+   "c3f820cf-66fb-41c1-9ec9-c26264c1f01c",
+   "Zosyne",
+   3,
+   72,
+   null,
+   {
+    "ClassType": "DOL.GS.GameNPC"
+   },
+   "as Mnosus"
+  ],
+  [
+   "91284f96-003d-4a1a-a4ab-2b69773551dd",
+   "Splogorf",
+   1,
+   73,
+   "Splogorf_Alb1",
+   {
+    "ClassType": "DOL.GS.GameNPC",
+    "ItemsListTemplateID": ""
+   },
+   "stable master whose only ticket Lorkhas1_HOV1 exists in no source; no route"
+  ],
+  [
+   "1d75f411-7def-423d-8bef-1612d5a46e18",
+   "Quartermaster's Aide",
+   2,
+   360,
+   "template",
+   60165079,
+   "throne room 360, no list in any source"
+  ],
+  [
+   "38607d67-7fbe-444f-9977-3944b3d27b92",
+   "Quartermaster's Aide",
+   3,
+   395,
+   "template",
+   60165081,
+   "throne room 395, no list in any source"
+  ],
+  [
+   "d901ea31-1ccd-445c-834c-da8667f5d24c",
+   "Quartermaster's Aide",
+   1,
+   394,
+   "template",
+   60165080,
+   "throne room 394, no list in any source"
+  ],
+  [
+   "2f24e239-bcd5-4b65-bc94-55de799b1bf8",
+   "Grand Merchant Rogert",
+   2,
+   360,
+   "template",
+   60161555,
+   "throne room 360; live 1.126 removed Grand Merchants"
+  ],
+  [
+   "a042cd43-5915-4ace-bc76-7cc340b3bc3f",
+   "Grand Merchant Adanor",
+   3,
+   395,
+   "template",
+   60161553,
+   "throne room 395; live 1.126 removed Grand Merchants"
+  ]
+ ],
+ "D": [
+  [
+   "100003981",
+   "Belazil",
+   3,
+   93,
+   null,
+   "lv_store_aurulite_hib_49",
+   66,
+   "live aurulite vendor; Allakhazam goods match this glass store tier best"
+  ],
+  [
+   "100004002",
+   "Analas",
+   3,
+   93,
+   null,
+   "lv_store_aurulite_hib_10",
+   54,
+   "live aurulite vendor; Allakhazam goods match this glass store tier best"
+  ],
+  [
+   "100004025",
+   "Celora",
+   3,
+   93,
+   null,
+   "lv_store_aurulite_hib_20",
+   63,
+   "live aurulite vendor; Allakhazam goods match this glass store tier best"
+  ],
+  [
+   "100004045",
+   "Nithraz",
+   3,
+   93,
+   null,
+   "lv_store_aurulite_hib_30",
+   63,
+   "live aurulite vendor; Allakhazam goods match this glass store tier best"
+  ],
+  [
+   "100033400",
+   "Miemda",
+   2,
+   243,
+   null,
+   "lv_store_aurulite_mid_30",
+   55,
+   "live aurulite vendor; Allakhazam goods match this glass store tier best"
+  ],
+  [
+   "100033427",
+   "Faxe Druckersson",
+   2,
+   243,
+   null,
+   "lv_store_aurulite_mid_20",
+   55,
+   "live aurulite vendor; Allakhazam goods match this glass store tier best"
+  ],
+  [
+   "100033450",
+   "Thayr",
+   2,
+   243,
+   null,
+   "lv_store_aurulite_mid_40",
+   59,
+   "live aurulite vendor; Allakhazam goods match this glass store tier best"
+  ],
+  [
+   "100033461",
+   "Sunda",
+   2,
+   243,
+   null,
+   "lv_store_aurulite_mid_49",
+   58,
+   "live aurulite vendor; Allakhazam goods match this glass store tier best"
+  ],
+  [
+   "99997331",
+   "Galerana",
+   1,
+   65,
+   null,
+   "lv_store_aurulite_alb_20",
+   74,
+   "live aurulite vendor; Allakhazam goods match this glass store tier best"
+  ],
+  [
+   "99997347",
+   "Phardyn",
+   1,
+   65,
+   null,
+   "lv_store_aurulite_alb_40",
+   76,
+   "live aurulite vendor; Allakhazam goods match this glass store tier best"
+  ],
+  [
+   "99997354",
+   "Olorlara",
+   1,
+   65,
+   null,
+   "lv_store_aurulite_alb_49",
+   76,
+   "live aurulite vendor; Allakhazam goods match this glass store tier best"
+  ],
+  [
+   "99997364",
+   "Lomerial",
+   1,
+   65,
+   null,
+   "lv_store_aurulite_alb_10",
+   65,
+   "live aurulite vendor; Allakhazam goods match this glass store tier best"
+  ],
+  [
+   "99997387",
+   "Baeryna",
+   1,
+   65,
+   null,
+   "lv_store_aurulite_alb_30",
+   74,
+   "live aurulite vendor; Allakhazam goods match this glass store tier best"
+  ]
+ ],
+ "E": [
+  [
+   "94f2a080-42ea-4f94-9772-020f745f3a42",
+   "Karloth",
+   1,
+   163,
+   null,
+   "a2009f2a-082e-454e-a98a-193aa3be76e0",
+   145,
+   "Allakhazam goods covered 145/145 by this list"
+  ],
+  [
+   "1bc7f715-0b8d-4540-8e42-bf73ac590b07",
+   "Meridie",
+   2,
+   163,
+   null,
+   "54b715ff-c095-443e-9604-d47729d5fedc",
+   70,
+   "Allakhazam goods covered 65/67 by this list"
+  ],
+  [
+   "95c9e1c5-5d66-410e-a2e8-29f58584d6b2",
+   "Tola",
+   2,
+   163,
+   null,
+   "6e86f9bb-61ad-4719-9c08-946a15af1804",
+   46,
+   "Allakhazam goods covered 45/45 by this list"
+  ],
+  [
+   "7ddb50c8-e22f-412c-a509-3c880551d836",
+   "Gryg",
+   2,
+   163,
+   null,
+   "6f00f4bc-d98d-4922-a0a2-03b0a3bcc199",
+   48,
+   "Allakhazam goods covered 46/51 by this list"
+  ],
+  [
+   "c3b37d34-4c7d-4c60-8e36-f1af50679e5f",
+   "Loarr",
+   2,
+   163,
+   null,
+   "66d29ecc-7306-4b4b-ac1b-f2e341b7d313",
+   108,
+   "Allakhazam goods covered 108/108 by this list"
+  ],
+  [
+   "c82247a6-06e7-4d45-ba14-b01ec299961f",
+   "Elynor",
+   2,
+   163,
+   null,
+   "e7255abd-a4d2-4bba-aeca-9c7c8b6a4184",
+   48,
+   "Allakhazam goods covered 48/48 by this list"
+  ],
+  [
+   "aa61a0b3-c045-43bd-8581-3401be065100",
+   "Eyja",
+   2,
+   163,
+   null,
+   "bbd2c5f0-c6e3-4897-9466-27f11486eaa0",
+   26,
+   "Allakhazam goods covered 25/25 by this list"
+  ],
+  [
+   "6543dc67-0b6c-497f-879c-539fcb1abb90",
+   "Wodin",
+   2,
+   163,
+   null,
+   "MidShields",
+   60,
+   "Allakhazam goods covered 58/63 by this list"
+  ],
+  [
+   "a4c27b6f-6dd0-4141-bb66-97af59aa83e7",
+   "Arlogh",
+   2,
+   163,
+   null,
+   "MidLeatherMerchant",
+   90,
+   "Allakhazam goods covered 90/108 by this list"
+  ]
+ ]
+}

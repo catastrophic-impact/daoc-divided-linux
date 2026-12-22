@@ -226,6 +226,77 @@ public class UT_AutonomousBotDecisionEngine
     }
 
     [Test]
+    public void IdlePartyLogsItsPullGateAfterFiveMinutesThenEveryFifteen()
+    {
+        // DR-439: parties held in formation with nothing in the log saying which gate condition was false.
+        long since = 1_000_000;
+        long first = AutonomousBotGroupCoordinator.PullGateFirstLogMilliseconds;
+        long repeat = AutonomousBotGroupCoordinator.PullGateRepeatMilliseconds;
+        Assert.Multiple(() =>
+        {
+            Assert.That(AutonomousBotGroupCoordinator.ShouldLogPullGate(0, 0, long.MaxValue / 2), Is.False,
+                "0 means the party is fighting or its task has not started");
+            Assert.That(AutonomousBotGroupCoordinator.ShouldLogPullGate(since, 0, since + first - 1), Is.False);
+            Assert.That(AutonomousBotGroupCoordinator.ShouldLogPullGate(since, 0, since + first), Is.True);
+            long logged = since + first;
+            Assert.That(AutonomousBotGroupCoordinator.ShouldLogPullGate(since, logged, logged + repeat - 1), Is.False);
+            Assert.That(AutonomousBotGroupCoordinator.ShouldLogPullGate(since, logged, logged + repeat), Is.True);
+            // A new idle episode after a fight logs again at its own five minutes, not fifteen after the old log.
+            long next = logged + 60_000;
+            Assert.That(AutonomousBotGroupCoordinator.ShouldLogPullGate(next, logged, next + first), Is.True);
+        });
+    }
+
+    [Test]
+    public void RvrHoldDeadlineEndsAWarbandHeldFifteenMinutes()
+    {
+        const long since = 1_000_000;
+        long deadline = AutonomousBotGroupCoordinator.RvrHoldDeadlineMilliseconds;
+        Assert.Multiple(() =>
+        {
+            Assert.That(deadline, Is.EqualTo(15 * 60_000));
+            Assert.That(AutonomousBotGroupCoordinator.HasRvrHoldTimedOut(0, long.MaxValue / 2), Is.False,
+                "0 means the leader is free, fighting or the task has not started");
+            Assert.That(AutonomousBotGroupCoordinator.HasRvrHoldTimedOut(since, since + deadline - 1), Is.False);
+            Assert.That(AutonomousBotGroupCoordinator.HasRvrHoldTimedOut(since, since + deadline), Is.True);
+        });
+    }
+
+    [Test]
+    public void RvrHoldCountsOnlyAStartedWarbandBetweenTargets()
+    {
+        static bool Held(eAutonomousObjectiveKind kind = eAutonomousObjectiveKind.RvR, bool raid = false,
+            bool started = true, string phase = "Choosing group target", bool fighting = false, bool blocked = true) =>
+            AutonomousBotGroupCoordinator.CountsAsRvrHold(kind, raid, started, phase, fighting, blocked);
+        Assert.Multiple(() =>
+        {
+            Assert.That(Held(), Is.True, "overnight 2026-11-25: 171 warbands held like this for 110 minutes");
+            Assert.That(Held(kind: eAutonomousObjectiveKind.GroupPve), Is.False, "PvE has its own deadlines");
+            Assert.That(Held(raid: true), Is.False, "realm raids follow their own staging order");
+            Assert.That(Held(started: false), Is.False);
+            Assert.That(Held(phase: "Meeting up"), Is.False, "assembly has its own no-show timeout");
+            Assert.That(Held(phase: "Regrouping"), Is.False);
+            Assert.That(Held(phase: "Siege in progress"), Is.False);
+            Assert.That(Held(fighting: true), Is.False, "a group fight is progress");
+            Assert.That(Held(blocked: false), Is.False, "a free leader is roaming, not held");
+        });
+    }
+
+    [Test]
+    public void PullBlockNamesListEveryFailedCondition()
+    {
+        Assert.Multiple(() =>
+        {
+            Assert.That(AutonomousBotGroupCoordinator.PullBlockNames(AutonomousBotGroupCoordinator.PullBlock.None),
+                Is.EqualTo("none"));
+            Assert.That(AutonomousBotGroupCoordinator.PullBlockNames(
+                    AutonomousBotGroupCoordinator.PullBlock.RecoveringBetweenPulls |
+                    AutonomousBotGroupCoordinator.PullBlock.PveComposition),
+                Is.EqualTo("RecoveringBetweenPulls,PveComposition"));
+        });
+    }
+
+    [Test]
     public void AssembledPartyWhoseLeaderChoosesNoTargetEndsAfterFiveMinutes()
     {
         // DR-252: a Mularn party stood in formation for 8.5 hours because nothing bounded this wait.

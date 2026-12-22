@@ -270,6 +270,7 @@ namespace DOL.GS
 
         /// <summary>The guild name before the bot enters the world (no broadcast needed).</summary>
         public static string GuildNameFor(GameBot bot) =>
+            bot != null && PlayerEventArmy.IsEventBotId(bot.DatabaseID) ? PlayerEventArmy.GuildName :
             bot?.IsEpicSpecialForce == true ? AutonomousEpicSpecialForces.GuildName : ShownGuild(bot)?.Name ?? string.Empty;
 
         #region Guild chat

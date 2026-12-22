@@ -1,0 +1,7917 @@
+{
+ "counts": {
+  "guild": 73,
+  "model": 27747,
+  "list_after_respawn": 182,
+  "name_case": 1319,
+  "class_from_template": 1438,
+  "list": 11,
+  "name": 136,
+  "class": 5
+ },
+ "fixed_a": 61,
+ "title_fixes": 34,
+ "title_notes": [
+  {
+   "template": 60168063,
+   "name": "Wylie Edyn",
+   "row": "Weapon Merchant",
+   "template_title": "Armor Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60167264,
+   "name": "Trill",
+   "row": "Instrument Merchant",
+   "template_title": "Weapon Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60167954,
+   "name": "Willa Dalston",
+   "row": "Merchant",
+   "template_title": "",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60157641,
+   "name": "Ailish",
+   "row": "",
+   "template_title": "Weapon Merchant",
+   "why": "row has no title; the template title is the one players see (b)"
+  },
+  {
+   "template": 60160412,
+   "name": "Elga Wyman",
+   "row": "Weapon Merchant",
+   "template_title": "Armor Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60161992,
+   "name": "Haskis Mordoo",
+   "row": "Merchant",
+   "template_title": "",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60158868,
+   "name": "Calldir Edyn",
+   "row": "Armor Merchant",
+   "template_title": "Weapon Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60164889,
+   "name": "Perry",
+   "row": "Arrow Merchant",
+   "template_title": "Fletching Merchant",
+   "why": "merchant row without its own list (c)"
+  },
+  {
+   "template": 60163043,
+   "name": "Lachlan",
+   "row": "Weapon Merchant",
+   "template_title": "",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60161202,
+   "name": "Gardowen Egesa",
+   "row": "Weapon Merchant",
+   "template_title": "",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60163256,
+   "name": "Ley Manton",
+   "row": "",
+   "template_title": "Weapon Merchant",
+   "why": "row has no title; the template title is the one players see (b)"
+  },
+  {
+   "template": 60164556,
+   "name": "Nulb Pew",
+   "row": "Bolts Merchant",
+   "template_title": "Armor Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60161263,
+   "name": "Gerb",
+   "row": "Crossbow Merchant",
+   "template_title": "Weapon Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60168050,
+   "name": "Wrenn Darkcloud",
+   "row": "Dummy Supervisor",
+   "template_title": "",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60162108,
+   "name": "Heylyn Aldar",
+   "row": "Bolts Merchant",
+   "template_title": "Arrow Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60160683,
+   "name": "Falla Hemingr",
+   "row": "Merchant",
+   "template_title": "",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60164432,
+   "name": "Nelda Fletcher",
+   "row": "Arrows Merchant",
+   "template_title": "Weapon Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60159310,
+   "name": "Colm",
+   "row": "Merchant",
+   "template_title": "Armor Merchant",
+   "why": "template shared by rows with other titles (c)"
+  },
+  {
+   "template": 60163763,
+   "name": "Master Eadberth",
+   "row": "Mercenary Trainer",
+   "template_title": "",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60158263,
+   "name": "Bard Medrend",
+   "row": "",
+   "template_title": "Hastener",
+   "why": "row has no title; the template title is the one players see (b)"
+  },
+  {
+   "template": 60158261,
+   "name": "Bard Eltonos",
+   "row": "",
+   "template_title": "Hastener",
+   "why": "row has no title; the template title is the one players see (b)"
+  },
+  {
+   "template": 60164075,
+   "name": "Minstrel Starlan",
+   "row": "",
+   "template_title": "Hastener",
+   "why": "row has no title; the template title is the one players see (b)"
+  },
+  {
+   "template": 60165610,
+   "name": "Sasha Fletcher",
+   "row": "Weapon Merchant",
+   "template_title": "Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60158259,
+   "name": "Bard",
+   "row": "",
+   "template_title": "Hastener",
+   "why": "row has no title; the template title is the one players see (b)"
+  },
+  {
+   "template": 60160806,
+   "name": "Feren Erimen",
+   "row": "Bows Merchant",
+   "template_title": "Weapon Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60161257,
+   "name": "Geofram Hael",
+   "row": "Armor Merchant",
+   "template_title": "",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60163360,
+   "name": "Local Bard",
+   "row": "",
+   "template_title": "Hastener",
+   "why": "row has no title; the template title is the one players see (b)"
+  },
+  {
+   "template": 60158024,
+   "name": "Argus Bowman",
+   "row": "Bows Merchant",
+   "template_title": "Weapon Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60162736,
+   "name": "Kalea Eldwig",
+   "row": "Vault Keeper",
+   "template_title": "",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60163177,
+   "name": "Laudine",
+   "row": "Crossbows Merchant",
+   "template_title": "Shield Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60158212,
+   "name": "Bairfhionn",
+   "row": "",
+   "template_title": "Shield Merchant",
+   "why": "row has no title; the template title is the one players see (b)"
+  },
+  {
+   "template": 60164071,
+   "name": "Minstrel of Albion",
+   "row": "",
+   "template_title": "Hastener",
+   "why": "row has no title; the template title is the one players see (b)"
+  },
+  {
+   "template": 60160338,
+   "name": "Edern",
+   "row": "Crossbow Merchant",
+   "template_title": "Weapon Merchant",
+   "why": "template shared by rows with other titles (c)"
+  },
+  {
+   "template": 60160442,
+   "name": "Eluned",
+   "row": "Armor Merchant",
+   "template_title": "",
+   "why": "row is titled a merchant but is not one (c)"
+  },
+  {
+   "template": 60162901,
+   "name": "Kimmy Glaze",
+   "row": "Bolts Merchant",
+   "template_title": "Arrow Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60160369,
+   "name": "Eiddin Walelden",
+   "row": "Bolts Merchant",
+   "template_title": "Arrow Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60158237,
+   "name": "Balthazar Encambrion",
+   "row": "Weapon Merchant",
+   "template_title": "Armor Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60158260,
+   "name": "Bard Daylin",
+   "row": "",
+   "template_title": "Hastener",
+   "why": "row has no title; the template title is the one players see (b)"
+  },
+  {
+   "template": 60158259,
+   "name": "Bard",
+   "row": "",
+   "template_title": "Hastener",
+   "why": "row has no title; the template title is the one players see (b)"
+  },
+  {
+   "template": 60162553,
+   "name": "Ither",
+   "row": "Crossbow Merchant",
+   "template_title": "Weapon Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60158276,
+   "name": "Barkeep Dwerrav",
+   "row": "",
+   "template_title": "Merchant",
+   "why": "row has no title; the template title is the one players see (b)"
+  },
+  {
+   "template": 60166080,
+   "name": "Siom Felanis",
+   "row": "Armor Merchant",
+   "template_title": "Weapon Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60164591,
+   "name": "Odharnait",
+   "row": "",
+   "template_title": "Merchant",
+   "why": "row has no title; the template title is the one players see (b)"
+  },
+  {
+   "template": 60167259,
+   "name": "Tria Ellowis",
+   "row": "",
+   "template_title": "Armor Merchant",
+   "why": "row has no title; the template title is the one players see (b)"
+  },
+  {
+   "template": 60161544,
+   "name": "Graeme Dalston",
+   "row": "Weapon Merchant",
+   "template_title": "Shield Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60160413,
+   "name": "Elger Leafblade",
+   "row": "Bow Merchant",
+   "template_title": "Weapon Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60163321,
+   "name": "Linidd",
+   "row": "Weapon Merchant",
+   "template_title": "Poison Merchant",
+   "why": "template shared by rows with other titles (c)"
+  },
+  {
+   "template": 60165112,
+   "name": "Radella Fletcher",
+   "row": "Bolts Merchant",
+   "template_title": "Weapon Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60162609,
+   "name": "Jarlath",
+   "row": "",
+   "template_title": "Armor Merchant",
+   "why": "row has no title; the template title is the one players see (b)"
+  },
+  {
+   "template": 60158662,
+   "name": "Boudron Fletcher",
+   "row": "Weapon Armor",
+   "template_title": "Smith",
+   "why": "merchant row without its own list (c)"
+  },
+  {
+   "template": 60166517,
+   "name": "Staeven Bowman",
+   "row": "Bow Merchant",
+   "template_title": "Weapon Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60157714,
+   "name": "Alden Fletcher",
+   "row": "Bolts Merchant",
+   "template_title": "Arrow Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60160729,
+   "name": "Farl Dalston",
+   "row": "Armor Merchant",
+   "template_title": "Weapon Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60161396,
+   "name": "Gleda Fletcher",
+   "row": "Bolts Merchant",
+   "template_title": "Arrow Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60157715,
+   "name": "Aldrin Collyer",
+   "row": "Bow Merchant",
+   "template_title": "Weapon Merchant",
+   "why": "planned: template title -> row title"
+  },
+  {
+   "template": 60159663,
+   "name": "Daodel",
+   "row": "Merchant",
+   "template_title": "Armor Merchant",
+   "why": "template title is more specific than \"Merchant\" (b)"
+  },
+  {
+   "template": 60158221,
+   "name": "Ballach",
+   "row": "Part of Essence of Life Quest",
+   "template_title": "",
+   "why": "row title is a DOL quest marker, not a live title (b)"
+  },
+  {
+   "template": 60161726,
+   "name": "Guard Alakyrr",
+   "row": "Part of Aiding Guard Alakyrr Quest",
+   "template_title": "",
+   "why": "row title is a DOL quest marker, not a live title (b)"
+  },
+  {
+   "template": 60162002,
+   "name": "Hastener Ron'tenk",
+   "row": "",
+   "template_title": "Hastener",
+   "why": "row has no title; the template title is the one players see (b)"
+  },
+  {
+   "template": 60162001,
+   "name": "Hastener En'teliane",
+   "row": "",
+   "template_title": "Hastener",
+   "why": "row has no title; the template title is the one players see (b)"
+  },
+  {
+   "template": 60161292,
+   "name": "Ghost of Midwinter Present",
+   "row": "A Midwinter Madrigal Quest",
+   "template_title": "",
+   "why": "row title is a DOL quest marker, not a live title (b)"
+  },
+  {
+   "template": 60161291,
+   "name": "Ghost of Midwinter Past",
+   "row": "A Midwinter Madrigal Quest",
+   "template_title": "",
+   "why": "row title is a DOL quest marker, not a live title (b)"
+  },
+  {
+   "template": 60161290,
+   "name": "Ghost of Midwinter Future",
+   "row": "A Midwinter Madrigal Quest",
+   "template_title": "",
+   "why": "row title is a DOL quest marker, not a live title (b)"
+  }
+ ],
+ "rows": [
+  {
+   "mob": "001edec5-a0a9-4af4-9b37-0d94252ca5f2",
+   "name": "Wylie Edyn",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbSorcererStaffs",
+   "region": 1,
+   "realm": 1,
+   "template": 60168063,
+   "template_name": "Wylie Edyn",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Armor Merchant"
+    ],
+    "model": [
+     "85"
+    ],
+    "list_after_respawn": "7ad82f5f-7e07-44bd-90c5-7be5ce76523f"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "02e7804b-aad6-4262-98a7-e452c9ed8d4a",
+   "name": "Trill",
+   "guild": "Instrument Merchant",
+   "class": "GameMerchant",
+   "list": "AlbInstruments",
+   "region": 1,
+   "realm": 1,
+   "template": 60167264,
+   "template_name": "Trill",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Weapon Merchant"
+    ],
+    "list_after_respawn": "c2fba94c-374f-4142-a70b-9a229b09e2e0"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "036ba87d-2324-4f4a-b19b-3df1370f60cd",
+   "name": "Blanche",
+   "guild": "Dye Merchant",
+   "class": "GameMerchant",
+   "list": "77793019",
+   "region": 201,
+   "realm": 3,
+   "template": 60158485,
+   "template_name": "Blanche",
+   "template_guild": "Dye Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "249f29ff-a150-4f07-b8b0-1557e233445f"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "0472f9dc-fadd-4c39-a6a2-724d4b1e2e24",
+   "name": "Willa Dalston",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "AlbFeathers",
+   "region": 10,
+   "realm": 1,
+   "template": 60167954,
+   "template_name": "Willa Dalston",
+   "template_guild": "",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     ""
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "0499de58-e4c9-4849-8fd5-da0b98739f78",
+   "name": "Tora",
+   "guild": "Bountycraft Merchant",
+   "class": "GameBountyMerchant",
+   "list": "midBPTotem",
+   "region": 101,
+   "realm": 2,
+   "template": 60167153,
+   "template_name": "Tora",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Merchant"
+    ]
+   },
+   "group": "a (planned on fix/verifyworld-1204)"
+  },
+  {
+   "mob": "05044bfc-bc06-4e65-8ac1-511d2bf2b0ff",
+   "name": "Oilibhear",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-all-mid",
+   "region": 101,
+   "realm": 2,
+   "template": 60164604,
+   "template_name": "Oilibhear",
+   "template_guild": "Poison Merchant",
+   "template_users": 3,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "midpoison3"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "060795ed-5775-4b62-8250-922392b750a6",
+   "name": "Ailish",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 201,
+   "realm": 3,
+   "template": 60157641,
+   "template_name": "Ailish",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Weapon Merchant"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameMerchant"
+    ],
+    "list": "43d6605b-da4e-48d0-8850-4b607631ce15"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "0691868b-4702-4164-bdf9-3d33c3b50023",
+   "name": "Elzbet Sable",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbLeatherSiluric",
+   "region": 10,
+   "realm": 1,
+   "template": 60160451,
+   "template_name": "Elzbet Sable",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "model": [
+     "75"
+    ],
+    "list_after_respawn": "c5b30e17-0ad7-40b5-ae98-151b7d40221f"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "08c9dae7-79df-484f-96f4-eac74f81048e",
+   "name": "seithkona",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60165739,
+   "template_name": "seithkona initiate",
+   "template_guild": null,
+   "template_users": 10,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "seithkona initiate"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as level-5 \"seithkona initiate\"; 22005 is seithkona 14-16 (rows 14-17)"
+  },
+  {
+   "mob": "0af5702b-f7ab-45b5-92b1-fee3432906f8",
+   "name": "Elga Wyman",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbCabalistStaffs",
+   "region": 1,
+   "realm": 1,
+   "template": 60160412,
+   "template_name": "Elga Wyman",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Armor Merchant"
+    ],
+    "model": [
+     "5"
+    ],
+    "list_after_respawn": "5a80912d-8291-4d2b-8314-420fa0288170"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "0b110eb9-3eb5-414f-ad23-ff2618643d5a",
+   "name": "Haskis Mordoo",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "c51b7d67-850a-44e4-ba08-b03b1606c5c5",
+   "region": 1,
+   "realm": 1,
+   "template": 60161992,
+   "template_name": "Haskis Mordoo",
+   "template_guild": "",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     ""
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "0bb6f5be-136e-47bb-a23a-caa51ecadb0a",
+   "name": "Marna",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "AlbCraftComponents",
+   "region": 10,
+   "realm": 1,
+   "template": 60163711,
+   "template_name": "Marna",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "f9135a51-e52a-4714-b5db-7f704ff1655c"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "0c21b85f-8833-44c2-a9c9-a629020cdabc",
+   "name": "Ember",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbSlashing2",
+   "region": 1,
+   "realm": 1,
+   "template": 60160453,
+   "template_name": "Ember",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "acf2bb52-7ae2-416b-8fd8-4e9596f2376a"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "0e164ae4-9857-4ec6-b1ff-463b36dc1675",
+   "name": "Calldir Edyn",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "5a80912d-8291-4d2b-8314-420fa0288170",
+   "region": 1,
+   "realm": 1,
+   "template": 60158868,
+   "template_name": "Calldir Edyn",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Weapon Merchant"
+    ],
+    "list_after_respawn": "AlbSorcererStaffs"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "100028710",
+   "name": "Fidelma",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "HibRobeDyeMerchant",
+   "region": 181,
+   "realm": 3,
+   "template": 60160830,
+   "template_name": "Fidelma",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "89e2e77f-dc80-4b5c-ad2f-c3980e3436f2"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "100028740",
+   "name": "Laura",
+   "guild": "Guild Registrar",
+   "class": "GuildRegistrar",
+   "list": null,
+   "region": 181,
+   "realm": 3,
+   "template": 60163112,
+   "template_name": "Lanra",
+   "template_guild": "Guild Registrar",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Lanra"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "100028763",
+   "name": "Lemfid",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "HibSpellAlchMerchant",
+   "region": 181,
+   "realm": 3,
+   "template": 60163208,
+   "template_name": "Lemfid",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "59615c76-02a9-4d53-acb0-9ed5e257a60c"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "100028776",
+   "name": "Finndith",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "HibBowArrowMerchant",
+   "region": 181,
+   "realm": 3,
+   "template": 60160862,
+   "template_name": "Finndith",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "e66a8c42-c29e-4952-a4c2-fde5863505c9"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "100028842",
+   "name": "Byrania",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "HibSpellAlchMerchant",
+   "region": 181,
+   "realm": 3,
+   "template": 60158815,
+   "template_name": "Byrania",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "02bc74d5-9bc9-4f51-98c9-39f40ed4d5e4"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "100031187",
+   "name": "Cedric",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "HibCraftingComponents",
+   "region": 201,
+   "realm": 3,
+   "template": 60158998,
+   "template_name": "Cedric",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "777006"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "100033303",
+   "name": "Perry",
+   "guild": "Arrow Merchant",
+   "class": "GameMerchant",
+   "list": null,
+   "region": 242,
+   "realm": 2,
+   "template": 60164889,
+   "template_name": "Perry",
+   "template_guild": "Fletching Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Fletching Merchant"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "10d32263-5be0-4b0e-a19e-406ef39f1ab4",
+   "name": "Osric",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbSlashCrushPierce",
+   "region": 1,
+   "realm": 1,
+   "template": 60164730,
+   "template_name": "Osric",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "7b52e50c-fde3-4799-be9f-15b814b90504"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "10fe16b9-9976-41aa-af31-6eab0b096009",
+   "name": "Gwendolyn Arlington",
+   "guild": "Dye Merchant",
+   "class": "GameMerchant",
+   "list": "ClothDye2",
+   "region": 1,
+   "realm": 1,
+   "template": 60161887,
+   "template_name": "Gwendolyn Arlington",
+   "template_guild": "Dye Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "bd459188-2f47-4c1c-80bb-8ced4e924de2"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "113fc5c8-6162-4a2b-8745-b6793e45df9f",
+   "name": "Mif Feit",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbStaffs",
+   "region": 1,
+   "realm": 1,
+   "template": 60164007,
+   "template_name": "Mif Feit",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "54b8e407-8ceb-4246-90f2-6c668cb7dfb8"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "11817f39-c48a-4a3a-bc20-66af9eb5a425",
+   "name": "Elvar Tambor",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbThrusting",
+   "region": 1,
+   "realm": 1,
+   "template": 60160445,
+   "template_name": "Elvar Tambor",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "26a2a70e-1e66-4078-bd2d-7537810adca7"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "1230b423-50fd-4445-8a2b-d08a3777a0be",
+   "name": "Ewen",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "77793005",
+   "region": 201,
+   "realm": 3,
+   "template": 60160636,
+   "template_name": "Ewen",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "model": [
+     "372"
+    ],
+    "list_after_respawn": "b774964f-1b8e-4160-81f3-5f6859564e97"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "1700f409-c9a8-4840-a772-6c288d3328d6",
+   "name": "Eabae Egesa",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbWizardStaffs",
+   "region": 1,
+   "realm": 1,
+   "template": 60160291,
+   "template_name": "Eabae Egesa",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "c2fba94c-374f-4142-a70b-9a229b09e2e0"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "17a6b41e-6194-44f4-944b-a837af209b23",
+   "name": "Jack Landrey",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbPlateAlloyScaled",
+   "region": 1,
+   "realm": 1,
+   "template": 60162574,
+   "template_name": "Jack Landrey",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "05b51f99-f604-43f8-bb7a-a4cfe3454262"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "1b7fb699-8181-494f-aa35-f80c78f54433",
+   "name": "Guardsman Exeter",
+   "guild": "",
+   "class": "GameGuard",
+   "list": null,
+   "region": 10,
+   "realm": 1,
+   "template": 60167631,
+   "template_name": "Veteran Guardsman",
+   "template_guild": null,
+   "template_users": 25,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Veteran Guardsman"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "1beabae8-c5df-44a3-91f8-5394bad70cdd",
+   "name": "Dyemaster Druce",
+   "guild": "Dye Merchant",
+   "class": "GameMerchant",
+   "list": "LeatherDye1",
+   "region": 1,
+   "realm": 1,
+   "template": 60160269,
+   "template_name": "Dyemaster Druce",
+   "template_guild": "Dye Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "bd459188-2f47-4c1c-80bb-8ced4e924de2"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "1c29fff4-3636-4508-9eb6-07069d68f2f2",
+   "name": "Seamstress Marie",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbQuiltedCloth",
+   "region": 1,
+   "realm": 1,
+   "template": 60165711,
+   "template_name": "Seamstress Marie",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "bb2c51d3-4aaf-4390-b5df-742fd7713dd6"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "1c38aa26-1c4c-4f09-932c-2356e178fcce",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "1f203006-538d-439c-a33e-cee0d030f4c2",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "1f6954ea-7621-4c42-9414-fd14228dd24f",
+   "name": "Haylei",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "MidFeathers2",
+   "region": 101,
+   "realm": 2,
+   "template": 60162049,
+   "template_name": "Haylei",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "MidFeathers"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "1fd0d921-ce2c-41a4-baf2-8f196c2dc7a0",
+   "name": "Allia Fletcher",
+   "guild": "Arrow Merchant",
+   "class": "GameMerchant",
+   "list": "ad273152-ace5-4faf-b805-ac52fa59b9a1",
+   "region": 330,
+   "realm": 1,
+   "template": 60157753,
+   "template_name": "Allia Fletcher",
+   "template_guild": "Arrow Merchant",
+   "template_users": 3,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "4e30837a-8fe3-4f62-beb1-ebfdb76af4dc"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "1fee7829-a6db-436e-ba66-4a3e4cbf84a2",
+   "name": "Jorun",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "MidCraftingComponents2",
+   "region": 101,
+   "realm": 2,
+   "template": 60162674,
+   "template_name": "Jorun",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "MidTailoringMerchant"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "20045234-5408-4cd9-a367-492686d0d264",
+   "name": "Riber",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-all-hib",
+   "region": 335,
+   "realm": 3,
+   "template": 60165307,
+   "template_name": "Riber",
+   "template_guild": "Poison Merchant",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "44071d35-1595-422c-bf7a-6000f38b2b27"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "20eca5d2-4e13-4e7d-ac60-0f1937194db7",
+   "name": "Lachlan",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "HibPiercingMerchant",
+   "region": 200,
+   "realm": 3,
+   "template": 60163043,
+   "template_name": "Lachlan",
+   "template_guild": "",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     ""
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "21217ad3-06b6-4f7a-813b-32921d1a7dae",
+   "name": "Finian",
+   "guild": "Vault Banker",
+   "class": "GameNPC",
+   "list": null,
+   "region": 202,
+   "realm": 3,
+   "template": 60160857,
+   "template_name": "Finian",
+   "template_guild": "",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     ""
+    ],
+    "model": [
+     "336"
+    ]
+   },
+   "group": "a",
+   "why": "Hib housing Vault Banker (EoD: no template) lost its title to the Finian template"
+  },
+  {
+   "mob": "212484eb-9d1c-4b87-8d1c-b69f5e61481a",
+   "name": "Dympna",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "HibCruaighMerchant",
+   "region": 200,
+   "realm": 3,
+   "template": 60160282,
+   "template_name": "Dympna",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "df0dfa8c-71f1-4b7d-b2fc-c47cbe034f73"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "21d939d0-2e6a-4a49-97c7-26a8bf431793",
+   "name": "Ban Ronem",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbSlashing2",
+   "region": 1,
+   "realm": 1,
+   "template": 60158239,
+   "template_name": "Ban Ronem",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "87f41e11-4bb4-4ae8-8874-51f074398a95"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "2215000b-43f6-423a-989b-0e9c8fb6c7d3",
+   "name": "Arzhela",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "HibCruaighMerchant",
+   "region": 200,
+   "realm": 3,
+   "template": 60158095,
+   "template_name": "Arzhela",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "df0dfa8c-71f1-4b7d-b2fc-c47cbe034f73"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "22285854-aab2-4764-9e3d-557e890dc773",
+   "name": "Gardowen Egesa",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbWizardStaffs",
+   "region": 10,
+   "realm": 1,
+   "template": 60161202,
+   "template_name": "Gardowen Egesa",
+   "template_guild": "",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     ""
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "231313cf-eb6a-408f-9811-f697c705ffb7",
+   "name": "Ley Manton",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 1,
+   "realm": 1,
+   "template": 60163256,
+   "template_name": "Ley Manton",
+   "template_guild": "Weapon Merchant",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Weapon Merchant"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameMerchant"
+    ],
+    "list": "93cd2d04-d5db-4754-b0b8-c976e0b65960"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "2425d6d1-5e48-4482-855e-120e8e9fc4cd",
+   "name": "Nulb Pew",
+   "guild": "Bolts Merchant",
+   "class": "GameMerchant",
+   "list": "AlbBoltsOnly",
+   "region": 1,
+   "realm": 1,
+   "template": 60164556,
+   "template_name": "Nulb Pew",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Armor Merchant"
+    ],
+    "list_after_respawn": "c5b30e17-0ad7-40b5-ae98-151b7d40221f"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "2597a045-eff2-4021-8294-f6af04a4662b",
+   "name": "Jeffrey Jefferson",
+   "guild": "",
+   "class": "GameGuard",
+   "list": null,
+   "region": 10,
+   "realm": 1,
+   "template": 60161740,
+   "template_name": "Guard Eraedus",
+   "template_guild": "",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Guard Eraedus"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "2609f9e1-cb84-4ff6-b83e-c21926d7a72b",
+   "name": "Gerb",
+   "guild": "Crossbow Merchant",
+   "class": "GameMerchant",
+   "list": "a964f100-e4b8-428e-9224-de5d70a53dfa",
+   "region": 1,
+   "realm": 1,
+   "template": 60161263,
+   "template_name": "Gerb",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Weapon Merchant"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "26546327-b0eb-457b-bdda-392bf4c0ff5f",
+   "name": "Xizxx",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "HibCarbideWeaponMerchant",
+   "region": 181,
+   "realm": 0,
+   "template": 60168083,
+   "template_name": "Xizxx",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "7427c846-d2fe-464c-a3f7-7afa7d670608"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "26d35fd3-5b3f-4c19-aad6-a5165a9956cf",
+   "name": "Riber",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-all-hib",
+   "region": 200,
+   "realm": 3,
+   "template": 60165307,
+   "template_name": "Riber",
+   "template_guild": "Poison Merchant",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "44071d35-1595-422c-bf7a-6000f38b2b27"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "276c30c8-ea2f-4928-99a1-6a6bfb34f04e",
+   "name": "Wrenn Darkcloud",
+   "guild": "Dummy Supervisor",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 3,
+   "template": 60168050,
+   "template_name": "Wrenn Darkcloud",
+   "template_guild": "",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     ""
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "287fd71c-a4da-461b-9953-ebbc85e28e08",
+   "name": "Muadhnait",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "HibStaffMerchant",
+   "region": 200,
+   "realm": 3,
+   "template": 60164264,
+   "template_name": "Muadhnait",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "b0665041-3482-49ca-aa8b-0d073db6dd2a"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "28d9001e-de78-411f-9fa7-1792fa8d694a",
+   "name": "Kulo",
+   "guild": "Emerald Weapon Merchant",
+   "class": "GameEmeraldSealsMerchant",
+   "list": "KuloDFMerchantList",
+   "region": 249,
+   "realm": 1,
+   "template": 60163013,
+   "template_name": "Kulo",
+   "template_guild": "Emerald Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "54d534c2-1b19-4793-bb5e-af1487358fdb"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "28e2c2cb-1b0d-4d2d-a345-f51259329e6f",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "2953ea53-eb71-4cbb-ad06-6ecc27782ca4",
+   "name": "Annete Howell",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "AlbAlchemy",
+   "region": 51,
+   "realm": 1,
+   "template": 60157916,
+   "template_name": "Annete Howell",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "model": [
+     "38"
+    ],
+    "list_after_respawn": "ecabb583-acd0-47f1-b7ab-ac41c1892a3d"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "2c6c3637-bb10-42fd-ad39-84a3ca9de0eb",
+   "name": "Kalla",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-low-hib",
+   "region": 200,
+   "realm": 3,
+   "template": 60162743,
+   "template_name": "Kalla",
+   "template_guild": "Poison Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "ee8d9f86-cdab-4345-b734-e07437056daf"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "2f237e35-a920-4106-9cb4-cd1d66c0d6dd",
+   "name": "Aarzrrck",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "HibBowArrowMerchant",
+   "region": 181,
+   "realm": 0,
+   "template": 60157503,
+   "template_name": "Aarzrrck",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "979d4849-6b1d-483d-8329-64e56295177c"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "2fa89236-6d37-47ca-baf5-785db5f42137",
+   "name": "Sar Aldar",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbChain",
+   "region": 1,
+   "realm": 1,
+   "template": 60165588,
+   "template_name": "Sar Aldar",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "f0555786-8c84-4f57-9763-9ab9dd4e81af"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "314b7194-48b5-48ab-8ff0-03cad3e3f287",
+   "name": "Morin Davem",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbRomanLeather",
+   "region": 1,
+   "realm": 1,
+   "template": 60164184,
+   "template_name": "Morin Davem",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "b602fc81-970f-4092-a301-b658d6c6dbfa"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "332dd2df-dd00-49cc-862e-f6626da1d493",
+   "name": "Heylyn Aldar",
+   "guild": "Bolts Merchant",
+   "class": "GameMerchant",
+   "list": "4e30837a-8fe3-4f62-beb1-ebfdb76af4dc",
+   "region": 1,
+   "realm": 1,
+   "template": 60162108,
+   "template_name": "Heylyn Aldar",
+   "template_guild": "Arrow Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Arrow Merchant"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "361a7b95-ae76-430d-8196-8144dbd970bf",
+   "name": "Etie",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-high-alb",
+   "region": 1,
+   "realm": 1,
+   "template": 60160608,
+   "template_name": "Etie",
+   "template_guild": "Poison Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "b5163320-2b42-44ea-9376-8bf747b6a584"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "3785c475-fdad-45c2-9dcf-573f689ec4b1",
+   "name": "Sentinel Andreasa",
+   "guild": "",
+   "class": "GameGuard",
+   "list": null,
+   "region": 200,
+   "realm": 3,
+   "template": 60165765,
+   "template_name": "Sentinel",
+   "template_guild": "",
+   "template_users": 17,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Sentinel"
+    ],
+    "model": [
+     "378;388;361;365"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "37b2625f-3ae8-451e-8645-0979c18f7e6b",
+   "name": "Ander",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-low-mid",
+   "region": 101,
+   "realm": 2,
+   "template": 60157876,
+   "template_name": "Ander",
+   "template_guild": "Poison Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "midpoison2"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "37deec15-a5a5-42ff-a55e-ba447dc193b0",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "38130a8d-77a4-4066-ac1d-bb9f226bd7f1",
+   "name": "Daon",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "HibFullStaffMerchant",
+   "region": 181,
+   "realm": 3,
+   "template": 60159664,
+   "template_name": "Daon",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "d79d5d7a-2cdd-4abd-b94e-82ac0583aa06"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "393d04d5-e8f7-4f62-a4bf-82eac0b68b45",
+   "name": "Ebril",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "CruaighLeather",
+   "region": 200,
+   "realm": 3,
+   "template": 60160323,
+   "template_name": "Ebril",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "df0dfa8c-71f1-4b7d-b2fc-c47cbe034f73"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "3c2b9eb5-b390-4b19-a8ff-7f4e524592a8",
+   "name": "Guardsman",
+   "guild": "",
+   "class": "GameGuard",
+   "list": null,
+   "region": 1,
+   "realm": 1,
+   "template": 60167630,
+   "template_name": "Veteran Guardsman",
+   "template_guild": null,
+   "template_users": 16,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Veteran Guardsman"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "3f415822-d6e6-4923-b30a-2dd72d73aad9",
+   "name": "Linidd",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "9704f11f-6082-47b6-bd9e-99fc72f27237",
+   "region": 1,
+   "realm": 1,
+   "template": 60163321,
+   "template_name": "Linidd",
+   "template_guild": "Poison Merchant",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "model": [
+     "8"
+    ],
+    "list_after_respawn": "AlbPoison1"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "4267b065-588e-40ae-902b-4d8891039d4a",
+   "name": "Karn Graem",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "44ac972a-7aab-4d9c-8c2e-2c0fa5313c6a",
+   "region": 1,
+   "realm": 1,
+   "template": 60162766,
+   "template_name": "Karn Graem",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "88701d36-533d-4c2a-b28b-9262d028af30"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "427f53b2-8e30-4283-8bac-5270efa46cf8",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "434c15e0-35ae-4e11-acb6-a282822f5f8b",
+   "name": "Solveig",
+   "guild": "Dye Merchant",
+   "class": "GameMerchant",
+   "list": "EnamelDye3",
+   "region": 101,
+   "realm": 2,
+   "template": 60166355,
+   "template_name": "Solveig",
+   "template_guild": "Dye Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "EnamelDye4"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "439839a1-6862-4b4c-bbb6-f835fb4045c1",
+   "name": "Falla Hemingr",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "MidClothworking",
+   "region": 101,
+   "realm": 2,
+   "template": 60160683,
+   "template_name": "Falla Hemingr",
+   "template_guild": null,
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     ""
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "449ee2b6-ed21-4432-b7c2-40fb27fef3f6",
+   "name": "Nelda Fletcher",
+   "guild": "Arrows Merchant",
+   "class": "GameMerchant",
+   "list": "AlbArrowsOnly",
+   "region": 1,
+   "realm": 1,
+   "template": 60164432,
+   "template_name": "Nelda Fletcher",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Weapon Merchant"
+    ],
+    "list_after_respawn": "b50a7efc-da05-4244-96b4-955a16b754b1"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "4561c14d-ea9e-4274-8950-6908b3d6a483",
+   "name": "Erwin Holdyn",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbQuiltedCloth",
+   "region": 1,
+   "realm": 1,
+   "template": 60160580,
+   "template_name": "Erwin Holdyn",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "c5b30e17-0ad7-40b5-ae98-151b7d40221f"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "4ac4fbff-d5c0-484f-9ea9-a29c83b716dd",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "4acc430d-b79b-4964-9e9f-815e13f85b9c",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "4b0f14bf-6091-4065-b2cc-40fe3f6c0ca7",
+   "name": "Constance Fiara",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "AlbSpellcraft",
+   "region": 51,
+   "realm": 1,
+   "template": 60159364,
+   "template_name": "Constance Fiara",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "model": [
+     "88"
+    ],
+    "list_after_respawn": "71b71a3b-d142-4a71-adf0-d2525ec9e0ae"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "4c103433-488a-4b0e-8987-c97e678d184a",
+   "name": "Stephan Fall",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbChain1",
+   "region": 1,
+   "realm": 1,
+   "template": 60166542,
+   "template_name": "Stephan Fall",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "87f41e11-4bb4-4ae8-8874-51f074398a95"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "4cfafc13-ac56-4fa0-a435-cb804435fa84",
+   "name": "Samwell Hornly",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbStaffs",
+   "region": 1,
+   "realm": 1,
+   "template": 60165567,
+   "template_name": "Samwell Hornly",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "9e7e33a7-7f5c-461e-8a17-f13a4fdb4335"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "4d201bf9-9b04-4855-88e9-3970ae2bd605",
+   "name": "Aelda",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbChain",
+   "region": 1,
+   "realm": 1,
+   "template": 60157586,
+   "template_name": "Aelda",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "f0555786-8c84-4f57-9763-9ab9dd4e81af"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "4d92e1a3-6980-403b-a132-e81c89fd2d06",
+   "name": "Crep Pew",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "Albthrusting",
+   "region": 1,
+   "realm": 1,
+   "template": 60159491,
+   "template_name": "Crep Pew",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "26a2a70e-1e66-4078-bd2d-7537810adca7"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "4e0b7f0d-0dc3-4456-b2fa-152049c6212b",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "4e6401d5-75a8-421f-9a7c-c0dceac7d2d6",
+   "name": "Colm",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "ad273152-ace5-4faf-b805-ac52fa59b9a1",
+   "region": 200,
+   "realm": 3,
+   "template": 60159310,
+   "template_name": "Colm",
+   "template_guild": "Armor Merchant",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Armor Merchant"
+    ],
+    "model": [
+     "350"
+    ],
+    "list_after_respawn": "0daf2f57-06d0-4fb9-9696-89a9d473819a"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "4ee0b488-d562-49e2-ad5d-abd9b92a38c6",
+   "name": "Seren",
+   "guild": "Arrow Merchant",
+   "class": "GameMerchant",
+   "list": "Kelsi",
+   "region": 201,
+   "realm": 3,
+   "template": 60165830,
+   "template_name": "Seren",
+   "template_guild": "Arrow Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "model": [
+     "386"
+    ],
+    "list_after_respawn": "ad273152-ace5-4faf-b805-ac52fa59b9a1"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "4fbc7d92-332d-4f56-9f4a-7b57312af933",
+   "name": "Master Eadberth",
+   "guild": "Mercenary Trainer",
+   "class": "MercenaryTrainer",
+   "list": null,
+   "region": 1,
+   "realm": 1,
+   "template": 60163763,
+   "template_name": "Master Eadberth",
+   "template_guild": "",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     ""
+    ],
+    "model": [
+     "33"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "511f93ad-c99b-459c-ada5-8acb88921e17",
+   "name": "Bard Medrend",
+   "guild": "",
+   "class": "GameHastener",
+   "list": null,
+   "region": 201,
+   "realm": 3,
+   "template": 60158263,
+   "template_name": "Bard Medrend",
+   "template_guild": "Hastener",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Hastener"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "5135ef58-bb98-4a24-9918-8287b0200b09",
+   "name": "Bard Eltonos",
+   "guild": "",
+   "class": "GameHastener",
+   "list": null,
+   "region": 201,
+   "realm": 3,
+   "template": 60158261,
+   "template_name": "Bard Eltonos",
+   "template_guild": "Hastener",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Hastener"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "54f18a14-f9b4-41c6-9e48-899bf1666bdb",
+   "name": "Minstrel Starlan",
+   "guild": "",
+   "class": "GameHastener",
+   "list": null,
+   "region": 10,
+   "realm": 1,
+   "template": 60164075,
+   "template_name": "Minstrel Starlan",
+   "template_guild": "Hastener",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Hastener"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "55093d40-a72c-4e5a-a1b2-c0dcd77a3703",
+   "name": "Sasha Fletcher",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbXBows",
+   "region": 10,
+   "realm": 1,
+   "template": 60165610,
+   "template_name": "Sasha Fletcher",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Merchant"
+    ],
+    "model": [
+     "82"
+    ],
+    "list_after_respawn": "42933032-0cbf-4a49-8af9-650389fb532b"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "550e0453-6797-4ec0-a259-dc07ee2675f1",
+   "name": "Dyemaster Camdene",
+   "guild": "Dye Merchant",
+   "class": "GameMerchant",
+   "list": "ClothDye3",
+   "region": 1,
+   "realm": 1,
+   "template": 60160266,
+   "template_name": "Dyemaster Camdene",
+   "template_guild": "Dye Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "bd459188-2f47-4c1c-80bb-8ced4e924de2"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "567df987-8be7-40bd-9f5d-5f2991254e96",
+   "name": "Guardian",
+   "guild": "",
+   "class": "GameGuard",
+   "list": null,
+   "region": 200,
+   "realm": 3,
+   "template": 60165767,
+   "template_name": "Sentinel",
+   "template_guild": "",
+   "template_users": 10,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Sentinel"
+    ],
+    "model": [
+     "390;388;365"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "57f78b92-12ac-4cee-9bc6-d97f5eb52ee6",
+   "name": "Guardian",
+   "guild": "",
+   "class": "GameGuard",
+   "list": null,
+   "region": 200,
+   "realm": 3,
+   "template": 60165767,
+   "template_name": "Sentinel",
+   "template_guild": "",
+   "template_users": 10,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Sentinel"
+    ],
+    "model": [
+     "390;388;365"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "58e7b11e-5b74-4404-8e26-7e52db6728c5",
+   "name": "Bard",
+   "guild": "",
+   "class": "GameHastener",
+   "list": null,
+   "region": 201,
+   "realm": 3,
+   "template": 60158259,
+   "template_name": "Bard",
+   "template_guild": "Hastener",
+   "template_users": 3,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Hastener"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "592b419a-7019-4db2-a20d-75a8cf7899b7",
+   "name": "Gilley Fletcher",
+   "guild": "Arrow Merchant",
+   "class": "GameMerchant",
+   "list": "AlbArrowsOnly",
+   "region": 1,
+   "realm": 1,
+   "template": 60161347,
+   "template_name": "Gilley Fletcher",
+   "template_guild": "Arrow Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "377ee6b1-8dc7-4d4a-83d9-6a48ecd52026"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "5975a676-0911-4e4e-a427-ecf715c78856",
+   "name": "Cynwise Thatcher",
+   "guild": "Dye Merchant",
+   "class": "GameMerchant",
+   "list": "EnamelDye1",
+   "region": 51,
+   "realm": 1,
+   "template": 60159595,
+   "template_name": "Cynwise Thatcher",
+   "template_guild": "Dye Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "d5dae557-9952-410e-9e5d-5266a288e901"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "59a53138-c5f9-4e66-a537-4f78851dfcee",
+   "name": "Bryanna",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "HibEnchanterStaffMerchant",
+   "region": 200,
+   "realm": 3,
+   "template": 60158787,
+   "template_name": "Bryanna",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "model": [
+     "347"
+    ],
+    "list_after_respawn": "e8009883-4aeb-42f2-a4de-71e1e48bdeae"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "59aaef2b-1baa-4f5b-88d4-ea81ee579348",
+   "name": "Naomhan",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "HibMentalistStaffMerchant",
+   "region": 200,
+   "realm": 3,
+   "template": 60164376,
+   "template_name": "Naomhan",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "f9765254-c05f-4f22-8dbd-d4323005d6d3"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "5a2e9062-61b3-4294-b1c8-3301dddb9a14",
+   "name": "Borlai",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-all-hib",
+   "region": 200,
+   "realm": 3,
+   "template": 60158647,
+   "template_name": "Borlai",
+   "template_guild": "Poison Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "9704f11f-6082-47b6-bd9e-99fc72f27237"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "5a325b22-275c-45d6-b016-7918bacfe213",
+   "name": "Nona",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-all-hib",
+   "region": 201,
+   "realm": 3,
+   "template": 60164523,
+   "template_name": "Nona",
+   "template_guild": "Poison Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "9704f11f-6082-47b6-bd9e-99fc72f27237"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "5a67bbbf-c145-4fc5-b1c7-1c8c28bde8da",
+   "name": "Keagan",
+   "guild": "Vault Banker",
+   "class": "GameNPC",
+   "list": null,
+   "region": 202,
+   "realm": 3,
+   "template": 60162785,
+   "template_name": "Keagan",
+   "template_guild": "Healer",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Healer"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameHealer"
+    ],
+    "model": [
+     "383"
+    ]
+   },
+   "group": "a",
+   "why": "Hib housing Vault Banker (EoD: no template) became the Healer Keagan"
+  },
+  {
+   "mob": "5ba99fcb-4076-45f5-8399-53cfb12ff6c4",
+   "name": "Feren Erimen",
+   "guild": "Bows Merchant",
+   "class": "GameMerchant",
+   "list": "AlbBowsOnly",
+   "region": 1,
+   "realm": 1,
+   "template": 60160806,
+   "template_name": "Feren Erimen",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Weapon Merchant"
+    ],
+    "list_after_respawn": "c2fba94c-374f-4142-a70b-9a229b09e2e0"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "5cdf7367-7daa-465a-8287-284f5ec181ab",
+   "name": "Geofram Hael",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbStuddedLamellar",
+   "region": 1,
+   "realm": 1,
+   "template": 60161257,
+   "template_name": "Geofram Hael",
+   "template_guild": "",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     ""
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "5cea2e78-750e-4025-a00c-d41cbd951a47",
+   "name": "Dyemaker Bal",
+   "guild": "Dye Merchant",
+   "class": "GameMerchant",
+   "list": "ClothDye2",
+   "region": 1,
+   "realm": 1,
+   "template": 60160261,
+   "template_name": "Dyemaker Bal",
+   "template_guild": "Dye Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "bd459188-2f47-4c1c-80bb-8ced4e924de2"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "5dd5b0d8-7e97-45f1-88e6-67dc29454564",
+   "name": "Tathan",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbPlateAlloyScaled",
+   "region": 1,
+   "realm": 1,
+   "template": 60166809,
+   "template_name": "Tathan",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "88701d36-533d-4c2a-b28b-9262d028af30"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "5df07b53-1022-4575-9ddc-50d8a33ecc47",
+   "name": "Guardian",
+   "guild": "",
+   "class": "GameGuard",
+   "list": null,
+   "region": 200,
+   "realm": 3,
+   "template": 60165765,
+   "template_name": "Sentinel",
+   "template_guild": "",
+   "template_users": 17,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Sentinel"
+    ],
+    "model": [
+     "378;388;361;365"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "627c7c86-e468-4ad5-88ba-4cadac03e362",
+   "name": "Melannon",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-high-alb",
+   "region": 1,
+   "realm": 1,
+   "template": 60163915,
+   "template_name": "Melannon",
+   "template_guild": "Poison Merchant",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "b5163320-2b42-44ea-9376-8bf747b6a584"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "63776a6c-626e-498a-b783-e765f82960ea",
+   "name": "menacing presence",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 21,
+   "realm": 0,
+   "template": 12282,
+   "template_name": "menacing presense",
+   "template_guild": null,
+   "template_users": 10,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "menacing presense"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "646c7431-a87e-4247-b689-6369537c4359",
+   "name": "Daron",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "HibEnchanterStaffMerchant",
+   "region": 200,
+   "realm": 3,
+   "template": 60159751,
+   "template_name": "Daron",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "model": [
+     "346"
+    ],
+    "list_after_respawn": "1f531570-85f6-4753-92b7-231a2642e8a5"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "66326f6d-8c52-4270-bf2f-643bc863a7af",
+   "name": "Local Bard",
+   "guild": "",
+   "class": "GameHastener",
+   "list": null,
+   "region": 200,
+   "realm": 3,
+   "template": 60163360,
+   "template_name": "Local Bard",
+   "template_guild": "Hastener",
+   "template_users": 3,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Hastener"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "68c48a4e-09cc-445f-939e-fd17b9659274",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "6a6bfbd0-1d59-4da8-9056-42f574ab1ca3",
+   "name": "Argus Bowman",
+   "guild": "Bows Merchant",
+   "class": "GameMerchant",
+   "list": "AlbBowsOnly",
+   "region": 1,
+   "realm": 1,
+   "template": 60158024,
+   "template_name": "Argus Bowman",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Weapon Merchant"
+    ],
+    "list_after_respawn": "b50a7efc-da05-4244-96b4-955a16b754b1"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "6b67e201-e5b9-4378-a78d-8d5376ebf022",
+   "name": "Kalea Eldwig",
+   "guild": "Vault Keeper",
+   "class": "GameVaultKeeper",
+   "list": null,
+   "region": 1,
+   "realm": 1,
+   "template": 60162736,
+   "template_name": "Kalea Eldwig",
+   "template_guild": "",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     ""
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "6d02a3f4-1c80-4092-8c56-7c605416fb2e",
+   "name": "Olwyn",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbXBows",
+   "region": 1,
+   "realm": 1,
+   "template": 60164650,
+   "template_name": "Olwyn",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "3cf06708-62b5-4244-b332-07bd5f6246e6"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "6e568cfa-8381-4f25-a4fd-962c937ee535",
+   "name": "Njal",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "e1176b3c-7340-41a3-bf27-2af13a4e07fc",
+   "region": 101,
+   "realm": 2,
+   "template": 60164502,
+   "template_name": "Njal",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "MidChainPansarkedja"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "6fde3f05-bb7b-47cc-811e-9b409438af81",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "702c13ae-2ac5-4728-930b-c5657825435c",
+   "name": "Oilibhear",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-all-mid",
+   "region": 334,
+   "realm": 2,
+   "template": 60164604,
+   "template_name": "Oilibhear",
+   "template_guild": "Poison Merchant",
+   "template_users": 3,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "midpoison3"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "705f15e5-6cac-449e-a8f3-bf6933a664f1",
+   "name": "Anya Vinsdottir",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "f97d636f-63b6-42b7-81f6-381a6744b1cc",
+   "region": 101,
+   "realm": 2,
+   "template": 60157945,
+   "template_name": "Anya Vinsdottir",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "MidRuneSpiritBoneStaff"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "7446b62d-33d1-48fd-a269-f2b0ebfb3d63",
+   "name": "Lirla",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-high-hib",
+   "region": 200,
+   "realm": 3,
+   "template": 60163327,
+   "template_name": "Lirla",
+   "template_guild": "Poison Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "b5163320-2b42-44ea-9376-8bf747b6a584"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "764704e3-3242-426c-b2ac-8cfc7a9cd8f5",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "76f779da-16b9-4f5e-a23d-35c0069e6d1c",
+   "name": "Blueheart",
+   "guild": "Dye Merchant",
+   "class": "GameMerchant",
+   "list": "EnamelDye4",
+   "region": 1,
+   "realm": 1,
+   "template": 60158564,
+   "template_name": "Blueheart",
+   "template_guild": "Dye Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "d5dae557-9952-410e-9e5d-5266a288e901"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "77cb0a3a-efb0-434e-a87b-5bfaaceebc88",
+   "name": "Laudine",
+   "guild": "Crossbows Merchant",
+   "class": "GameMerchant",
+   "list": "AlbXBows",
+   "region": 1,
+   "realm": 1,
+   "template": 60163177,
+   "template_name": "Laudine",
+   "template_guild": "Shield Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Shield Merchant"
+    ],
+    "list_after_respawn": "47b256b8-d9ff-45d5-b6dc-082b3df56cc0"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "785070cf-6954-4a4b-b56b-6c1f8da8db8c",
+   "name": "gemclicker horder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 220,
+   "realm": 0,
+   "template": 60161244,
+   "template_name": "gemklicker horder",
+   "template_guild": "",
+   "template_users": 8,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "gemklicker horder"
+    ]
+   },
+   "group": "a",
+   "why": "template 60161244 name typo \"gemklicker horder\" -> \"gemclicker horder\""
+  },
+  {
+   "mob": "78ecf783-88dd-4af2-9fd0-a2b0481147b7",
+   "name": "Seva",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "77793002",
+   "region": 201,
+   "realm": 3,
+   "template": 60165885,
+   "template_name": "Seva",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "model": [
+     "349"
+    ],
+    "list_after_respawn": "a4b644fe-b5cb-4728-ab44-0b2ea7b65962"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "7a7d6c28-f55d-4280-ab37-8ea03f870915",
+   "name": "Dorran",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-high-hib",
+   "region": 200,
+   "realm": 3,
+   "template": 60160047,
+   "template_name": "Dorran",
+   "template_guild": "Poison Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "b5163320-2b42-44ea-9376-8bf747b6a584"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "7b386ac4-8b16-47f1-8103-7287618f04f5",
+   "name": "Gorawen",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "CruaighLeather",
+   "region": 200,
+   "realm": 3,
+   "template": 60161488,
+   "template_name": "Gorawen",
+   "template_guild": "Armor Merchant",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "df0dfa8c-71f1-4b7d-b2fc-c47cbe034f73"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "7c2480ad-1d83-448b-8121-9c699de0a162",
+   "name": "Theois Gwynt",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbCrushing",
+   "region": 1,
+   "realm": 1,
+   "template": 60166997,
+   "template_name": "Theois Gwynt",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "377ee6b1-8dc7-4d4a-83d9-6a48ecd52026"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "7dd799a4-26c6-4962-b500-476448e762ac",
+   "name": "Bairfhionn",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 201,
+   "realm": 3,
+   "template": 60158212,
+   "template_name": "Bairfhionn",
+   "template_guild": "Shield Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Shield Merchant"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameMerchant"
+    ],
+    "model": [
+     "369"
+    ],
+    "list": "aa34685a-43b8-4455-8fd4-854d9933e34f"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "7f17f1cd-4adf-46d3-b6d4-fc9da1311ddc",
+   "name": "Master Eadberth",
+   "guild": "Mercenary Trainer",
+   "class": "MercenaryTrainer",
+   "list": null,
+   "region": 1,
+   "realm": 1,
+   "template": 60163763,
+   "template_name": "Master Eadberth",
+   "template_guild": "",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     ""
+    ],
+    "model": [
+     "33"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "80e2536c-8005-4097-953c-9974d7ea561d",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "81526cab-1d7b-458c-9e4c-6ba5870dbbf7",
+   "name": "Minstrel of Albion",
+   "guild": "",
+   "class": "GameHastener",
+   "list": null,
+   "region": 1,
+   "realm": 1,
+   "template": 60164071,
+   "template_name": "Minstrel of Albion",
+   "template_guild": "Hastener",
+   "template_users": 7,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Hastener"
+    ],
+    "model": [
+     "33;39;48;50;80"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "83b4b330-2f1e-4c63-ad02-341e1b71ae38",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "83fb65e1-977e-45a0-9d50-b0e65908181a",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "843f396b-82a8-4b00-a9a0-82680d2af481",
+   "name": "Edern",
+   "guild": "Crossbow Merchant",
+   "class": "GameMerchant",
+   "list": "AlbXBows",
+   "region": 1,
+   "realm": 1,
+   "template": 60160338,
+   "template_name": "Edern",
+   "template_guild": "Weapon Merchant",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Weapon Merchant"
+    ],
+    "model": [
+     "8"
+    ],
+    "list_after_respawn": "82027b35-154c-465f-ada6-5b752e73affe"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "87f27eb4-9ddd-4b44-b177-afe187d08d8d",
+   "name": "Eluned",
+   "guild": "Armor Merchant",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 3,
+   "template": 60160442,
+   "template_name": "Eluned",
+   "template_guild": "",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     ""
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "88cd35a8-cc13-4cad-a148-3adc14638df2",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "895ba96f-e28f-4bb4-bf17-cbb31d30a1d0",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "8b15f0f9-cfb6-42d0-a1cd-a1ebc16127c2",
+   "name": "Farley Daegal",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "a34edddb-d3b0-4730-86d4-f001ab6547e6",
+   "region": 1,
+   "realm": 1,
+   "template": 60160730,
+   "template_name": "Farley Daegal",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "d82c1abc-d4aa-481f-99bb-db925ae994d9"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "8b21c963-4168-453d-ba34-96d3595ebca4",
+   "name": "Bodwyn",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbXBows",
+   "region": 1,
+   "realm": 1,
+   "template": 60158586,
+   "template_name": "Bodwyn",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "b50a7efc-da05-4244-96b4-955a16b754b1"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "8b6b2714-4946-47ba-90c9-d0cd628a6a2a",
+   "name": "Nydomath",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-low-alb",
+   "region": 1,
+   "realm": 1,
+   "template": 60164562,
+   "template_name": "Nydomath",
+   "template_guild": "Poison Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "ee8d9f86-cdab-4345-b734-e07437056daf"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "8b8917d5-cfae-4e63-b22d-bfa5e4e1cdf4",
+   "name": "Sebil Lenut",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbQuiltedCloth",
+   "region": 1,
+   "realm": 1,
+   "template": 60165724,
+   "template_name": "Sebil Lenut",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "model": [
+     "7"
+    ],
+    "list_after_respawn": "c5b30e17-0ad7-40b5-ae98-151b7d40221f"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "8c6b00b6-1332-4490-80f3-451af7018ac8",
+   "name": "Junger Gannon",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbChainArmor",
+   "region": 1,
+   "realm": 1,
+   "template": 60162697,
+   "template_name": "Junger Gannon",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "48a3384c-d5c4-41a3-aada-aa3faee542ed"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "8c9c3910-99d3-4b43-94db-016463b83f0b",
+   "name": "Mosen",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "b1240ad6-b30f-401b-8f02-2f8abb690e6b",
+   "region": 200,
+   "realm": 3,
+   "template": 60164133,
+   "template_name": "Moesen",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Moesen"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "8dc7f22f-c51c-4058-9848-728cde81f47a",
+   "name": "Goodwin Fletcher",
+   "guild": "Arrow Merchant",
+   "class": "GameMerchant",
+   "list": "AlbBoltsOnly",
+   "region": 1,
+   "realm": 1,
+   "template": 60161486,
+   "template_name": "Goodwin Fletcher",
+   "template_guild": "Arrow Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "377ee6b1-8dc7-4d4a-83d9-6a48ecd52026"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "8e1085bb-9b14-4bb4-986f-ee349cd75df4",
+   "name": "Slevin",
+   "guild": "Shield Merchant",
+   "class": "GameMerchant",
+   "list": "HibShieldMerchant",
+   "region": 200,
+   "realm": 3,
+   "template": 60166229,
+   "template_name": "Slevin",
+   "template_guild": "Shield Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "aa34685a-43b8-4455-8fd4-854d9933e34f"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "90d43f9e-a9b0-43bb-92a4-bd0ec354f46a",
+   "name": "Archibald Oakheart",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbStaffs",
+   "region": 1,
+   "realm": 1,
+   "template": 60158006,
+   "template_name": "Archibald Oakheart",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "model": [
+     "10"
+    ],
+    "list_after_respawn": "24c7319b-b6bb-4702-a30f-c20812d0ce3e"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "91043162-b958-43be-92fe-c11b6fb02594",
+   "name": "Horse",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 10,
+   "realm": 1,
+   "template": 60166513,
+   "template_name": "stabled horse",
+   "template_guild": "",
+   "template_users": 3,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "stabled horse"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "94042aea-525c-4d1e-bcb2-fe2c76bdd8b2",
+   "name": "Glaeric",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-high-alb",
+   "region": 1,
+   "realm": 1,
+   "template": 60161362,
+   "template_name": "Glaeric",
+   "template_guild": "Poison Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "b5163320-2b42-44ea-9376-8bf747b6a584"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "944454bd-b147-43f6-b712-d1696ed56686",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "9656ba0d-db99-4d2a-9421-8c0a57a00cf7",
+   "name": "Norvel Edyn",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbSorcererStaffs",
+   "region": 1,
+   "realm": 1,
+   "template": 60164544,
+   "template_name": "Norvel Edyn",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "model": [
+     "85"
+    ],
+    "list_after_respawn": "3cf06708-62b5-4244-b332-07bd5f6246e6"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "97aa1968-63c6-4e27-bd87-95c8c223b52b",
+   "name": "Alia Kenton",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "AlbTradeSkill",
+   "region": 51,
+   "realm": 1,
+   "template": 60157744,
+   "template_name": "Alia Kenton",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "f9135a51-e52a-4714-b5db-7f704ff1655c"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "97e4dc67-4fd9-4f75-9d66-886b14ac43c2",
+   "name": "Alfu Rolby",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "AlbCraftComponents",
+   "region": 51,
+   "realm": 1,
+   "template": 60157736,
+   "template_name": "Alfu Rolby",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "model": [
+     "91"
+    ],
+    "list_after_respawn": "f9135a51-e52a-4714-b5db-7f704ff1655c"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "99996037",
+   "name": "Simone Innes",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbPlateAlloyScaled",
+   "region": 51,
+   "realm": 1,
+   "template": 60166055,
+   "template_name": "Simone Innes",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "a3c994cf-2ed7-4217-91a9-544ff5f23917"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "99996049",
+   "name": "Lane Wellin",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "Alb1HStaff",
+   "region": 51,
+   "realm": 1,
+   "template": 60163108,
+   "template_name": "Lane Wellin",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "cde4069e-be6d-436b-850a-8fe9d417d044"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "99996050",
+   "name": "Marissa Fletchet",
+   "guild": "Arrow Merchant",
+   "class": "GameMerchant",
+   "list": "AlbBowsArrows",
+   "region": 51,
+   "realm": 1,
+   "template": 60163703,
+   "template_name": "Marissa Fletchet",
+   "template_guild": "Arrow Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "92548d68-14c3-4320-950e-3c7bd0c46382"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "99996055",
+   "name": "Bregusuid Dale",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbPlateChainLeatherMithrilSylvan",
+   "region": 51,
+   "realm": 1,
+   "template": 60158689,
+   "template_name": "Bregusuid Dale",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "627b8821-e49c-4e08-ad85-3d22bf5fa48e"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "99996075",
+   "name": "Kimmy Glaze",
+   "guild": "Bolts Merchant",
+   "class": "GameMerchant",
+   "list": "f9ba31df-5a32-4d77-b009-4d1d1434f2ba",
+   "region": 51,
+   "realm": 1,
+   "template": 60162901,
+   "template_name": "Kimmy Glaze",
+   "template_guild": "Arrow Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Arrow Merchant"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "99996086",
+   "name": "Abigail Dylan",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbAlloyWeapons",
+   "region": 51,
+   "realm": 1,
+   "template": 60157516,
+   "template_name": "Abigail Dylan",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "36eb11d8-b0db-43eb-834a-771a328fe706"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "99996091",
+   "name": "Nia Loaman",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbStuddedChainArmor",
+   "region": 51,
+   "realm": 1,
+   "template": 60164468,
+   "template_name": "Nia Loaman",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "00c1e711-8d1b-4b72-8012-932d940f2567"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "99996103",
+   "name": "Tesia",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbPoleStaffBow",
+   "region": 51,
+   "realm": 1,
+   "template": 60166963,
+   "template_name": "Tesia",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "9653ad2d-54e5-40f9-b6be-51bc2666e0c6"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "99996105",
+   "name": "Josephine",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-all-alb",
+   "region": 51,
+   "realm": 1,
+   "template": 60162681,
+   "template_name": "Josephine",
+   "template_guild": "Poison Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "c95ecb0c-fbaa-45d2-a6b2-04954bd045af"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "99996128",
+   "name": "Aedilberg Brewer",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbFlexibleSlashThrustPole",
+   "region": 51,
+   "realm": 1,
+   "template": 60157583,
+   "template_name": "Aedilberg Brewer",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "7681217f-5ac2-44f2-8598-7c2ebaa315f3"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "99996136",
+   "name": "Gisela Andonly",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbSlashing",
+   "region": 51,
+   "realm": 1,
+   "template": 60161352,
+   "template_name": "Gisela Andonly",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "26a2a70e-1e66-4078-bd2d-7537810adca7"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "99996141",
+   "name": "Alicia",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbMithrilArmorWeapon",
+   "region": 51,
+   "realm": 1,
+   "template": 60157746,
+   "template_name": "Alicia",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "b3a9cbfc-cff5-419f-8f27-7ec7d34f2db5"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "99996147",
+   "name": "Eabae Dale",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbMithrilShields2hCrush",
+   "region": 51,
+   "realm": 1,
+   "template": 60160290,
+   "template_name": "Eabae Dale",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "86e0fef9-7fc7-4fe1-8661-b3193f5cfcfa"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "9b967c87-46ae-4750-b3fa-f38dc5f7c47a",
+   "name": "Aileen Wyatt",
+   "guild": "Dye Merchant",
+   "class": "GameMerchant",
+   "list": "AlbClothDye2",
+   "region": 1,
+   "realm": 1,
+   "template": 60157634,
+   "template_name": "Aileen Wyatt",
+   "template_guild": "Dye Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "d5dae557-9952-410e-9e5d-5266a288e901"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "9bced719-b80c-4b72-a465-68140f7b3e2c",
+   "name": "Eiddin Walelden",
+   "guild": "Bolts Merchant",
+   "class": "GameMerchant",
+   "list": "AlbBoltsOnly",
+   "region": 1,
+   "realm": 1,
+   "template": 60160369,
+   "template_name": "Eiddin Walelden",
+   "template_guild": "Arrow Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Arrow Merchant"
+    ],
+    "list_after_respawn": "24c7319b-b6bb-4702-a30f-c20812d0ce3e"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "9e0021cb-271f-4f44-b606-ee8ed562ea29",
+   "name": "Onyg",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-low-alb",
+   "region": 1,
+   "realm": 1,
+   "template": 60164668,
+   "template_name": "Onyg",
+   "template_guild": "Poison Merchant",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "ee8d9f86-cdab-4345-b734-e07437056daf"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "9facc80e-fa90-4975-87d3-6845a3efd4be",
+   "name": "Dalla",
+   "guild": "Weapon Merchant",
+   "class": "SpellCraftingMaster",
+   "list": null,
+   "region": 202,
+   "realm": 3,
+   "template": 60159637,
+   "template_name": "Dalla",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "class": [
+     "DOL.GS.GameMerchant"
+    ],
+    "list": "f7338dac-4c47-4c2a-ba98-ec949d751349"
+   },
+   "group": "a",
+   "why": "Hib housing Spellcrafters Master (EoD: no template) became Midgard sword merchant Dalla"
+  },
+  {
+   "mob": "a04a8783-471f-479e-9c2b-165db8e2653d",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "a0add9f7-2a5d-4dac-8edf-0e85b00a0925",
+   "name": "Tyngyr Blade",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbSlashing2",
+   "region": 1,
+   "realm": 1,
+   "template": 60167352,
+   "template_name": "Tyngyr Blade",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "9bd0cf77-ae5d-4009-9dc3-ed1810307440"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "a17fa6e7-bad8-420f-a845-1b44b8154081",
+   "name": "Alhrick Duglas",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbThrusting",
+   "region": 1,
+   "realm": 1,
+   "template": 60157743,
+   "template_name": "Alhrick Duglas",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "5a80912d-8291-4d2b-8314-420fa0288170"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "a1bfee10-d01a-43a8-9e3e-fb1f95bbcce1",
+   "name": "Tangi",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "HibRobeMerchant",
+   "region": 200,
+   "realm": 3,
+   "template": 60166781,
+   "template_name": "Tangi",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "48043813-4e88-4fc7-981a-a9c55f7a0e50"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "a1f64660-82b0-4f1d-ba07-e24c634ccc30",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "a2598acc-f918-4919-be3c-dde29bae6594",
+   "name": "Azrael Mucto",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbChain",
+   "region": 1,
+   "realm": 1,
+   "template": 60158170,
+   "template_name": "Azrael Mucto",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "f0555786-8c84-4f57-9763-9ab9dd4e81af"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "a3edb91a-b0cb-4be5-a03c-1c191b532380",
+   "name": "Tathal",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbTwohanded",
+   "region": 1,
+   "realm": 1,
+   "template": 60166808,
+   "template_name": "Tathal",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "b50a7efc-da05-4244-96b4-955a16b754b1"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "a5e2b120-3af8-4415-9f08-30423cb9f1dc",
+   "name": "Gorawen",
+   "guild": "Spellcrafters Master",
+   "class": "GameNPC",
+   "list": null,
+   "region": 2,
+   "realm": 1,
+   "template": 60161488,
+   "template_name": "Gorawen",
+   "template_guild": "Armor Merchant",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Armor Merchant"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameMerchant"
+    ],
+    "model": [
+     "358"
+    ],
+    "list": "df0dfa8c-71f1-4b7d-b2fc-c47cbe034f73"
+   },
+   "group": "a",
+   "why": "Alb housing Spellcrafters Master (EoD: no template) became Hibernian armor merchant Gorawen"
+  },
+  {
+   "mob": "a6c92985-9bf7-461a-aede-a79da5d1e7d6",
+   "name": "Eachann",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "Eachann",
+   "region": 201,
+   "realm": 3,
+   "template": 60160293,
+   "template_name": "Eachann",
+   "template_guild": "Mentalist Trainer",
+   "template_users": 2,
+   "variants": 4,
+   "differs": {
+    "guild": [
+     "Mentalist Trainer"
+    ],
+    "class": [
+     "DOL.GS.Trainer.MentalistTrainer"
+    ],
+    "model": [
+     "334"
+    ]
+   },
+   "group": "a",
+   "why": "Tir na Nog armor merchant Eachann spawned as the Mentalist Trainer Eachann (other NPC, same name)"
+  },
+  {
+   "mob": "a709d0cc-8c33-4d62-8c17-ce79e0c7ed45",
+   "name": "gemclicker horder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 220,
+   "realm": 0,
+   "template": 60161244,
+   "template_name": "gemklicker horder",
+   "template_guild": "",
+   "template_users": 8,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "gemklicker horder"
+    ]
+   },
+   "group": "a",
+   "why": "template 60161244 name typo \"gemklicker horder\" -> \"gemclicker horder\""
+  },
+  {
+   "mob": "a72ce67e-eaa5-40a3-a42e-af07c1d3c441",
+   "name": "Balthazar Encambrion",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbPolearm",
+   "region": 1,
+   "realm": 1,
+   "template": 60158237,
+   "template_name": "Balthazar Encambrion",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Armor Merchant"
+    ],
+    "list_after_respawn": "87f41e11-4bb4-4ae8-8874-51f074398a95"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "a9aac297-49ae-4c27-81b5-ebbb4b304abd",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "a9f591b1-7b91-4801-91ae-d7a328b4d057",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "aa956971-df6e-451b-9b9b-9c54e1495283",
+   "name": "Anga Weaver",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbQuiltedCloth",
+   "region": 1,
+   "realm": 1,
+   "template": 60157885,
+   "template_name": "Anga Weaver",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "c5b30e17-0ad7-40b5-ae98-151b7d40221f"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "acedea98-dd8c-4314-9fc8-2e5d2b18ddf0",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "ad946c34-1a59-4aeb-9d3c-8b4259f52def",
+   "name": "Darg",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "MidExpensiveTrade",
+   "region": 101,
+   "realm": 2,
+   "template": 60159671,
+   "template_name": "Darg",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "MidFeathers"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "aeb5b4c4-3474-4205-adb4-4a71d69075e4",
+   "name": "Jes Markley",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "AlbCraftComponents",
+   "region": 51,
+   "realm": 1,
+   "template": 60162634,
+   "template_name": "Jes Markley",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "f9135a51-e52a-4714-b5db-7f704ff1655c"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "afb606cf-df82-478b-baa3-3f7c56cfbf3e",
+   "name": "William Oswy",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbPolearm",
+   "region": 1,
+   "realm": 1,
+   "template": 60167958,
+   "template_name": "William Oswy",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "93cd2d04-d5db-4754-b0b8-c976e0b65960"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "b0652cc4-a88a-4286-a362-ae9ec82a81f7",
+   "name": "Wiceit",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-low-alb",
+   "region": 1,
+   "realm": 1,
+   "template": 60167921,
+   "template_name": "Wiceit",
+   "template_guild": "Poison Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "ee8d9f86-cdab-4345-b734-e07437056daf"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "b166fc40-0cd9-4ca4-abc2-1b25576dba93",
+   "name": "Bard Daylin",
+   "guild": "",
+   "class": "GameHastener",
+   "list": null,
+   "region": 201,
+   "realm": 3,
+   "template": 60158260,
+   "template_name": "Bard Daylin",
+   "template_guild": "Hastener",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Hastener"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "b17e3c1c-46b9-4505-9028-f888276f335a",
+   "name": "Bard",
+   "guild": "",
+   "class": "GameHastener",
+   "list": null,
+   "region": 201,
+   "realm": 3,
+   "template": 60158259,
+   "template_name": "Bard",
+   "template_guild": "Hastener",
+   "template_users": 3,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Hastener"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "b21b223c-35d5-4a68-a061-aeda1c063d3d",
+   "name": "Ainsley Fletcher",
+   "guild": "Arrow Merchant",
+   "class": "GameMerchant",
+   "list": "AlbArrowsOnly",
+   "region": 1,
+   "realm": 1,
+   "template": 60157649,
+   "template_name": "Ainsley Fletcher",
+   "template_guild": "Arrow Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "377ee6b1-8dc7-4d4a-83d9-6a48ecd52026"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "b283112c-3a11-4b5e-85a9-34f4b5bc14b4",
+   "name": "Onyg",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-low-alb",
+   "region": 1,
+   "realm": 1,
+   "template": 60164668,
+   "template_name": "Onyg",
+   "template_guild": "Poison Merchant",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "ee8d9f86-cdab-4345-b734-e07437056daf"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "b40fd997-d583-4a88-a658-bb0ded3d14a7",
+   "name": "Ither",
+   "guild": "Crossbow Merchant",
+   "class": "GameMerchant",
+   "list": "a964f100-e4b8-428e-9224-de5d70a53dfa",
+   "region": 1,
+   "realm": 1,
+   "template": 60162553,
+   "template_name": "Ither",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Weapon Merchant"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "b5542dfc-ece5-4d9c-84b3-f89cb342e947",
+   "name": "Dyemaster Esme",
+   "guild": "Dye Merchant",
+   "class": "GameMerchant",
+   "list": "LeatherDye2",
+   "region": 1,
+   "realm": 1,
+   "template": 60160273,
+   "template_name": "Dyemaster Esme",
+   "template_guild": "Dye Merchant",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "d5dae557-9952-410e-9e5d-5266a288e901"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "b5928064-15d6-4e21-b36b-ab6e65a32ad6",
+   "name": "Andrya Wyman",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbCabalistStaffs",
+   "region": 1,
+   "realm": 1,
+   "template": 60157882,
+   "template_name": "Andrya Wyman",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "0d30e0a2-23a5-4d35-86ea-028147846d89"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "b62fb52f-6665-44cf-9d2a-52e745dfb60e",
+   "name": "Ermid",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "77793021",
+   "region": 201,
+   "realm": 3,
+   "template": 60160570,
+   "template_name": "Ermid",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "model": [
+     "381"
+    ],
+    "list_after_respawn": "f5c10f18-9b08-41c6-8b6d-7c876f7a8f66"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "b67ef2d1-d8af-452f-a5e8-c6e72c7174c3",
+   "name": "Timothy Hatchett",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-all-alb",
+   "region": 51,
+   "realm": 1,
+   "template": 60167081,
+   "template_name": "Timothy Hatchett",
+   "template_guild": "Poison Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "c95ecb0c-fbaa-45d2-a6b2-04954bd045af"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "b7c06411-0800-45af-ad72-b220da67bece",
+   "name": "menacing presence",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 21,
+   "realm": 0,
+   "template": 12282,
+   "template_name": "menacing presense",
+   "template_guild": null,
+   "template_users": 10,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "menacing presense"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "babd9b79-d88e-4be2-aeae-dd98df99c782",
+   "name": "Magna",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": null,
+   "region": 101,
+   "realm": 2,
+   "template": 601671027,
+   "template_name": "Magna",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list": "MidStaff"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "bae54226-5c4d-4141-aa41-141fc11744a7",
+   "name": "Epin Lenut",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbClothRobes",
+   "region": 1,
+   "realm": 1,
+   "template": 60160541,
+   "template_name": "Epin Lenut",
+   "template_guild": "Armor Merchant",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "model": [
+     "8"
+    ],
+    "list_after_respawn": "0539eb7d-fd02-49b7-afc7-cc6f635177c4"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "bb5b7c66-729a-4ec5-91cc-a53c6a94f345",
+   "name": "menacing presence",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 21,
+   "realm": 0,
+   "template": 12282,
+   "template_name": "menacing presense",
+   "template_guild": null,
+   "template_users": 10,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "menacing presense"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "bc22166a-7ee9-4253-9949-d7d51348e5b0",
+   "name": "seithkona",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60165739,
+   "template_name": "seithkona initiate",
+   "template_guild": null,
+   "template_users": 10,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "seithkona initiate"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as level-5 \"seithkona initiate\"; 22005 is seithkona 14-16 (rows 14-17)"
+  },
+  {
+   "mob": "bd41de40-bf10-476b-b36c-3eafbce89972",
+   "name": "Sissy",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "77793018",
+   "region": 201,
+   "realm": 3,
+   "template": 60166118,
+   "template_name": "Sissy",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "983cdae8-405f-4212-8729-71c7d23cf8f0"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "bda5ab51-f65b-45d8-98b5-78e08a1c8ba2",
+   "name": "Caelibien",
+   "guild": "Dye Merchant",
+   "class": "GameMerchant",
+   "list": "HibRobeDyeMerchant",
+   "region": 181,
+   "realm": 3,
+   "template": 60158834,
+   "template_name": "Caelibien",
+   "template_guild": "Dye Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "2da7d471-2bf9-401b-9a23-0ceb8dd1a22a"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "be8e314a-1dcf-4ab6-b266-a2fa32545974",
+   "name": "Cragen",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "Cragen",
+   "region": 201,
+   "realm": 3,
+   "template": 60159463,
+   "template_name": "Cragen",
+   "template_guild": "Armor Merchant",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "ac3baf9b-a21a-4894-8f70-cf6955a61688"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "bef67daa-f699-4b48-a259-14707e683534",
+   "name": "Aidaila",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "OsnadurthaScale",
+   "region": 200,
+   "realm": 3,
+   "template": 60157626,
+   "template_name": "Aidaila",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "0daf2f57-06d0-4fb9-9696-89a9d473819a"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "bef69eba-ed70-4cae-99fc-ce444f8e1fab",
+   "name": "Edsoner",
+   "guild": "Instrument Merchant",
+   "class": "GameMerchant",
+   "list": "HibInstruments",
+   "region": 200,
+   "realm": 3,
+   "template": 60160353,
+   "template_name": "Edsoner",
+   "template_guild": "Instrument Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "9553bfe3-067f-4301-bc07-2be38a14fa87"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "c103e7ce-fd96-4426-aff7-a57b19f0bdde",
+   "name": "Melna",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-high-hib",
+   "region": 200,
+   "realm": 3,
+   "template": 60163922,
+   "template_name": "Melna",
+   "template_guild": "Poison Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "b5163320-2b42-44ea-9376-8bf747b6a584"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "c259f037-17ab-4694-97b1-db8d14a3b113",
+   "name": "Barkeep Dwerrav",
+   "guild": "",
+   "class": "GameMerchant",
+   "list": "c51b7d67-850a-44e4-ba08-b03b1606c5c5",
+   "region": 10,
+   "realm": 1,
+   "template": 60158276,
+   "template_name": "Barkeep Dwerrav",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Merchant"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "c2a98ceb-e1a7-4068-a93f-2e6d1d35fe14",
+   "name": "gemclicker horder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 220,
+   "realm": 0,
+   "template": 60161244,
+   "template_name": "gemklicker horder",
+   "template_guild": "",
+   "template_users": 8,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "gemklicker horder"
+    ]
+   },
+   "group": "a",
+   "why": "template 60161244 name typo \"gemklicker horder\" -> \"gemclicker horder\""
+  },
+  {
+   "mob": "c440c112-d28a-4470-807f-cd86c70cf3e8",
+   "name": "Dyemaster Esme",
+   "guild": "Dye Merchant",
+   "class": "GameMerchant",
+   "list": "LeatherDye2",
+   "region": 1,
+   "realm": 1,
+   "template": 60160273,
+   "template_name": "Dyemaster Esme",
+   "template_guild": "Dye Merchant",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "d5dae557-9952-410e-9e5d-5266a288e901"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "c44c22da-e91e-43ca-9a97-163cc9d1f860",
+   "name": "Siom Felanis",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbClothRobes",
+   "region": 1,
+   "realm": 1,
+   "template": 60166080,
+   "template_name": "Siom Felanis",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Weapon Merchant"
+    ],
+    "list_after_respawn": "24c7319b-b6bb-4702-a30f-c20812d0ce3e"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "c45f554e-c40b-4fe9-a2b5-6c5519133d33",
+   "name": "Langston Fall",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbSlashing2",
+   "region": 1,
+   "realm": 1,
+   "template": 60163109,
+   "template_name": "Langston Fall",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "3cf06708-62b5-4244-b332-07bd5f6246e6"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "c5c69ed9-bdfb-49f0-826a-705747cf50e3",
+   "name": "Sarena",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-high-hib",
+   "region": 200,
+   "realm": 3,
+   "template": 60165598,
+   "template_name": "Sarena",
+   "template_guild": "Poison Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "b5163320-2b42-44ea-9376-8bf747b6a584"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "c5ff099f-71cb-40b6-9ebe-71782ebbd2b1",
+   "name": "gemclicker horder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 220,
+   "realm": 0,
+   "template": 60161244,
+   "template_name": "gemklicker horder",
+   "template_guild": "",
+   "template_users": 8,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "gemklicker horder"
+    ]
+   },
+   "group": "a",
+   "why": "template 60161244 name typo \"gemklicker horder\" -> \"gemclicker horder\""
+  },
+  {
+   "mob": "c7f97a25-d411-4fe5-9485-5c03a2fc1dc3",
+   "name": "Lundeg Tranyth",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "0539eb7d-fd02-49b7-afc7-cc6f635177c4",
+   "region": 1,
+   "realm": 1,
+   "template": 60163479,
+   "template_name": "Lundeg Tranyth",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "4df75ec3-be18-48fb-bf7a-65448a50eba9"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "ca0fe366-75a8-4885-8495-836ed674cc36",
+   "name": "Dun Mra",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbStuddedBoned",
+   "region": 1,
+   "realm": 1,
+   "template": 60160223,
+   "template_name": "Dun Mra",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "9704f11f-6082-47b6-bd9e-99fc72f27237"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "cc4bd330-70d0-4add-a814-49562998bf17",
+   "name": "Odharnait",
+   "guild": "",
+   "class": "GameMerchant",
+   "list": "5a21c055-4f7b-4a3f-8dde-1fecbe788957",
+   "region": 200,
+   "realm": 3,
+   "template": 60164591,
+   "template_name": "Odharnait",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Merchant"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "cc83cc14-e5ff-4eb1-b35c-8ad140793909",
+   "name": "Tria Ellowis",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 1,
+   "realm": 1,
+   "template": 60167259,
+   "template_name": "Tria Ellowis",
+   "template_guild": "Armor Merchant",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Armor Merchant"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameMerchant"
+    ],
+    "list": "1162b41a-fddd-495c-9738-a1542e0afdca"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "ccdccd49-ee12-4155-a5f1-34d2b70dadf7",
+   "name": "Melannon",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-high-alb",
+   "region": 1,
+   "realm": 1,
+   "template": 60163915,
+   "template_name": "Melannon",
+   "template_guild": "Poison Merchant",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "b5163320-2b42-44ea-9376-8bf747b6a584"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "cd22daf7-ef6a-47e3-9cbe-f4eeeda7cc35",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "ceafe623-f37f-4b4e-a00b-954d15ca238e",
+   "name": "Bline Tengit",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbQuiltedCloth",
+   "region": 1,
+   "realm": 1,
+   "template": 60158500,
+   "template_name": "Bline Tengit",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "c5b30e17-0ad7-40b5-ae98-151b7d40221f"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "cf5130af-7a15-4dc3-b7ff-1e03d88472f0",
+   "name": "Haruld",
+   "guild": "Stable Master",
+   "class": "GameStableMaster",
+   "list": "10f206d0-861a-4673-86e3-6bf72432cbf7",
+   "region": 1,
+   "realm": 1,
+   "template": 60161990,
+   "template_name": "Haruld",
+   "template_guild": "Stable Master",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "f9525a5c-13ad-4079-bad3-9a173f218527"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "cvalb22",
+   "name": "Lenia Fletcher",
+   "guild": "Arrow Merchant",
+   "class": "GameMerchant",
+   "list": "4e30837a-8fe3-4f62-beb1-ebfdb76af4dc",
+   "region": 165,
+   "realm": 1,
+   "template": 60163212,
+   "template_name": "Lenia Fletcher",
+   "template_guild": "Arrow Merchant",
+   "template_users": 3,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "ad273152-ace5-4faf-b805-ac52fa59b9a1"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "cvalb4",
+   "name": "Allia Fletcher",
+   "guild": "Arrow Merchant",
+   "class": "GameMerchant",
+   "list": "ad273152-ace5-4faf-b805-ac52fa59b9a1",
+   "region": 165,
+   "realm": 1,
+   "template": 60157753,
+   "template_name": "Allia Fletcher",
+   "template_guild": "Arrow Merchant",
+   "template_users": 3,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "4e30837a-8fe3-4f62-beb1-ebfdb76af4dc"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "cvmid24",
+   "name": "Oilibhear",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-all-mid",
+   "region": 165,
+   "realm": 2,
+   "template": 60164604,
+   "template_name": "Oilibhear",
+   "template_guild": "Poison Merchant",
+   "template_users": 3,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "midpoison3"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "d1e3dcf4-984d-4798-abe5-58f1581b3727",
+   "name": "Geston Lurger",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbThrusting",
+   "region": 1,
+   "realm": 1,
+   "template": 60161272,
+   "template_name": "Geston Lurger",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "26a2a70e-1e66-4078-bd2d-7537810adca7"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "d3eb3258-85e7-4581-9918-8d46542f01e0",
+   "name": "Graeme Dalston",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbTheurgistStaffs",
+   "region": 1,
+   "realm": 1,
+   "template": 60161544,
+   "template_name": "Graeme Dalston",
+   "template_guild": "Shield Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Shield Merchant"
+    ],
+    "model": [
+     "84"
+    ],
+    "list_after_respawn": "47b256b8-d9ff-45d5-b6dc-082b3df56cc0"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "d499abdd-8097-4cbc-a73b-18f97dd1056e",
+   "name": "menacing presence",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 21,
+   "realm": 0,
+   "template": 12282,
+   "template_name": "menacing presense",
+   "template_guild": null,
+   "template_users": 10,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "menacing presense"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "d4f83db3-b4f1-4598-a94a-40bda4fc34bc",
+   "name": "Hodern",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "MidLeatherSvarlaedar",
+   "region": 101,
+   "realm": 2,
+   "template": 601671021,
+   "template_name": "Hodern",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "MidLeatherSvarlaeder"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "d73e8127-83fa-478a-87c0-48720004a41d",
+   "name": "Emyr",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbXbows",
+   "region": 1,
+   "realm": 1,
+   "template": 60160480,
+   "template_name": "Emyr",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "9704f11f-6082-47b6-bd9e-99fc72f27237"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "d7a5c142-0fa5-4b60-900a-aff4f17f50cd",
+   "name": "Loretta Egesa",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbWizardStaffs",
+   "region": 1,
+   "realm": 1,
+   "template": 60163419,
+   "template_name": "Loretta Egesa",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "c2fba94c-374f-4142-a70b-9a229b09e2e0"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "d8a855a2-ad1c-4742-87bc-c74463cfbc83",
+   "name": "Fost Mra",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbLeatherSiluric",
+   "region": 1,
+   "realm": 1,
+   "template": 60161053,
+   "template_name": "Fost Mra",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "1162b41a-fddd-495c-9738-a1542e0afdca"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "d97ac363-ba1b-4189-b7c5-d322c0e7ca7a",
+   "name": "Elger Leafblade",
+   "guild": "Bow Merchant",
+   "class": "GameMerchant",
+   "list": "b50a7efc-da05-4244-96b4-955a16b754b1",
+   "region": 1,
+   "realm": 1,
+   "template": 60160413,
+   "template_name": "Elger Leafblade",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Weapon Merchant"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "d9b548c8-d4c8-49d0-a5c2-1bcc846d7a85",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "d9d4ed05-a2ea-49f1-a124-0d14e97b180b",
+   "name": "Linidd",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "b50a7efc-da05-4244-96b4-955a16b754b1",
+   "region": 1,
+   "realm": 1,
+   "template": 60163321,
+   "template_name": "Linidd",
+   "template_guild": "Poison Merchant",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Poison Merchant"
+    ],
+    "list_after_respawn": "AlbPoison1"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "db8db570-80c4-4e4f-9ae7-e64dc06b40d0",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "dcd3a8f9-0bb5-4308-ba7d-f95f4b4b65a1",
+   "name": "Jane Knobs",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbCasterStaffs",
+   "region": 51,
+   "realm": 1,
+   "template": 60162597,
+   "template_name": "Jane Knobs",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "303ed32d-3ea5-4dd8-987c-693cb6751489"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "de031f6c-69c5-496d-8011-4b25f0875522",
+   "name": "gemclicker horder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 220,
+   "realm": 0,
+   "template": 60161244,
+   "template_name": "gemklicker horder",
+   "template_guild": "",
+   "template_users": 8,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "gemklicker horder"
+    ]
+   },
+   "group": "a",
+   "why": "template 60161244 name typo \"gemklicker horder\" -> \"gemclicker horder\""
+  },
+  {
+   "mob": "e00ed3f1-bdca-4076-9a40-3d92e164db0f",
+   "name": "Radella Fletcher",
+   "guild": "Bolts Merchant",
+   "class": "GameMerchant",
+   "list": "AlbBoltsOnly",
+   "region": 1,
+   "realm": 1,
+   "template": 60165112,
+   "template_name": "Radella Fletcher",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Weapon Merchant"
+    ],
+    "list_after_respawn": "24c7319b-b6bb-4702-a30f-c20812d0ce3e"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "e04423ef-00ad-4b1f-be98-4f459dd295a5",
+   "name": "Tait",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "32a8b069-1f72-469c-af9a-189fdadf4d45",
+   "region": 101,
+   "realm": 2,
+   "template": 60166763,
+   "template_name": "Tait",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "MidChainPansarkedja"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "e16f9b41-9416-4377-91e2-4441432cdcdc",
+   "name": "Jarlath",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 201,
+   "realm": 3,
+   "template": 60162609,
+   "template_name": "Jarlath",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Armor Merchant"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameMerchant"
+    ],
+    "model": [
+     "372"
+    ],
+    "list": "7e3d4ea8-0e9f-4657-b27e-4fcc015072f6"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "e31d6080-3ff9-482c-93b3-d3d51512516b",
+   "name": "Dyemaster Brun",
+   "guild": "Dye Merchant",
+   "class": "GameMerchant",
+   "list": "ClothDye1",
+   "region": 1,
+   "realm": 1,
+   "template": 60160265,
+   "template_name": "Dyemaster Brun",
+   "template_guild": "Dye Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "d5dae557-9952-410e-9e5d-5266a288e901"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "e45bd8c4-bfb2-45d8-9a6f-43bdb45cb5df",
+   "name": "Ellard Gram",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbCrushing",
+   "region": 1,
+   "realm": 1,
+   "template": 60160427,
+   "template_name": "Ellard Gram",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "26a2a70e-1e66-4078-bd2d-7537810adca7"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "e536d391-f98d-4f35-870f-07b41bf43796",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "e5a00b3e-2cce-4b95-a60e-590d32eba25a",
+   "name": "Jacques Tole",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "AlbCraftComponents",
+   "region": 51,
+   "realm": 1,
+   "template": 60162576,
+   "template_name": "Jacques Tole",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "f9135a51-e52a-4714-b5db-7f704ff1655c"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "e72a07aa-3310-430e-aed6-7f332e58b7e0",
+   "name": "Aric Barlow",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbClothRobes",
+   "region": 1,
+   "realm": 1,
+   "template": 60158029,
+   "template_name": "Aric Barlow",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "bb2c51d3-4aaf-4390-b5df-742fd7713dd6"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "e8870070-dda6-4890-a204-c3b16fb6273d",
+   "name": "Boudron Fletcher",
+   "guild": "Weapon Armor",
+   "class": "GameMerchant",
+   "list": null,
+   "region": 1,
+   "realm": 1,
+   "template": 60158662,
+   "template_name": "Boudron Fletcher",
+   "template_guild": "Smith",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Smith"
+    ],
+    "class": [
+     "DOL.GS.Blacksmith"
+    ],
+    "model": [
+     "8"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "e8b42fed-fea3-4858-9179-22ac9d87dd24",
+   "name": "gemclicker horder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 220,
+   "realm": 0,
+   "template": 60161244,
+   "template_name": "gemklicker horder",
+   "template_guild": "",
+   "template_users": 8,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "gemklicker horder"
+    ]
+   },
+   "group": "a",
+   "why": "template 60161244 name typo \"gemklicker horder\" -> \"gemclicker horder\""
+  },
+  {
+   "mob": "e8f2d7ce-4fbe-4456-a1b6-8f686c131dc0",
+   "name": "Barric Camber",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbCrushing",
+   "region": 1,
+   "realm": 1,
+   "template": 60158305,
+   "template_name": "Barric Camber",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "5a80912d-8291-4d2b-8314-420fa0288170"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "e8fb34fd-25ce-494d-822c-d39c2d6866ad",
+   "name": "Williamiena Stokes",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "AlbCraftComponents",
+   "region": 51,
+   "realm": 1,
+   "template": 60167959,
+   "template_name": "Williamiena Stokes",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "f9135a51-e52a-4714-b5db-7f704ff1655c"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "e92eeaca-d9c1-4273-8b75-a4f2ab84c20b",
+   "name": "Staeven Bowman",
+   "guild": "Bow Merchant",
+   "class": "GameMerchant",
+   "list": "fa94a5ce-8643-4cd4-adb1-db0597eca75b",
+   "region": 1,
+   "realm": 1,
+   "template": 60166517,
+   "template_name": "Staeven Bowman",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Weapon Merchant"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "ea1c680d-ba27-4dc1-88fb-b0e684a42ab5",
+   "name": "Guardian",
+   "guild": "",
+   "class": "GameGuard",
+   "list": null,
+   "region": 200,
+   "realm": 3,
+   "template": 60165765,
+   "template_name": "Sentinel",
+   "template_guild": "",
+   "template_users": 17,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Sentinel"
+    ],
+    "model": [
+     "378;388;361;365"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "eb497aef-b2eb-426f-aa06-879ad92dffea",
+   "name": "Lieutenant Arella",
+   "guild": "",
+   "class": "GameGuard",
+   "list": null,
+   "region": 51,
+   "realm": 1,
+   "template": 60161789,
+   "template_name": "Guardian",
+   "template_guild": "",
+   "template_users": 16,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Guardian"
+    ],
+    "model": [
+     "65;74"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "ed050dbd-4a35-480b-bf0f-4016b5253e02",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "ef024543-a22a-4884-9d1c-eb10dedbd316",
+   "name": "Anfri ap Even",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbSlashCrushPierce",
+   "region": 1,
+   "realm": 1,
+   "template": 60157884,
+   "template_name": "Anfri ap Even",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "7b52e50c-fde3-4799-be9f-15b814b90504"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "ef1a884e-4975-4354-8de2-1eb56ef84da5",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "ef9222be-2cc2-47ed-9b6a-44af7006ae6d",
+   "name": "Lenia Fletcher",
+   "guild": "Arrow Merchant",
+   "class": "GameMerchant",
+   "list": "4e30837a-8fe3-4f62-beb1-ebfdb76af4dc",
+   "region": 330,
+   "realm": 1,
+   "template": 60163212,
+   "template_name": "Lenia Fletcher",
+   "template_guild": "Arrow Merchant",
+   "template_users": 3,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "ad273152-ace5-4faf-b805-ac52fa59b9a1"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "ef986474-3d2b-41b3-96c7-f9b5a5385f91",
+   "name": "Tersa Weaver",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbClothRobes",
+   "region": 1,
+   "realm": 1,
+   "template": 60166961,
+   "template_name": "Tersa Weaver",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "bb2c51d3-4aaf-4390-b5df-742fd7713dd6"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "f1a7e998-7d9c-43b3-b40d-880f06d5a4f1",
+   "name": "Alden Fletcher",
+   "guild": "Bolts Merchant",
+   "class": "GameMerchant",
+   "list": "AlbBoltsOnly",
+   "region": 1,
+   "realm": 1,
+   "template": 60157714,
+   "template_name": "Alden Fletcher",
+   "template_guild": "Arrow Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Arrow Merchant"
+    ],
+    "list_after_respawn": "377ee6b1-8dc7-4d4a-83d9-6a48ecd52026"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "f2c9baf5-398a-468b-98dd-0049cd94a316",
+   "name": "small walking boulder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 200,
+   "realm": 0,
+   "template": 60166254,
+   "template_name": "small walking rock",
+   "template_guild": null,
+   "template_users": 29,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "small walking rock"
+    ]
+   },
+   "group": "c",
+   "why": "all 29 rows say boulder L15-22; template is \"small walking rock\" L2-3 (EoD same)"
+  },
+  {
+   "mob": "f32f3717-f645-4868-8c41-6c769a3c071b",
+   "name": "Idotan",
+   "guild": "Warlock Trainer",
+   "class": "SpellCraftingMaster",
+   "list": null,
+   "region": 102,
+   "realm": 2,
+   "template": 60162389,
+   "template_name": "Idotan",
+   "template_guild": "Warlock Trainer",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "class": [
+     "DOL.GS.Trainer.WarlockTrainer"
+    ]
+   },
+   "group": "a",
+   "why": "Mid housing Spellcrafters Master (EoD: no template) became Warlock Trainer Idotan"
+  },
+  {
+   "mob": "f383bd6f-f960-4498-b1ad-282e6863df2e",
+   "name": "Farl Dalston",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "87f41e11-4bb4-4ae8-8874-51f074398a95",
+   "region": 1,
+   "realm": 1,
+   "template": 60160729,
+   "template_name": "Farl Dalston",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Weapon Merchant"
+    ],
+    "list_after_respawn": "AlbTheurgistStaffs"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "f53155c1-ee0d-4743-b73c-6a835eb62b3e",
+   "name": "Gleda Fletcher",
+   "guild": "Bolts Merchant",
+   "class": "GameMerchant",
+   "list": "4e30837a-8fe3-4f62-beb1-ebfdb76af4dc",
+   "region": 1,
+   "realm": 1,
+   "template": 60161396,
+   "template_name": "Gleda Fletcher",
+   "template_guild": "Arrow Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Arrow Merchant"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "f53a9d91-a539-4b42-a98e-02271354c304",
+   "name": "Alburn Hale",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbSlashing",
+   "region": 1,
+   "realm": 1,
+   "template": 60157707,
+   "template_name": "Alburn Hale",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "3cf06708-62b5-4244-b332-07bd5f6246e6"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "f5c889ab-1802-4334-927c-073634a47fc4",
+   "name": "Aldrin Collyer",
+   "guild": "Bow Merchant",
+   "class": "GameMerchant",
+   "list": "AlbBowsOnly",
+   "region": 1,
+   "realm": 1,
+   "template": 60157715,
+   "template_name": "Aldrin Collyer",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Weapon Merchant"
+    ],
+    "list_after_respawn": "303ed32d-3ea5-4dd8-987c-693cb6751489"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "f5e2e42e-e500-4d29-9995-bbc48ea7ff15",
+   "name": "gemclicker horder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 220,
+   "realm": 0,
+   "template": 60161244,
+   "template_name": "gemklicker horder",
+   "template_guild": "",
+   "template_users": 8,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "gemklicker horder"
+    ]
+   },
+   "group": "a",
+   "why": "template 60161244 name typo \"gemklicker horder\" -> \"gemclicker horder\""
+  },
+  {
+   "mob": "f69d92b9-66ae-4ce3-afe1-f9352cb94e84",
+   "name": "Daodel",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "HibLRSMerchant",
+   "region": 181,
+   "realm": 3,
+   "template": 60159663,
+   "template_name": "Daodel",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Armor Merchant"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "f771dbc0-26af-4eee-8f30-ea0e52419b82",
+   "name": "Gert Elm",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbPlateAlloyScaled",
+   "region": 1,
+   "realm": 1,
+   "template": 60161267,
+   "template_name": "Gert Elm",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "88701d36-533d-4c2a-b28b-9262d028af30"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "f881768c-4cbb-4a0f-9686-614ad386acf2",
+   "name": "Kedoenad",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "9704f11f-6082-47b6-bd9e-99fc72f27237",
+   "region": 10,
+   "realm": 1,
+   "template": 60162792,
+   "template_name": "Kedoenad",
+   "template_guild": "Poison Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "64159628-2383-4dac-9b8d-4b7c1992b84d"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "fbe7bbb1-1e18-4316-8d0b-20a0d4019b75",
+   "name": "gemclicker horder",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 220,
+   "realm": 0,
+   "template": 60161244,
+   "template_name": "gemklicker horder",
+   "template_guild": "",
+   "template_users": 8,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "gemklicker horder"
+    ]
+   },
+   "group": "a",
+   "why": "template 60161244 name typo \"gemklicker horder\" -> \"gemclicker horder\""
+  },
+  {
+   "mob": "ff23b780-321c-4615-8eee-eee3919e17fd",
+   "name": "Thomas ap Seyton",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "AlbPlateAlloy",
+   "region": 1,
+   "realm": 1,
+   "template": 60167012,
+   "template_name": "Thomas ap Seyton",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "3eaeafbb-43bb-4333-b15f-874a0bfce058"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "ff2858f4-53c0-4134-9cbf-89265f1cd764",
+   "name": "Anrid",
+   "guild": "Armor Merchant",
+   "class": "GameMerchant",
+   "list": "4da96c8c-4183-493c-8915-b7bb7d9150c2",
+   "region": 101,
+   "realm": 2,
+   "template": 60157929,
+   "template_name": "Anrid",
+   "template_guild": "Armor Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "ce58ca68-c73c-4305-8d15-5152ce93201f"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "ff8f1508-669b-4bf6-b143-a88d2811c3f7",
+   "name": "Stephon Bash",
+   "guild": "Weapon Merchant",
+   "class": "GameMerchant",
+   "list": "AlbCrushing",
+   "region": 1,
+   "realm": 1,
+   "template": 60166545,
+   "template_name": "Stephon Bash",
+   "template_guild": "Weapon Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "26a2a70e-1e66-4078-bd2d-7537810adca7"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "0ad148da-abb5-422e-a703-5fa6c49f10aa",
+   "name": "tidal angler",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 181,
+   "realm": 0,
+   "template": 5025,
+   "template_name": "tidal anglator",
+   "template_guild": "",
+   "template_users": 6,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "tidal anglator"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "0eccedfc-22ac-4882-9040-b2ee04c4c217",
+   "name": "tidal angler",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 181,
+   "realm": 0,
+   "template": 5025,
+   "template_name": "tidal anglator",
+   "template_guild": "",
+   "template_users": 6,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "tidal anglator"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "3f200144-b00b-46a0-b807-3dfb4214e726",
+   "name": "tidal angler",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 181,
+   "realm": 0,
+   "template": 5025,
+   "template_name": "tidal anglator",
+   "template_guild": "",
+   "template_users": 6,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "tidal anglator"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "55aa30d0-5175-4289-a9dd-fbb63ddb03c5",
+   "name": "tidal angler",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 181,
+   "realm": 0,
+   "template": 5025,
+   "template_name": "tidal anglator",
+   "template_guild": "",
+   "template_users": 6,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "tidal anglator"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "eb143cdb-03e6-475b-8a25-a64bc5dbadbf",
+   "name": "tidal angler",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 181,
+   "realm": 0,
+   "template": 5025,
+   "template_name": "tidal anglator",
+   "template_guild": "",
+   "template_users": 6,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "tidal anglator"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "070fddf7-93ce-402e-84f3-764256bf3357",
+   "name": "bone-eater oracle",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60158618,
+   "template_name": "bone-eater eviscerater",
+   "template_guild": null,
+   "template_users": 39,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "bone-eater eviscerater"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"bone-eater eviscerater\"; 60158623 is the oracle template"
+  },
+  {
+   "mob": "47450d6a-26c2-467c-8038-522727f92fa0",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "93e34d14-c8b7-4ef6-8173-acf354a60448",
+   "name": "bone-eater oracle",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60158618,
+   "template_name": "bone-eater eviscerater",
+   "template_guild": null,
+   "template_users": 39,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "bone-eater eviscerater"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"bone-eater eviscerater\"; 60158623 is the oracle template"
+  },
+  {
+   "mob": "47a34039-d66a-49ca-9774-ac0ea1dfc036",
+   "name": "bone-eater oracle",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60158618,
+   "template_name": "bone-eater eviscerater",
+   "template_guild": null,
+   "template_users": 39,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "bone-eater eviscerater"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"bone-eater eviscerater\"; 60158623 is the oracle template"
+  },
+  {
+   "mob": "b1bd7b1f-9cfb-49c2-a07a-a33f54d53128",
+   "name": "Brannoc",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 1,
+   "realm": 0,
+   "template": 770005,
+   "template_name": "granite giant gatherer",
+   "template_guild": null,
+   "template_users": 45,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "granite giant gatherer"
+    ]
+   },
+   "group": "a",
+   "why": "Brannoc spawned as a \"granite giant gatherer\"; EoD gives this row his own template 13207"
+  },
+  {
+   "mob": "ecdb1482-3610-40d7-a0ae-f13390235043",
+   "name": "bone-eater oracle",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60158618,
+   "template_name": "bone-eater eviscerater",
+   "template_guild": null,
+   "template_users": 39,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "bone-eater eviscerater"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"bone-eater eviscerater\"; 60158623 is the oracle template"
+  },
+  {
+   "mob": "f96801de-0c79-58c2-adb0-e0bdd126094d",
+   "name": "seithkona",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60165739,
+   "template_name": "seithkona initiate",
+   "template_guild": null,
+   "template_users": 10,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "seithkona initiate"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as level-5 \"seithkona initiate\"; 22005 is seithkona 14-16 (rows 14-17)"
+  },
+  {
+   "mob": "8e45683d-8693-5108-a3d9-83726c4054aa",
+   "name": "seithkona",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60165739,
+   "template_name": "seithkona initiate",
+   "template_guild": null,
+   "template_users": 10,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "seithkona initiate"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as level-5 \"seithkona initiate\"; 22005 is seithkona 14-16 (rows 14-17)"
+  },
+  {
+   "mob": "95fbd272-1919-5355-bb5e-ef5e730ca25e",
+   "name": "seithkona",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60165739,
+   "template_name": "seithkona initiate",
+   "template_guild": null,
+   "template_users": 10,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "seithkona initiate"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as level-5 \"seithkona initiate\"; 22005 is seithkona 14-16 (rows 14-17)"
+  },
+  {
+   "mob": "07d5ae7b-3462-53fd-bc8f-00ba18ca530a",
+   "name": "seithkona",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60165739,
+   "template_name": "seithkona initiate",
+   "template_guild": null,
+   "template_users": 10,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "seithkona initiate"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as level-5 \"seithkona initiate\"; 22005 is seithkona 14-16 (rows 14-17)"
+  },
+  {
+   "mob": "ced88bc0-04fc-5c14-bd77-0cf8edfce7de",
+   "name": "seithkona",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60165739,
+   "template_name": "seithkona initiate",
+   "template_guild": null,
+   "template_users": 10,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "seithkona initiate"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as level-5 \"seithkona initiate\"; 22005 is seithkona 14-16 (rows 14-17)"
+  },
+  {
+   "mob": "49b423f6-2ad1-5616-8b9f-7b8c097c6fb8",
+   "name": "seithkona",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60165739,
+   "template_name": "seithkona initiate",
+   "template_guild": null,
+   "template_users": 10,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "seithkona initiate"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as level-5 \"seithkona initiate\"; 22005 is seithkona 14-16 (rows 14-17)"
+  },
+  {
+   "mob": "3f957d62-b262-588a-8211-f7dfdab31038",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "f7d0f6f7-1638-5d8e-98a6-9d9774063fae",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "ef74798d-a185-5c2e-89b4-0e3c9f1713d8",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "62f196b4-5a44-569f-9034-f08464b9af50",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "21646680-c199-5b60-ae95-ea6538820a77",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "208a377b-bd69-533a-a78e-d12a2477bd61",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "cd370804-12ae-5a63-bcf5-e844e42cd4b6",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "1efe2f64-bbdf-5686-ba0a-13e4faf5d17e",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "574205d8-2697-5be6-a2c6-c8c84a920d99",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "448f3b96-a50c-5a4f-add0-8a708e92d144",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "5e809b6f-0c2b-5174-a0cf-da8269c00f64",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "6b267d32-c5a3-5f68-9613-dfd15b7ad1b6",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "48c7fe0a-0c81-5f43-a875-d1b2489cad6b",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "e2d34b66-f73f-539c-b4ad-683cf9a9c7b6",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "19751dc1-4929-5504-a5a5-b85d320d9445",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "301e07d4-5fa1-5d8c-b8a3-783bcbc34a24",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "e5fd4ff1-0358-5d17-823f-8e95b7a11f89",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "c4dfa9aa-ae61-5622-b418-f750e79fc1e7",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "6f481b95-7400-5573-b673-24019530238c",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "efa69cf6-afb1-5ae8-913a-7f9d15ff2aba",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "d7ba9a90-70d0-5889-be47-d71c3692a563",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "97cddafa-a2cd-58a5-bb35-045ba563db71",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "001acb3b-f4c5-53ec-8986-c0045e6057b0",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "4c57213b-94d2-52b2-9cb3-02dc481513c9",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "901809f0-82e4-57d5-ba06-c2c89073979f",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "fd7af699-40f9-5656-8042-3f7a9b4785ca",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "53cc705d-8a09-52c7-92d6-583b1d350096",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "f3aeedc1-e4d4-55f9-9a18-e2ab9bb21d83",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "e48174c1-20c3-5132-b1fc-2b873cd3e3bc",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "b632ea3d-307f-5b5e-9f69-2348956e7fed",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "1ada6a98-c795-5da0-bcfe-36c39061d035",
+   "name": "miserable zombie",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 100,
+   "realm": 0,
+   "template": 60166983,
+   "template_name": "thawing corpse",
+   "template_guild": null,
+   "template_users": 53,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "thawing corpse"
+    ]
+   },
+   "group": "a",
+   "why": "spawned as \"thawing corpse\"; 60164095 is the zombie template 40 others use"
+  },
+  {
+   "mob": "100003976",
+   "name": "Roran",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-all-hib",
+   "region": 93,
+   "realm": 3,
+   "template": 60165419,
+   "template_name": "Roran",
+   "template_guild": "Poison Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "77793010"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "100033456",
+   "name": "Ballach",
+   "guild": "Part of Essence of Life Quest",
+   "class": "GameNPC",
+   "list": null,
+   "region": 243,
+   "realm": 2,
+   "template": 60158221,
+   "template_name": "Ballach",
+   "template_guild": "",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     ""
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "1a791aea-a8ad-4fc4-a851-ad5abe462c33",
+   "name": "Fiorion",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 96,
+   "realm": 0,
+   "template": 60266077,
+   "template_name": "Duke Satori",
+   "template_guild": null,
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Duke Satori"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameEpicNPC"
+    ],
+    "model": [
+     "636"
+    ]
+   },
+   "group": "a",
+   "why": "Fiorion (L37, Underground Forest) spawned as a second Duke Satori, the L67-75 Darkness Falls epic"
+  },
+  {
+   "mob": "99997276",
+   "name": "Guard Alakyrr",
+   "guild": "Part of Aiding Guard Alakyrr Quest",
+   "class": "GameNPC",
+   "list": null,
+   "region": 63,
+   "realm": 1,
+   "template": 60161726,
+   "template_name": "Guard Alakyrr",
+   "template_guild": "",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     ""
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "99997323",
+   "name": "Hastener Ron'tenk",
+   "guild": "",
+   "class": "GameHastener",
+   "list": null,
+   "region": 65,
+   "realm": 1,
+   "template": 60162002,
+   "template_name": "Hastener Ron'tenk",
+   "template_guild": "Hastener",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Hastener"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "99997350",
+   "name": "Hastener En'teliane",
+   "guild": "",
+   "class": "GameHastener",
+   "list": null,
+   "region": 65,
+   "realm": 1,
+   "template": 60162001,
+   "template_name": "Hastener En'teliane",
+   "template_guild": "Hastener",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     "Hastener"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "00788308-5a32-4621-a598-a5e5596e5ab3",
+   "name": "Belials brood",
+   "guild": "",
+   "class": "GameNPC",
+   "list": "",
+   "region": 339,
+   "realm": 0,
+   "template": 13338,
+   "template_name": "Belial's brood",
+   "template_guild": "",
+   "template_users": 9,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Belial's brood"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "16047c8b-817e-44ab-a040-52a6c2a5f888",
+   "name": "Belials brood",
+   "guild": "",
+   "class": "GameNPC",
+   "list": "",
+   "region": 339,
+   "realm": 0,
+   "template": 13338,
+   "template_name": "Belial's brood",
+   "template_guild": "",
+   "template_users": 9,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Belial's brood"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "210bdeaf-8d5b-4025-a509-fc2d5909aa24",
+   "name": "Quartermaster Kindrey",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": null,
+   "region": 395,
+   "realm": 3,
+   "template": 60165077,
+   "template_name": "Quartermaster Kindrey",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list": "c61a2db1-cc95-4636-8140-88db7674ba9b"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "392de245-c218-49c9-9c8f-9e95ae8e11f1",
+   "name": "Belials brood",
+   "guild": "",
+   "class": "GameNPC",
+   "list": "",
+   "region": 339,
+   "realm": 0,
+   "template": 13338,
+   "template_name": "Belial's brood",
+   "template_guild": "",
+   "template_users": 9,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Belial's brood"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "5dd6ffdb-64ed-47dc-a3c2-ffeb1a52e150",
+   "name": "Quartermaster Mills",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": null,
+   "region": 394,
+   "realm": 1,
+   "template": 60165078,
+   "template_name": "Quartermaster Mills",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list": "c61a2db1-cc95-4636-8140-88db7674ba9b"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "966d8ca9-d0c3-44c2-8a3f-c88e529746fb",
+   "name": "Belials brood",
+   "guild": "",
+   "class": "GameNPC",
+   "list": "",
+   "region": 339,
+   "realm": 0,
+   "template": 13338,
+   "template_name": "Belial's brood",
+   "template_guild": "",
+   "template_users": 9,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Belial's brood"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "97af2dc6-787a-4817-a1fe-f7f84b5051e3",
+   "name": "Belials brood",
+   "guild": "",
+   "class": "GameNPC",
+   "list": "",
+   "region": 339,
+   "realm": 0,
+   "template": 13338,
+   "template_name": "Belial's brood",
+   "template_guild": "",
+   "template_users": 9,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Belial's brood"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "99aaec08-26d7-4375-ab15-383c577157cf",
+   "name": "angry cave sprite",
+   "guild": "",
+   "class": "GameNPC",
+   "list": "",
+   "region": 339,
+   "realm": 0,
+   "template": 13355,
+   "template_name": "Marquis Grigori",
+   "template_guild": null,
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Marquis Grigori"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameEpicNPC"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "aec74af8-2a0e-41b6-9295-51aa7a0cefd1",
+   "name": "Belials brood",
+   "guild": "",
+   "class": "GameNPC",
+   "list": "",
+   "region": 339,
+   "realm": 0,
+   "template": 13338,
+   "template_name": "Belial's brood",
+   "template_guild": "",
+   "template_users": 9,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Belial's brood"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "b840275b-d8c2-4257-bfba-1e82a5073190",
+   "name": "Quartermaster Dreiki",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": null,
+   "region": 360,
+   "realm": 2,
+   "template": 60165075,
+   "template_name": "Quartermaster Dreiki",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list": "c61a2db1-cc95-4636-8140-88db7674ba9b"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "e48fd098-8d3d-4fdc-8126-0c8f625a27d2",
+   "name": "Belials brood",
+   "guild": "",
+   "class": "GameNPC",
+   "list": "",
+   "region": 339,
+   "realm": 0,
+   "template": 13338,
+   "template_name": "Belial's brood",
+   "template_guild": "",
+   "template_users": 9,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Belial's brood"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "e6a083f3-aa3b-4e5b-93f1-ec7853ab8bb4",
+   "name": "Belials brood",
+   "guild": "",
+   "class": "GameNPC",
+   "list": "",
+   "region": 339,
+   "realm": 0,
+   "template": 13338,
+   "template_name": "Belial's brood",
+   "template_guild": "",
+   "template_users": 9,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Belial's brood"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "f530e1cc-5544-4606-87e9-2f2a2a360e11",
+   "name": "Belials brood",
+   "guild": "",
+   "class": "GameNPC",
+   "list": "",
+   "region": 339,
+   "realm": 0,
+   "template": 13338,
+   "template_name": "Belial's brood",
+   "template_guild": "",
+   "template_users": 9,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Belial's brood"
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "veil-rift-warden",
+   "name": "Veil Warden",
+   "guild": "Tir na Nog",
+   "class": "SimpleTeleporter",
+   "list": null,
+   "region": 92,
+   "realm": 3,
+   "template": 60165451,
+   "template_name": "Royal Guard",
+   "template_guild": "",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Royal Guard"
+    ],
+    "guild": [
+     ""
+    ],
+    "class": [
+     "DOL.GS.ThroneRoomTeleporter"
+    ]
+   },
+   "group": "a",
+   "why": "our copy of a Royal Guard (catacombs-way-out 11-09): showed as \"Royal Guard\", a throne-room porter"
+  },
+  {
+   "mob": "cl15-blood-weapons-alb",
+   "name": "Cruo",
+   "guild": "Blood Weapon Merchant",
+   "class": "GameDiamondSealsMerchant",
+   "list": "cl15_blood_weapons_alb",
+   "region": 249,
+   "realm": 1,
+   "template": 60164924,
+   "template_name": "Pico",
+   "template_guild": "Diamond Weapon Merchant",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Pico"
+    ],
+    "guild": [
+     "Diamond Weapon Merchant"
+    ],
+    "list_after_respawn": "f0e5327c-d39d-4ee2-b7a4-6ef318853e66"
+   },
+   "group": "a (planned on fix/verifyworld-1204)"
+  },
+  {
+   "mob": "cl15-blood-weapons-mid",
+   "name": "Blodo",
+   "guild": "Blood Weapon Merchant",
+   "class": "GameDiamondSealsMerchant",
+   "list": "cl15_blood_weapons_mid",
+   "region": 249,
+   "realm": 2,
+   "template": 60162268,
+   "template_name": "Hulo",
+   "template_guild": "Diamond Weapon Merchant",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Hulo"
+    ],
+    "guild": [
+     "Diamond Weapon Merchant"
+    ],
+    "list_after_respawn": "677c9085-86de-4af2-8832-9ccf2dd5505e"
+   },
+   "group": "a (planned on fix/verifyworld-1204)"
+  },
+  {
+   "mob": "cl15-blood-weapons-hib",
+   "name": "Fuilo",
+   "guild": "Blood Weapon Merchant",
+   "class": "GameDiamondSealsMerchant",
+   "list": "cl15_blood_weapons_hib",
+   "region": 249,
+   "realm": 3,
+   "template": 60162201,
+   "template_name": "Horto",
+   "template_guild": "Diamond Weapon Merchant",
+   "template_users": 2,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Horto"
+    ],
+    "guild": [
+     "Diamond Weapon Merchant"
+    ],
+    "list_after_respawn": "1c2b04e5-d839-4960-9068-2c544e12b05f"
+   },
+   "group": "a (planned on fix/verifyworld-1204)"
+  },
+  {
+   "mob": "1e5c163c-fb22-48e3-847f-5673bf236470",
+   "name": "Viking Jarl",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 163,
+   "realm": 2,
+   "template": 60157473,
+   "template_name": "Viking Huscarl",
+   "template_guild": null,
+   "template_users": 141,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Viking Huscarl"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameGuard"
+    ],
+    "model": [
+     "192;193;160;161"
+    ]
+   },
+   "group": "c",
+   "why": "17 NF rows (11-15 import) show as \"Viking Huscarl\" L255; unused template 60167666 Viking Jarl L99"
+  },
+  {
+   "mob": "1eac4470-7118-4ef6-9974-390c3125c756",
+   "name": "Viking Jarl",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 163,
+   "realm": 2,
+   "template": 60157473,
+   "template_name": "Viking Huscarl",
+   "template_guild": null,
+   "template_users": 141,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Viking Huscarl"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameGuard"
+    ],
+    "model": [
+     "192;193;160;161"
+    ]
+   },
+   "group": "c",
+   "why": "17 NF rows (11-15 import) show as \"Viking Huscarl\" L255; unused template 60167666 Viking Jarl L99"
+  },
+  {
+   "mob": "1ebe76d9-d6b4-420a-9a51-5ac495d86de5",
+   "name": "Ghost of Midwinter Present",
+   "guild": "A Midwinter Madrigal Quest",
+   "class": "GameNPC",
+   "list": null,
+   "region": 163,
+   "realm": 0,
+   "template": 60161292,
+   "template_name": "Ghost of Midwinter Present",
+   "template_guild": "",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     ""
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "2989b704-b7f1-42c1-bd3f-9261d0487194",
+   "name": "Oswulf",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-all-mid",
+   "region": 163,
+   "realm": 2,
+   "template": 60164738,
+   "template_name": "Oswulf",
+   "template_guild": "Poison Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "9704f11f-6082-47b6-bd9e-99fc72f27237"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "345adedd-8fc8-438e-a6aa-6430d78b8443",
+   "name": "Viking Jarl",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 163,
+   "realm": 2,
+   "template": 60157473,
+   "template_name": "Viking Huscarl",
+   "template_guild": null,
+   "template_users": 141,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Viking Huscarl"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameGuard"
+    ],
+    "model": [
+     "192;193;160;161"
+    ]
+   },
+   "group": "c",
+   "why": "17 NF rows (11-15 import) show as \"Viking Huscarl\" L255; unused template 60167666 Viking Jarl L99"
+  },
+  {
+   "mob": "40f3db7b-a115-4a3f-bf65-48f0b7881c01",
+   "name": "Viking Jarl",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 163,
+   "realm": 2,
+   "template": 60157473,
+   "template_name": "Viking Huscarl",
+   "template_guild": null,
+   "template_users": 141,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Viking Huscarl"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameGuard"
+    ],
+    "model": [
+     "192;193;160;161"
+    ]
+   },
+   "group": "c",
+   "why": "17 NF rows (11-15 import) show as \"Viking Huscarl\" L255; unused template 60167666 Viking Jarl L99"
+  },
+  {
+   "mob": "45932129-b24c-4347-8da3-e92e3ab110a9",
+   "name": "Viking Jarl",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 163,
+   "realm": 2,
+   "template": 60157473,
+   "template_name": "Viking Huscarl",
+   "template_guild": null,
+   "template_users": 141,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Viking Huscarl"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameGuard"
+    ],
+    "model": [
+     "192;193;160;161"
+    ]
+   },
+   "group": "c",
+   "why": "17 NF rows (11-15 import) show as \"Viking Huscarl\" L255; unused template 60167666 Viking Jarl L99"
+  },
+  {
+   "mob": "5178e6dd-ed7f-45ad-89bb-5398427a0536",
+   "name": "Terilen",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "HibExpensiveCraftComponents",
+   "region": 163,
+   "realm": 3,
+   "template": 60166935,
+   "template_name": "Terilen",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "c3c8d32b-e5e3-43c6-9dd5-55ad97ac30e4"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "53f8f527-de06-4c6b-94a0-5c86ad28b096",
+   "name": "Katja Sorjasdottir",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-all-mid",
+   "region": 163,
+   "realm": 2,
+   "template": 60162773,
+   "template_name": "Katja Sorjasdottir",
+   "template_guild": "Poison Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "9704f11f-6082-47b6-bd9e-99fc72f27237"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "595afc3e-6320-4a3b-a7df-d1e6a67035ab",
+   "name": "Viking Jarl",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 163,
+   "realm": 2,
+   "template": 60157473,
+   "template_name": "Viking Huscarl",
+   "template_guild": null,
+   "template_users": 141,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Viking Huscarl"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameGuard"
+    ],
+    "model": [
+     "192;193;160;161"
+    ]
+   },
+   "group": "c",
+   "why": "17 NF rows (11-15 import) show as \"Viking Huscarl\" L255; unused template 60167666 Viking Jarl L99"
+  },
+  {
+   "mob": "5baaab42-d25e-447f-b9ea-8023bfab3e63",
+   "name": "Viking Jarl",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 163,
+   "realm": 2,
+   "template": 60157473,
+   "template_name": "Viking Huscarl",
+   "template_guild": null,
+   "template_users": 141,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Viking Huscarl"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameGuard"
+    ],
+    "model": [
+     "192;193;160;161"
+    ]
+   },
+   "group": "c",
+   "why": "17 NF rows (11-15 import) show as \"Viking Huscarl\" L255; unused template 60167666 Viking Jarl L99"
+  },
+  {
+   "mob": "6473fffb-6611-4d5e-947e-0ea1d6acd8d9",
+   "name": "Ghost of Midwinter Past",
+   "guild": "A Midwinter Madrigal Quest",
+   "class": "GameNPC",
+   "list": null,
+   "region": 163,
+   "realm": 0,
+   "template": 60161291,
+   "template_name": "Ghost of Midwinter Past",
+   "template_guild": "",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     ""
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "6b5862d3-4a0f-4b49-b118-0e6f94792820",
+   "name": "Randalin",
+   "guild": "Merchant",
+   "class": "GameMerchant",
+   "list": "MidCraftingComponents2",
+   "region": 163,
+   "realm": 2,
+   "template": 60165148,
+   "template_name": "Randalin",
+   "template_guild": "Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "d82c1abc-d4aa-481f-99bb-db925ae994d9"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "731e7244-5ce0-4c8a-abc7-363cc250ef62",
+   "name": "Viking Jarl",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 163,
+   "realm": 2,
+   "template": 60157473,
+   "template_name": "Viking Huscarl",
+   "template_guild": null,
+   "template_users": 141,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Viking Huscarl"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameGuard"
+    ],
+    "model": [
+     "192;193;160;161"
+    ]
+   },
+   "group": "c",
+   "why": "17 NF rows (11-15 import) show as \"Viking Huscarl\" L255; unused template 60167666 Viking Jarl L99"
+  },
+  {
+   "mob": "883582e7-96f2-43a8-9fac-c235ac12dbd1",
+   "name": "Viking Jarl",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 163,
+   "realm": 2,
+   "template": 60157473,
+   "template_name": "Viking Huscarl",
+   "template_guild": null,
+   "template_users": 141,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Viking Huscarl"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameGuard"
+    ],
+    "model": [
+     "192;193;160;161"
+    ]
+   },
+   "group": "c",
+   "why": "17 NF rows (11-15 import) show as \"Viking Huscarl\" L255; unused template 60167666 Viking Jarl L99"
+  },
+  {
+   "mob": "8a6063ff-da75-4f01-8cd0-aa58ae3433ed",
+   "name": "Viking Jarl",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 163,
+   "realm": 2,
+   "template": 60157473,
+   "template_name": "Viking Huscarl",
+   "template_guild": null,
+   "template_users": 141,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Viking Huscarl"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameGuard"
+    ],
+    "model": [
+     "192;193;160;161"
+    ]
+   },
+   "group": "c",
+   "why": "17 NF rows (11-15 import) show as \"Viking Huscarl\" L255; unused template 60167666 Viking Jarl L99"
+  },
+  {
+   "mob": "97414f8a-1b59-490d-a595-dbe4c58202ce",
+   "name": "Viking Jarl",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 163,
+   "realm": 2,
+   "template": 60157473,
+   "template_name": "Viking Huscarl",
+   "template_guild": null,
+   "template_users": 141,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Viking Huscarl"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameGuard"
+    ],
+    "model": [
+     "192;193;160;161"
+    ]
+   },
+   "group": "c",
+   "why": "17 NF rows (11-15 import) show as \"Viking Huscarl\" L255; unused template 60167666 Viking Jarl L99"
+  },
+  {
+   "mob": "97e4f760-d87b-4994-8e7b-d7f460b06f88",
+   "name": "Viking Jarl",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 163,
+   "realm": 2,
+   "template": 60157473,
+   "template_name": "Viking Huscarl",
+   "template_guild": null,
+   "template_users": 141,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Viking Huscarl"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameGuard"
+    ],
+    "model": [
+     "192;193;160;161"
+    ]
+   },
+   "group": "c",
+   "why": "17 NF rows (11-15 import) show as \"Viking Huscarl\" L255; unused template 60167666 Viking Jarl L99"
+  },
+  {
+   "mob": "a38da921-d69f-46e0-9af5-993def61ce67",
+   "name": "Viking Jarl",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 163,
+   "realm": 2,
+   "template": 60157473,
+   "template_name": "Viking Huscarl",
+   "template_guild": null,
+   "template_users": 141,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Viking Huscarl"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameGuard"
+    ],
+    "model": [
+     "192;193;160;161"
+    ]
+   },
+   "group": "c",
+   "why": "17 NF rows (11-15 import) show as \"Viking Huscarl\" L255; unused template 60167666 Viking Jarl L99"
+  },
+  {
+   "mob": "a5232ac7-a928-44d4-8bfb-da8826040faf",
+   "name": "Ghost of Midwinter Future",
+   "guild": "A Midwinter Madrigal Quest",
+   "class": "GameNPC",
+   "list": null,
+   "region": 163,
+   "realm": 0,
+   "template": 60161290,
+   "template_name": "Ghost of Midwinter Future",
+   "template_guild": "",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "guild": [
+     ""
+    ]
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "a967d21d-b648-4632-9411-80d41cd0c19e",
+   "name": "Viking Jarl",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 163,
+   "realm": 2,
+   "template": 60157473,
+   "template_name": "Viking Huscarl",
+   "template_guild": null,
+   "template_users": 141,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Viking Huscarl"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameGuard"
+    ],
+    "model": [
+     "192;193;160;161"
+    ]
+   },
+   "group": "c",
+   "why": "17 NF rows (11-15 import) show as \"Viking Huscarl\" L255; unused template 60167666 Viking Jarl L99"
+  },
+  {
+   "mob": "a9dca031-a9f4-4bd0-91f3-16ef991fd7d0",
+   "name": "Adiras",
+   "guild": "Poison Merchant",
+   "class": "GameMerchant",
+   "list": "dr587-poisons-all-hib",
+   "region": 163,
+   "realm": 3,
+   "template": 60157564,
+   "template_name": "Adiras",
+   "template_guild": "Poison Merchant",
+   "template_users": 1,
+   "variants": 1,
+   "differs": {
+    "list_after_respawn": "9704f11f-6082-47b6-bd9e-99fc72f27237"
+   },
+   "group": "b/c, see report counts"
+  },
+  {
+   "mob": "b0b25176-e52b-43b6-8567-4ea53bd1d5ce",
+   "name": "Viking Jarl",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 163,
+   "realm": 2,
+   "template": 60157473,
+   "template_name": "Viking Huscarl",
+   "template_guild": null,
+   "template_users": 141,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Viking Huscarl"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameGuard"
+    ],
+    "model": [
+     "192;193;160;161"
+    ]
+   },
+   "group": "c",
+   "why": "17 NF rows (11-15 import) show as \"Viking Huscarl\" L255; unused template 60167666 Viking Jarl L99"
+  },
+  {
+   "mob": "e190731c-8cc6-44bb-ac2c-a84df02fd613",
+   "name": "Viking Jarl",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 163,
+   "realm": 2,
+   "template": 60157473,
+   "template_name": "Viking Huscarl",
+   "template_guild": null,
+   "template_users": 141,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Viking Huscarl"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameGuard"
+    ],
+    "model": [
+     "192;193;160;161"
+    ]
+   },
+   "group": "c",
+   "why": "17 NF rows (11-15 import) show as \"Viking Huscarl\" L255; unused template 60167666 Viking Jarl L99"
+  },
+  {
+   "mob": "e3866b9d-5a51-4948-88c9-d290fe9f087d",
+   "name": "Viking Jarl",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 163,
+   "realm": 2,
+   "template": 60157473,
+   "template_name": "Viking Huscarl",
+   "template_guild": null,
+   "template_users": 141,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Viking Huscarl"
+    ],
+    "class_from_template": [
+     "DOL.GS.GameGuard"
+    ],
+    "model": [
+     "192;193;160;161"
+    ]
+   },
+   "group": "c",
+   "why": "17 NF rows (11-15 import) show as \"Viking Huscarl\" L255; unused template 60167666 Viking Jarl L99"
+  },
+  {
+   "mob": "ff5e4439-d631-4a92-a73a-75bbe3336cb0",
+   "name": "arawnite hireling",
+   "guild": "",
+   "class": "GameNPC",
+   "list": null,
+   "region": 163,
+   "realm": 0,
+   "template": 60157994,
+   "template_name": "Arawnite Assassin",
+   "template_guild": null,
+   "template_users": 11,
+   "variants": 1,
+   "differs": {
+    "name": [
+     "Arawnite Assassin"
+    ]
+   },
+   "group": "b/c, see report counts"
+  }
+ ]
+}

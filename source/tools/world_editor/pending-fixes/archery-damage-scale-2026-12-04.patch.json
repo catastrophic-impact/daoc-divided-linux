@@ -1,0 +1,2912 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-04T22:32:50.360832+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76000",
+   "op": "update",
+   "before": {
+    "Damage": 9.1
+   },
+   "after": {
+    "Damage": 5.1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76001",
+   "op": "update",
+   "before": {
+    "Damage": 27.2
+   },
+   "after": {
+    "Damage": 15.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76002",
+   "op": "update",
+   "before": {
+    "Damage": 56.8
+   },
+   "after": {
+    "Damage": 31.9
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76003",
+   "op": "update",
+   "before": {
+    "Damage": 75.6
+   },
+   "after": {
+    "Damage": 42.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76004",
+   "op": "update",
+   "before": {
+    "Damage": 94.5
+   },
+   "after": {
+    "Damage": 53.1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76005",
+   "op": "update",
+   "before": {
+    "Damage": 132.4
+   },
+   "after": {
+    "Damage": 74.4
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76006",
+   "op": "update",
+   "before": {
+    "Damage": 151.3
+   },
+   "after": {
+    "Damage": 85.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76007",
+   "op": "update",
+   "before": {
+    "Damage": 170.2
+   },
+   "after": {
+    "Damage": 95.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76013",
+   "op": "update",
+   "before": {
+    "Damage": 24.9
+   },
+   "after": {
+    "Damage": 14.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76014",
+   "op": "update",
+   "before": {
+    "Damage": 85.4
+   },
+   "after": {
+    "Damage": 48.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76015",
+   "op": "update",
+   "before": {
+    "Damage": 156.6
+   },
+   "after": {
+    "Damage": 88.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76016",
+   "op": "update",
+   "before": {
+    "Damage": 224.3
+   },
+   "after": {
+    "Damage": 126.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76017",
+   "op": "update",
+   "before": {
+    "Damage": 291.9
+   },
+   "after": {
+    "Damage": 164.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76018",
+   "op": "update",
+   "before": {
+    "Damage": 338.2
+   },
+   "after": {
+    "Damage": 190.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76019",
+   "op": "update",
+   "before": {
+    "Damage": 382.7
+   },
+   "after": {
+    "Damage": 215.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76020",
+   "op": "update",
+   "before": {
+    "Damage": 487.7
+   },
+   "after": {
+    "Damage": 274.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76021",
+   "op": "update",
+   "before": {
+    "Damage": 521.5
+   },
+   "after": {
+    "Damage": 293.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76050",
+   "op": "update",
+   "before": {
+    "Damage": 18.2
+   },
+   "after": {
+    "Damage": 10.2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76051",
+   "op": "update",
+   "before": {
+    "Damage": 54.5
+   },
+   "after": {
+    "Damage": 30.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76052",
+   "op": "update",
+   "before": {
+    "Damage": 113.6
+   },
+   "after": {
+    "Damage": 63.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76053",
+   "op": "update",
+   "before": {
+    "Damage": 151.3
+   },
+   "after": {
+    "Damage": 85.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76054",
+   "op": "update",
+   "before": {
+    "Damage": 189.2
+   },
+   "after": {
+    "Damage": 106.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76055",
+   "op": "update",
+   "before": {
+    "Damage": 264.9
+   },
+   "after": {
+    "Damage": 148.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76056",
+   "op": "update",
+   "before": {
+    "Damage": 302.6
+   },
+   "after": {
+    "Damage": 170.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76057",
+   "op": "update",
+   "before": {
+    "Damage": 340.5
+   },
+   "after": {
+    "Damage": 191.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76058",
+   "op": "update",
+   "before": {
+    "Damage": 378.2
+   },
+   "after": {
+    "Damage": 212.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76059",
+   "op": "update",
+   "before": {
+    "Damage": 9.1
+   },
+   "after": {
+    "Damage": 5.1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76060",
+   "op": "update",
+   "before": {
+    "Damage": 27.2
+   },
+   "after": {
+    "Damage": 15.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76061",
+   "op": "update",
+   "before": {
+    "Damage": 56.8
+   },
+   "after": {
+    "Damage": 31.9
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76062",
+   "op": "update",
+   "before": {
+    "Damage": 75.6
+   },
+   "after": {
+    "Damage": 42.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76063",
+   "op": "update",
+   "before": {
+    "Damage": 94.5
+   },
+   "after": {
+    "Damage": 53.1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76064",
+   "op": "update",
+   "before": {
+    "Damage": 132.4
+   },
+   "after": {
+    "Damage": 74.4
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76065",
+   "op": "update",
+   "before": {
+    "Damage": 151.3
+   },
+   "after": {
+    "Damage": 85.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76066",
+   "op": "update",
+   "before": {
+    "Damage": 170.2
+   },
+   "after": {
+    "Damage": 95.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76068",
+   "op": "update",
+   "before": {
+    "Damage": 131.7
+   },
+   "after": {
+    "Damage": 74.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76069",
+   "op": "update",
+   "before": {
+    "Damage": 240.3
+   },
+   "after": {
+    "Damage": 135.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76070",
+   "op": "update",
+   "before": {
+    "Damage": 347.1
+   },
+   "after": {
+    "Damage": 195.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76071",
+   "op": "update",
+   "before": {
+    "Damage": 21.4
+   },
+   "after": {
+    "Damage": 12.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76072",
+   "op": "update",
+   "before": {
+    "Damage": 80.1
+   },
+   "after": {
+    "Damage": 45.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76073",
+   "op": "update",
+   "before": {
+    "Damage": 153.1
+   },
+   "after": {
+    "Damage": 86.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76074",
+   "op": "update",
+   "before": {
+    "Damage": 218.9
+   },
+   "after": {
+    "Damage": 123.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76075",
+   "op": "update",
+   "before": {
+    "Damage": 284.8
+   },
+   "after": {
+    "Damage": 160.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76076",
+   "op": "update",
+   "before": {
+    "Damage": 345.3
+   },
+   "after": {
+    "Damage": 194.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76077",
+   "op": "update",
+   "before": {
+    "Damage": 409.4
+   },
+   "after": {
+    "Damage": 230.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76078",
+   "op": "update",
+   "before": {
+    "Damage": 487.7
+   },
+   "after": {
+    "Damage": 274.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76079",
+   "op": "update",
+   "before": {
+    "Damage": 4.6
+   },
+   "after": {
+    "Damage": 2.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76080",
+   "op": "update",
+   "before": {
+    "Damage": 13.7
+   },
+   "after": {
+    "Damage": 7.7
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76081",
+   "op": "update",
+   "before": {
+    "Damage": 28.3
+   },
+   "after": {
+    "Damage": 15.9
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76082",
+   "op": "update",
+   "before": {
+    "Damage": 37.9
+   },
+   "after": {
+    "Damage": 21.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76083",
+   "op": "update",
+   "before": {
+    "Damage": 47.3
+   },
+   "after": {
+    "Damage": 26.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76084",
+   "op": "update",
+   "before": {
+    "Damage": 66.2
+   },
+   "after": {
+    "Damage": 37.2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76085",
+   "op": "update",
+   "before": {
+    "Damage": 75.6
+   },
+   "after": {
+    "Damage": 42.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76086",
+   "op": "update",
+   "before": {
+    "Damage": 85.1
+   },
+   "after": {
+    "Damage": 47.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76087",
+   "op": "update",
+   "before": {
+    "Damage": 12.5
+   },
+   "after": {
+    "Damage": 7.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76088",
+   "op": "update",
+   "before": {
+    "Damage": 37.4
+   },
+   "after": {
+    "Damage": 21.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76089",
+   "op": "update",
+   "before": {
+    "Damage": 74.8
+   },
+   "after": {
+    "Damage": 42.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76090",
+   "op": "update",
+   "before": {
+    "Damage": 106.8
+   },
+   "after": {
+    "Damage": 60.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76091",
+   "op": "update",
+   "before": {
+    "Damage": 133.5
+   },
+   "after": {
+    "Damage": 75.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76092",
+   "op": "update",
+   "before": {
+    "Damage": 160.2
+   },
+   "after": {
+    "Damage": 90.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76093",
+   "op": "update",
+   "before": {
+    "Damage": 186.9
+   },
+   "after": {
+    "Damage": 105.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76094",
+   "op": "update",
+   "before": {
+    "Damage": 222.5
+   },
+   "after": {
+    "Damage": 125.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76096",
+   "op": "update",
+   "before": {
+    "Damage": 18.2
+   },
+   "after": {
+    "Damage": 10.2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76097",
+   "op": "update",
+   "before": {
+    "Damage": 54.5
+   },
+   "after": {
+    "Damage": 30.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76098",
+   "op": "update",
+   "before": {
+    "Damage": 113.6
+   },
+   "after": {
+    "Damage": 63.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76099",
+   "op": "update",
+   "before": {
+    "Damage": 151.3
+   },
+   "after": {
+    "Damage": 85.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76100",
+   "op": "update",
+   "before": {
+    "Damage": 189.2
+   },
+   "after": {
+    "Damage": 106.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76101",
+   "op": "update",
+   "before": {
+    "Damage": 264.9
+   },
+   "after": {
+    "Damage": 148.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76102",
+   "op": "update",
+   "before": {
+    "Damage": 302.6
+   },
+   "after": {
+    "Damage": 170.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76103",
+   "op": "update",
+   "before": {
+    "Damage": 340.5
+   },
+   "after": {
+    "Damage": 191.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76104",
+   "op": "update",
+   "before": {
+    "Damage": 378.2
+   },
+   "after": {
+    "Damage": 212.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76105",
+   "op": "update",
+   "before": {
+    "Damage": 13.7
+   },
+   "after": {
+    "Damage": 7.7
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76106",
+   "op": "update",
+   "before": {
+    "Damage": 40.9
+   },
+   "after": {
+    "Damage": 23.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76107",
+   "op": "update",
+   "before": {
+    "Damage": 85.1
+   },
+   "after": {
+    "Damage": 47.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76108",
+   "op": "update",
+   "before": {
+    "Damage": 113.6
+   },
+   "after": {
+    "Damage": 63.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76109",
+   "op": "update",
+   "before": {
+    "Damage": 141.9
+   },
+   "after": {
+    "Damage": 79.7
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76110",
+   "op": "update",
+   "before": {
+    "Damage": 198.6
+   },
+   "after": {
+    "Damage": 111.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76111",
+   "op": "update",
+   "before": {
+    "Damage": 226.9
+   },
+   "after": {
+    "Damage": 127.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76112",
+   "op": "update",
+   "before": {
+    "Damage": 255.3
+   },
+   "after": {
+    "Damage": 143.4
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76113",
+   "op": "update",
+   "before": {
+    "Damage": 283.7
+   },
+   "after": {
+    "Damage": 159.4
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76119",
+   "op": "update",
+   "before": {
+    "Damage": 18.2
+   },
+   "after": {
+    "Damage": 10.2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76120",
+   "op": "update",
+   "before": {
+    "Damage": 54.5
+   },
+   "after": {
+    "Damage": 30.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76121",
+   "op": "update",
+   "before": {
+    "Damage": 113.6
+   },
+   "after": {
+    "Damage": 63.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76122",
+   "op": "update",
+   "before": {
+    "Damage": 151.3
+   },
+   "after": {
+    "Damage": 85.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76123",
+   "op": "update",
+   "before": {
+    "Damage": 189.2
+   },
+   "after": {
+    "Damage": 106.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76124",
+   "op": "update",
+   "before": {
+    "Damage": 264.9
+   },
+   "after": {
+    "Damage": 148.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76125",
+   "op": "update",
+   "before": {
+    "Damage": 302.6
+   },
+   "after": {
+    "Damage": 170.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76126",
+   "op": "update",
+   "before": {
+    "Damage": 356.0
+   },
+   "after": {
+    "Damage": 200.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76127",
+   "op": "update",
+   "before": {
+    "Damage": 9.1
+   },
+   "after": {
+    "Damage": 5.1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76128",
+   "op": "update",
+   "before": {
+    "Damage": 27.2
+   },
+   "after": {
+    "Damage": 15.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76129",
+   "op": "update",
+   "before": {
+    "Damage": 56.8
+   },
+   "after": {
+    "Damage": 31.9
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76130",
+   "op": "update",
+   "before": {
+    "Damage": 75.6
+   },
+   "after": {
+    "Damage": 42.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76131",
+   "op": "update",
+   "before": {
+    "Damage": 94.5
+   },
+   "after": {
+    "Damage": 53.1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76132",
+   "op": "update",
+   "before": {
+    "Damage": 132.4
+   },
+   "after": {
+    "Damage": 74.4
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76133",
+   "op": "update",
+   "before": {
+    "Damage": 151.3
+   },
+   "after": {
+    "Damage": 85.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76134",
+   "op": "update",
+   "before": {
+    "Damage": 170.2
+   },
+   "after": {
+    "Damage": 95.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76135",
+   "op": "update",
+   "before": {
+    "Damage": 18.2
+   },
+   "after": {
+    "Damage": 10.2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76136",
+   "op": "update",
+   "before": {
+    "Damage": 54.5
+   },
+   "after": {
+    "Damage": 30.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76137",
+   "op": "update",
+   "before": {
+    "Damage": 113.6
+   },
+   "after": {
+    "Damage": 63.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76138",
+   "op": "update",
+   "before": {
+    "Damage": 151.3
+   },
+   "after": {
+    "Damage": 85.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76139",
+   "op": "update",
+   "before": {
+    "Damage": 189.2
+   },
+   "after": {
+    "Damage": 106.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76140",
+   "op": "update",
+   "before": {
+    "Damage": 264.9
+   },
+   "after": {
+    "Damage": 148.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76141",
+   "op": "update",
+   "before": {
+    "Damage": 302.6
+   },
+   "after": {
+    "Damage": 170.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76142",
+   "op": "update",
+   "before": {
+    "Damage": 340.5
+   },
+   "after": {
+    "Damage": 191.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76143",
+   "op": "update",
+   "before": {
+    "Damage": 378.2
+   },
+   "after": {
+    "Damage": 212.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76149",
+   "op": "update",
+   "before": {
+    "Damage": 24.9
+   },
+   "after": {
+    "Damage": 14.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76150",
+   "op": "update",
+   "before": {
+    "Damage": 85.4
+   },
+   "after": {
+    "Damage": 48.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76151",
+   "op": "update",
+   "before": {
+    "Damage": 156.6
+   },
+   "after": {
+    "Damage": 88.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76152",
+   "op": "update",
+   "before": {
+    "Damage": 224.3
+   },
+   "after": {
+    "Damage": 126.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76153",
+   "op": "update",
+   "before": {
+    "Damage": 291.9
+   },
+   "after": {
+    "Damage": 164.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76154",
+   "op": "update",
+   "before": {
+    "Damage": 338.2
+   },
+   "after": {
+    "Damage": 190.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76155",
+   "op": "update",
+   "before": {
+    "Damage": 382.7
+   },
+   "after": {
+    "Damage": 215.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76156",
+   "op": "update",
+   "before": {
+    "Damage": 487.7
+   },
+   "after": {
+    "Damage": 274.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76157",
+   "op": "update",
+   "before": {
+    "Damage": 521.5
+   },
+   "after": {
+    "Damage": 293.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76166",
+   "op": "update",
+   "before": {
+    "Damage": 9.1
+   },
+   "after": {
+    "Damage": 5.1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76167",
+   "op": "update",
+   "before": {
+    "Damage": 27.2
+   },
+   "after": {
+    "Damage": 15.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76168",
+   "op": "update",
+   "before": {
+    "Damage": 56.8
+   },
+   "after": {
+    "Damage": 31.9
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76169",
+   "op": "update",
+   "before": {
+    "Damage": 75.6
+   },
+   "after": {
+    "Damage": 42.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76170",
+   "op": "update",
+   "before": {
+    "Damage": 94.5
+   },
+   "after": {
+    "Damage": 53.1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76171",
+   "op": "update",
+   "before": {
+    "Damage": 132.4
+   },
+   "after": {
+    "Damage": 74.4
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76172",
+   "op": "update",
+   "before": {
+    "Damage": 151.3
+   },
+   "after": {
+    "Damage": 85.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76173",
+   "op": "update",
+   "before": {
+    "Damage": 170.2
+   },
+   "after": {
+    "Damage": 95.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76175",
+   "op": "update",
+   "before": {
+    "Damage": 131.7
+   },
+   "after": {
+    "Damage": 74.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76176",
+   "op": "update",
+   "before": {
+    "Damage": 240.3
+   },
+   "after": {
+    "Damage": 135.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76177",
+   "op": "update",
+   "before": {
+    "Damage": 347.1
+   },
+   "after": {
+    "Damage": 195.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76178",
+   "op": "update",
+   "before": {
+    "Damage": 21.4
+   },
+   "after": {
+    "Damage": 12.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76179",
+   "op": "update",
+   "before": {
+    "Damage": 80.1
+   },
+   "after": {
+    "Damage": 45.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76180",
+   "op": "update",
+   "before": {
+    "Damage": 153.1
+   },
+   "after": {
+    "Damage": 86.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76181",
+   "op": "update",
+   "before": {
+    "Damage": 218.9
+   },
+   "after": {
+    "Damage": 123.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76182",
+   "op": "update",
+   "before": {
+    "Damage": 284.8
+   },
+   "after": {
+    "Damage": 160.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76183",
+   "op": "update",
+   "before": {
+    "Damage": 345.3
+   },
+   "after": {
+    "Damage": 194.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76184",
+   "op": "update",
+   "before": {
+    "Damage": 409.4
+   },
+   "after": {
+    "Damage": 230.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76185",
+   "op": "update",
+   "before": {
+    "Damage": 487.7
+   },
+   "after": {
+    "Damage": 274.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76186",
+   "op": "update",
+   "before": {
+    "Damage": 4.6
+   },
+   "after": {
+    "Damage": 2.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76187",
+   "op": "update",
+   "before": {
+    "Damage": 13.7
+   },
+   "after": {
+    "Damage": 7.7
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76188",
+   "op": "update",
+   "before": {
+    "Damage": 28.3
+   },
+   "after": {
+    "Damage": 15.9
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76189",
+   "op": "update",
+   "before": {
+    "Damage": 37.9
+   },
+   "after": {
+    "Damage": 21.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76190",
+   "op": "update",
+   "before": {
+    "Damage": 47.3
+   },
+   "after": {
+    "Damage": 26.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76191",
+   "op": "update",
+   "before": {
+    "Damage": 66.2
+   },
+   "after": {
+    "Damage": 37.2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76192",
+   "op": "update",
+   "before": {
+    "Damage": 75.6
+   },
+   "after": {
+    "Damage": 42.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76193",
+   "op": "update",
+   "before": {
+    "Damage": 85.1
+   },
+   "after": {
+    "Damage": 47.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76194",
+   "op": "update",
+   "before": {
+    "Damage": 12.5
+   },
+   "after": {
+    "Damage": 7.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76195",
+   "op": "update",
+   "before": {
+    "Damage": 37.4
+   },
+   "after": {
+    "Damage": 21.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76196",
+   "op": "update",
+   "before": {
+    "Damage": 74.8
+   },
+   "after": {
+    "Damage": 42.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76197",
+   "op": "update",
+   "before": {
+    "Damage": 106.8
+   },
+   "after": {
+    "Damage": 60.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76198",
+   "op": "update",
+   "before": {
+    "Damage": 133.5
+   },
+   "after": {
+    "Damage": 75.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76199",
+   "op": "update",
+   "before": {
+    "Damage": 160.2
+   },
+   "after": {
+    "Damage": 90.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76200",
+   "op": "update",
+   "before": {
+    "Damage": 186.9
+   },
+   "after": {
+    "Damage": 105.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76201",
+   "op": "update",
+   "before": {
+    "Damage": 222.5
+   },
+   "after": {
+    "Damage": 125.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76203",
+   "op": "update",
+   "before": {
+    "Damage": 13.7
+   },
+   "after": {
+    "Damage": 7.7
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76204",
+   "op": "update",
+   "before": {
+    "Damage": 40.9
+   },
+   "after": {
+    "Damage": 23.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76205",
+   "op": "update",
+   "before": {
+    "Damage": 85.1
+   },
+   "after": {
+    "Damage": 47.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76206",
+   "op": "update",
+   "before": {
+    "Damage": 113.6
+   },
+   "after": {
+    "Damage": 63.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76207",
+   "op": "update",
+   "before": {
+    "Damage": 141.9
+   },
+   "after": {
+    "Damage": 79.7
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76208",
+   "op": "update",
+   "before": {
+    "Damage": 198.6
+   },
+   "after": {
+    "Damage": 111.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76209",
+   "op": "update",
+   "before": {
+    "Damage": 226.9
+   },
+   "after": {
+    "Damage": 127.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76210",
+   "op": "update",
+   "before": {
+    "Damage": 255.3
+   },
+   "after": {
+    "Damage": 143.4
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76211",
+   "op": "update",
+   "before": {
+    "Damage": 283.7
+   },
+   "after": {
+    "Damage": 159.4
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76212",
+   "op": "update",
+   "before": {
+    "Damage": 18.2
+   },
+   "after": {
+    "Damage": 10.2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76213",
+   "op": "update",
+   "before": {
+    "Damage": 54.5
+   },
+   "after": {
+    "Damage": 30.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76214",
+   "op": "update",
+   "before": {
+    "Damage": 113.6
+   },
+   "after": {
+    "Damage": 63.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76215",
+   "op": "update",
+   "before": {
+    "Damage": 151.3
+   },
+   "after": {
+    "Damage": 85.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76216",
+   "op": "update",
+   "before": {
+    "Damage": 189.2
+   },
+   "after": {
+    "Damage": 106.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76217",
+   "op": "update",
+   "before": {
+    "Damage": 264.9
+   },
+   "after": {
+    "Damage": 148.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76218",
+   "op": "update",
+   "before": {
+    "Damage": 302.6
+   },
+   "after": {
+    "Damage": 170.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76219",
+   "op": "update",
+   "before": {
+    "Damage": 340.5
+   },
+   "after": {
+    "Damage": 191.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76220",
+   "op": "update",
+   "before": {
+    "Damage": 378.2
+   },
+   "after": {
+    "Damage": 212.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76226",
+   "op": "update",
+   "before": {
+    "Damage": 18.2
+   },
+   "after": {
+    "Damage": 10.2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76227",
+   "op": "update",
+   "before": {
+    "Damage": 54.5
+   },
+   "after": {
+    "Damage": 30.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76228",
+   "op": "update",
+   "before": {
+    "Damage": 113.6
+   },
+   "after": {
+    "Damage": 63.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76229",
+   "op": "update",
+   "before": {
+    "Damage": 151.3
+   },
+   "after": {
+    "Damage": 85.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76230",
+   "op": "update",
+   "before": {
+    "Damage": 189.2
+   },
+   "after": {
+    "Damage": 106.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76231",
+   "op": "update",
+   "before": {
+    "Damage": 264.9
+   },
+   "after": {
+    "Damage": 148.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76232",
+   "op": "update",
+   "before": {
+    "Damage": 302.6
+   },
+   "after": {
+    "Damage": 170.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76233",
+   "op": "update",
+   "before": {
+    "Damage": 356.0
+   },
+   "after": {
+    "Damage": 200.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76234",
+   "op": "update",
+   "before": {
+    "Damage": 9.1
+   },
+   "after": {
+    "Damage": 5.1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76235",
+   "op": "update",
+   "before": {
+    "Damage": 27.2
+   },
+   "after": {
+    "Damage": 15.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76236",
+   "op": "update",
+   "before": {
+    "Damage": 56.8
+   },
+   "after": {
+    "Damage": 31.9
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76237",
+   "op": "update",
+   "before": {
+    "Damage": 75.6
+   },
+   "after": {
+    "Damage": 42.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76238",
+   "op": "update",
+   "before": {
+    "Damage": 94.5
+   },
+   "after": {
+    "Damage": 53.1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76239",
+   "op": "update",
+   "before": {
+    "Damage": 132.4
+   },
+   "after": {
+    "Damage": 74.4
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76240",
+   "op": "update",
+   "before": {
+    "Damage": 151.3
+   },
+   "after": {
+    "Damage": 85.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76241",
+   "op": "update",
+   "before": {
+    "Damage": 170.2
+   },
+   "after": {
+    "Damage": 95.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76247",
+   "op": "update",
+   "before": {
+    "Damage": 24.9
+   },
+   "after": {
+    "Damage": 14.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76248",
+   "op": "update",
+   "before": {
+    "Damage": 85.4
+   },
+   "after": {
+    "Damage": 48.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76249",
+   "op": "update",
+   "before": {
+    "Damage": 156.6
+   },
+   "after": {
+    "Damage": 88.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76250",
+   "op": "update",
+   "before": {
+    "Damage": 224.3
+   },
+   "after": {
+    "Damage": 126.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76251",
+   "op": "update",
+   "before": {
+    "Damage": 291.9
+   },
+   "after": {
+    "Damage": 164.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76252",
+   "op": "update",
+   "before": {
+    "Damage": 338.2
+   },
+   "after": {
+    "Damage": 190.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76253",
+   "op": "update",
+   "before": {
+    "Damage": 382.7
+   },
+   "after": {
+    "Damage": 215.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76254",
+   "op": "update",
+   "before": {
+    "Damage": 487.7
+   },
+   "after": {
+    "Damage": 274.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76255",
+   "op": "update",
+   "before": {
+    "Damage": 521.5
+   },
+   "after": {
+    "Damage": 293.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76257",
+   "op": "update",
+   "before": {
+    "Damage": 18.2
+   },
+   "after": {
+    "Damage": 10.2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76258",
+   "op": "update",
+   "before": {
+    "Damage": 54.5
+   },
+   "after": {
+    "Damage": 30.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76259",
+   "op": "update",
+   "before": {
+    "Damage": 113.6
+   },
+   "after": {
+    "Damage": 63.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76260",
+   "op": "update",
+   "before": {
+    "Damage": 151.3
+   },
+   "after": {
+    "Damage": 85.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76261",
+   "op": "update",
+   "before": {
+    "Damage": 189.2
+   },
+   "after": {
+    "Damage": 106.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76262",
+   "op": "update",
+   "before": {
+    "Damage": 264.9
+   },
+   "after": {
+    "Damage": 148.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76263",
+   "op": "update",
+   "before": {
+    "Damage": 302.6
+   },
+   "after": {
+    "Damage": 170.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76264",
+   "op": "update",
+   "before": {
+    "Damage": 340.5
+   },
+   "after": {
+    "Damage": 191.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76265",
+   "op": "update",
+   "before": {
+    "Damage": 378.2
+   },
+   "after": {
+    "Damage": 212.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76266",
+   "op": "update",
+   "before": {
+    "Damage": 9.1
+   },
+   "after": {
+    "Damage": 5.1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76267",
+   "op": "update",
+   "before": {
+    "Damage": 27.2
+   },
+   "after": {
+    "Damage": 15.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76268",
+   "op": "update",
+   "before": {
+    "Damage": 56.8
+   },
+   "after": {
+    "Damage": 31.9
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76269",
+   "op": "update",
+   "before": {
+    "Damage": 75.6
+   },
+   "after": {
+    "Damage": 42.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76270",
+   "op": "update",
+   "before": {
+    "Damage": 94.5
+   },
+   "after": {
+    "Damage": 53.1
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76271",
+   "op": "update",
+   "before": {
+    "Damage": 132.4
+   },
+   "after": {
+    "Damage": 74.4
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76272",
+   "op": "update",
+   "before": {
+    "Damage": 151.3
+   },
+   "after": {
+    "Damage": 85.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76273",
+   "op": "update",
+   "before": {
+    "Damage": 170.2
+   },
+   "after": {
+    "Damage": 95.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76275",
+   "op": "update",
+   "before": {
+    "Damage": 131.7
+   },
+   "after": {
+    "Damage": 74.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76276",
+   "op": "update",
+   "before": {
+    "Damage": 240.3
+   },
+   "after": {
+    "Damage": 135.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76277",
+   "op": "update",
+   "before": {
+    "Damage": 347.1
+   },
+   "after": {
+    "Damage": 195.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76278",
+   "op": "update",
+   "before": {
+    "Damage": 21.4
+   },
+   "after": {
+    "Damage": 12.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76279",
+   "op": "update",
+   "before": {
+    "Damage": 80.1
+   },
+   "after": {
+    "Damage": 45.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76280",
+   "op": "update",
+   "before": {
+    "Damage": 153.1
+   },
+   "after": {
+    "Damage": 86.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76281",
+   "op": "update",
+   "before": {
+    "Damage": 218.9
+   },
+   "after": {
+    "Damage": 123.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76282",
+   "op": "update",
+   "before": {
+    "Damage": 284.8
+   },
+   "after": {
+    "Damage": 160.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76283",
+   "op": "update",
+   "before": {
+    "Damage": 345.3
+   },
+   "after": {
+    "Damage": 194.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76284",
+   "op": "update",
+   "before": {
+    "Damage": 409.4
+   },
+   "after": {
+    "Damage": 230.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76285",
+   "op": "update",
+   "before": {
+    "Damage": 487.7
+   },
+   "after": {
+    "Damage": 274.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76286",
+   "op": "update",
+   "before": {
+    "Damage": 18.2
+   },
+   "after": {
+    "Damage": 10.2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76287",
+   "op": "update",
+   "before": {
+    "Damage": 54.5
+   },
+   "after": {
+    "Damage": 30.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76288",
+   "op": "update",
+   "before": {
+    "Damage": 113.6
+   },
+   "after": {
+    "Damage": 63.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76289",
+   "op": "update",
+   "before": {
+    "Damage": 151.3
+   },
+   "after": {
+    "Damage": 85.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76290",
+   "op": "update",
+   "before": {
+    "Damage": 189.2
+   },
+   "after": {
+    "Damage": 106.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76291",
+   "op": "update",
+   "before": {
+    "Damage": 264.9
+   },
+   "after": {
+    "Damage": 148.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76292",
+   "op": "update",
+   "before": {
+    "Damage": 302.6
+   },
+   "after": {
+    "Damage": 170.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76293",
+   "op": "update",
+   "before": {
+    "Damage": 340.5
+   },
+   "after": {
+    "Damage": 191.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76294",
+   "op": "update",
+   "before": {
+    "Damage": 378.2
+   },
+   "after": {
+    "Damage": 212.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76295",
+   "op": "update",
+   "before": {
+    "Damage": 4.6
+   },
+   "after": {
+    "Damage": 2.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76296",
+   "op": "update",
+   "before": {
+    "Damage": 13.7
+   },
+   "after": {
+    "Damage": 7.7
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76297",
+   "op": "update",
+   "before": {
+    "Damage": 28.3
+   },
+   "after": {
+    "Damage": 15.9
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76298",
+   "op": "update",
+   "before": {
+    "Damage": 37.9
+   },
+   "after": {
+    "Damage": 21.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76299",
+   "op": "update",
+   "before": {
+    "Damage": 47.3
+   },
+   "after": {
+    "Damage": 26.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76300",
+   "op": "update",
+   "before": {
+    "Damage": 66.2
+   },
+   "after": {
+    "Damage": 37.2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76301",
+   "op": "update",
+   "before": {
+    "Damage": 75.6
+   },
+   "after": {
+    "Damage": 42.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76302",
+   "op": "update",
+   "before": {
+    "Damage": 85.1
+   },
+   "after": {
+    "Damage": 47.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76303",
+   "op": "update",
+   "before": {
+    "Damage": 12.5
+   },
+   "after": {
+    "Damage": 7.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76304",
+   "op": "update",
+   "before": {
+    "Damage": 37.4
+   },
+   "after": {
+    "Damage": 21.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76305",
+   "op": "update",
+   "before": {
+    "Damage": 74.8
+   },
+   "after": {
+    "Damage": 42.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76306",
+   "op": "update",
+   "before": {
+    "Damage": 106.8
+   },
+   "after": {
+    "Damage": 60.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76307",
+   "op": "update",
+   "before": {
+    "Damage": 133.5
+   },
+   "after": {
+    "Damage": 75.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76308",
+   "op": "update",
+   "before": {
+    "Damage": 160.2
+   },
+   "after": {
+    "Damage": 90.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76309",
+   "op": "update",
+   "before": {
+    "Damage": 186.9
+   },
+   "after": {
+    "Damage": 105.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76310",
+   "op": "update",
+   "before": {
+    "Damage": 222.5
+   },
+   "after": {
+    "Damage": 125.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76312",
+   "op": "update",
+   "before": {
+    "Damage": 13.7
+   },
+   "after": {
+    "Damage": 7.7
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76313",
+   "op": "update",
+   "before": {
+    "Damage": 40.9
+   },
+   "after": {
+    "Damage": 23.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76314",
+   "op": "update",
+   "before": {
+    "Damage": 85.1
+   },
+   "after": {
+    "Damage": 47.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76315",
+   "op": "update",
+   "before": {
+    "Damage": 113.6
+   },
+   "after": {
+    "Damage": 63.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76316",
+   "op": "update",
+   "before": {
+    "Damage": 141.9
+   },
+   "after": {
+    "Damage": 79.7
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76317",
+   "op": "update",
+   "before": {
+    "Damage": 198.6
+   },
+   "after": {
+    "Damage": 111.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76318",
+   "op": "update",
+   "before": {
+    "Damage": 226.9
+   },
+   "after": {
+    "Damage": 127.5
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76319",
+   "op": "update",
+   "before": {
+    "Damage": 255.3
+   },
+   "after": {
+    "Damage": 143.4
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76320",
+   "op": "update",
+   "before": {
+    "Damage": 283.7
+   },
+   "after": {
+    "Damage": 159.4
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76326",
+   "op": "update",
+   "before": {
+    "Damage": 18.2
+   },
+   "after": {
+    "Damage": 10.2
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76327",
+   "op": "update",
+   "before": {
+    "Damage": 54.5
+   },
+   "after": {
+    "Damage": 30.6
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76328",
+   "op": "update",
+   "before": {
+    "Damage": 113.6
+   },
+   "after": {
+    "Damage": 63.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76329",
+   "op": "update",
+   "before": {
+    "Damage": 151.3
+   },
+   "after": {
+    "Damage": 85.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76330",
+   "op": "update",
+   "before": {
+    "Damage": 189.2
+   },
+   "after": {
+    "Damage": 106.3
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76331",
+   "op": "update",
+   "before": {
+    "Damage": 264.9
+   },
+   "after": {
+    "Damage": 148.8
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76332",
+   "op": "update",
+   "before": {
+    "Damage": 302.6
+   },
+   "after": {
+    "Damage": 170.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76333",
+   "op": "update",
+   "before": {
+    "Damage": 356.0
+   },
+   "after": {
+    "Damage": 200.0
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76354",
+   "op": "update",
+   "before": {
+    "Damage": 340.0
+   },
+   "after": {
+    "Damage": 191.4
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76355",
+   "op": "update",
+   "before": {
+    "Damage": 340.0
+   },
+   "after": {
+    "Damage": 191.4
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-archery-live-v1-76356",
+   "op": "update",
+   "before": {
+    "Damage": 340.0
+   },
+   "after": {
+    "Damage": 191.4
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

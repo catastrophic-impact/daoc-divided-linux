@@ -1,0 +1,384 @@
+{
+ "zone": "Felena's Sorrow",
+ "floor_points": 596,
+ "spots": 96,
+ "spawns": 41,
+ "bosses": [
+  "High Priest Koal"
+ ],
+ "unplaced": [],
+ "deepest_walk": 12115,
+ "spawn_list": [
+  {
+   "name": "Aqueous Slug",
+   "at": [
+    28313,
+    39917,
+    16276
+   ],
+   "walk": 301
+  },
+  {
+   "name": "Aqueous Slug",
+   "at": [
+    28608,
+    40320,
+    16399
+   ],
+   "walk": 471
+  },
+  {
+   "name": "Aqueous Slug",
+   "at": [
+    29110,
+    40572,
+    16523
+   ],
+   "walk": 1107
+  },
+  {
+   "name": "Aqueous Slug",
+   "at": [
+    28992,
+    39360,
+    16523
+   ],
+   "walk": 1622
+  },
+  {
+   "name": "Horned Cave Toad",
+   "at": [
+    29885,
+    40300,
+    16529
+   ],
+   "walk": 1734
+  },
+  {
+   "name": "Horned Cave Toad",
+   "at": [
+    28992,
+    41472,
+    16516
+   ],
+   "walk": 2025
+  },
+  {
+   "name": "Horned Cave Toad",
+   "at": [
+    30336,
+    40512,
+    16516
+   ],
+   "walk": 2262
+  },
+  {
+   "name": "Horned Cave Toad",
+   "at": [
+    28483,
+    41411,
+    16545
+   ],
+   "walk": 2395
+  },
+  {
+   "name": "Koalinth Envoy",
+   "at": [
+    28800,
+    38400,
+    16520
+   ],
+   "walk": 2670
+  },
+  {
+   "name": "Koalinth Envoy",
+   "at": [
+    30912,
+    40512,
+    16545
+   ],
+   "walk": 2782
+  },
+  {
+   "name": "Koalinth Envoy",
+   "at": [
+    28608,
+    38016,
+    16528
+   ],
+   "walk": 3074
+  },
+  {
+   "name": "Koalinth Envoy",
+   "at": [
+    31104,
+    40896,
+    16524
+   ],
+   "walk": 3133
+  },
+  {
+   "name": "Koalinth Guardian",
+   "at": [
+    28800,
+    37632,
+    16521
+   ],
+   "walk": 3438
+  },
+  {
+   "name": "Koalinth Guardian",
+   "at": [
+    28416,
+    36864,
+    16514
+   ],
+   "walk": 4300
+  },
+  {
+   "name": "Koalinth Guardian",
+   "at": [
+    27840,
+    36864,
+    16515
+   ],
+   "walk": 4840
+  },
+  {
+   "name": "Koalinth Guardian",
+   "at": [
+    28765,
+    36012,
+    16513
+   ],
+   "walk": 5063
+  },
+  {
+   "name": "Shock Aqueous Slug",
+   "at": [
+    30144,
+    36672,
+    16530
+   ],
+   "walk": 5396
+  },
+  {
+   "name": "Shock Aqueous Slug",
+   "at": [
+    27153,
+    36595,
+    16257
+   ],
+   "walk": 5631
+  },
+  {
+   "name": "Shock Aqueous Slug",
+   "at": [
+    27072,
+    37248,
+    16347
+   ],
+   "walk": 5775
+  },
+  {
+   "name": "Shock Aqueous Slug",
+   "at": [
+    26688,
+    36864,
+    16253
+   ],
+   "walk": 6011
+  },
+  {
+   "name": "Pelagian Crab",
+   "at": [
+    26688,
+    37440,
+    16292
+   ],
+   "walk": 6178
+  },
+  {
+   "name": "Pelagian Crab",
+   "at": [
+    31104,
+    36864,
+    16386
+   ],
+   "walk": 6343
+  },
+  {
+   "name": "Pelagian Crab",
+   "at": [
+    26304,
+    37056,
+    16255
+   ],
+   "walk": 6397
+  },
+  {
+   "name": "Pelagian Crab",
+   "at": [
+    26112,
+    36672,
+    16116
+   ],
+   "walk": 6613
+  },
+  {
+   "name": "Koalinth Castellan",
+   "at": [
+    25920,
+    37248,
+    16259
+   ],
+   "walk": 6819
+  },
+  {
+   "name": "Koalinth Castellan",
+   "at": [
+    25728,
+    36864,
+    16182
+   ],
+   "walk": 6971
+  },
+  {
+   "name": "Koalinth Castellan",
+   "at": [
+    28416,
+    33984,
+    17026
+   ],
+   "walk": 7231
+  },
+  {
+   "name": "Koalinth Castellan",
+   "at": [
+    27994,
+    34134,
+    16868
+   ],
+   "walk": 7595
+  },
+  {
+   "name": "Koalinth Diplomat",
+   "at": [
+    27622,
+    33817,
+    16705
+   ],
+   "walk": 8083
+  },
+  {
+   "name": "Koalinth Diplomat",
+   "at": [
+    27264,
+    34176,
+    16705
+   ],
+   "walk": 8345
+  },
+  {
+   "name": "Koalinth Diplomat",
+   "at": [
+    26795,
+    34283,
+    16705
+   ],
+   "walk": 8849
+  },
+  {
+   "name": "Koalinth Diplomat",
+   "at": [
+    26496,
+    33190,
+    16734
+   ],
+   "walk": 9509
+  },
+  {
+   "name": "Pelagian Alliant",
+   "at": [
+    31680,
+    33216,
+    16388
+   ],
+   "walk": 10377
+  },
+  {
+   "name": "Pelagian Alliant",
+   "at": [
+    27059,
+    33542,
+    16481
+   ],
+   "walk": 10680
+  },
+  {
+   "name": "Pelagian Alliant",
+   "at": [
+    31488,
+    33792,
+    16158
+   ],
+   "walk": 10985
+  },
+  {
+   "name": "Pelagian Alliant",
+   "at": [
+    27171,
+    33084,
+    16427
+   ],
+   "walk": 11133
+  },
+  {
+   "name": "Pelagian Guard",
+   "at": [
+    31293,
+    33408,
+    16193
+   ],
+   "walk": 11355
+  },
+  {
+   "name": "Pelagian Guard",
+   "at": [
+    31673,
+    31873,
+    16254
+   ],
+   "walk": 11490
+  },
+  {
+   "name": "Pelagian Guard",
+   "at": [
+    31872,
+    34560,
+    16298
+   ],
+   "walk": 11714
+  },
+  {
+   "name": "Pelagian Guard",
+   "at": [
+    30720,
+    34176,
+    16193
+   ],
+   "walk": 11822
+  },
+  {
+   "name": "High Priest Koal",
+   "boss": true,
+   "level": 28,
+   "at": [
+    31104,
+    34944,
+    16297
+   ],
+   "walk": 12115
+  }
+ ]
+}

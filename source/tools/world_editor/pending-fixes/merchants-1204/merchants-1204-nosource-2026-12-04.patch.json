@@ -1,0 +1,109 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-05T04:00:05.707850+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Mob",
+   "key": "8c4bd84b-5297-4b07-98a4-6b0e324d3e88",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameNPC"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "a5fa551e-c1eb-4afe-a8b4-48b2297bae6e",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameBountyMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameNPC"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "c3f820cf-66fb-41c1-9ec9-c26264c1f01c",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameAtlanteanGlassMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameNPC"
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "91284f96-003d-4a1a-a4ab-2b69773551dd",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameStableMaster",
+    "ItemsListTemplateID": "Splogorf_Alb1"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameNPC",
+    "ItemsListTemplateID": ""
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98394909",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameNPC"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98394911",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameNPC"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98394910",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameNPC"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98391385",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameNPC"
+   }
+  },
+  {
+   "table": "NpcTemplate",
+   "key": "98391383",
+   "op": "update",
+   "before": {
+    "ClassType": "DOL.GS.GameMerchant"
+   },
+   "after": {
+    "ClassType": "DOL.GS.GameNPC"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

@@ -1,0 +1,48 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-28T03:17:44.424905+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "StyleXSpell",
+   "key": "clans might multi",
+   "op": "delete",
+   "before": {
+    "SpellID": 991340,
+    "ClassID": 32,
+    "StyleID": 377,
+    "Chance": 100,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "StyleXSpell_ID": "clans might multi"
+   },
+   "after": {}
+  },
+  {
+   "table": "Spell",
+   "key": "multitarget2",
+   "op": "update",
+   "before": {
+    "Value": 2.0,
+    "Name": "Hit 3 targets"
+   },
+   "after": {
+    "Value": 4,
+    "Name": "Hit 5 targets"
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "multitarget3",
+   "op": "update",
+   "before": {
+    "Value": 3.0,
+    "Name": "Hit 4 targets"
+   },
+   "after": {
+    "Value": 5,
+    "Name": "Hit 6 targets"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

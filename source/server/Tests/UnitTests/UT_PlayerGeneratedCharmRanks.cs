@@ -1,5 +1,6 @@
 using DOL.GS;
 using DOL.Database;
+using DOL.GS.Spells;
 using NUnit.Framework;
 
 namespace DOL.UnitTests
@@ -9,7 +10,7 @@ namespace DOL.UnitTests
     {
         [TestCase(eCharacterClass.Sorcerer, 951, new[] {1,7,12,20,32})]
         [TestCase(eCharacterClass.Mentalist, 4211, new[] {4,10,17,25,33,42})]
-        [TestCase(eCharacterClass.Minstrel, 1151, new[] {5,13,20,28,34,41})]
+        [TestCase(eCharacterClass.Minstrel, 1151, new[] {5,13,20,27,34,41})]
         [TestCase(eCharacterClass.Hunter, 3551, new[] {1,7,13,20,32})]
         [TestCase(eCharacterClass.Hunter, 3576, new[] {3,9,15,22,35})]
         public void EveryRankUsesItsOwnBonusIncludingOlderRanksAtFifty(eCharacterClass characterClass,
@@ -26,6 +27,22 @@ namespace DOL.UnitTests
                 Assert.That(PlayerGeneratedCharmPolicy.TargetLevel(characterClass, firstSpell + rank, unlock - 1), Is.Zero);
             }
             Assert.That(PlayerGeneratedCharmPolicy.TargetLevel(eCharacterClass.Hunter, 3551, 1), Is.EqualTo(1));
+        }
+
+        // DR-605: the world teaches Pleasurable Melodies at Instruments 27; the menu refused it until 28.
+        [Test]
+        public void MinstrelGetsAPetTheLevelPleasurableMelodiesIsTrained()
+        {
+            Assert.That(PlayerGeneratedCharmPolicy.TargetLevel(eCharacterClass.Minstrel, 1154, 27), Is.EqualTo(27));
+            Assert.That(PlayerGeneratedCharmPolicy.TargetLevel(eCharacterClass.Minstrel, 1154, 26), Is.Zero);
+        }
+
+        [Test]
+        public void CharmRefusalNamesTheRealReason()
+        {
+            Assert.That(PlayerCharmSelectionMenu.RefusalReason(true, false), Does.Contain("Release your existing pet"));
+            Assert.That(PlayerCharmSelectionMenu.RefusalReason(false, true), Does.Contain("high enough level").And.Not.Contain("Release"));
+            Assert.That(PlayerCharmSelectionMenu.RefusalReason(false, false), Does.Contain("capital city").And.Not.Contain("Release"));
         }
 
         [Test]

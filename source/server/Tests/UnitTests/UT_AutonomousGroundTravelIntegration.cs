@@ -18,6 +18,7 @@ namespace DOL.UnitTests
         {
             private Bot() : base((OfflineWorldBotRecord)null) { }
             public bool Attacking;
+            public override bool IsStrafing { get; set; }
             public override bool IsAttacking => Attacking;
             public override eFlags Flags { get; set; }
         }
@@ -39,6 +40,37 @@ namespace DOL.UnitTests
         private static void Recalculate(NpcMovementComponent m,Vector3 delta) =>
             typeof(NpcMovementComponent).GetMethod("UpdateVelocity",BindingFlags.Instance|BindingFlags.NonPublic).Invoke(m,new object[]{delta.Length()});
         private static object Arrival(NpcMovementComponent m) => typeof(NpcMovementComponent).GetField("_groundTravelArrivalMilliseconds",BindingFlags.Instance|BindingFlags.NonPublic).GetValue(m);
+
+        [Test]
+        public void ReplanKeepsTheQueuedEscapeBeforeTheFirstMovementTick()
+        {
+            var bot = Actor();
+            var mover = Movement(bot, Vector3.Zero, 0);
+            ((GameLiving)bot).movementComponent = mover;
+            Assert.That(AutonomousReplanGuardPolicy.MoveInProgress(bot), Is.False);
+
+            try
+            {
+                bot.PathTo(new Vector3(1000, 0, 0), 150);
+                Assert.That(bot.IsMoving, Is.False, "the movement service has not ticked yet");
+                Assert.That(mover.HasPendingMoveRequest, Is.True);
+                Assert.That(AutonomousReplanGuardPolicy.MoveInProgress(bot), Is.True,
+                    "do not replace a queued exit with a trail fallback or report no way out");
+                mover.StopMoving();
+                Assert.That(AutonomousReplanGuardPolicy.MoveInProgress(bot), Is.False,
+                    "a cancelled order must allow another escape attempt");
+                mover.CurrentSpeed = 150;
+                Assert.That(AutonomousReplanGuardPolicy.MoveInProgress(bot), Is.True);
+                mover.CurrentSpeed = 0;
+                bot.IsStrafing = true;
+                Assert.That(AutonomousReplanGuardPolicy.MoveInProgress(bot), Is.True);
+            }
+            finally
+            {
+                mover.CurrentSpeed = 0;
+                ServiceObjectStore.Remove<MovementComponent>(mover);
+            }
+        }
 
         // Issue #3: a follower's order moves with its leader, and a re-plan halfway down a Darkness Falls drop finds no mesh.
         [TestCase(true)]

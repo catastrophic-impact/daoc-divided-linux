@@ -68,7 +68,7 @@ namespace DOL.UnitTests
             var caster = New(); var ally = New(100); var dead = New(200); var far = New(3000); dead.Alive = false;
             Together(caster, ally, dead, far);
             new ModernVehementRenewal(Definition, 5).Execute(caster);
-            Assert.That(ally.Healed, Is.EqualTo(1500));
+            Assert.That(ally.Healed, Is.EqualTo(2250), "1.113 rank 5");
             Assert.That(caster.Healed, Is.Zero); Assert.That(dead.Healed, Is.Zero); Assert.That(far.Healed, Is.Zero);
             Assert.That(caster.Disabled, Is.EqualTo(600000));
         }
@@ -80,7 +80,7 @@ namespace DOL.UnitTests
             var effect = caster.effectListComponent.GetEffects(eEffect.ModernRealmMelodies).OfType<ModernRealmMelodiesEffect>().Single();
             Assert.That(effect.PulseFreq, Is.EqualTo(3000));
             for (int tick = 0; tick < 20; tick++) effect.OnEffectPulse();
-            Assert.That(ally.Healed, Is.EqualTo(4000)); Assert.That(caster.Healed, Is.Zero);
+            Assert.That(ally.Healed, Is.EqualTo(3990), "daoc.gg rank 5: 399 x 10"); Assert.That(caster.Healed, Is.Zero);
             Assert.That(caster.Disabled, Is.EqualTo(900000));
         }
         [Test]

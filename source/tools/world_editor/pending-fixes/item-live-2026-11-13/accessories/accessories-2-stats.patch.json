@@ -1,0 +1,7725 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-14T03:15:59.291829+00:00",
+ "clientWorld": "bb01d5e0ea8847ce322f77ff0f61fa511cdd4b62aee99f583e39db36b54983dc",
+ "changes": [
+  {
+   "table": "ItemTemplate",
+   "key": "md_ring_of_juno_alb",
+   "op": "update",
+   "before": {
+    "Bonus7Type": 0,
+    "Bonus7": 0
+   },
+   "after": {
+    "Bonus7Type": 235,
+    "Bonus7": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_bracer_of_njordr_mid",
+   "op": "update",
+   "before": {
+    "Bonus7Type": 0,
+    "Bonus7": 0
+   },
+   "after": {
+    "Bonus7Type": 235,
+    "Bonus7": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_glowing_truesilver_pendant_hib",
+   "op": "update",
+   "before": {
+    "Bonus7Type": 0,
+    "Bonus7": 0
+   },
+   "after": {
+    "Bonus7Type": 235,
+    "Bonus7": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2_RS_Ring",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 6,
+    "Bonus1": 4,
+    "Bonus2Type": 94,
+    "Bonus3Type": 58,
+    "Bonus3": 2,
+    "Bonus4Type": 0,
+    "Bonus4": 0,
+    "Bonus5Type": 0,
+    "Bonus5": 0
+   },
+   "after": {
+    "Bonus1Type": 58,
+    "Bonus1": 2,
+    "Bonus2Type": 57,
+    "Bonus3Type": 6,
+    "Bonus3": 22,
+    "Bonus4Type": 206,
+    "Bonus4": 4,
+    "Bonus5Type": 18,
+    "Bonus5": 4
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "CloakOfTheOldDefender",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_alb_mantle_of_the_bowmaster",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 2,
+    "Bonus1": 9,
+    "Bonus3Type": 36,
+    "Bonus3": 3
+   },
+   "after": {
+    "Bonus1Type": 168,
+    "Bonus1": 3,
+    "Bonus3Type": 2,
+    "Bonus3": 9
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "mighty_belt_of_the_vigilant",
+   "op": "update",
+   "before": {
+    "Bonus3Type": 10,
+    "Bonus3": 40,
+    "Bonus4Type": 13,
+    "Bonus4": 5,
+    "Bonus5Type": 17,
+    "Bonus5": 5,
+    "Bonus6Type": 19,
+    "Bonus6": 5,
+    "Bonus7Type": 201,
+    "Bonus8Type": 204,
+    "Bonus9Type": 210,
+    "Bonus9": 40
+   },
+   "after": {
+    "Bonus3Type": 201,
+    "Bonus3": 5,
+    "Bonus4Type": 204,
+    "Bonus4": 4,
+    "Bonus5Type": 10,
+    "Bonus5": 40,
+    "Bonus6Type": 210,
+    "Bonus6": 40,
+    "Bonus7Type": 17,
+    "Bonus8Type": 19,
+    "Bonus9Type": 13,
+    "Bonus9": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "arcane_sash_of_the_vigilant",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 1,
+    "Bonus3Type": 10,
+    "Bonus3": 40,
+    "Bonus4Type": 15,
+    "Bonus4": 5,
+    "Bonus5Type": 12,
+    "Bonus5": 5,
+    "Bonus6Type": 14,
+    "Bonus6": 5,
+    "Bonus7Type": 209,
+    "Bonus8Type": 202,
+    "Bonus8": 4,
+    "Bonus9Type": 210,
+    "Bonus9": 40
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus3Type": 209,
+    "Bonus3": 5,
+    "Bonus4Type": 202,
+    "Bonus4": 4,
+    "Bonus5Type": 10,
+    "Bonus5": 40,
+    "Bonus6Type": 210,
+    "Bonus6": 40,
+    "Bonus7Type": 15,
+    "Bonus8Type": 12,
+    "Bonus8": 5,
+    "Bonus9Type": 14,
+    "Bonus9": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "curative_sash_of_the_vigilant",
+   "op": "update",
+   "before": {
+    "Bonus3Type": 10,
+    "Bonus3": 40,
+    "Bonus4Type": 19,
+    "Bonus4": 5,
+    "Bonus5Type": 16,
+    "Bonus5": 5,
+    "Bonus6Type": 18,
+    "Bonus6": 5,
+    "Bonus7Type": 209,
+    "Bonus8Type": 202,
+    "Bonus9Type": 210,
+    "Bonus9": 40,
+    "Bonus10Type": 0,
+    "Bonus10": 0,
+    "ExtraBonusType": 195,
+    "ExtraBonus": 5
+   },
+   "after": {
+    "Bonus3Type": 209,
+    "Bonus3": 5,
+    "Bonus4Type": 202,
+    "Bonus4": 4,
+    "Bonus5Type": 10,
+    "Bonus5": 40,
+    "Bonus6Type": 210,
+    "Bonus6": 40,
+    "Bonus7Type": 19,
+    "Bonus8Type": 16,
+    "Bonus9Type": 18,
+    "Bonus9": 5,
+    "Bonus10Type": 195,
+    "Bonus10": 10,
+    "ExtraBonusType": 0,
+    "ExtraBonus": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "0_Directors_Ring_of_Oblivion",
+   "op": "update",
+   "before": {
+    "Bonus3Type": 16,
+    "Bonus3": 6,
+    "Bonus4Type": 201,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "ExtraBonusType": 202,
+    "ExtraBonus": 5,
+    "SpellID": 803783,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus3Type": 201,
+    "Bonus3": 5,
+    "Bonus4Type": 202,
+    "Bonus6Type": 18,
+    "Bonus6": 6,
+    "Bonus7Type": 16,
+    "Bonus7": 6,
+    "Bonus8Type": 15,
+    "Bonus8": 6,
+    "Bonus9Type": 10,
+    "Bonus9": 30,
+    "ExtraBonusType": 0,
+    "ExtraBonus": 0,
+    "SpellID": 803359,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "1_Directors_Ring_of_Oblivion",
+   "op": "update",
+   "before": {
+    "Bonus3Type": 18,
+    "Bonus3": 6,
+    "Bonus4Type": 201,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "ExtraBonusType": 202,
+    "ExtraBonus": 5,
+    "SpellID": 803783,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus3Type": 201,
+    "Bonus3": 5,
+    "Bonus4Type": 202,
+    "Bonus6Type": 18,
+    "Bonus6": 6,
+    "Bonus7Type": 16,
+    "Bonus7": 6,
+    "Bonus8Type": 15,
+    "Bonus8": 6,
+    "Bonus9Type": 10,
+    "Bonus9": 30,
+    "ExtraBonusType": 0,
+    "ExtraBonus": 0,
+    "SpellID": 803359,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Directors_Ring_of_Oblivion",
+   "op": "update",
+   "before": {
+    "Bonus3Type": 16,
+    "Bonus3": 6,
+    "Bonus4Type": 201,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "ExtraBonusType": 202,
+    "ExtraBonus": 5,
+    "SpellID": 803783,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus3Type": 201,
+    "Bonus3": 5,
+    "Bonus4Type": 202,
+    "Bonus6Type": 18,
+    "Bonus6": 6,
+    "Bonus7Type": 16,
+    "Bonus7": 6,
+    "Bonus8Type": 15,
+    "Bonus8": 6,
+    "Bonus9Type": 10,
+    "Bonus9": 30,
+    "ExtraBonusType": 0,
+    "ExtraBonus": 0,
+    "SpellID": 803359,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "1_Directors_Ring_of_Chaos",
+   "op": "update",
+   "before": {
+    "Bonus3Type": 18,
+    "Bonus3": 6,
+    "Bonus4Type": 148,
+    "Bonus4": 10,
+    "Bonus5Type": 202,
+    "Bonus5": 5,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "ExtraBonusType": 204,
+    "ExtraBonus": 5,
+    "SpellID": 803783,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus3Type": 202,
+    "Bonus3": 5,
+    "Bonus4Type": 203,
+    "Bonus4": 5,
+    "Bonus5Type": 148,
+    "Bonus5": 10,
+    "Bonus6Type": 16,
+    "Bonus6": 6,
+    "Bonus7Type": 18,
+    "Bonus7": 6,
+    "Bonus8Type": 15,
+    "Bonus8": 6,
+    "Bonus9Type": 10,
+    "Bonus9": 30,
+    "ExtraBonusType": 0,
+    "ExtraBonus": 0,
+    "SpellID": 803359,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2_Directors_Ring_of_Chaos",
+   "op": "update",
+   "before": {
+    "Bonus3Type": 16,
+    "Bonus3": 6,
+    "Bonus4Type": 148,
+    "Bonus4": 10,
+    "Bonus5Type": 202,
+    "Bonus5": 5,
+    "Bonus6Type": 204,
+    "Bonus6": 5,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "SpellID": 803783,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus3Type": 202,
+    "Bonus3": 5,
+    "Bonus4Type": 203,
+    "Bonus4": 5,
+    "Bonus5Type": 148,
+    "Bonus5": 10,
+    "Bonus6Type": 16,
+    "Bonus6": 6,
+    "Bonus7Type": 18,
+    "Bonus7": 6,
+    "Bonus8Type": 15,
+    "Bonus8": 6,
+    "Bonus9Type": 10,
+    "Bonus9": 30,
+    "SpellID": 803359,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "3_Directors_Ring_of_Chaos",
+   "op": "update",
+   "before": {
+    "Bonus3Type": 16,
+    "Bonus3": 6,
+    "Bonus5Type": 202,
+    "Bonus5": 5,
+    "Bonus6Type": 148,
+    "Bonus6": 10,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "SpellID": 803783,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus3Type": 202,
+    "Bonus3": 5,
+    "Bonus5Type": 148,
+    "Bonus5": 10,
+    "Bonus6Type": 16,
+    "Bonus6": 6,
+    "Bonus7Type": 18,
+    "Bonus7": 6,
+    "Bonus8Type": 15,
+    "Bonus8": 6,
+    "Bonus9Type": 10,
+    "Bonus9": 30,
+    "SpellID": 803359,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Directors_Ring_of_Chaos",
+   "op": "update",
+   "before": {
+    "Bonus3Type": 18,
+    "Bonus3": 6,
+    "Bonus4Type": 148,
+    "Bonus4": 10,
+    "Bonus5Type": 202,
+    "Bonus5": 5,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "ExtraBonusType": 204,
+    "ExtraBonus": 5,
+    "SpellID": 803783,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus3Type": 202,
+    "Bonus3": 5,
+    "Bonus4Type": 203,
+    "Bonus4": 5,
+    "Bonus5Type": 148,
+    "Bonus5": 10,
+    "Bonus6Type": 16,
+    "Bonus6": 6,
+    "Bonus7Type": 18,
+    "Bonus7": 6,
+    "Bonus8Type": 15,
+    "Bonus8": 6,
+    "Bonus9Type": 10,
+    "Bonus9": 30,
+    "ExtraBonusType": 0,
+    "ExtraBonus": 0,
+    "SpellID": 803359,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Directors_Ring_of_Chaos2",
+   "op": "update",
+   "before": {
+    "Bonus3Type": 16,
+    "Bonus3": 6,
+    "Bonus4Type": 148,
+    "Bonus4": 10,
+    "Bonus5Type": 202,
+    "Bonus5": 5,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "ExtraBonusType": 204,
+    "ExtraBonus": 5,
+    "SpellID": 803783,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus3Type": 202,
+    "Bonus3": 5,
+    "Bonus4Type": 203,
+    "Bonus4": 5,
+    "Bonus5Type": 148,
+    "Bonus5": 10,
+    "Bonus6Type": 16,
+    "Bonus6": 6,
+    "Bonus7Type": 18,
+    "Bonus7": 6,
+    "Bonus8Type": 15,
+    "Bonus8": 6,
+    "Bonus9Type": 10,
+    "Bonus9": 30,
+    "ExtraBonusType": 0,
+    "ExtraBonus": 0,
+    "SpellID": 803359,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Directors_Ring_of_Chaos3",
+   "op": "update",
+   "before": {
+    "Bonus3Type": 16,
+    "Bonus3": 6,
+    "Bonus4Type": 148,
+    "Bonus4": 10,
+    "Bonus5Type": 202,
+    "Bonus5": 5,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "ExtraBonusType": 203,
+    "ExtraBonus": 5,
+    "SpellID": 803783,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus3Type": 202,
+    "Bonus3": 5,
+    "Bonus4Type": 203,
+    "Bonus4": 5,
+    "Bonus5Type": 148,
+    "Bonus5": 10,
+    "Bonus6Type": 16,
+    "Bonus6": 6,
+    "Bonus7Type": 18,
+    "Bonus7": 6,
+    "Bonus8Type": 15,
+    "Bonus8": 6,
+    "Bonus9Type": 10,
+    "Bonus9": 30,
+    "ExtraBonusType": 0,
+    "ExtraBonus": 0,
+    "SpellID": 803359,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "1_Directors_Ring_of_Anarchy",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 2,
+    "Bonus2Type": 18,
+    "Bonus2": 6,
+    "Bonus3Type": 156,
+    "Bonus3": 15,
+    "Bonus5Type": 209,
+    "Bonus5": 5,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "ExtraBonusType": 148,
+    "ExtraBonus": 10,
+    "SpellID": 803856,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus2Type": 2,
+    "Bonus2": 15,
+    "Bonus3Type": 209,
+    "Bonus3": 5,
+    "Bonus5Type": 148,
+    "Bonus5": 10,
+    "Bonus6Type": 16,
+    "Bonus6": 6,
+    "Bonus7Type": 18,
+    "Bonus7": 6,
+    "Bonus8Type": 15,
+    "Bonus8": 6,
+    "Bonus9Type": 10,
+    "Bonus9": 30,
+    "ExtraBonusType": 0,
+    "ExtraBonus": 0,
+    "SpellID": 812204,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 812203,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2_Directors_Ring_of_Anarchy",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 2,
+    "Bonus2Type": 16,
+    "Bonus2": 6,
+    "Bonus3Type": 156,
+    "Bonus3": 15,
+    "Bonus4Type": 148,
+    "Bonus4": 10,
+    "Bonus5Type": 202,
+    "Bonus5": 5,
+    "Bonus6Type": 209,
+    "Bonus6": 5,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "SpellID": 803856,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus2Type": 2,
+    "Bonus2": 15,
+    "Bonus3Type": 209,
+    "Bonus3": 5,
+    "Bonus4Type": 202,
+    "Bonus4": 5,
+    "Bonus5Type": 148,
+    "Bonus5": 10,
+    "Bonus6Type": 16,
+    "Bonus6": 6,
+    "Bonus7Type": 18,
+    "Bonus7": 6,
+    "Bonus8Type": 15,
+    "Bonus8": 6,
+    "Bonus9Type": 10,
+    "Bonus9": 30,
+    "SpellID": 812204,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 812203,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "3_Directors_Ring_of_Anarchy",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 2,
+    "Bonus2Type": 16,
+    "Bonus2": 6,
+    "Bonus3Type": 156,
+    "Bonus3": 15,
+    "Bonus4Type": 209,
+    "Bonus5Type": 202,
+    "Bonus5": 5,
+    "Bonus6Type": 148,
+    "Bonus6": 10,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "SpellID": 803856,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus2Type": 2,
+    "Bonus2": 15,
+    "Bonus3Type": 209,
+    "Bonus3": 5,
+    "Bonus4Type": 202,
+    "Bonus5Type": 148,
+    "Bonus5": 10,
+    "Bonus6Type": 16,
+    "Bonus6": 6,
+    "Bonus7Type": 18,
+    "Bonus7": 6,
+    "Bonus8Type": 15,
+    "Bonus8": 6,
+    "Bonus9Type": 10,
+    "Bonus9": 30,
+    "SpellID": 812204,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 812203,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Directors_Ring_of_Anarchy",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 2,
+    "Bonus2Type": 18,
+    "Bonus2": 6,
+    "Bonus3Type": 156,
+    "Bonus3": 15,
+    "Bonus5Type": 209,
+    "Bonus5": 5,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "ExtraBonusType": 148,
+    "ExtraBonus": 10,
+    "SpellID": 803856,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus2Type": 2,
+    "Bonus2": 15,
+    "Bonus3Type": 209,
+    "Bonus3": 5,
+    "Bonus5Type": 148,
+    "Bonus5": 10,
+    "Bonus6Type": 16,
+    "Bonus6": 6,
+    "Bonus7Type": 18,
+    "Bonus7": 6,
+    "Bonus8Type": 15,
+    "Bonus8": 6,
+    "Bonus9Type": 10,
+    "Bonus9": 30,
+    "ExtraBonusType": 0,
+    "ExtraBonus": 0,
+    "SpellID": 812204,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 812203,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "1_Directors_Ring_of_Bedlam",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus2Type": 18,
+    "Bonus2": 6,
+    "Bonus3Type": 156,
+    "Bonus3": 15,
+    "Bonus4Type": 148,
+    "Bonus4": 10,
+    "Bonus5Type": 209,
+    "Bonus5": 5,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "ExtraBonusType": 203,
+    "ExtraBonus": 5,
+    "SpellID": 803856,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus2Type": 3,
+    "Bonus2": 15,
+    "Bonus3Type": 209,
+    "Bonus3": 5,
+    "Bonus4Type": 203,
+    "Bonus4": 5,
+    "Bonus5Type": 148,
+    "Bonus5": 10,
+    "Bonus6Type": 16,
+    "Bonus6": 6,
+    "Bonus7Type": 18,
+    "Bonus7": 6,
+    "Bonus8Type": 15,
+    "Bonus8": 6,
+    "Bonus9Type": 10,
+    "Bonus9": 30,
+    "ExtraBonusType": 0,
+    "ExtraBonus": 0,
+    "SpellID": 812204,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 812203,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2_Directors_Ring_of_Bedlam",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus2Type": 16,
+    "Bonus2": 6,
+    "Bonus3Type": 156,
+    "Bonus3": 15,
+    "Bonus4Type": 209,
+    "Bonus5Type": 203,
+    "Bonus5": 5,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "ExtraBonusType": 148,
+    "ExtraBonus": 10,
+    "SpellID": 803856,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus2Type": 3,
+    "Bonus2": 15,
+    "Bonus3Type": 209,
+    "Bonus3": 5,
+    "Bonus4Type": 203,
+    "Bonus5Type": 148,
+    "Bonus5": 10,
+    "Bonus6Type": 16,
+    "Bonus6": 6,
+    "Bonus7Type": 18,
+    "Bonus7": 6,
+    "Bonus8Type": 15,
+    "Bonus8": 6,
+    "Bonus9Type": 10,
+    "Bonus9": 30,
+    "ExtraBonusType": 0,
+    "ExtraBonus": 0,
+    "SpellID": 812204,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 812203,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "3_Directors_Ring_of_Bedlam",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus2Type": 16,
+    "Bonus2": 6,
+    "Bonus3Type": 156,
+    "Bonus3": 15,
+    "Bonus4Type": 148,
+    "Bonus4": 10,
+    "Bonus5Type": 203,
+    "Bonus5": 5,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "ExtraBonusType": 209,
+    "ExtraBonus": 5,
+    "SpellID": 803856,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus2Type": 3,
+    "Bonus2": 15,
+    "Bonus3Type": 209,
+    "Bonus3": 5,
+    "Bonus4Type": 203,
+    "Bonus4": 5,
+    "Bonus5Type": 148,
+    "Bonus5": 10,
+    "Bonus6Type": 16,
+    "Bonus6": 6,
+    "Bonus7Type": 18,
+    "Bonus7": 6,
+    "Bonus8Type": 15,
+    "Bonus8": 6,
+    "Bonus9Type": 10,
+    "Bonus9": 30,
+    "ExtraBonusType": 0,
+    "ExtraBonus": 0,
+    "SpellID": 812204,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 812203,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Directors_Ring_of_Bedlam",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus2Type": 18,
+    "Bonus2": 6,
+    "Bonus3Type": 156,
+    "Bonus3": 15,
+    "Bonus4Type": 148,
+    "Bonus4": 10,
+    "Bonus5Type": 209,
+    "Bonus5": 5,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "ExtraBonusType": 203,
+    "ExtraBonus": 5,
+    "SpellID": 803856,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus2Type": 3,
+    "Bonus2": 15,
+    "Bonus3Type": 209,
+    "Bonus3": 5,
+    "Bonus4Type": 203,
+    "Bonus4": 5,
+    "Bonus5Type": 148,
+    "Bonus5": 10,
+    "Bonus6Type": 16,
+    "Bonus6": 6,
+    "Bonus7Type": 18,
+    "Bonus7": 6,
+    "Bonus8Type": 15,
+    "Bonus8": 6,
+    "Bonus9Type": 10,
+    "Bonus9": 30,
+    "ExtraBonusType": 0,
+    "ExtraBonus": 0,
+    "SpellID": 812204,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 812203,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "gatekeeperbracerofoblivion",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 201,
+    "Bonus1": 22,
+    "Bonus3Type": 14,
+    "Bonus3": 6,
+    "Bonus5Type": 40,
+    "Bonus5": 2,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "SpellID": 803838,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "SpellID1": 31114,
+    "Charges1": 10,
+    "MaxCharges1": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 40,
+    "Bonus1": 3,
+    "Bonus3Type": 1,
+    "Bonus3": 22,
+    "Bonus5Type": 148,
+    "Bonus5": 10,
+    "Bonus6Type": 11,
+    "Bonus6": 4,
+    "Bonus7Type": 14,
+    "Bonus7": 4,
+    "Bonus8Type": 12,
+    "Bonus8": 4,
+    "Bonus9Type": 210,
+    "Bonus9": 30,
+    "SpellID": 812209,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 812214,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "gatekeeperbracerofchaosalb",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 2,
+    "Bonus1": 22,
+    "Bonus3Type": 14,
+    "Bonus3": 6,
+    "Bonus5Type": 49,
+    "Bonus5": 2,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "SpellID": 803838,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "SpellID1": 31114,
+    "Charges1": 10,
+    "MaxCharges1": 10,
+    "CanUseEvery": 0,
+    "Realm": 1
+   },
+   "after": {
+    "Bonus1Type": 49,
+    "Bonus1": 3,
+    "Bonus3Type": 2,
+    "Bonus3": 22,
+    "Bonus5Type": 148,
+    "Bonus5": 10,
+    "Bonus6Type": 11,
+    "Bonus6": 4,
+    "Bonus7Type": 14,
+    "Bonus7": 4,
+    "Bonus8Type": 12,
+    "Bonus8": 4,
+    "Bonus9Type": 210,
+    "Bonus9": 30,
+    "SpellID": 812209,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 812214,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "gatekeeperbracerofanarchy",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 22,
+    "Bonus3Type": 14,
+    "Bonus3": 6,
+    "Bonus5Type": 193,
+    "Bonus5": 2,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0
+   },
+   "after": {
+    "Bonus1Type": 163,
+    "Bonus1": 3,
+    "Bonus3Type": 3,
+    "Bonus3": 22,
+    "Bonus5Type": 148,
+    "Bonus5": 10,
+    "Bonus6Type": 11,
+    "Bonus6": 4,
+    "Bonus7Type": 14,
+    "Bonus7": 4,
+    "Bonus8Type": 12,
+    "Bonus8": 4,
+    "Bonus9Type": 210,
+    "Bonus9": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "gatekeeperbracerofbedlam",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 22,
+    "Bonus3Type": 14,
+    "Bonus3": 6,
+    "Bonus5Type": 195,
+    "Bonus5": 2,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0
+   },
+   "after": {
+    "Bonus1Type": 195,
+    "Bonus1": 5,
+    "Bonus3Type": 3,
+    "Bonus3": 22,
+    "Bonus5Type": 148,
+    "Bonus5": 10,
+    "Bonus6Type": 11,
+    "Bonus6": 4,
+    "Bonus7Type": 14,
+    "Bonus7": 4,
+    "Bonus8Type": 12,
+    "Bonus8": 4,
+    "Bonus9Type": 210,
+    "Bonus9": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Belt_of_the_Protector",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Soulbinder's_Belt",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Enchanted_Afanc_Cloak",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 2,
+    "Bonus2": 7,
+    "Bonus3Type": 5,
+    "Bonus3": 10,
+    "Bonus4Type": 9,
+    "Bonus4": 4
+   },
+   "after": {
+    "Bonus2Type": 196,
+    "Bonus2": 4,
+    "Bonus3Type": 2,
+    "Bonus3": 7,
+    "Bonus4Type": 5,
+    "Bonus4": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Demon Queen Blood Ring",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 18,
+    "Bonus2Type": 4,
+    "Bonus2": 15,
+    "Bonus3Type": 1,
+    "Bonus3": 21,
+    "Bonus4Type": 10,
+    "Bonus4": 44,
+    "Bonus5Type": 201,
+    "Bonus5": 7,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 1,
+    "Bonus1": 21,
+    "Bonus2Type": 201,
+    "Bonus2": 7,
+    "Bonus3Type": 3,
+    "Bonus3": 18,
+    "Bonus4Type": 4,
+    "Bonus4": 15,
+    "Bonus5Type": 10,
+    "Bonus5": 44,
+    "Bonus6Type": 210,
+    "Bonus6": 44,
+    "Bonus7Type": 148,
+    "Bonus7": 10,
+    "Bonus8Type": 164,
+    "Bonus8": 2,
+    "Bonus9Type": 203,
+    "Bonus9": 4,
+    "Bonus10Type": 204,
+    "Bonus10": 4,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 812201,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Demon Queen Shroud",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 10,
+    "Bonus1": 44,
+    "Bonus2Type": 14,
+    "Bonus2": 6,
+    "Bonus3Type": 16,
+    "Bonus3": 8,
+    "Bonus4Type": 18,
+    "Bonus4": 7,
+    "Bonus5Type": 15,
+    "Bonus5": 8,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus1Type": 15,
+    "Bonus1": 8,
+    "Bonus2Type": 16,
+    "Bonus2": 8,
+    "Bonus3Type": 18,
+    "Bonus3": 7,
+    "Bonus4Type": 14,
+    "Bonus4": 6,
+    "Bonus5Type": 10,
+    "Bonus5": 44,
+    "Bonus6Type": 196,
+    "Bonus6": 5,
+    "Bonus7Type": 194,
+    "Bonus7": 5,
+    "Bonus8Type": 199,
+    "Bonus8": 5,
+    "Bonus9Type": 193,
+    "Bonus9": 5,
+    "Bonus10Type": 195,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dark Mother Brooch of Blood",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 18,
+    "Bonus3Type": 16,
+    "Bonus4Type": 18,
+    "Bonus5Type": 10,
+    "Bonus5": 12,
+    "Bonus6Type": 14,
+    "Bonus6": 7,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "SpellID": 803783,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "SpellID1": 30179,
+    "Charges1": 10,
+    "MaxCharges1": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 16,
+    "Bonus1": 7,
+    "Bonus3Type": 18,
+    "Bonus4Type": 14,
+    "Bonus5Type": 3,
+    "Bonus5": 18,
+    "Bonus6Type": 10,
+    "Bonus6": 60,
+    "Bonus7Type": 210,
+    "Bonus7": 60,
+    "Bonus8Type": 148,
+    "Bonus8": 12,
+    "SpellID": 808686,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 812210,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dark Martriarch Pendant",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 2,
+    "Bonus1": 13,
+    "Bonus2Type": 156,
+    "Bonus2": 15,
+    "Bonus3Type": 196,
+    "Bonus3": 3,
+    "Bonus4Type": 209,
+    "Bonus4": 10,
+    "Bonus5Type": 202,
+    "Bonus5": 5,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus1": 15,
+    "Bonus2Type": 209,
+    "Bonus2": 10,
+    "Bonus3Type": 2,
+    "Bonus3": 13,
+    "Bonus4Type": 202,
+    "Bonus4": 5,
+    "Bonus5Type": 196,
+    "Bonus5": 8,
+    "Bonus6Type": 153,
+    "Bonus6": 2,
+    "Bonus7Type": 148,
+    "Bonus7": 10,
+    "Bonus8Type": 10,
+    "Bonus8": 50,
+    "Bonus9Type": 210,
+    "Bonus9": 50
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sulphurous_Demon_Gem1",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 4,
+    "Bonus1": 18,
+    "Bonus2": 40,
+    "Bonus3Type": 11,
+    "Bonus3": 7,
+    "Bonus4Type": 40,
+    "Bonus4": 2,
+    "Bonus5Type": 204,
+    "Bonus6Type": 187,
+    "Bonus6": 40,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0,
+    "SpellID": 803838,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "SpellID1": 808686,
+    "Charges1": 10,
+    "MaxCharges1": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 40,
+    "Bonus1": 3,
+    "Bonus2": 50,
+    "Bonus3Type": 210,
+    "Bonus3": 50,
+    "Bonus4Type": 4,
+    "Bonus4": 24,
+    "Bonus5Type": 239,
+    "Bonus6Type": 11,
+    "Bonus6": 7,
+    "Bonus7Type": 14,
+    "Bonus7": 7,
+    "Bonus8Type": 43,
+    "Bonus8": 3,
+    "Bonus9Type": 155,
+    "Bonus9": 2,
+    "Bonus10Type": 194,
+    "Bonus10": 5,
+    "SpellID": 812202,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 803403,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sulphurous_Demon_Gem2",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 4,
+    "Bonus1": 18,
+    "Bonus2": 40,
+    "Bonus3Type": 11,
+    "Bonus3": 7,
+    "Bonus4Type": 40,
+    "Bonus4": 2,
+    "Bonus5Type": 203,
+    "Bonus6Type": 187,
+    "Bonus6": 40,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0,
+    "SpellID": 803838,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "SpellID1": 808686,
+    "Charges1": 10,
+    "MaxCharges1": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 40,
+    "Bonus1": 3,
+    "Bonus2": 50,
+    "Bonus3Type": 210,
+    "Bonus3": 50,
+    "Bonus4Type": 4,
+    "Bonus4": 24,
+    "Bonus5Type": 239,
+    "Bonus6Type": 11,
+    "Bonus6": 7,
+    "Bonus7Type": 14,
+    "Bonus7": 7,
+    "Bonus8Type": 43,
+    "Bonus8": 3,
+    "Bonus9Type": 155,
+    "Bonus9": 2,
+    "Bonus10Type": 194,
+    "Bonus10": 5,
+    "SpellID": 812202,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 803403,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sulphurous_Demon_Gem3",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 4,
+    "Bonus1": 18,
+    "Bonus2": 40,
+    "Bonus3Type": 11,
+    "Bonus3": 7,
+    "Bonus4Type": 40,
+    "Bonus4": 2,
+    "Bonus5Type": 203,
+    "Bonus6Type": 187,
+    "Bonus6": 40,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0,
+    "SpellID": 803838,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "SpellID1": 808686,
+    "Charges1": 10,
+    "MaxCharges1": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 40,
+    "Bonus1": 3,
+    "Bonus2": 50,
+    "Bonus3Type": 210,
+    "Bonus3": 50,
+    "Bonus4Type": 4,
+    "Bonus4": 24,
+    "Bonus5Type": 239,
+    "Bonus6Type": 11,
+    "Bonus6": 7,
+    "Bonus7Type": 14,
+    "Bonus7": 7,
+    "Bonus8Type": 43,
+    "Bonus8": 3,
+    "Bonus9Type": 155,
+    "Bonus9": 2,
+    "Bonus10Type": 194,
+    "Bonus10": 5,
+    "SpellID": 812202,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 803403,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Demon_Belt",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 18,
+    "Bonus1": 6,
+    "Bonus2Type": 9,
+    "Bonus2": 40,
+    "Bonus3Type": 196,
+    "Bonus3": 6,
+    "Bonus4Type": 211,
+    "Bonus4": 6,
+    "Bonus5Type": 148,
+    "Bonus5": 12,
+    "Bonus6Type": 210,
+    "Bonus6": 40,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0,
+    "SpellID": 812902,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "SpellID1": 808686,
+    "Charges1": 10,
+    "MaxCharges1": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 148,
+    "Bonus1": 14,
+    "Bonus2Type": 196,
+    "Bonus2": 5,
+    "Bonus3Type": 199,
+    "Bonus3": 5,
+    "Bonus4Type": 10,
+    "Bonus4": 40,
+    "Bonus5Type": 210,
+    "Bonus5": 40,
+    "Bonus6Type": 18,
+    "Bonus6": 6,
+    "Bonus7Type": 15,
+    "Bonus7": 6,
+    "Bonus8Type": 16,
+    "Bonus8": 6,
+    "Bonus9Type": 12,
+    "Bonus9": 6,
+    "Bonus10Type": 197,
+    "Bonus10": 5,
+    "SpellID": 812204,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 803403,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Demon_Cloak",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 18,
+    "Bonus2Type": 14,
+    "Bonus2": 7,
+    "Bonus3Type": 190,
+    "Bonus3": 3,
+    "Bonus4Type": 196,
+    "Bonus4": 6,
+    "Bonus5Type": 211,
+    "Bonus6Type": 203,
+    "Bonus6": 6,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0,
+    "SpellID": 812902,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "SpellID1": 808686,
+    "Charges1": 10,
+    "MaxCharges1": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 190,
+    "Bonus1": 5,
+    "Bonus2Type": 196,
+    "Bonus2": 6,
+    "Bonus3Type": 211,
+    "Bonus3": 6,
+    "Bonus4Type": 3,
+    "Bonus4": 30,
+    "Bonus5Type": 238,
+    "Bonus6Type": 14,
+    "Bonus6": 7,
+    "Bonus7Type": 11,
+    "Bonus7": 7,
+    "Bonus8Type": 191,
+    "Bonus8": 2,
+    "Bonus9Type": 10,
+    "Bonus9": 30,
+    "Bonus10Type": 210,
+    "Bonus10": 30,
+    "SpellID": 812204,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 803403,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sulphurous_Fiend_Gem",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 18,
+    "Bonus2Type": 11,
+    "Bonus2": 7,
+    "Bonus3Type": 10,
+    "Bonus4Type": 193,
+    "Bonus4": 3,
+    "Bonus6Type": 210,
+    "Bonus6": 40,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus1Type": 193,
+    "Bonus1": 5,
+    "Bonus2Type": 10,
+    "Bonus2": 40,
+    "Bonus3Type": 210,
+    "Bonus4Type": 3,
+    "Bonus4": 18,
+    "Bonus6Type": 11,
+    "Bonus6": 7,
+    "Bonus7Type": 14,
+    "Bonus7": 7,
+    "Bonus8Type": 198,
+    "Bonus8": 2,
+    "Bonus9Type": 199,
+    "Bonus9": 5,
+    "Bonus10Type": 191,
+    "Bonus10": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Belt",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 2,
+    "Bonus1": 15,
+    "Bonus3Type": 18,
+    "Bonus3": 6,
+    "Bonus4Type": 148,
+    "Bonus4": 12,
+    "Bonus6Type": 204,
+    "Bonus6": 5,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus1Type": 148,
+    "Bonus1": 12,
+    "Bonus3Type": 2,
+    "Bonus3": 15,
+    "Bonus4Type": 204,
+    "Bonus4": 5,
+    "Bonus6Type": 18,
+    "Bonus6": 7,
+    "Bonus7Type": 12,
+    "Bonus7": 7,
+    "Bonus8Type": 10,
+    "Bonus8": 30,
+    "Bonus9Type": 210,
+    "Bonus9": 30,
+    "Bonus10Type": 200,
+    "Bonus10": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Belt2",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 2,
+    "Bonus1": 15,
+    "Bonus3Type": 18,
+    "Bonus3": 6,
+    "Bonus4Type": 148,
+    "Bonus4": 12,
+    "Bonus6Type": 201,
+    "Bonus6": 5,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus1Type": 148,
+    "Bonus1": 12,
+    "Bonus3Type": 2,
+    "Bonus3": 15,
+    "Bonus4Type": 204,
+    "Bonus4": 5,
+    "Bonus6Type": 18,
+    "Bonus6": 7,
+    "Bonus7Type": 12,
+    "Bonus7": 7,
+    "Bonus8Type": 10,
+    "Bonus8": 30,
+    "Bonus9Type": 210,
+    "Bonus9": 30,
+    "Bonus10Type": 200,
+    "Bonus10": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Belt3",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 2,
+    "Bonus1": 15,
+    "Bonus3Type": 18,
+    "Bonus3": 6,
+    "Bonus4Type": 148,
+    "Bonus4": 12,
+    "Bonus6Type": 204,
+    "Bonus6": 5,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus1Type": 148,
+    "Bonus1": 12,
+    "Bonus3Type": 2,
+    "Bonus3": 15,
+    "Bonus4Type": 204,
+    "Bonus4": 5,
+    "Bonus6Type": 18,
+    "Bonus6": 7,
+    "Bonus7Type": 12,
+    "Bonus7": 7,
+    "Bonus8Type": 10,
+    "Bonus8": 30,
+    "Bonus9Type": 210,
+    "Bonus9": 30,
+    "Bonus10Type": 200,
+    "Bonus10": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Cloak",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 1,
+    "Bonus1": 18,
+    "Bonus2Type": 9,
+    "Bonus2": 40,
+    "Bonus3Type": 14,
+    "Bonus3": 7,
+    "Bonus4Type": 49,
+    "Bonus4": 2,
+    "Bonus5Type": 201,
+    "Bonus5": 6,
+    "Bonus6Type": 210,
+    "Bonus6": 40,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus1Type": 49,
+    "Bonus1": 3,
+    "Bonus2Type": 1,
+    "Bonus2": 18,
+    "Bonus3Type": 201,
+    "Bonus3": 6,
+    "Bonus4Type": 10,
+    "Bonus4": 40,
+    "Bonus5Type": 210,
+    "Bonus5": 40,
+    "Bonus6Type": 14,
+    "Bonus6": 7,
+    "Bonus7Type": 11,
+    "Bonus7": 7,
+    "Bonus8Type": 31,
+    "Bonus8": 3,
+    "Bonus9Type": 173,
+    "Bonus9": 2,
+    "Bonus10Type": 200,
+    "Bonus10": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Demon_Necklace",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 15,
+    "Bonus2": 15,
+    "Bonus3Type": 16,
+    "Bonus3": 6,
+    "Bonus4Type": 148,
+    "Bonus4": 12,
+    "Bonus5Type": 203,
+    "Bonus6Type": 202,
+    "Bonus6": 5,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus1Type": 148,
+    "Bonus1": 14,
+    "Bonus2": 27,
+    "Bonus3Type": 3,
+    "Bonus3": 27,
+    "Bonus4Type": 237,
+    "Bonus4": 5,
+    "Bonus5Type": 238,
+    "Bonus6Type": 16,
+    "Bonus6": 7,
+    "Bonus7Type": 15,
+    "Bonus7": 7,
+    "Bonus8Type": 10,
+    "Bonus8": 60,
+    "Bonus9Type": 198,
+    "Bonus9": 2,
+    "Bonus10Type": 153,
+    "Bonus10": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sulphurous_Demon_Belt",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 1,
+    "Bonus1": 15,
+    "Bonus2Type": 4,
+    "Bonus2": 15,
+    "Bonus3Type": 18,
+    "Bonus3": 6,
+    "Bonus4Type": 148,
+    "Bonus4": 12,
+    "Bonus5Type": 201,
+    "Bonus6Type": 204,
+    "Bonus6": 5,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus1Type": 148,
+    "Bonus1": 14,
+    "Bonus2Type": 1,
+    "Bonus2": 23,
+    "Bonus3Type": 4,
+    "Bonus3": 23,
+    "Bonus4Type": 236,
+    "Bonus4": 5,
+    "Bonus5Type": 238,
+    "Bonus6Type": 18,
+    "Bonus6": 7,
+    "Bonus7Type": 12,
+    "Bonus7": 7,
+    "Bonus8Type": 10,
+    "Bonus8": 50,
+    "Bonus9Type": 239,
+    "Bonus9": 5,
+    "Bonus10Type": 3,
+    "Bonus10": 23
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sulphurous_Demon_Cloak",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 1,
+    "Bonus1": 18,
+    "Bonus2Type": 43,
+    "Bonus2": 2,
+    "Bonus3Type": 9,
+    "Bonus3": 40,
+    "Bonus4Type": 14,
+    "Bonus4": 7,
+    "Bonus5Type": 201,
+    "Bonus5": 6,
+    "Bonus6Type": 210,
+    "Bonus6": 40,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0,
+    "SpellID": 803838,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 167,
+    "Bonus1": 3,
+    "Bonus2Type": 1,
+    "Bonus2": 24,
+    "Bonus3Type": 236,
+    "Bonus3": 6,
+    "Bonus4Type": 10,
+    "Bonus4": 60,
+    "Bonus5Type": 210,
+    "Bonus5": 50,
+    "Bonus6Type": 14,
+    "Bonus6": 7,
+    "Bonus7Type": 11,
+    "Bonus7": 7,
+    "Bonus8Type": 164,
+    "Bonus8": 3,
+    "Bonus9Type": 200,
+    "Bonus9": 2,
+    "Bonus10Type": 173,
+    "Bonus10": 2,
+    "SpellID": 812201,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 803403,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing Fiend Necklace",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 1,
+    "Bonus1": 15,
+    "Bonus3Type": 16,
+    "Bonus3": 6,
+    "Bonus4Type": 148,
+    "Bonus4": 12,
+    "Bonus6Type": 203,
+    "Bonus6": 5,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0,
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "ProcSpellID": 40005,
+    "ProcSpellID1": 803824,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 148,
+    "Bonus1": 12,
+    "Bonus3Type": 1,
+    "Bonus3": 15,
+    "Bonus4Type": 203,
+    "Bonus4": 5,
+    "Bonus6Type": 16,
+    "Bonus6": 7,
+    "Bonus7Type": 15,
+    "Bonus7": 7,
+    "Bonus8Type": 10,
+    "Bonus8": 30,
+    "Bonus9Type": 204,
+    "Bonus9": 5,
+    "Bonus10Type": 3,
+    "Bonus10": 15,
+    "SpellID": 812201,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 808686,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "ProcSpellID": 0,
+    "ProcSpellID1": 0,
+    "CanUseEvery": 600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Necklace",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 1,
+    "Bonus1": 15,
+    "Bonus3Type": 16,
+    "Bonus3": 6,
+    "Bonus4Type": 148,
+    "Bonus4": 12,
+    "Bonus6Type": 204,
+    "Bonus6": 5,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus1Type": 148,
+    "Bonus1": 12,
+    "Bonus3Type": 1,
+    "Bonus3": 15,
+    "Bonus4Type": 203,
+    "Bonus4": 5,
+    "Bonus6Type": 16,
+    "Bonus6": 7,
+    "Bonus7Type": 15,
+    "Bonus7": 7,
+    "Bonus8Type": 10,
+    "Bonus8": 30,
+    "Bonus9Type": 204,
+    "Bonus9": 5,
+    "Bonus10Type": 3,
+    "Bonus10": 15
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Necklace2",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 1,
+    "Bonus1": 15,
+    "Bonus3Type": 16,
+    "Bonus3": 6,
+    "Bonus4Type": 148,
+    "Bonus4": 12,
+    "Bonus5Type": 11,
+    "Bonus5": 6,
+    "Bonus6Type": 14,
+    "Bonus6": 6,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus1Type": 148,
+    "Bonus1": 12,
+    "Bonus3Type": 1,
+    "Bonus3": 15,
+    "Bonus4Type": 203,
+    "Bonus4": 5,
+    "Bonus5Type": 201,
+    "Bonus5": 5,
+    "Bonus6Type": 16,
+    "Bonus6": 7,
+    "Bonus7Type": 15,
+    "Bonus7": 7,
+    "Bonus8Type": 10,
+    "Bonus8": 30,
+    "Bonus9Type": 204,
+    "Bonus9": 5,
+    "Bonus10Type": 3,
+    "Bonus10": 15
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Necklace3",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 1,
+    "Bonus1": 15,
+    "Bonus3Type": 16,
+    "Bonus3": 6,
+    "Bonus4Type": 148,
+    "Bonus4": 12,
+    "Bonus6Type": 204,
+    "Bonus6": 5,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus1Type": 148,
+    "Bonus1": 12,
+    "Bonus3Type": 1,
+    "Bonus3": 15,
+    "Bonus4Type": 203,
+    "Bonus4": 5,
+    "Bonus6Type": 16,
+    "Bonus6": 7,
+    "Bonus7Type": 15,
+    "Bonus7": 7,
+    "Bonus8Type": 10,
+    "Bonus8": 30,
+    "Bonus9Type": 204,
+    "Bonus9": 5,
+    "Bonus10Type": 3,
+    "Bonus10": 15
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Gem",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 4,
+    "Bonus1": 18,
+    "Bonus2Type": 11,
+    "Bonus2": 7,
+    "Bonus3Type": 9,
+    "Bonus4Type": 31,
+    "Bonus4": 2,
+    "Bonus5Type": 210,
+    "Bonus5": 40,
+    "Bonus6Type": 201,
+    "Bonus6": 6,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus1Type": 167,
+    "Bonus1": 2,
+    "Bonus2Type": 10,
+    "Bonus2": 40,
+    "Bonus3Type": 210,
+    "Bonus4Type": 4,
+    "Bonus4": 18,
+    "Bonus5Type": 201,
+    "Bonus5": 6,
+    "Bonus6Type": 11,
+    "Bonus6": 7,
+    "Bonus7Type": 14,
+    "Bonus7": 7,
+    "Bonus8Type": 204,
+    "Bonus8": 6,
+    "Bonus9Type": 200,
+    "Bonus9": 2,
+    "Bonus10Type": 155,
+    "Bonus10": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Gem2",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 4,
+    "Bonus1": 18,
+    "Bonus2Type": 11,
+    "Bonus2": 7,
+    "Bonus3Type": 9,
+    "Bonus4Type": 31,
+    "Bonus4": 2,
+    "Bonus5Type": 210,
+    "Bonus5": 40,
+    "Bonus6Type": 203,
+    "Bonus6": 6,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus1Type": 167,
+    "Bonus1": 2,
+    "Bonus2Type": 10,
+    "Bonus2": 40,
+    "Bonus3Type": 210,
+    "Bonus4Type": 4,
+    "Bonus4": 18,
+    "Bonus5Type": 201,
+    "Bonus5": 6,
+    "Bonus6Type": 11,
+    "Bonus6": 7,
+    "Bonus7Type": 14,
+    "Bonus7": 7,
+    "Bonus8Type": 204,
+    "Bonus8": 6,
+    "Bonus9Type": 200,
+    "Bonus9": 2,
+    "Bonus10Type": 155,
+    "Bonus10": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Fiend_Gem3",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 4,
+    "Bonus1": 18,
+    "Bonus2Type": 11,
+    "Bonus2": 7,
+    "Bonus3Type": 9,
+    "Bonus4Type": 31,
+    "Bonus4": 2,
+    "Bonus5Type": 210,
+    "Bonus5": 40,
+    "Bonus6Type": 204,
+    "Bonus6": 6,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus1Type": 167,
+    "Bonus1": 2,
+    "Bonus2Type": 10,
+    "Bonus2": 40,
+    "Bonus3Type": 210,
+    "Bonus4Type": 4,
+    "Bonus4": 18,
+    "Bonus5Type": 201,
+    "Bonus5": 6,
+    "Bonus6Type": 11,
+    "Bonus6": 7,
+    "Bonus7Type": 14,
+    "Bonus7": 7,
+    "Bonus8Type": 204,
+    "Bonus8": 6,
+    "Bonus9Type": 200,
+    "Bonus9": 2,
+    "Bonus10Type": 155,
+    "Bonus10": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sulphurous_Fiend_Belt",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 18,
+    "Bonus1": 6,
+    "Bonus2Type": 156,
+    "Bonus2": 15,
+    "Bonus3Type": 148,
+    "Bonus3": 12,
+    "Bonus4Type": 196,
+    "Bonus4": 6,
+    "Bonus5Type": 211,
+    "Bonus5": 6,
+    "Bonus6Type": 209,
+    "Bonus6": 5,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0,
+    "SpellID": 803838,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 148,
+    "Bonus1": 12,
+    "Bonus2Type": 196,
+    "Bonus2": 6,
+    "Bonus3Type": 211,
+    "Bonus3": 6,
+    "Bonus4Type": 156,
+    "Bonus4": 15,
+    "Bonus5Type": 209,
+    "Bonus5": 5,
+    "Bonus6Type": 18,
+    "Bonus6": 7,
+    "Bonus7Type": 12,
+    "Bonus7": 7,
+    "Bonus8Type": 191,
+    "Bonus8": 2,
+    "Bonus9Type": 198,
+    "Bonus9": 2,
+    "Bonus10Type": 10,
+    "Bonus10": 30,
+    "SpellID": 812212,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sulphurous_Fiend_Cloak",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 9,
+    "Bonus1": 40,
+    "Bonus2Type": 14,
+    "Bonus3Type": 148,
+    "Bonus3": 12,
+    "Bonus4Type": 196,
+    "Bonus4": 6,
+    "Bonus5Type": 211,
+    "Bonus5": 6,
+    "Bonus6Type": 210,
+    "Bonus6": 40,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0,
+    "SpellID": 803838,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "Charges1": 10,
+    "MaxCharges1": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 148,
+    "Bonus1": 12,
+    "Bonus2Type": 196,
+    "Bonus3Type": 211,
+    "Bonus3": 6,
+    "Bonus4Type": 10,
+    "Bonus4": 50,
+    "Bonus5Type": 210,
+    "Bonus5": 50,
+    "Bonus6Type": 14,
+    "Bonus6": 7,
+    "Bonus7Type": 11,
+    "Bonus7": 7,
+    "Bonus8Type": 163,
+    "Bonus8": 4,
+    "Bonus9Type": 191,
+    "Bonus9": 2,
+    "Bonus10Type": 198,
+    "Bonus10": 2,
+    "SpellID": 812212,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Searing_Demon_Gem",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 11,
+    "Bonus1": 7,
+    "Bonus2Type": 9,
+    "Bonus3Type": 156,
+    "Bonus3": 18,
+    "Bonus4Type": 195,
+    "Bonus4": 3,
+    "Bonus5Type": 210,
+    "Bonus5": 40,
+    "Bonus6Type": 209,
+    "Bonus6": 6,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0,
+    "SpellID": 812212,
+    "Charges": 10,
+    "MaxCharges": 10,
+    "SpellID1": 808686,
+    "Charges1": 10,
+    "MaxCharges1": 10,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1Type": 193,
+    "Bonus1": 5,
+    "Bonus2Type": 10,
+    "Bonus3Type": 210,
+    "Bonus3": 40,
+    "Bonus4Type": 3,
+    "Bonus4": 30,
+    "Bonus5Type": 238,
+    "Bonus5": 6,
+    "Bonus6Type": 11,
+    "Bonus6": 7,
+    "Bonus7Type": 14,
+    "Bonus7": 7,
+    "Bonus8Type": 198,
+    "Bonus8": 2,
+    "Bonus9Type": 199,
+    "Bonus9": 5,
+    "Bonus10Type": 191,
+    "Bonus10": 2,
+    "SpellID": 812210,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 803403,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gilded Verdant Ring",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 1,
+    "Bonus1": 15,
+    "Bonus2Type": 4,
+    "Bonus3Type": 10,
+    "Bonus3": 40,
+    "Bonus4Type": 40,
+    "Bonus4": 3
+   },
+   "after": {
+    "Bonus1Type": 40,
+    "Bonus1": 4,
+    "Bonus2Type": 1,
+    "Bonus3Type": 4,
+    "Bonus3": 15,
+    "Bonus4Type": 10,
+    "Bonus4": 40
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gilded Verdant Bracer",
+   "op": "update",
+   "before": {
+    "Bonus3Type": 10,
+    "Bonus3": 60,
+    "Bonus4Type": 9,
+    "Bonus4": 6
+   },
+   "after": {
+    "Bonus3Type": 196,
+    "Bonus3": 6,
+    "Bonus4Type": 10,
+    "Bonus4": 60
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Luminescent_Drakescale_Chain1",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 9
+   },
+   "after": {
+    "Bonus2Type": 196
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Luminescent_Drakescale_Chain2",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 9
+   },
+   "after": {
+    "Bonus2Type": 196
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Luminescent Drakescale Band2",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 2,
+    "Bonus2Type": 6,
+    "Bonus2": 15,
+    "Bonus3Type": 9,
+    "Bonus3": 6
+   },
+   "after": {
+    "Bonus1Type": 6,
+    "Bonus2Type": 196,
+    "Bonus2": 6,
+    "Bonus3Type": 2,
+    "Bonus3": 15
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ethereal Drakescale Chain",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 9,
+    "Bonus3Type": 13,
+    "Bonus3": 6,
+    "Bonus4Type": 10,
+    "Bonus4": 60
+   },
+   "after": {
+    "Bonus2Type": 196,
+    "Bonus3Type": 10,
+    "Bonus3": 60,
+    "Bonus4Type": 13,
+    "Bonus4": 6
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bracer of the Undaunted Champion",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 21,
+    "Bonus2Type": 19,
+    "Bonus2": 3
+   },
+   "after": {
+    "Bonus1Type": 50,
+    "Bonus1": 3,
+    "Bonus2Type": 3,
+    "Bonus2": 21
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Belial`s Gem of Bleakness",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 10,
+    "Bonus1": 40,
+    "Bonus2Type": 12,
+    "Bonus2": 5,
+    "Bonus3Type": 18,
+    "Bonus3": 5,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "Bonus6Type": 0,
+    "Bonus6": 0
+   },
+   "after": {
+    "Bonus1Type": 148,
+    "Bonus1": 12,
+    "Bonus2Type": 10,
+    "Bonus2": 40,
+    "Bonus3Type": 210,
+    "Bonus3": 40,
+    "Bonus5Type": 12,
+    "Bonus5": 5,
+    "Bonus6Type": 18,
+    "Bonus6": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "3_Skull_of_the_Soul_Keeper",
+   "op": "update",
+   "before": {
+    "Bonus1": 15,
+    "Bonus2": 15,
+    "Bonus3Type": 10,
+    "Bonus3": 40,
+    "Bonus4Type": 148,
+    "Bonus4": 10,
+    "Bonus5Type": 201,
+    "Bonus5": 6,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus1": 25,
+    "Bonus2": 25,
+    "Bonus3Type": 236,
+    "Bonus3": 6,
+    "Bonus4Type": 238,
+    "Bonus4": 6,
+    "Bonus5Type": 10,
+    "Bonus5": 60,
+    "Bonus6Type": 148,
+    "Bonus6": 15,
+    "Bonus7Type": 230,
+    "Bonus7": 4,
+    "Bonus8Type": 18,
+    "Bonus8": 5,
+    "Bonus9Type": 11,
+    "Bonus9": 5,
+    "Bonus10Type": 16,
+    "Bonus10": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_spider_silk_sash_hib",
+   "op": "update",
+   "before": {
+    "Bonus6Type": 0,
+    "Bonus6": 0
+   },
+   "after": {
+    "Bonus6Type": 235,
+    "Bonus6": 5
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Beaded Resisting Stones",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_jewel_of_the_haughty_warrior_all",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0
+   },
+   "after": {
+    "SpellID": 801584,
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_jewel_of_the_haughty_warrior_all2",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0
+   },
+   "after": {
+    "SpellID": 801584,
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_jewel_of_the_haughty_warrior_all3",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0
+   },
+   "after": {
+    "SpellID": 801584,
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_gemstone_of_swirling_energy_all",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0
+   },
+   "after": {
+    "SpellID": 801584,
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_gemstone_of_swirling_energy_all2",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0
+   },
+   "after": {
+    "SpellID": 801584,
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_gemstone_of_swirling_energy_all3",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0
+   },
+   "after": {
+    "SpellID": 801584,
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_alb_quickening_power",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0
+   },
+   "after": {
+    "LevelRequirement": 48
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_alb_strengthening_power",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0
+   },
+   "after": {
+    "LevelRequirement": 48
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_alb_caster_s_minding_thoughts",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0
+   },
+   "after": {
+    "LevelRequirement": 48
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ancient_Copper_Necklace",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Tuscarian Ring of Deftness",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Tuscarian Ring of Insight",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ice Crystal Bracer",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 11,
+    "Bonus2": 8,
+    "Bonus3Type": 17,
+    "Bonus3": 7,
+    "Realm": 2
+   },
+   "after": {
+    "Bonus2Type": 17,
+    "Bonus2": 7,
+    "Bonus3Type": 12,
+    "Bonus3": 8,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bracer of Iceshadow",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Hollow Dragon Knuckle",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bracer of Forlorn Thought",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Brilliant Ice Crystal Bracelet",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Frozen Girdle",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 27,
+    "Bonus2Type": 9,
+    "Bonus2": 14,
+    "Realm": 2
+   },
+   "after": {
+    "Bonus1Type": 196,
+    "Bonus1": 14,
+    "Bonus2Type": 3,
+    "Bonus2": 27,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Belt of the Blackheart",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 6,
+    "Bonus1": 27,
+    "Bonus2Type": 9,
+    "Bonus2": 14,
+    "Realm": 2
+   },
+   "after": {
+    "Bonus1Type": 196,
+    "Bonus1": 14,
+    "Bonus2Type": 6,
+    "Bonus2": 27,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Blue Diamond Necklace",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ruby Necklace",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 9,
+    "Realm": 2
+   },
+   "after": {
+    "Bonus2Type": 196,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Emerald Necklace",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus2Type": 9,
+    "Realm": 2
+   },
+   "after": {
+    "Bonus1Type": 8,
+    "Bonus2Type": 196,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Blue Dragon Crystal",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Purple Dragon Crystal",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 21,
+    "Bonus2Type": 8,
+    "Bonus2": 22,
+    "Bonus3Type": 9,
+    "Bonus3": 8,
+    "Bonus4Type": 10,
+    "Bonus4": 48,
+    "Realm": 2
+   },
+   "after": {
+    "Bonus1Type": 196,
+    "Bonus1": 8,
+    "Bonus2Type": 10,
+    "Bonus2": 48,
+    "Bonus3Type": 8,
+    "Bonus3": 22,
+    "Bonus4Type": 3,
+    "Bonus4": 21,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Tuscarian Regal Mantle",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 15,
+    "Bonus2": 15,
+    "Bonus3Type": 10,
+    "Bonus3": 40,
+    "Bonus4": 6,
+    "Realm": 2
+   },
+   "after": {
+    "Bonus1Type": 10,
+    "Bonus1": 48,
+    "Bonus2": 21,
+    "Bonus3Type": 3,
+    "Bonus3": 22,
+    "Bonus4": 8,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Tuscarian Dragon Shadow Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Hords_Blood_Stained_Belt",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Otryggs_Darkened_Cloak",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 15,
+    "Bonus1": 9,
+    "Bonus2Type": 18,
+    "Bonus3Type": 10,
+    "Bonus3": 64,
+    "Bonus4Type": 15
+   },
+   "after": {
+    "Bonus1Type": 10,
+    "Bonus1": 64,
+    "Bonus2Type": 12,
+    "Bonus3Type": 15,
+    "Bonus3": 9,
+    "Bonus4Type": 18
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ice_Bone_Choker",
+   "op": "update",
+   "before": {
+    "Bonus1": 21,
+    "Bonus2Type": 13,
+    "Bonus3Type": 17,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "SpellID": 808686,
+    "Charges": 999,
+    "MaxCharges": 999,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1": 25,
+    "Bonus2Type": 17,
+    "Bonus3Type": 13,
+    "Bonus5Type": 203,
+    "Bonus5": 6,
+    "SpellID": 803812,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 808686,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dire_Medallion",
+   "op": "update",
+   "before": {
+    "SpellID": 31028,
+    "Charges": 999,
+    "MaxCharges": 999,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 803816,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 808686,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Blood Spire Ring",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Star Sapphire Spined Bracer",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Diamond Encrusted Belt",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Emerald Encrusted Belt",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 8,
+    "Bonus1": 27,
+    "Bonus2Type": 9,
+    "Bonus2": 14,
+    "Realm": 1
+   },
+   "after": {
+    "Bonus1Type": 196,
+    "Bonus1": 14,
+    "Bonus2Type": 8,
+    "Bonus2": 27,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sapphire Encrusted Belt",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ruby Encrusted Necklace",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 16,
+    "Bonus2Type": 1,
+    "Bonus2": 16,
+    "Bonus3": 56,
+    "Realm": 1
+   },
+   "after": {
+    "Bonus1Type": 1,
+    "Bonus1": 27,
+    "Bonus2Type": 3,
+    "Bonus2": 27,
+    "Bonus3": 64,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Cured Highlander Skin Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shadowed Blackthorn Ring",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Verdant Ring",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Phosphorescent Ring",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Darkened Vine Ring",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Braided Ivy Bracer",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Verdant Bracer",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Darkened Vine Bracer",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Braided Ivy Belt",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shadowed Blackthorn Belt",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Verdant Belt",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Darkened Vine Belt",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 21,
+    "Bonus2Type": 8,
+    "Bonus2": 22,
+    "Bonus3Type": 9,
+    "Bonus3": 8,
+    "Bonus4Type": 10,
+    "Bonus4": 48,
+    "Realm": 3
+   },
+   "after": {
+    "Bonus1Type": 196,
+    "Bonus1": 8,
+    "Bonus2Type": 10,
+    "Bonus2": 48,
+    "Bonus3Type": 8,
+    "Bonus3": 22,
+    "Bonus4Type": 3,
+    "Bonus4": 21,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Braided Ivy Necklace",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 27,
+    "Bonus2Type": 9,
+    "Bonus2": 14,
+    "Realm": 3
+   },
+   "after": {
+    "Bonus1Type": 196,
+    "Bonus1": 14,
+    "Bonus2Type": 3,
+    "Bonus2": 27,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Verdant Necklace",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 9,
+    "Realm": 3
+   },
+   "after": {
+    "Bonus1Type": 196,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Phosphorescent Necklace",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Darkened Vine Necklace",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 7,
+    "Bonus1": 27,
+    "Bonus2Type": 9,
+    "Bonus2": 14,
+    "Realm": 3
+   },
+   "after": {
+    "Bonus1Type": 196,
+    "Bonus1": 14,
+    "Bonus2Type": 7,
+    "Bonus2": 27,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Braided Ivy Jewel",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Verdant Jewel",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 9,
+    "Bonus1": 11,
+    "Bonus2Type": 7,
+    "Bonus2": 37,
+    "Realm": 3
+   },
+   "after": {
+    "Bonus1Type": 7,
+    "Bonus1": 37,
+    "Bonus2Type": 196,
+    "Bonus2": 11,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Braided Ivy Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Verdant Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Phosphorescent Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Darkened Vine Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_enshrouded_medallion_all",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0
+   },
+   "after": {
+    "SpellID": 803816,
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Howling_Wraith_Bracer",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Zahur's_Ancient_Bracer",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Katoriis_Phantom_Ring",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Thunder_Shadow_Ring",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Stone_Bone_Gem",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Moirais_Bewitched_Pendant",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Howling_Soothsayer_Bracer",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Zahur's_Cursed_Bracer",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Katoriis_Vexed_Ring",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Stone_Bone_Incantation",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Kaiends_Jewel",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gubrunds_Jewel",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Kaiends_Belt",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Guaboarns_Belt",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gubrunds_Belt",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Fairche_Crios",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 13,
+    "Bonus2": 13,
+    "Bonus3Type": 73,
+    "Bonus3": 4,
+    "Bonus4Type": 10,
+    "Bonus4": 32,
+    "Realm": 3
+   },
+   "after": {
+    "Bonus1Type": 164,
+    "Bonus1": 4,
+    "Bonus2": 15,
+    "Bonus3Type": 3,
+    "Bonus3": 15,
+    "Bonus4Type": 2,
+    "Bonus4": 15,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "vine_covered_trident",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 5,
+    "Bonus3Type": 9,
+    "Bonus3": 7,
+    "Bonus4Type": 10,
+    "Bonus4": 48,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "Bonus6Type": 0,
+    "Bonus6": 0
+   },
+   "after": {
+    "Bonus2Type": 156,
+    "Bonus3Type": 196,
+    "Bonus3": 6,
+    "Bonus4Type": 211,
+    "Bonus4": 6,
+    "Bonus5Type": 10,
+    "Bonus5": 25,
+    "Bonus6Type": 210,
+    "Bonus6": 25
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "isea_megalodons_hide_cloak",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0
+   },
+   "after": {
+    "LevelRequirement": 50
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Chain_of_the_Taur",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ashen_Cloak",
+   "op": "update",
+   "before": {
+    "SpellID": 803850
+   },
+   "after": {
+    "SpellID": 803852
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_mid_belt_of_thunder",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0
+   },
+   "after": {
+    "LevelRequirement": 49
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "darkspire12",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 6,
+    "Bonus2Type": 13,
+    "Bonus5Type": 148,
+    "Bonus5": 4,
+    "Bonus6Type": 209,
+    "Bonus6": 6
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus2Type": 209,
+    "Bonus5Type": 13,
+    "Bonus5": 6,
+    "Bonus6Type": 148,
+    "Bonus6": 4
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "darkspire8",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 6,
+    "Bonus2Type": 19,
+    "Bonus4Type": 148,
+    "Bonus4": 4,
+    "Bonus5Type": 209,
+    "Bonus6Type": 9,
+    "Bonus6": 6
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus2Type": 209,
+    "Bonus4Type": 196,
+    "Bonus4": 6,
+    "Bonus5Type": 19,
+    "Bonus6Type": 148,
+    "Bonus6": 4
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Arcane_Ring",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Arcane_Belt",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Arcane_Beads",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 13,
+    "Bonus1": 6,
+    "Bonus2Type": 11,
+    "Bonus3Type": 156,
+    "Bonus3": 18,
+    "Bonus4Type": 209,
+    "Bonus5Type": 196,
+    "Bonus5": 4,
+    "Realm": 2
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus1": 18,
+    "Bonus2Type": 209,
+    "Bonus3Type": 11,
+    "Bonus3": 6,
+    "Bonus4Type": 196,
+    "Bonus5Type": 13,
+    "Bonus5": 6,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent Darkspire Arcane Ring",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 12,
+    "Bonus1": 6,
+    "Bonus2Type": 15,
+    "Bonus3Type": 156,
+    "Bonus3": 18,
+    "Bonus4Type": 209,
+    "Bonus5Type": 148,
+    "Bonus5": 4,
+    "Bonus6Type": 196,
+    "Bonus6": 6,
+    "Realm": 3
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus1": 18,
+    "Bonus2Type": 209,
+    "Bonus3Type": 15,
+    "Bonus3": 6,
+    "Bonus4Type": 196,
+    "Bonus5Type": 13,
+    "Bonus5": 6,
+    "Bonus6Type": 148,
+    "Bonus6": 4,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent Darkspire Arcane Belt",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent Darkspire Arcane Beads",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bracelet of Deflection",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bracer of Wonderous Alacrity",
+   "op": "update",
+   "before": {
+    "Bonus3Type": 10,
+    "Bonus3": 40,
+    "Bonus4Type": 148,
+    "Bonus4": 10,
+    "Realm": 1
+   },
+   "after": {
+    "Bonus3Type": 148,
+    "Bonus3": 10,
+    "Bonus4Type": 10,
+    "Bonus4": 20,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "bracer_of_wonderous_alacrity",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bracer_of_Dazzling_Allurement",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 8,
+    "Bonus2Type": 10,
+    "Bonus2": 24,
+    "Bonus3Type": 18,
+    "Bonus3": 6,
+    "Bonus4Type": 0,
+    "Bonus4": 0,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "Realm": 1
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus2Type": 18,
+    "Bonus2": 6,
+    "Bonus3Type": 148,
+    "Bonus3": 10,
+    "Bonus4Type": 10,
+    "Bonus4": 20,
+    "Bonus5Type": 210,
+    "Bonus5": 25,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Pikeman's_Belt",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Pikemans_Belt",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 41,
+    "Bonus2": 12,
+    "Bonus3": 12,
+    "Bonus4Type": 0,
+    "Bonus4": 0,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "Realm": 1
+   },
+   "after": {
+    "Bonus1Type": 164,
+    "Bonus2": 15,
+    "Bonus3": 15,
+    "Bonus4Type": 201,
+    "Bonus4": 2,
+    "Bonus5Type": 203,
+    "Bonus5": 3,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Belt of Coiled Destruction",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Mantle_of_the_Entombed",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Kobil`s Flawless Fiery Seal",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 49
+   },
+   "after": {
+    "LevelRequirement": 40
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Black Pearl-studded Cloak",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 2,
+    "Bonus2Type": 10,
+    "Bonus2": 40,
+    "Bonus3Type": 156,
+    "Bonus3": 15,
+    "Bonus4Type": 13,
+    "Bonus4": 6,
+    "Bonus5Type": 0,
+    "Bonus5": 0
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus2Type": 2,
+    "Bonus2": 15,
+    "Bonus3Type": 190,
+    "Bonus3": 4,
+    "Bonus4Type": 10,
+    "Bonus4": 40,
+    "Bonus5Type": 13,
+    "Bonus5": 6
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_lost_soul_signet_all",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0
+   },
+   "after": {
+    "SpellID": 803779,
+    "Charges": 10,
+    "MaxCharges": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_lost_soul_bracer_all",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0
+   },
+   "after": {
+    "SpellID": 803779,
+    "Charges": 10,
+    "MaxCharges": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "0_Demon_Bound_Choker",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 9,
+    "Bonus1": 6
+   },
+   "after": {
+    "Bonus1Type": 10,
+    "Bonus1": 60
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "0_Demon_Bound_Jewel",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 19,
+    "Bonus1": 3,
+    "Bonus3Type": 9,
+    "Bonus3": 6,
+    "Bonus4Type": 14,
+    "Bonus4": 4
+   },
+   "after": {
+    "Bonus1Type": 10,
+    "Bonus1": 60,
+    "Bonus3Type": 14,
+    "Bonus3": 4,
+    "Bonus4Type": 19,
+    "Bonus4": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "0_Demon_Bound_Wrap",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 18,
+    "Bonus1": 3,
+    "Bonus3Type": 9,
+    "Bonus3": 6,
+    "Bonus4Type": 14,
+    "Bonus4": 4
+   },
+   "after": {
+    "Bonus1Type": 10,
+    "Bonus1": 60,
+    "Bonus3Type": 14,
+    "Bonus3": 4,
+    "Bonus4Type": 17,
+    "Bonus4": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "0_Demon_Bound_Bracer",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 9,
+    "Bonus1": 3,
+    "Bonus2Type": 11,
+    "Bonus2": 3,
+    "Bonus4Type": 16,
+    "Bonus4": 4
+   },
+   "after": {
+    "Bonus1Type": 10,
+    "Bonus1": 60,
+    "Bonus2Type": 16,
+    "Bonus2": 4,
+    "Bonus4Type": 13,
+    "Bonus4": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "nfa_demonbound_bracer",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 13,
+    "Bonus1": 3,
+    "Bonus4Type": 10,
+    "Bonus4": 30
+   },
+   "after": {
+    "Bonus1Type": 10,
+    "Bonus1": 60,
+    "Bonus4Type": 13,
+    "Bonus4": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "nfa_jewel_of_the_harbinger_m",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "nfa_signet_of_the_harbinger",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 17,
+    "Bonus2": 3,
+    "Bonus3Type": 11,
+    "Bonus4Type": 18
+   },
+   "after": {
+    "Bonus2Type": 11,
+    "Bonus2": 4,
+    "Bonus3Type": 18,
+    "Bonus4Type": 17
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "nfa_ring_of_the_harbinger_a",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Fang_of_the_Dissos",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0
+   },
+   "after": {
+    "LevelRequirement": 49
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Volurgon_Wrap",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0
+   },
+   "after": {
+    "LevelRequirement": 49
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Volurgon_Locks",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0
+   },
+   "after": {
+    "LevelRequirement": 49
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Molten_Hephaestian_Belt",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0
+   },
+   "after": {
+    "LevelRequirement": 49
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Astral_Belt_of_Positive_Energy",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 809609,
+    "Charges": -1,
+    "MaxCharges": -1,
+    "SpellID1": 813793,
+    "Charges1": -1,
+    "MaxCharges1": -1,
+    "CanUseEvery": 900
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "AstralBeltofNegativeEnergy",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 809654,
+    "Charges": -1,
+    "MaxCharges": -1,
+    "SpellID1": 813793,
+    "Charges1": -1,
+    "MaxCharges1": -1,
+    "CanUseEvery": 900
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gem_of_Fantastical_Alacrity",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0
+   },
+   "after": {
+    "LevelRequirement": 49
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Cloak_of_Runic_Rapidity1",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0
+   },
+   "after": {
+    "LevelRequirement": 49
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gem_of_Fantastical_Alacrity1",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0
+   },
+   "after": {
+    "LevelRequirement": 49
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gem_of_Fantastical_Alacrity2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0
+   },
+   "after": {
+    "LevelRequirement": 49
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Cloak_of_Runic_Rapidity",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0
+   },
+   "after": {
+    "LevelRequirement": 49
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Cloak_of_Runic_Rapidity2",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 0
+   },
+   "after": {
+    "LevelRequirement": 49
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_pearlescent_pendant_all",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0
+   },
+   "after": {
+    "SpellID": 801584,
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_pearlescent_pendant_all2",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0
+   },
+   "after": {
+    "SpellID": 801584,
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_pearlescent_pendant_all3",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0
+   },
+   "after": {
+    "SpellID": 801584,
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_cape_of_legerdemain_all",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0
+   },
+   "after": {
+    "SpellID": 801584,
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_cape_of_legerdemain_all2",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0
+   },
+   "after": {
+    "SpellID": 801584,
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_cape_of_legerdemain_all3",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0
+   },
+   "after": {
+    "SpellID": 801584,
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Band_of_Eternity",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 801584,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 801589,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Band_of_Eternity1",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 801584,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 801589,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Band_of_Eternity2",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 801584,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 801589,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bracelet of Eternal Retribution",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 801589,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 801583,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Band_of_Clandestinity",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 801584,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 801589,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 600
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Cloak of Webweaver`s Silk",
+   "op": "update",
+   "before": {
+    "Bonus2": 15,
+    "Bonus3Type": 11,
+    "Bonus3": 3,
+    "Bonus5Type": 0,
+    "Bonus5": 0
+   },
+   "after": {
+    "Bonus2": 19,
+    "Bonus3Type": 203,
+    "Bonus3": 4,
+    "Bonus5Type": 11,
+    "Bonus5": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Scale-studded Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ring_of_Elemental_Conflict",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 810185,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ring_of_Elemental_Conflict2",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 810185,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_ring_of_conflicting_forces_all3",
+   "op": "update",
+   "before": {
+    "SpellID": 810181
+   },
+   "after": {
+    "SpellID": 810186
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_ring_of_essential_conflict_all",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0
+   },
+   "after": {
+    "SpellID": 810185,
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Rhetons_Shroud",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 810184,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bracer of Physical Conflict",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_ring_of_essential_conflict_all2",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0
+   },
+   "after": {
+    "SpellID": 810185,
+    "Charges": 30,
+    "MaxCharges": 30
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "md_ring_of_conflicting_forces_all",
+   "op": "update",
+   "before": {
+    "SpellID": 810186
+   },
+   "after": {
+    "SpellID": 810181
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Azuria Belt",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Cloak_of_Outcast_Dreams",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 9,
+    "Bonus2Type": 6,
+    "Bonus2": 12,
+    "Bonus3Type": 183,
+    "Bonus3": 12
+   },
+   "after": {
+    "Bonus1Type": 6,
+    "Bonus1": 12,
+    "Bonus2Type": 3,
+    "Bonus2": 9,
+    "Bonus3Type": 196,
+    "Bonus3": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Cloak_of_Outcast_Hopes",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 40,
+    "Bonus1": 3,
+    "Bonus3Type": 156,
+    "Bonus3": 12,
+    "Bonus4Type": 183,
+    "Bonus4": 12
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus1": 12,
+    "Bonus3Type": 171,
+    "Bonus3": 3,
+    "Bonus4Type": 0,
+    "Bonus4": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Grimnars_Chainlink_Sash",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus2Type": 6,
+    "Bonus3Type": 10,
+    "Bonus3": 28,
+    "Bonus4Type": 183,
+    "Bonus4": 14
+   },
+   "after": {
+    "Bonus1Type": 6,
+    "Bonus2Type": 3,
+    "Bonus3Type": 196,
+    "Bonus3": 4,
+    "Bonus4Type": 10,
+    "Bonus4": 28
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Grimnars_Spiked_Leather_Sash",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus2Type": 1,
+    "Bonus3Type": 183,
+    "Bonus3": 14,
+    "Bonus5Type": 16,
+    "Bonus5": 4
+   },
+   "after": {
+    "Bonus1Type": 1,
+    "Bonus2Type": 3,
+    "Bonus3Type": 16,
+    "Bonus3": 4,
+    "Bonus5Type": 0,
+    "Bonus5": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Grimnars_Suede_Sash",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 4,
+    "Bonus1": 12,
+    "Bonus3Type": 183,
+    "Bonus3": 14,
+    "Bonus5Type": 49,
+    "Bonus5": 2
+   },
+   "after": {
+    "Bonus1Type": 49,
+    "Bonus1": 2,
+    "Bonus3Type": 4,
+    "Bonus3": 12,
+    "Bonus5Type": 0,
+    "Bonus5": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Spore_Cloud_Necklace1",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 10,
+    "Bonus2": 32,
+    "Bonus3Type": 156,
+    "Bonus3": 15,
+    "Bonus4Type": 183,
+    "Bonus4": 4,
+    "Bonus5Type": 201,
+    "Bonus5": 4
+   },
+   "after": {
+    "Bonus2Type": 156,
+    "Bonus2": 12,
+    "Bonus3Type": 209,
+    "Bonus3": 4,
+    "Bonus4Type": 10,
+    "Bonus4": 32,
+    "Bonus5Type": 210,
+    "Bonus5": 32
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Subterrestrial_Belt",
+   "op": "update",
+   "before": {
+    "Bonus3Type": 10,
+    "Bonus3": 32,
+    "Bonus4Type": 183,
+    "Bonus5Type": 196,
+    "Bonus5": 4
+   },
+   "after": {
+    "Bonus3Type": 203,
+    "Bonus3": 4,
+    "Bonus4Type": 202,
+    "Bonus5Type": 10,
+    "Bonus5": 32
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Outcast_Half_Orc_Cord",
+   "op": "update",
+   "before": {
+    "Bonus3Type": 10,
+    "Bonus3": 32,
+    "Bonus4Type": 183,
+    "Bonus4": 12,
+    "Bonus5Type": 194,
+    "Bonus5": 3
+   },
+   "after": {
+    "Bonus3Type": 201,
+    "Bonus3": 3,
+    "Bonus4Type": 10,
+    "Bonus4": 32,
+    "Bonus5Type": 0,
+    "Bonus5": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Outcast_Half_Orc_Cloak",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 10,
+    "Bonus1": 32,
+    "Bonus3Type": 183,
+    "Bonus3": 12,
+    "Bonus4Type": 49,
+    "Bonus4": 3,
+    "Bonus5Type": 196,
+    "Bonus5": 3
+   },
+   "after": {
+    "Bonus1Type": 49,
+    "Bonus1": 3,
+    "Bonus3Type": 203,
+    "Bonus3": 3,
+    "Bonus4Type": 10,
+    "Bonus4": 32,
+    "Bonus5Type": 0,
+    "Bonus5": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Outcast_Half_Orc_Armlet",
+   "op": "update",
+   "before": {
+    "Bonus3Type": 10,
+    "Bonus3": 32,
+    "Bonus4Type": 183,
+    "Bonus4": 12,
+    "Bonus5Type": 196,
+    "Bonus5": 3
+   },
+   "after": {
+    "Bonus3Type": 203,
+    "Bonus3": 3,
+    "Bonus4Type": 10,
+    "Bonus4": 32,
+    "Bonus5Type": 0,
+    "Bonus5": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gnoll's_Bauble_of_Power",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 156,
+    "Bonus1": 15,
+    "Bonus2Type": 183,
+    "Bonus2": 20,
+    "Bonus3Type": 203,
+    "Bonus3": 5
+   },
+   "after": {
+    "Bonus1Type": 196,
+    "Bonus1": 5,
+    "Bonus2Type": 211,
+    "Bonus2": 5,
+    "Bonus3Type": 156,
+    "Bonus3": 15
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gnoll's_Locket_of_Health",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 15,
+    "Bonus2Type": 10,
+    "Bonus3Type": 183,
+    "Bonus3": 20
+   },
+   "after": {
+    "Bonus1Type": 10,
+    "Bonus1": 40,
+    "Bonus2Type": 210,
+    "Bonus3Type": 3,
+    "Bonus3": 15
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gnoll's_Cincture_of_Stealth",
+   "op": "update",
+   "before": {
+    "Bonus3Type": 183,
+    "Bonus3": 20
+   },
+   "after": {
+    "Bonus3Type": 210,
+    "Bonus3": 40
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Zenith's_Bauble_of_Acuity",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus3Type": 156,
+    "Bonus4Type": 183,
+    "Bonus4": 12,
+    "Bonus5Type": 179
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus3Type": 3,
+    "Bonus4Type": 179,
+    "Bonus4": 6,
+    "Bonus5Type": 180
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Zenith's_Trinket_of_Finesse",
+   "op": "update",
+   "before": {
+    "Bonus4Type": 183,
+    "Bonus4": 12,
+    "Bonus5Type": 179
+   },
+   "after": {
+    "Bonus4Type": 179,
+    "Bonus4": 6,
+    "Bonus5Type": 180
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Hulens_Soul_Tether",
+   "op": "update",
+   "before": {
+    "Bonus4Type": 183,
+    "Bonus4": 8
+   },
+   "after": {
+    "Bonus4Type": 0,
+    "Bonus4": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Gebbos_Loss_Lessening_Locket",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 13,
+    "Bonus2": 3,
+    "Bonus3Type": 183,
+    "Bonus3": 20,
+    "Bonus4Type": 10,
+    "Bonus4": 40,
+    "Bonus5Type": 19,
+    "Bonus5": 4
+   },
+   "after": {
+    "Bonus2Type": 10,
+    "Bonus2": 40,
+    "Bonus3Type": 203,
+    "Bonus3": 5,
+    "Bonus4Type": 19,
+    "Bonus4": 4,
+    "Bonus5Type": 13,
+    "Bonus5": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sayl`s Sturdy Belt",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Sunless_Dweller's_Cloak",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 183,
+    "Bonus2": 16,
+    "Bonus3Type": 179,
+    "Bonus4Type": 0,
+    "Bonus4": 0,
+    "Bonus5Type": 0,
+    "Bonus5": 0
+   },
+   "after": {
+    "Bonus2Type": 196,
+    "Bonus2": 4,
+    "Bonus3Type": 211,
+    "Bonus4Type": 180,
+    "Bonus4": 4,
+    "Bonus5Type": 182,
+    "Bonus5": 4
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Spore_Cloud_Gem",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 10,
+    "Bonus2": 36,
+    "Bonus3Type": 183,
+    "Bonus3": 12,
+    "Bonus4Type": 179,
+    "Bonus5Type": 197,
+    "Bonus5": 4
+   },
+   "after": {
+    "Bonus2Type": 204,
+    "Bonus2": 4,
+    "Bonus3Type": 10,
+    "Bonus3": 36,
+    "Bonus4Type": 180,
+    "Bonus5Type": 0,
+    "Bonus5": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Spore_Cloud_Necklace",
+   "op": "update",
+   "before": {
+    "LevelRequirement": 50
+   },
+   "after": {
+    "LevelRequirement": 40
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Cloak of Eternal Rest",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Grrrs_Gewgaw_of_Grievances",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus2Type": 2,
+    "Bonus3Type": 156,
+    "Bonus3": 15,
+    "Bonus4Type": 183,
+    "Bonus4": 16
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus2Type": 3,
+    "Bonus3Type": 2,
+    "Bonus3": 9,
+    "Bonus4Type": 0,
+    "Bonus4": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Jhalls_Wedding_Ring",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 9,
+    "Bonus2Type": 6,
+    "Bonus2": 12,
+    "Bonus3Type": 10,
+    "Bonus3": 32,
+    "Bonus4Type": 183,
+    "Bonus4": 16
+   },
+   "after": {
+    "Bonus1Type": 6,
+    "Bonus1": 12,
+    "Bonus2Type": 10,
+    "Bonus2": 32,
+    "Bonus3Type": 3,
+    "Bonus3": 9,
+    "Bonus4Type": 0,
+    "Bonus4": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Moriaths_Jaded_Necklace",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 9,
+    "Bonus2Type": 183,
+    "Bonus2": 12,
+    "Bonus3Type": 10,
+    "Bonus3": 32
+   },
+   "after": {
+    "Bonus1Type": 10,
+    "Bonus1": 32,
+    "Bonus2Type": 3,
+    "Bonus2": 9,
+    "Bonus3Type": 0,
+    "Bonus3": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Necklace_of_Pandemonium",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 4,
+    "Bonus1": 12,
+    "Bonus3Type": 183,
+    "Bonus3": 10,
+    "Bonus4Type": 40,
+    "Bonus4": 2,
+    "Bonus5Type": 179,
+    "Bonus5": 3
+   },
+   "after": {
+    "Bonus1Type": 40,
+    "Bonus1": 2,
+    "Bonus3Type": 4,
+    "Bonus3": 12,
+    "Bonus4Type": 180,
+    "Bonus4": 3,
+    "Bonus5Type": 0,
+    "Bonus5": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Belt_of_Pandemonium",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 3,
+    "Bonus3Type": 2,
+    "Bonus4Type": 183,
+    "Bonus4": 10,
+    "Bonus5Type": 179,
+    "Bonus5": 3
+   },
+   "after": {
+    "Bonus2Type": 2,
+    "Bonus3Type": 3,
+    "Bonus4Type": 180,
+    "Bonus4": 3,
+    "Bonus5Type": 0,
+    "Bonus5": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Necklace_of_Intricate_Designs",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 183,
+    "Bonus3Type": 14,
+    "Bonus4Type": 16,
+    "Bonus5Type": 156,
+    "Bonus5": 12
+   },
+   "after": {
+    "Bonus2Type": 156,
+    "Bonus3Type": 16,
+    "Bonus4Type": 14,
+    "Bonus5Type": 0,
+    "Bonus5": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Belt_of_Intricate_Designs",
+   "op": "update",
+   "before": {
+    "Bonus3Type": 19,
+    "Bonus4Type": 12,
+    "Bonus5Type": 183,
+    "Bonus5": 12
+   },
+   "after": {
+    "Bonus3Type": 12,
+    "Bonus4Type": 19,
+    "Bonus5Type": 0,
+    "Bonus5": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Mantle_of_Recovery",
+   "op": "update",
+   "before": {
+    "Bonus3Type": 183,
+    "Bonus3": 16
+   },
+   "after": {
+    "Bonus3Type": 0,
+    "Bonus3": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Demon_Hide_Cloak",
+   "op": "update",
+   "before": {
+    "Bonus4Type": 183,
+    "Bonus4": 8
+   },
+   "after": {
+    "Bonus4Type": 0,
+    "Bonus4": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bracer of Recolection",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 7,
+    "Bonus2Type": 10,
+    "Bonus2": 20,
+    "Bonus3Type": 192,
+    "Bonus3": 20
+   },
+   "after": {
+    "Bonus1Type": 10,
+    "Bonus1": 20,
+    "Bonus2Type": 3,
+    "Bonus2": 7,
+    "Bonus3Type": 0,
+    "Bonus3": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Aristocratic Gem",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Belt_of_Lifeless_Dreams",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus2Type": 2,
+    "Bonus4Type": 183,
+    "Bonus4": 12,
+    "Bonus5Type": 10,
+    "Bonus5": 40
+   },
+   "after": {
+    "Bonus1Type": 2,
+    "Bonus2Type": 3,
+    "Bonus4Type": 10,
+    "Bonus4": 40,
+    "Bonus5Type": 180,
+    "Bonus5": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Fallen Hero Bracer",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Fallen Champion Bracer",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Bracelet_of_Begrudging_Fealty",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus3Type": 156,
+    "Bonus4Type": 183,
+    "Bonus4": 3
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus3Type": 3,
+    "Bonus4Type": 0,
+    "Bonus4": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Miner_Klins_Forgotten_Gem",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 10,
+    "Bonus2": 32,
+    "Bonus3Type": 183,
+    "Bonus3": 14,
+    "Bonus4Type": 196,
+    "Bonus4": 5
+   },
+   "after": {
+    "Bonus2Type": 203,
+    "Bonus2": 5,
+    "Bonus3Type": 10,
+    "Bonus3": 32,
+    "Bonus4Type": 210,
+    "Bonus4": 32
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Miner_Klins_Forgotten_Ring",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 10,
+    "Bonus1": 32,
+    "Bonus2Type": 156,
+    "Bonus2": 15,
+    "Bonus3Type": 183,
+    "Bonus3": 14,
+    "Bonus4Type": 201,
+    "Bonus4": 5
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus1": 15,
+    "Bonus2Type": 209,
+    "Bonus2": 5,
+    "Bonus3Type": 10,
+    "Bonus3": 32,
+    "Bonus4Type": 210,
+    "Bonus4": 32
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Quixotic_Quarry_Bracer",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 10,
+    "Bonus2Type": 183,
+    "Bonus2": 12,
+    "Bonus3Type": 10,
+    "Bonus3": 7,
+    "Bonus4Type": 40,
+    "Bonus4": 2
+   },
+   "after": {
+    "Bonus1Type": 40,
+    "Bonus1": 2,
+    "Bonus2Type": 10,
+    "Bonus2": 7,
+    "Bonus3Type": 3,
+    "Bonus3": 10,
+    "Bonus4Type": 0,
+    "Bonus4": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Quixotic_Quarry_Ring",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 9,
+    "Bonus3Type": 183,
+    "Bonus3": 12
+   },
+   "after": {
+    "Bonus1Type": 196,
+    "Bonus1": 4,
+    "Bonus3Type": 3,
+    "Bonus3": 9
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Belum`s Runed Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Demonic Cursed Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Demonic Crusader Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Demonic Centurian Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Demonic Bishop Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Demonic Lyricist Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Demonic Chaplain Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Demonic Summoner Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Demonic_Summoner_Cloak",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 39,
+    "Bonus2Type": 27,
+    "Bonus3Type": 156,
+    "Bonus4Type": 10,
+    "Bonus4": 28,
+    "Bonus5Type": 205,
+    "Bonus5": 5,
+    "Realm": 1
+   },
+   "after": {
+    "Bonus1Type": 27,
+    "Bonus2Type": 39,
+    "Bonus3Type": 5,
+    "Bonus4Type": 205,
+    "Bonus4": 5,
+    "Bonus5Type": 10,
+    "Bonus5": 28,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Demonic Spellbinder Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Demonic Enigmatic Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 1
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Queen's_Bracer_of_Protection",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 183,
+    "Bonus1": 4,
+    "Bonus2Type": 10,
+    "Bonus2": 40,
+    "Bonus3Type": 156,
+    "Bonus3": 15,
+    "Bonus4Type": 201
+   },
+   "after": {
+    "Bonus1Type": 179,
+    "Bonus1": 5,
+    "Bonus2Type": 156,
+    "Bonus2": 15,
+    "Bonus3Type": 10,
+    "Bonus3": 40,
+    "Bonus4Type": 209
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Queen's_Bracer_of_Extension",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 10,
+    "Bonus1": 40,
+    "Bonus3Type": 183,
+    "Bonus3": 4,
+    "Bonus4Type": 147,
+    "Bonus5Type": 201,
+    "Bonus5": 5
+   },
+   "after": {
+    "Bonus1Type": 147,
+    "Bonus1": 5,
+    "Bonus3Type": 10,
+    "Bonus3": 40,
+    "Bonus4Type": 209,
+    "Bonus5Type": 0,
+    "Bonus5": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Queen's_Bracer_of_Reflex",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 15,
+    "Bonus2Type": 10,
+    "Bonus2": 40,
+    "Bonus3Type": 183,
+    "Bonus3": 4,
+    "Bonus4Type": 196
+   },
+   "after": {
+    "Bonus1Type": 184,
+    "Bonus1": 5,
+    "Bonus2Type": 3,
+    "Bonus2": 15,
+    "Bonus3Type": 10,
+    "Bonus3": 40,
+    "Bonus4Type": 203
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Queen's_Bracer_of_Evasion",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 15,
+    "Bonus2Type": 10,
+    "Bonus2": 40,
+    "Bonus3Type": 169,
+    "Bonus3": 5,
+    "Bonus4Type": 183,
+    "Bonus4": 4,
+    "Bonus5Type": 196,
+    "Bonus5": 5
+   },
+   "after": {
+    "Bonus1Type": 169,
+    "Bonus1": 5,
+    "Bonus2Type": 3,
+    "Bonus2": 15,
+    "Bonus3Type": 10,
+    "Bonus3": 40,
+    "Bonus4Type": 203,
+    "Bonus4": 5,
+    "Bonus5Type": 0,
+    "Bonus5": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Queen's_Bracer_of_Contention",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 15,
+    "Bonus2Type": 183,
+    "Bonus2": 4,
+    "Bonus4Type": 196
+   },
+   "after": {
+    "Bonus1Type": 170,
+    "Bonus1": 5,
+    "Bonus2Type": 3,
+    "Bonus2": 15,
+    "Bonus4Type": 203
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Queen's_Bracer_of_Riposte",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 40,
+    "Bonus4Type": 183,
+    "Bonus4": 4,
+    "Bonus5Type": 196,
+    "Bonus5": 5
+   },
+   "after": {
+    "Bonus1Type": 171,
+    "Bonus4Type": 203,
+    "Bonus4": 5,
+    "Bonus5Type": 0,
+    "Bonus5": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Queen's_Ring_of_Health",
+   "op": "update",
+   "before": {
+    "Bonus4Type": 183,
+    "Bonus4": 4
+   },
+   "after": {
+    "Bonus4Type": 210,
+    "Bonus4": 40
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "darkspire22",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 19,
+    "Bonus5Type": 180,
+    "Bonus6Type": 201
+   },
+   "after": {
+    "Bonus2Type": 201,
+    "Bonus5Type": 19,
+    "Bonus6Type": 148
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "darkspire11",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 6,
+    "Bonus2Type": 17,
+    "Bonus5Type": 209
+   },
+   "after": {
+    "Bonus1Type": 156,
+    "Bonus2Type": 209,
+    "Bonus5Type": 17
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Mighty_Bracer",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Mighty_Beads",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Mighty_Jewel",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Arcane_Bracer",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Arcane_Jewel",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Adroit_Ring",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Adroit_Bracer",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 17,
+    "Bonus3Type": 12,
+    "Bonus3": 6,
+    "Bonus4Type": 10,
+    "Bonus4": 32,
+    "Bonus5Type": 202,
+    "Realm": 2
+   },
+   "after": {
+    "Bonus2Type": 202,
+    "Bonus3Type": 10,
+    "Bonus3": 44,
+    "Bonus4Type": 12,
+    "Bonus4": 6,
+    "Bonus5Type": 17,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Adroit_Belt",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Adroit_Jewel",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 17,
+    "Bonus3Type": 18,
+    "Bonus3": 6,
+    "Bonus4Type": 10,
+    "Bonus4": 32,
+    "Bonus5Type": 202,
+    "Bonus6Type": 148,
+    "Bonus6": 6,
+    "Realm": 2
+   },
+   "after": {
+    "Bonus2Type": 202,
+    "Bonus3Type": 10,
+    "Bonus3": 44,
+    "Bonus4Type": 18,
+    "Bonus4": 6,
+    "Bonus5Type": 17,
+    "Bonus6Type": 210,
+    "Bonus6": 32,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Adroit_Cloak",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 19,
+    "Bonus5Type": 202,
+    "Bonus6Type": 210,
+    "Bonus6": 32,
+    "Realm": 2
+   },
+   "after": {
+    "Bonus2Type": 202,
+    "Bonus5Type": 19,
+    "Bonus6Type": 148,
+    "Bonus6": 6,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Tempered_Bracer",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Tempered_Jewel",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Villianous_Darkspire_Tempered_Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Mighty_Ring",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Mighty_Bracer",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Mighty_Beads",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Mighty_Jewel",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Mighty_Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Mercurial_Ring",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Mercurial_Bracer",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Mercurial_Beads",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Mercurial_Jewel",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Mercurial_Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent Darkspire Arcane Bracer",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent Darkspire Arcane Jewel",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Adroit_Ring",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Adroit_Bracer",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 17,
+    "Bonus3Type": 12,
+    "Bonus3": 6,
+    "Bonus4Type": 210,
+    "Bonus4": 32,
+    "Bonus5Type": 202,
+    "Bonus6Type": 10,
+    "Bonus6": 40,
+    "Realm": 3
+   },
+   "after": {
+    "Bonus2Type": 202,
+    "Bonus3Type": 10,
+    "Bonus3": 44,
+    "Bonus4Type": 12,
+    "Bonus4": 6,
+    "Bonus5Type": 17,
+    "Bonus6Type": 210,
+    "Bonus6": 32,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Adroit_Belt",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Adroit_Jewel",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Adroit_Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Tempered_Ring",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Tempered_Bracer",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Tempered_Belt",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Tempered_Jewel",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Malevolent_Darkspire_Tempered_Cloak",
+   "op": "update",
+   "before": {
+    "Realm": 3
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Worked Wormhide Wrap",
+   "op": "update",
+   "before": {
+    "Bonus1": 21,
+    "Bonus2Type": 12,
+    "Bonus3Type": 17,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1": 30,
+    "Bonus2Type": 17,
+    "Bonus3Type": 12,
+    "Bonus5Type": 191,
+    "Bonus5": 2,
+    "SpellID": 812213,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 808686,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Worked Wormhide Wrap2",
+   "op": "update",
+   "before": {
+    "Bonus1": 21,
+    "Bonus2Type": 12,
+    "Bonus3Type": 17,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1": 30,
+    "Bonus2Type": 17,
+    "Bonus3Type": 12,
+    "Bonus5Type": 191,
+    "Bonus5": 2,
+    "SpellID": 812213,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 808686,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Worked Wormhide Wrap3",
+   "op": "update",
+   "before": {
+    "Bonus1": 21,
+    "Bonus2Type": 12,
+    "Bonus3Type": 17,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "Bonus1": 30,
+    "Bonus2Type": 17,
+    "Bonus3Type": 12,
+    "Bonus5Type": 191,
+    "Bonus5": 2,
+    "SpellID": 812213,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "SpellID1": 808686,
+    "Charges1": 30,
+    "MaxCharges1": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2_sspun_ring",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2_msb_belt",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 56,
+    "Bonus3Type": 68,
+    "Bonus10Type": 1,
+    "Realm": 2
+   },
+   "after": {
+    "Bonus1Type": 168,
+    "Bonus3Type": 56,
+    "Bonus10Type": 0,
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2_botws_belt",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "2_mjon_Jewel",
+   "op": "update",
+   "before": {
+    "Realm": 2
+   },
+   "after": {
+    "Realm": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ring of the Recluse",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 15,
+    "Bonus2Type": 2,
+    "Bonus3Type": 1,
+    "Bonus4Type": 10,
+    "Bonus4": 36,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "Bonus6Type": 0,
+    "Bonus6": 0
+   },
+   "after": {
+    "Bonus1Type": 1,
+    "Bonus1": 19,
+    "Bonus2Type": 3,
+    "Bonus3Type": 4,
+    "Bonus4Type": 201,
+    "Bonus4": 4,
+    "Bonus5Type": 10,
+    "Bonus5": 44,
+    "Bonus6Type": 210,
+    "Bonus6": 44
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Shapeshifter Gem",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 3,
+    "Bonus1": 9,
+    "Bonus2Type": 18,
+    "Bonus3Type": 10,
+    "Bonus3": 40,
+    "Bonus4Type": 14,
+    "Bonus4": 6,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "Bonus6Type": 0,
+    "Bonus6": 0
+   },
+   "after": {
+    "Bonus1Type": 18,
+    "Bonus1": 7,
+    "Bonus2Type": 14,
+    "Bonus3Type": 3,
+    "Bonus3": 15,
+    "Bonus4Type": 203,
+    "Bonus4": 4,
+    "Bonus5Type": 10,
+    "Bonus5": 44,
+    "Bonus6Type": 210,
+    "Bonus6": 44
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lesser_warding_mythirian_of_essence",
+   "op": "update",
+   "before": {
+    "Bonus1": 6
+   },
+   "after": {
+    "Bonus1": 4
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Lesser_Mythirian_of_Transmigration",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 0
+   },
+   "after": {
+    "Bonus1Type": 146
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Average_warding_mythirian_of_essence",
+   "op": "update",
+   "before": {
+    "Bonus1": 12
+   },
+   "after": {
+    "Bonus1": 8
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Average_Mythirian_of_Transmigration",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 0
+   },
+   "after": {
+    "Bonus1Type": 146
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Average_mythirian_of_siphoning",
+   "op": "update",
+   "before": {
+    "Bonus1": 10
+   },
+   "after": {
+    "Bonus1": 9
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "greater_warding_mythirian_of_essence",
+   "op": "update",
+   "before": {
+    "Bonus1": 18
+   },
+   "after": {
+    "Bonus1": 12
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Greater_Mythirian_of_Transmigration",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 0
+   },
+   "after": {
+    "Bonus1Type": 146
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "greater_mythirian_of_siphoning",
+   "op": "update",
+   "before": {
+    "Bonus1": 15
+   },
+   "after": {
+    "Bonus1": 10
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Lesser_Beleaguered_Mitigation_Mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 220,
+    "Bonus1": 5
+   },
+   "after": {
+    "Bonus1Type": 0,
+    "Bonus1": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Lesser_Focal_Mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 218,
+    "Bonus1": 2
+   },
+   "after": {
+    "Bonus1Type": 0,
+    "Bonus1": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Average_mythirian_of_deflection",
+   "op": "update",
+   "before": {
+    "Bonus1": 2
+   },
+   "after": {
+    "Bonus1": 4
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Average_Beleaguered_Mitigation_Mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 220,
+    "Bonus1": 10
+   },
+   "after": {
+    "Bonus1Type": 0,
+    "Bonus1": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Average_Focal_Mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 218,
+    "Bonus1": 4
+   },
+   "after": {
+    "Bonus1Type": 0,
+    "Bonus1": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Greater_Beleaguered_Mitigation_Mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 220,
+    "Bonus1": 15
+   },
+   "after": {
+    "Bonus1Type": 0,
+    "Bonus1": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Greater_Focal_Mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 218,
+    "Bonus1": 6
+   },
+   "after": {
+    "Bonus1Type": 0,
+    "Bonus1": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Lesser_Irrepressible_Mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 176,
+    "Bonus2Type": 177,
+    "Bonus2": 2
+   },
+   "after": {
+    "Bonus1Type": 260,
+    "Bonus2Type": 0,
+    "Bonus2": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Lesser_Scathing_Mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1": 1
+   },
+   "after": {
+    "Bonus1": 2
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "lesser_protection_mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 213,
+    "Bonus1": 2,
+    "Bonus2Type": 13,
+    "Bonus2": 2,
+    "Bonus3Type": 227,
+    "Bonus3": 2,
+    "Bonus4Type": 17,
+    "Bonus4": 2,
+    "Bonus5Type": 229,
+    "Bonus5": 2,
+    "Bonus6Type": 19,
+    "Bonus6": 2
+   },
+   "after": {
+    "Bonus1Type": 261,
+    "Bonus1": 1,
+    "Bonus2Type": 0,
+    "Bonus2": 0,
+    "Bonus3Type": 0,
+    "Bonus3": 0,
+    "Bonus4Type": 0,
+    "Bonus4": 0,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "Bonus6Type": 0,
+    "Bonus6": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Lesser_Onslaught_Mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 220,
+    "Bonus1": 200
+   },
+   "after": {
+    "Bonus1Type": 0,
+    "Bonus1": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Average_Irrepressible_Mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 176,
+    "Bonus1": 3,
+    "Bonus2Type": 177,
+    "Bonus2": 3
+   },
+   "after": {
+    "Bonus1Type": 260,
+    "Bonus1": 4,
+    "Bonus2Type": 0,
+    "Bonus2": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Average_Scathing_Mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1": 1
+   },
+   "after": {
+    "Bonus1": 4
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Average_protection_mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 213,
+    "Bonus1": 4,
+    "Bonus2Type": 13,
+    "Bonus2": 4,
+    "Bonus3Type": 227,
+    "Bonus3": 4,
+    "Bonus4Type": 17,
+    "Bonus4": 4,
+    "Bonus5Type": 229,
+    "Bonus5": 4,
+    "Bonus6Type": 19,
+    "Bonus6": 4
+   },
+   "after": {
+    "Bonus1Type": 261,
+    "Bonus1": 2,
+    "Bonus2Type": 0,
+    "Bonus2": 0,
+    "Bonus3Type": 0,
+    "Bonus3": 0,
+    "Bonus4Type": 0,
+    "Bonus4": 0,
+    "Bonus5Type": 0,
+    "Bonus5": 0,
+    "Bonus6Type": 0,
+    "Bonus6": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Average_Onslaught_Mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 220,
+    "Bonus1": 400
+   },
+   "after": {
+    "Bonus1Type": 0,
+    "Bonus1": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Greater_Irrepressible_Mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 176,
+    "Bonus1": 4,
+    "Bonus2Type": 177,
+    "Bonus2": 4
+   },
+   "after": {
+    "Bonus1Type": 260,
+    "Bonus1": 5,
+    "Bonus2Type": 0,
+    "Bonus2": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Greater_Scathing_Mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1": 2
+   },
+   "after": {
+    "Bonus1": 8
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Greater_Protection_Mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 148
+   },
+   "after": {
+    "Bonus1Type": 261
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Greater_Onslaught_Mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 220,
+    "Bonus1": 600
+   },
+   "after": {
+    "Bonus1Type": 0,
+    "Bonus1": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "reinforcing_edgebender_mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 224,
+    "Bonus1": 2,
+    "Bonus2Type": 14,
+    "Bonus2": 2
+   },
+   "after": {
+    "Bonus1Type": 227,
+    "Bonus1": 4,
+    "Bonus2Type": 0,
+    "Bonus2": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "reinforcing_bodybender_mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1": 2,
+    "Bonus2Type": 11,
+    "Bonus2": 2
+   },
+   "after": {
+    "Bonus1": 4,
+    "Bonus2Type": 0,
+    "Bonus2": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "reinforcing_heatbender_mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1": 2,
+    "Bonus2Type": 15,
+    "Bonus2": 2
+   },
+   "after": {
+    "Bonus1": 4,
+    "Bonus2Type": 0,
+    "Bonus2": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "reinforcing_icebender_mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 237,
+    "Bonus1": 2,
+    "Bonus2Type": 2,
+    "Bonus2": 2
+   },
+   "after": {
+    "Bonus1Type": 222,
+    "Bonus1": 4,
+    "Bonus2Type": 0,
+    "Bonus2": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "reinforcing_matterbender_mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1": 2,
+    "Bonus2Type": 16,
+    "Bonus2": 2
+   },
+   "after": {
+    "Bonus1": 4,
+    "Bonus2Type": 0,
+    "Bonus2": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "reinforcing_spiritbender_mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1": 2,
+    "Bonus2Type": 18,
+    "Bonus2": 2
+   },
+   "after": {
+    "Bonus1": 4,
+    "Bonus2Type": 0,
+    "Bonus2": 0
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "protector's_edgebender_mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 224,
+    "Bonus1": 4,
+    "Bonus2Type": 14,
+    "Bonus2": 4
+   },
+   "after": {
+    "Bonus1Type": 17,
+    "Bonus1": 6,
+    "Bonus2Type": 227,
+    "Bonus2": 6
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Protectors_Thrustbender_Mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 229,
+    "Bonus2Type": 3
+   },
+   "after": {
+    "Bonus1Type": 19,
+    "Bonus2Type": 229
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "protector's_bodybender_mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 221,
+    "Bonus1": 4,
+    "Bonus2Type": 11,
+    "Bonus2": 4
+   },
+   "after": {
+    "Bonus1Type": 11,
+    "Bonus1": 6,
+    "Bonus2Type": 221,
+    "Bonus2": 6
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "protector's_heatbender_mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 225,
+    "Bonus1": 4,
+    "Bonus2Type": 15,
+    "Bonus2": 4
+   },
+   "after": {
+    "Bonus1Type": 15,
+    "Bonus1": 6,
+    "Bonus2Type": 225,
+    "Bonus2": 6
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "protector's_icebender_mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 237,
+    "Bonus1": 4,
+    "Bonus2Type": 2,
+    "Bonus2": 4
+   },
+   "after": {
+    "Bonus1Type": 12,
+    "Bonus1": 6,
+    "Bonus2Type": 222,
+    "Bonus2": 6
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Protectors_Energybender_Mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 224,
+    "Bonus2Type": 12
+   },
+   "after": {
+    "Bonus1Type": 14,
+    "Bonus2Type": 224
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "protector's_matterbender_mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 226,
+    "Bonus1": 4,
+    "Bonus2Type": 16,
+    "Bonus2": 4
+   },
+   "after": {
+    "Bonus1Type": 16,
+    "Bonus1": 6,
+    "Bonus2Type": 226,
+    "Bonus2": 6
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "protector's_spiritbender_mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 228,
+    "Bonus1": 4,
+    "Bonus2Type": 18,
+    "Bonus2": 4
+   },
+   "after": {
+    "Bonus1Type": 18,
+    "Bonus1": 6,
+    "Bonus2Type": 228,
+    "Bonus2": 6
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragon_hoard_mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 248,
+    "Bonus4Type": 0
+   },
+   "after": {
+    "Bonus1Type": 235,
+    "Bonus4Type": 248
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragon_power_mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 152,
+    "Bonus2Type": 151,
+    "Bonus3Type": 150
+   },
+   "after": {
+    "Bonus1Type": 259,
+    "Bonus2Type": 258,
+    "Bonus3Type": 257
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragon_focus_mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 152,
+    "Bonus4Type": 237,
+    "Bonus5Type": 236,
+    "Bonus6Type": 0,
+    "Bonus6": 0,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0
+   },
+   "after": {
+    "Bonus1Type": 259,
+    "Bonus4Type": 236,
+    "Bonus5Type": 237,
+    "Bonus6Type": 3,
+    "Bonus6": 3,
+    "Bonus7Type": 1,
+    "Bonus7": 3,
+    "Bonus8Type": 2,
+    "Bonus8": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragon_strength_mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 170,
+    "Bonus2Type": 171,
+    "Bonus3Type": 238,
+    "Bonus3": 3,
+    "Bonus4Type": 237,
+    "Bonus6Type": 180,
+    "Bonus6": 2,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0,
+    "Bonus9Type": 0,
+    "Bonus9": 0
+   },
+   "after": {
+    "Bonus1Type": 171,
+    "Bonus2Type": 170,
+    "Bonus3Type": 261,
+    "Bonus3": 2,
+    "Bonus4Type": 238,
+    "Bonus6Type": 237,
+    "Bonus6": 3,
+    "Bonus7Type": 3,
+    "Bonus7": 3,
+    "Bonus8Type": 1,
+    "Bonus8": 3,
+    "Bonus9Type": 2,
+    "Bonus9": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "dragon_intellect_mythirian",
+   "op": "update",
+   "before": {
+    "Bonus1Type": 244,
+    "Bonus2Type": 238,
+    "Bonus4Type": 218,
+    "Bonus4": 3,
+    "Bonus6Type": 199,
+    "Bonus6": 5,
+    "Bonus7Type": 0,
+    "Bonus7": 0,
+    "Bonus8Type": 0,
+    "Bonus8": 0
+   },
+   "after": {
+    "Bonus1Type": 238,
+    "Bonus2Type": 244,
+    "Bonus4Type": 199,
+    "Bonus4": 5,
+    "Bonus6Type": 3,
+    "Bonus6": 3,
+    "Bonus7Type": 156,
+    "Bonus7": 3,
+    "Bonus8Type": 2,
+    "Bonus8": 3
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Albion_Cloak_of_Might",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 812910,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Albion_Cloak_of_Magic",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 812910,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Midgard_Cloak_of_Might",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 812910,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Midgard_Cloak_of_Magic",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 812910,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Hibernian_Cloak_of_Might",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 812910,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Hibernian_Cloak_of_Magic",
+   "op": "update",
+   "before": {
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "CanUseEvery": 0
+   },
+   "after": {
+    "SpellID": 812910,
+    "Charges": 30,
+    "MaxCharges": 30,
+    "CanUseEvery": 90
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Ring of the Azure",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 12,
+    "Bonus2": 7,
+    "Bonus3Type": 18,
+    "Bonus3": 7,
+    "Bonus4Type": 10,
+    "Bonus4": 50,
+    "Bonus5Type": 15,
+    "Bonus5": 7,
+    "Bonus6Type": 156,
+    "Bonus6": 15,
+    "Bonus7Type": 210,
+    "Bonus7": 50,
+    "Bonus8Type": 209,
+    "Bonus8": 6,
+    "Bonus9Type": 202,
+    "Bonus9": 6,
+    "Bonus10Type": 198,
+    "Bonus10": 2
+   },
+   "after": {
+    "Bonus2Type": 156,
+    "Bonus2": 15,
+    "Bonus3Type": 202,
+    "Bonus3": 5,
+    "Bonus4Type": 209,
+    "Bonus4": 5,
+    "Bonus5Type": 10,
+    "Bonus5": 50,
+    "Bonus6Type": 210,
+    "Bonus6": 50,
+    "Bonus7Type": 198,
+    "Bonus7": 2,
+    "Bonus8Type": 15,
+    "Bonus8": 4,
+    "Bonus9Type": 12,
+    "Bonus9": 4,
+    "Bonus10Type": 18,
+    "Bonus10": 4
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragontooth",
+   "op": "update",
+   "before": {
+    "Bonus2Type": 12,
+    "Bonus2": 4,
+    "Bonus3Type": 18,
+    "Bonus3": 4,
+    "Bonus4Type": 10,
+    "Bonus4": 50,
+    "Bonus5Type": 15,
+    "Bonus5": 4,
+    "Bonus6Type": 156,
+    "Bonus6": 15,
+    "Bonus7Type": 209,
+    "Bonus7": 5,
+    "Bonus8Type": 202,
+    "Bonus8": 5,
+    "Bonus9Type": 198,
+    "Bonus9": 2,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus2Type": 156,
+    "Bonus2": 15,
+    "Bonus3Type": 202,
+    "Bonus3": 5,
+    "Bonus4Type": 209,
+    "Bonus4": 5,
+    "Bonus5Type": 10,
+    "Bonus5": 50,
+    "Bonus6Type": 210,
+    "Bonus6": 50,
+    "Bonus7Type": 198,
+    "Bonus7": 2,
+    "Bonus8Type": 15,
+    "Bonus8": 4,
+    "Bonus9Type": 12,
+    "Bonus9": 4,
+    "Bonus10Type": 18,
+    "Bonus10": 4
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Dragontooth Bracelet",
+   "op": "update",
+   "before": {
+    "Bonus1": 21,
+    "Bonus2Type": 12,
+    "Bonus2": 4,
+    "Bonus3Type": 18,
+    "Bonus3": 4,
+    "Bonus4Type": 10,
+    "Bonus4": 35,
+    "Bonus5Type": 15,
+    "Bonus5": 4,
+    "Bonus6Type": 163,
+    "Bonus6": 4,
+    "Bonus7Type": 148,
+    "Bonus7": 10,
+    "Bonus8Type": 210,
+    "Bonus8": 40,
+    "Bonus9Type": 196,
+    "Bonus9": 6,
+    "Bonus10Type": 0,
+    "Bonus10": 0
+   },
+   "after": {
+    "Bonus1": 15,
+    "Bonus2Type": 156,
+    "Bonus2": 15,
+    "Bonus3Type": 202,
+    "Bonus3": 5,
+    "Bonus4Type": 209,
+    "Bonus4": 5,
+    "Bonus5Type": 10,
+    "Bonus5": 50,
+    "Bonus6Type": 210,
+    "Bonus6": 50,
+    "Bonus7Type": 198,
+    "Bonus7": 2,
+    "Bonus8Type": 15,
+    "Bonus8": 4,
+    "Bonus9Type": 12,
+    "Bonus9": 4,
+    "Bonus10Type": 18,
+    "Bonus10": 4
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

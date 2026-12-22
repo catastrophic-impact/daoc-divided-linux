@@ -1,0 +1,63 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-13T20:35:54.947286+00:00",
+ "clientWorld": "bb01d5e0ea8847ce322f77ff0f61fa511cdd4b62aee99f583e39db36b54983dc",
+ "changes": [
+  {
+   "table": "LineXSpell",
+   "key": "Healer Augmentation Spec_5",
+   "op": "update",
+   "before": {
+    "LineName": "Healer Augmentation Spec"
+   },
+   "after": {
+    "LineName": "Pacification"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Healer Augmentation Spec_15",
+   "op": "update",
+   "before": {
+    "LineName": "Healer Augmentation Spec"
+   },
+   "after": {
+    "LineName": "Pacification"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Healer Augmentation Spec_25",
+   "op": "update",
+   "before": {
+    "LineName": "Healer Augmentation Spec"
+   },
+   "after": {
+    "LineName": "Pacification"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Healer Augmentation Spec_35",
+   "op": "update",
+   "before": {
+    "LineName": "Healer Augmentation Spec"
+   },
+   "after": {
+    "LineName": "Pacification"
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Healer Augmentation Spec_45",
+   "op": "update",
+   "before": {
+    "LineName": "Healer Augmentation Spec"
+   },
+   "after": {
+    "LineName": "Pacification"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

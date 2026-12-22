@@ -1,0 +1,189 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-04T23:13:50.847601+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ItemTemplate",
+   "key": "Somatic_Long_Sword_dr168_r2",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "Id_nb": "Somatic_Long_Sword_dr168_r2",
+    "TranslationId": null,
+    "Name": "Somatic Long Sword",
+    "ExamineArticle": null,
+    "MessageArticle": null,
+    "Level": 51,
+    "Durability": 50000,
+    "MaxDurability": 50000,
+    "IsNotLosingDur": 0,
+    "Condition": 50000,
+    "MaxCondition": 50000,
+    "Quality": 100,
+    "DPS_AF": 165,
+    "SPD_ABS": 33,
+    "Hand": 2,
+    "Type_Damage": 2,
+    "Object_Type": 11,
+    "Item_Type": 11,
+    "Color": 0,
+    "Emblem": 0,
+    "Effect": 0,
+    "Weight": 10,
+    "SalvageExtension": null,
+    "Model": 2034,
+    "Extension": 0,
+    "Bonus": 0,
+    "Bonus1": 0,
+    "Bonus2": 0,
+    "Bonus3": 0,
+    "Bonus4": 0,
+    "Bonus5": 10,
+    "Bonus6": 3,
+    "Bonus7": 3,
+    "Bonus8": 0,
+    "Bonus9": 0,
+    "Bonus10": 0,
+    "ExtraBonus": 0,
+    "Bonus1Type": 0,
+    "Bonus2Type": 0,
+    "Bonus3Type": 0,
+    "Bonus4Type": 0,
+    "Bonus5Type": 148,
+    "Bonus6Type": 173,
+    "Bonus7Type": 200,
+    "Bonus8Type": 0,
+    "Bonus9Type": 0,
+    "Bonus10Type": 0,
+    "ExtraBonusType": 0,
+    "CanUseEvery": 0,
+    "SpellID": 0,
+    "Charges": 0,
+    "MaxCharges": 0,
+    "SpellID1": 0,
+    "Charges1": 0,
+    "MaxCharges1": 0,
+    "ProcChance": 0,
+    "ProcSpellID": 92128,
+    "ProcSpellID1": 0,
+    "PoisonSpellID": 0,
+    "PoisonCharges": 0,
+    "PoisonMaxCharges": 0,
+    "IsPickable": 1,
+    "IsDropable": 1,
+    "CanDropAsLoot": 0,
+    "IsTradable": 0,
+    "Price": 3250000,
+    "MaxCount": 1,
+    "IsIndestructible": 0,
+    "PackSize": 1,
+    "Realm": 2,
+    "AllowedClasses": "0",
+    "Flags": 0,
+    "BonusLevel": 0,
+    "LevelRequirement": 0,
+    "PackageID": "Public_DB",
+    "Description": null,
+    "ClassType": null,
+    "SalvageYieldID": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ItemTemplate_ID": "4984bd32-1cdd-439e-bb2c-9053c1c69058"
+   }
+  },
+  {
+   "table": "CraftedItem",
+   "key": "13304",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CraftedItemID": "13304",
+    "Id_nb": "Somatic_Long_Sword_dr168_r2",
+    "CraftingLevel": 1099,
+    "CraftingSkillType": 1,
+    "MakeTemplated": 0,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "CraftedItem_ID": "13304"
+   }
+  },
+  {
+   "table": "CraftedXItem",
+   "key": "6828471f-7244-501f-b284-cb3d77c7296c",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CraftedItemId_nb": "Somatic_Long_Sword_dr168_r2",
+    "IngredientId_nb": "arcanium_exceptional_long_sword2",
+    "Count": 1,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "CraftedXItem_ID": "6828471f-7244-501f-b284-cb3d77c7296c"
+   }
+  },
+  {
+   "table": "CraftedXItem",
+   "key": "02150719-6186-538f-96b5-140609f3e4ad",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CraftedItemId_nb": "Somatic_Long_Sword_dr168_r2",
+    "IngredientId_nb": "otherworldly_ore",
+    "Count": 20,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "CraftedXItem_ID": "02150719-6186-538f-96b5-140609f3e4ad"
+   }
+  },
+  {
+   "table": "CraftedXItem",
+   "key": "ad17d533-fb8b-5b8d-b584-0d2fdf34dd62",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CraftedItemId_nb": "Somatic_Long_Sword_dr168_r2",
+    "IngredientId_nb": "pound_of_flesh",
+    "Count": 1,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "CraftedXItem_ID": "ad17d533-fb8b-5b8d-b584-0d2fdf34dd62"
+   }
+  },
+  {
+   "table": "CraftedXItem",
+   "key": "148a3aaa-356f-5c93-a6fc-1952d443748c",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CraftedItemId_nb": "Somatic_Long_Sword_dr168_r2",
+    "IngredientId_nb": "volatile_spirit_arcanium_weapon_tincture2",
+    "Count": 3,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "CraftedXItem_ID": "148a3aaa-356f-5c93-a6fc-1952d443748c"
+   }
+  },
+  {
+   "table": "CraftedXItem",
+   "key": "503bf29b-f86c-5fa8-bfe5-1e991985e6c4",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CraftedItemId_nb": "Somatic_Long_Sword_dr168_r2",
+    "IngredientId_nb": "perfect_Fiery_Essence_Jewel2",
+    "Count": 3,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "CraftedXItem_ID": "503bf29b-f86c-5fa8-bfe5-1e991985e6c4"
+   }
+  },
+  {
+   "table": "CraftedXItem",
+   "key": "278bd3b9-7c8a-5df6-810e-4d119261abc8",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CraftedItemId_nb": "Somatic_Long_Sword_dr168_r2",
+    "IngredientId_nb": "arcanium_metal_bars",
+    "Count": 40,
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "CraftedXItem_ID": "278bd3b9-7c8a-5df6-810e-4d119261abc8"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

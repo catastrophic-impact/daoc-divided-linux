@@ -91,7 +91,7 @@ namespace DOL.GS
         /// bandit camp, released there and walked into it again.
         /// </summary>
         private bool GuardMeetupWalk(GameBot bot, Vector3 destination) =>
-            GuardRoute(bot, destination, alone: true, out _, mayTurnBack: false);
+            GuardRoute(bot, destination, alone: true, out _, mayTurnBack: false, rvrTravel: true);
 
         /// <summary>
         /// A frontier march to a keep (the RvR objective's own travel), scanned for PvE monsters like a lone walk: it goes
@@ -491,39 +491,34 @@ namespace DOL.GS
         }
 
         /// <summary>
-        /// After giving up a camp because of a monster or its pack, walks out of the whole pack's reach (by a way that
-        /// passes no other monster's aggro) instead of waiting out the replan beside it
-        /// (AutonomousRouteThreatPolicy.RetreatClearance, PackRetreat). Every attempt is logged as AUTONOMOUS_ROUTE_RETREAT.
+        /// Walk out of the whole pack's reach. A route replan succeeds if already clear. A solo fight only breaks
+        /// off once we have somewhere to run, so a blocked escape leaves the bot defending itself (DR-647).
         /// </summary>
-        private const int RetreatFloorSearch = 1536;
-
-        /// <summary>True when the bot is walking away (or already clear); false when no way out was found.</summary>
         private bool BackAwayFrom(GameBot bot, IPathfindingMgr nav, Zone zone, GameNPC threat, GameNPC[] pack, int margin,
-            GameNPC[] others, float minimumRadius = 0)
+            GameNPC[] others, BotBrain soloFlee = null)
         {
             var members = new (Vector2 Position, int AggroRange)[pack.Length];
             for (int i = 0; i < pack.Length; i++)
                 members[i] = (new(pack[i].X, pack[i].Y), (pack[i].Brain as StandardMobBrain)?.AggroRange ?? 0);
             (Vector2 center, float radius) = AutonomousRouteThreatPolicy.PackRetreat(members, margin);
-            radius = Math.Max(radius, minimumRadius);
+            if (soloFlee != null)
+                radius = Math.Max(radius, AutonomousSoloFightReadiness.FleeRadius);
             Vector2 here = new(bot.X, bot.Y);
             float distance = Vector2.Distance(here, center);
             if (distance >= radius)
-                return true;
+                return soloFlee == null;
             Vector3 start = new(bot.X, bot.Y, bot.Z);
-            foreach (Vector2 candidate in AutonomousRouteThreatPolicy.RetreatCandidates(here, center, radius))
+            Span<AutonomousSoloPackPolicy.Monster> hazards = others.Length <= 32
+                ? stackalloc AutonomousSoloPackPolicy.Monster[others.Length]
+                : new AutonomousSoloPackPolicy.Monster[others.Length];
+            int count = 0;
+            foreach (GameNPC npc in others)
+                if (!pack.Contains(npc) && npc.Brain is StandardMobBrain)
+                    hazards[count++] = Monster(npc);
+            if (AutonomousRetreatNavigation.FindFloor(nav, zone, start, center, radius, hazards[..count], margin,
+                    soloFlee != null) is { } floor)
             {
-                if (others.Any(npc => !pack.Contains(npc) && npc.Brain is StandardMobBrain mob &&
-                                      AutonomousRouteThreatPolicy.DistanceToSegment(here, candidate, new(npc.X, npc.Y)) <
-                                      mob.AggroRange + margin))
-                    continue;
-                // The point is 1,000-1,600 units off, so its floor can be a hillside above or below the bot. The local floor
-                // check (128 up) failed every uphill point: 2,506 of 10,882 retreats on 2026-10-29 found no way out, most
-                // in Gripklosa Mountains and Vigilant Rock, and those bots died three times as often as the ones that left.
-                Vector3? found = nav.GetClosestPoint(zone, new(candidate.X, candidate.Y, bot.Z), 64, 64, RetreatFloorSearch, nav.DefaultFilters);
-                if (found is not { } floor || Vector2.DistanceSquared(new(floor.X, floor.Y), candidate) > 96 * 96 ||
-                    !AutonomousZoneItinerary.HasCompleteCorridor(nav, zone, start, floor))
-                    continue;
+                soloFlee?.PrepareForTankPull();
                 bot.PathTo(floor, bot.MaxSpeed);
                 // The next plan starts once the bot is clear (the usual replan wait is longer than the walk).
                 float walkDistance = Vector2.Distance(here, new(floor.X, floor.Y));

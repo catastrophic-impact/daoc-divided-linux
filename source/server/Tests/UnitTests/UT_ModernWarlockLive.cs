@@ -64,6 +64,19 @@ namespace DOL.UnitTests
         }
 
         [Test]
+        public void AFearedPetIsNotWalkedBackByItsOwnBrain()
+        {
+            var pet = New(); pet.SetOwnBrain(new ControlledMobBrain(New()));
+            Assert.That(WarlockPetFearEffect.IsFleeing(pet), Is.False);
+            var fear = (WarlockPetFearEffect)ECSGameEffectFactory.Create(new(pet, 5000, 1),
+                static (in ECSGameEffectInitParams i) => new WarlockPetFearEffect(i, null));
+            pet.effectListComponent.BeginTick();
+            Assert.That(WarlockPetFearEffect.IsFleeing(pet), Is.True, "ControlledMobBrain.Think rests while the fear runs");
+            fear.End(); pet.effectListComponent.BeginTick();
+            Assert.That(WarlockPetFearEffect.IsFleeing(pet), Is.False, "and follows its owner again after it");
+        }
+
+        [Test]
         public void SecondaryTooltipsExplainThePrimerCostAndPrimersShowTheirRank()
         {
             var line = new SpellLine("Cursing Spec", "Cursing Spec", "Cursing Spec", true);

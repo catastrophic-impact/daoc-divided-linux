@@ -169,13 +169,45 @@ namespace DOL.GS
             {
                 lock (_moneyLock)
                 {
+                    // Port of OpenDAoC-Core e540603f9 (Living Server #562, 930ffa0a39; adapted: we have no
+                    // ConsignmentState): never throw here when the merchant's money row is gone. Callers that move a
+                    // player's money check HasMoneyRecord first.
+                    DbHouseConsignmentMerchant merchant = LoadMoneyRecord();
+
+                    if (merchant == null)
+                    {
+                        if (log.IsErrorEnabled)
+                            log.Error($"CM: Can't save money for the consignment merchant on lot {HouseNumber}: no {nameof(DbHouseConsignmentMerchant)} row. Money kept at {_money}, not {value}.");
+
+                        return;
+                    }
+
                     _money = value;
-                    DbHouseConsignmentMerchant merchant = DOLDB<DbHouseConsignmentMerchant>.SelectObject(DB.Column("HouseNumber").IsEqualTo(HouseNumber));
                     merchant.Money = _money;
                     GameServer.Database.SaveObject(merchant);
                 }
             }
         }
+
+        /// <summary>The merchant's money row (DbHouseConsignmentMerchant), or null when it can't be found.</summary>
+        protected virtual DbHouseConsignmentMerchant LoadMoneyRecord()
+        {
+            return DOLDB<DbHouseConsignmentMerchant>.SelectObject(DB.Column("HouseNumber").IsEqualTo(HouseNumber));
+        }
+
+        /// <summary>
+        /// True when the merchant's money can be saved. Buying and withdrawing check it before any money moves,
+        /// so a missing row can't take a buyer's money without paying the seller.
+        /// </summary>
+        public virtual bool HasMoneyRecord()
+        {
+            lock (_moneyLock)
+            {
+                return LoadMoneyRecord() != null;
+            }
+        }
+
+        public const string MONEY_RECORD_MISSING_MESSAGE = "Merchant data could not be loaded. Please try removing and re-adding the merchant.";
 
         /// <summary>
         /// Checks if the Player is allowed to move an item.
@@ -451,6 +483,13 @@ namespace DOL.GS
                 {
                     ChatUtil.SendErrorMessage(player, "I can't find the item you want to purchase!");
                     log.Error($"{player.Name}:{player.Client.Account} tried to purchase an item from slot {(int) fromClientSlot} for consignment merchant on lot {HouseNumber} and the item does not exist.");
+                    return;
+                }
+
+                // Port of OpenDAoC-Core e540603f9: check the money row before taking the buyer's money.
+                if (!HasMoneyRecord())
+                {
+                    ChatUtil.SendErrorMessage(player, MONEY_RECORD_MISSING_MESSAGE);
                     return;
                 }
 

@@ -1,8 +1,8 @@
 # Upstream
 
-Merged-upstream: a0555cd433c10d813f17128474543917b5e29939
+Merged-upstream: 67280e9bd69f474c182c8f03b8c1ab1c594c87e2
 
-- DividedRealms: https://github.com/rambodolphin13/DividedRealms, snapshot `e7155da` (2026-10-30, 0.38-dev7), merged up to `a0555cd` (2026-11-11, DR-dev-0.1g, Catacombs and Crafting).
+- DividedRealms: https://github.com/rambodolphin13/DividedRealms, snapshot `e7155da` (2026-10-30, 0.38-dev7), merged up to `67280e9` (2026-12-18, DR-dev-0.1p).
   Upstream history is squashed, so ours is separate from theirs and `git merge` does not work; use `tools/sync-upstream.sh` (below).
 - Removed from the snapshot: `source/new-client/` only (World Workshop editor kept).
 - Lineage: OpenDAoC -> OfflineDAoC (shadowofze) -> DividedRealms.

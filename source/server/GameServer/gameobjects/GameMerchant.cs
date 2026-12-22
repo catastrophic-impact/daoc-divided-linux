@@ -364,11 +364,16 @@ namespace DOL.GS
 		{
 			base.LoadTemplate(template);
 
-			if (template != null && string.IsNullOrEmpty(template.ItemsListTemplateID) == false)
+			// DR-625: a list on the Mob row wins over the template's. LoadFromDatabase sets it after this call, and a
+			// respawn calls LoadTemplate again, which used to swap the row's list back to the template's.
+			if (template != null && string.IsNullOrEmpty(template.ItemsListTemplateID) == false && !_itemsListFromRow)
 			{
 				TradeItems = new MerchantTradeItems(template.ItemsListTemplateID);
 			}
 		}
+
+		/// <summary>True when the Mob row this merchant was loaded from names its own item list.</summary>
+		private bool _itemsListFromRow;
 		#endregion NPCTemplate
 
 		#region Database
@@ -379,6 +384,7 @@ namespace DOL.GS
 		/// <param name="merchantobject">The merchant DB object</param>
 		public override void LoadFromDatabase(DataObject merchantobject)
 		{
+			_itemsListFromRow = merchantobject is DbMob row && !string.IsNullOrEmpty(row.ItemsListTemplateID);
 			base.LoadFromDatabase(merchantobject);
 			if (!(merchantobject is DbMob)) return;
 			DbMob merchant = (DbMob)merchantobject;

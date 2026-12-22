@@ -42,6 +42,16 @@ namespace DOL.GS.Spells
 		public eCastState CastState { get; private set; }
 		public bool HasLos { get; set; } // Modified by CastingComponent during LoS checks.
 		protected double DistanceFallOff { get; private set; }
+
+		/// <summary>
+		/// The centre of a ground-target (Area) spell: the caster's ground target, unless <see cref="PinAreaCenter"/> fixed it.
+		/// DR-619: a delayed ground blast pins the spot where the cast ended, so moving the ground target during the delay
+		/// does not move the blast.
+		/// </summary>
+		public Point3D AreaCenter => _pinnedAreaCenter ?? Caster.GroundTarget;
+		private Point3D _pinnedAreaCenter;
+
+		protected void PinAreaCenter(Point3D point) => _pinnedAreaCenter = point;
 		protected double ModernConcentrationFactor { get; private set; } = 1.0;
         protected double CasterEffectiveness { get; private set; } = 1.0; // Needs to default to 1 since some spell handlers override `StartSpell`, preventing it from being set.
 		protected virtual bool IsDualComponentSpell => false; // Dual component spells have a higher chance to be resisted.
@@ -410,6 +420,17 @@ namespace DOL.GS.Spells
 		{
 			return CheckBeginCast(selectedTarget, false);
 		}
+
+		/// <summary>
+		/// The target a cast is checked against. A player's cast is queued with no target on purpose (the target is the
+		/// one at cast time, not at queue time: GamePlayer.CastSpell), so CheckBeginCast used to be called with null and
+		/// only the base method went on to read the player's current target. Handlers that look at their selectedTarget
+		/// before calling base then refused every player cast: Cure Root "You cannot use this on yourself", Power
+		/// Transfer in silence, Shadow Step, Ally Stealth, Crowd Control Guard, Siege Shot and others (class test
+		/// 2026-11-12, DR-280/283/284/285/299). Bots and pets pass their target and were not affected.
+		/// </summary>
+		public static GameLiving SelectedTargetAtCastTime(GameLiving caster, GameLiving queuedTarget) =>
+			queuedTarget ?? (caster is GamePlayer player ? player.TargetObject as GameLiving : null);
 
 		/// <summary>
 		/// All checks before any casting begins
@@ -1158,7 +1179,7 @@ namespace DOL.GS.Spells
 				{
 					BotTesterLog.CastStarted(this);
 					RefuseReason = null;
-					if (CheckBeginCast(Target))
+					if (CheckBeginCast(SelectedTargetAtCastTime(Caster, Target)))
 					{
 						_castStartTick = GameLoop.GameLoopTime;
 
@@ -1624,7 +1645,7 @@ namespace DOL.GS.Spells
 						list.Add(Caster);
 					else if (modifiedRadius > 0)
 					{
-						foreach (GamePlayer player in WorldMgr.GetPlayersCloseToSpot(Caster.CurrentRegionID, Caster.GroundTarget, modifiedRadius))
+						foreach (GamePlayer player in WorldMgr.GetPlayersCloseToSpot(Caster.CurrentRegionID, AreaCenter, modifiedRadius))
 						{
 							if (GameServer.ServerRules.IsAllowedToAttack(Caster, player, true))
 							{
@@ -1644,7 +1665,7 @@ namespace DOL.GS.Spells
 							}
 						}
 
-						foreach (GameNPC npc in WorldMgr.GetNPCsCloseToSpot(Caster.CurrentRegionID, Caster.GroundTarget, modifiedRadius))
+						foreach (GameNPC npc in WorldMgr.GetNPCsCloseToSpot(Caster.CurrentRegionID, AreaCenter, modifiedRadius))
 						{
 							if (npc is GameStorm)
 								list.Add(npc);
@@ -2087,8 +2108,20 @@ namespace DOL.GS.Spells
 			if (Caster is GameNPC npc)
 				spell = npc.GetScaledSpell(spell);
 
-			ISpellHandler spellHandler = ScriptMgr.CreateSpellHandler(m_caster, spell, SkillBase.GetSpellLine(GlobalSpellsLines.Reserved_Spells));
+			ISpellHandler spellHandler = ScriptMgr.CreateSpellHandler(m_caster, spell, SubSpellLine(m_spellLine));
 			spellHandler.StartSpell(target);
+		}
+
+		/// <summary>
+		/// Line a sub spell is cast on. Potion and item sub spells keep their parent's line, so stat buffs land at full value
+		/// (SingleStatBuff gives those lines effectiveness 1.0); on Reserved_Spells they fell to the 0.75 spec floor
+		/// (Draught of Courage / Superior Courage / Heroism, crafting pass 2026-11-17).
+		/// </summary>
+		public static SpellLine SubSpellLine(SpellLine parent)
+		{
+			return parent?.KeyName is GlobalSpellsLines.Potions_Effects or GlobalSpellsLines.Item_Effects
+				? parent
+				: SkillBase.GetSpellLine(GlobalSpellsLines.Reserved_Spells);
 		}
 
 		/// <summary>
@@ -2260,7 +2293,7 @@ namespace DOL.GS.Spells
 				else
 				{
 					if (Spell.Target == eSpellTarget.AREA)
-						DistanceFallOff = CalculateDistanceFallOff(targetInList.GetDistanceTo(Caster.GroundTarget), Spell.Radius);
+						DistanceFallOff = CalculateDistanceFallOff(targetInList.GetDistanceTo(AreaCenter), Spell.Radius);
 					else if (Spell.Target == eSpellTarget.CONE)
 						DistanceFallOff = CalculateDistanceFallOff(targetInList.GetDistanceTo(Caster), Spell.CalculateEffectiveRange(Caster));
 					else

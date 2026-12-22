@@ -1,0 +1,158 @@
+[
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 76115
+  },
+  "set": {
+   "CastTime": 2.0,
+   "Pulse": 1,
+   "Frequency": 20,
+   "Duration": 2,
+   "RecastDelay": 0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 76116
+  },
+  "set": {
+   "CastTime": 2.0,
+   "Pulse": 1,
+   "Frequency": 20,
+   "Duration": 2,
+   "RecastDelay": 0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 76117
+  },
+  "set": {
+   "CastTime": 2.0,
+   "Pulse": 1,
+   "Frequency": 20,
+   "Duration": 2,
+   "RecastDelay": 0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 76118
+  },
+  "set": {
+   "CastTime": 2.0,
+   "Pulse": 1,
+   "Frequency": 20,
+   "Duration": 2,
+   "RecastDelay": 0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 76222
+  },
+  "set": {
+   "CastTime": 2.0,
+   "Pulse": 1,
+   "Frequency": 20,
+   "Duration": 2,
+   "RecastDelay": 0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 76223
+  },
+  "set": {
+   "CastTime": 2.0,
+   "Pulse": 1,
+   "Frequency": 20,
+   "Duration": 2,
+   "RecastDelay": 0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 76224
+  },
+  "set": {
+   "CastTime": 2.0,
+   "Pulse": 1,
+   "Frequency": 20,
+   "Duration": 2,
+   "RecastDelay": 0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 76225
+  },
+  "set": {
+   "CastTime": 2.0,
+   "Pulse": 1,
+   "Frequency": 20,
+   "Duration": 2,
+   "RecastDelay": 0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 76322
+  },
+  "set": {
+   "CastTime": 2.0,
+   "Pulse": 1,
+   "Frequency": 20,
+   "Duration": 2,
+   "RecastDelay": 0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 76323
+  },
+  "set": {
+   "CastTime": 2.0,
+   "Pulse": 1,
+   "Frequency": 20,
+   "Duration": 2,
+   "RecastDelay": 0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 76324
+  },
+  "set": {
+   "CastTime": 2.0,
+   "Pulse": 1,
+   "Frequency": 20,
+   "Duration": 2,
+   "RecastDelay": 0
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 76325
+  },
+  "set": {
+   "CastTime": 2.0,
+   "Pulse": 1,
+   "Frequency": 20,
+   "Duration": 2,
+   "RecastDelay": 0
+  }
+ }
+]

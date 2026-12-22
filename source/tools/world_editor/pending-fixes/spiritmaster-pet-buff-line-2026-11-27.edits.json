@@ -1,0 +1,273 @@
+[
+ {
+  "table": "SpellLine",
+  "insert": {
+   "SpellLineID": 1793,
+   "KeyName": "Spirit Empowerment",
+   "Name": "Spirit Empowerment",
+   "Spec": "Summoning",
+   "IsBaseLine": 0,
+   "ClassIDHint": 0
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2859
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2860
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2861
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2862
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2863
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2864
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2865
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2866
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2867
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2868
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2869
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2870
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2871
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2872
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2873
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2883
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2884
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2885
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2886
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2887
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2888
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2889
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2893
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2894
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2881
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "where": {
+   "LineName": "Spirit Enhancement",
+   "SpellID": 2882
+  },
+  "set": {
+   "LineName": "Spirit Empowerment"
+  }
+ }
+]

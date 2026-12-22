@@ -1,0 +1,170 @@
+{
+ "zone": "The Shaman's Inner Sanctum",
+ "floor_points": 601,
+ "spots": 98,
+ "spawns": 17,
+ "bosses": [
+  "High Shaman Arteg"
+ ],
+ "unplaced": [
+  "Ursine Dweller",
+  "Ursine Patrol"
+ ],
+ "deepest_walk": 12944,
+ "spawn_list": [
+  {
+   "name": "Rock Golem",
+   "at": [
+    31296,
+    30528,
+    15844
+   ],
+   "walk": 338
+  },
+  {
+   "name": "Rock Golem",
+   "at": [
+    31872,
+    32277,
+    16009
+   ],
+   "walk": 2528
+  },
+  {
+   "name": "Rock Golem",
+   "at": [
+    31874,
+    33033,
+    16010
+   ],
+   "walk": 3283
+  },
+  {
+   "name": "Rock Golem",
+   "at": [
+    32832,
+    33024,
+    16006
+   ],
+   "walk": 3589
+  },
+  {
+   "name": "Arachnid",
+   "at": [
+    32640,
+    33408,
+    16005
+   ],
+   "walk": 3936
+  },
+  {
+   "name": "Arachnid",
+   "at": [
+    33408,
+    31488,
+    16035
+   ],
+   "walk": 4314
+  },
+  {
+   "name": "Arachnid",
+   "at": [
+    29760,
+    32448,
+    16007
+   ],
+   "walk": 4655
+  },
+  {
+   "name": "Arachnid",
+   "at": [
+    33984,
+    30912,
+    15966
+   ],
+   "walk": 5018
+  },
+  {
+   "name": "Ursine Shaman",
+   "at": [
+    34176,
+    30528,
+    15900
+   ],
+   "walk": 5436
+  },
+  {
+   "name": "Ursine Shaman",
+   "at": [
+    33408,
+    30528,
+    15641
+   ],
+   "walk": 5824
+  },
+  {
+   "name": "Ursine Shaman",
+   "at": [
+    34368,
+    31488,
+    15494
+   ],
+   "walk": 6363
+  },
+  {
+   "name": "Ursine Shaman",
+   "at": [
+    28225,
+    34568,
+    16013
+   ],
+   "walk": 7471
+  },
+  {
+   "name": "Ursine Sorcerer",
+   "at": [
+    27115,
+    34108,
+    16004
+   ],
+   "walk": 8809
+  },
+  {
+   "name": "Ursine Sorcerer",
+   "at": [
+    27456,
+    35904,
+    16008
+   ],
+   "walk": 9306
+  },
+  {
+   "name": "Ursine Sorcerer",
+   "at": [
+    24960,
+    34176,
+    15951
+   ],
+   "walk": 10803
+  },
+  {
+   "name": "Ursine Sorcerer",
+   "at": [
+    24657,
+    33864,
+    16001
+   ],
+   "walk": 11197
+  },
+  {
+   "name": "High Shaman Arteg",
+   "named": true,
+   "at": [
+    24178,
+    32256,
+    16260
+   ],
+   "walk": 12944
+  }
+ ]
+}

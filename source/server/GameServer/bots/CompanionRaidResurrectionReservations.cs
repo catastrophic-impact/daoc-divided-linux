@@ -53,6 +53,14 @@ namespace DOL.GS
             }
         }
 
+        // For choosing among casualties only. TryReserve makes the final decision under the same lock.
+        public bool HeldByOther(T caster, T corpse, long now)
+        {
+            lock (_sync)
+                return _reservations.Exists(entry => entry.Expires > now &&
+                    ReferenceEquals(entry.Corpse, corpse) && !ReferenceEquals(entry.Caster, caster));
+        }
+
         public void ReleaseCaster(T caster)
         {
             lock (_sync)

@@ -1,0 +1,74 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-28T13:33:29.637533+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ItemTemplate",
+   "key": "Chitinous_Joint",
+   "op": "update",
+   "before": {
+    "Item_Type": 24
+   },
+   "after": {
+    "Item_Type": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "cq_hib_bracer_of_valor_hib",
+   "op": "update",
+   "before": {
+    "Item_Type": 32
+   },
+   "after": {
+    "Item_Type": 33
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Rhodons_Bane",
+   "op": "update",
+   "before": {
+    "Item_Type": 26
+   },
+   "after": {
+    "Item_Type": 24
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Miner_Klins_Forgotten_Gem",
+   "op": "update",
+   "before": {
+    "Item_Type": 29
+   },
+   "after": {
+    "Item_Type": 24
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Chain_of_Cerberus",
+   "op": "update",
+   "before": {
+    "Item_Type": 29
+   },
+   "after": {
+    "Item_Type": 32
+   }
+  },
+  {
+   "table": "ItemTemplate",
+   "key": "Crackling_Ebony_Sunderer",
+   "op": "update",
+   "before": {
+    "DPS_AF": 15
+   },
+   "after": {
+    "DPS_AF": 153
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

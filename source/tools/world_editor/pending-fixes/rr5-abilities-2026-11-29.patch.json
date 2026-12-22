@@ -1,0 +1,85 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-29T17:04:09.039499+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Ability",
+   "key": 411,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "AbilityID": 411,
+    "KeyName": "Protection of the Underhill",
+    "Name": "Protection of the Underhill",
+    "InternalID": 3052,
+    "Description": "A 2000-point ablative on you that absorbs 50% of melee and magic damage, for 3 minutes or until used up. Needs a living pet. 10-minute reuse.",
+    "IconID": 3063,
+    "Implementation": "DOL.GS.RealmAbilities.ModernProtectionOfTheUnderhill",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 412,
+   "op": "insert",
+   "before": {},
+   "after": {
+    "AbilityID": 412,
+    "KeyName": "Nature's Bellow",
+    "Name": "Nature's Bellow",
+    "InternalID": 3053,
+    "Description": "Every enemy pet within 500 flees in terror for 30 seconds. Cannot be resisted. 5-minute reuse.",
+    "IconID": 2602,
+    "Implementation": "DOL.GS.RealmAbilities.ModernNaturesBellow",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00"
+   }
+  },
+  {
+   "table": "Ability",
+   "key": 150,
+   "op": "update",
+   "before": {
+    "Description": "Allows the Savage to fire all savagery buffs for a single round without paying any hit point penalty."
+   },
+   "after": {
+    "Description": "Instantly activates all of your trained Savagery abilities without their health cost. 10-minute reuse."
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "modern-rr5-41",
+   "op": "update",
+   "before": {
+    "AbilityKey": "Frenzy of the Underhill"
+   },
+   "after": {
+    "AbilityKey": "Protection of the Underhill"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "modern-rr5-46",
+   "op": "update",
+   "before": {
+    "AbilityKey": "Fury of Nature"
+   },
+   "after": {
+    "AbilityKey": "Nature's Bellow"
+   }
+  },
+  {
+   "table": "ClassXRealmAbility_Atlas",
+   "key": "modern-rr5-32",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "CharClass": 32,
+    "AbilityKey": "Blissful Ignorance",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ClassXRealmAbility_Atlas_ID": "modern-rr5-32"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

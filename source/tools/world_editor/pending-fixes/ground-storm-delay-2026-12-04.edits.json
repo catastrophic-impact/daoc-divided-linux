@@ -1,0 +1,122 @@
+[
+ {
+  "table": "SpellXCustomValues",
+  "key": 619001,
+  "insert": {
+   "SpellID": 81,
+   "KeyName": "ImpactDelayMs",
+   "Value": "550",
+   "CustomParamID": 619001
+  }
+ },
+ {
+  "table": "SpellXCustomValues",
+  "key": 619002,
+  "insert": {
+   "SpellID": 82,
+   "KeyName": "ImpactDelayMs",
+   "Value": "550",
+   "CustomParamID": 619002
+  }
+ },
+ {
+  "table": "SpellXCustomValues",
+  "key": 619003,
+  "insert": {
+   "SpellID": 83,
+   "KeyName": "ImpactDelayMs",
+   "Value": "550",
+   "CustomParamID": 619003
+  }
+ },
+ {
+  "table": "SpellXCustomValues",
+  "key": 619004,
+  "insert": {
+   "SpellID": 84,
+   "KeyName": "ImpactDelayMs",
+   "Value": "550",
+   "CustomParamID": 619004
+  }
+ },
+ {
+  "table": "SpellXCustomValues",
+  "key": 619005,
+  "insert": {
+   "SpellID": 4591,
+   "KeyName": "ImpactDelayMs",
+   "Value": "550",
+   "CustomParamID": 619005
+  }
+ },
+ {
+  "table": "SpellXCustomValues",
+  "key": 619006,
+  "insert": {
+   "SpellID": 4592,
+   "KeyName": "ImpactDelayMs",
+   "Value": "550",
+   "CustomParamID": 619006
+  }
+ },
+ {
+  "table": "SpellXCustomValues",
+  "key": 619007,
+  "insert": {
+   "SpellID": 4593,
+   "KeyName": "ImpactDelayMs",
+   "Value": "550",
+   "CustomParamID": 619007
+  }
+ },
+ {
+  "table": "SpellXCustomValues",
+  "key": 619008,
+  "insert": {
+   "SpellID": 4594,
+   "KeyName": "ImpactDelayMs",
+   "Value": "550",
+   "CustomParamID": 619008
+  }
+ },
+ {
+  "table": "SpellXCustomValues",
+  "key": 619009,
+  "insert": {
+   "SpellID": 2991,
+   "KeyName": "ImpactDelayMs",
+   "Value": "550",
+   "CustomParamID": 619009
+  }
+ },
+ {
+  "table": "SpellXCustomValues",
+  "key": 619010,
+  "insert": {
+   "SpellID": 2992,
+   "KeyName": "ImpactDelayMs",
+   "Value": "550",
+   "CustomParamID": 619010
+  }
+ },
+ {
+  "table": "SpellXCustomValues",
+  "key": 619011,
+  "insert": {
+   "SpellID": 2993,
+   "KeyName": "ImpactDelayMs",
+   "Value": "550",
+   "CustomParamID": 619011
+  }
+ },
+ {
+  "table": "SpellXCustomValues",
+  "key": 619012,
+  "insert": {
+   "SpellID": 2994,
+   "KeyName": "ImpactDelayMs",
+   "Value": "550",
+   "CustomParamID": 619012
+  }
+ }
+]

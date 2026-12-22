@@ -141,9 +141,18 @@ public static partial class AutonomousBotGroupCoordinator
         public long? NoCampSinceTick { get; set; }
         // When the party entered "Choosing group target" with no camp (0 = not waiting). See TargetChoiceDeadlineMilliseconds.
         public long ChoosingTargetSinceTick { get; set; }
+        // DR-439: when a started PvE task last had no group fight (0 = fighting or not started), and when its pull gate
+        // was last logged. See ShouldLogPullGate.
+        public long NoGroupFightSinceTick { get; set; }
+        public long PullGateLoggedTick { get; set; }
+        // DR-537: when a started RvR warband's leader was last free to start a fight (0 = free, fighting or not
+        // started). See HasRvrHoldTimedOut.
+        public long RvrHeldSinceTick { get; set; }
         public AutonomousGroupRecoveryState Recovery { get; } = new();
         public bool RecoveryRendezvousChosen { get; set; }
         public long NextRecoveryReadinessTick { get; set; }
+        /// <summary>When the current regroup episode started (DR-618 safety net).</summary>
+        public long RegroupStartedTick { get; set; }
         public int LockedSize { get; set; }
         public ushort RendezvousRegion { get; set; }
         public AutonomousRendezvousAttendance Attendance { get; } = new();
@@ -180,6 +189,9 @@ public static partial class AutonomousBotGroupCoordinator
         // Bot-led groups (AutonomousBotGroupCoordinator.BotLed.cs): the real player this party hosts, never its leader.
         public GamePlayer HostedPlayer { get; set; }
         public BotPveGroupRole PlayerRole { get; set; }
+        // Why the party is letting the hosted player go (an AFK or linkdead let-go), read by the removal handler; null for a
+        // player who left on their own.
+        public string LetGoReason { get; set; }
         public BotLedGroups.FollowState Follow { get; set; }
         public Vector3 PlayerLastPosition { get; set; }
         // When the hosted player was first seen out of the world (a zone or region change, a /jump), or 0.
@@ -229,6 +241,10 @@ public static partial class AutonomousBotGroupCoordinator
             using (AiProfile.Scope(AiSystem.PulseEpicSpecialForces))
                 AutonomousEpicSpecialForces.Pulse(now);
             AiTurnStallMonitor.EndSerial("EpicSpecialForces.Pulse", step);
+            step = AiTurnStallMonitor.SerialStart();
+            using (AiProfile.Scope(AiSystem.PulsePlayerEvents))
+                PlayerEventArmy.Pulse(now);
+            AiTurnStallMonitor.EndSerial("PlayerEventArmy.Pulse", step);
             step = AiTurnStallMonitor.SerialStart();
             using (AiProfile.Scope(AiSystem.PulseRvrDefense))
                 AutonomousRvrEventLayer.PulseDefense(now);
@@ -356,6 +372,8 @@ public static partial class AutonomousBotGroupCoordinator
             if (!UpdateSession(session, members))
                 return null;
             members = BotMembers(session.Group);
+            // True 1.65 (veteran review M11): the role-aware layout follows camp, member and role changes
+            RefreshRoleFormation(session, members);
             if (bot.Group != session.Group || members.Length == 0)
                 return null;
             return BuildDirective(session, members);
@@ -793,10 +811,14 @@ public static partial class AutonomousBotGroupCoordinator
         if (BotLedGroups.ViewOf(directive.Leader.Group)?.HoldsPace == true)
             return false;
         long now = GameLoop.GameLoopTime;
+        // A PvE party's member in another region, or one not getting closer, holds it at most 10 minutes
+        // (AutonomousGroupMemberStall.LongHoldMilliseconds; owner's PC 2026-11-15, build 1dc66b6).
+        bool boundedHold = directive.ObjectiveKind == eAutonomousObjectiveKind.GroupPve;
         return BotMembers(directive.Leader.Group).Where(member => member.IsAlive)
-            .All(member => member.CurrentRegionID == directive.Leader.CurrentRegionID &&
-                (member.GetDistanceTo(directive.Leader) is var distance && distance <= CohesionRadius ||
-                 AutonomousGroupMemberStall.Release(member, directive.Leader, distance, CohesionRadius, now)));
+            .All(member => member.CurrentRegionID == directive.Leader.CurrentRegionID
+                ? member.GetDistanceTo(directive.Leader) is var distance && distance <= CohesionRadius ||
+                  AutonomousGroupMemberStall.Release(member, directive.Leader, distance, CohesionRadius, now, boundedHold)
+                : boundedHold && AutonomousGroupMemberStall.ReleaseFromOtherRegion(member, directive.Leader, now));
     }
 
     /// <summary>How far the farthest living member trails the leader; MaxValue when one is in another region.</summary>
@@ -808,13 +830,20 @@ public static partial class AutonomousBotGroupCoordinator
         if (BotLedGroups.ViewOf(leader.Group)?.HoldsPace == true) return float.MaxValue;
         float farthest = 0;
         long now = GameLoop.GameLoopTime;
+        bool boundedHold = directive.ObjectiveKind == eAutonomousObjectiveKind.GroupPve && AutonomousRealmRaid.GetView(leader.Group) == null;
         foreach (GameBot member in BotMembers(leader.Group))
         {
             if (!member.IsAlive || member == leader) continue;
-            if (member.CurrentRegionID != leader.CurrentRegionID) return float.MaxValue;
+            if (member.CurrentRegionID != leader.CurrentRegionID)
+            {
+                // A PvE member away in another region for 10 minutes no longer stops the leader (it keeps travelling).
+                if (boundedHold && AutonomousGroupMemberStall.ReleaseFromOtherRegion(member, leader, now)) continue;
+                return float.MaxValue;
+            }
             float distance = member.GetDistanceTo(leader);
-            // A member stuck for 45 seconds no longer holds the group (see AutonomousGroupMemberStall).
-            if (AutonomousGroupMemberStall.Release(member, leader, distance, CohesionRadius, now)) continue;
+            // A member stuck for 45 seconds, or not getting closer for 10 minutes in a PvE party, no longer holds the
+            // group (see AutonomousGroupMemberStall).
+            if (AutonomousGroupMemberStall.Release(member, leader, distance, CohesionRadius, now, boundedHold)) continue;
             farthest = Math.Max(farthest, distance);
         }
         return farthest;
@@ -1147,7 +1176,7 @@ public static partial class AutonomousBotGroupCoordinator
                 return false;
 
             GameBot[] members = BotMembers(session.Group);
-            puller = ChoosePuller(session, members);
+            puller = AutonomousRealmRaid.GetView(session.Group) != null ? RaidPullerFor(session, members, reporter) : ChoosePuller(session, members);
             if (puller == null || puller.Brain is not BotBrain ||
                 !AutonomousDungeonPolicy.CanHandoffRouteBlocker(
                     session.ObjectiveKind == eAutonomousObjectiveKind.GroupPve,
@@ -1225,6 +1254,23 @@ public static partial class AutonomousBotGroupCoordinator
     public static bool HasTargetChoiceTimedOut(long choosingSinceTick, long nowTick) =>
         choosingSinceTick > 0 && nowTick - choosingSinceTick >= TargetChoiceDeadlineMilliseconds;
 
+    /// <summary>DR-537 (overnight 2026-11-25): 171 of 820 RvR warbands sat "Holding group formation: Waiting for the
+    /// complete party" for their whole 110-minute task, mostly because members were walking alone to a medallion
+    /// merchant 10,000-50,000 units away or looping through an enemy-frontier porter. The PvE target-choice deadline
+    /// above never covered RvR. A warband whose leader has been unable to start a fight this long ends its task, so its
+    /// members choose new work and new warbands form. Long enough for a normal medallion walk and porter ride.</summary>
+    public const long RvrHoldDeadlineMilliseconds = 15 * 60_000;
+
+    public static bool HasRvrHoldTimedOut(long heldSinceTick, long nowTick) =>
+        heldSinceTick > 0 && nowTick - heldSinceTick >= RvrHoldDeadlineMilliseconds;
+
+    /// <summary>Only a started RvR task between targets counts: assembly, regroups and sieges have their own rules,
+    /// and any group fight is progress.</summary>
+    public static bool CountsAsRvrHold(eAutonomousObjectiveKind kind, bool raid, bool taskStarted, string phase,
+        bool groupCombatActive, bool leaderBlocked) =>
+        kind == eAutonomousObjectiveKind.RvR && !raid && taskStarted && phase == "Choosing group target" &&
+        !groupCombatActive && leaderBlocked;
+
     public static bool HasLeaderStagingTimedOut(string phase, long deadlineTick, long nowTick) =>
         phase == "Leader staging" && deadlineTick > 0 && nowTick >= deadlineTick;
 
@@ -1276,25 +1322,122 @@ public static partial class AutonomousBotGroupCoordinator
                 // Only locally present living members take part in puller
                 // selection. A casualty or reinforcement across the world is
                 // not a veto on every surviving party's combat.
-                var expeditionPuller = ChoosePuller(session, BotMembers(group));
+                var expeditionPuller = RaidPullerFor(session, BotMembers(group), bot);
                 return bot == expeditionPuller && bot.HealthPercent >= 70;
             }
             GameBot[] members = BotMembers(group);
-            GameBot leader = ChooseLeader(session, members);
-            GameBot puller = ChoosePuller(session, members);
-            if (leader == null) return false;
-            bool combatActor = AutonomousRvrStaging.UsesIndependentCombatActors(session.ObjectiveKind) || bot == puller;
-            return !IsAssemblyPhase(session.Phase) && !session.Recovery.IsRegrouping && combatActor &&
-                !session.Recovery.HasCasualty(RecoveryMembers(session, members, false)) &&
-                !session.RecoveringBetweenPulls && MembersReadyForPull(members) &&
-                // Bot-led groups: the hosted player near the camp, alive, and up on health and power like the rest.
-                BotLedGroups.ViewOf(group)?.BlocksPull != true &&
-                (session.ObjectiveKind != eAutonomousObjectiveKind.GroupPve ||
-                    HasActivePveComposition(session, members)) &&
-                members.Length >= 2 && members.All(member => !member.IsOnStableMasterRoute &&
-                    member.CurrentRegionID == leader.CurrentRegionID && member.GetDistanceTo(leader) <=
-                        PullCohesionRadius(corridorBlocker, bot.CurrentZone?.IsDungeon == true));
+            return PullBlocks(session, bot, members, corridorBlocker, firstOnly: true) == PullBlock.None;
         }
+    }
+
+    /// <summary>DR-439: every condition of the new-pull gate, one flag each, so the gate and its diagnostic
+    /// (AUTONOMOUS_GROUP_PULL_GATE) can never disagree. Overnight 2026-11-16: 280 of 1,097 PvE tasks expired with the
+    /// leader "Waiting for the complete party" while 271 of them had every member alive within 500 units, and
+    /// nothing said which condition was false.</summary>
+    [Flags]
+    public enum PullBlock
+    {
+        None = 0,
+        NoLeader = 1 << 0,
+        AssemblyPhase = 1 << 1,
+        Regrouping = 1 << 2,
+        NotCombatActor = 1 << 3,
+        Casualty = 1 << 4,
+        RecoveringBetweenPulls = 1 << 5,
+        MembersNotReady = 1 << 6,
+        HostedPlayerBlocks = 1 << 7,
+        PveComposition = 1 << 8,
+        TooFewMembers = 1 << 9,
+        MemberOnStableRoute = 1 << 10,
+        MemberOtherRegion = 1 << 11,
+        MemberOutOfFormation = 1 << 12,
+    }
+
+    /// <summary>The gate's conditions in its original order. firstOnly stops at the first failure (the hot path);
+    /// otherwise every failing condition is collected for the diagnostic. Caller holds Sync.</summary>
+    private static PullBlock PullBlocks(Session session, GameBot bot, GameBot[] members, bool corridorBlocker,
+        bool firstOnly)
+    {
+        GameBot leader = ChooseLeader(session, members);
+        if (leader == null) return PullBlock.NoLeader;
+        GameBot puller = ChoosePuller(session, members);
+        PullBlock blocks = PullBlock.None;
+        bool Fail(PullBlock block)
+        {
+            blocks |= block;
+            return firstOnly;
+        }
+        if (IsAssemblyPhase(session.Phase) && Fail(PullBlock.AssemblyPhase)) return blocks;
+        if (session.Recovery.IsRegrouping && Fail(PullBlock.Regrouping)) return blocks;
+        bool combatActor = AutonomousRvrStaging.UsesIndependentCombatActors(session.ObjectiveKind) || bot == puller;
+        if (!combatActor && Fail(PullBlock.NotCombatActor)) return blocks;
+        if (session.Recovery.HasCasualty(RecoveryMembers(session, members, false)) && Fail(PullBlock.Casualty)) return blocks;
+        if (session.RecoveringBetweenPulls && Fail(PullBlock.RecoveringBetweenPulls)) return blocks;
+        if (!MembersReadyForPull(members) && Fail(PullBlock.MembersNotReady)) return blocks;
+        // Bot-led groups: the hosted player near the camp, alive, and up on health and power like the rest.
+        if (BotLedGroups.ViewOf(session.Group)?.BlocksPull == true && Fail(PullBlock.HostedPlayerBlocks)) return blocks;
+        if (session.ObjectiveKind == eAutonomousObjectiveKind.GroupPve && !HasActivePveComposition(session, members) &&
+            Fail(PullBlock.PveComposition)) return blocks;
+        if (members.Length < 2 && Fail(PullBlock.TooFewMembers)) return blocks;
+        int radius = PullCohesionRadius(corridorBlocker, bot.CurrentZone?.IsDungeon == true);
+        foreach (GameBot member in members)
+        {
+            if (member.IsOnStableMasterRoute && Fail(PullBlock.MemberOnStableRoute)) return blocks;
+            if (member.CurrentRegionID != leader.CurrentRegionID)
+            {
+                if (Fail(PullBlock.MemberOtherRegion)) return blocks;
+            }
+            else if (member.GetDistanceTo(leader) > radius && Fail(PullBlock.MemberOutOfFormation)) return blocks;
+        }
+        return blocks;
+    }
+
+    /// <summary>DR-439: when a started PvE task has gone this long with no group fight, the coordinator logs the
+    /// puller's gate once, and again every PullGateRepeatMilliseconds while it stays idle.</summary>
+    public const long PullGateFirstLogMilliseconds = 5 * 60_000;
+    public const long PullGateRepeatMilliseconds = 15 * 60_000;
+
+    public static bool ShouldLogPullGate(long idleSinceTick, long lastLoggedTick, long nowTick)
+    {
+        if (idleSinceTick <= 0 || nowTick - idleSinceTick < PullGateFirstLogMilliseconds) return false;
+        // A log from an earlier idle episode does not count for this one.
+        return lastLoggedTick < idleSinceTick || nowTick - lastLoggedTick >= PullGateRepeatMilliseconds;
+    }
+
+    public static string PullBlockNames(PullBlock blocks) =>
+        blocks == PullBlock.None ? "none" : string.Join(",", Enum.GetValues<PullBlock>()
+            .Where(block => block != PullBlock.None && blocks.HasFlag(block)).Select(block => block.ToString()));
+
+    private static string DescribePullGate(Session session, GameBot[] members, long idleSinceTick)
+    {
+        GameBot leader = ChooseLeader(session, members);
+        GameBot puller = ChoosePuller(session, members);
+        PullBlock blocks = puller == null ? PullBlock.NoLeader : PullBlocks(session, puller, members, false, firstOnly: false);
+        HashSet<long> casualties = session.Recovery.CasualtyIds(RecoveryMembers(session, members, false));
+        string Member(GameBot member)
+        {
+            string role = session.PveRoles.TryGetValue(MemberKey(member), out BotPveGroupRole r) ? r.ToString() : "none";
+            string where = leader == null ? "?" : member.CurrentRegionID != leader.CurrentRegionID
+                ? $"region{member.CurrentRegionID}" : member.GetDistanceTo(leader).ToString();
+            var flags = new List<string>();
+            if (!member.IsAlive) flags.Add("dead");
+            if (member.IsReturningAfterRelease) flags.Add("returning");
+            if (member.IsOnStableMasterRoute) flags.Add("horse");
+            if (member.InCombat) flags.Add("combat");
+            if (casualties.Contains(MemberKey(member))) flags.Add("casualty");
+            return $"{member.Name}:{role}:{member.HealthPercent}/{(member.MaxMana > 0 ? member.ManaPercent.ToString() : "-")}/" +
+                   $"{member.EndurancePercent}:{where}{(flags.Count > 0 ? ":" + string.Join("+", flags) : "")}";
+        }
+        string campDistance = session.Camp == null || puller == null || puller.CurrentRegionID != session.Camp.RegionId
+            ? "-" : ((int)Math.Sqrt(Math.Pow(puller.X - session.Camp.X, 2) + Math.Pow(puller.Y - session.Camp.Y, 2))).ToString();
+        return $"AUTONOMOUS_GROUP_PULL_GATE group={session.Id} phase=\"{session.Phase}\" " +
+               $"idleSeconds={(GameLoop.GameLoopTime - idleSinceTick) / 1000} blocks={PullBlockNames(blocks)} " +
+               $"recoveringBetweenPulls={session.RecoveringBetweenPulls} combatObserved={session.CombatObserved} " +
+               $"regrouping={session.Recovery.IsRegrouping} lockedSize={session.LockedSize} " +
+               $"leader=\"{leader?.Name}\" puller=\"{puller?.Name}\" pullerActivity=\"{puller?.PersistentRecord?.Activity}\" " +
+               $"camp=\"{session.Camp?.Id}\" pullerToCamp={campDistance} " +
+               $"remainingSeconds={session.TaskClock.RemainingMilliseconds(GameLoop.GameLoopTime) / 1000} " +
+               $"members=\"{string.Join(";", members.Select(Member))}\"";
     }
 
     // A corridor monster can separate followers from their leader by more than
@@ -1314,6 +1457,15 @@ public static partial class AutonomousBotGroupCoordinator
             member.InCombat || member.IsAttacking || (member.Brain as BotBrain)?.HasAggro == true,
             AutonomousGroupRecoveryState.ResourcesReady(member.HealthPercent, member.ManaPercent,
                 member.EndurancePercent, member.MaxMana > 0))).ToArray();
+
+    /// <summary>DR-618: the whole party alive, in the leader's region within the cohesion radius, rested, not riding,
+    /// not walking back from a release and not in combat.</summary>
+    private static bool RegroupPartyTogetherAndRested(GameBot[] members, GameBot leader) =>
+        members.Length >= 2 && members.All(member => member.IsAlive && !member.IsReturningAfterRelease &&
+            !member.IsOnStableMasterRoute && !member.InCombat && member.CurrentRegionID == leader.CurrentRegionID &&
+            member.IsWithinRadius(leader, CohesionRadius) &&
+            AutonomousGroupRecoveryState.ResourcesReady(member.HealthPercent, member.ManaPercent, member.EndurancePercent,
+                member.MaxMana > 0));
 
     private static bool MembersFullyRecovered(GameBot[] members) => members.Length >= 2 &&
         members.All(member => AutonomousRestPolicy.IsFullyRecovered(member.HealthPercent,
@@ -1367,7 +1519,7 @@ public static partial class AutonomousBotGroupCoordinator
 
     private static long MemberKey(GameBot bot) => bot.DatabaseID > 0 ? bot.DatabaseID : bot.ObjectID;
 
-    private static bool TryBuildRendezvousSlots(Session session, GameBot[] members)
+    private static bool TryBuildRendezvousSlots(Session session, GameBot[] members, Func<bool> overBudget = null)
     {
         Region region = WorldMgr.GetRegion(session.RendezvousRegion);
         Zone zone = region?.GetZone((int)session.Rendezvous.X, (int)session.Rendezvous.Y);
@@ -1377,6 +1529,8 @@ public static partial class AutonomousBotGroupCoordinator
         var resolved = new Dictionary<long, Vector3>();
         foreach (GameBot member in members)
         {
+            if (overBudget?.Invoke() == true)
+                return false;
             Vector3 desired = DesiredFormationPoint(member, session.Rendezvous, tight);
             if (!AutonomousRendezvousNavigation.TryResolveFormationSlot(PathfindingProvider.Instance,
                     zone, session.Rendezvous, desired, out Vector3 slot))
@@ -1441,6 +1595,9 @@ public static partial class AutonomousBotGroupCoordinator
 
     private static Vector3 DesiredFormationPoint(GameBot bot, Vector3 center, bool tight)
     {
+        // True 1.65 (veteran review M11): tanks in front toward the camp, healers and casters behind (RoleFormation)
+        if (TryRoleFormationPoint(bot, center, tight, out Vector3 rolePoint))
+            return rolePoint;
         GameBot[] members = BotMembers(bot?.Group)
             .OrderBy(member => member.DatabaseID > 0 ? member.DatabaseID : member.ObjectID)
             .ToArray();
@@ -1824,24 +1981,37 @@ public static partial class AutonomousBotGroupCoordinator
     /// <summary>The time one group formation pass may spend once it has tried a leader.</summary>
     public const long FormationPassBudgetMilliseconds = 150;
 
+    // DR-639, adapted from Living Server 5154caea25. The usual limit is checked between leaders.
+    // Also stop between route probes for one party. A single running query can still take longer.
+    private const long RendezvousBudgetMilliseconds = 2 * FormationPassBudgetMilliseconds;
+
     /// <summary>Whether a formation pass has spent its budget: at least one leader tried and the budget used. Pure.</summary>
     public static bool FormationPassSpent(int leadersTried, long elapsedMilliseconds) =>
         leadersTried > 0 && elapsedMilliseconds >= FormationPassBudgetMilliseconds;
 
-    private static void TryFormGroups()
+    // DR-639: both 15-second timers used to fire on the same tick. Spending one party's
+    // route budget still started a second pass under the same lock. Leave the other clock
+    // due for the next tick, giving priority to the older deadline after a long pause.
+    public static eAutonomousObjectiveKind? TakeDueFormation(long now, ref long nextPve, ref long nextRvr)
     {
-        TryFormGroups(eAutonomousObjectiveKind.GroupPve);
-        TryFormGroups(eAutonomousObjectiveKind.RvR);
+        if (now < nextPve && now < nextRvr)
+            return null;
+
+        const long period = 15_000;
+        if (nextPve <= nextRvr)
+        {
+            nextPve = now + period;
+            return eAutonomousObjectiveKind.GroupPve;
+        }
+
+        nextRvr = now + period;
+        return eAutonomousObjectiveKind.RvR;
     }
 
-    private static void TryFormGroups(eAutonomousObjectiveKind objectiveKind)
+    private static void TryFormGroups()
     {
-        ref long nextFormationTick = ref objectiveKind == eAutonomousObjectiveKind.RvR
-            ? ref _nextRvrFormationTick
-            : ref _nextGroupPveFormationTick;
-        if (GameLoop.GameLoopTime < nextFormationTick)
+        if (TakeDueFormation(GameLoop.GameLoopTime, ref _nextGroupPveFormationTick, ref _nextRvrFormationTick) is not { } objectiveKind)
             return;
-        nextFormationTick = GameLoop.GameLoopTime + 15_000;
 
         // One existing low-frequency pass expires whole groups, including a
         // warband whose own members are currently all on horses or in combat.
@@ -1994,6 +2164,10 @@ public static partial class AutonomousBotGroupCoordinator
                                               AutonomousGroupMatchmakingPatience.PairStage(leaderStage, PatienceOf(candidate))),
                                           midFightAllowed: true)))
                 .OrderBy(candidate => AutonomousBotRealmGuilds.GuildmateRank(leader, candidate))
+                // Keep mid-fight recruitment available when roles are scarce, but prefer
+                // members who can actually set off before the attendance clock starts.
+                .ThenBy(candidate => pve && (candidate.InCombat || candidate.IsAttacking ||
+                    (candidate.Brain as BotBrain)?.HasAggro == true))
                 // Then the leader's friends (AutonomousBotBonds): bots who had good groups together look for each other.
                 .ThenBy(candidate => pve ? AutonomousBotBonds.FriendRank(leader, candidate) : 0)
                 .ThenBy(candidate => pve ? 0 : Math.Abs(candidate.Level - leader.Level))
@@ -2038,7 +2212,14 @@ public static partial class AutonomousBotGroupCoordinator
             }
 
             rendezvousChecks++;
-            Session session = NewSession(group, leader, rolledSize, objectiveKind);
+            int partySize = group.MemberCount;
+            Session session = StartFormation(group, leader, rolledSize, objectiveKind, () => passClock.ElapsedMilliseconds, out bool deferred);
+            if (deferred)
+            {
+                Log.Info($"AUTONOMOUS_GROUP_FORMATION_DEFERRED realm={GlobalConstants.RealmToName(leader.Realm)} " +
+                         $"objective={objectiveKind} leader={leader.Name} size={partySize} passMs={passClock.ElapsedMilliseconds}");
+                break;
+            }
             if (session == null)
             {
                 GameBot[] unmatched = BotMembers(group);
@@ -2068,7 +2249,33 @@ public static partial class AutonomousBotGroupCoordinator
         }
     }
 
-    private static Session NewSession(Group group, GameBot leader, int lockedSize = 0, eAutonomousObjectiveKind objectiveKind = eAutonomousObjectiveKind.GroupPve, SharedCamp raidStaging = null)
+    // Only a new matchmaking attempt has a budget. Replacements, raid assembly and recovery keep their usual checks.
+    private static Session StartFormation(Group group, GameBot leader, int size, eAutonomousObjectiveKind objectiveKind,
+        Func<long> elapsedMilliseconds, out bool deferred)
+    {
+        long spent = 0;
+        bool OverBudget()
+        {
+            if (spent < RendezvousBudgetMilliseconds)
+                spent = elapsedMilliseconds();
+            return spent >= RendezvousBudgetMilliseconds;
+        }
+
+        Session session = AutonomousTravelSearch.PlanFormation(PathfindingProvider.Instance, OverBudget,
+            () => NewSession(group, leader, size, objectiveKind, overBudget: OverBudget));
+        deferred = session == null && spent >= RendezvousBudgetMilliseconds;
+        if (deferred)
+        {
+            // An incomplete search says nothing about reachability. Release the provisional group for the next
+            // matchmaking pass without changing anyone's objective or sending the party to solo work.
+            group.DisbandGroup();
+        }
+        return session;
+    }
+
+    private static Session NewSession(Group group, GameBot leader, int lockedSize = 0,
+        eAutonomousObjectiveKind objectiveKind = eAutonomousObjectiveKind.GroupPve, SharedCamp raidStaging = null,
+        Func<bool> overBudget = null)
     {
         Vector3 center;
         string rendezvousName;
@@ -2079,7 +2286,7 @@ public static partial class AutonomousBotGroupCoordinator
             rendezvousName = raidStaging.ZoneName + " raid staging";
             rendezvousRegion = raidStaging.RegionId;
         }
-        else if (!TryChooseRendezvous(leader, objectiveKind, out center, out rendezvousName, out rendezvousRegion)) return null;
+        else if (!TryChooseRendezvous(leader, objectiveKind, out center, out rendezvousName, out rendezvousRegion, overBudget)) return null;
         var session = new Session
         {
             Group = group,
@@ -2095,7 +2302,7 @@ public static partial class AutonomousBotGroupCoordinator
             LeaderStagingDeadlineTick = GameLoop.GameLoopTime + LeaderStagingTimeoutMilliseconds,
             LeaderStagingDeadlineUtc = DateTime.UtcNow.AddMilliseconds(LeaderStagingTimeoutMilliseconds),
         };
-        if (!TryBuildRendezvousSlots(session, BotMembers(group)))
+        if (!TryBuildRendezvousSlots(session, BotMembers(group), overBudget))
             return null;
         if (objectiveKind == eAutonomousObjectiveKind.GroupPve && session.PveRoles.Count == 0)
         {
@@ -2161,6 +2368,11 @@ public static partial class AutonomousBotGroupCoordinator
         // Bot-led groups: the hosted player is observed once per pass (meetup, pace, pull gate, AFK, linkdead).
         if (session.HostedPlayer != null && raidView == null && leader != null)
             StepHostedPlayer(session, members, leader);
+        // True 1.65 (veteran review M6): a fighting party calls RUN before a wipe (AutonomousBotGroupCoordinator.GroupRun)
+        // Not while the party hosts a real player: the bots would run and leave the player with the pack.
+        if (raidView == null && leader != null && session.ObjectiveKind == eAutonomousObjectiveKind.GroupPve &&
+            session.HostedPlayer == null)
+            CheckGroupRun(session, members, leader);
         // B4: the natural break ("last pull then town") and the search for a replacement.
         if (raidView == null && leader != null && StepNaturalBreak(session, members, leader))
             return false;
@@ -2384,6 +2596,7 @@ public static partial class AutonomousBotGroupCoordinator
             session.DungeonInteriorStagingPoint = default;
             session.DungeonArrivalHoldUntilTick = 0;
             session.Phase = "Regrouping";
+            session.RegroupStartedTick = GameLoop.GameLoopTime;
             session.LeaderReadyForAssembly = false;
             session.HeldUnreachableMembers.Clear();
             session.UnreachableSince.Clear();
@@ -2457,6 +2670,21 @@ public static partial class AutonomousBotGroupCoordinator
                 Log.Info($"AUTONOMOUS_GROUP_REGROUP_READY group={session.Id} size={members.Length} " +
                     $"remainingSeconds={session.TaskClock.RemainingMilliseconds(GameLoop.GameLoopTime) / 1000}");
             }
+            else if (session.LeaderReadyForAssembly && leader != null &&
+                     AutonomousGroupRecoveryState.RegroupHoldTimedOut(session.RegroupStartedTick, GameLoop.GameLoopTime,
+                         RegroupPartyTogetherAndRested(members, leader)) &&
+                     session.Recovery.ForceComplete())
+            {
+                // DR-618: everyone is alive, next to the leader, rested and out of combat, but the readiness check still
+                // fails (a member off its exact slot, or still flagged attacking / with an aggro entry). Say which, and go on.
+                session.Phase = "Choosing group target";
+                Log.Warn($"AUTONOMOUS_GROUP_REGROUP_TIMEOUT group={session.Id} size={members.Length} " +
+                    $"heldSeconds={(GameLoop.GameLoopTime - session.RegroupStartedTick) / 1000} leader=\"{leader.Name}\" " +
+                    $"members=\"{string.Join(";", members.Select(member => $"{member.Name}:slot={AtRendezvous(session, member)}" +
+                        $":combat={member.InCombat}:attacking={member.IsAttacking}:aggro={(member.Brain as BotBrain)?.AggroCount ?? 0}" +
+                        $":toLeader={(int)member.GetDistanceTo(leader)}"))}\" " +
+                    $"remainingSeconds={session.TaskClock.RemainingMilliseconds(GameLoop.GameLoopTime) / 1000}");
+            }
         }
 
         if (session.Phase == "Meeting up" && members.All(member => AtRendezvous(session, member)) &&
@@ -2498,6 +2726,49 @@ public static partial class AutonomousBotGroupCoordinator
                          $"leaderAlive={chooser?.IsAlive} taskStarted={session.TaskClock.HasStarted} size={members.Length}");
                 FinishGroupTask(session,
                     $"The leader chose no group target within {TargetChoiceDeadlineMilliseconds / 60_000} minutes of the party forming up");
+                return false;
+            }
+
+            // DR-439: a started task with no group fight for 5 minutes logs which gate condition holds its puller.
+            bool idle = session.TaskClock.HasStarted && !groupCombatActive && !IsAssemblyPhase(session.Phase);
+            session.NoGroupFightSinceTick = idle
+                ? session.NoGroupFightSinceTick > 0 ? session.NoGroupFightSinceTick : GameLoop.GameLoopTime
+                : 0;
+            if (BotDiagnostics.Enabled &&
+                ShouldLogPullGate(session.NoGroupFightSinceTick, session.PullGateLoggedTick, GameLoop.GameLoopTime))
+            {
+                session.PullGateLoggedTick = GameLoop.GameLoopTime;
+                Log.Warn(DescribePullGate(session, members, session.NoGroupFightSinceTick));
+            }
+        }
+
+        // DR-537: the RvR counterpart. The leader's own gate (the one HoldBeforeNewGroupPull asks) decides whether the
+        // warband is held; the gate is logged after 5 minutes and the task ends after RvrHoldDeadlineMilliseconds.
+        if (session.ObjectiveKind == eAutonomousObjectiveKind.RvR)
+        {
+            GameBot holdLeader = ChooseLeader(session, members);
+            PullBlock leaderBlocks = holdLeader == null ? PullBlock.NoLeader
+                : PullBlocks(session, holdLeader, members, false, firstOnly: false);
+            bool held = CountsAsRvrHold(session.ObjectiveKind, raidView != null, session.TaskClock.HasStarted,
+                session.Phase, groupCombatActive, leaderBlocks != PullBlock.None);
+            session.RvrHeldSinceTick = held
+                ? session.RvrHeldSinceTick > 0 ? session.RvrHeldSinceTick : GameLoop.GameLoopTime
+                : 0;
+            if (BotDiagnostics.Enabled &&
+                ShouldLogPullGate(session.RvrHeldSinceTick, session.PullGateLoggedTick, GameLoop.GameLoopTime))
+            {
+                session.PullGateLoggedTick = GameLoop.GameLoopTime;
+                Log.Warn(DescribePullGate(session, members, session.RvrHeldSinceTick));
+            }
+            if (HasRvrHoldTimedOut(session.RvrHeldSinceTick, GameLoop.GameLoopTime))
+            {
+                Log.Warn($"AUTONOMOUS_GROUP_RVR_HOLD_TIMEOUT group={session.Id} leader=\"{holdLeader?.Name}\" " +
+                         $"heldSeconds={(GameLoop.GameLoopTime - session.RvrHeldSinceTick) / 1000} " +
+                         $"blocks={PullBlockNames(leaderBlocks)} size={members.Length} " +
+                         $"remainingSeconds={session.TaskClock.RemainingMilliseconds(GameLoop.GameLoopTime) / 1000}");
+                FinishGroupTask(session,
+                    $"The warband could not start a fight for {RvrHoldDeadlineMilliseconds / 60_000} minutes " +
+                    $"({PullBlockNames(leaderBlocks)})");
                 return false;
             }
         }
@@ -2608,8 +2879,6 @@ public static partial class AutonomousBotGroupCoordinator
         foreach (GameBot member in members)
         {
             int deathCount = member.PersistentRecord?.DeathCount ?? 0;
-            // Read before ReachedDeathLimit moves the member's deadline to now: read after, it was always the full
-            // 15-minute wait (in game 2026-10-18 both events said waitedSeconds=900, 5 and 7 minutes into the meetup).
             long waitedMs = session.Attendance.WaitedMilliseconds(member.DatabaseID, now);
             if (session.Attendance.ReachedDeathLimit(member.DatabaseID, deathCount, now))
                 Log.Warn($"AUTONOMOUS_GROUP_MEETUP_DEATHS group={session.Id} bot={member.Name} id={member.DatabaseID} " +
@@ -2834,6 +3103,7 @@ public static partial class AutonomousBotGroupCoordinator
         if (TryOfferLeadToLastBot(session, reason))
             return;
         session.Ending = true;
+        BotGroupRetreat.Clear(session.Group);
         GameBot[] members = AllBotMembers(session.Group);
         if (session.ObjectiveKind == eAutonomousObjectiveKind.RvR)
             AutonomousRvrEventLayer.RemoveForce(session.Id);
@@ -2886,17 +3156,20 @@ public static partial class AutonomousBotGroupCoordinator
     }
 
     private static bool TryChooseRendezvous(GameBot leader, eAutonomousObjectiveKind objectiveKind, out Vector3 point,
-        out string rendezvousName, out ushort rendezvousRegion)
+        out string rendezvousName, out ushort rendezvousRegion, Func<bool> overBudget = null)
     {
         point = default;
         rendezvousName = string.Empty;
         rendezvousRegion = leader?.CurrentRegionID ?? 0;
-        if (leader?.CurrentRegion == null)
+        if (overBudget?.Invoke() == true || leader?.CurrentRegion == null)
             return false;
         Vector3 current = new(leader.X, leader.Y, leader.Z);
         GameBot[] members = BotMembers(leader.Group);
         bool TryPoint(Region targetRegion, Vector3 anchor, out Vector3 chosen, bool fixedCenter = false)
         {
+            chosen = default;
+            if (overBudget?.Invoke() == true)
+                return false;
             var nav = PathfindingProvider.Instance;
             Zone zone = targetRegion?.GetZone((int)anchor.X, (int)anchor.Y);
             bool valid = fixedCenter
@@ -2909,6 +3182,8 @@ public static partial class AutonomousBotGroupCoordinator
             bool tight = zone?.IsDungeon == true;
             foreach (GameBot member in members)
             {
+                if (overBudget?.Invoke() == true)
+                    return false;
                 Vector3 desired = DesiredFormationPoint(member, chosen, tight);
                 if (!AutonomousRendezvousNavigation.TryResolveFormationSlot(nav, zone, chosen, desired, out Vector3 slot))
                     return false;
@@ -2949,12 +3224,16 @@ public static partial class AutonomousBotGroupCoordinator
             return true;
         }
 
+        if (overBudget?.Invoke() == true)
+            return false;
         if (IsTownArea(leader) && TryPoint(leader.CurrentRegion, current, out point))
         {
             rendezvousName = TownName(leader);
             return true;
         }
 
+        if (overBudget?.Invoke() == true)
+            return false;
         GameNPC[] safeTownNpcs = leader.CurrentRegion?.Objects.OfType<GameNPC>()
             .Where(npc => npc.ObjectState == GameObject.eObjectState.Active &&
                           npc is GameMerchant or GameTrainer or GameStableMaster &&
@@ -3058,6 +3337,9 @@ public static partial class AutonomousBotGroupCoordinator
 
     private static bool IsTownArea(GameObject obj) => obj?.CurrentRegion?.IsCapitalCity == true ||
         NamedTownArea(obj) != null;
+
+    /// <summary>The object stands in a capital or a named town area (the meetup towns' rule), for chat.</summary>
+    internal static bool IsInTownArea(GameObject obj) => IsTownArea(obj);
 
     private static string TownName(GameObject obj) => obj?.CurrentRegion?.IsCapitalCity == true
         ? obj.CurrentRegion.Description
@@ -3413,6 +3695,8 @@ public static partial class AutonomousBotGroupCoordinator
             assignedRole = session.PveRoles.TryGetValue(MemberKey(member), out BotPveGroupRole role)
                 ? BotPartyRoles.GroupRoleLabel(role) : string.Empty,
             waitedSeconds = session.Attendance.WaitedMilliseconds(member.DatabaseID, now) / 1000,
+            reason = session.Attendance.MissedAfterDeath(member.DatabaseID) ? "death" :
+                session.UnreachableSince.ContainsKey(MemberKey(member)) ? "route" : "deadline",
             region = member.CurrentRegionID, x = member.X, y = member.Y, z = member.Z,
             rendezvousRegion = session.RendezvousRegion, rendezvousX = session.Rendezvous.X,
             rendezvousY = session.Rendezvous.Y, rendezvousZ = session.Rendezvous.Z,
@@ -3531,6 +3815,23 @@ public static partial class AutonomousBotGroupCoordinator
         if (session != null)
             session.Leader = replacement;
         return replacement;
+    }
+
+    /// <summary>
+    /// A raid party's puller for <paramref name="asking"/>: the party's own (ChoosePuller, among the members in the camp's
+    /// region) when it stands in the asker's region; otherwise one of the members here, ranged pullers first. Owner's PC,
+    /// 2026-11-14: the Midgard members walking back through Dodens Gruva after the Roesia wipe could never pull, because
+    /// their puller was chosen among those already in Summoner's Hall (AutonomousDungeonPolicy.PullerAway).
+    /// </summary>
+    private static GameBot RaidPullerFor(Session session, GameBot[] members, GameBot asking)
+    {
+        GameBot own = ChoosePuller(session, members);
+        if (asking == null || !AutonomousDungeonPolicy.PullerAway(own != null, own?.IsAlive == true,
+                own?.CurrentRegionID ?? 0, asking.CurrentRegionID))
+            return own;
+        return members.Where(b => b.IsAlive && !b.IsOnStableMasterRoute && b.CurrentRegionID == asking.CurrentRegionID &&
+                                  b.GetDistanceTo(asking) <= 1100)
+            .OrderBy(b => AutonomousDefensivePull.HasRangedPull(b) ? 0 : 1).ThenBy(MemberKey).FirstOrDefault();
     }
 
     private static GameBot ChoosePuller(Session session, GameBot[] members)

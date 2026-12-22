@@ -34,6 +34,14 @@ namespace DOL.UnitTests
         private sealed class Player : GamePlayer
         {
             private Player() : base(null, null) { }
+            public AttackData SpellAttack;
+            public override void OnAttackEnemy(AttackData attack)
+            {
+                if (attack.SpellHandler is AppliedSpell)
+                    SpellAttack = attack;
+                else
+                    base.OnAttackEnemy(attack);
+            }
             public bool Attacking;
             public override byte Level { get => 50; set { } }
             public override bool IsAlive => true;
@@ -90,6 +98,11 @@ namespace DOL.UnitTests
         }
         private sealed class Enemy : GameNPC
         {
+            public override void OnAttackedByEnemy(AttackData attack)
+            {
+                if (attack.SpellHandler is not AppliedSpell)
+                    base.OnAttackedByEnemy(attack);
+            }
             public int TestX;
             public byte TestLevel = 1;
             public override bool IsAlive => true;
@@ -663,6 +676,61 @@ namespace DOL.UnitTests
             Assert.That(pet.OrderedAttackTarget, Is.Null);
             Assert.That(pet.Stops, Is.GreaterThan(0));
             Assert.That(PlayerLedPullCoordinator.IsWaiting(damage), Is.True);
+        }
+
+        // Exercise the real post-application attack notification without installing timed effects in the test world.
+        private sealed class AppliedSpell : DOL.GS.Spells.SpellHandler
+        {
+            public AppliedSpell(GameLiving caster, string type) : base(caster,
+                new Spell(new DbSpell { Name = "Test " + type, Type = type, Target = "Enemy", Duration = 60 }, 50),
+                new SpellLine("test", "test", "test", true)) { }
+
+            public override void OnDurationEffectApply(GameLiving target) { }
+        }
+
+        [TestCase("Mesmerize", 0)]
+        [TestCase("Stun", 0)]
+        [TestCase("StrengthDebuff", 1)]
+        public void AppliedSpellOnlyOrdersCompanionsForNonControlAttacks(string type, int expectedPulls)
+        {
+            var (player, tank, damage, _, add) = Party();
+            tank.Level = damage.Level = 50;
+            add.Level = 45;
+            Assert.That(B(damage).CanAggroTarget(add), Is.True, "A grey add would hide the defect");
+            var handler = new AppliedSpell(player, type);
+            handler.ApplyEffectOnTarget(add);
+            AttackData attack = player.SpellAttack;
+            Assert.That(attack?.SpellHandler, Is.SameAs(handler));
+            Assert.That(attack.CausesCombat, Is.True);
+            Assert.That(attack.Damage, Is.Zero);
+
+            PlayerLedPullCoordinator.OnAttack(player, attack);
+
+            Assert.That(B(tank).Pulls, Is.EqualTo(expectedPulls));
+            Assert.That(B(damage).Pulls, Is.EqualTo(expectedPulls));
+        }
+
+        [TestCase(false)]
+        [TestCase(true)]
+        public void PetControlDoesNotOverrideTankGateOnAnotherEnemy(bool resisted)
+        {
+            var (player, tank, damage, _, enemy) = Party();
+            PetBrain pet = AttachPet(player);
+            PlayerLedPullCoordinator.Begin(player, enemy);
+            var attack = new AttackData
+            {
+                Attacker = pet.Body, Target = Actor<Enemy>(), AttackType = AttackData.eAttackType.Spell,
+                SpellHandler = new AppliedSpell(pet.Body, "Mesmerize"), IsSpellResisted = resisted,
+                AttackResult = resisted ? eAttackResult.Missed : eAttackResult.HitUnstyled
+            };
+
+            PlayerLedPullCoordinator.OnAttack(pet.Body, attack);
+
+            Assert.That(PlayerLedPullCoordinator.IsWaiting(damage), Is.True);
+            Assert.That(B(tank).Cancellations, Is.Zero);
+            Assert.That(B(damage).Pulls, Is.Zero);
+            PlayerLedPullCoordinator.OnAttack(tank, Hit(tank, enemy));
+            Assert.That(B(damage).LastTarget, Is.SameAs(enemy));
         }
 
         [Test] public void HumanZombieAttackWakesAttackersAndNotSupport()

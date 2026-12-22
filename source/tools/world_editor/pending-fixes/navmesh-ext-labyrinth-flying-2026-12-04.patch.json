@@ -1,0 +1,140 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-04T23:11:23.596235+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Mob",
+   "key": "199719b1-9f99-4193-bb00-df72fbd0aa86",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "33161517-7aea-4b7a-bfd1-21543db6b105",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "429ac331-f5b8-4506-b6bf-dc596569b3a5",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "44a56aeb-dd4e-4634-a279-2254bd486e54",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "4660476b-fcb9-42e1-861c-a773fd9436f7",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "4e89bb7b-8051-4900-b7ab-ae4c5167f9d3",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "4fc36eab-7b14-4145-bc19-d488e6c2df2b",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "50d981fa-70b7-4e85-ac97-cd024aa43e28",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "5aa27829-e137-4f7e-9ea6-84bc9ec681d2",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "5c3b160f-78c1-46d9-80f1-209aa5809495",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "a8b8b7e2-2bd1-4bf4-ac1a-792fe154856f",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  },
+  {
+   "table": "Mob",
+   "key": "fa4f73bf-4146-4f18-890d-3565202648f4",
+   "op": "update",
+   "before": {
+    "Flags": 0
+   },
+   "after": {
+    "Flags": 32
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

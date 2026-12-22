@@ -1,0 +1,12 @@
+{
+ "existing weapon/ammo rows whose Model does not resolve": {
+  "2133: no objects.csv row": [
+   "Hammer of Forsaken Spirits"
+  ]
+ },
+ "live models that do not resolve in the 1.130 client": {},
+ "models checked": 1107,
+ "models with a problem": [
+  "2133"
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "zone": "Marik's Workroom",
+ "floor_points": 729,
+ "spots": 119,
+ "spawns": 9,
+ "bosses": [
+  "Forgemaster Marik"
+ ],
+ "unplaced": [
+  "Glashtin Eldah Slosho",
+  "Glashtin Stabzu",
+  "Glashtin Pokah",
+  "Glashtin Master Artisan",
+  "Glashtin Master Craftsman",
+  "Glashtin Master Metalworker"
+ ],
+ "deepest_walk": 9316,
+ "spawn_list": [
+  {
+   "name": "Glashtin Teknishun",
+   "at": [
+    32203,
+    29857,
+    16028
+   ],
+   "walk": 332
+  },
+  {
+   "name": "Glashtin Teknishun",
+   "at": [
+    31680,
+    31680,
+    16095
+   ],
+   "walk": 1643
+  },
+  {
+   "name": "Glashtin Teknishun",
+   "at": [
+    32064,
+    32448,
+    15993
+   ],
+   "walk": 2329
+  },
+  {
+   "name": "Glashtin Teknishun",
+   "at": [
+    33600,
+    32448,
+    15993
+   ],
+   "walk": 3150
+  },
+  {
+   "name": "Glashtin Master Smith",
+   "at": [
+    34734,
+    31662,
+    16386
+   ],
+   "walk": 3997
+  },
+  {
+   "name": "Glashtin Master Smith",
+   "at": [
+    35328,
+    28800,
+    16348
+   ],
+   "walk": 4517
+  },
+  {
+   "name": "Glashtin Master Smith",
+   "at": [
+    35136,
+    33408,
+    15961
+   ],
+   "walk": 5250
+  },
+  {
+   "name": "Glashtin Master Smith",
+   "at": [
+    29565,
+    34815,
+    16481
+   ],
+   "walk": 6634
+  },
+  {
+   "name": "Forgemaster Marik",
+   "boss": true,
+   "level": 41,
+   "at": [
+    27169,
+    36154,
+    16348
+   ],
+   "walk": 9316
+  }
+ ]
+}

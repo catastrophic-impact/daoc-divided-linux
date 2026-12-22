@@ -1,0 +1,30 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-02T19:56:13.192818+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "ZonePoint",
+   "key": "fdcb1a1e-da47-40fc-8fb0-0ebe76192ab5",
+   "op": "insert",
+   "before": {},
+   "after": {
+    "Id": 310,
+    "TargetX": 30635,
+    "TargetY": 27531,
+    "TargetZ": 8719,
+    "TargetRegion": 101,
+    "TargetHeading": 2048,
+    "SourceX": 48781,
+    "SourceY": 41665,
+    "SourceZ": 18636,
+    "SourceRegion": 229,
+    "Realm": 2,
+    "ClassType": "",
+    "LastTimeRowUpdated": "2000-01-01 00:00:00",
+    "ZonePoint_ID": "fdcb1a1e-da47-40fc-8fb0-0ebe76192ab5"
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

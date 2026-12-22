@@ -27,7 +27,7 @@ namespace DOL.GS.Tests
         }
 
         [Test]
-        public void TheWaitIsReadBeforeTheDeathLimitMovesTheDeadline()
+        public void DeathMovesTheDeadlineWithoutRewritingTheWait()
         {
             // The meetup-deaths log line read the wait after the limit moved the deadline, so it always said 900 s.
             var attendance = new AutonomousRendezvousAttendance();
@@ -37,7 +37,22 @@ namespace DOL.GS.Tests
             long waited = attendance.WaitedMilliseconds(7, start + 90_000);
             Assert.That(attendance.ReachedDeathLimit(7, 18, start + 90_000), Is.True);
             Assert.That(waited, Is.EqualTo(90_000));
-            Assert.That(attendance.WaitedMilliseconds(7, start + 90_000), Is.EqualTo(AutonomousRendezvousAttendance.TimeoutMilliseconds));
+            Assert.That(attendance.WaitedMilliseconds(7, start + 90_000), Is.EqualTo(90_000));
+            Assert.That(attendance.MissedAfterDeath(7), Is.True);
+            Assert.That(attendance.Observe(7, start + 90_000, false), Is.True);
+        }
+
+        [Test]
+        public void RouteDeadlineAndSmallerRosterKeepTheActualWaitUntilANewMeetup()
+        {
+            var attendance = new AutonomousRendezvousAttendance();
+            attendance.Add(4, 100);
+            attendance.LimitDeadline(4, 10100, 15000);
+            attendance.RebaseAfterRosterReduction(new long[] { 4 }, 12100);
+            Assert.That(attendance.WaitedMilliseconds(4, 15100), Is.EqualTo(15000));
+            Assert.That(attendance.MissedAfterDeath(4), Is.False);
+            attendance.Rebase(new long[] { 4 }, 20100);
+            Assert.That(attendance.WaitedMilliseconds(4, 22100), Is.EqualTo(2000));
         }
 
         [Test]

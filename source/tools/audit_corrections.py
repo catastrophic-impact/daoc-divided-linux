@@ -7,13 +7,15 @@ the Track focus and the poison buffs are modelled differently. audit_corrections
   - cast times on the rule live timer / 1000 + 2 s, where an early package used other figures (the Paladin heals'
     x0.0046 pilot calibration, the Druid cures, the Dread Lord, the Bone Phantoms);
   - snares stored as the speed left instead of the slow (Champion Decelerate, Reaver Curse of Slowness line);
-  - direct damage at x0.0992 where the Reaver package used x0.1;
+  - direct damage at x0.0992 where the Reaver package used x0.1 (the Reaver was right: daoc.gg gives damage in tenths, so
+    rows noted "x0.0992" are written at live / 10, dd_scale.to_tenths, DR-031 follow-up 2026-12-04);
   - Skald Soul Bolstering Chant/Song: a 30 s realm buff with a 4 s cast, not a pulsing group chant;
   - the Bone Army absorbs' 30 s and the Enchanter enchantments' 4,000 range.
 Runs after the packages and the drift step, so a reinstall re-applies it. Each row names its spell; a row whose
 SpellID no longer carries that name is refused rather than applied to another spell.
 """
 from audit_corrections_data import CORRECTIONS
+from dd_scale import to_tenths
 
 # Not in value-checks (the chant's live duration and the pulse fields have no checked counterpart there).
 EXTRA = [(74027, 'Soul Bolstering Chant', 'Duration', 30, 'live duration 30 s'),
@@ -31,7 +33,9 @@ UNLINKS = [('Regrowth Bard Spec', 4983, 'Cure Poison'), ('Regrowth Bard Spec', 4
 
 def apply(db):
     applied = 0
-    for spell_id, name, column, value, _ in CORRECTIONS + EXTRA:
+    for spell_id, name, column, value, note in CORRECTIONS + EXTRA:
+        if column == 'Damage' and 'x0.0992' in note:
+            value = to_tenths(value, 0.0992)
         row = db.execute('select Name from Spell where SpellID=?', (spell_id,)).fetchone()
         if row is None or row[0] != name:
             raise ValueError(f'Correction for {name} expects SpellID {spell_id}, which holds {row and row[0]!r}')

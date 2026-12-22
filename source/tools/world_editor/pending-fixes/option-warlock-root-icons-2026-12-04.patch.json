@@ -1,0 +1,99 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-12-05T03:42:04.488525+00:00",
+ "clientWorld": "a4e2c57490d7f89c0c47af0ed9de1583ddcd5ca8847a814f6baa5017dc97e47d",
+ "changes": [
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66055",
+   "op": "update",
+   "before": {
+    "Icon": 12085,
+    "ClientEffect": 12085
+   },
+   "after": {
+    "Icon": 2671,
+    "ClientEffect": 2671
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66056",
+   "op": "update",
+   "before": {
+    "Icon": 12086,
+    "ClientEffect": 12086
+   },
+   "after": {
+    "Icon": 2672,
+    "ClientEffect": 2672
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66057",
+   "op": "update",
+   "before": {
+    "Icon": 12087,
+    "ClientEffect": 12087
+   },
+   "after": {
+    "Icon": 2673,
+    "ClientEffect": 2673
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66058",
+   "op": "update",
+   "before": {
+    "Icon": 12088,
+    "ClientEffect": 12088
+   },
+   "after": {
+    "Icon": 2674,
+    "ClientEffect": 2674
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66059",
+   "op": "update",
+   "before": {
+    "Icon": 12089,
+    "ClientEffect": 12089
+   },
+   "after": {
+    "Icon": 2675,
+    "ClientEffect": 2675
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66060",
+   "op": "update",
+   "before": {
+    "Icon": 12090,
+    "ClientEffect": 12090
+   },
+   "after": {
+    "Icon": 2676,
+    "ClientEffect": 2676
+   }
+  },
+  {
+   "table": "Spell",
+   "key": "local-warlock-test-v1-66061",
+   "op": "update",
+   "before": {
+    "Icon": 12091,
+    "ClientEffect": 12091
+   },
+   "after": {
+    "Icon": 2678,
+    "ClientEffect": 2678
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

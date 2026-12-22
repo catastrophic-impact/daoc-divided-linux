@@ -28,6 +28,31 @@ namespace DOL.GS
 
         private static readonly System.Collections.Concurrent.ConcurrentDictionary<int, string[]> _pathNames = new();
 
+        /// <summary>
+        /// DR-640: Perfecter ML4 Greatness, "Increases concentration pool by 20%" in every source found (the live spell
+        /// table row ML_Perfecter_4, the ML ability table, the Camelot Herald wiki, DOL's own comment, player write-ups).
+        /// Players had 30% here and bots 20%.
+        /// </summary>
+        public const int GreatnessConcentrationPercent = 20;
+
+        /// <summary>The concentration a pool of <paramref name="conc"/> has with Greatness. Pure.</summary>
+        public static int WithGreatness(int conc) => conc + GreatnessConcentrationPercent * conc / 100;
+
+        /// <summary>
+        /// Whether an account companion holds a Master Level passive: its character's path (MLLine indexes the class
+        /// career's Master Level paths, as for a player) at the companion's Master Level.
+        /// </summary>
+        public static bool CompanionHasPassive(GameBot bot, string path, int masterLevel)
+        {
+            if (bot is not { IsAccountCompanion: true } || bot.CompanionMLLevel < masterLevel || bot.CharacterClass == null ||
+                bot.CompanionCharacter == null)
+                return false;
+            string[] names = _pathNames.GetOrAdd(bot.CharacterClass.ID, id => SkillBase.GetSpecializationCareer(id).Keys
+                .Where(spec => spec is IMasterLevelsSpecialization).Select(spec => spec.KeyName).ToArray());
+            int line = bot.CompanionCharacter.ML;
+            return line >= 0 && line < names.Length && names[line] == path;
+        }
+
         /// <summary>The player's chosen path, or null. Cached per class because calculators ask often.</summary>
         public static string CurrentPath(GamePlayer player)
         {
@@ -83,25 +108,66 @@ namespace DOL.GS
                 Refresh(player);
         }
 
-        /// <summary>Records a finished trial for the player's next Master Level and raises it when all are done.</summary>
+        /// <summary>
+        /// Pure rule: a trial step counts for any Master Level the player has not reached yet, not only the next one
+        /// (DR-359: live let an ML2 player hold an ML6 step, patch 1.76).
+        /// </summary>
+        public static bool CanEarnStep(int mlLevel, int masterLevel, bool finished) => mlLevel < masterLevel && !finished;
+
+        /// <summary>A step of a Master Level the player already holds (reached by experience) that was never recorded.</summary>
+        public static bool IsPastStep(int mlLevel, int masterLevel, bool finished) => mlLevel >= masterLevel && !finished;
+
+        /// <summary>
+        /// Records a finished trial for a Master Level the player has not reached. The next Master Level is raised when
+        /// all its steps are done, and so is each one after it whose steps were already earned ahead.
+        /// </summary>
         public static bool CompleteTrialStep(GamePlayer player, int masterLevel, int step)
         {
-            if (player.MLLevel + 1 != masterLevel || player.HasFinishedMLStep(masterLevel, step))
+            bool finished = player.HasFinishedMLStep(masterLevel, step);
+            if (IsPastStep(player.MLLevel, masterLevel, finished))
+            {
+                // DR-422: kill experience raised them past this level mid-trials; the step is still theirs and they are told.
+                player.SetFinishedMLStep(masterLevel, step);
+                player.Out.SendMessage($"You have finished trial {masterLevel}.{step}! You are already Master Level {player.MLLevel}, so it adds nothing more.",
+                    eChatType.CT_Important, eChatLoc.CL_SystemWindow);
+                return true;
+            }
+            if (!CanEarnStep(player.MLLevel, masterLevel, finished))
                 return false;
 
             EnsureTraining(player);
             player.SetFinishedMLStep(masterLevel, step);
             player.Out.SendMessage($"You have finished trial {masterLevel}.{step}!", eChatType.CT_Important, eChatLoc.CL_SystemWindow);
 
-            if (player.GetCountMLStepsCompleted((byte)masterLevel) >= player.GetStepCountForML((byte)masterLevel))
-            {
-                player.MLLevel = masterLevel;
-                player.MLExperience = 0;
-                player.Out.SendMessage($"You have reached Master Level {player.MLLevel}!", eChatType.CT_ScreenCenter, eChatLoc.CL_SystemWindow);
-                Refresh(player);
-            }
-            else
+            if (masterLevel > player.MLLevel + 1)
+                player.Out.SendMessage($"It is kept for Master Level {masterLevel} and counts once you reach Master Level {masterLevel - 1}.",
+                    eChatType.CT_System, eChatLoc.CL_SystemWindow);
+
+            bool raised = false;
+            while (PromoteFinishedLevel(player))
+                raised = true;
+
+            if (!raised)
                 player.Out.SendMasterLevelWindow((byte)masterLevel);
+            return true;
+        }
+
+        /// <summary>
+        /// Raises a character whose next Master Level has every step recorded but who was never promoted (a step credited
+        /// while they were relogging). Without this every further step is "already finished" and the level never comes.
+        /// </summary>
+        public static bool PromoteFinishedLevel(GamePlayer player)
+        {
+            int next = player.MLLevel + 1;
+            if (player.Level < GamePlayer.MAX_LEVEL || next > GamePlayer.ML_MAX_LEVEL)
+                return false;
+            byte steps = player.GetStepCountForML((byte)next);
+            if (steps == 0 || player.GetCountMLStepsCompleted((byte)next) < steps)
+                return false;
+            player.MLLevel = next;
+            player.MLExperience = 0;
+            player.Out.SendMessage($"You have reached Master Level {player.MLLevel}!", eChatType.CT_ScreenCenter, eChatLoc.CL_SystemWindow);
+            Refresh(player);
             return true;
         }
 
@@ -133,8 +199,16 @@ namespace DOL.GS
         {
             List<Specialization> paths = Paths(player);
             string path = player.MLLine < paths.Count ? paths[player.MLLine].KeyName : "none";
-            string progress = player.MLLevel >= GamePlayer.ML_MAX_LEVEL ? "complete"
-                : $"{player.MLExperience * 100 / Math.Max(1, player.GetMLExperienceForLevel(player.MLLevel + 1))}% toward ML{player.MLLevel + 1}";
+            string progress = "complete";
+            if (player.MLLevel < GamePlayer.ML_MAX_LEVEL)
+            {
+                int next = player.MLLevel + 1;
+                long required = Math.Max(1, player.GetMLExperienceForLevel(next));
+                long current = player.MLExperience;
+                // A single RvR payout can be less than 1% of the bar.
+                progress = FormattableString.Invariant($"{current:N0}/{required:N0} MLXP, {100m * current / required:0.###}% toward ML{next}");
+            }
+
             return player.Level < GamePlayer.MAX_LEVEL
                 ? $"Master Levels start at level {GamePlayer.MAX_LEVEL}. Paths: {string.Join(", ", paths.Select(p => p.KeyName))}."
                 : $"Master Level {player.MLLevel} {path} ({progress}). Paths: {string.Join(", ", paths.Select(p => p.KeyName))}. Use /ml path <name> to change.";
@@ -212,6 +286,7 @@ namespace DOL.GS
             if (sender is GamePlayer player)
             {
                 EnsureTraining(player);
+                PromoteFinishedLevel(player);
                 ChampionRules.RemindToVisitKing(player);
                 if (player.MLLevel > 0 || player.ChampionLevel > 0)
                     SyncPassives(player);

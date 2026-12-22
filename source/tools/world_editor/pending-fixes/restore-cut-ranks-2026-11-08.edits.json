@@ -1,0 +1,211 @@
+[
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "Calefaction_23",
+   "LineName": "Calefaction",
+   "SpellID": 88,
+   "Level": 23
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "Creeping Path Spec_2",
+   "LineName": "Creeping Path Spec",
+   "SpellID": 11462,
+   "Level": 2
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "Liquifaction_39",
+   "LineName": "Liquifaction",
+   "SpellID": 207,
+   "Level": 39
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "Path of Air_9",
+   "LineName": "Path of Air",
+   "SpellID": 402,
+   "Level": 9
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "Path of Fire_14",
+   "LineName": "Path of Fire",
+   "SpellID": 315,
+   "Level": 14
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "Path of Fire_17",
+   "LineName": "Path of Fire",
+   "SpellID": 306,
+   "Level": 17
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "Path of Fire_28",
+   "LineName": "Path of Fire",
+   "SpellID": 318,
+   "Level": 28
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "Path of Fire_37",
+   "LineName": "Path of Fire",
+   "SpellID": 309,
+   "Level": 37
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "Pyromancy_24",
+   "LineName": "Pyromancy",
+   "SpellID": 366,
+   "Level": 24
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "Vapormancy_13",
+   "LineName": "Vapormancy",
+   "SpellID": 462,
+   "Level": 13
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "Vapormancy_39",
+   "LineName": "Vapormancy",
+   "SpellID": 465,
+   "Level": 39
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-warlock-test-v1-66150",
+   "LineName": "Witchcraft",
+   "SpellID": 66150,
+   "Level": 15
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-mauler-test-v1-67134",
+   "LineName": "Magnetism",
+   "SpellID": 67134,
+   "Level": 26
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-mauler-test-v1-67136",
+   "LineName": "Magnetism",
+   "SpellID": 67136,
+   "Level": 40
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-vampiir-test-v1-69027",
+   "LineName": "Dementia",
+   "SpellID": 69027,
+   "Level": 5
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-heretic-test-v1-70070",
+   "LineName": "Heretic Enhancement Spec",
+   "SpellID": 70070,
+   "Level": 50
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-heretic-test-v1-70106",
+   "LineName": "Heretic Enhancement Spec",
+   "SpellID": 70106,
+   "Level": 25
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-deathknight-test-v1-71127",
+   "LineName": "Death Knight Death Servant Spec",
+   "SpellID": 71127,
+   "Level": 31
+  }
+ },
+ {
+  "table": "LineXSpell",
+  "insert": {
+   "LineXSpell_ID": "local-class-live-v1-75462",
+   "LineName": "Subterranean Spec",
+   "SpellID": 75462,
+   "Level": 26
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11462
+  },
+  "set": {
+   "Damage": -100.0,
+   "Value": 50.0,
+   "Name": "Grove's Assailant"
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11427
+  },
+  "set": {
+   "Name": "Grove's Assailant"
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 70106
+  },
+  "set": {
+   "Name": "Heat Swell"
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 70070
+  },
+  "set": {
+   "Name": "Chthonic Might"
+  }
+ }
+]

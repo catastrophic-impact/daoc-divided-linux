@@ -410,4 +410,59 @@ namespace DOL.GS.RealmAbilities
         public override void AddEffectsInfo(IList<string> list) =>
             list.Add("Group within 2000: for 60 seconds, absorbs 50% of spell damage taken, up to 1500 damage each.");
     }
+
+    // Enchanter RR5 since 1.111 (daoc.gg ra 340): a 2000-point, 50% ablative against melee and magic on the Enchanter,
+    // 3 minutes or until used up, 10-minute reuse, needs a live pet. 1.113 moved Frenzy of the Underhill to Enchantments 50.
+    public class ModernProtectionOfTheUnderhill : ModernRr5Ability
+    {
+        public const int Points = 2000, Absorb = 50, DurationSeconds = 180;
+        public static readonly Spell Ablative = new(new DbSpell { Name = "Protection of the Underhill", Type = eSpellType.BothAblativeArmor.ToString(),
+            Target = eSpellTarget.SELF.ToString(), Value = Points, Damage = Absorb, Duration = DurationSeconds, ClientEffect = 7064, Icon = 7064 }, 50);
+        public ModernProtectionOfTheUnderhill(DbAbility ability, int level) : base(ability, level) { }
+        public static bool HasLivePet(GameLiving living) => living?.ControlledBrain?.Body is { IsAlive: true };
+        public override void Execute(GameLiving living)
+        {
+            if (CannotUse(living)) return;
+            if (!HasLivePet(living))
+            {
+                (living as GamePlayer)?.Out.SendMessage("You need a living pet to use this ability.", eChatType.CT_SpellResisted, eChatLoc.CL_SystemWindow);
+                return;
+            }
+            SendCasterSpellEffectAndCastMessage(living, 7051, true);
+            new ModernProtectionOfTheUnderhillAblative(living, Ablative, GlobalSpellsLines.RealmSpellsSpellLine).ApplyEffectOnTarget(living);
+            DisableSkill(living);
+        }
+        public override void AddEffectsInfo(IList<string> list) =>
+            list.Add("A 2000-point ablative on you that absorbs 50% of melee and magic damage, for 3 minutes or until used up. Needs a living pet.");
+    }
+
+    // The RA's ablative lasts its fixed 3 minutes; spell-duration bonuses do not stretch it.
+    public class ModernProtectionOfTheUnderhillAblative : BothAblativeArmorSpellHandler
+    {
+        public ModernProtectionOfTheUnderhillAblative(GameLiving caster, Spell spell, SpellLine line) : base(caster, spell, line) { }
+        protected override int CalculateEffectDuration(GameLiving target) => Spell.Duration;
+    }
+
+    // Warden RR5 since 1.113 (daoc.gg ra 342): every enemy pet within 500 flees for 30 seconds; it cannot be resisted.
+    // 5-minute reuse. Fury of Nature moved to Nurture 49 in the same patch.
+    public class ModernNaturesBellow : ModernRr5Ability
+    {
+        public const int Radius = 500, Duration = 30000;
+        public ModernNaturesBellow(DbAbility ability, int level) : base(ability, level) { }
+        public override int GetReUseDelay(int level) => 300;
+        public override void Execute(GameLiving living)
+        {
+            if (CannotUse(living) || living.CurrentRegion == null) return;
+            SendCasterSpellEffectAndCastMessage(living, 7072, true);
+            foreach (GameNPC npc in living.GetNPCsInRadius(Radius).ToArray())
+                if (npc.IsAlive && DOL.GS.Spells.WarlockPetFearHandler.IsEnemyPet(living, npc))
+                    Scare(living, npc);
+            DisableSkill(living);
+        }
+        // Unresistable: no resist roll and an earlier fear's immunity does not stop it; it grants no immunity itself.
+        public static void Scare(GameLiving warden, GameNPC pet) =>
+            ECSGameEffectFactory.Create(new(pet, Duration, 1), (in ECSGameEffectInitParams i) => new WarlockPetFearEffect(i, warden, false));
+        public override void AddEffectsInfo(IList<string> list) =>
+            list.Add("Every enemy pet within 500 flees in terror for 30 seconds. Cannot be resisted.");
+    }
 }

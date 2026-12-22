@@ -63,12 +63,15 @@ namespace DOL.GS
                             break;
 
                         log.Info("INFO: TaskMaster Dungeons activated");
+                        // DR-628: the dungeon type is the player's answer, for groups and solo players alike
+                        // (it used to be Ranged for every group and Melee for every solo player).
+                        TaskDungeonMission.eDungeonType dungeonType = TaskDungeonMission.DungeonTypeFromChoice(str) ?? TaskDungeonMission.eDungeonType.Melee;
                         TaskDungeonMission mission;
                         if (player.Group != null)
-                        	mission = new TaskDungeonMission(player.Group, TaskDungeonMission.eDungeonType.Ranged);
+                        	mission = new TaskDungeonMission(player.Group, dungeonType);
                         else
                         {
-                            mission = new TaskDungeonMission(player, TaskDungeonMission.eDungeonType.Melee);
+                            mission = new TaskDungeonMission(player, dungeonType);
                             player.Mission = mission;
                         }
                         /*

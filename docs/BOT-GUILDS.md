@@ -82,6 +82,14 @@ Protectors, Tir na Nog Adventurers).
   Some are casual, as many 2003 guilds were ("Pie and Pints", "Tavern Regulars"). Names are
   unique on the server.
 - **Rank titles** are set by charter (for example Warlord, Captain, Soldier, Recruit for RvR).
+- **Emblems (DR-449):** every bot guild gets an emblem when it is founded: a logo of its own realm
+  with a random pattern and two different colours, never one another guild already uses. Members
+  wear it on cloaks and shields, and keeps the guild claims from then on fly it.
+  - Realm logos come from the stock 1.130 client's `insignia.csv` file prefixes: `B_` Albion
+    (1-40, 121, 124-148, 199-217), `N_` Midgard (41-80, 122, 174-198, 218-236), `H_` Hibernia
+    (81-120, 123, 149-173, 237-255).
+  - Guilds founded before this get one at the next server start, only while `bot_guilds_enabled`
+    is on. An emblem already set is never changed. The log line is `BOT_GUILDS emblem`.
 - **When it runs:** 90 seconds after start, then every 10 minutes. It reads the roster and writes
   only its own two tables (below) and new `Guild`/`GuildRank` rows, so it never competes with the
   bots' own status saves.
@@ -156,6 +164,30 @@ something (docs/bot-voices/DESIGN.md 3.7). The lines in `AutonomousBotGuildChatL
   - No: no more offers for 24 hours.
 - **Unprompted offers:** now and then, an officer standing near you while you're unguilded and
   within 10 levels offers an invite, at most once a day per character.
+- **Promotion (2026-11-18, `AutonomousBotGuildPlayerRanks`):** a real player climbs from rank 8 to
+  rank 0. Bots only hold ranks 9, 1 and 0, so players use the ranks the bots leave empty. A rank-0
+  player sits beside the bot leader; the bots' own leader, keep and economy code ignores players.
+  Every minute online in the guild counts, and so does every minute grouped with a guildmate (bot
+  or player). Deeds count from the day you joined.
+
+  | Rank | Needs (hours × `bot_guild_player_rank_pace`) | New right |
+  |---|---|---|
+  | 7 | 2h in guild | emblem |
+  | 5 | 8h, 2h grouped, level 20 | alliance chat |
+  | 3 | 20h, 6h grouped, level 40, 1 deed | officer chat |
+  | 2 | 40h, 12h grouped, level 50, 2 deeds | invite, promote |
+  | 1 | 80h, 25h grouped, level 50, 3 deeds | claim/upgrade keeps |
+  | 0 | 150h, 50h grouped, level 50, 4 deeds | everything (bank, dues, alliances, remove) |
+
+  - **Deeds:** RvR guilds count one per 25 RvR kills, raiding guilds one per 2 named kills, and
+    crafting guilds use the primary trade skill (400/600/800/1000). Every guild also counts one
+    deed per 15h grouped with guildmates, and the larger number is used.
+  - **Rules:** you climb in order, and a failed step stops the climb. Several steps can be
+    reached at once. You are never demoted, and a rank set by hand stays.
+  - **Leaving:** joining another guild starts you over. Rejoining the same guild with nothing in
+    between keeps your progress.
+  - **Announcements:** a system message, a guild message, and one or two bots congratulate you.
+  - **`/gc standing`** shows your rank, your time and deeds, and what the next rank needs.
 
 ### 3.6 Grouping (phase 3)
 
@@ -203,9 +235,9 @@ something (docs/bot-voices/DESIGN.md 3.7). The lines in `AutonomousBotGuildChatL
   | Social | none |
 
   Your guild keeps whatever dues its leader set; bots you invited pay them.
-- **Merit points:** a bot's level-ups earn its guild the same merit points as a player's
-  (`level × (3 + level/25)`, one award per level gained), and since 1.1.2 its realm ranks do too
-  (`GuildEvents.RealmRankUp`: `(3 × (rank − 1))²` per realm level above RR2L0, none for RR2–RR5 L0).
+- **Merit points** follow the same rules for players and autonomous bots. Each character level earns
+  `level × (3 + level/25)`. Each new realm rank from RR2 earns `3 × (rank − 1)²` once.
+  Reaching RR5L0 earns 48 merit points. RR5L1 through RR5L9 earn none.
 - **Bots in your guild (1.1.2, from a r/daoc report, owner 2026-11-03: "Merit + dues"):** a gamebot you invited
   (`AutonomousBotGuilds`, kept off the bot's `Guild`) pays your leader's dues rate from the real coin it loots, alone,
   in a group split or in a dragon raid, and earns your guild merit for levels and realm ranks, as above. Setting
@@ -234,11 +266,6 @@ something (docs/bot-voices/DESIGN.md 3.7). The lines in `AutonomousBotGuildChatL
 
 - **Guild houses:** buying and furnishing a house needs the housing system's lot and rent flow,
   and bots would never use the house. A bot guild house would be decoration only.
-- **Emblems:**
-  - Bot guilds have no emblem, so a keep they claim shows the default banner.
-  - The emblem number packs a logo id, and which logo ids each realm's client offers isn't known
-    here. A guessed id could draw nothing or another realm's logo.
-  - Needs a check in the client first.
 - **Shared Leveling-guild camps:** guildmates group first (phase 3), but a Leveling guild doesn't
   pick one camp for its members outside groups.
 - **Spending the guild bank:** bot guilds collect dues but don't spend the bank yet (in this
@@ -255,6 +282,8 @@ something (docs/bot-voices/DESIGN.md 3.7). The lines in `AutonomousBotGuildChatL
 | `bot_guild_min_level` | 5 | lowest level that joins a bot guild |
 | `bot_guild_social` | True | guild chat, greetings, replies, recruiting (phase 2) |
 | `bot_guild_recruit_player` | True | bot officers may invite you (phase 2) |
+| `bot_guild_player_promotion` | True | real players climb bot guild ranks to 0 (3.5) |
+| `bot_guild_player_rank_pace` | 1.0 | scales the hours each rank needs (0.01 for testing) |
 | `bot_guild_claims_keeps` | True | keep claims and claim defense (phase 4) |
 | `bot_guild_economy` | True | dues, merit points, buffs (phase 5) |
 | `bot_guild_alliances` | True | realm alliances (phase 6) |

@@ -1,0 +1,151 @@
+{
+ "format": "offline-daoc-world-editor-2",
+ "created": "2026-11-13T21:09:46.395173+00:00",
+ "clientWorld": "bb01d5e0ea8847ce322f77ff0f61fa511cdd4b62aee99f583e39db36b54983dc",
+ "changes": [
+  {
+   "table": "LineXSpell",
+   "key": "local-bainshee-test-v1-68129",
+   "op": "update",
+   "before": {
+    "Level": 38
+   },
+   "after": {
+    "Level": 50
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "26133eb9-f6ac-4287-906d-7e886b44a149",
+   "op": "update",
+   "before": {
+    "Level": 3
+   },
+   "after": {
+    "Level": 2
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "5ab7fdca-9845-493d-a309-4cb997b8d0c7",
+   "op": "update",
+   "before": {
+    "Level": 6
+   },
+   "after": {
+    "Level": 5
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "004fa3c4-621f-4c74-963a-8b395734010e",
+   "op": "update",
+   "before": {
+    "Level": 16
+   },
+   "after": {
+    "Level": 15
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "93bd8288-d38b-412b-a967-153c8c8d6611",
+   "op": "update",
+   "before": {
+    "Level": 23
+   },
+   "after": {
+    "Level": 22
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "2145c315-30f1-4813-9ec0-b3c2314c2e3e",
+   "op": "update",
+   "before": {
+    "Level": 9
+   },
+   "after": {
+    "Level": 1
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "3ade682e-1e60-44af-a7b7-74e6dc2a39f0",
+   "op": "update",
+   "before": {
+    "Level": 23
+   },
+   "after": {
+    "Level": 21
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "78ed7ef9-60b8-400d-92fa-94c59e8a1e6a",
+   "op": "update",
+   "before": {
+    "Level": 22
+   },
+   "after": {
+    "Level": 19
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Spirit Enhancement_23",
+   "op": "update",
+   "before": {
+    "Level": 23
+   },
+   "after": {
+    "Level": 20
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Vapormancy_1",
+   "op": "update",
+   "before": {
+    "Level": 1
+   },
+   "after": {
+    "Level": 2
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Valewalker Arb Path Spec_9",
+   "op": "update",
+   "before": {
+    "Level": 9
+   },
+   "after": {
+    "Level": 2
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Valewalker Arb Path Spec_17",
+   "op": "update",
+   "before": {
+    "Level": 17
+   },
+   "after": {
+    "Level": 11
+   }
+  },
+  {
+   "table": "LineXSpell",
+   "key": "Valewalker Arb Path Spec_37",
+   "op": "update",
+   "before": {
+    "Level": 37
+   },
+   "after": {
+    "Level": 32
+   }
+  }
+ ],
+ "note": "Server-sent NPC/object positions need no client binary patch. Geometry edits require matching client assets and rebuilt navigation."
+}

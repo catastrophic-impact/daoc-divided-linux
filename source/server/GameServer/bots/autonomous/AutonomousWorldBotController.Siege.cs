@@ -232,6 +232,7 @@ namespace DOL.GS
                     Spell spell = kit == null || line == null ? null : SkillBase.FindSpell(kit.SpellID, line);
                     if (!synthetic && (spell == null || !ValidSiegeSpell(_siegeKind, spell.SpellType))) { _siegeNextAttempt = now + 30_000; return false; }
                     owned = CreateSiegeWeapon(_siegeKind);
+                    AutonomousSiegeCleanup.MarkBotMade(owned); // DR-032: removed if its realm takes the keep
                     // On the verified spot itself (the operator stops up to 90 short of it).
                     owned.CurrentRegion = bot.CurrentRegion;
                     owned.X = (int)_siegePosition.Value.X; owned.Y = (int)_siegePosition.Value.Y; owned.Z = (int)_siegePosition.Value.Z;

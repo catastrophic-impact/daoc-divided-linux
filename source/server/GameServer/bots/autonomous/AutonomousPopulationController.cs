@@ -77,10 +77,8 @@ public static class AutonomousPopulationController
         Interlocked.Increment(ref _loginGeneration);
         _timer?.Dispose();
         _timer = null;
-        // Persist the coalesced launcher/status batch here. Inventories are
-        // event-driven and included only when loot, equipment, buying, selling,
-        // or training actually changed them; there is no shutdown-wide rewrite.
-        AutonomousBotStatusPersistence.FlushAll();
+        // GameServer drains pending status and inventory after its final save
+        // sweep. This event fires before that sweep queues the active roster.
         PendingSpawns.Clear();
         PendingCommands.Clear();
         _cachedRoster = Array.Empty<OfflineWorldBotRecord>();

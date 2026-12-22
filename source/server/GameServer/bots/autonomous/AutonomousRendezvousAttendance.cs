@@ -29,6 +29,9 @@ namespace DOL.GS
         private readonly Dictionary<long, int> _deathsAtStart = new();
         private readonly HashSet<long> _deathLimited = new();
         private readonly Dictionary<long, long> _due = new();
+        // Death and route failures shorten deadlines. Measure attendance from
+        // the actual start even after a smaller roster inherits the same wait.
+        private readonly Dictionary<long, long> _started = new();
         private readonly HashSet<long> _arrived = new();
         private readonly Dictionary<long, DateTime> _dueUtc = new();
         public long Revision { get; private set; }
@@ -37,6 +40,7 @@ namespace DOL.GS
         {
             if (_due.TryAdd(memberId, now + TimeoutMilliseconds))
             {
+                _started[memberId] = now;
                 _dueUtc[memberId] = (utcNow ?? DateTime.UtcNow).AddMilliseconds(TimeoutMilliseconds);
                 Revision++;
             }
@@ -91,7 +95,9 @@ namespace DOL.GS
             _deathsAtStart.TryGetValue(memberId, out int start) ? Math.Max(0, deathCount - start) : 0;
 
         public long WaitedMilliseconds(long memberId, long now) =>
-            _due.TryGetValue(memberId, out long due) ? now - (due - TimeoutMilliseconds) : 0;
+            _started.TryGetValue(memberId, out long start) ? Math.Max(0, now - start) : 0;
+
+        public bool MissedAfterDeath(long memberId) => _deathLimited.Contains(memberId);
 
         /// <summary>
         /// Starts one new, shared attendance window after the coordinator has
@@ -101,12 +107,7 @@ namespace DOL.GS
         /// </summary>
         public void Rebase(IEnumerable<long> memberIds, long now, DateTime? utcNow = null)
         {
-            _due.Clear();
-            _arrived.Clear();
-            _dueUtc.Clear();
-            _deathsAtStart.Clear();
-            _deathLimited.Clear();
-            Revision++;
+            Reset();
             foreach (long memberId in memberIds)
                 Add(memberId, now, utcNow);
         }
@@ -118,6 +119,7 @@ namespace DOL.GS
         public void RebaseAfterRosterReduction(IEnumerable<long> memberIds, long now, DateTime? utcNow = null)
         {
             var previous = new Dictionary<long, long>(_due);
+            var starts = new Dictionary<long, long>(_started);
             var deathsAtStart = new Dictionary<long, int>(_deathsAtStart);   // the same wait goes on: keep counting
             DateTime utc = utcNow ?? DateTime.UtcNow;
             Rebase(memberIds, now, utc);
@@ -127,6 +129,7 @@ namespace DOL.GS
             foreach (long memberId in _due.Keys.ToArray())
             {
                 if (!previous.TryGetValue(memberId, out long formerDeadline)) continue;
+                _started[memberId] = starts[memberId];
                 long deadline = Math.Min(_due[memberId], Math.Max(formerDeadline, now + 2 * 60_000L));
                 _due[memberId] = deadline;
                 _dueUtc[memberId] = utc.AddMilliseconds(deadline - now);
@@ -135,6 +138,7 @@ namespace DOL.GS
 
         public void Reset()
         {
+            _started.Clear();
             _due.Clear();
             _arrived.Clear();
             _dueUtc.Clear();

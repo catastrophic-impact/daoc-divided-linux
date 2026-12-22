@@ -1,0 +1,83 @@
+[
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11237
+  },
+  "set": {
+   "Power": -20
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11239
+  },
+  "set": {
+   "Power": -20
+  }
+ },
+ {
+  "table": "Spell",
+  "where": {
+   "SpellID": 11240
+  },
+  "set": {
+   "Power": -20
+  }
+ },
+ {
+  "table": "SpellXCustomValues",
+  "insert": {
+   "CustomParamID": 871204001,
+   "SpellID": 77479,
+   "KeyName": "PulseLifetime",
+   "Value": "1200"
+  }
+ },
+ {
+  "table": "SpellXCustomValues",
+  "insert": {
+   "CustomParamID": 871204002,
+   "SpellID": 77480,
+   "KeyName": "PulseLifetime",
+   "Value": "1200"
+  }
+ },
+ {
+  "table": "SpellXCustomValues",
+  "insert": {
+   "CustomParamID": 871204003,
+   "SpellID": 77481,
+   "KeyName": "PulseLifetime",
+   "Value": "1200"
+  }
+ },
+ {
+  "table": "SpellXCustomValues",
+  "insert": {
+   "CustomParamID": 871204004,
+   "SpellID": 77482,
+   "KeyName": "PulseLifetime",
+   "Value": "1200"
+  }
+ },
+ {
+  "table": "SpellXCustomValues",
+  "insert": {
+   "CustomParamID": 871204005,
+   "SpellID": 77483,
+   "KeyName": "PulseLifetime",
+   "Value": "1200"
+  }
+ },
+ {
+  "table": "SpellXCustomValues",
+  "insert": {
+   "CustomParamID": 871204006,
+   "SpellID": 77484,
+   "KeyName": "PulseLifetime",
+   "Value": "1200"
+  }
+ }
+]

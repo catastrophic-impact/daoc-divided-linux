@@ -140,4 +140,36 @@ public class UT_BotBuffRules
         Assert.That(BotBuffRules.NeedsRefresh(false, true, 20 * 60_000, 1_000), Is.False);
         Assert.That(BotBuffRules.NeedsRefresh(false, false, 120_000, 1_000), Is.False, "short buffs are not refreshed");
     }
+
+    private static Spell Haste(string target, int concentration, int durationSeconds) => new(new DOL.Database.DbSpell
+    {
+        SpellID = 9_478, Name = "haste", Type = "CombatSpeedBuff", Target = target, Value = 20,
+        Concentration = concentration, Duration = durationSeconds, Range = 1500,
+    }, 50);
+
+    /// <summary>
+    /// DR-478 (healers don't give haste): CombatSpeedBuff was not a maintained class buff, so the concentration realm
+    /// hastes of the Healer (Purity of Aggression), Druid (Hunter's Assault) and Friar (Imbue Greater Alacrity), and
+    /// long timed realm hastes, never got a target from upkeep or the defensive selector. Celerity-style 20 s group
+    /// hastes stay fight-only and pet hastes stay with the pet logic.
+    /// </summary>
+    [Test]
+    public void ConcentrationAndLongRealmHastesAreKeptUpLikeOtherBuffs()
+    {
+        Assert.That(DOL.AI.Brain.BotBrain.IsMaintainableClassBuff(Haste("Realm", 19, 0)), Is.True, "Purity of Aggression");
+        Assert.That(DOL.AI.Brain.BotBrain.IsMaintainableClassBuff(Haste("Realm", 0, 600)), Is.True, "10 minute realm haste");
+        Assert.That(DOL.AI.Brain.BotBrain.IsMaintainableClassBuff(Haste("Group", 0, 20)), Is.False, "Celerity");
+        Assert.That(DOL.AI.Brain.BotBrain.IsMaintainableClassBuff(Haste("Pet", 0, 600)), Is.False, "pet haste");
+        Assert.That(BotBuffRules.IsMaintainedOutOfCombat(eSpellType.CombatSpeedBuff, true, false, 0), Is.True);
+    }
+
+    [Test]
+    public void HasteGoesToFightersFirstAndToCasterBotsLast()
+    {
+        foreach (eCharacterClass fighter in new[] { eCharacterClass.Armsman, eCharacterClass.Berserker, eCharacterClass.Blademaster })
+            Assert.That(Need(eSpellType.CombatSpeedBuff, fighter, false), Is.EqualTo(BotBuffNeed.Required));
+        Assert.That(Need(eSpellType.CombatSpeedBuff, eCharacterClass.Wizard, true), Is.EqualTo(BotBuffNeed.Optional));
+        Assert.That(Need(eSpellType.CombatSpeedBuff, eCharacterClass.Wizard, true, player: true), Is.EqualTo(BotBuffNeed.Required),
+            "a real player always gets it");
+    }
 }

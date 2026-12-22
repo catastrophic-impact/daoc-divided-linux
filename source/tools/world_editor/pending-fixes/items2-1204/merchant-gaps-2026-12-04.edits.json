@@ -1,0 +1,92 @@
+[
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "MerchantItem_ID": "items2-1204-77793019-23",
+   "ItemListID": "77793019",
+   "ItemTemplateID": "dark_blue_cloth_dye3",
+   "PageNumber": 0,
+   "SlotPosition": 23
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "MerchantItem_ID": "items2-1204-lv_store_bp_jewelry_hib-25",
+   "ItemListID": "lv_store_bp_jewelry_hib",
+   "ItemTemplateID": "CloakoftheArchEtheralist",
+   "PageNumber": 0,
+   "SlotPosition": 25
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "MerchantItem_ID": "items2-1204-lv_store_bp_jewelry_hib-26",
+   "ItemListID": "lv_store_bp_jewelry_hib",
+   "ItemTemplateID": "TornCloakofPower",
+   "PageNumber": 0,
+   "SlotPosition": 26
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "MerchantItem_ID": "items2-1204-lv_store_bp_jewelry_hib-27",
+   "ItemListID": "lv_store_bp_jewelry_hib",
+   "ItemTemplateID": "Cloak_of_Thor's_Favored",
+   "PageNumber": 0,
+   "SlotPosition": 27
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "MerchantItem_ID": "items2-1204-lv_store_bp_jewelry_hib-28",
+   "ItemListID": "lv_store_bp_jewelry_hib",
+   "ItemTemplateID": "SpraggonDefendersCloak",
+   "PageNumber": 0,
+   "SlotPosition": 28
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "MerchantItem_ID": "items2-1204-lv_store_bp_jewelry_hib-29",
+   "ItemListID": "lv_store_bp_jewelry_hib",
+   "ItemTemplateID": "TomteDefendersCloak",
+   "PageNumber": 0,
+   "SlotPosition": 29
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "MerchantItem_ID": "items2-1204-lv_store_bp_jewelry_mid-25",
+   "ItemListID": "lv_store_bp_jewelry_mid",
+   "ItemTemplateID": "CloakoftheArchEtheralist",
+   "PageNumber": 0,
+   "SlotPosition": 25
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "MerchantItem_ID": "items2-1204-lv_store_df_blood_hib-24",
+   "ItemListID": "lv_store_df_blood_hib",
+   "ItemTemplateID": "bounty_basalt_buckler_of_oblivion_all",
+   "PageNumber": 0,
+   "SlotPosition": 24
+  }
+ },
+ {
+  "table": "MerchantItem",
+  "insert": {
+   "MerchantItem_ID": "items2-1204-lv_store_df_blood_hib-25",
+   "ItemListID": "lv_store_df_blood_hib",
+   "ItemTemplateID": "bounty_brimstone_shield_of_chaos_all",
+   "PageNumber": 0,
+   "SlotPosition": 25
+  }
+ }
+]

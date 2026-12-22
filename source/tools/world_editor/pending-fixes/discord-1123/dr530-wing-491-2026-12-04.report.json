@@ -1,0 +1,306 @@
+{
+ "zone": "Maze of Madness",
+ "floor_points": 1044,
+ "spots": 166,
+ "spawns": 32,
+ "bosses": [],
+ "unplaced": [
+  "Disturbed Possessor",
+  "Obstinate Mystagogue",
+  "Obstinate Consul",
+  "Gargoyle Bonesnapper",
+  "Crahghk Thundermaw",
+  "Paragon of Madness"
+ ],
+ "deepest_walk": 14107,
+ "spawn_list": [
+  {
+   "name": "Frenzied Hound",
+   "at": [
+    35136,
+    37248,
+    18267
+   ],
+   "walk": 361
+  },
+  {
+   "name": "Frenzied Hound",
+   "at": [
+    34752,
+    37056,
+    18270
+   ],
+   "walk": 768
+  },
+  {
+   "name": "Frenzied Hound",
+   "at": [
+    36678,
+    37253,
+    18283
+   ],
+   "walk": 1483
+  },
+  {
+   "name": "Frenzied Hound",
+   "at": [
+    35703,
+    35695,
+    18322
+   ],
+   "walk": 2022
+  },
+  {
+   "name": "Savage Hound",
+   "at": [
+    37200,
+    36069,
+    18312
+   ],
+   "walk": 2514
+  },
+  {
+   "name": "Savage Hound",
+   "at": [
+    37036,
+    35562,
+    18338
+   ],
+   "walk": 2948
+  },
+  {
+   "name": "Savage Hound",
+   "at": [
+    33161,
+    39217,
+    18327
+   ],
+   "walk": 3627
+  },
+  {
+   "name": "Savage Hound",
+   "at": [
+    32064,
+    38784,
+    18280
+   ],
+   "walk": 4437
+  },
+  {
+   "name": "Obstinate Master Archer",
+   "at": [
+    31488,
+    38592,
+    18267
+   ],
+   "walk": 5021
+  },
+  {
+   "name": "Obstinate Master Archer",
+   "at": [
+    31680,
+    38016,
+    18268
+   ],
+   "walk": 5300
+  },
+  {
+   "name": "Obstinate Master Archer",
+   "at": [
+    34560,
+    40704,
+    18279
+   ],
+   "walk": 5720
+  },
+  {
+   "name": "Obstinate Master Archer",
+   "at": [
+    34508,
+    40240,
+    18373
+   ],
+   "walk": 6256
+  },
+  {
+   "name": "Obstinate Duelist",
+   "at": [
+    35136,
+    40128,
+    18267
+   ],
+   "walk": 6519
+  },
+  {
+   "name": "Obstinate Duelist",
+   "at": [
+    34832,
+    39800,
+    18302
+   ],
+   "walk": 6681
+  },
+  {
+   "name": "Obstinate Duelist",
+   "at": [
+    30491,
+    41014,
+    18336
+   ],
+   "walk": 7093
+  },
+  {
+   "name": "Obstinate Duelist",
+   "at": [
+    30104,
+    36531,
+    18339
+   ],
+   "walk": 7582
+  },
+  {
+   "name": "Obstinate Valorant",
+   "at": [
+    29376,
+    40704,
+    18306
+   ],
+   "walk": 8095
+  },
+  {
+   "name": "Obstinate Valorant",
+   "at": [
+    28800,
+    40704,
+    18271
+   ],
+   "walk": 8670
+  },
+  {
+   "name": "Obstinate Valorant",
+   "at": [
+    29563,
+    42619,
+    18321
+   ],
+   "walk": 9105
+  },
+  {
+   "name": "Obstinate Valorant",
+   "at": [
+    30528,
+    35136,
+    18304
+   ],
+   "walk": 9423
+  },
+  {
+   "name": "Quickstride Gargoyle",
+   "at": [
+    28777,
+    35495,
+    18337
+   ],
+   "walk": 9709
+  },
+  {
+   "name": "Quickstride Gargoyle",
+   "at": [
+    28416,
+    43008,
+    18271
+   ],
+   "walk": 10117
+  },
+  {
+   "name": "Quickstride Gargoyle",
+   "at": [
+    28032,
+    42816,
+    18275
+   ],
+   "walk": 10397
+  },
+  {
+   "name": "Quickstride Gargoyle",
+   "at": [
+    27648,
+    42432,
+    18281
+   ],
+   "walk": 10751
+  },
+  {
+   "name": "Stoneskin Gargoyle",
+   "at": [
+    31488,
+    33984,
+    18293
+   ],
+   "walk": 11287
+  },
+  {
+   "name": "Stoneskin Gargoyle",
+   "at": [
+    28224,
+    37056,
+    18287
+   ],
+   "walk": 11590
+  },
+  {
+   "name": "Stoneskin Gargoyle",
+   "at": [
+    32256,
+    33792,
+    18301
+   ],
+   "walk": 11830
+  },
+  {
+   "name": "Stoneskin Gargoyle",
+   "at": [
+    26880,
+    43200,
+    18316
+   ],
+   "walk": 12101
+  },
+  {
+   "name": "Thunderclap Gargoyle",
+   "at": [
+    31743,
+    33132,
+    18243
+   ],
+   "walk": 12232
+  },
+  {
+   "name": "Thunderclap Gargoyle",
+   "at": [
+    32256,
+    33024,
+    18279
+   ],
+   "walk": 12466
+  },
+  {
+   "name": "Thunderclap Gargoyle",
+   "at": [
+    26728,
+    36951,
+    18328
+   ],
+   "walk": 12708
+  },
+  {
+   "name": "Thunderclap Gargoyle",
+   "at": [
+    27840,
+    38592,
+    18266
+   ],
+   "walk": 13165
+  }
+ ]
+}
