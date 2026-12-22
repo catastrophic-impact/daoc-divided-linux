@@ -223,37 +223,23 @@ namespace DOL.GS.PacketHandler.Client.v168
 
 				GameClient otherClient = ClientService.Instance.GetClientFromAccountName(username);
 
-				if (otherClient != null)
+				if (otherClient != null && otherClient != client)
 				{
-					if (otherClient.ClientState is GameClient.eClientState.Connecting)
-					{
-						if (Log.IsInfoEnabled)
-							Log.Info("User is already connecting, ignored.");
+					// daoc-divided-linux: a new login for an account takes over at once. The old session is ended the way
+					// the link-death timer ends it (socket closed, character saved and removed, client unregistered)
+					// instead of denying the login until that timer runs out (up to 60 s; reconnects, crashed clients
+					// and test tools all hit it).
+					if (Log.IsInfoEnabled)
+						Log.Info($"User {username} logged in again: ending the old session ({otherClient.ClientState}).");
 
-						client.Out.SendLoginDenied(eLoginError.AccountAlreadyLoggedIn);
+					otherClient.LinkDeathQuit();
+
+					if (otherClient.ClientState is not GameClient.eClientState.Disconnected)   // (the client service drops its entry on its next tick, so test the old client itself)
+					{
+						client.Out.SendLoginDenied(eLoginError.AccountIsInLogoutProcedure);   // (should not happen: the old client did not leave)
 						success = false;
 						return;
 					}
-
-					// Check link death timer instead of client state to account for soft link deaths.
-					if (otherClient.Player?.IsLinkDeathTimerRunning == true)
-					{
-						if (Log.IsInfoEnabled)
-							Log.Info("User is still being logged out from linkdeath!");
-
-						client.Out.SendLoginDenied(eLoginError.AccountIsInLogoutProcedure);
-						success = false;
-					}
-					else
-					{
-						if (Log.IsInfoEnabled)
-							Log.Info("User already logged in!");
-
-						client.Out.SendLoginDenied(eLoginError.AccountAlreadyLoggedIn);
-						success = false;
-					}
-
-					return;
 				}
 
 				Regex goodName = new Regex("^[a-zA-Z0-9]*$");
