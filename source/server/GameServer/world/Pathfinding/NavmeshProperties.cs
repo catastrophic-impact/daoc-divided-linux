@@ -11,7 +11,7 @@ namespace DOL.GS
         [ServerProperty("pathfinding", "navmesh_idle_unload_minutes", "With navmesh_lazy_load on: minutes a zone's navmesh may sit unused before it is freed (minimum 1).", 10)]
         public static int NAVMESH_IDLE_UNLOAD_MINUTES;
 
-        [ServerProperty("pathfinding", "navmesh_tile_streaming", "Keep only the navmesh tiles that queries touch in memory (read from the zone's .nav file when needed, freed after navmesh_tile_idle_seconds unused) instead of whole zones. Cuts native memory by about three quarters. Takes effect at the next server start.", false)]
+        [ServerProperty("pathfinding", "navmesh_tile_streaming", "Keep only the navmesh tiles that queries touch in memory (read from the zone's .nav file when needed, freed after navmesh_tile_idle_seconds unused) instead of whole zones. Cuts native memory by about three quarters. Takes effect at the next server start.", true)]
         public static bool NAVMESH_TILE_STREAMING;
 
         [ServerProperty("pathfinding", "navmesh_tile_idle_seconds", "With navmesh_tile_streaming on: seconds a tile may sit unused before it is freed (minimum 30).", 300)]

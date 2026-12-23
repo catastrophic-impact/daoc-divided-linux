@@ -199,6 +199,42 @@ namespace DOL.GS
             }
         }
 
+        /// <summary>
+        /// A bot (autonomous or companion) standing in a player's group looks around now and then, so it does not stand like a statue:
+        /// after <see cref="StandingStillMs"/> of standing still, every 8-20 s a turn of 30-150 degrees (sent gradually). Look only, no emotes
+        /// or steps; never in a fight, casting, resting, crowd controlled or dead. The group's leader is the one who sees it, so no watcher check.
+        /// </summary>
+        public static bool GroupLook(GameBot bot)
+        {
+            if (!On || bot == null || !bot.IsPlayerLedGroup || bot.ObjectState != GameObject.eObjectState.Active || !bot.IsAlive || bot.InCombat ||
+                bot.IsAttacking || bot.IsCasting || bot.IsStealthed || bot.IsCrowdControlled || bot.IsMoving ||
+                bot.IsOnStableMasterRoute || bot.TargetObject is GameLiving { IsAlive: true } enemy && enemy != bot && enemy.Realm != bot.Realm)
+                return false;
+            try
+            {
+                BodyState state = States.GetValue(bot, _ => new BodyState());
+                long now = GameLoop.GameLoopTime;
+                float dx = bot.X - state.LastX, dy = bot.Y - state.LastY;
+                if (dx * dx + dy * dy > 24 * 24)
+                {
+                    state.StillSinceTick = now;
+                    state.LastX = bot.X;
+                    state.LastY = bot.Y;
+                    return false;
+                }
+                if (now - state.StillSinceTick < StandingStillMs || now < state.NextActTick)
+                    return false;
+                state.NextActTick = now + 8_000 + (long)(Random.Shared.NextDouble() * 12_000);
+                BotTurning.TurnGradually(bot, Turned(bot.Heading, LookOffset(Random.Shared.NextDouble(), Random.Shared.NextDouble())));
+                Count(ref _looks);
+                return true;
+            }
+            catch (Exception)
+            {
+                return false;
+            }
+        }
+
         private static bool Act(GameBot bot, BodySpot spot, Vector3 anchor, bool allowStep)
         {
             if (!On || !Eligible(bot))

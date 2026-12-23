@@ -39,9 +39,11 @@ public class BotCommand : AbstractCommandHandler, ICommandHandler
                     AutonomousPlayerPilot.Enable(client.Player);
                     break;
                 case "create":
+                    if (CompanionAccess.Refusal(client.Player) is { } createRefused) { client.Out.SendMessage(createRefused, eChatType.CT_System, eChatLoc.CL_SystemWindow); break; }
                     HandleCreate(client, args);
                     break;
                 case "spawn":
+                    if (CompanionAccess.Refusal(client.Player) is { } spawnRefused) { client.Out.SendMessage(spawnRefused, eChatType.CT_System, eChatLoc.CL_SystemWindow); break; }
                     HandleSpawn(client, args);
                     break;
                 case "list":

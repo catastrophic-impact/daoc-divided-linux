@@ -75,7 +75,7 @@ namespace DOL.GS.Tests
         [Test]
         public void RaidsComeEveryFourHoursAndAnUntouchedWorldMovesToIt()
         {
-            Assert.That(Policy.ScheduleMinutes, Is.EqualTo(240));
+            Assert.That(Policy.ScheduleMinutes, Is.EqualTo(0), "off: raids start only when a player calls one (owner 2026-12-23)");
             var untouched = new Dictionary<string, (string Value, string DefaultValue)> { ["realm_raid_schedule_minutes"] = ("150", "150") };
             var planned = DOL.GS.ServerProperties.LivingServerSettingsUpgrade.PlanChanges("1.1.2.1", untouched);
             Assert.That(planned.Select(c => (c.Key, c.NewDefault)), Is.EqualTo(new[] { ("realm_raid_schedule_minutes", "240") }));

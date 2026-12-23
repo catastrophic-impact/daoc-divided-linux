@@ -198,6 +198,11 @@ namespace DOL.GS.Commands
         public void OnCommand(GameClient client, string[] args)
         {
             GamePlayer player = client.Player;
+            if (CompanionAccess.Refusal(player) is { } refused)
+            {
+                DisplayMessage(client, refused);
+                return;
+            }
             if (args.Length < 2)
             {
                 if (player.Group != null && player.Group.MemberCount >= player.Group.MaximumMemberCount)
@@ -278,6 +283,11 @@ namespace DOL.GS.Commands
         internal static void Spawn(GameClient client, eCharacterClass characterClass, TemporaryGroupSpecCatalog.Option spec = null)
         {
             GamePlayer player = client?.Player;
+            if (player != null && CompanionAccess.Refusal(player) is { } refused)
+            {
+                player.Out.SendMessage(refused, eChatType.CT_System, eChatLoc.CL_SystemWindow);
+                return;
+            }
             if (player == null || !TemporaryGroupClassCatalog.ForRealm(player.Realm)
                     .Any(entry => entry.CharacterClass == characterClass))
                 return;

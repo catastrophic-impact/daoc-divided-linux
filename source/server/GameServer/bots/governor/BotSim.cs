@@ -13,7 +13,7 @@ namespace DOL.GS
     /// <summary>Settings for the simulation of far (sleeping) bots (daoc-divided-linux addition, not part of DividedRealms).</summary>
     public static class BotSimProperties
     {
-        [ServerProperty("bots", "bot_sim_enabled", "Simulate bots that are logged out by level-of-detail (needs bot_lod_enabled): a bot on a PvE task walks to its camp at its real speed and then fights there in cycles, so when a player comes near it logs in where it would really be, with the health, power and endurance it would have. Nothing is placed or pathed while it sleeps.", false)]
+        [ServerProperty("bots", "bot_sim_enabled", "Simulate bots that are logged out by level-of-detail (needs bot_lod_enabled): a bot on a PvE task walks to its camp at its real speed and then fights there in cycles, so when a player comes near it logs in where it would really be, with the health, power and endurance it would have. Nothing is placed or pathed while it sleeps.", true)]
         public static bool ENABLED;
 
         [ServerProperty("bots", "bot_sim_interval_seconds", "Seconds between steps of the simulation of sleeping bots.", 5)]
@@ -263,6 +263,19 @@ namespace DOL.GS
                     }
                     if (record.ObjectiveKind is not ("SoloPve" or "GroupPve"))
                         continue;
+                    // daoc-divided-linux: a bot that was never awake has a task but no camp: put it at one that fits (disposable bots), so the world runs without a login
+                    if (string.IsNullOrEmpty(record.CurrentCampId) && AutonomousWorldBotController.TryPickSimCamp(record.Realm, record.Level, Random.Shared,
+                            out string pickedCamp, out ushort pickedRegion, out int pickedX, out int pickedY, out int pickedZ))
+                    {
+                        record.CurrentCampId = pickedCamp;
+                        record.RegionId = pickedRegion;
+                        record.X = pickedX + Random.Shared.Next(-300, 301);
+                        record.Y = pickedY + Random.Shared.Next(-300, 301);
+                        record.Z = pickedZ;
+                        record.Dirty = true; // SaveObject skips a record that is not marked dirty
+                        GameServer.Database.SaveObject(record); // else the next roster reload brings the old record back
+                        Log.Info($"SIM_ placed bot={record.BotId} level={record.Level} camp={pickedCamp}");
+                    }
                     if (!AutonomousCampCompetition.TryGetSpot(record.CurrentCampId, out AutonomousCampCompetition.CampSpot spot) ||
                         spot.Region != record.RegionId || spot.Dungeon)
                         continue;
@@ -314,6 +327,7 @@ namespace DOL.GS
                     record.Z = (int)state.Z;
                 }
                 StepSkirmishes(skirmishers);
+                BotSimKeeps.Step(skirmishers);
                 if (now - _lastSummary > 60_000)
                 {
                     _lastSummary = now;

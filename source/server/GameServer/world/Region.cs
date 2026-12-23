@@ -704,9 +704,19 @@ namespace DOL.GS
                 return;
 
             Assembly gasm = Assembly.GetAssembly(typeof(GameServer));
-            var staticObjs = DOLDB<DbWorldObject>.SelectObjects(DB.Column("Region").IsEqualTo(ID));
-            var bindPoints = DOLDB<DbBindPoint>.SelectObjects(DB.Column("Region").IsEqualTo(ID));
-            BotReleaseBindPoints.Replace(this, bindPoints, PathfindingProvider.Instance);
+            IList<DbWorldObject> staticObjs = _materializing ? new List<DbWorldObject>() : DOLDB<DbWorldObject>.SelectObjects(DB.Column("Region").IsEqualTo(ID)); // daoc-divided-linux: lazy mobs
+            IList<DbBindPoint> bindPoints = _materializing ? new List<DbBindPoint>() : DOLDB<DbBindPoint>.SelectObjects(DB.Column("Region").IsEqualTo(ID));
+            if (!_materializing) BotReleaseBindPoints.Replace(this, bindPoints, PathfindingProvider.Instance);
+            // daoc-divided-linux: a region listed in lazy_region_mobs keeps most of its mob rows and creates the NPCs of an area only while a player or bot is near.
+            if (!_materializing && mobObjs != null && mobObjs.Length > 0 && LazyRegionMobs.Wants(ID))
+            {
+                var eager = new List<DbMob>();
+                _lazyCells ??= new LazyMobCells(this);
+                int kept = _lazyCells.Add(mobObjs, eager);
+                mobObjs = eager.ToArray();
+                if (log.IsInfoEnabled)
+                    log.Info($"LAZY_MOBS region {ID} ({Description}): {kept} mobs wait for a player or bot nearby, {mobObjs.Length} created now");
+            }
             int count = mobObjs.Length + staticObjs.Count;
             if (count > 0) PreAllocateRegionSpace(count + 100);
             int myItemCount = staticObjs.Count;
@@ -824,6 +834,7 @@ namespace DOL.GS
                         }
 
                         myMob.AddToWorld();
+                        _collector?.Add(myMob);
                     }
                 });
             }
@@ -886,7 +897,54 @@ namespace DOL.GS
         /// </summary>
         /// <param name="obj">A GameObject to be added to the region</param>
         /// <returns>success</returns>
+        private LazyMobCells _lazyCells;
+        private volatile bool _materializing;
+        private System.Collections.Concurrent.ConcurrentBag<GameNPC> _collector;
+        private readonly object _materializeLock = new();
+
+        public LazyMobCells LazyCells => _lazyCells;
+
+        /// <summary>daoc-divided-linux: creates the mobs of these rows now and returns them (lazy_region_mobs).</summary>
+        internal List<GameNPC> CreateMobs(DbMob[] rows)
+        {
+            lock (_materializeLock)
+            {
+                var bag = new System.Collections.Concurrent.ConcurrentBag<GameNPC>();
+                _collector = bag;
+                _materializing = true;
+                try
+                {
+                    long a = 0, b = 0, c = 0, d = 0;
+                    LoadFromDatabase(rows, ref a, ref b, ref c, ref d);
+                }
+                finally
+                {
+                    _materializing = false;
+                    _collector = null;
+                }
+                return new List<GameNPC>(bag);
+            }
+        }
+
+        /// <summary>daoc-divided-linux: the players and bots in this region (lazy mobs wake and sleep around them).</summary>
+        internal List<(int X, int Y)> LivePositions()
+        {
+            var list = new List<(int, int)>();
+            GameObject[] objects = m_objects;
+            for (int i = 0; i < objects.Length; i++)
+                if (objects[i] is GamePlayer or GameBot && objects[i].ObjectState == GameObject.eObjectState.Active)
+                    list.Add((objects[i].X, objects[i].Y));
+            return list;
+        }
+
         internal bool AddObject(GameObject obj)
+        {
+            if (_lazyCells != null && !_materializing && obj is GamePlayer or GameBot)
+                _lazyCells.EnsureAround(obj.X, obj.Y);
+            return AddObjectCore(obj);
+        }
+
+        private bool AddObjectCore(GameObject obj)
         {
             //Assign a new id
             lock (ObjectsSyncLock)

@@ -25,7 +25,7 @@ public static class RealmRaidRecruitmentPolicy
 
     [ServerProperty("autonomous", "realm_raid_schedule_minutes",
         "Each realm opens an automatic realm raid on this schedule, rotating dragon, epic dungeon and neutral raid (0 = no schedule: raids only start when an eight-bot party happens to choose one). 240 since 1.2 (it was 150): every raid now has its tale and its call, and four hours leaves the realm quiet time between them.", 240)]
-    public static int ScheduleMinutes = 240;
+    public static int ScheduleMinutes = 0; // daoc-divided-linux: raids only start when a player calls one (/raid), never on their own (was 240)
 
     // The tale, then the call (the owner's idea, 2026-11-12; AutonomousRealmRaid.Call.cs).
     [ServerProperty("autonomous", "realm_raid_tale_first",

@@ -191,11 +191,13 @@ namespace DOL.GS
             relic.Realm = Realm;
             relic.CurrentRegionID = CurrentRegionID;
             UpdateRelicPositions();
+            AllRelicsBonus.Check();
             return true;
         }
 
         public void RemoveRelic(GameRelic relic)
         {
+            AllRelicsBonus.Check();
             lock (_mountLock) RemoveRelicCore(relic);
         }
 

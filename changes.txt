@@ -1,6 +1,18 @@
 CHANGES (short tldr, newest first)
 
+2026-12-23
+- Companions: /spawn, /companion and /bot create|spawn now need a GM or Admin account (new setting companion_gm_only, default on); players can never bring companions into the frontier or a battleground.
+- Realm raids no longer start by themselves: the schedule is off by default (realm_raid_schedule_minutes 0); a raid starts when a player calls one (/raid).
+- Bot names: bots get ordinary first names that match their gender (American, German, French, Russian; plain letters) instead of the 2003-style names (new setting bot_names_human, default on); a taken name gets a surname joined on.
+- Bot guilds: bots of any level can join (bot_guild_min_level 1); a guild needs 1 player to form (guild_num 1).
+- Simulated far bots: a new bot that was never logged in is now placed at a fitting camp by the simulation instead of standing in its start city, so the world moves without a player.
+- Defaults on: lazy_region_mobs (*), navmesh_tile_streaming, bot_lod_enabled, bot_sim_enabled, bot_recycle_enabled.
+
 2026-12-22
+- Memory: new experimental setting lazy_region_mobs (region IDs or *, blank by default): plain monsters are created only while a player or bot is within lazy_mob_wake_distance and removed again after lazy_mob_free_seconds without anyone near (143,000 mobs at start become 24,000; idle memory about 2.6 GB instead of 4.5 GB in a test with 18 bots).
+- Bots in a player's group (gamebots and companions) now look around every 8-20 s while standing still instead of standing like statues (part of bot_living_body_language; look only, never in a fight or while casting).
+- A guild whose bot members are all logged out by level-of-detail still talks in guild chat while a member is listening: one sleeping member says a short line that matches its record (bot_sleep_guild_chat_enabled, bot_sleep_guild_chat_seconds).
+- Bots that are logged out by level-of-detail can now start a group: a fitting sleeping bot near a player (level within -4/+6, same kind of place) sends a tell and the usual yes/no invite box; on yes it logs in beside the player and joins (bot_sleep_invite_enabled, bot_sleep_invite_range). Same pacing and noes as bot-led group invites.
 - Bots wake ahead of a fast-moving player (mount, flight): they also log in near where the player will be in bot_lod_lookahead_seconds.
 - Far (sleeping) bots on a PvE task are now simulated (bot_sim_enabled, off by default, needs bot_lod_enabled): they walk to their camp at their real speed and fight and rest there in cycles, so when you come near they log in where they would be, with the health, power and endurance they would have.
 - Simulated far bots can now die and fight: after a camp fight a bot may die (bot_sim_death_percent, default 3) and releases to its bind point after bot_sim_release_seconds; sleeping RvR and battleground bots of different realms that stand close together skirmish (bot_sim_pvp_enabled), the loser dies and the winner earns realm points. Sleeping RvR bots in a frontier walk to the front line (between the border keeps and the portal arrivals); after a death they return to their border keep (bot_sim_return_seconds) and go back to the front.
@@ -78,3 +90,10 @@ CHANGES (short tldr, newest first)
 - Admin screen: Client tab buttons now resize with their label ("Switch to original" was cut to "Switch to").
 - Battleground fix no longer needs an OpenDAoC client: the classic zone table (zones.mpk, 9.8 KB) ships in the server folder (tools/zones-classic.mpk); the Client tab box for the classic folder is gone.
 - 2026-10-30: bots now show the death pose (PlayerDeath/Revive packet sent for the bot's object id; IPacketLib SendPlayerDied/Revive take GameLiving) - bot corpses stood upright before.
+- Far bots can take keeps: when one realm has clearly more sleeping RvR bots at a frontier's front than the others (bot_sim_keeps_*), it takes the keep nearest the front after a delay, through the normal keep capture; never with a player or awake bot near the keep. Keep guards and sleeping defenders count against the attackers, and a realm that took a keep waits bot_sim_keeps_realm_cooldown_seconds (600) before the next one. Checked live.
+- Realm raid loot: players in the encounter now get a random quarter of the drops each (1 player 25%, 2 = 50%, 3 = 75%, 4 or more all of it, split evenly), and the same share of the gold; before it was the first of every four items.
+- Calling a realm raid: a level-50 player can ask their realm's King (whisper "raid") to call a raid; it costs gold (raid_call_cost_gold, default 200), refunded if the raid never forms. It uses the same call as the launcher (the boss's tale, then the muster).
+- Level-50 gamebots now get a random realm rank when they log in with no realm points (new or recycled): 1L4 up to 14L0 on a curve with the top rare (bot_realm_rank_enabled, bot_realm_rank_curve_x10). Their realm abilities follow from the rank.
+- Level-50 gamebots can now wear real top-end items (level 50, quality 99, droppable, usable by their class: raid, epic and dungeon pieces) in place of the launcher's plain level-50 kit, more often with a high realm rank and by chance, so some bots are clearly better geared than others (bot_gear_tier_enabled). The copies cannot be traded.
+- A gamebot recruited into a player guild is now persistent: it is never recycled or renamed while it stays in that guild, and is disposable again once it leaves. A player guild may hold at most 25 gamebots (player_guild_bot_cap).
+- When one realm holds every relic, each of its players online at that moment gets 25% of the realm points from their current realm level to the next (all_relics_bonus_percent, 0 = off). Once per holding.

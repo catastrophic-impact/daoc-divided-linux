@@ -3091,6 +3091,11 @@ namespace DOL.GS
                     AutonomousBotStatusPersistence.Queue(this, starterWeaponAdded || arrivedTrained || starterGearGiven);
             }
             Experience = Math.Max(0, record.Experience);
+            if (IsAutonomousWorldBot && !IsEpicSpecialForce && !IsTemporaryGroupHelper && BotRealmRank.RollPoints(Level, record.RealmPoints, Random.Shared) is > 0 and long rolledPoints)
+            {
+                record.RealmPoints = rolledPoints; // a new or recycled level-50 bot: a random realm rank (BotRealmRank)
+                record.Dirty = true;
+            }
             AutonomousRealmPoints = Math.Max(0, record.RealmPoints);
             RealmLevel = AutonomousBotRealmPointRewards.RealmLevelFor(AutonomousRealmPoints);
             AutonomousBotRealmAbilities.Restore(this, ParseTrainedRealmPoints(record.SerializedAbilities));
@@ -3118,10 +3123,31 @@ namespace DOL.GS
         private bool TryGiveStarterGear(OfflineWorldBotRecord record, bool arrivedTrained)
         {
             _starterGearGiven = AutonomousStarterGear.HasMarker(record.SerializedAbilities);
+            bool tiered = false;
+            double dropChance = 0;
+            if (Level >= 50 && BotRealmRankProperties.GEAR_TIER_ENABLED && !IsEpicSpecialForce && !IsTemporaryGroupHelper && Inventory != null)
+                try
+                {
+                    dropChance = GearTierChance(record);
+                    bool savageBuild = CharacterClass?.ID == (int)eCharacterClass.Savage;
+                    var all = AutonomousStarterGear.PlanSlots(_ => false, PrimaryWeaponUsesTwoHands ? eInventorySlot.TwoHandWeapon : eInventorySlot.RightHandWeapon,
+                        PreferredPrimaryWeaponType, RequiresMeleeOffhand ? PreferredOffhandWeaponType : 0, !RequiresMeleeOffhand && BestShieldLevel > 0, savageBuild);
+                    int swapped = AutonomousStarterGear.UpgradeKit(this, all, dropChance, record.BotId);
+                    if (swapped > 0)
+                    {
+                        tiered = true;
+                        log.Info($"GEAR_TIER bot=\"{Name}\" id={DatabaseID} class=\"{ClassName}\" realmPoints={record.RealmPoints} dropChance={dropChance:0.00} swapped={swapped}");
+                        AutonomousBotEconomy.MarkInventoryChanged(this);
+                    }
+                }
+                catch (Exception exception)
+                {
+                    log.Error($"GEAR_TIER bot=\"{Name}\" id={DatabaseID} failed", exception);
+                }
             if (IsEpicSpecialForce || IsTemporaryGroupHelper || Inventory == null ||
                 !AutonomousStarterGear.Qualifies(Level, arrivedTrained, _starterGearGiven,
                     AutonomousStarterGear.ArmorPiecesWorn(Inventory.GetItem), Realm, record.BindRegionId))
-                return false;
+                return tiered;
 
             AutonomousStarterGear.Result result;
             try
@@ -3131,7 +3157,7 @@ namespace DOL.GS
                 bool shieldBuild = !RequiresMeleeOffhand && BestShieldLevel > 0;
                 var wants = AutonomousStarterGear.PlanSlots(slot => Inventory.GetItem(slot) != null, primarySlot,
                     PreferredPrimaryWeaponType, RequiresMeleeOffhand ? PreferredOffhandWeaponType : 0, shieldBuild, savage);
-                result = AutonomousStarterGear.Give(this, wants);
+                result = AutonomousStarterGear.Give(this, wants, dropChance);
             }
             catch (Exception exception)
             {
@@ -3142,7 +3168,7 @@ namespace DOL.GS
             string path = arrivedTrained ? "arrived-trained" : "earlier-launcher-bot";
             log.Info($"AUTONOMOUS_STARTER_GEAR bot=\"{Name}\" id={DatabaseID} level={Level} class=\"{ClassName}\" " +
                      $"realm={GlobalConstants.RealmToName(Realm)} path={path} pieces={result.Pieces.Count} " +
-                     $"items=\"{AutonomousStarterGear.Describe(result.Pieces)}\"" +
+                     $"items=\"{AutonomousStarterGear.Describe(result.Pieces)}\"" + $" dropChance={dropChance:0.00}" +
                      (result.Given ? " coin=unchanged" : $" reason=\"{result.Reason}\" retry=next-login"));
             if (!result.Given)
                 return false;
@@ -3150,6 +3176,19 @@ namespace DOL.GS
             MarkAutonomousStateDirty();
             AutonomousBotEconomy.MarkInventoryChanged(this);
             return true;
+        }
+
+        /// <summary>The share of a level-50 bot's kit slots that become real drops (owner 2026-12-23): its realm rank (rolled here if it has none)
+        /// and a draw fixed by its record id, so the same bot gets the same chance at every login.</summary>
+        private double GearTierChance(OfflineWorldBotRecord record)
+        {
+            if (BotRealmRank.RollPoints(Level, record.RealmPoints, Random.Shared) is > 0 and long rolledRank)
+            {
+                record.RealmPoints = rolledRank;
+                record.Dirty = true;
+            }
+            double rank = AutonomousBotRealmPointRewards.RealmLevelFor(record.RealmPoints) / (double)BotRealmRank.MaxLevel;
+            return AutonomousStarterGear.DropChance(rank, new Random(unchecked((int)(record.BotId * 2654435761L))).NextDouble());
         }
 
         private bool IsHealerClass()

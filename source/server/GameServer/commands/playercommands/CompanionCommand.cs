@@ -329,6 +329,12 @@ namespace DOL.GS.Commands
                 return;
             }
 
+            if (CompanionAccess.Refusal(player) is { } refused)
+            {
+                player.Out.SendMessage(refused, eChatType.CT_System, eChatLoc.CL_SystemWindow);
+                return;
+            }
+
             GameBot summoned = AccountCompanionManager.Summon(player, character, out string message);
             player.Out.SendMessage(message, eChatType.CT_System, eChatLoc.CL_SystemWindow);
             summoned?.RemindCompanionUnspentPoints();

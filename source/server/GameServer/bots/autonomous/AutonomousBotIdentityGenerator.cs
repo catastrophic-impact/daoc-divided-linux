@@ -237,6 +237,13 @@ namespace DOL.GS
                 try { return GameServer.Instance?.PlayerManager?.InvalidNames?[name] ?? false; }
                 catch (Exception) { return false; }
             };
+            // daoc-divided-linux: real first names matched to gender (bot_names_human)
+            if (HumanBotNameProperties.ENABLED)
+            {
+                string human = HumanBotNames.Generate(female, random, candidate => reservedNames != null && reservedNames.Contains(candidate), rejected);
+                if (human != null && (reservedNames == null || reservedNames.Add(human)))
+                    return human;
+            }
             foreach (EraBotNames.Style tried in new[] { style, EraBotNames.Style.Invented })
             {
                 string name = EraBotNames.Generate(tried, (int)realm, female, characterClass.ToString(), random,

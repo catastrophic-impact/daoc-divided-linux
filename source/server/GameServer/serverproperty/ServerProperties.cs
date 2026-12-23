@@ -245,6 +245,18 @@ namespace DOL.GS.ServerProperties
 		/// <summary>
 		/// A serialised list of RegionIDs that will load objects
 		/// </summary>
+		[ServerProperty("system", "lazy_region_mobs", "Serialized list of region IDs, separated by semi-colon (or * for every region), whose plain monsters are only created while a player or bot is near (see lazy_mob_wake_distance) and removed again when nobody has been near for a while (saves about 10 KB of memory per monster). Guards, merchants, patrols, pets and other special NPCs always load at start. Leave blank to create every mob at start. Needs a restart. Experimental.", "*")]
+		public static string LAZY_REGION_MOBS;
+
+		[ServerProperty("system", "lazy_mob_wake_distance", "Lazy regions: monsters within this distance (game units) of a player or bot are created. Mobs the player can see are far closer than this.", 12000)]
+		public static int LAZY_MOB_WAKE_DISTANCE;
+
+		[ServerProperty("system", "lazy_mob_free_distance", "Lazy regions: an area with nobody within this distance for lazy_mob_free_seconds has its monsters removed again, if all of them are alive, idle and at their spawn point.", 20000)]
+		public static int LAZY_MOB_FREE_DISTANCE;
+
+		[ServerProperty("system", "lazy_mob_free_seconds", "Lazy regions: seconds an area must stay empty before its monsters are removed.", 180)]
+		public static int LAZY_MOB_FREE_SECONDS;
+
 		[ServerProperty("system", "debug_load_regions", "Serialized list of region IDs that will load objects, separated by semi-colon (leave this blank to load all regions normally)", "")]
 		public static string DEBUG_LOAD_REGIONS;
 
@@ -2596,7 +2608,7 @@ namespace DOL.GS.ServerProperties
 		/// <summary>
 		/// The number of players needed to form a guild
 		/// </summary>
-		[ServerProperty("guild", "guild_num", "Players Needed For Guild Form - Edit this to change the amount of players required to form a guild", 8)]
+		[ServerProperty("guild", "guild_num", "Players Needed For Guild Form - Edit this to change the amount of players required to form a guild", 1)]
 		public static int GUILD_NUM;
 
 		/// <summary>
@@ -2692,7 +2704,7 @@ namespace DOL.GS.ServerProperties
 		/// <summary>
 		/// Lowest level at which an autonomous gamebot joins a bot guild.
 		/// </summary>
-		[ServerProperty("guild", "bot_guild_min_level", "Lowest level at which an autonomous gamebot is placed in a bot guild.", 5)]
+		[ServerProperty("guild", "bot_guild_min_level", "Lowest level at which an autonomous gamebot is placed in a bot guild.", 1)]
 		public static int BOT_GUILD_MIN_LEVEL;
 
 		/// <summary>

@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using System.Linq;
 
@@ -127,10 +128,25 @@ namespace DOL.GS
             }
         }
 
+        /// <summary>A called raid was opened (true) or never formed / was dropped (false): raised under the raid lock, so handlers stay short.</summary>
+        public static event Action<eRealm, string, bool> CallEnded;
+
+        /// <summary>The raids the realm could be called to now (the encounter is up, off cooldown), none while it already has a raid or a call waiting.</summary>
+        public static Definition[] Callable(eRealm realm)
+        {
+            using (AiProfile.Lock(Sync, AiSystem.LockRaid))
+            {
+                if (PendingCalls.ContainsKey(realm) || Raids.Values.Any(r => r.Definition.Realm == realm))
+                    return [];
+                return Definitions.Where(d => d.Realm == realm && Available(d.Id)).ToArray();
+            }
+        }
+
         private static void OpenCall(eRealm realm, PendingCall call, string after)
         {
             PendingCalls.Remove(realm);
             bool opened = Start(call.Id, realm, out string reason, call.Forced);
+            CallEnded?.Invoke(realm, call.Id, opened);
             string realmName = GlobalConstants.RealmToName(realm);
             Log.Info($"REALM_RAID_CALLED event={call.Id} realm={realmName} forced={call.Forced} after=\"{after}\" opened={opened} reason=\"{reason}\"");
             if (opened && !call.Forced && Raids.TryGetValue(call.Id, out Raid raid))
@@ -145,6 +161,7 @@ namespace DOL.GS
             foreach (var pair in PendingCalls.Where(p => id == null || p.Value.Id == id).ToArray())
             {
                 PendingCalls.Remove(pair.Key);
+                CallEnded?.Invoke(pair.Key, pair.Value.Id, false);
                 Log.Info($"REALM_RAID_CALL_CANCELLED event={pair.Value.Id} realm={GlobalConstants.RealmToName(pair.Key)} reason=\"{why}\"");
                 return true;
             }

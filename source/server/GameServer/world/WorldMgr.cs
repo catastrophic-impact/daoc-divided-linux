@@ -766,6 +766,7 @@ namespace DOL.GS
 			if (!m_regions.TryGetValue(regionID, out reg))
 				return new GameObject[0];
 			
+			reg.LazyCells?.PinByName(name); // daoc-divided-linux: a lazy region creates (and keeps) the areas holding monsters of that name
 			return (GameObject[]) reg.Objects.Where(obj => obj != null && obj.Realm == realm && obj.Name == name).OfTypeAndToArray(objectType);
 		}
 
@@ -919,6 +920,7 @@ namespace DOL.GS
 			if (reg == null)
 				return new();
 
+			reg.LazyCells?.EnsureAround(point.X, point.Y); // daoc-divided-linux: lazy region mobs
 			return reg.GetNPCsInRadius(point, radiusToCheck);
 		}
 

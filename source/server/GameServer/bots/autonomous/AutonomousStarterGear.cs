@@ -203,7 +203,7 @@ namespace DOL.GS
         /// Puts the chosen merchant items straight into the bot's empty slots (free; its coin is not touched). The caller
         /// refreshes item bonuses and saves the inventory. Never moves, replaces or removes an item.
         /// </summary>
-        internal static Result Give(GameBot bot, IReadOnlyList<SlotWant> wants)
+        internal static Result Give(GameBot bot, IReadOnlyList<SlotWant> wants, double dropChance = 0)
         {
             if (bot?.Inventory == null || wants == null || wants.Count == 0)
                 return new Result(false, [], "nothing to fill");
@@ -216,6 +216,12 @@ namespace DOL.GS
             {
                 if (bot.Inventory.GetItem(want.Slot) != null)
                     continue;
+                if (dropChance > 0 && Random.Shared.NextDouble() < dropChance && PickDropPiece(bot, want) is DbInventoryItem dropPiece &&
+                    bot.Inventory.AddItem(want.Slot, dropPiece))
+                {
+                    given.Add((want.Slot, dropPiece.Template));
+                    continue;
+                }
                 DbInventoryItem best = PickBest(
                     catalog.Where(template => FitsWant(template, want, bot.Level))
                         .Select(GameInventoryItem.Create)
@@ -231,6 +237,87 @@ namespace DOL.GS
             return given.Count > 0
                 ? new Result(true, given, string.Empty)
                 : new Result(false, given, "no merchant item fits its class and level");
+        }
+
+        /// <summary>Chance, per slot, that a level-50 bot starts with a real top-end item instead of merchant gear (owner 2026-12-23, gear tiers):
+        /// half from its realm rank (0..1 of the rank scale), half from a random draw that makes the top rare. Pure.</summary>
+        public static double DropChance(double rankFraction, double roll) =>
+            Math.Clamp(0.5 * Math.Clamp(rankFraction, 0, 1) + 0.5 * Math.Pow(Math.Clamp(roll, 0, 1), 2.5), 0, 1);
+
+        /// <summary>A real equipment template a level-50 bot may start with: level 50, quality 99, droppable, armour, shield or melee weapon. Pure.</summary>
+        public static bool IsDropCandidate(DbItemTemplate item)
+        {
+            if (item == null || item.Level != 50 || item.Quality < 99 || !item.IsDropable || item.IsStackable || string.IsNullOrWhiteSpace(item.Id_nb))
+                return false;
+            var type = (eObjectType)item.Object_Type;
+            return type is >= eObjectType._FirstArmor and <= eObjectType._LastArmor || type == eObjectType.Shield || BotWeaponStats.IsMeleeWeapon(type);
+        }
+
+        private static readonly ConcurrentDictionary<eRealm, DbItemTemplate[]> DropCatalogByRealm = new();
+
+        /// <summary>The realm's (and the realm-less) droppable level-50 quality-99 equipment, once per realm and server run.</summary>
+        internal static DbItemTemplate[] DropCatalog(eRealm realm)
+        {
+            if (DropCatalogByRealm.TryGetValue(realm, out DbItemTemplate[] cached))
+                return cached;
+            DbItemTemplate[] catalog = DOLDB<DbItemTemplate>.SelectObjects(DB.Column("Level").IsEqualTo(50).And(DB.Column("Quality").IsGreaterOrEqualTo(99)))
+                .Where(t => IsDropCandidate(t) && (t.Realm == (int)realm || t.Realm == 0)).ToArray();
+            if (catalog.Length > 0)
+                DropCatalogByRealm[realm] = catalog;
+            return catalog;
+        }
+
+        /// <summary>
+        /// Gear tiers for a bot that arrived with the launcher's level-50 kit (templates "offline50_..."): each kit piece in a wanted slot becomes a real
+        /// top-end item when a draw fixed by the bot and the slot is under <paramref name="dropChance"/>. Pieces already swapped are no longer kit
+        /// pieces, so this is safe on every login. Returns the pieces swapped.
+        /// </summary>
+        internal static int UpgradeKit(GameBot bot, IReadOnlyList<SlotWant> wants, double dropChance, long seed)
+        {
+            if (bot?.Inventory == null || wants == null || dropChance <= 0)
+                return 0;
+            int swapped = 0;
+            foreach (SlotWant want in wants)
+            {
+                DbInventoryItem old = bot.Inventory.GetItem(want.Slot);
+                if (old?.Id_nb == null || !old.Id_nb.StartsWith("offline50_", StringComparison.Ordinal))
+                    continue;
+                if (new Random(HashCode.Combine(seed, (int)want.Slot)).NextDouble() >= dropChance)
+                    continue;
+                DbInventoryItem piece = PickDropPiece(bot, want);
+                if (piece == null || !bot.Inventory.RemoveItemWithoutDbDeletion(old))
+                    continue;
+                if (!bot.Inventory.AddItem(want.Slot, piece))
+                {
+                    bot.Inventory.AddItemWithoutDbAddition(want.Slot, old); // keep what it had
+                    continue;
+                }
+                GameServer.Database.DeleteObject(old);
+                swapped++;
+            }
+            return swapped;
+        }
+
+        /// <summary>One of the five best real items for this bot and slot, as a private untradable copy (a bot can never sell it to a player). Null if none fits.</summary>
+        private static DbInventoryItem PickDropPiece(GameBot bot, SlotWant want)
+        {
+            var scored = new List<(DbItemTemplate Template, int Value)>();
+            foreach (DbItemTemplate template in DropCatalog(bot.Realm))
+            {
+                if (!FitsWant(template, want, bot.Level))
+                    continue;
+                DbInventoryItem probe = GameInventoryItem.Create(template);
+                if (probe == null || !AutonomousBotEconomy.CanUseEquipment(bot, probe) ||
+                    !(want.IsArmor || want.Shield || BotWeaponStats.FitsConfiguredSlot(bot, probe, want.Slot)))
+                    continue;
+                scored.Add((template, AutonomousBotEconomy.EquipmentValue(probe)));
+            }
+            if (scored.Count == 0)
+                return null;
+            var pick = scored.OrderByDescending(c => c.Value).ThenBy(c => c.Template.Id_nb, StringComparer.Ordinal).Take(5)
+                .OrderBy(_ => Random.Shared.Next()).First().Template;
+            var copy = new DbItemUnique(pick) { IsTradable = false, IsDropable = false };
+            return GameInventoryItem.Create(copy);
         }
 
         /// <summary>"Torso:Name(L20), RightHand:Name(L21), …" for the log line. Pure.</summary>

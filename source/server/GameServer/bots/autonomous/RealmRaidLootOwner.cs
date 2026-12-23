@@ -16,10 +16,27 @@ namespace DOL.GS
             internal readonly Dictionary<long, int> ItemsReceived = new();
             internal int ItemsDropped;
             internal int ItemsToPlayers;
+            internal readonly Dictionary<string, int> ItemsByPlayer = new();
         }
         private static readonly Logging.Logger Log = Logging.LoggerManager.Create(typeof(RealmRaidLootOwner));
 
         public const int PlayerSharePercent = 25;
+
+        /// <summary>Owner 2026-12-23: the players' share of the loot, in percent: a quarter per player in the encounter (1 = 25, 2 = 50,
+        /// 3 = 75), all of it from 4 on; each player's part is then an equal split (a quarter each up to 4, about 1/n beyond). Pure.</summary>
+        public static int PlayersTotalPercent(int players) => Math.Clamp(players, 0, 4) * PlayerSharePercent;
+
+        /// <summary>Whether the next drop goes to the players: random, but the count of items they hold stays within one of their share of
+        /// the drops so far (never below the rounded-down share, never above the rounded-up share). Pure; roll is 0..1.</summary>
+        public static bool GivesToPlayers(int given, int droppedIncludingThis, int percent, double roll)
+        {
+            if (percent <= 0) return false;
+            if (percent >= 100) return true;
+            double share = droppedIncludingThis * percent / 100.0;
+            if (given + 1 > Math.Ceiling(share)) return false;
+            if (given < Math.Floor(share)) return true;
+            return roll < percent / 100.0;
+        }
 
         /// <summary>The real players in the encounter (set by the kill that drops the loot).</summary>
         internal GamePlayer[] Players { get; set; } = [];
@@ -39,11 +56,14 @@ namespace DOL.GS
             {
                 // the player's quarter first (high-end encounters only, counting their drops alone): one item in four,
                 // given straight to the bag (no autoloot needed)
-                if (Players.Length > 0 && _ledger.ItemsToPlayers * 100 < ++_ledger.ItemsDropped * PlayerSharePercent)
-                    foreach (GamePlayer player in Players.Where(p => PlayerEligible(p, item)).OrderBy(_ => Random.Shared.Next()))
+                _ledger.ItemsDropped++;
+                if (Players.Length > 0 && GivesToPlayers(_ledger.ItemsToPlayers, _ledger.ItemsDropped, PlayersTotalPercent(Players.Length), Random.Shared.NextDouble()))
+                    foreach (GamePlayer player in Players.Where(p => PlayerEligible(p, item))
+                        .OrderBy(p => _ledger.ItemsByPlayer.GetValueOrDefault(p.ObjectId ?? string.Empty)).ThenBy(_ => Random.Shared.Next()))
                         if (player.TryPickUpItem(player, item) == TryPickUpResult.Success)
                         {
                             _ledger.ItemsToPlayers++;
+                            _ledger.ItemsByPlayer[player.ObjectId ?? string.Empty] = _ledger.ItemsByPlayer.GetValueOrDefault(player.ObjectId ?? string.Empty) + 1;
                             PlayersGivenItems.Add(player);
                             return TryPickUpResult.Success;
                         }
@@ -77,7 +97,7 @@ namespace DOL.GS
             {
                 GameBot[] recipients = _members.Where(b => Eligible(b, money) && b.PersistentRecord != null).ToArray();
                 GamePlayer[] players = Players.Where(p => PlayerEligible(p, money)).ToArray();
-                long playerShare = players.Length == 0 ? 0 : recipients.Length == 0 ? money.Value : money.Value * PlayerSharePercent / 100;
+                long playerShare = players.Length == 0 ? 0 : recipients.Length == 0 ? money.Value : money.Value * PlayersTotalPercent(players.Length) / 100;
                 if (recipients.Length > 0 && !TryAllocateMoney(recipients.Select(b => b.PersistentRecord).ToArray(), money.Value - playerShare))
                     return TryPickUpResult.Blocked;
                 if (recipients.Length == 0 && players.Length == 0)

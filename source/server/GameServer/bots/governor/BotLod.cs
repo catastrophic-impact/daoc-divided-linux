@@ -10,7 +10,7 @@ namespace DOL.GS
     /// <summary>Settings for level-of-detail bots (daoc-divided-linux addition, not part of DividedRealms).</summary>
     public static class BotLodProperties
     {
-        [ServerProperty("bots", "bot_lod_enabled", "Level-of-detail bots: ordinary bots are only in the world while a player is within the wake distance; the rest stay logged out (no pathfinding, no memory). Read live.", false)]
+        [ServerProperty("bots", "bot_lod_enabled", "Level-of-detail bots: ordinary bots are only in the world while a player is within the wake distance; the rest stay logged out (no pathfinding, no memory). Read live.", true)]
         public static bool ENABLED;
 
         [ServerProperty("bots", "bot_lod_wake_distance", "A logged-out bot logs in when a player in the same region is closer than this (game units).", 30000)]
@@ -179,7 +179,7 @@ namespace DOL.GS
         {
             if (record == null || !Enabled)
                 return true;
-            BotSim.EnsureStarted(); BotSleepRegionChat.EnsureStarted();
+            BotSim.EnsureStarted(); BotSleepRegionChat.EnsureStarted(); BotSleepInvite.EnsureStarted(); BotSleepGuildChat.EnsureStarted();
             if (AutonomousBotRegistry.TryGet(record.BotId, out GameBot bot) && bot != null && bot.ObjectState == GameObject.eObjectState.Active)
                 return WantsOnline(bot.CurrentRegionID, bot.X, bot.Y, true, _players, BotLodProperties.WAKE_DISTANCE, BotLodProperties.SLEEP_DISTANCE);
             return WantsOnline(record.RegionId, record.X, record.Y, record.IsOnline, _players, BotLodProperties.WAKE_DISTANCE, BotLodProperties.SLEEP_DISTANCE);
@@ -235,6 +235,12 @@ namespace DOL.GS
                     break;
             if (record == null || !record.IsAlive)
                 return false;
+            return WakeBeside(player, record);
+        }
+
+        /// <summary>Logs a sleeping bot in beside the player and invites it into the player's group once it is in the world (used by /invite and by the sleeper's own invite box).</summary>
+        public static bool WakeBeside(GamePlayer player, OfflineWorldBotRecord record)
+        {
             long botId = record.BotId;
             string botName = record.Name;
             ushort region = player.CurrentRegionID;

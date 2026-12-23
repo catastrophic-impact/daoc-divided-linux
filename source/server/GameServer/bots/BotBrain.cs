@@ -3503,6 +3503,8 @@ namespace DOL.AI.Brain
                 // Idle bots stand in formation; there is no idle wandering (it walked
                 // at 40% speed). Idle chat around a resting leader is kept.
                 _brain.FollowFormation();
+                if (_brain.BotBody?.IsPlayerLedGroup == true)
+                    AutonomousBotBodyLanguage.GroupLook(_brain.BotBody); // daoc-divided-linux: group bots look around when standing still
                 if (_brain.CanAmbientWander && !_brain.Body.IsCasting)
                     _brain.MaybeIdleRoleplay();
             }

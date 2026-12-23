@@ -14,7 +14,7 @@ namespace DOL.GS
     /// <summary>Settings for level recycling (daoc-divided-linux addition, not part of DividedRealms).</summary>
     public static class BotRecycleProperties
     {
-        [ServerProperty("bots", "bot_recycle_enabled", "Level recycling: when more bots are level 50 than the level spread allows, a sleeping level 50 bot (needs bot_lod_enabled) is reset to a lower level with fresh gear and specs and a new name, so there are always bots to group with at every level.", false)]
+        [ServerProperty("bots", "bot_recycle_enabled", "Level recycling: when more bots are level 50 than the level spread allows, a sleeping level 50 bot (needs bot_lod_enabled) is reset to a lower level with fresh gear and specs and a new name, so there are always bots to group with at every level.", true)]
         public static bool ENABLED;
 
         [ServerProperty("bots", "bot_recycle_interval_seconds", "Seconds between recycle checks; at most one bot is recycled per check.", 60)]
@@ -223,7 +223,7 @@ namespace DOL.GS
                         fifties[r.Realm]++;
                 HashSet<long> core = CoreIds(roster, BotRecycleProperties.CORE_PER_REALM);
                 OfflineWorldBotRecord pick = roster
-                    .Where(r => r.Level >= 50 && !core.Contains(r.BotId) && !r.IsOnline && r.IsAlive && !AutonomousBotRegistry.Contains(r.BotId))
+                    .Where(r => r.Level >= 50 && !core.Contains(r.BotId) && !BotRecruits.IsPersistent(r.BotId) && !r.IsOnline && r.IsAlive && !AutonomousBotRegistry.Contains(r.BotId))
                     .OrderByDescending(r => r.Realm is >= 1 and <= 3 ? fifties[r.Realm] : 0)
                     .ThenBy(r => r.LastSavedUtc, StringComparer.Ordinal)
                     .FirstOrDefault();
@@ -253,7 +253,7 @@ namespace DOL.GS
             try
             {
                 OfflineWorldBotRecord record = AutonomousPopulationController.CachedRoster.FirstOrDefault(r => r.BotId == botId);
-                if (record == null || record.IsRetired || record.IsOnline || AutonomousBotRegistry.Contains(botId) || record.Level < 50)
+                if (record == null || record.IsRetired || record.IsOnline || AutonomousBotRegistry.Contains(botId) || record.Level < 50 || BotRecruits.IsPersistent(botId))
                     return;
                 string oldName = record.Name;
                 var reserved = new HashSet<string>(StringComparer.OrdinalIgnoreCase);

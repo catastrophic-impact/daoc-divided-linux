@@ -148,29 +148,50 @@ namespace DOL.GS
                     !AutonomousAtlantisPolicy.IsAtlantisRegion(region.ID)) continue;
                 foreach (GameObject actor in region.Objects)
                 {
-                    if (actor is not GameNPC npc || npc.ObjectState != GameObject.eObjectState.Active ||
-                        !npc.IsAlive || npc.CurrentZone == null || !IsExperienceMonster(npc)) continue;
-                    if (AutonomousOrdinaryPveRealmPolicy.IsShroudedIsles(region.ID) &&
-                        npc.Brain is StandardMobBrain { AggroLevel: > 0, AggroRange: > 0 })
-                        aggressors.Add((region.ID, npc.X, npc.Y, npc.EffectiveLevel));
-                    if (npc.Name != npc.Name.ToLowerInvariant() ||
-                        AutonomousAuditedCampPolicy.IsBotExcludedNpc(npc)) continue;
-                    AutonomousDungeonGoalCatalog.Point point = null;
-                    if (npc.CurrentZone.IsDungeon) AutonomousDungeonGoalCatalog.TryGet(npc, out point);
-                    monsters.Add(new(npc.InternalID ?? string.Empty, npc.Name, npc.X, npc.Y, npc.Z, npc.EffectiveLevel,
-                        npc.CurrentRegionID, npc.CurrentZone, point,
-                        // owner 2026-11-08: camps among much stronger aggressive monsters (AutonomousCampThreatPolicy)
-                        npc.Brain is DOL.AI.Brain.StandardMobBrain mob && mob.AggroLevel > 0 && mob.AggroRange > 0,
-                        // True 1.65 (its owner 2026-11-10): flyer camps are skipped by solo bots with no ranged attack (AutonomousFlyerCampPolicy)
-                        (npc.Flags & GameNPC.eFlags.FLYING) != 0,
-                        (npc.Brain as DOL.AI.Brain.IOldAggressiveBrain)?.AggroRange ?? 0,
-                        npc.CanCastHarmfulSpells || npc.CanCastInstantHarmfulSpells,
-                        (byte)Math.Min(byte.MaxValue, (int)npc.BodyType),
-                        npc.Race));
+                    if (actor is GameNPC npc)
+                        AddCampMonster(npc, region, monsters, aggressors);
                 }
+                // daoc-divided-linux: monsters of lazy_region_mobs areas that nobody is near are not in the world: each such area is created once for a moment,
+                // read the same way, and its result kept (a few hundred bytes a monster instead of 10 KB), so camps in sleeping areas still exist for bots.
+                if (region.LazyCells is { } lazy)
+                    foreach (object captured in lazy.CaptureSleeping(npc =>
+                    {
+                        var m = new List<CampMonster>();
+                        var a = new List<(ushort RegionId, int X, int Y, int Level)>();
+                        AddCampMonster(npc, region, m, a);
+                        return (m, a);
+                    }, 240))
+                    {
+                        var (m, a) = ((List<CampMonster>, List<(ushort RegionId, int X, int Y, int Level)>))captured;
+                        monsters.AddRange(m);
+                        aggressors.AddRange(a);
+                    }
             }
             _shroudedIslesAggressors = aggressors.ToArray();
             return monsters.ToArray();
+        }
+
+        private static void AddCampMonster(GameNPC npc, Region region, List<CampMonster> monsters, List<(ushort RegionId, int X, int Y, int Level)> aggressors)
+        {
+            if (npc.ObjectState != GameObject.eObjectState.Active ||
+                !npc.IsAlive || npc.CurrentZone == null || !IsExperienceMonster(npc)) return;
+            if (AutonomousOrdinaryPveRealmPolicy.IsShroudedIsles(region.ID) &&
+                npc.Brain is StandardMobBrain { AggroLevel: > 0, AggroRange: > 0 })
+                aggressors.Add((region.ID, npc.X, npc.Y, npc.EffectiveLevel));
+            if (npc.Name != npc.Name.ToLowerInvariant() ||
+                AutonomousAuditedCampPolicy.IsBotExcludedNpc(npc)) return;
+            AutonomousDungeonGoalCatalog.Point point = null;
+            if (npc.CurrentZone.IsDungeon) AutonomousDungeonGoalCatalog.TryGet(npc, out point);
+            monsters.Add(new(npc.InternalID ?? string.Empty, npc.Name, npc.X, npc.Y, npc.Z, npc.EffectiveLevel,
+                npc.CurrentRegionID, npc.CurrentZone, point,
+                // owner 2026-11-08: camps among much stronger aggressive monsters (AutonomousCampThreatPolicy)
+                npc.Brain is DOL.AI.Brain.StandardMobBrain mob && mob.AggroLevel > 0 && mob.AggroRange > 0,
+                // True 1.65 (its owner 2026-11-10): flyer camps are skipped by solo bots with no ranged attack (AutonomousFlyerCampPolicy)
+                (npc.Flags & GameNPC.eFlags.FLYING) != 0,
+                (npc.Brain as DOL.AI.Brain.IOldAggressiveBrain)?.AggroRange ?? 0,
+                npc.CanCastHarmfulSpells || npc.CanCastInstantHarmfulSpells,
+                (byte)Math.Min(byte.MaxValue, (int)npc.BodyType),
+                npc.Race));
         }
 
         private static void ProjectCamp(int index)

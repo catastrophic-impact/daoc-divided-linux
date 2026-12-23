@@ -147,6 +147,9 @@ namespace DOL.GS
         }
 
         /// <summary>A member of <paramref name="guild"/> by name (for /gc remove).</summary>
+        /// <summary>True while the gamebot is a member of a player guild (recruited): such a bot is persistent and never recycled.</summary>
+        public static bool IsRecruited(long botId) => Members.ContainsKey(botId);
+
         public static OfflineWorldBotGuildRecord FindMember(Guild guild, string name) =>
             guild == null || string.IsNullOrWhiteSpace(name) ? null :
             Members.Values.FirstOrDefault(m => m.GuildID == guild.GuildID && string.Equals(m.BotName, name.Trim(), StringComparison.OrdinalIgnoreCase));
@@ -160,6 +163,8 @@ namespace DOL.GS
             if (!bot.IsAutonomousWorldBot)
                 return $"{bot.Name} is a temporary companion and cannot join a guild; companions already wear your guild's name and emblem while they are with you.";
             if (bot.Realm != guild.Realm) return "You can only invite characters of your own realm.";
+            if (BotRecruits.GuildFull(Members.Values.Count(m => m.GuildID == guild.GuildID), BotRecruitProperties.GUILD_CAP))
+                return $"Your guild already holds {BotRecruitProperties.GUILD_CAP} gamebots.";
             if (Members.TryGetValue(bot.DatabaseID, out var record))
                 return record.GuildID == guild.GuildID ? $"{bot.Name} is already in your guild." : $"{bot.Name} is already in a guild.";
             return null;

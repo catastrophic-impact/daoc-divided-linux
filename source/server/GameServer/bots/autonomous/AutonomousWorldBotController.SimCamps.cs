@@ -1,0 +1,36 @@
+using System;
+using System.Linq;
+
+namespace DOL.GS;
+
+public sealed partial class AutonomousWorldBotController
+{
+    /// <summary>
+    /// daoc-divided-linux: a camp for a bot that is asleep and has none (BotSim bootstrap): an overland camp of the bot's realm whose monsters fit
+    /// its level (from 4 below to 2 above), with live monsters. Read from the published camp catalog; no login needed. False while the catalog is empty.
+    /// </summary>
+    private static long _simCampNoneLogged;
+
+    internal static bool TryPickSimCamp(int realm, int level, Random random, out string campId, out ushort region, out int x, out int y, out int z)
+    {
+        campId = null; region = 0; x = y = z = 0;
+        CampCatalogCell[] catalog = CampCatalogSnapshot();
+        CampCatalogCell[] fits = catalog
+            .Where(cell => cell != null && !cell.IsDungeon && !cell.IsFrontier && cell.LiveMobCount > 0 && cell.Zone != null &&
+                           cell.Levels is { Length: > 0 } && cell.Levels.Min() <= level + 2 && cell.Levels.Max() >= level - 4 &&
+                           AutonomousOrdinaryPveRealmPolicy.CanAssignCamp((eRealm)realm, cell.RegionId, cell.Zone.ID, level, cell.NewbieShore))
+            .ToArray();
+        if (fits.Length == 0)
+        {
+            if (Environment.TickCount64 - _simCampNoneLogged > 60_000)
+            {
+                _simCampNoneLogged = Environment.TickCount64;
+                Log.Info($"SIM_ nocamp realm={realm} level={level} catalog={catalog.Length}");
+            }
+            return false;
+        }
+        CampCatalogCell pick = fits[random.Next(fits.Length)];
+        campId = pick.Id; region = pick.RegionId; x = pick.X; y = pick.Y; z = pick.Z;
+        return true;
+    }
+}
