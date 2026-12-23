@@ -52,21 +52,6 @@ public sealed class OfflineBotNemesisRecord : DataObject, ILivingServerRow
     [DataElement(AllowDbNull = false)] public string LastUtc { get; set; } = string.Empty;
 }
 
-/// <summary>A server first (first to level 50, first of a class to 50, first to a realm rank).</summary>
-[DataTable(TableName = "offline_server_firsts")]
-public sealed class OfflineServerFirstRecord : DataObject, ILivingServerRow
-{
-    public DataObject CopyForSave() => (OfflineServerFirstRecord)MemberwiseClone();
-
-    [DataElement(AllowDbNull = false, Unique = true, Varchar = 64)] public string Title { get; set; } = string.Empty;
-    [DataElement(AllowDbNull = false)] public int Realm { get; set; }
-    [DataElement(AllowDbNull = false, Varchar = 64)] public string Name { get; set; } = string.Empty;
-    [DataElement(AllowDbNull = false, Varchar = 32)] public string ClassName { get; set; } = string.Empty;
-    [DataElement(AllowDbNull = false)] public bool IsPlayer { get; set; }
-    /// <summary>Empty for a first that was already reached before records began (seeded at start-up, never announced).</summary>
-    [DataElement(AllowDbNull = false)] public string AchievedUtc { get; set; } = string.Empty;
-}
-
 /// <summary>
 /// Rows of one Living Server table, cached in memory and written in batches off the game loop
 /// under the shared database write lock (the pattern of the bot guild memberships). A failed batch
@@ -83,12 +68,17 @@ public sealed class LivingServerTable<TKey, TRow> where TRow : DataObject, ILivi
     private readonly Func<TRow, TKey> _keyOf;
     private readonly string _name;
     private int _flushing;
+    private readonly bool _persist;
 
     private readonly Func<IObjectDatabase> _database;
 
     /// <param name="database">The database to write to (tests pass their own; the server's by default).</param>
-    public LivingServerTable(string name, Func<TRow, TKey> keyOf, IEqualityComparer<TKey> comparer = null, Func<IObjectDatabase> database = null)
+    /// <param name="persist">False for a table that lives in memory only (what a bot remembers about a player, and its nemeses): nothing is
+    /// written, and a restart forgets it.</param>
+    public LivingServerTable(string name, Func<TRow, TKey> keyOf, IEqualityComparer<TKey> comparer = null, Func<IObjectDatabase> database = null,
+        bool persist = true)
     {
+        _persist = persist;
         _database = database ?? (() => GameServer.Database);
         _name = name;
         _keyOf = keyOf;
@@ -133,7 +123,8 @@ public sealed class LivingServerTable<TKey, TRow> where TRow : DataObject, ILivi
                 _rows[key] = row = create();
             change(row);
             row.Dirty = true;
-            _pending[key] = row;
+            if (_persist)
+                _pending[key] = row;
             return row;
         }
     }
@@ -148,7 +139,8 @@ public sealed class LivingServerTable<TKey, TRow> where TRow : DataObject, ILivi
             {
                 _rows.Remove(pair.Key);
                 _pending.Remove(pair.Key);
-                _deletes.Add(pair.Value);
+                if (_persist)
+                    _deletes.Add(pair.Value);
             }
             return gone.Count;
         }
@@ -162,7 +154,8 @@ public sealed class LivingServerTable<TKey, TRow> where TRow : DataObject, ILivi
             if (!_rows.Remove(key, out TRow row))
                 return false;
             _pending.Remove(key);
-            _deletes.Add(row);
+            if (_persist)
+                _deletes.Add(row);
             return true;
         }
     }
@@ -175,7 +168,8 @@ public sealed class LivingServerTable<TKey, TRow> where TRow : DataObject, ILivi
             if (_rows.ContainsKey(key))
                 return false;
             _rows[key] = row;
-            _pending[key] = row;
+            if (_persist)
+                _pending[key] = row;
             return true;
         }
     }

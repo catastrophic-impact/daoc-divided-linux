@@ -35,7 +35,7 @@ public sealed record BotGoalWeights(int SoloPve, int GroupPve, int RvR, int Batt
 /// </summary>
 public sealed record BotLevelSpread(bool Enabled, int Stop1To9, int Stop10To19, int Stop20To34, int Stop35To49, int Reach50)
 {
-    public static BotLevelSpread Defaults => new(false, 10, 10, 15, 15, 50);
+    public static BotLevelSpread Defaults => new(true, 10, 10, 15, 15, 50); // daoc-divided-linux: on by default (upstream: off)
     public int Total => Stop1To9 + Stop10To19 + Stop20To34 + Stop35To49 + Reach50;
     public static readonly (int Low, int High)[] Ranges = [(1, 9), (10, 19), (20, 34), (35, 49), (50, 50)];
 

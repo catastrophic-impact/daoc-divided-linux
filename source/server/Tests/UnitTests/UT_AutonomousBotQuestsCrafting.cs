@@ -67,6 +67,12 @@ namespace DOL.UnitTests
         private GameServer _previousServer;
         private static long _nextId = 930000;
 
+        private bool _questsWere;
+        private OfflineDaoc.Configuration.BotGoalSettings _goalsWere;
+
+        private static void SetGoals(OfflineDaoc.Configuration.BotGoalSettings settings) =>
+            typeof(AutonomousBotGoalPolicy).GetProperty("Settings").SetValue(null, settings);
+
         [OneTimeSetUp]
         public void Logging() => DOL.Logging.LoggerManager.InitializeWithExplicitLibrary(null, DOL.Logging.LogLibrary.None);
 
@@ -74,6 +80,10 @@ namespace DOL.UnitTests
         public void SetUp()
         {
             _previousServer = GameServer.Instance;
+            _questsWere = AutonomousBotQuests.Enabled;
+            _goalsWere = AutonomousBotGoalPolicy.Settings;
+            SetGoals(_goalsWere with { LevelSpread = _goalsWere.LevelSpread with { Enabled = false } });
+            AutonomousBotQuests.Enabled = true; // daoc-divided-linux: off by default, these tests exercise the feature
             GameServer.LoadTestDouble((TestServer)RuntimeHelpers.GetUninitializedObject(typeof(TestServer)));
             Templates.Clear();
             AutonomousBotQuests.SetCatalogForTests([], []);
@@ -91,6 +101,8 @@ namespace DOL.UnitTests
         public void TearDown()
         {
             CraftSkills[(int)eCraftingSkill.WeaponCrafting - 1] = null;
+            AutonomousBotQuests.Enabled = _questsWere;
+            SetGoals(_goalsWere);
             GameServer.LoadTestDouble(_previousServer);
         }
 

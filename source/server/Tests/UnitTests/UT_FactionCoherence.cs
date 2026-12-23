@@ -413,11 +413,10 @@ public class UT_FactionCoherence
     public void ARoleIsSaidByOneBotInEveryScene()
     {
         VC.Scene[] scenes = AutonomousBotVoices.Corpus.Scenes;
-        int dunces = 0, stories = 0, debates = 0, ended = 0, busyPlayedOut = 0, busyOthers = 0;
+        int dunces = 0, debates = 0, ended = 0, busyPlayedOut = 0, busyOthers = 0;
         foreach (VC.Scene scene in scenes)
             foreach (string mode in new[] { "leaves", "busy" })
             {
-                bool story = AutonomousBotStorylines.IsStory(scene);
                 var cast = scene.SpeakingRoles.Select((role, i) => (role, id: 1_000L + i)).ToDictionary(c => c.role, c => c.id);
                 long nextStandIn = 9_000;
                 var speakersOf = new Dictionary<string, HashSet<long>>();
@@ -434,23 +433,9 @@ public class UT_FactionCoherence
                     if (beat.Role == victim && victimHit)
                         state = mode == "leaves" ? AutonomousBotDebates.SpeakerState.Gone : AutonomousBotDebates.SpeakerState.Busy;
                     bool spoke = said.Contains(beat.Role);
-                    bool protagonist = story && beat.Role is "A" or "B";
-                    // A storyline's protagonist is never replaced: waited for up to three minutes, else the episode ends.
-                    if (protagonist && state != AutonomousBotDebates.SpeakerState.Free)
-                    {
-                        if (state == AutonomousBotDebates.SpeakerState.Busy && waited < AutonomousBotDebates.StoryBusyWaitMs)
-                        {
-                            waited += AutonomousBotDebates.BusyRetryMs;
-                            b--;
-                            continue;
-                        }
-                        end = true;
-                        ended++;
-                        break;
-                    }
                     long? speaker = spoke ? (state != AutonomousBotDebates.SpeakerState.Gone ? cast[beat.Role] : null)
                         : state == AutonomousBotDebates.SpeakerState.Free ? cast[beat.Role]
-                        : AutonomousBotDebates.MayRecast(spoke, protagonist) ? nextStandIn++ : null;
+                        : AutonomousBotDebates.MayRecast(spoke, false) ? nextStandIn++ : null;
                     var decision = AutonomousBotDebates.DecideBeat(state, waited, speaker != null, scene.SpeakingRoles.Length, spoke);
                     if (decision == AutonomousBotDebates.BeatDecision.Wait)
                     {
@@ -476,7 +461,7 @@ public class UT_FactionCoherence
                 }
                 foreach (var role in speakersOf)
                     Assert.That(role.Value.Count, Is.EqualTo(1), $"{scene.Id} ({mode}): role {role.Key} said by {role.Value.Count} bots");
-                if (mode == "busy" && !story)
+                if (mode == "busy")
                 {
                     busyOthers++;
                     if (!end)
@@ -484,13 +469,10 @@ public class UT_FactionCoherence
                 }
                 if (scene.Exit.Length > 0)
                     dunces++;
-                else if (story)
-                    stories++;
                 else
                     debates++;
             }
         Assert.That(dunces, Is.GreaterThanOrEqualTo(12), "the dunce scenes, both ways");
-        Assert.That(stories, Is.GreaterThan(0));
         Assert.That(debates, Is.GreaterThan(0));
         Assert.That(ended, Is.GreaterThan(0), "scenes whose first speaker left ended");
         Assert.That(busyPlayedOut, Is.EqualTo(busyOthers), "a busy speaker that spoke is waited for and goes on: every dunce scene and debate plays out");
@@ -506,65 +488,10 @@ public class UT_FactionCoherence
         Assert.That(Ex.AfterTry(false, "scene", due, never, due + 10 * 60_000), Is.EqualTo(Ex.DueStep.Retry), "a scene's time is not counted");
         Assert.That(Ex.AfterTry(false, "ceiling", due, due + 5 * 60_000, due + 6 * 60_000), Is.EqualTo(Ex.DueStep.Retry), "counted from the scene's end");
         Assert.That(Ex.AfterTry(false, "spacing", due, due + 5 * 60_000, due + 8 * 60_000), Is.EqualTo(Ex.DueStep.GiveUp));
-        var random = new Random(3);
-        for (int i = 0; i < 50; i++)
-            Assert.That(AutonomousGoldSpammers.NextAdIn(true, null, 0, never, due, random), Is.InRange(18_000, 47_999), "a said ad: the next in 18-48 s");
-        Assert.That(AutonomousGoldSpammers.NextAdIn(false, "ceiling", due, never, due + 1_000, random), Is.EqualTo(Ex.DueRetryMs), "a held ad: again in 3 s");
-        Assert.That(AutonomousGoldSpammers.NextAdIn(false, "ceiling", due, never, due + Ex.DueWaitMs, random), Is.Null);
         Assert.That(Ex.DueLog("spammer", eRealm.Albion, 42, " name=\"Xkqhoaa\""), Is.EqualTo("LIVING_FEATURE_DUE feature=spammer realm=Albion ex=42 name=\"Xkqhoaa\""));
         Assert.That(Ex.DroppedLog("rumour", eRealm.Midgard, 7, 181_500, "ceiling"), Is.EqualTo("LIVING_FEATURE_DROPPED feature=rumour realm=Midgard ex=7 waited_s=181 reason=ceiling"));
     }
 
-    /// <summary>
-    /// The live check of 1.1.3 RC1 (2026-11-08 21:31): a gold spammer turned up 4 s before a debate, which owned /faction for
-    /// 35 s, and the channel then sat at its ceiling for two minutes. The RC1 way spent each held ad and tried the next 18-48 s
-    /// later (33 s here, the mean): every ad of the wave was held and the spammer never spoke. The fixed way keeps the ad and
-    /// tries every 3 s: it speaks as soon as there is room, and the whole wave is said. Played through the sink's own rule (<see cref="Ex.SinkHold"/>).
-    /// </summary>
-    [Test]
-    public void ASpammerThatTurnsUpAsASceneBeginsStillSpams()
-    {
-        const long sceneFrom = 4_000, sceneTo = 39_000, roomFrom = sceneTo + 120_000;
-        string Held(long now, long lastLine) =>
-            Ex.SinkHold(new Ex.Source("spammer", 1, 0, "spammer"), now >= sceneFrom && now < sceneTo, now >= roomFrom, now, lastLine,
-                now >= sceneTo ? sceneTo : long.MinValue / 2);
-        (int Said, long FirstAt) Play(bool rc1)
-        {
-            var random = new Random(5);
-            int adsLeft = 5, said = 0;
-            long firstAt = -1, lastLine = sceneTo, heldSince = 0;
-            for (long next = 0; adsLeft > 0 && next < 30 * 60_000;)
-            {
-                long now = next;
-                string held = Held(now, lastLine);
-                if (held == null)
-                {
-                    said++;
-                    adsLeft--;
-                    lastLine = now;
-                    heldSince = 0;
-                    firstAt = firstAt < 0 ? now : firstAt;
-                    next = now + (rc1 ? 18_000 + random.Next(30_000) : AutonomousGoldSpammers.NextAdIn(true, null, 0, 0, now, random)!.Value);
-                    continue;
-                }
-                if (rc1)
-                {
-                    adsLeft--;   // RC1: a held ad was spent, and the next tried 18-48 s on (here the mean, 33 s)
-                    next = now + 33_000;
-                    continue;
-                }
-                heldSince = heldSince == 0 ? Math.Max(now, 1) : heldSince;
-                if (AutonomousGoldSpammers.NextAdIn(false, held, heldSince, now >= sceneTo ? sceneTo : long.MinValue / 2, now, random) is not long retry)
-                    break;
-                next = now + retry;
-            }
-            return (said, firstAt);
-        }
-        Assert.That(Play(rc1: true).Said, Is.Zero, "the RC1 way: a started spammer said nothing (as seen live)");
-        var fixedWay = Play(rc1: false);
-        Assert.That(fixedWay.Said, Is.EqualTo(5), "the whole wave is said");
-        Assert.That(fixedWay.FirstAt, Is.InRange(roomFrom, roomFrom + Ex.DueRetryMs), "its first ad as soon as there is room");
-    }
 
     /// <summary>The RC1 live check at Camelot's bind (2026-11-08): about 25 "released, running back" lines in 45 s in /say.</summary>
     [Test]
@@ -596,25 +523,6 @@ public class UT_FactionCoherence
         Assert.That(AutonomousLivingServer.MayGreet(now - AutonomousLivingServer.MeetingMs, 0, now), Is.True, "a new meeting");
     }
 
-    /// <summary>The RC1 live check: a forced deed read "saw Manawatch's group take a named monster in City of Camelot".</summary>
-    [Test]
-    public void ADeedNamesAPlaceItCouldHappen()
-    {
-        Assert.That(AutonomousPlayerDeeds.PlausiblePlace(AutonomousPlayerDeeds.Kind.NamedGroup, capital: true, frontier: false), Is.False);
-        Assert.That(AutonomousPlayerDeeds.PlausiblePlace(AutonomousPlayerDeeds.Kind.NamedGroup, capital: false, frontier: false), Is.True);
-        Assert.That(AutonomousPlayerDeeds.PlausiblePlace(AutonomousPlayerDeeds.Kind.SillyDeath, capital: true, frontier: false), Is.False);
-        Assert.That(AutonomousPlayerDeeds.PlausiblePlace(AutonomousPlayerDeeds.Kind.RvrStreak, capital: false, frontier: false), Is.False, "a streak is in the frontier");
-        Assert.That(AutonomousPlayerDeeds.PlausiblePlace(AutonomousPlayerDeeds.Kind.Ganked, capital: false, frontier: true), Is.True);
-        var zones = new List<(string Name, bool Frontier, bool Home)>
-        {
-            ("City of Camelot", false, false), ("Salisbury Plains", false, true), ("Forest Sauvage", true, false), ("Vale of Mularn", false, false),
-        };
-        var random = new Random(1);
-        Assert.That(AutonomousPlayerDeeds.TestPlace(AutonomousPlayerDeeds.Kind.NamedGroup, "City of Camelot", false, zones, random), Is.EqualTo("Salisbury Plains"));
-        Assert.That(AutonomousPlayerDeeds.TestPlace(AutonomousPlayerDeeds.Kind.RvrStreak, "City of Camelot", false, zones, random), Is.EqualTo("Forest Sauvage"));
-        Assert.That(AutonomousPlayerDeeds.TestPlace(AutonomousPlayerDeeds.Kind.NamedSolo, "Black Mountains North", true, zones, random), Is.EqualTo("Black Mountains North"));
-        Assert.That(AutonomousPlayerDeeds.TestPlace(AutonomousPlayerDeeds.Kind.Fell, "City of Camelot", false, [("City of Camelot", false, false)], random), Is.Null);
-    }
 
     [Test]
     public void ASceneBeatWaitsForRoomAndOnlyACutSceneLosesItsEnd()
@@ -709,13 +617,10 @@ public class UT_FactionCoherence
                 dunces++;
                 Assert.That(said, Does.Contain(scene.Exit), $"{scene.Id}: the dunce spoke, so its exit runs at the end");
             }
-            else if (AutonomousBotStorylines.IsStory(scene))
-                stories++;
             else
                 debates++;
         }
         Assert.That(dunces, Is.GreaterThanOrEqualTo(6), "the dunce scenes");
-        Assert.That(stories, Is.GreaterThan(0), "storyline episodes");
         Assert.That(debates, Is.GreaterThan(0), "debates");
     }
 

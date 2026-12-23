@@ -57,7 +57,7 @@ public static class AutonomousRumours
 
     /// <summary>A spawn worth a rumour: a named monster of no realm, rare (20+ minute respawn), level 20 or more. Pure.</summary>
     public static bool IsRareNamed(string name, bool noRealm, bool isBot, int respawnMs, int level) =>
-        AutonomousPlayerDeeds.IsNamed(name, noRealm, isBot) && respawnMs >= RareRespawnMs && level >= MinimumNamedLevel;
+        noRealm && !isBot && !string.IsNullOrWhiteSpace(name) && char.IsUpper(name.Trim()[0]) && respawnMs >= RareRespawnMs && level >= MinimumNamedLevel;
 
     /// <summary>A player who would care: from ten levels under the monster to five over it. Pure.</summary>
     public static bool Cares(int playerLevel, int monsterLevel) => playerLevel >= monsterLevel - 10 && playerLevel <= monsterLevel + 5;
@@ -281,7 +281,7 @@ public static class AutonomousRumours
         if (AutonomousBotDebates.IsRunning(realm))
             return "scene";
         GameBot[] bots = AutonomousBotRegistry.Snapshot()
-            .Where(bot => bot.Realm == realm && AutonomousLivingServer.CanTalk(bot) && !AutonomousBeggars.Is(bot))
+            .Where(bot => bot.Realm == realm && AutonomousLivingServer.CanTalk(bot))
             .OrderBy(_ => Random.Shared.Next()).Take(4).ToArray();
         if (bots.Length == 0)
             return "no_bot";

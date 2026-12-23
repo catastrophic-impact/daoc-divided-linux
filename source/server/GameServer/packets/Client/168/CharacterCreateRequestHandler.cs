@@ -537,6 +537,9 @@ namespace DOL.GS.PacketHandler.Client.v168
                 return true;
             }
 
+            // daoc-divided-linux: a bot with this name makes way for the player's character.
+            BotNameRelease.Release(ch.Name, "name-release");
+
             // Save the character in the database
             if (!GameServer.Database.AddObject(ch))
             {

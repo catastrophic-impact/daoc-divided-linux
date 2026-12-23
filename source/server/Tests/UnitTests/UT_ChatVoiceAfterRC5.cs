@@ -519,41 +519,6 @@ namespace DOL.GS.Tests
 
         // ---- 5. deeds name the place ------------------------------------------------------------------------------------
 
-        [Test]
-        public void AWitnessedDeedNamesItsPlaceButNowAndThen()
-        {
-            Assert.That(AutonomousPlayerDeeds.NamesPlace("named_solo", true, 0.5), Is.True);
-            Assert.That(AutonomousPlayerDeeds.NamesPlace("named_solo", true, AutonomousPlayerDeeds.NoPlaceShare - 0.01), Is.False, "now and then");
-            Assert.That(AutonomousPlayerDeeds.NamesPlace("named_solo", false, 0.5), Is.False, "no place known");
-            Assert.That(AutonomousPlayerDeeds.NamesPlace("rep_named", true, 0.5), Is.False, "a reputation repeated, not seen");
-            Assert.That(AutonomousPlayerDeeds.NamesPlace("nickname", true, 0.5), Is.False);
-            Dictionary<string, string> said = AutonomousPlayerDeeds.ChatSlots(new Dictionary<string, string>
-                { ["place"] = "The Black Mountains", ["target"] = "Grimwold", ["player"] = "Manawatch" }, new Random(1));
-            Assert.That(said["place"], Does.StartWith("black m"));
-            Assert.That(said["target"], Is.EqualTo("Grimwold"), "the real monster, by name");
-
-            // The RC5 line's family now names the place; a deed with its place known says it in most lines.
-            var speaker = new VC.Speaker(77, "Simwitness", eRealm.Albion, "Cleric", 50, BotPersonalityType.Leveler, new HashSet<string>(StringComparer.Ordinal));
-            var slots = new Dictionary<string, string>(said) { ["player_class"] = "wizard" };
-            var random = new Random(6);
-            int named = 0, total = 0;
-            for (int i = 0; i < 200; i++)
-            {
-                bool wantPlace = AutonomousPlayerDeeds.NamesPlace("named_solo", true, random.NextDouble());
-                VC.Picked picked = null;
-                bool ok = wantPlace && Corpus.TryPick(new VC.Request("deed", speaker, slots, null, DateTime.UtcNow, random)
-                    { Topic = "named_solo", Filter = line => line.Text.Contains("{place}", StringComparison.Ordinal) }, out picked) ||
-                    Corpus.TryPick(new VC.Request("deed", speaker, slots, null, DateTime.UtcNow, random) { Topic = "named_solo" }, out picked);
-                Assert.That(ok, Is.True);
-                Assert.That(picked.Text, Does.Contain("Grimwold"));
-                Assert.That(picked.Text, Does.Not.Contain("a named monster"));
-                total++;
-                named += picked.Text.Contains(said["place"]) ? 1 : 0;
-            }
-            Assert.That(named, Is.GreaterThan(total * 3 / 4), $"{named} of {total} named the place");
-            Assert.That(Corpus.Lines.Where(l => l.Kind == "deed" && l.Topic == "named_solo" && l.Text.StartsWith("not lying, i just saw", StringComparison.Ordinal))
-                .All(l => l.Text.Contains("{place}") || l.Text.EndsWith("alone", StringComparison.Ordinal)), Is.True);
-        }
 
         // ---- 6. an evening, simulated, for chat_audit.py ------------------------------------------------------------------
 

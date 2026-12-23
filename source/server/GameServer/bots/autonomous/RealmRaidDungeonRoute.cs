@@ -206,8 +206,6 @@ namespace DOL.GS
         private readonly ShortMuster _shortMuster = new();
         // The log line of the reason a muster set its encounter aside (pull unreached, stalled); null for an empty muster.
         private string _setAsideLine;
-        /// <summary>This raid has a Leeroy (AutonomousRaidLeeroy): he charges the first final encounter early, once.</summary>
-        public bool LeeroyRolled { get; set; }
         /// <summary>
         /// A play test's focus (/epictest): the names or class names of the only encounters this route goes for (and the adds
         /// around them), with no first-hour trash clear; null for every real raid.
@@ -216,9 +214,6 @@ namespace DOL.GS
         /// <summary>The route goes for this monster under its play-test focus (pure; name or class name).</summary>
         public static bool InFocus(string[] focus, string name, string typeName) =>
             focus != null && (Array.IndexOf(focus, name) >= 0 || Array.IndexOf(focus, typeName) >= 0);
-        private bool _leeroyDone;
-        /// <summary>The raider who charged, or null.</summary>
-        public string LeeroyName { get; private set; }
 
         /// <summary>
         /// 2026-10-20: Tuscaran Glacier's raid held "Mustering for Elder Council Birghir (0/xx)" for an hour while Elder
@@ -1327,9 +1322,6 @@ namespace DOL.GS
             }
             // After a wipe the survivors rest and rebuff for a few minutes even when enough are already there.
             bool rested = !_regrouping || regroupMilliseconds >= RegroupMinimumMilliseconds;
-            // Leeroy (bot_living_leeroy): part of the raid is here, not all of it, and he can't wait. The boss is in the fight,
-            // so the whole muster goes in after him now, as an attempt like any other. A raid that arrives all at once gets
-            // him too: he jumps its pull.
             // The tactic holds the pull (EpicEncounterTactics.PullWait): the raid waits at the muster; waiting is no stall.
             if (HeldByTactic(_target, _live, now) is string pullWait)
             {
@@ -1357,22 +1349,6 @@ namespace DOL.GS
             {
                 SwitchByTactic(back, $"clear-first of \"{_target.Name}\" is up again: cleared before the pull", participants, now);
                 return true;
-            }
-            if (LeeroyRolled && !_leeroyDone &&
-                AutonomousRaidLeeroy.GoesNow(AutonomousRaidLeeroy.ShouldCharge(mustered, needed, now - _musterSince, FailedAttempts(_target.Name), _regrouping) ||
-                                             rested && AutonomousRaidLeeroy.JumpsThePull(mustered, needed, FailedAttempts(_target.Name), _regrouping), mustered))
-            {
-                _leeroyDone = true;
-                if (AutonomousRaidLeeroy.Pick(musteredRaiders) is GameBot leeroy &&
-                    AutonomousRaidLeeroy.Charge(leeroy, _target, musteredRaiders, _target.CurrentZone?.Description ?? _target.Name))
-                {
-                    LeeroyName = leeroy.Name;
-                    BeginAttempt(musteredRaiders, now);
-                    Destination = Front;
-                    log.Info($"REALM_EXPEDITION_LEEROY region={_region} target=\"{_target.Name}\" bot=\"{leeroy.Name}\" mustered={mustered} " +
-                             $"needed={needed} living={living} minutes={(now - _musterSince) / 60_000.0:0.0}");
-                    return false;
-                }
             }
             if ((mustered >= needed || shortStart) && rested)
             {

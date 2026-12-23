@@ -25,6 +25,10 @@ namespace DOL.GS
         private static CampCatalogCell[] _campDraft;
         private static CampCatalogCell[] _campProjected;
         private static int _projectionCursor;
+        // daoc-divided-linux: the navmesh projection of a batch runs on the thread pool (cold streamed tiles made one projection take 40-700 ms,
+        // a batch of 128 up to 3 s inside the NPC tick); the tick only checks whether the batch is done.
+        private static System.Threading.Tasks.Task _projectionTask;
+        private static int _projectionEnd;
         private static readonly List<int> ProjectionWork = new(128);
         private static bool _campBuildInFlight;
         private static bool _hasCampCatalog;
@@ -82,11 +86,13 @@ namespace DOL.GS
 
             if (_campDraft != null)
             {
-                ProjectionWork.Clear();
-                int end = Math.Min(_campDraft.Length, _projectionCursor + 128);
-                for (int i = _projectionCursor; i < end; i++) ProjectionWork.Add(i);
-                GameLoop.ExecuteForEach(ProjectionWork, ProjectionWork.Count, ProjectCamp);
-                _projectionCursor = end;
+                if (_projectionTask != null)
+                {
+                    if (!_projectionTask.IsCompleted)
+                        return;
+                    _projectionTask = null;
+                    _projectionCursor = _projectionEnd;
+                }
                 if (_campProjectionError != null)
                 {
                     Log.Error("Camp navigation validation failed; retaining the previous complete catalog.", _campProjectionError);
@@ -95,7 +101,15 @@ namespace DOL.GS
                     _nextCampCaptureTick = now + 5_000;
                     return;
                 }
-                if (end == _campDraft.Length)
+                if (_projectionCursor < _campDraft.Length)
+                {
+                    int from = _projectionCursor, to = Math.Min(_campDraft.Length, from + 128);
+                    _projectionEnd = to;
+                    _projectionTask = System.Threading.Tasks.Task.Run(() => System.Threading.Tasks.Parallel.For(from, to,
+                        new System.Threading.Tasks.ParallelOptions { MaxDegreeOfParallelism = 2 }, ProjectCamp));
+                    return;
+                }
+                if (_projectionCursor >= _campDraft.Length)
                 {
                     // Publish an entire generation, including a genuinely empty
                     // result. A worker can never expose a partly built catalog.

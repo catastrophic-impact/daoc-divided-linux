@@ -229,9 +229,8 @@ public static class AutonomousBotDebates
         resetRound = false;
         // A scene about bedtime plays at night only (0.36-se.4: scenes can need a time of day).
         IReadOnlySet<string> now = timeFlag == null ? null : new HashSet<string>(StringComparer.Ordinal) { timeFlag };
-        // Storyline episodes are played only by AutonomousBotStorylines, in order.
-        // Tales and fireside tales likewise: only AutonomousTales starts those (their teller is the realm's storyteller).
-        VC.Scene[] fitting = scenes.Where(scene => !AutonomousBotStorylines.IsStory(scene) && !AutonomousTales.IsTaleScene(scene) &&
+        // Tales and fireside tales are played only by AutonomousTales (their teller is the realm's storyteller).
+        VC.Scene[] fitting = scenes.Where(scene => !AutonomousTales.IsTaleScene(scene) &&
             VC.RealmFits(scene.Realm, realm) &&
             (now == null || VC.NeedsMet(scene.Needs, now)) &&
             onlineLevels.Count(level => LevelFits(scene, level)) >= 2).ToArray();
@@ -262,10 +261,6 @@ public static class AutonomousBotDebates
         public VC.Scene Scene;
         public Dictionary<string, long> Cast;
         public Dictionary<string, string> Shared;
-        /// <summary>The storyline this scene is an episode of (AutonomousBotStorylines), or null for an ordinary debate.</summary>
-        public string StoryKey;
-        /// <summary>A storyline's two protagonists (roles A and B): never replaced by a stand-in.</summary>
-        public long StoryA, StoryB;
         /// <summary>The tale this scene is (AutonomousTales: "tale_legion"), or null. Its teller (role B) is never recast.</summary>
         public string TaleTopic;
         /// <summary>How long this tale has waited for its teller in fights so far (TaleBusyWaitMs).</summary>
@@ -316,12 +311,12 @@ public static class AutonomousBotDebates
     private sealed record ForcedTale(VC.Scene Scene, long TellerId, int FirstBeat);
     private static readonly Dictionary<eRealm, ForcedTale> ForcedTales = new();
 
-    /// <summary>A role the scene never recasts and waits for: a storyline's protagonists, a tale's teller.</summary>
+    /// <summary>A role the scene never recasts and waits for: a tale's teller.</summary>
     private static bool IsFixedRole(Running running, string role) =>
-        running.StoryKey != null && role is "A" or "B" || running.TaleTopic != null && role == AutonomousTales.TellerRole;
+        running.TaleTopic != null && role == AutonomousTales.TellerRole;
 
     /// <summary>What a scene's lines are in the transcript (CHAT_LINE src=).</summary>
-    private static string SourceOf(Running running) => running.TaleTopic != null ? "tale" : running.StoryKey != null ? "storyline" : "debate";
+    private static string SourceOf(Running running) => running.TaleTopic != null ? "tale" : "debate";
 
     /// <summary>
     /// A tale (AutonomousTales): the realm's next /faction scene is this one, told by <paramref name="tellerId"/> as role B,
@@ -405,19 +400,11 @@ public static class AutonomousBotDebates
     private static Timer _timer;
     private static int _posted;
 
-    /// <summary>The storyline episode running in a realm's /faction, with its two protagonists, or null.</summary>
-    public static (string StoryKey, long BotA, long BotB)? RunningStory(eRealm realm)
-    {
-        lock (Sync)
-            return Scenes.TryGetValue(realm, out Running running) && running.StoryKey != null
-                ? (running.StoryKey, running.StoryA, running.StoryB) : null;
-    }
-
     /// <summary>The topic of the debate playing in a realm's /faction now ("housing"), or null (AutonomousChatRecall).</summary>
     public static string RunningTopic(eRealm realm)
     {
         lock (Sync)
-            return Scenes.TryGetValue(realm, out Running running) && running.StoryKey == null ? running.Scene?.Topic : null;
+            return Scenes.TryGetValue(realm, out Running running) ? running.Scene?.Topic : null;
     }
 
     public static bool IsRunning(eRealm realm)
@@ -483,12 +470,11 @@ public static class AutonomousBotDebates
 
     private static bool Eligible(GameBot bot, eRealm realm) => bot?.IsAutonomousWorldBot == true && !bot.IsTemporaryGroupHelper &&
         bot.Realm == realm && bot.IsAlive && bot.ObjectState == GameObject.eObjectState.Active && !bot.InCombat && !bot.IsCasting &&
-        bot.DatabaseID > 0 && !AutonomousBeggars.Is(bot);   // beggars talk only on their corner
+        bot.DatabaseID > 0;
 
     /// <summary>In the game and alive, even if fighting or casting (a storyline protagonist).</summary>
     private static bool Present(GameBot bot, eRealm realm) => bot?.IsAutonomousWorldBot == true && !bot.IsTemporaryGroupHelper &&
-        bot.Realm == realm && bot.IsAlive && bot.ObjectState == GameObject.eObjectState.Active && bot.DatabaseID > 0 &&
-        !AutonomousBeggars.Is(bot);
+        bot.Realm == realm && bot.IsAlive && bot.ObjectState == GameObject.eObjectState.Active && bot.DatabaseID > 0;
 
     private static Candidate CandidateOf(GameBot bot) =>
         new(bot.DatabaseID, AutonomousBotPersonality.For(bot).Type, bot.CharacterClass?.Name ?? bot.ClassName ?? string.Empty, bot.Level,
@@ -567,45 +553,19 @@ public static class AutonomousBotDebates
             return;
         }
         GameBot[] online = AutonomousBotRegistry.Snapshot().Where(bot => Eligible(bot, realm)).ToArray();
-        GameBot[] speakers = online;   // online, plus a storyline's protagonists
+        GameBot[] speakers = online;
         HashSet<string> heard = Heard.GetOrAdd(realm, _ => new HashSet<string>(StringComparer.Ordinal));
         VC.Scene scene;
         bool reset = false;
         Dictionary<string, long> cast;
-        // A storyline episode that is due comes first: its two protagonists are fixed, the rest are cast as usual.
-        AutonomousBotStorylines.Next story = null;
-        try
-        {
-            // A running arc's pair need only be in the game: the scene waits for a protagonist who is fighting.
-            GameBot[] present = AutonomousBotRegistry.Snapshot().Where(bot => Present(bot, realm)).ToArray();
-            story = AutonomousBotStorylines.TryNext(realm, online, DateTime.UtcNow, Random.Shared, present);
-            if (story != null)
-                speakers = online.Concat(present.Where(bot => bot.DatabaseID == story.BotA || bot.DatabaseID == story.BotB))
-                    .DistinctBy(bot => bot.DatabaseID).ToArray();
-        }
-        catch (Exception exception)
-        {
-            Log.Warn("Storylines: could not choose an episode", exception);
-        }
         scene = null;
         cast = null;
-        if (story != null)
-        {
-            scene = story.Scene;
-            cast = Cast(scene, online.Where(bot => bot.DatabaseID != story.BotA && bot.DatabaseID != story.BotB).Select(CandidateOf).ToArray(),
-                Random.Shared, new Dictionary<string, long> { ["A"] = story.BotA, ["B"] = story.BotB });
-            if (cast == null)
-                story = null;   // not enough others to fill the scene: an ordinary debate instead, the episode waits
-        }
         string forcedTopic;
         lock (Sync)
         {
             ForcedTopic.TryGetValue(realm, out forcedTopic);
             ForcedTopic.Remove(realm);
         }
-        if (forcedTopic != null)
-            story = null;   // /lstest asked for a topic: that, not the storyline
-        if (story == null)
         {
             IReadOnlyList<VC.Scene> pool = forcedTopic == null ? AutonomousBotVoices.Corpus.Scenes
                 : AutonomousBotVoices.Corpus.Scenes.Where(s => string.Equals(s.Topic, forcedTopic, StringComparison.OrdinalIgnoreCase)).ToArray();
@@ -619,19 +579,11 @@ public static class AutonomousBotDebates
         {
             GameBot opener = speakers.First(bot => bot.DatabaseID == cast.Values.First());
             shared = AutonomousBotVoices.SharedSlots(realm, opener.Level, Random.Shared);
-            if (story != null)
-                foreach (var pair in story.Slots)
-                    shared[pair.Key] = pair.Value;
             var slotsByRole = cast.ToDictionary(pair => pair.Key,
                 pair => (IReadOnlyDictionary<string, string>)AutonomousBotVoices.SlotsFor(speakers.First(bot => bot.DatabaseID == pair.Value), Random.Shared, shared),
                 StringComparer.Ordinal);
             if (!Playable(scene, role => slotsByRole.GetValueOrDefault(role)))
-            {
                 cast = null;
-                // An episode that can't be said now waits half an hour (so it never blocks the ordinary debates).
-                if (story != null)
-                    AutonomousBotStorylines.OnEpisodeEnded(realm, story.StoryKey, scene.Id, false, DateTime.UtcNow);
-            }
         }
         lock (Sync)
         {
@@ -642,11 +594,9 @@ public static class AutonomousBotDebates
             }
             if (reset)
                 ResetHeard(realm, heard);
-            Scenes[realm] = new Running { Scene = scene, Cast = cast, Beat = 0, NextAt = now, Shared = shared, StoryKey = story?.StoryKey,
-                StoryA = story?.BotA ?? 0, StoryB = story?.BotB ?? 0 };
+            Scenes[realm] = new Running { Scene = scene, Cast = cast, Beat = 0, NextAt = now, Shared = shared };
         }
-        if (story == null)
-            MarkHeard(realm, scene.Id, heard);
+        MarkHeard(realm, scene.Id, heard);
         if (Log.IsInfoEnabled)
             Log.Info($"BOT_DEBATE_START realm={GlobalConstants.RealmToName(realm)} scene={scene.Id} speakers={cast.Count}");
     }
@@ -1096,8 +1046,6 @@ public static class AutonomousBotDebates
             {
                 if (Log.IsInfoEnabled)
                     Log.Info($"BOT_DEBATE_END realm={GlobalConstants.RealmToName(realm)} scene={running.Scene.Id} reason=\"{reason}\"");
-                if (running.StoryKey != null)
-                    AutonomousBotStorylines.OnEpisodeEnded(realm, running.StoryKey, running.Scene.Id, reason == "finished", DateTime.UtcNow);
                 if (running.TaleTopic != null)
                     AutonomousTales.OnTaleEnded(realm, running.Scene, reason == "finished", reason, running.Said.Count);
             }

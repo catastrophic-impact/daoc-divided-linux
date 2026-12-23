@@ -24,7 +24,8 @@ namespace DOL.GS
     /// </summary>
     public static class BotPresence
     {
-        private static readonly Logger Log = LoggerManager.Create(MethodBase.GetCurrentMethod().DeclaringType);
+        private static Logger _log; // created on first use: LoggerManager hands out a NullLogger before it is initialized
+        private static Logger Log => _log ??= LoggerManager.Create(typeof(BotPresence));
         private static Timer _timer;
         private static long _lastPlayerSeenTicks = long.MinValue; // UtcNow ticks; MinValue = none seen since the server started
         private static volatile bool _noPlayers = true;

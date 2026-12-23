@@ -129,15 +129,15 @@ namespace DOL.GS.Tests
         }
 
         [Test]
-        public void OnlyOldOneKillNemesesAreForgotten()
+        public void OldNemesesAreForgottenWhateverTheirKills()
         {
-            string old = DateTime.UtcNow.AddDays(-8).ToString("O");
-            string recent = DateTime.UtcNow.AddDays(-2).ToString("O");
+            string old = DateTime.UtcNow.AddHours(-4).ToString("O");
+            string recent = DateTime.UtcNow.AddHours(-1).ToString("O");
             var nemeses = Nemeses((1, "OldOnce", 1, old), (1, "OldTwice", 2, old), (1, "RecentOnce", 1, recent), (1, "Unreadable", 1, "?"));
-            Assert.That(Living.PruneOldNemeses(nemeses), Is.EqualTo(1));
+            Assert.That(Living.PruneOldNemeses(nemeses), Is.EqualTo(2));
             Assert.That(nemeses.TryGet((1, "OldOnce"), out _), Is.False);
-            Assert.That(nemeses.Count, Is.EqualTo(3));
-            Assert.That(Living.NemesisPruneIntervalMs, Is.GreaterThanOrEqualTo(60 * 60_000L), "never a per-death or per-tick scan");
+            Assert.That(nemeses.Count, Is.EqualTo(2));
+            Assert.That(Living.NemesisPruneIntervalMs, Is.GreaterThanOrEqualTo(10 * 60_000L), "never a per-death or per-tick scan");
         }
 
         #endregion

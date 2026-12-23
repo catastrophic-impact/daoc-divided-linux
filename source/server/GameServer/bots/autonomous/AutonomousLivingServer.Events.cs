@@ -26,20 +26,13 @@ public static partial class AutonomousLivingServer
             OnLevelUp(player, player.Level);
     }
 
-    /// <summary>A player or an autonomous gamebot gained a level: grats chains and server firsts.</summary>
+    /// <summary>A player or an autonomous gamebot gained a level: grats chains.</summary>
     public static void OnLevelUp(GameLiving who, int level)
     {
         if (who == null || who is GameBot { IsAutonomousWorldBot: false } || who is GameBot { IsTemporaryGroupHelper: true })
             return;
         try
         {
-            if (FirstsOn && level >= 50)
-            {
-                TryClaimFirst("First to reach level 50", who, "level 50");
-                string className = ClassOf(who);
-                if (!string.IsNullOrEmpty(className))
-                    TryClaimFirst($"First {className} to reach level 50", who, $"50 as {("aeio".Contains(char.ToLowerInvariant(className[0])) ? "an" : "a")} {className.ToLowerInvariant()}");
-            }
             if (GratsOn)
                 Grats(who, level);
             if (who is GamePlayer player)
@@ -121,168 +114,11 @@ public static partial class AutonomousLivingServer
 
     #endregion
 
-    #region Server firsts
-
-    private static void OnPlayerRealmRankUp(DOLEvent e, object sender, EventArgs args)
-    {
-        if (sender is GamePlayer player && FirstsOn)
-            OnRealmRank(player, player.RealmLevel / 10 + 1);
-    }
-
-    /// <summary>A gamebot's realm points were added (its realm level may have changed).</summary>
-    public static void OnBotRealmLevel(GameBot bot, int previousRealmLevel)
-    {
-        if (!FirstsOn || bot == null || !bot.IsAutonomousWorldBot || bot.IsTemporaryGroupHelper)
-            return;
-        int before = previousRealmLevel / 10 + 1, after = bot.RealmLevel / 10 + 1;
-        if (after > before)
-            OnRealmRank(bot, after);
-    }
-
-    public const int FirstRealmRankTitle = 2;
-
-    private static void OnRealmRank(GameLiving who, int rank)
-    {
-        try
-        {
-            for (int r = FirstRealmRankTitle; r <= rank; r++)
-                TryClaimFirst($"First to realm rank {r}", who, $"realm rank {r}");
-        }
-        catch (Exception exception)
-        {
-            Log.Warn($"Living Server: realm rank first for {who.Name} failed", exception);
-        }
-    }
+    #region Staff
 
     /// <summary>A GM or admin account (the launcher's "Make Me a GM" too): its levels and ranks are set by command.</summary>
     public static bool IsStaff(GameLiving who) =>
         who is GamePlayer { Client.Account: { } account } && account.PrivLevel > (uint)ePrivLevel.Player;
-
-    /// <summary>Server firsts belong to the realm's own characters, never a visiting Epic Special Forces member, a
-    /// test account (the AI test client's characters are levelled by command) or a GM (playtest 2026-11-04: "/player
-    /// level 50" on a GM test character announced a server first to every realm and put it in the Herald).</summary>
-    public static bool MayClaimFirst(GameLiving who) =>
-        who is not (GameBot { IsEpicSpecialForce: true } or GamePlayer { Client.Account.IsTester: true }) && !IsStaff(who);
-
-    /// <summary>Claims a first once. The achiever's realm cheers in /faction; everyone gets one system line.</summary>
-    public static bool TryClaimFirst(string title, GameLiving who, string what)
-    {
-        if (!MayClaimFirst(who))
-            return false;
-        var row = new OfflineServerFirstRecord
-        {
-            Title = title, Realm = (int)who.Realm, Name = who.Name, ClassName = ClassOf(who), IsPlayer = who is GamePlayer,
-            AchievedUtc = DateTime.UtcNow.ToString("O"),
-        };
-        if (!Firsts.TryAdd(title, row))
-            return false;
-        Log.Info($"LIVING_SERVER_FIRST title=\"{title}\" name=\"{who.Name}\" realm={GlobalConstants.RealmToName(who.Realm)} class=\"{row.ClassName}\"");
-        foreach (GamePlayer player in ClientService.Instance.GetPlayers())
-        {
-            if (player?.Client == null)
-                continue;
-            string name = player.Realm == who.Realm ? who.Name
-                : $"{RealmAdjective(who.Realm)} {row.ClassName.ToLowerInvariant()}".Trim();
-            player.Out.SendMessage($"Server first: {name} is the first on the server to reach {what}.",
-                eChatType.CT_ScreenCenterSmaller_And_CT_System, eChatLoc.CL_SystemWindow);
-        }
-        if (RealmHasPlayer(who.Realm))
-        {
-            var slots = new Dictionary<string, string>(StringComparer.Ordinal) { ["target"] = who.Name, ["what"] = what };
-            GameBot[] cheer = AutonomousBotRegistry.Snapshot()
-                .Where(bot => bot != who && bot.Realm == who.Realm && CanTalk(bot))
-                .OrderBy(_ => Random.Shared.Next()).Take(Random.Shared.Next(1, 3)).ToArray();
-            // 1.1.3: with bot voices on, the burst below is the realm's cheer (a tagged event, capped at three); the separate
-            // cheers came on top of it.
-            for (int i = 0; i < (AutonomousBotVoices.Enabled ? 0 : cheer.Length); i++)
-            {
-                GameBot bot = cheer[i];
-                Later(bot, 6_000 + i * 4_000 + Random.Shared.Next(4_000), () => bot.IsAlive, () =>
-                {
-                    if (AutonomousBotVoices.TryEventLine(bot, "first", out string line, slots: slots, noRepeat: false))
-                        Speak(bot, Channel.Faction, line);
-                });
-            }
-            // Beta 1.1.2: the realm joins in, a burst of "gz" and "woot" over the next minute or so.
-            if (AutonomousBotVoices.Enabled)
-                AutonomousChatBursts.React(who as GameBot, who.Realm, "first", null, ["player_goodnews", "boast"],
-                    new Dictionary<string, string>(StringComparer.Ordinal) { ["player"] = who.Name });
-        }
-        return true;
-    }
-
-    /// <summary>"an Albion", "a Midgard", "a Hibernian" (as the game names realms' people).</summary>
-    public static string RealmAdjective(eRealm realm) => realm switch
-    {
-        eRealm.Albion => "an Albion",
-        eRealm.Midgard => "a Midgard",
-        eRealm.Hibernia => "a Hibernian",
-        _ => "a",
-    };
-
-    /// <summary>
-    /// When firsts are switched on in a world that already has level 50s or high realm ranks, those
-    /// titles are marked as reached before records began (no name, never announced), so the next
-    /// character to get there is not wrongly called the first.
-    /// </summary>
-    /// <summary>
-    /// The row that says records began (no name, so the Herald never lists it). Titles are seeded only
-    /// when it is missing: the first start with the switch on, or the first one after the switch was
-    /// off. Before, every start re-seeded, so level 50 bots made with the launcher's "+ Lv.50" button
-    /// (born at 50, never reaching it) took "first to level 50" and every class title at the next
-    /// restart, and nobody could earn them again (in-game check 2026-10-17).
-    /// </summary>
-    public const string RecordsBeganTitle = "~ records began";
-
-    /// <summary>Seeds the firsts reached before records began, once (see <see cref="RecordsBeganTitle"/>).</summary>
-    internal static void SeedFirstsOnce(bool firstsOn) => SeedFirstsOnce(Firsts, firstsOn, SeedFirsts);
-
-    /// <summary>The rule of <see cref="SeedFirstsOnce(bool)"/> on any table (tests pass their own seeding).</summary>
-    public static void SeedFirstsOnce(LivingServerTable<string, OfflineServerFirstRecord> firsts, bool firstsOn, Action seed)
-    {
-        bool began = firsts.TryGet(RecordsBeganTitle, out _);
-        if (!firstsOn)
-        {
-            // Switched off: forget that records began, so switching on again re-seeds who got there meanwhile.
-            if (began)
-                firsts.RemoveWhere(row => string.Equals(row.Title, RecordsBeganTitle, StringComparison.OrdinalIgnoreCase));
-            return;
-        }
-        if (began)
-            return;
-        seed();
-        firsts.TryAdd(RecordsBeganTitle, new OfflineServerFirstRecord { Title = RecordsBeganTitle, AchievedUtc = DateTime.UtcNow.ToString("O") });
-    }
-
-    private static void SeedFirsts()
-    {
-        var reached = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-        void Note(int level, string className, long realmPoints)
-        {
-            if (level >= 50)
-            {
-                reached.Add("First to reach level 50");
-                if (!string.IsNullOrEmpty(className))
-                    reached.Add($"First {className} to reach level 50");
-            }
-            int rank = AutonomousBotRealmPointRewards.RealmLevelFor(realmPoints) / 10 + 1;
-            for (int r = FirstRealmRankTitle; r <= rank; r++)
-                reached.Add($"First to realm rank {r}");
-        }
-        // Class titles use the class's display name, as live claims do (ClassOf), never the enum name.
-        string ClassName(int id, string fallback) => ScriptMgr.FindCharacterClass(id)?.Name ?? fallback;
-        foreach (OfflineWorldBotRecord bot in GameServer.Database.SelectAllObjects<OfflineWorldBotRecord>())
-            if (!bot.IsRetired)
-                Note(bot.Level, ClassName(bot.ClassId, bot.ClassName), bot.RealmPoints);
-        foreach (DbCoreCharacter character in GameServer.Database.SelectAllObjects<DbCoreCharacter>())
-            Note(character.Level, ClassName(character.Class, null), character.RealmPoints);
-        int added = 0;
-        foreach (string title in reached)
-            if (Firsts.TryAdd(title, new OfflineServerFirstRecord { Title = title }))
-                added++;
-        if (added > 0 && Log.IsInfoEnabled)
-            Log.Info($"Living Server: {added} server first(s) were already reached before records began");
-    }
 
     #endregion
 

@@ -18,7 +18,7 @@
         <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
         <Deterministic>false</Deterministic>
         <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
-        <ServerGarbageCollection>true</ServerGarbageCollection>
+        <ServerGarbageCollection>false</ServerGarbageCollection>
         <ConcurrentGarbageCollection>true</ConcurrentGarbageCollection>
         <EnableLibraryImportGenerator>true</EnableLibraryImportGenerator>
         <AllowUnsafeBlocks>true</AllowUnsafeBlocks>

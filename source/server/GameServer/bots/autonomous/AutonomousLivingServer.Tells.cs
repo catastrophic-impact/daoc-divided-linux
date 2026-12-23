@@ -279,7 +279,6 @@ public static partial class AutonomousLivingServer
     /// </summary>
     public static void OnPlayerLfg(GamePlayer player, string message)
     {
-        AutonomousBeggars.OnPlayerAsked(player, message, "lfg");
         // A bot close enough to come over invites the player; then (Living Server 1.2, bot-led groups) a gamebot leader
         // with room answers and invites the player within 15 seconds. The tells below are for when neither does.
         if (TryInviteLookingPlayer(player) || BotLedGroups.OnPlayerAsked(player))

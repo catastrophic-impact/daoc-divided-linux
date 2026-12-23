@@ -18,21 +18,7 @@ namespace DOL.GS.Tests
             Assert.That(AutonomousLivingWorld.IsNewSession(false, false, 0, now), Is.False, "nobody on");
         }
 
-        [Test]
-        public void StorylinesComeOftenEnoughForAFewHoursAWeek()
-        {
-            Assert.That(AutonomousBotStorylines.RealmRest, Is.EqualTo(TimeSpan.FromMinutes(45)));
-            Assert.That(AutonomousBotStorylines.EpisodeGapMin + AutonomousBotStorylines.EpisodeGapSpread, Is.EqualTo(TimeSpan.FromHours(10)));
-            Assert.That(AutonomousBotStorylines.NewArcGap, Is.EqualTo(TimeSpan.FromHours(2)));
-        }
 
-        [Test]
-        public void AGoldSpammerLastsLongEnoughToBeNoticed()
-        {
-            Assert.That(AutonomousGoldSpammers.AdsMin, Is.EqualTo(5));
-            Assert.That(AutonomousGoldSpammers.AdsMin + AutonomousGoldSpammers.AdsSpread - 1, Is.EqualTo(10));
-            Assert.That(AutonomousGoldSpammers.FirstWaveMinMs + AutonomousGoldSpammers.FirstWaveSpreadMs, Is.LessThanOrEqualTo(30 * 60_000),
-                "the first wave comes within the session's first half hour");
-        }
+
     }
 }

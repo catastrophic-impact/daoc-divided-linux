@@ -26,22 +26,19 @@ public static partial class AutonomousLivingServer
 
     public static bool MemoryOn => Properties.BOT_LIVING_MEMORY;
     public static bool GratsOn => Properties.BOT_LIVING_GRATS;
-    public static bool FirstsOn => Properties.BOT_LIVING_FIRSTS;
     public static bool DeathOn => Properties.BOT_LIVING_DEATH;
     public static bool AlarmsOn => Properties.BOT_LIVING_ALARMS;
     public static bool NemesisOn => Properties.BOT_LIVING_NEMESIS;
 
-    public static bool AnyOn => MemoryOn || GratsOn || FirstsOn || DeathOn || AlarmsOn || NemesisOn ||
+    public static bool AnyOn => MemoryOn || GratsOn || DeathOn || AlarmsOn || NemesisOn ||
                                 AutonomousBotSchedule.Active;
 
     public const int FlushIntervalMs = 5_000;
 
     internal static readonly LivingServerTable<(long BotId, string Player), OfflineBotMemoryRecord> Memories =
-        new("memory", row => (row.BotId, row.PlayerName), new BotNameComparer());
+        new("memory", row => (row.BotId, row.PlayerName), new BotNameComparer(), persist: false);
     internal static readonly LivingServerTable<(long BotId, string Killer), OfflineBotNemesisRecord> Nemeses =
-        new("nemesis", row => (row.BotId, row.KillerName), new BotNameComparer());
-    internal static readonly LivingServerTable<string, OfflineServerFirstRecord> Firsts =
-        new("server first", row => row.Title, StringComparer.OrdinalIgnoreCase);
+        new("nemesis", row => (row.BotId, row.KillerName), new BotNameComparer(), persist: false);
 
     private static Timer _flushTimer;
     private static long _nextPulse;
@@ -60,21 +57,10 @@ public static partial class AutonomousLivingServer
     [GameServerStartedEvent]
     public static void OnServerStarted(DOLEvent e, object sender, EventArgs args)
     {
-        Load("memory", () => Memories.Load(GameServer.Database.SelectAllObjects<OfflineBotMemoryRecord>()));
-        Load("nemesis", () => Nemeses.Load(GameServer.Database.SelectAllObjects<OfflineBotNemesisRecord>()));
-        Load("server firsts", () => Firsts.Load(GameServer.Database.SelectAllObjects<OfflineServerFirstRecord>()));
         Load("mob lessons", () => AutonomousMobLessons.Lessons.Load(GameServer.Database.SelectAllObjects<OfflineMobLessonRecord>()));
         Load("bot quests", () => AutonomousBotQuests.Load(GameServer.Database.SelectAllObjects<OfflineBotQuestRecord>()));
         Load("craft orders", () => AutonomousBotCraftOrders.Load(GameServer.Database.SelectAllObjects<OfflineBotCraftOrderRecord>()));
-        Load("server firsts reached before records began", () => SeedFirstsOnce(FirstsOn));
-        // One-kill nemesis rows older than a week are forgotten, so the table stays small (review 2026-10-16).
-        if (NemesisOn)
-            Load("old nemesis rows", () => PruneOldNemeses(Nemeses));
-        // Rows of characters that were deleted are forgotten too (audit 2026-10-17). Once, at start-up.
-        if (MemoryOn && Memories.Count > 0 || NemesisOn && Nemeses.Count > 0)
-            Load("rows of deleted characters", PruneDeletedCharacters);
         GameEventMgr.AddHandler(GamePlayerEvent.LevelUp, new DOLEventHandler(OnPlayerLevelUp));
-        GameEventMgr.AddHandler(GamePlayerEvent.RRLevelUp, new DOLEventHandler(OnPlayerRealmRankUp));
         GameEventMgr.AddHandler(GameLivingEvent.Dying, new DOLEventHandler(OnLivingDying));
         GameEventMgr.AddHandler(GamePlayerEvent.GameEntered, new DOLEventHandler(OnPlayerEnteredEngage));
         _nextNemesisPrune = Environment.TickCount64 + NemesisPruneIntervalMs;
@@ -85,20 +71,16 @@ public static partial class AutonomousLivingServer
             FlushAll();
         }, null, FlushIntervalMs, FlushIntervalMs);
         if (Log.IsInfoEnabled)
-            Log.Info($"Living Server: {Memories.Count} memories, {Nemeses.Count} nemesis rows, {Firsts.Count} server firsts " +
-                     $"(memory {MemoryOn}, grats {GratsOn}, firsts {FirstsOn}, death {DeathOn}, alarms {AlarmsOn}, " +
+            Log.Info($"Living Server: {Memories.Count} memories, {Nemeses.Count} nemesis rows " +
+                     $"(memory {MemoryOn}, grats {GratsOn}, death {DeathOn}, alarms {AlarmsOn}, " +
                      $"nemesis {NemesisOn}, schedule {Properties.BOT_SCHEDULE_MODE}, breaks {Properties.BOT_LIVING_BREAKS}).");
     }
 
     /// <summary>The talking update audit: a real player died; groupmate gamebots react (AutonomousBotGroupChatter).</summary>
     private static void OnLivingDying(DOLEvent e, object sender, EventArgs args)
     {
-        // Deeds (bot_living_deeds): a named kill, an enemy kill or the player's own death a bot may have seen.
         if (sender is GameLiving dead)
-        {
-            AutonomousPlayerDeeds.OnDeath(dead, (args as DyingEventArgs)?.Killer);
             AutonomousMobLessons.OnDeath(dead, (args as DyingEventArgs)?.Killer);
-        }
         // 1.1.3: a solo player's death is seen by the bots standing by (AutonomousLivingServer.Engage.cs).
         if (sender is GamePlayer { Group: null } solo)
         {
@@ -127,7 +109,6 @@ public static partial class AutonomousLivingServer
     public static void OnServerStopped(DOLEvent e, object sender, EventArgs args)
     {
         GameEventMgr.RemoveHandler(GamePlayerEvent.LevelUp, new DOLEventHandler(OnPlayerLevelUp));
-        GameEventMgr.RemoveHandler(GamePlayerEvent.RRLevelUp, new DOLEventHandler(OnPlayerRealmRankUp));
         GameEventMgr.RemoveHandler(GameLivingEvent.Dying, new DOLEventHandler(OnLivingDying));
         GameEventMgr.RemoveHandler(GamePlayerEvent.GameEntered, new DOLEventHandler(OnPlayerEnteredEngage));
         _flushTimer?.Dispose();
@@ -139,7 +120,6 @@ public static partial class AutonomousLivingServer
     {
         Memories.Flush(wait);
         Nemeses.Flush(wait);
-        Firsts.Flush(wait);
         AutonomousMobLessons.Lessons.Flush(wait);
         AutonomousBotQuests.Quests.Flush(wait);
         AutonomousBotCraftOrders.Orders.Flush(wait);
@@ -147,25 +127,26 @@ public static partial class AutonomousLivingServer
 
     #region Pruning (start-up and the flush timer, never the game loop; deletes go through the batched writer)
 
-    public static readonly TimeSpan OldNemesisAge = TimeSpan.FromDays(7);
-    /// <summary>A long-running server also forgets old one-kill nemeses, not only at start-up (audit 2026-10-17).</summary>
-    public const long NemesisPruneIntervalMs = 6 * 60 * 60_000L;
+    /// <summary>What a bot remembers about a player, and who killed it, is kept in memory only and for hours, not for good (owner 2026-12-22).</summary>
+    public static readonly TimeSpan OldNemesisAge = TimeSpan.FromHours(3);
+    public static readonly TimeSpan OldMemoryAge = TimeSpan.FromHours(6);
+    public const long NemesisPruneIntervalMs = 15 * 60_000L;
     private static long _nextNemesisPrune;
 
-    /// <summary>Removes one-kill nemesis rows older than a week. Returns how many.</summary>
+    /// <summary>Removes nemesis rows older than the nemesis age. Returns how many.</summary>
     public static int PruneOldNemeses(LivingServerTable<(long BotId, string Killer), OfflineBotNemesisRecord> table) =>
-        table.RemoveWhere(row => row.Kills <= 1 && IsOlderThan(row.LastUtc, OldNemesisAge));
+        table.RemoveWhere(row => IsOlderThan(row.LastUtc, OldNemesisAge));
 
     private static void PruneOldNemesesIfDue()
     {
-        if (!NemesisOn || Environment.TickCount64 < Volatile.Read(ref _nextNemesisPrune))
+        if (Environment.TickCount64 < Volatile.Read(ref _nextNemesisPrune))
             return;
         Volatile.Write(ref _nextNemesisPrune, Environment.TickCount64 + NemesisPruneIntervalMs);
         try
         {
-            int pruned = PruneOldNemeses(Nemeses);
+            int pruned = PruneOldNemeses(Nemeses) + Memories.RemoveWhere(row => IsOlderThan(row.LastSeenUtc, OldMemoryAge));
             if (pruned > 0 && Log.IsInfoEnabled)
-                Log.Info($"Living Server: forgot {pruned} old one-kill nemesis row(s)");
+                Log.Info($"Living Server: forgot {pruned} old memory/nemesis row(s)");
         }
         catch (Exception exception)
         {
@@ -180,15 +161,6 @@ public static partial class AutonomousLivingServer
     public static int PruneOrphans<TKey, TRow>(LivingServerTable<TKey, TRow> table, Func<TRow, long> botOf, IReadOnlySet<long> roster)
         where TRow : DOL.Database.DataObject, ILivingServerRow =>
         roster == null || roster.Count == 0 ? 0 : table.RemoveWhere(row => !roster.Contains(botOf(row)));
-
-    private static void PruneDeletedCharacters()
-    {
-        var roster = GameServer.Database.SelectAllObjects<OfflineWorldBotRecord>().Select(bot => bot.BotId).ToHashSet();
-        int memories = MemoryOn ? PruneOrphans(Memories, row => row.BotId, roster) : 0;
-        int nemeses = NemesisOn ? PruneOrphans(Nemeses, row => row.BotId, roster) : 0;
-        if (memories + nemeses > 0 && Log.IsInfoEnabled)
-            Log.Info($"Living Server: forgot {memories} memory and {nemeses} nemesis row(s) of deleted characters");
-    }
 
     #endregion
 

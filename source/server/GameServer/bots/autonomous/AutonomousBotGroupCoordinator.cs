@@ -136,8 +136,6 @@ public static partial class AutonomousBotGroupCoordinator
         public HashSet<string> DungeonBossesTried { get; } = new(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, long> RejectedDungeonCamps { get; } = new(StringComparer.Ordinal);
         public int WipePenalty { get; set; }
-        /// <summary>Wipes this party had (AutonomousBotBonds remembers them).</summary>
-        public int Wipes { get; set; }
         public long? NoCampSinceTick { get; set; }
         // When the party entered "Choosing group target" with no camp (0 = not waiting). See TargetChoiceDeadlineMilliseconds.
         public long ChoosingTargetSinceTick { get; set; }
@@ -2024,7 +2022,7 @@ public static partial class AutonomousBotGroupCoordinator
                 ? releaseReason : "Shared group task expired");
 
         GameBot[] activeRoster = AutonomousBotRegistry.Snapshot()
-            .Where(bot => !bot.IsTemporaryGroupHelper && AutonomousObjectiveAssignments.Is(bot, objectiveKind) && !AutonomousBeggars.Is(bot))
+            .Where(bot => !bot.IsTemporaryGroupHelper && AutonomousObjectiveAssignments.Is(bot, objectiveKind))
             .ToArray();
         int groupedCount = activeRoster.Count(bot => bot.Group != null);
         // Allocation has already capped the GroupPve cohort at its population
@@ -2154,8 +2152,6 @@ public static partial class AutonomousBotGroupCoordinator
                                      (pve || candidate.CurrentRegionID == leader.CurrentRegionID) &&
                                      LevelsCompatible(leader.Level, candidate.Level) &&
                                      (!pve ||
-                                      !AutonomousBotBonds.WontGroup(leader, candidate,
-                                          AutonomousGroupMatchmakingPatience.PairStage(leaderStage, PatienceOf(candidate))) &&
                                       CanRecruitPveMember(candidate.IsOnStableMasterRoute,
                                           candidate.IsReturningAfterRelease, candidate.InCombat,
                                           candidate.IsAttacking, (candidate.Brain as BotBrain)?.HasAggro == true,
@@ -2168,8 +2164,6 @@ public static partial class AutonomousBotGroupCoordinator
                 // members who can actually set off before the attendance clock starts.
                 .ThenBy(candidate => pve && (candidate.InCombat || candidate.IsAttacking ||
                     (candidate.Brain as BotBrain)?.HasAggro == true))
-                // Then the leader's friends (AutonomousBotBonds): bots who had good groups together look for each other.
-                .ThenBy(candidate => pve ? AutonomousBotBonds.FriendRank(leader, candidate) : 0)
                 .ThenBy(candidate => pve ? 0 : Math.Abs(candidate.Level - leader.Level))
                 .ThenBy(candidate => pve ? TravelToLeader(candidate) : candidate.GetDistanceTo(leader))
                 .ToArray();
@@ -2237,11 +2231,9 @@ public static partial class AutonomousBotGroupCoordinator
             GameBot[] formedMembers = BotMembers(group);
             WriteSessionMetadata(session, formedMembers);
             AutonomousBotGuildSocial.OnGroupFormed(formedMembers, objectiveKind == eAutonomousObjectiveKind.RvR);
-            if (pve)
-                AutonomousBotBonds.OnPartyFormed(formedMembers);
             Log.Info($"AUTONOMOUS_GROUP_FORMED group={session.Id} realm={GlobalConstants.RealmToName(leader.Realm)} " +
                      $"size={formedMembers.Length} lockedSize={session.LockedSize} objective={objectiveKind} " +
-                     (pve ? $"leaderWaitedSeconds={leaderWaitedMs / 1000} friendPairs={AutonomousBotBonds.FriendPairs(formedMembers)} " : "") +
+                     (pve ? $"leaderWaitedSeconds={leaderWaitedMs / 1000} " : "") +
                      $"members=\"{string.Join(",", formedMembers.Select(member => member.Name))}\" " +
                      $"rendezvous={session.RendezvousRegion}:{(int)session.Rendezvous.X},{(int)session.Rendezvous.Y},{(int)session.Rendezvous.Z}");
             if (claimed.Count >= 15)
@@ -2582,7 +2574,6 @@ public static partial class AutonomousBotGroupCoordinator
         }
         if (session.Recovery.Observe(RecoveryMembers(session, members, false), session.TaskClock.HasStarted))
         {
-            session.Wipes++;
             // Beta 1.1.2, round 7: a wipe is a story one of the party may tell in /faction.
             if (members.Length > 0 && Random.Shared.NextDouble() < 0.5)
                 AutonomousBotChatCoordinator.TellStory("wipe", members[Random.Shared.Next(members.Length)]);
@@ -2893,11 +2884,9 @@ public static partial class AutonomousBotGroupCoordinator
             return;
         if (session.ObjectiveKind == eAutonomousObjectiveKind.GroupPve)
         {
-            GameBot[] waited = members.Where(member => !missing.Contains(member)).ToArray();
             foreach (GameBot member in missing)
             {
                 LogNoShow(session, member, now);
-                AutonomousBotBonds.OnNoShow(waited, member, session.RendezvousName);
             }
             ReducePvePartyAfterNoShows(session, members, missing, now);
             return;
@@ -3137,10 +3126,6 @@ public static partial class AutonomousBotGroupCoordinator
                 recoveryCount = member.PersistentRecord?.RecoveryCount ?? 0
             }).ToArray()
         }));
-        if (session.ObjectiveKind == eAutonomousObjectiveKind.GroupPve)
-            AutonomousBotBonds.OnPartyFinished(members, session.TaskClock.HasStarted,
-                session.TaskClock.HasExpired(GameLoop.GameLoopTime), session.Wipes,
-                session.Camp?.ZoneName ?? session.RendezvousName);
         // Bot-led groups: the leader says goodbye to the player it hosted before the party breaks up.
         if (HostedPlayerPresent(session) && ChooseLeader(session, members.Where(member => member.IsAlive).ToArray()) is { } farewell)
             BotLedGroups.Announce(farewell, session.FarewellLine ?? BotLedGroups.Lead.Farewell, session.HostedPlayer,

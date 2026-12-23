@@ -1459,17 +1459,7 @@ namespace DOL.AI.Brain
         {
             if (BotGroupRelease.TryUnstick(BotBody)) { Gate("released-unstick"); return; } // Fork: first, whatever below would keep a released bot from its player
             TraceCompanionFight();
-            // Living Server linkdead (bot_living_breaks): the bot stands still and does nothing until it
-            // "reconnects" (30-90 s) or is attacked (AutonomousBotSchedule.OnAttacked wakes it).
-            if (AutonomousBotSchedule.IsFrozen(BotBody))
-            {
-                if (BotBody.IsMoving)
-                    BotBody.StopMoving();
-                { Gate("linkdead-break"); return; }
-            }
-            // Beggars (bot_living_beggars): a few Crafters live on a corner of their capital and do nothing else.
-            if (AutonomousBeggars.Think(this))
-                { Gate("beggar"); return; }
+            BotHorse.Update(BotBody); // daoc-divided-linux: personal horse of world bots
             // 1.2: thrown, teleported or jailed by an encounter script: land, then get back to the raid (or wait in the jail),
             // before any follow, pull or rally order of this turn can send it elsewhere.
             if (EncounterDisplacementRecovery.Think(BotBody))

@@ -1041,7 +1041,7 @@ public static class AutonomousBotChatCoordinator
         {
             GameBot bot = roster[at];
             if (bot == poster || bot.Realm != realm || !bot.IsAutonomousWorldBot || bot.IsTemporaryGroupHelper || !bot.IsAlive ||
-                bot.ObjectState != GameObject.eObjectState.Active || AutonomousBeggars.Is(bot) || bot.Group != null && bot.Group == posterGroup)
+                bot.ObjectState != GameObject.eObjectState.Active || bot.Group != null && bot.Group == posterGroup)
                 continue;
             bool solo = bot.Group == null || bot.Group.MemberCount <= 1;
             var light = new AutonomousChatFieldTalk.Facts(bot.DatabaseID, bot.Realm, bot.CharacterClass?.Name ?? bot.ClassName, bot.Level, null, null, false,
@@ -1349,21 +1349,13 @@ public static class AutonomousBotChatCoordinator
         BotChatTranscript.Player("faction", player, message);
         SendFaction(player.Name, player.Realm, message);
         AutonomousChatExchange.NoteLine(AutonomousChatExchange.FactionKey(player.Realm), player.Name, GameLoop.GameLoopTime);
-        // Asking anyone for gold or items marks the player for the beggars (AutonomousBeggars).
-        AutonomousBeggars.OnPlayerAsked(player, message, "faction");
         if (AutonomousLivingServer.SaysLookingForGroup(message))
             AutonomousLivingServer.TryInviteLookingPlayer(player);
-        // Naming one side of a running storyline episode takes that side (AutonomousBotStorylines); a scam takes no side.
-        bool tookSide = !(AutonomousBotVoices.Enabled && AutonomousChatScreen.IsSpam(message)) && AutonomousBotStorylines.OnPlayerFactionChat(player, message);
         AutonomousBotDebates.PlayerSpoke(player.Realm, player);
         lock (Sync)
             LastPlayerFactionLine[player.Realm] = GameLoop.GameLoopTime;
         // Beta 1.1.2: nobody answers spam or a scam (blind round 2: "your account has been flagged" drew "ya?").
         if (Screened(player, message, "faction"))
-            return;
-        // A side taken after an episode is answered by the storyline's own tells; a generic reply from the one named read
-        // as a non-sequitur (in-game check 2026-10-27: "Aineella that was a ninja loot" drew "Coruscating Mine has been good").
-        if (tookSide && !AutonomousBotDebates.IsRunning(player.Realm))
             return;
         if (AutonomousBotGuildSocial.TryAnswerGuildRequest(player, message, true))
             return;
@@ -1392,9 +1384,6 @@ public static class AutonomousBotChatCoordinator
         BotChatTranscript.Player("say", player, message);
         // The screen first: a scam draws nothing, not even from a beggar (round 3).
         if (Screened(player, message, "say"))
-            return;
-        // Asking for gold or items near a beggar in a capital: the beggar takes it personally (AutonomousBeggars).
-        if (AutonomousBeggars.OnPlayerSay(player, message))
             return;
         if (AutonomousLivingServer.SaysLookingForGroup(message))
             AutonomousLivingServer.TryInviteLookingPlayer(player);
@@ -1539,10 +1528,8 @@ public static class AutonomousBotChatCoordinator
         if (player == null || bot == null || string.IsNullOrWhiteSpace(message))
             return;
         BotChatTranscript.Player("tell", player, message, bot.Name);
-        // The screen first: a scam by tell draws nothing, not even from a beggar (round 3).
+        // The screen first: a scam by tell draws nothing (round 3).
         if (Screened(player, message, "tell"))
-            return;
-        if (AutonomousBeggars.OnPlayerTell(player, bot, message))
             return;
         lock (Sync)
         {
@@ -3205,7 +3192,7 @@ public static class AutonomousBotChatCoordinator
 
     private static bool Eligible(GameBot bot) => bot?.IsAutonomousWorldBot == true && !bot.IsTemporaryGroupHelper &&
         bot.IsAlive && bot.ObjectState == GameObject.eObjectState.Active && !bot.InCombat && !bot.IsCasting &&
-        !bot.IsOnStableMasterRoute && !bot.IsOnHorse && !AutonomousBeggars.Is(bot);   // beggars talk only on their corner
+        !bot.IsOnStableMasterRoute && !bot.IsOnHorse;
 
     /// <summary>Closings said to a player never promise a tell the bot will not send ("sending a tell" is for bot-to-bot trades).</summary>
     private static bool NotAPromise(VC.Line line) => line.Topic != "interested";

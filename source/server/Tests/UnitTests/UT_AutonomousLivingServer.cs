@@ -23,15 +23,15 @@ namespace DOL.GS.Tests
         public void TheChatPartsAreOnAndTheRestOffByDefault()
         {
             var fields = typeof(Properties).GetFields();
-            // The talking update (Beta 1.1) turns on the chat-only parts: bot voices, bot memory and grats (below).
-            foreach (string name in new[] { "BOT_VOICES_ENABLED", "BOT_LIVING_MEMORY", "BOT_LIVING_GRATS", "BOT_VOICES_TELLS" })
+            // The chat-only parts are on: bot voices, bot memory, grats, rezzes, frontier alarms, nemesis talk and body language (owner 2026-12-22).
+            foreach (string name in new[] { "BOT_VOICES_ENABLED", "BOT_LIVING_MEMORY", "BOT_LIVING_GRATS", "BOT_VOICES_TELLS",
+                         "BOT_LIVING_DEATH", "BOT_LIVING_ALARMS", "BOT_LIVING_NEMESIS", "BOT_LIVING_BODY_LANGUAGE" })
             {
                 var field = fields.Single(f => f.Name == name);
                 var attribute = (ServerPropertyAttribute)Attribute.GetCustomAttribute(field, typeof(ServerPropertyAttribute));
                 Assert.That(attribute.DefaultValue, Is.EqualTo(true), name);
             }
-            foreach (string name in new[] { "BOT_LIVING_FIRSTS", "BOT_LIVING_DEATH",
-                         "BOT_LIVING_ALARMS", "BOT_LIVING_NEMESIS", "BOT_LIVING_BREAKS" })
+            foreach (string name in new[] { "BOT_LIVING_BREAKS" })
             {
                 var field = fields.Single(f => f.Name == name);
                 var attribute = (ServerPropertyAttribute)Attribute.GetCustomAttribute(field, typeof(ServerPropertyAttribute));
@@ -185,12 +185,8 @@ namespace DOL.GS.Tests
         }
 
         [Test]
-        public void TablesClaimAFirstOnceAndChangeRowsInPlace()
+        public void TablesChangeRowsInPlace()
         {
-            var firsts = new LivingServerTable<string, OfflineServerFirstRecord>("test", row => row.Title, StringComparer.OrdinalIgnoreCase);
-            Assert.That(firsts.TryAdd("First to reach level 50", new OfflineServerFirstRecord { Title = "First to reach level 50", Name = "A" }), Is.True);
-            Assert.That(firsts.TryAdd("first to reach LEVEL 50", new OfflineServerFirstRecord { Title = "x", Name = "B" }), Is.False);
-            Assert.That(firsts.TryGet("First to reach level 50", out var row) && row.Name == "A", Is.True);
 
             var nemesis = new LivingServerTable<(long, string), OfflineBotNemesisRecord>("test", r => (r.BotId, r.KillerName));
             for (int i = 0; i < 3; i++)
@@ -341,45 +337,7 @@ namespace DOL.GS.Tests
                 "memory has no date, so no gossip claims tonight");
         }
 
-        [Test]
-        public void TestAccountsNeverClaimServerFirsts()
-        {
-            DOL.Logging.LoggerManager.InitializeWithExplicitLibrary(null, DOL.Logging.LogLibrary.None);
-            using var server = new DOL.UnitTests.EpicTestServerScope();
-            static GamePlayer Player(bool tester)
-            {
-                var client = (GameClient)RuntimeHelpers.GetUninitializedObject(typeof(GameClient));
-                typeof(GameClient).GetField("<Account>k__BackingField", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(client, new DbAccount { IsTester = tester });
-                var player = (GamePlayer)RuntimeHelpers.GetUninitializedObject(typeof(GamePlayer));
-                typeof(GamePlayer).GetField("m_client", BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(player, client);
-                return player;
-            }
 
-            Assert.That(AutonomousLivingServer.MayClaimFirst(Player(false)), Is.True);
-            Assert.That(AutonomousLivingServer.MayClaimFirst(Player(true)), Is.False);
-            Assert.That(AutonomousLivingServer.TryClaimFirst("First test account to reach a test", Player(true), "a test"), Is.False);
-        }
-
-        [Test]
-        public void FirstsAreSeededOnceSoBotsMadeAtFiftyLaterDontTakeThem()
-        {
-            // In-game check 2026-10-17: every start re-seeded, so "+ Lv.50" bots took every level-50 title.
-            var firsts = new LivingServerTable<string, OfflineServerFirstRecord>("test", row => row.Title, StringComparer.OrdinalIgnoreCase);
-            int seeded = 0;
-            AutonomousLivingServer.SeedFirstsOnce(firsts, false, () => seeded++);
-            Assert.That((seeded, firsts.Count), Is.EqualTo((0, 0)), "switched off: nothing seeded, nothing written");
-            AutonomousLivingServer.SeedFirstsOnce(firsts, true, () => seeded++);
-            Assert.That(seeded, Is.EqualTo(1), "the first start with the switch on seeds");
-            Assert.That(firsts.TryGet(AutonomousLivingServer.RecordsBeganTitle, out var marker) && marker.Name == "", Is.True,
-                "the marker has no name, so the Herald never lists it");
-            AutonomousLivingServer.SeedFirstsOnce(firsts, true, () => seeded++);
-            AutonomousLivingServer.SeedFirstsOnce(firsts, true, () => seeded++);
-            Assert.That(seeded, Is.EqualTo(1), "later starts don't seed again");
-            AutonomousLivingServer.SeedFirstsOnce(firsts, false, () => seeded++);
-            Assert.That(firsts.TryGet(AutonomousLivingServer.RecordsBeganTitle, out _), Is.False, "switching off forgets the marker");
-            AutonomousLivingServer.SeedFirstsOnce(firsts, true, () => seeded++);
-            Assert.That(seeded, Is.EqualTo(2), "switching on again seeds who got there meanwhile");
-        }
 
         [Test]
         public void ARememberedPlayerIsAnsweredByNameForEveryOrdinaryIntent()

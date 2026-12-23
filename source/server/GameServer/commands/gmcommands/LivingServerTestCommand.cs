@@ -14,17 +14,14 @@ namespace DOL.GS.Commands;
     ePrivLevel.GM,
     "Fire a Living Server moment now, to check it in game",
     "/lstest list - every part, on or off",
-    "/lstest storyline | debate | dunce - the next /faction scene starts now (a storyline episode, any debate, a dunce rage quit)",
-    "/lstest spammer | roleplayer | rumour - a gold spammer, a roleplayer's line, a rumour about a rare named in this region",
+    "/lstest debate | dunce - the next /faction scene starts now (any debate, a dunce rage quit)",
+    "/lstest roleplayer | rumour - a roleplayer's line, a rumour about a rare named in this region",
     "/lstest tale [boss] [raid] | fireside - the realm's storyteller tells a tale in /faction now (of that boss: legion, golestandt, ...; with raid: the rumour after it is the raid, when it can form); fireside: sit down in a boss's place with a gamebot in your group and a groupmate tells the short one",
     "/lstest tell - a bot starts a tell to you",
     "/lstest memory - what bots remember about you",
     "/lstest remember - your target (or the nearest gamebot) remembers a good group with you; walk away and back to be greeted",
     "/lstest greet | gossip - a remembered bot near you greets you; a bot that likes you mentions you in /faction",
-    "/lstest deed <solo|group|streak|ganked|silly|fell> - a bot near you tells the realm it saw that",
     "/lstest holiday <name|off> - bots treat today as that holiday (newyear valentines stpatricks aprilfools easter midsummer halloween thanksgiving christmas)",
-    "/lstest leeroy - the next realm raid has a Leeroy; start one with /lstest raid",
-    "/lstest leeroy now - a raid with a Leeroy gathering for its final boss charges at once (within the next 10 minutes, once)",
     "/lstest raid [dragon] [alb|mid|hib] - a realm's automatic raid opens now, sized to its free level 50s (launcher raids need 300)",
     "/lstest lore - which lore place you are in; its first-entry, area and lair lines may show again (atmosphere lines)")]
 public sealed class LivingServerTestCommandHandler : AbstractCommandHandler, ICommandHandler
@@ -41,21 +38,11 @@ public sealed class LivingServerTestCommandHandler : AbstractCommandHandler, ICo
             case "list":
                 List(client);
                 return;
-            case "storyline":
-                int open = AutonomousBotStorylines.MakeDueNow(realm, out string storyNote);
-                if (storyNote != null)
-                    Say(client, char.ToUpper(storyNote[0]) + storyNote[1..] + ".");
-                Scene(client, realm, null, open > 0 ? $"the next episode of {open} storyline(s) under way" : "a new storyline's first episode");
-                return;
             case "debate":
                 Scene(client, realm, "", "a debate");
                 return;
             case "dunce":
                 Scene(client, realm, "dunce", "a dunce rage quit");
-                return;
-            case "spammer":
-                Say(client, Off(Properties.BOT_LIVING_CHARACTERS, "bot_living_characters") ??
-                    (AutonomousGoldSpammers.StartSoon(realm) ? $"A gold spammer starts in /faction {WhenFaction(realm)}." : "A spammer is already at it in your realm."));
                 return;
             case "roleplayer":
                 int roleplayers = AutonomousRoleplayers.SpeakSoon(realm);
@@ -122,26 +109,8 @@ public sealed class LivingServerTestCommandHandler : AbstractCommandHandler, ICo
                     ? $"{gossip.Name} mentions you in /faction."
                     : $"No gossip: {why}.");
                 return;
-            case "deed":
-                Deed(client, gm, arg);
-                return;
             case "holiday":
                 Holiday(client, arg);
-                return;
-            case "leeroy":
-                if (Off(AutonomousRaidLeeroy.On, "bot_living_leeroy") is string leeroyOff)
-                    Say(client, leeroyOff);
-                else if (arg == "now")
-                {
-                    AutonomousRaidLeeroy.ChargeNow();
-                    Say(client, $"A raid with a Leeroy that is gathering for its final boss charges at once (two raiders there will do). " +
-                        $"This lapses if none is gathering within {AutonomousRaidLeeroy.ChargeNowWindowMilliseconds / 60_000} minutes.");
-                }
-                else
-                {
-                    AutonomousRaidLeeroy.ForceNextRaid();
-                    Say(client, "The next realm raid to form has a Leeroy. Start one with /lstest raid dragon (or from the launcher's Realm Events tab); he charges once part of the raid has gathered (or use /lstest leeroy now).");
-                }
                 return;
             case "raid":
             {
@@ -170,7 +139,7 @@ public sealed class LivingServerTestCommandHandler : AbstractCommandHandler, ICo
             Say(client, "Bot voices or debates are off (bot_voices, bot_debates).");
             return;
         }
-        // "" is any debate; null lets a due storyline episode come first.
+        // "" is any debate.
         bool started = AutonomousBotDebates.StartSoon(realm, string.IsNullOrEmpty(topic) ? null : topic, out string why);
         Say(client, started ? $"{char.ToUpper(what[0])}{what[1..]} starts in /faction within a few seconds, if enough bots of your realm are free to play it." : $"Not now: {why}.");
     }
@@ -203,33 +172,6 @@ public sealed class LivingServerTestCommandHandler : AbstractCommandHandler, ICo
         Say(client, AutonomousLivingServer.RememberForTest(bot, gm)
             ? $"{bot.Name} now remembers two good groups with you. /lstest greet while it is out of combat and near you, or /lstest gossip from afar."
             : $"{bot.Name} can't remember you (bot memory off, or it is not a gamebot of your realm).");
-    }
-
-    private static void Deed(GameClient client, GamePlayer gm, string arg)
-    {
-        AutonomousPlayerDeeds.Kind kind = arg switch
-        {
-            "solo" => AutonomousPlayerDeeds.Kind.NamedSolo,
-            "group" => AutonomousPlayerDeeds.Kind.NamedGroup,
-            "streak" => AutonomousPlayerDeeds.Kind.RvrStreak,
-            "ganked" => AutonomousPlayerDeeds.Kind.Ganked,
-            "silly" => AutonomousPlayerDeeds.Kind.SillyDeath,
-            "fell" => AutonomousPlayerDeeds.Kind.Fell,
-            _ => AutonomousPlayerDeeds.Kind.None,
-        };
-        if (kind == AutonomousPlayerDeeds.Kind.None)
-        {
-            Say(client, "/lstest deed <solo|group|streak|ganked|silly|fell>");
-            return;
-        }
-        if (Off(AutonomousPlayerDeeds.On, "bot_living_deeds") is string off)
-        {
-            Say(client, off);
-            return;
-        }
-        string target = gm.TargetObject is GameNPC npc && npc is not GameBot ? npc.Name : null;
-        Say(client, AutonomousPlayerDeeds.TellForTest(gm, kind, target, out string why)
-            ? $"{why} saw it and tells /faction in about 5 seconds." : $"No deed told: {why}.");
     }
 
     private static void Holiday(GameClient client, string name)
@@ -271,11 +213,10 @@ public sealed class LivingServerTestCommandHandler : AbstractCommandHandler, ICo
     [
         "Living Server parts (on/off):",
         $"  voices {OnOff(AutonomousBotVoices.Enabled)}, debates {OnOff(AutonomousBotDebates.Enabled)}, tells {OnOff(Properties.BOT_VOICES_TELLS)}, memory {OnOff(AutonomousLivingServer.MemoryOn)}",
-        $"  deeds {OnOff(Properties.BOT_LIVING_DEEDS)}, storylines {OnOff(Properties.BOT_LIVING_STORYLINES)}, spammers and roleplayers {OnOff(Properties.BOT_LIVING_CHARACTERS)}, rumours {OnOff(Properties.BOT_LIVING_RUMOURS)}",
-        $"  tales {OnOff(Properties.BOT_LIVING_TALES)}, tale raids {OnOff(Properties.BOT_LIVING_TALE_RAIDS)}, beggars {OnOff(Properties.BOT_LIVING_BEGGARS)}, bonds {OnOff(Properties.BOT_GROUP_BONDS)}",
+        $"  roleplayers {OnOff(Properties.BOT_LIVING_CHARACTERS)}, rumours {OnOff(Properties.BOT_LIVING_RUMOURS)}",
+        $"  tales {OnOff(Properties.BOT_LIVING_TALES)}, tale raids {OnOff(Properties.BOT_LIVING_TALE_RAIDS)}",
         $"  atmosphere lines {OnOff(Properties.LIVING_ATMOSPHERE_LINES)}, cosmetics {OnOff(Properties.BOT_COSMETICS)}",
-        $"  holidays {OnOff(AutonomousHolidays.On)} (today: {(AutonomousHolidays.TestDate is DateTime d ? d.ToString("yyyy-MM-dd") + ", test date" : DateTime.Now.ToString("yyyy-MM-dd"))}), " +
-        $"leeroy {OnOff(AutonomousRaidLeeroy.On)}{(AutonomousRaidLeeroy.ChargeNowArmed ? " (a \"now\" is armed)" : "")}",
+        $"  holidays {OnOff(AutonomousHolidays.On)} (today: {(AutonomousHolidays.TestDate is DateTime d ? d.ToString("yyyy-MM-dd") + ", test date" : DateTime.Now.ToString("yyyy-MM-dd"))})",
     ];
 
     private static string OnOff(bool on) => on ? "on" : "OFF";

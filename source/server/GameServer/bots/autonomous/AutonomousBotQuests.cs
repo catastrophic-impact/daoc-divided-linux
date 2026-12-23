@@ -70,8 +70,8 @@ public static class AutonomousBotQuests
 {
     private static readonly Logger Log = LoggerManager.Create(typeof(AutonomousBotQuests));
 
-    [ServerProperty("autonomous", "bot_quests", "Levelling gamebots take and finish classic quests.", true)]
-    public static bool Enabled = true;
+    [ServerProperty("autonomous", "bot_quests", "Levelling gamebots take and finish classic quests.", false)]
+    public static bool Enabled = false; // daoc-divided-linux: off by default (owner: bots do not quest; far bots will be simulated)
 
     /// <summary>Chance, when a free bot looks for its next goal, that the goal is a quest.</summary>
     public const double QuestChance = 0.35;

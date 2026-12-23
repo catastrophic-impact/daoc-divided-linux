@@ -7,7 +7,7 @@ namespace DOL.GS;
 
 /// <summary>
 /// The periodic part of the living-world features (AutonomousLivingServer.Pulse, once a second on the game loop): reputation
-/// talk (AutonomousPlayerDeeds), gold spammers, roleplayers' in-character lines and true rumours. Each part has its own
+/// roleplayers' in-character lines and true rumours. Each part has its own
 /// switch and timing, and one failing part never stops the others.
 /// </summary>
 public static class AutonomousLivingWorld
@@ -30,17 +30,14 @@ public static class AutonomousLivingWorld
     public static void Pulse(long now)
     {
         Run("session openers", () => Sessions(now));
-        Run("deeds", () => AutonomousPlayerDeeds.Pulse(now));
-        Run("gold spammers", () => AutonomousGoldSpammers.Pulse(now));
         Run("roleplayers", () => AutonomousRoleplayers.Pulse(now));
         Run("rumours", () => AutonomousRumours.Pulse(now));
     }
 
     /// <summary>
     /// The first half hour of a session has the signature moments (owner 2026-10-28: "I really want this update to feel
-    /// like a major difference"; a 3h20m session had seen two storylines and two spam waves): the first /faction scene comes
-    /// 5-10 minutes in and is a storyline episode when one can play, a roleplayer speaks 6-18 minutes in, and a gold
-    /// spammer turns up 12-30 minutes in. A friend's first tell already comes 4-10 minutes in (AutonomousLivingServer).
+    /// like a major difference"): the first /faction scene comes 5-10 minutes in and a roleplayer speaks 6-18 minutes in.
+    /// A friend's first tell already comes 4-10 minutes in (AutonomousLivingServer).
     /// </summary>
     private static void Sessions(long now)
     {
@@ -58,11 +55,9 @@ public static class AutonomousLivingWorld
                 continue;
             InSession[realm] = true;
             Log.Info($"LIVING_SESSION_START realm={GlobalConstants.RealmToName(realm)} away_minutes={(goneSince > 0 ? (now - goneSince) / 60_000 : -1)}");
-            Run("session storylines", () => AutonomousBotStorylines.OnSessionStart(realm));
             Run("session debates", () => AutonomousBotDebates.OnSessionStart(realm, now));
             Run("session tales", () => AutonomousTales.OnSessionStart(realm, now));
             Run("session roleplayers", () => AutonomousRoleplayers.OnSessionStart(realm, now));
-            Run("session spammers", () => AutonomousGoldSpammers.OnSessionStart(realm, now));
         }
     }
 

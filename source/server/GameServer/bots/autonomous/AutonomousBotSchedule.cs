@@ -19,7 +19,7 @@ namespace DOL.GS;
 /// thin crowd at 5 a.m.</item>
 /// </list>
 /// Separately, <c>bot_living_breaks</c> gives bots short "brb" breaks (they log out and come back)
-/// and, rarely, a linkdead moment when grouped with you. Only ungrouped, alive bots out of combat
+/// Only ungrouped, alive bots out of combat
 /// that aren't carrying a relic or working a siege ever log out; the population controller simply
 /// doesn't log scheduled-off bots back in. Companion bots and players are never affected.
 /// </summary>
@@ -33,7 +33,7 @@ public static class AutonomousBotSchedule
 
     public static bool BreaksOn => Properties.BOT_LIVING_BREAKS;
 
-    public static bool Active => CurrentMode != Mode.Off || BreaksOn || BotPresence.Enabled; // daoc-divided-linux: BotPresence
+    public static bool Active => CurrentMode != Mode.Off || BreaksOn || BotPresence.Enabled || BotLod.Enabled; // daoc-divided-linux: BotPresence, BotLod
 
     public static Mode Parse(string value) => (value ?? string.Empty).Trim().ToLowerInvariant() switch
     {
@@ -249,6 +249,8 @@ public static class AutonomousBotSchedule
             return false;
         if (BotPresence.NoPlayers) // daoc-divided-linux: no player in the world, no bots
             return false;
+        if (!BotLod.WantsOnline(record)) // daoc-divided-linux: bots only near a player
+            return false;
         Mode mode = CurrentMode;
         if (mode == Mode.Off && !BreaksOn)
             return true;
@@ -261,9 +263,9 @@ public static class AutonomousBotSchedule
 
     private static long _nextLogoutScan;
     private static long _nextBreakRoll;
-    private static long _nextLinkdeadRoll;
     private static readonly ConcurrentDictionary<long, byte> LeavingNow = new();
     public const int MaxLogoutsPerScan = 3;
+    private static int LogoutsPerScan => BotLod.Enabled ? 8 : MaxLogoutsPerScan; // daoc-divided-linux: level-of-detail clears the world faster
 
     /// <summary>
     /// A gamebot the schedule (or a break) wants offline now but that is still online, finishing something. It joins no
@@ -276,7 +278,7 @@ public static class AutonomousBotSchedule
     /// <summary>Only bots that can leave without breaking anything: ungrouped, alive, idle, not carrying or sieging.</summary>
     public static bool CanLogOut(GameBot bot) =>
         bot != null && CanLogOut(bot.IsAutonomousWorldBot, bot.IsTemporaryGroupHelper, bot.ObjectState == GameObject.eObjectState.Active,
-            bot.IsAlive, bot.Group != null, bot.InCombat || bot.IsCasting, bot.IsOnStableMasterRoute || bot.IsReturningAfterRelease,
+            bot.IsAlive, bot.Group != null && !BotLod.GroupMaySleep(bot) /* daoc-divided-linux */, bot.InCombat || bot.IsCasting, bot.IsOnStableMasterRoute || bot.IsReturningAfterRelease,
             BotSiegeRuntime.Assigned(bot), bot.TempProperties.GetProperty<GameRelic>(GameRelic.PLAYER_CARRY_RELIC_WEAK) != null,
             InRealmEvent(bot));
 
@@ -303,16 +305,13 @@ public static class AutonomousBotSchedule
     {
         Mode mode = CurrentMode;
         bool breaks = BreaksOn;
-        if (mode == Mode.Off && !breaks && !BotPresence.Enabled) // daoc-divided-linux: BotPresence
+        if (mode == Mode.Off && !breaks && !BotPresence.Enabled && !BotLod.Enabled) // daoc-divided-linux: BotPresence, BotLod
         {
             if (!BreakUntil.IsEmpty)
                 BreakUntil.Clear();
             if (!OverstaySince.IsEmpty)
                 OverstaySince.Clear();
             RecentOverstays = 0;
-            if (!Frozen.IsEmpty)
-                foreach (long id in Frozen.Keys.ToArray())
-                    Unfreeze(id, false);
             return;
         }
         DateTime nowUtc = DateTime.UtcNow;
@@ -321,12 +320,6 @@ public static class AutonomousBotSchedule
             _nextBreakRoll = now + 60_000;
             RollBreaks(nowUtc);
         }
-        if (breaks && now >= _nextLinkdeadRoll)
-        {
-            _nextLinkdeadRoll = now + 30_000;
-            RollLinkdead(now);
-        }
-        PulseFrozen(now);
         if (now < _nextLogoutScan)
             return;
         _nextLogoutScan = now + 5_000;
@@ -341,7 +334,7 @@ public static class AutonomousBotSchedule
             DateTime since = OverstaySince.GetOrAdd(bot.DatabaseID, nowUtc);
             if (nowUtc - since < OverstayGrace)
                 recentOverstays++;
-            if (leaving >= MaxLogoutsPerScan || LeavingNow.ContainsKey(bot.DatabaseID) || !CanLogOut(bot))
+            if (leaving >= LogoutsPerScan || LeavingNow.ContainsKey(bot.DatabaseID) || !CanLogOut(bot))
                 continue;
             leaving++;
             LogOut(bot, OnBreak(bot.DatabaseID, nowUtc) ? "brb" : "logoff");
@@ -437,91 +430,6 @@ public static class AutonomousBotSchedule
                 AutonomousLivingServer.Speak(bot, AutonomousLivingServer.Channel.Guild, line);
             else
                 AutonomousLivingServer.Speak(bot, AutonomousLivingServer.Channel.Say, line);
-        });
-    }
-
-    #endregion
-
-    #region Linkdead
-
-    private static readonly ConcurrentDictionary<long, (GameBot Bot, long Until)> Frozen = new();
-    private static readonly ConcurrentDictionary<Group, long> LastLinkdead = new();
-    public const long LinkdeadGroupCooldownMs = 45 * 60_000;
-
-    /// <summary>True while a bot is "linkdead": it stands still and does nothing (checked by the bot's brain).</summary>
-    public static bool IsFrozen(GameBot bot) => bot != null && !Frozen.IsEmpty && Frozen.TryGetValue(bot.DatabaseID, out var entry) &&
-                                               ReferenceEquals(entry.Bot, bot) && entry.Until > GameLoop.GameLoopTime;
-
-    /// <summary>Anything that hits a "linkdead" bot wakes it at once (its connection "comes back").</summary>
-    public static void OnAttacked(GameBot bot)
-    {
-        if (bot != null && Frozen.TryGetValue(bot.DatabaseID, out var entry) && ReferenceEquals(entry.Bot, bot))
-            Unfreeze(bot.DatabaseID, true);
-    }
-
-    private static void RollLinkdead(long now)
-    {
-        foreach (GamePlayer player in ClientService.Instance.GetPlayers())
-        {
-            Group group = player?.Group;
-            if (group == null || LastLinkdead.TryGetValue(group, out long last) && now - last < LinkdeadGroupCooldownMs)
-                continue;
-            GameLiving[] members = group.GetMembersInTheGroup().ToArray();
-            if (members.Any(member => member.InCombat) || Random.Shared.NextDouble() >= 1.0 / 90)
-                continue;
-            GameBot[] candidates = members.OfType<GameBot>().Where(bot => bot.IsAutonomousWorldBot && !bot.IsTemporaryGroupHelper &&
-                bot.IsAlive && !bot.IsCasting && !bot.IsOnStableMasterRoute && !BotSiegeRuntime.Assigned(bot) &&
-                bot.TempProperties.GetProperty<GameRelic>(GameRelic.PLAYER_CARRY_RELIC_WEAK) == null &&
-                !InRealmEvent(bot) && !Frozen.ContainsKey(bot.DatabaseID)).ToArray();
-            if (candidates.Length == 0)
-                continue;
-            LastLinkdead[group] = now;
-            GameBot frozen = candidates[Random.Shared.Next(candidates.Length)];
-            long until = now + 30_000 + Random.Shared.Next(60_000);
-            Frozen[frozen.DatabaseID] = (frozen, until);
-            frozen.StopMoving();
-            frozen.StopFollowing();
-            Log.Info($"LIVING_SERVER_LINKDEAD bot=\"{frozen.Name}\" id={frozen.DatabaseID} seconds={(until - now) / 1000}");
-            GameBot noticer = members.OfType<GameBot>().Where(bot => bot != frozen && AutonomousLivingServer.CanTalk(bot) &&
-                bot.IsAutonomousWorldBot && !bot.IsTemporaryGroupHelper).OrderBy(_ => Random.Shared.Next()).FirstOrDefault();
-            if (noticer != null)
-                AutonomousLivingServer.Later(noticer, 15_000 + Random.Shared.Next(10_000),
-                    () => IsFrozen(frozen) && noticer.Group == frozen.Group && AutonomousLivingServer.CanTalk(noticer), () =>
-                    {
-                        var slots = new Dictionary<string, string>(StringComparer.Ordinal) { ["target"] = frozen.Name };
-                        if (AutonomousBotVoices.TryEventLine(noticer, "linkdead", out string line, "gone", slots, noRepeat: false))
-                            AutonomousLivingServer.Speak(noticer, AutonomousLivingServer.Channel.Group, line);
-                    });
-        }
-        foreach (Group stale in LastLinkdead.Where(pair => now - pair.Value > LinkdeadGroupCooldownMs).Select(pair => pair.Key).ToArray())
-            LastLinkdead.TryRemove(stale, out _);
-    }
-
-    private static void PulseFrozen(long now)
-    {
-        foreach (var entry in Frozen.ToArray())
-        {
-            GameBot bot = entry.Value.Bot;
-            if (bot.ObjectState != GameObject.eObjectState.Active || !bot.IsAlive)
-                Unfreeze(entry.Key, false);
-            // A fight anywhere in its group, or the group breaking up, "reconnects" it at once (review 2026-10-16).
-            else if (entry.Value.Until <= now || bot.InCombat || bot.Group is not { } group ||
-                     group.GetMembersInTheGroup().Any(member => member.IsAlive && member.InCombat))
-                Unfreeze(entry.Key, true);
-        }
-    }
-
-    private static void Unfreeze(long botId, bool speak)
-    {
-        if (!Frozen.TryRemove(botId, out var entry))
-            return;
-        GameBot bot = entry.Bot;
-        if (!speak || bot.ObjectState != GameObject.eObjectState.Active || !bot.IsAlive)
-            return;
-        AutonomousLivingServer.Later(bot, 1_500 + Random.Shared.Next(2_000), () => bot.IsAlive, () =>
-        {
-            if (AutonomousBotVoices.TryEventLine(bot, "linkdead", out string line, "back", noRepeat: false))
-                AutonomousLivingServer.Speak(bot, AutonomousLivingServer.Channel.Group, line);
         });
     }
 

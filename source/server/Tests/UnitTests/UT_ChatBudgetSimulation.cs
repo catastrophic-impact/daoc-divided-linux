@@ -418,7 +418,7 @@ public class UT_ChatBudgetSimulation
         // (AutonomousChatBudget.SceneScale) when scaledScenes is set.
         int sceneBots = scaledScenes ? bots : Budget.SceneFullRoster;
         long debatePlanned = 0, debateDue = 5 * 60_000 + random.Next(5 * 60_000), wavePlanned = 0,
-            waveDue = AutonomousGoldSpammers.FirstWaveMinMs + random.Next((int)AutonomousGoldSpammers.FirstWaveSpreadMs);
+            waveDue = SpammerModel.FirstWaveMinMs + random.Next((int)SpammerModel.FirstWaveSpreadMs);
         int debates = 0, beat = -1, adsLeft = -1, adsSaid = 0;
         long nextBeat = 0, nextAd = 0;
         // A made-up word, so modelled scene lines never read as near-copies of each other (digits don't count).
@@ -455,7 +455,7 @@ public class UT_ChatBudgetSimulation
             }
             if (adsLeft < 0 && beat < 0 && Budget.SceneDue(wavePlanned, waveDue, now, sceneBots))
             {
-                adsLeft = Budget.SceneLines(AutonomousGoldSpammers.AdsMin + random.Next(AutonomousGoldSpammers.AdsSpread), sceneBots);
+                adsLeft = Budget.SceneLines(SpammerModel.AdsMin + random.Next(SpammerModel.AdsSpread), sceneBots);
                 adsSaid = 0;
                 nextAd = now;
             }
@@ -473,7 +473,7 @@ public class UT_ChatBudgetSimulation
                 {
                     React(now, 1 + random.Next(3), 30_000 + random.Next(60_000));
                     adsLeft = -1;
-                    (wavePlanned, waveDue) = (now, now + AutonomousGoldSpammers.WaveMinMs + random.Next((int)AutonomousGoldSpammers.WaveSpreadMs));
+                    (wavePlanned, waveDue) = (now, now + SpammerModel.WaveMinMs + random.Next((int)SpammerModel.WaveSpreadMs));
                 }
             }
             for (int i = macros.Count - 1; i >= 0; i--)
@@ -1007,5 +1007,16 @@ public class UT_ChatBudgetSimulation
         Assert.That(Target(3_000), Is.GreaterThan(Target(1_000)));
         Assert.That(Target(3_000) / Target(1_000), Is.LessThan(3.0), "sublinear");
         Assert.That(Target(1_000), Is.EqualTo(settings.Band(Budget.Channel.Faction).Target).Within(1e-9), "the design point is a full server at prime time");
+    }
+
+    /// <summary>The modelled /faction ad waves of the chat-budget simulation (the gold spammer feature itself is gone; the numbers
+    /// keep the simulation's load picture the same).</summary>
+    internal static class SpammerModel
+    {
+        public const long FirstWaveMinMs = 12 * 60_000, FirstWaveSpreadMs = 18 * 60_000;
+        public const int AdsMin = 5, AdsSpread = 6;
+        public const long WaveMinMs = 60 * 60_000, WaveSpreadMs = 90 * 60_000;
+        public static long? NextAdIn(bool said, string held, long heldSince, long sceneEndedAt, long now, Random random) =>
+            said ? 18_000 + random.Next(30_000) : (long?)null;
     }
 }

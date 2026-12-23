@@ -419,7 +419,7 @@ public static class AutonomousTales
     }
 
     private static bool Speaks(GameBot bot, eRealm realm) => bot?.IsAutonomousWorldBot == true && !bot.IsTemporaryGroupHelper &&
-        bot.Realm == realm && bot.IsAlive && bot.ObjectState == GameObject.eObjectState.Active && bot.DatabaseID > 0 && !AutonomousBeggars.Is(bot);
+        bot.Realm == realm && bot.IsAlive && bot.ObjectState == GameObject.eObjectState.Active && bot.DatabaseID > 0;
 
     private static VC.Scene[] TalesOf(eRealm realm) =>
         AutonomousBotVoices.Corpus.Scenes.Where(scene => IsTale(scene) && VC.RealmFits(scene.Realm, realm)).ToArray();

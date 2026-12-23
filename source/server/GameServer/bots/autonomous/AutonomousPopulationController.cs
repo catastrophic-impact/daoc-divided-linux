@@ -236,6 +236,7 @@ public static class AutonomousPopulationController
             if (record == null || record.IsRetired || record.IsOnline || AutonomousBotRegistry.Contains(botId))
                 return;
 
+            BotLod.CreditAwayTime(record); // daoc-divided-linux: what a level-of-detail bot earned while logged out
             GameBot bot = new(record, prepared.Inventory);
             if (IsFreshUnplacedLevelOneRecord(record))
             {
@@ -263,6 +264,8 @@ public static class AutonomousPopulationController
                 bot.Y = (int)dungeonEntrance.Y;
                 bot.Z = (int)dungeonEntrance.Z;
             }
+
+            BotSim.ApplyOnWake(bot, record); // daoc-divided-linux: a simulated far bot logs in where and how it would be
 
             // GameNPC keeps a separate interpolated movement position. Before
             // AddToWorld it still contains the constructor default (0,0,0),
@@ -305,9 +308,6 @@ public static class AutonomousPopulationController
                 Log.Info($"AUTONOMOUS_LOGIN_AFTER_DEATH bot=\"{record.Name}\" id={record.BotId} region={record.RegionId} " +
                          $"corpse={record.X},{record.Y},{record.Z} at={bot.CurrentRegionID}:{bot.X},{bot.Y},{bot.Z}");
             }
-            // A beggar (bot_living_beggars) always logs in in its own capital.
-            if (AutonomousBeggars.PlaceAtLogin(bot, record))
-                bot.SynchronizePositionForLoginValidation();
             if (string.IsNullOrWhiteSpace(record.LastSavedUtc) && record.Experience == 0)
             {
                 bot.Health = bot.MaxHealth;

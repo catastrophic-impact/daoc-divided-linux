@@ -54,16 +54,6 @@ namespace DOL.GS.Tests
         private static string[] PrivateLines(Type type, string field) =>
             (string[])type.GetField(field, BindingFlags.NonPublic | BindingFlags.Static)!.GetValue(null);
 
-        [Test]
-        public void LeeroyStaysButHisChickenPunchlineIsGone()
-        {
-            string[] all = AutonomousRaidLeeroy.Shouts.Concat(AutonomousRaidLeeroy.Reactions).Concat(AutonomousRaidLeeroy.FactionCalls)
-                .Concat(AutonomousRaidLeeroy.AfterWin).Concat(AutonomousRaidLeeroy.AfterWipe).ToArray();
-            Assert.That(AutonomousRaidLeeroy.Shouts, Has.All.StartWith("LEEEE"), "he still yells his name");
-            Assert.That(all, Has.None.Contain("chicken").IgnoreCase);
-            Assert.That(AutonomousRaidLeeroy.AfterWipe, Has.Length.EqualTo(3));
-            Assert.That(AutonomousRaidLeeroy.Reactions, Has.Length.EqualTo(12));
-        }
 
         // Divided Realms keeps its own era: the joke cuts and "Trials of Atlantis and Catacombs as rumours only" from
         // Living Server 1.2 (cabfa9198, 5b929bfd2, 19d71e2fb) are not taken, so their four tests are left out here.
@@ -239,34 +229,6 @@ namespace DOL.GS.Tests
 
         // ---- the GM's Leeroy "now" lapses ----
 
-        [Test]
-        public void LeeroyNowLapsesAfterTenMinutesAndIsUsedOnce()
-        {
-            long clock = 1_000_000;
-            Func<long> real = AutonomousRaidLeeroy.Clock;
-            AutonomousRaidLeeroy.Clock = () => clock;
-            try
-            {
-                AutonomousRaidLeeroy.ChargeNow();
-                Assert.That(AutonomousRaidLeeroy.ChargeNowArmed, Is.True);
-                clock += AutonomousRaidLeeroy.ChargeNowWindowMilliseconds + 1;
-                Assert.That(AutonomousRaidLeeroy.ChargeNowArmed, Is.False, "lapsed");
-                Assert.That(AutonomousRaidLeeroy.GoesNow(false, 30), Is.False, "a later Leeroy raid is not charged by an old \"now\"");
-                Assert.That(AutonomousRaidLeeroy.GoesNow(false, 30), Is.False);
-
-                AutonomousRaidLeeroy.ChargeNow();
-                clock += AutonomousRaidLeeroy.ChargeNowWindowMilliseconds - 1;
-                Assert.That(AutonomousRaidLeeroy.GoesNow(false, 1), Is.False, "one raider alone waits");
-                Assert.That(AutonomousRaidLeeroy.GoesNow(false, 2), Is.True, "inside the window");
-                Assert.That(AutonomousRaidLeeroy.GoesNow(false, 2), Is.False, "used once");
-                Assert.That(AutonomousRaidLeeroy.ChargeNowArmed, Is.False);
-                Assert.That(AutonomousRaidLeeroy.GoesNow(true, 30), Is.True, "his own rules still apply");
-            }
-            finally
-            {
-                AutonomousRaidLeeroy.Clock = real;
-            }
-        }
 
         // ---- /lstest list ----
 
@@ -274,8 +236,8 @@ namespace DOL.GS.Tests
         public void LsTestListNamesEveryPart()
         {
             string all = string.Join("\n", LivingServerTestCommandHandler.ListLines());
-            foreach (string part in new[] { "voices", "debates", "tells", "memory", "deeds", "storylines", "spammers and roleplayers", "rumours",
-                         "tales", "tale raids", "beggars", "bonds", "atmosphere lines", "cosmetics", "holidays", "leeroy" })
+            foreach (string part in new[] { "voices", "debates", "tells", "memory", "roleplayers", "rumours",
+                         "tales", "tale raids", "atmosphere lines", "cosmetics", "holidays" })
                 Assert.That(all, Does.Contain(part + " "), part);
         }
 

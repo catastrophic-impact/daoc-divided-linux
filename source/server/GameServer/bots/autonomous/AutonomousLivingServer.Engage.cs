@@ -381,7 +381,7 @@ public static partial class AutonomousLivingServer
         });
     }
 
-    private static bool FactionFree(GameBot bot) => CanTalk(bot) && !bot.IsOnStableMasterRoute && !bot.IsTemporaryGroupHelper && !AutonomousBeggars.Is(bot);
+    private static bool FactionFree(GameBot bot) => CanTalk(bot) && !bot.IsOnStableMasterRoute && !bot.IsTemporaryGroupHelper;
 
     /// <summary>Under the realm's /faction target (not just its ceiling): a follow-up or a bit never crowds the channel.</summary>
     private static bool UnderTarget(eRealm realm)

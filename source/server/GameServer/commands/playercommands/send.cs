@@ -42,12 +42,8 @@ namespace DOL.GS.Commands
                 return;
             }
 
-            // A tell to the realm's gold spammer (AutonomousGoldSpammers) gets more spam back.
-            if (targetPlayer == null && AutonomousGoldSpammers.TryAnswerTell(client.Player, targetName, message))
-            {
-                ChatUtil.SendSendMessage(client, "Social.SendMessage.Private.YouSendTo", message, targetName);
+            if (targetPlayer == null && BotSleepVoice.TryTell(client.Player, targetName, message)) // daoc-divided-linux: the server answers for a bot that sleeps by level-of-detail
                 return;
-            }
 
             if (targetPlayer == null)
             {
@@ -99,7 +95,6 @@ namespace DOL.GS.Commands
                     {
                         // Send the message
                         client.Player.SendPrivateMessage(targetPlayer, message);
-                        AutonomousBeggars.OnPlayerAsked(client.Player, message, "tell");
                     }
 
                     return;

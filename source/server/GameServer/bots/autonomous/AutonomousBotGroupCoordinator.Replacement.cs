@@ -86,8 +86,7 @@ public static partial class AutonomousBotGroupCoordinator
         foreach (GameBot bot in pool)
         {
             bool free = bot.IsAlive && bot.CurrentRegion != null && !bot.InCombat && !bot.IsAttacking &&
-                        (bot.Brain as BotBrain)?.HasAggro != true && !bot.IsOnStableMasterRoute && !bot.IsReturningAfterRelease &&
-                        !AutonomousBeggars.Is(bot);
+                        (bot.Brain as BotBrain)?.HasAggro != true && !bot.IsOnStableMasterRoute && !bot.IsReturningAfterRelease;
             bool lease = BotDutyLeases.WouldGrant(bot, kind, session.Id) && !AutonomousRealmRaid.IsReserved(bot);
             bool waiting = AutonomousObjectiveAssignments.Is(bot, eAutonomousObjectiveKind.GroupPve);
             if (!free || !lease || !waiting)

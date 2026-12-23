@@ -9,7 +9,7 @@ public static class BotGroupInvite
         player?.CurrentRegion != null && bot?.CurrentRegion == player.CurrentRegion && player.IsWithinRadius(bot, InviteByNameRange);
 
     /// <summary>The duty that keeps an autonomous gamebot from answering an invitation (None when it is free).</summary>
-    public enum Duty { None, Dead, Siege, Relic, RvrEvent, RealmRaid, StableRoute, Helper, Begging }
+    public enum Duty { None, Dead, Siege, Relic, RvrEvent, RealmRaid, StableRoute, Helper }
 
     /// <summary>
     /// The first duty that rules out an invitation, in a fixed order. Pure, so the rules are tested without a world.
@@ -36,7 +36,6 @@ public static class BotGroupInvite
         Duty.RealmRaid => $"{name} is committed to a realm raid right now.",
         Duty.StableRoute => $"{name} is riding a stable master route right now.",
         Duty.Helper => $"{name} is already helping another player.",
-        Duty.Begging => $"{name} won't leave their corner.",
         _ => null,
     };
 
@@ -59,8 +58,7 @@ public static class BotGroupInvite
             AutonomousRealmRaid.IsReserved(bot),
             bot.IsOnStableMasterRoute,
             bot.IsTemporaryGroupHelper);
-        // A beggar (bot_living_beggars) never groups.
-        return duty == Duty.None && AutonomousBeggars.Is(bot) ? Duty.Begging : duty;
+        return duty;
     }
 
     /// <param name="invitedByBot">The bot invited the player, so nobody is told it left its group to answer.</param>

@@ -278,7 +278,7 @@ public static class AutonomousObjectiveAssignments
             DateTime utcNow = DateTime.UtcNow;
             GameBot[] roster = AutonomousBotRegistry.Snapshot()
                 .Where(bot => bot.IsAutonomousWorldBot && !bot.IsTemporaryGroupHelper && !BotDutyLeases.IsSpokenForByPlayer(bot) &&
-                              bot.PersistentRecord != null && !AutonomousBeggars.Is(bot))
+                              bot.PersistentRecord != null)
                 .ToArray();
             // The existing one-minute pass is also a backstop for a service bot
             // whose own movement/maintenance branch is delayed. No new timer.

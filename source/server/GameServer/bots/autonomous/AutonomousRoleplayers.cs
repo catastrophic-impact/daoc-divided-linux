@@ -30,7 +30,7 @@ public static class AutonomousRoleplayers
         AutonomousBotSchedule.Unit(botId, Salt) < ShareOfTypes;
 
     public static bool Is(GameBot bot) => On && bot?.IsAutonomousWorldBot == true && !bot.IsTemporaryGroupHelper &&
-                                          !bot.IsEpicSpecialForce && IsRoleplayerId(bot.DatabaseID) && !AutonomousBeggars.Is(bot);
+                                          !bot.IsEpicSpecialForce && IsRoleplayerId(bot.DatabaseID);
 
     #region Speech (pure, unit tested)
 
@@ -248,7 +248,7 @@ public static class AutonomousRoleplayers
         if (LastMockAt.TryGetValue(realm, out long last) && now - last < MockRestMs)
             return;
         GameBot mocker = AutonomousBotRegistry.Snapshot()
-            .Where(bot => bot != rp && bot.Realm == realm && !Is(bot) && !AutonomousBeggars.Is(bot) && AutonomousLivingServer.CanTalk(bot))
+            .Where(bot => bot != rp && bot.Realm == realm && !Is(bot) && AutonomousLivingServer.CanTalk(bot))
             .OrderBy(_ => Random.Shared.Next()).FirstOrDefault();
         if (mocker == null)
             return;

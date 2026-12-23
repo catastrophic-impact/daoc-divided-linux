@@ -58,6 +58,11 @@ namespace DOL.GS.Commands
                 return;
             }
 
+            // daoc-divided-linux: a bot that level-of-detail keeps logged out wakes beside the player, then is invited.
+            if (args.Length >= 2 && ClientService.Instance.GetPlayerByPartialName(targetName, out _) == null &&
+                BotLod.TryWakeForInvite(client.Player, targetName, SearchRealms(client.Player)))
+                return;
+
             if (args.Length < 2)
             {
                 // Inviting by target

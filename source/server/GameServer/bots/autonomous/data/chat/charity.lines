@@ -1,6 +1,6 @@
 # Replies to a player who asks /faction, /say or a bot for gold or items (question shape ask_charity, in-game check
 # 2026-10-27: such asks drew "dunno" and an exchange advert). A bot never promises coin it will not give: it says no,
-# gives honest advice, or teases. Asking also marks the player for the capital's beggars (AutonomousBeggars).
+# gives honest advice, or teases.
 
 @kind reply
 @answers ask_charity

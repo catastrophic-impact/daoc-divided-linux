@@ -149,9 +149,6 @@ namespace DOL.GS
             public bool FinalKillCredited;
             /// <summary>Another realm's raid was credited with this raid's final encounter (a contested neutral dungeon).</summary>
             public eRealm BeatenBy = eRealm.None;
-            /// <summary>This raid has a Leeroy (AutonomousRaidLeeroy): a dragon raid's charge at staging, once.</summary>
-            public bool LeeroyRolled, LeeroyDone;
-            public string LeeroyName;
             /// <summary>Wipes this raid took (dungeon encounters and dragons): a time-out with none is no result.</summary>
             public int Wipes;
         }
@@ -327,7 +324,7 @@ namespace DOL.GS
         {
             using (AiProfile.Lock(Sync, AiSystem.LockRaid)) return Raids.TryGetValue(id, out var raid) && raid.Forced;
         }
-        public static bool IsEligible(GameBot bot) => bot != null && !AutonomousBeggars.Is(bot) && RealmRaidRecruitmentPolicy.Eligible(
+        public static bool IsEligible(GameBot bot) => bot != null && RealmRaidRecruitmentPolicy.Eligible(
             bot.Level, bot.IsAutonomousWorldBot, bot.IsTemporaryGroupHelper, BotDutyLeases.IsSpokenForByPlayer(bot));
 
         /// <summary>
@@ -618,22 +615,6 @@ namespace DOL.GS
                             Log.Info($"REALM_RAID_SHORT_START event={raid.Definition.Id} present={present} required={raid.Required} " +
                                      $"recruited={raid.Support.Length} minutes={(now - raid.Created) / 60_000}");
                         }
-                        // A dragon raid's Leeroy: half the raid is there, not all, and he goes; the raid goes in after him. A raid
-                        // that is ready before that moment came still has him: he jumps its pull.
-                        GameBot leeroy = null;
-                        GameLiving[] staged = null;
-                        if (raid.LeeroyRolled && !raid.LeeroyDone && !raid.Definition.IsDungeon && DragonLanded(raid) &&
-                            (ready || AutonomousRaidLeeroy.GoesNow(AutonomousRaidLeeroy.ShouldChargeStaging(present, raid.Required, now - raid.Created), present)))
-                        {
-                            raid.LeeroyDone = true;
-                            staged = StagedBots(raid);
-                            leeroy = AutonomousRaidLeeroy.Pick(staged);
-                            if (leeroy != null)
-                            {
-                                ready = true;
-                                Log.Info($"REALM_RAID_LEEROY_START event={raid.Definition.Id} bot=\"{leeroy.Name}\" present={present} required={raid.Required}");
-                            }
-                        }
                         if (ready)
                         {
                             raid.Started = true;
@@ -652,8 +633,6 @@ namespace DOL.GS
                                     "the last two expeditions here were defeated");
                             // A dragon raid's first attempt: everyone at the staging ring is in it.
                             raid.DragonFight?.Engage(StagedBots(raid).OfType<GameBot>().Select(b => b.DatabaseID), DragonState(raid), now);
-                            if (leeroy != null && AutonomousRaidLeeroy.Charge(leeroy, raid.Boss, staged, raid.Definition.Name))
-                                raid.LeeroyName = leeroy.Name;
                         }
                         else if (expired)
                         { End(raid, now, $"Staging failed: {present} adventurers arrived; no undersized or airborne assault was ordered."); continue; }
@@ -864,10 +843,6 @@ namespace DOL.GS
                     Log.Info($"REALM_RAID_PLAYTEST_START event={id} size={playtestSize} required={raid.Required} hub=\"{raid.Hub.Name}\" " +
                              $"focus=\"{string.Join(',', playtestFocus ?? [])}\" reserved={recruits.Sum(p => p.Length)}");
                 if (sizing != null) Log.Info(RealmRaidRecruitmentPolicy.SizedLine(id, GlobalConstants.RealmToName(realm), sizing));
-                // One raid in twenty has a raider who can't wait for the final encounter (bot_living_leeroy).
-                raid.LeeroyRolled = AutonomousRaidLeeroy.On && AutonomousRaidLeeroy.RollForRaid(Random.Shared.NextDouble());
-                if (raid.DungeonRoute != null) raid.DungeonRoute.LeeroyRolled = raid.LeeroyRolled;
-                if (raid.LeeroyRolled) Log.Info($"RAID_LEEROY_ROLLED event={id}");
                 RealmEventRecords.Begin(id, definition.Name, definition.IsNeutral ? "Neutral raid" : definition.IsDungeon ? "Epic dungeon" :
                     definition.IsOpenWorld ? RealmRaidOpenWorld.Kind : "Dragon",
                     GlobalConstants.RealmToName(realm), (forced ? "Forced" : "Automatic") + " rally via " + raid.Hub.Name);
@@ -2475,11 +2450,6 @@ namespace DOL.GS
             // Living Server 1.2: a veteran's tale of the win or the loss, then a lore line about the place (docs/LORE.md).
             if (newsTopic != null)
                 LoreChat.Aftermath(recipients, raid.Definition.BossType, raid.Definition.Region, newsTopic == "raid_won");
-            string leeroyName = raid.LeeroyName ?? raid.DungeonRoute?.LeeroyName;
-            if (leeroyName != null && newsTopic != null)
-                // The raiders as they were (raid.Support is emptied above when the parties are released: in-game check
-                // 2026-10-29, Golestandt fell after a Leeroy and nobody said a word about him).
-                AutonomousRaidLeeroy.AfterRaid(raid.Definition.Realm, leeroyName, bossName, newsTopic == "raid_won", recipients);
         }
 
         /// <summary>The display name of the raid's final boss (its dungeon's first final, or the raid's boss), or null.</summary>

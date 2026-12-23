@@ -24,11 +24,9 @@ namespace DOL.GS.Tests
 
         // Slots only the Living Server event that says the line fills (grats, firsts, alarms, nemesis).
         private static readonly string[] EventSlots = ["target", "what", "size", "classes", "killer", "killer_class",
-            // Beggars (AutonomousBeggars): a gift or sale, the beggar's purse, and the merchant by its corner
-            "coin", "hoard", "npc",
             // Deeds, storylines and gold spammers (AutonomousPlayerDeeds, AutonomousBotStorylines, AutonomousGoldSpammers)
             "nickname", "name_a", "name_b", "site",
-            // Bonds (AutonomousBotBonds): the other gamebot and its class
+            // The other gamebot and its class
             "other", "other_class"];
 
         private static readonly string[] OutOfEra =
@@ -196,7 +194,7 @@ namespace DOL.GS.Tests
             // A storyline episode also gets its two protagonists' names and, for an ending, the player who took a side.
             var story = new Dictionary<string, string>(slots) { ["name_a"] = "Aelwyn", ["name_b"] = "Brannoc", ["player"] = "Kaelith" };
             // A tale gets its storyteller's name ({name_b}) and the asker's (AutonomousTales).
-            Assert.That(Corpus.Scenes.Where(scene => !Debates.Playable(scene, _ => AutonomousBotStorylines.IsStory(scene) || AutonomousTales.IsTaleScene(scene) ? story : slots))
+            Assert.That(Corpus.Scenes.Where(scene => !Debates.Playable(scene, _ => AutonomousTales.IsTaleScene(scene) ? story : slots))
                 .Select(scene => scene.Id), Is.Empty);
         }
 
@@ -436,10 +434,10 @@ namespace DOL.GS.Tests
                 ("grats", null, new string[0]), ("grats", "fifty", new string[0]), ("rez_ask", null, new[] { "just_died" }),
                 ("rez_ask", "player", new[] { "just_died", "player_nearby" }), ("rez_thanks", null, new string[0]),
                 ("rez_offer", null, new string[0]), ("corpse", null, new[] { "just_died" }), ("sickness", null, new string[0]),
-                ("first", null, new string[0]), ("alarm", null, new[] { "in_rvr" }), ("nemesis", null, new string[0]),
+                ("alarm", null, new[] { "in_rvr" }), ("nemesis", null, new string[0]),
                 ("revenge", null, new string[0]), ("session", "logon", new string[0]), ("session", "logoff", new string[0]),
-                ("session", "brb", new string[0]), ("session", "back", new string[0]), ("linkdead", "gone", new string[0]),
-                ("linkdead", "back", new string[0]), ("greet", null, new[] { "knows_player", "player_nearby" }),
+                ("session", "brb", new string[0]), ("session", "back", new string[0]),
+                ("greet", null, new[] { "knows_player", "player_nearby" }),
             })
             {
                 VC.Speaker speaker = Speaker(eRealm.Midgard, 30, type, "Healer", 77, flags);

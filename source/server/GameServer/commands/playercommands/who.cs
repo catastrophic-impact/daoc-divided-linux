@@ -52,6 +52,9 @@ namespace DOL.GS.Commands
 				.OrderBy(bot => bot.Name, StringComparer.OrdinalIgnoreCase)
 				.ToArray();
 
+			// daoc-divided-linux: bots asleep by level-of-detail still count as online
+			var sleepingBots = BotLod.Sleeping(client.Account.PrivLevel > (uint)ePrivLevel.Player ? 0 : (int)client.Player.Realm);
+
 			foreach (GamePlayer otherPlayer in ClientService.Instance.GetPlayers())
 			{
 				if (otherPlayer.Client.Account.PrivLevel > (uint) ePrivLevel.Player && otherPlayer.IsAnonymous == false)
@@ -74,7 +77,7 @@ namespace DOL.GS.Commands
 			Zone zoneOnly = null;
 			if (args.Length == 1)
 			{
-				int playing = clientsList.Count + worldBots.Length;
+				int playing = clientsList.Count + worldBots.Length + sleepingBots.Count;
 
 				// including anon?
 				DisplayMessage(client, string.Format(MESSAGE_PLAYERS_ONLINE, playing, playing > 1 ? "s" : ""));
@@ -195,6 +198,31 @@ namespace DOL.GS.Commands
 				resultCount++;
 				if (resultMessages.Count < MAX_LIST_SIZE && resultCount >= listStart)
 					resultMessages.Add(resultCount + ") " + FormatBotLine(bot, client));
+			}
+
+			var rvrZones = new System.Collections.Generic.HashSet<int>();
+			if (sleepingBots.Count > 0)
+				foreach (Region region in WorldMgr.GetAllRegions())
+					foreach (Zone zone in region.Zones)
+						if (zone.IsRvR)
+							rvrZones.Add(zone.ID);
+			foreach (OfflineWorldBotRecord record in sleepingBots)
+			{
+				string zoneName = record.ZoneName ?? "";
+				bool frontiers = record.RegionId is 1 or 100 or 200 && rvrZones.Contains(record.ZoneId);
+				if (zoneOnly != null ? !string.Equals(zoneOnly.Description, zoneName, StringComparison.OrdinalIgnoreCase)
+					: !BotLod.MatchesWho(args, record.Name, record.ClassName, zoneName, record.Level, frontiers))
+					continue;
+				resultCount++;
+				if (resultMessages.Count < MAX_LIST_SIZE && resultCount >= listStart)
+				{
+					var line = new StringBuilder(record.Name, 100);
+					line.Append(" the Level ").Append(record.Level).Append(' ').Append(record.ClassName);
+					if (zoneName.Length > 0 && GameServer.Instance.Configuration.ServerType != EGameServerType.GST_PvP)
+						line.Append(" in ").Append(client.Account.PrivLevel == (uint)ePrivLevel.Player && frontiers ? "the Frontiers" : zoneName);
+					line.Append(" [Playerbot]");
+					resultMessages.Add(resultCount + ") " + line);
+				}
 			}
 
 			foreach (string str in resultMessages)

@@ -210,12 +210,8 @@ public static class AutonomousBotGuildPlayerRanks
 
     public static Standing StandingOf(GamePlayer player, OfflineBotGuildPlayerRecord row, BotGuildCharter charter)
     {
+        // Kills are no longer counted per player (the reputation record is gone): deeds come from crafting and grouped time.
         int rvr = 0, named = 0;
-        if (AutonomousPlayerDeeds.Reputations.TryGet(AutonomousPlayerDeeds.KeyOf(player.Realm, player.Name), out var reputation))
-        {
-            rvr = reputation.RvrKills - row.BaseRvrKills;
-            named = reputation.NamedKills - row.BaseNamedKills;
-        }
         int craft = player.CraftingPrimarySkill == eCraftingSkill.NoCrafting ? 0 : player.GetCraftingSkillValue(player.CraftingPrimarySkill);
         int deeds = Deeds(charter, rvr, named, craft, row.GroupedMinutes);
         return new Standing(player.GuildRank?.RankLevel ?? AutonomousBotGuildPlanner.LowestRank, player.Level, row.Minutes, row.GroupedMinutes, deeds);
@@ -253,9 +249,8 @@ public static class AutonomousBotGuildPlayerRanks
         row.JoinedUtc = DateTime.UtcNow.ToString("O");
         row.Minutes = 0;
         row.GroupedMinutes = 0;
-        AutonomousPlayerDeeds.Reputations.TryGet(AutonomousPlayerDeeds.KeyOf(player.Realm, player.Name), out var reputation);
-        row.BaseRvrKills = reputation?.RvrKills ?? 0;
-        row.BaseNamedKills = reputation?.NamedKills ?? 0;
+        row.BaseRvrKills = 0;
+        row.BaseNamedKills = 0;
     }
 
     private static void Promote(GamePlayer player, Guild guild, int rankLevel)

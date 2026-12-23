@@ -42,6 +42,29 @@ namespace DOL.GS.Admin
             // daoc-divided-linux: "no players, no bots" and the bot load governor
             "bots_only_with_players",
             "bots_only_with_players_grace_seconds",
+            // daoc-divided-linux: level-of-detail bots (only bots near a player are in the world)
+            "bot_lod_enabled",
+            "bot_lod_wake_distance",
+            "bot_lod_sleep_distance",
+            "bot_lod_xp_percent_per_hour",
+            "bot_lod_copper_per_level_hour",
+            "bot_lod_max_away_hours",
+            "bot_lod_rp_per_level_hour",
+            "bot_lod_lookahead_seconds",
+            // daoc-divided-linux: level recycling (reset long-time level 50 bots to lower levels while they sleep)
+            "bot_recycle_enabled",
+            "bot_recycle_interval_seconds",
+            "bot_recycle_player_weight_percent",
+            "bot_recycle_role_quotas",
+            // daoc-divided-linux: personal horses
+            // daoc-divided-linux: simulation of sleeping bots
+            "bot_sim_enabled",
+            "bot_sim_interval_seconds",
+            "bot_sim_fight_seconds",
+            "bot_sim_rest_seconds",
+            "bot_horse_enabled",
+            "bot_horse_min_level",
+            "horse_pve_speed_percent",
             "load_governor_enabled",
             "load_governor_min_tps_percent",
             "load_governor_resume_tps_percent",

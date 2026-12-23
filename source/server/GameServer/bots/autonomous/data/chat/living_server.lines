@@ -99,16 +99,6 @@ sick again, taking a break
 rez sickness, give me a few
 sitting out the sickness, then back
 
-# ---- Server firsts (realm-wide) -----------------------------------------------------------------
-@kind first
-@who *
-did you see? {target} is first to {what}
-first {what} on the server, grats {target}
-{target} is first to {what}, huge
-wow, {target} beat everyone to {what}
-@who NoLifer
-first to {what}? {target} has no life. respect
-
 # ---- Frontier alarms (/faction) ------------------------------------------------------------------
 @kind alarm
 @who *
@@ -205,19 +195,3 @@ back, what did i miss
 k back
 back, sorry
 
-@kind linkdead
-@topic gone
-@who *
-{target} went ld
-{target} linkdead?
-lost {target}, ld i think
-{target} is frozen, ld
-
-@kind linkdead
-@topic back
-@who *
-sry ld
-sorry, ld
-back, stupid connection
-ld, sorry all
-modem dropped, back

@@ -10,10 +10,11 @@ using OfflineDaoc.Configuration;
 public class UT_BotLevelSpread
 {
     [Test]
-    public void OffByDefaultAndEveryBotReachesFifty()
+    public void OnByDefault_AndEveryBotReachesFiftyWhenSwitchedOff()
     {
-        Assert.That(BotGoalSettings.Defaults.LevelSpread.Enabled, Is.False);
-        Assert.That(Enumerable.Range(1, 2_000).All(id => BotGoalSettings.Defaults.LevelSpread.StopLevelFor(id) == 50), Is.True);
+        Assert.That(BotGoalSettings.Defaults.LevelSpread.Enabled, Is.True); // daoc-divided-linux: on by default
+        var off = BotGoalSettings.Defaults.LevelSpread with { Enabled = false };
+        Assert.That(Enumerable.Range(1, 2_000).All(id => off.StopLevelFor(id) == 50), Is.True);
     }
 
     [Test]

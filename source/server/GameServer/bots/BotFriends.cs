@@ -104,7 +104,19 @@ public static class BotFriends
         string[] bots = OnlineBots(player, player.GetFriends().Except(onlinePlayers, StringComparer.OrdinalIgnoreCase))
             .Select(bot => bot.Name)
             .ToArray();
+        // daoc-divided-linux: a bot logged out by level-of-detail is still in the world as far as friends are concerned.
+        bots = bots.Concat(SleepingFriends(player, player.GetFriends().Except(onlinePlayers, StringComparer.OrdinalIgnoreCase)).Select(record => record.Name))
+            .Distinct(StringComparer.OrdinalIgnoreCase).ToArray();
         return bots.Length == 0 ? onlinePlayers : onlinePlayers.Concat(bots).ToArray();
+    }
+
+    /// <summary>The records of the named friends that are bots asleep by level-of-detail, in the player's realm.</summary>
+    public static OfflineWorldBotRecord[] SleepingFriends(GamePlayer player, IEnumerable<string> names)
+    {
+        if (!BotLod.Enabled)
+            return [];
+        HashSet<string> wanted = new(names, StringComparer.OrdinalIgnoreCase);
+        return wanted.Count == 0 ? [] : BotLod.Sleeping((int)player.Realm).Where(record => wanted.Contains(record.Name)).ToArray();
     }
 
     /// <summary>/friend window (FriendsManager.SendPlayerFriendsSocial): an "F" line for each online bot among the friends
@@ -116,6 +128,13 @@ public static class BotFriends
         {
             unlisted.RemoveAll(name => string.Equals(name, bot.Name, StringComparison.OrdinalIgnoreCase));
             player.Out.SendMessage(SocialLine(index++, bot.Name, bot.Level, bot.CharacterClass?.ID ?? 0, bot.CurrentZone?.Description ?? string.Empty),
+                eChatType.CT_SocialInterface, eChatLoc.CL_SystemWindow);
+        }
+
+        foreach (OfflineWorldBotRecord record in SleepingFriends(player, unlisted.ToArray())) // daoc-divided-linux: sleeping bots show online
+        {
+            unlisted.RemoveAll(name => string.Equals(name, record.Name, StringComparison.OrdinalIgnoreCase));
+            player.Out.SendMessage(SocialLine(index++, record.Name, record.Level, record.ClassId, record.ZoneName ?? string.Empty),
                 eChatType.CT_SocialInterface, eChatLoc.CL_SystemWindow);
         }
 
@@ -153,6 +172,8 @@ public static class BotFriends
         {
             if (bot == null || bot.IsTemporaryGroupHelper || bot.IsEpicSpecialForce || ClientService.Instance == null)
                 return;
+            if (BotLod.Enabled)
+                return; // daoc-divided-linux: with level-of-detail a bot that logs out or in only sleeps or wakes; friends keep seeing it online
 
             GamePlayer[] listeners = ClientService.Instance.GetPlayers()
                 .Where(player => IsListener(player.Realm, player.GetFriends(), bot.Realm, bot.Name))

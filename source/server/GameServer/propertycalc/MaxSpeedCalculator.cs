@@ -44,7 +44,9 @@ namespace DOL.GS.PropertyCalc
                 // - The new run speed will not stack with any other run speed spell or ability, except for Sprint.
                 // - Pets that are not in combat have also received the new run speed, only when they are following, to allow them to keep up with their owners.
 
-                double horseSpeed = player.IsOnHorse ? player.ActiveHorse.Speed * 0.01 : 1.0;
+                double horseSpeed = player.IsOnHorse
+                    ? BotHorse.HorseFactor(player.ActiveHorse.Speed, player.CurrentRegion.IsRvR || player.CurrentZone.IsRvR, BotHorseProperties.PVE_SPEED_PERCENT)
+                    : 1.0; // daoc-divided-linux: PvE horse speed
 
                 if (speedIncrease > horseSpeed)
                     horseSpeed = 1.0;
@@ -120,6 +122,10 @@ namespace DOL.GS.PropertyCalc
                 // A player's own companions keep up with a faster player; world gamebots and monsters do not change.
                 if (npc is GameBot { Owner: not null })
                     speedIncrease *= RunSpeedFactor(ServerProperties.Properties.PLAYER_RUN_SPEED_PERCENT);
+
+                // daoc-divided-linux: a world bot on its personal horse (BotHorse); a stronger speed buff still wins.
+                if (npc is GameBot { IsRidingPersonalHorse: true } riding)
+                    speedIncrease = Math.Max(speedIncrease, BotHorse.FactorFor(riding));
 
                 // Special handling for pets.
                 if (npc.Brain is IControlledBrain brain)

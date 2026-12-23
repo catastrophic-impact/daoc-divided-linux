@@ -100,7 +100,8 @@ namespace DOL.GS
     /// </summary>
     public static class LoadGovernor
     {
-        private static readonly Logger Log = LoggerManager.Create(MethodBase.GetCurrentMethod().DeclaringType);
+        private static Logger _log; // created on first use: LoggerManager hands out a NullLogger before it is initialized
+        private static Logger Log => _log ??= LoggerManager.Create(typeof(LoadGovernor));
         private const int StartupGraceSeconds = 120; // the world is still loading and the first bots are logging in
         private static readonly LoadGovernorPolicy Policy = new();
         private static Timer _timer;
