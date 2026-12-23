@@ -19,6 +19,7 @@ namespace DOL.UnitTests
         private sealed class Mob : GameNPC
         {
             public override byte Level { get; set; }
+            public override ushort CurrentRegionID { get; set; }
             public override int X => 0;
             public override int Y => 0;
             public override int Z => 0;
@@ -99,12 +100,13 @@ namespace DOL.UnitTests
         }
 
         private static LootList Kill(string mobName, Dictionary<string, Dictionary<string, DbLootTemplate>> loot,
-            List<DbMobXLootTemplate> rows)
+            List<DbMobXLootTemplate> rows, ushort region = 0)
         {
             Generator.Use(loot, new Dictionary<string, List<DbMobXLootTemplate>> { [mobName.ToLower()] = rows });
             var generator = (LootGeneratorTemplate)RuntimeHelpers.GetUninitializedObject(typeof(LootGeneratorTemplate));
             Mob mob = Inert<Mob>();
             mob.Name = mobName;
+            mob.CurrentRegionID = region;
             return generator.GenerateLoot(mob, Owner());
         }
 
@@ -122,6 +124,136 @@ namespace DOL.UnitTests
                 .SetValue(bot, new PropertyCollection());
             bot.Realm = eRealm.Albion;
             return bot;
+        }
+
+        // These shared tables also serve monsters in the Labyrinth and other regions.
+        private const string Shared = "official drops 293d1fbdd3";
+        private const string Armor = "official drops armor 7eb33420c8";
+
+        [TestCase("chaosian")]
+        [TestCase("chthonian crawler")]
+        [TestCase("Essence Shredder")]
+        [TestCase("mahr")]
+        [TestCase("naburite drinker")]
+        [TestCase("nightmare")]
+        [TestCase("succubus")]
+        [TestCase("umbrood warrior")]
+        public void CommonDarknessFallsMobsLeaveMythiriansToTheBonusGenerator(string mob)
+        {
+            string key = mob.ToLowerInvariant();
+            string extras = "lv accessories " + key;
+            var own = Row(key, "ordinary", 15);
+            var bonus = Row(extras, "an_accessory", 7);
+            var myth = Row("live drops 017f9c8c52", "a_lesser_drop", 7);
+            Items[bonus.ItemTemplateID].Item_Type = Items[myth.ItemTemplateID].Item_Type = (int)eInventorySlot.Mythical;
+            var drops = Kill(mob, new()
+            {
+                [key] = new() { ["ordinary"] = own },
+                [extras] = new() { ["an_accessory"] = bonus },
+                [myth.TemplateName] = new() { ["a_lesser_drop"] = myth }
+            }, [Link(key, key), Link(key, extras), Link(key, myth.TemplateName)], 249);
+            Assert.That(Counts(drops), Is.EqualTo((0, 1)), "keep the unrelated 15% row");
+        }
+
+        private static DbMobXLootTemplate Link(string mob, string name, int limit = 1) =>
+            new() { MobName = mob, LootTemplateName = name, DropCount = limit };
+
+        [TestCase("succubus", (ushort)245)]
+        [TestCase("essence shredder", (ushort)163)]
+        [TestCase("unrelated mob", (ushort)249)]
+        public void SharedTableStillRollsNormallyElsewhere(string key, ushort region)
+        {
+            var myth = Row(key, "accessory", 7);
+            Items["accessory"].Item_Type = (int)eInventorySlot.Mythical;
+            var drops = Kill(key, new()
+            {
+                [key] = new() { ["accessory"] = myth },
+                [Shared] = new() { ["gear"] = Row(Shared, "gear", 1) },
+                [Armor] = new() { ["armor"] = Row(Armor, "armor", 11) }
+            }, [Link(key, key), Link(key, Shared), Link(key, Armor)], region);
+            Assert.That(Counts(drops), Is.EqualTo((0, 3)));
+        }
+
+        [Test]
+        public void CommonMobWithoutAnExplicitDropLimitStillUsesTheBonusOnly()
+        {
+            const string key = "chaosian";
+            var accessory = Row(key, "accessory", 7);
+            Items["accessory"].Item_Type = (int)eInventorySlot.Mythical;
+            var drops = Kill(key, new() { [key] = new()
+            {
+                ["accessory"] = accessory,
+                ["seal"] = Row(key, "seal", 40),
+                ["extra"] = Row(key, "extra", 100)
+            } }, null, 249);
+            Assert.That(Counts(drops), Is.EqualTo((1, 1)));
+        }
+
+        [Test]
+        public void PrinceKeepsHisGuaranteedNamedDrop()
+        {
+            const string key = "prince asmoien";
+            var myth = Row(key, "accessory", 7);
+            Items["accessory"].Item_Type = (int)eInventorySlot.Mythical;
+            var drops = Kill(key, new() { [key] = new() { ["accessory"] = myth } }, [Link(key, key)], 249);
+            Assert.That(drops.GetLoot(), Is.EqualTo(new[] { Items["accessory"] }));
+        }
+
+        [TestCase("essence shredder", 1)]
+        [TestCase("chaosian", 1)]
+        [TestCase("succubus", 2)]
+        public void SharedGearUsesOneFifthOfKillsEvenWhenOtherCandidatesWin(string key, int cap)
+        {
+            // One eligible imported item plus an armor row. The chaosian's import lives in its own table.
+            string source = key == "chaosian" ? key : Shared;
+            var tables = new Dictionary<string, Dictionary<string, DbLootTemplate>>
+            {
+                [key] = new() { ["seal"] = Row(key, "seal", 99), ["fixed"] = Row(key, "fixed", 100) },
+                [Armor] = new() { ["armor"] = Row(Armor, "armor", 11) }
+            };
+            var links = new List<DbMobXLootTemplate> { Link(key, key, cap), Link(key, Armor) };
+            if (source != key)
+            {
+                tables[source] = new();
+                links.Add(Link(key, source));
+            }
+            tables[source]["gear"] = Row(source, "gear", 1);
+            tables[source]["wrong_realm"] = Row(source, "wrong_realm", 1);
+            Items["wrong_realm"].Realm = (int)eRealm.Hibernia;
+            bool previous = GS.ServerProperties.Properties.ALLOW_CROSS_REALM_ITEMS;
+            try
+            {
+                GS.ServerProperties.Properties.ALLOW_CROSS_REALM_ITEMS = false;
+                const int kills = 4096;
+                int wins = 0, seals = 0, gear = 0, armor = 0;
+                for (int i = 0; i < kills; ++i)
+                {
+                    var loot = Kill(key, tables, links, 249);
+                    // The drop limit of another generator must not reopen a consumed slot.
+                    loot.AddAll(new LootList(3));
+                    var drops = loot.GetLoot();
+                    if (drops.Length > cap + 1 || Array.IndexOf(drops, Items["fixed"]) < 0 ||
+                        Array.IndexOf(drops, Items["wrong_realm"]) >= 0)
+                        Assert.Fail("preserve the table cap, fixed loot and realm filter");
+                    bool hasGear = Array.IndexOf(drops, Items["gear"]) >= 0;
+                    bool hasArmor = Array.IndexOf(drops, Items["armor"]) >= 0;
+                    if (hasGear && hasArmor)
+                        Assert.Fail("two shared gear drops on one kill");
+                    if (hasGear || hasArmor) wins++;
+                    if (hasGear) gear++;
+                    if (hasArmor) armor++;
+                    if (Array.IndexOf(drops, Items["seal"]) >= 0) seals++;
+                }
+                // Wide bounds (>7 standard deviations) catch per-row rolls and competition at the one-item cap.
+                Assert.That(wins / (double)kills, Is.InRange(0.15, 0.25));
+                Assert.That(gear, Is.Positive);
+                Assert.That(armor, Is.GreaterThan(gear), "preserve the imported relative weights");
+                Assert.That(seals, Is.GreaterThan((cap == 1 ? 0.70 : 0.95) * kills));
+            }
+            finally
+            {
+                GS.ServerProperties.Properties.ALLOW_CROSS_REALM_ITEMS = previous;
+            }
         }
 
         [Test]

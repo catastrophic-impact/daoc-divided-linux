@@ -267,9 +267,9 @@ public class UT_SavageBotCombat
         var scorePurchase = typeof(AutonomousBotEconomy).GetMethod("ScorePurchase",
             BindingFlags.Static | BindingFlags.NonPublic)!;
         var strongerPurchase = (AutonomousBotEconomy.PurchaseCandidate)scorePurchase.Invoke(
-            null, new object[] { bot, stronger })!;
+            null, new object[] { bot, stronger, null })!;
         var highBonusPurchase = (AutonomousBotEconomy.PurchaseCandidate)scorePurchase.Invoke(
-            null, new object[] { bot, highBonus })!;
+            null, new object[] { bot, highBonus, null })!;
 
         Assert.That(strongerPurchase, Is.Not.Null);
         Assert.That(highBonusPurchase, Is.Not.Null);
@@ -298,6 +298,97 @@ public class UT_SavageBotCombat
         Assert.That(AutonomousBotEconomy.TryEquipPurchasedUpgrade(bot, purchase), Is.True);
         Assert.That(bot.ActiveWeapon, Is.SameAs(upgrade));
         Assert.That(bot.Inventory.GetItem(eInventorySlot.FirstBackpack), Is.SameAs(old));
+    }
+
+    private sealed class CompanionSavage : GameBot
+    {
+        private CompanionSavage() : base((OfflineWorldBotRecord)null) { }
+        public int Switches;
+        public GameObject AttackTarget;
+        public override byte Level => 50;
+        public override ICharacterClass CharacterClass => new ClassSavage();
+        public override bool HasAbilityToUseItem(DbItemTemplate item) => true;
+        public override int GetBaseSpecLevel(string name) => 50;
+        public override int WeaponSpecLevel(eObjectType type, int slotPosition) => 50;
+        public override void StartAttack(GameObject target) { AttackTarget = target; }
+
+        public override void SwitchWeapon(eActiveWeaponSlot slot)
+        {
+            Switches++;
+            m_activeWeaponSlot = slot;
+            const BindingFlags flags = BindingFlags.Instance | BindingFlags.NonPublic;
+            typeof(GameLiving).GetField("_activeWeapon", flags)!.SetValue(this,
+                Inventory.GetItem(slot == eActiveWeaponSlot.TwoHanded ? eInventorySlot.TwoHandWeapon : eInventorySlot.RightHandWeapon));
+            typeof(GameLiving).GetField("_activeLeftWeapon", flags)!.SetValue(this,
+                slot == eActiveWeaponSlot.Standard ? Inventory.GetItem(eInventorySlot.LeftHandWeapon) : null);
+        }
+    }
+
+    private static CompanionSavage AccountSavage(eObjectType planned)
+    {
+        var bot = (CompanionSavage)RuntimeHelpers.GetUninitializedObject(typeof(CompanionSavage));
+        bot.Inventory = new BotInventory();
+        bot.attackComponent = (AttackComponent)RuntimeHelpers.GetUninitializedObject(typeof(AttackComponent));
+        typeof(GameBot).GetProperty(nameof(GameBot.IsAccountCompanion))!.SetValue(bot, true);
+        typeof(GameBot).GetProperty(nameof(GameBot.IsTemporaryGroupHelper))!.SetValue(bot, true);
+        SetPlan(bot, new SavageBotSpec(planned == eObjectType.HandToHand ? eSpecType.DualWield : eSpecType.TwoHanded, planned));
+        return bot;
+    }
+
+    [TestCase(eObjectType.Hammer, eObjectType.HandToHand, eInventorySlot.RightHandWeapon)]
+    [TestCase(eObjectType.HandToHand, eObjectType.Hammer, eInventorySlot.TwoHandWeapon)]
+    [TestCase(eObjectType.HandToHand, eObjectType.Axe, eInventorySlot.RightHandWeapon)]
+    public void CompanionStartsMeleeWithEquippedSetEvenWhenPlanDiffers(eObjectType planned, eObjectType equipped, eInventorySlot slot)
+    {
+        var bot = AccountSavage(planned);
+        var item = Weapon(equipped, slot, 150, 50);
+        bot.Inventory.AddItem(slot, item);
+        var enemy = WeaponBot(eObjectType.Hammer, 50);
+        bot.StartAttackWithMeleeWeapon(enemy);
+        Assert.That(bot.AttackTarget, Is.SameAs(enemy));
+        Assert.That(bot.ActiveWeapon, Is.SameAs(item));
+        Assert.That(bot.Inventory.GetItem(slot), Is.SameAs(item));
+    }
+
+    [Test]
+    public void CompanionWithClawsAndHammerPlanDoesNotRestartTheSameSwing()
+    {
+        var bot = AccountSavage(eObjectType.Hammer);
+        var right = Weapon(eObjectType.HandToHand, eInventorySlot.RightHandWeapon, 150, 50);
+        var left = Weapon(eObjectType.HandToHand, eInventorySlot.LeftHandWeapon, 150, 50);
+        right.Hand = left.Hand = 2;
+        bot.Inventory.AddItem(eInventorySlot.RightHandWeapon, right);
+        bot.Inventory.AddItem(eInventorySlot.LeftHandWeapon, left);
+        bot.SwitchWeapon(eActiveWeaponSlot.Standard);
+        Assert.That(bot.ActiveLeftWeapon, Is.SameAs(left));
+
+        var brain = new DOL.AI.Brain.BotBrain { Body = bot };
+        var ready = typeof(DOL.AI.Brain.BotBrain).GetMethod("SwitchToUsableMeleeWeapon",
+            BindingFlags.Instance | BindingFlags.NonPublic)!;
+        Assert.That(ready.Invoke(brain, null), Is.True);
+        Assert.That(ready.Invoke(brain, null), Is.True);
+        Assert.That(bot.Switches, Is.EqualTo(1));
+        Assert.That(bot.ActiveLeftWeapon, Is.SameAs(left));
+    }
+
+    [Test]
+    public void TiedSavageCompanionUsesItsSavedSetRatherThanTheRolledPlan()
+    {
+        var bot = AccountSavage(eObjectType.HandToHand);
+        typeof(GameBot).GetProperty(nameof(GameBot.CompanionCharacter))!.SetValue(bot,
+            new DbCoreCharacter { ActiveWeaponSlot = (byte)eActiveWeaponSlot.TwoHanded });
+        bot.Inventory.AddItem(eInventorySlot.RightHandWeapon, Weapon(eObjectType.HandToHand, eInventorySlot.RightHandWeapon, 150, 50));
+        bot.Inventory.AddItem(eInventorySlot.TwoHandWeapon, Weapon(eObjectType.Hammer, eInventorySlot.TwoHandWeapon, 150, 50));
+        Assert.That(SavageBotWeaponPolicy.TryBestActiveSlot(bot, out var slot), Is.True);
+        Assert.That(slot, Is.EqualTo(eActiveWeaponSlot.TwoHanded));
+    }
+
+    [Test]
+    public void OffhandAloneCannotStartAnAttack()
+    {
+        var bot = AccountSavage(eObjectType.HandToHand);
+        bot.Inventory.AddItem(eInventorySlot.LeftHandWeapon, Weapon(eObjectType.HandToHand, eInventorySlot.LeftHandWeapon, 150, 50));
+        Assert.That(SavageBotWeaponPolicy.TryBestActiveSlot(bot, out _), Is.False);
     }
 
     private static SavageWeaponBot WeaponBot(eObjectType type, byte level)

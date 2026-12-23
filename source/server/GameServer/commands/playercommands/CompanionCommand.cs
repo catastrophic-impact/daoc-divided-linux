@@ -366,7 +366,8 @@ namespace DOL.GS.Commands
                 CompanionClearAdds habit = summoned != null
                     ? CompanionOrders.ClearAdds(player, summoned.Name)
                     : CompanionOrders.DecodeClearAdds(AccountCompanionManager.LoadRecord(character.ObjectId)?.Orders);
-                player.Out.SendMessage($"{character.Name}: level {character.Level} {className}{masterLevel} - {state}, " +
+                long bountyPoints = summoned?.CompanionBountyPoints ?? character.BountyPoints;
+                player.Out.SendMessage($"{character.Name}: level {character.Level} {className}{masterLevel}, {bountyPoints:N0} BP - {state}, " +
                     $"{CompanionOrders.ClearAddsWords(habit)}", eChatType.CT_System, eChatLoc.CL_SystemWindow);
             }
         }

@@ -1,6 +1,8 @@
 # Upstream
 
 Merged-upstream: 67280e9bd69f474c182c8f03b8c1ab1c594c87e2
+Removed on purpose (2026-12-22, owner): `AutonomousRaidLeeroy.cs`, `AutonomousBotStorylines.cs`, `AutonomousGoldSpammers.cs`, `data/chat/storylines.lines`, `AutonomousBotBonds.cs`, `AutonomousPlayerDeeds.cs`, `AutonomousBeggars.cs` (its charity-ask reader moved to `AutonomousCharityAsk.cs`), `data/chat/deeds.lines`, `data/chat/beggars.lines`, `data/chat/bonds.lines`, `data/chat/spammers.lines` (corpus.json is rebuilt with `tools/bot-voices/build_corpus.py`), plus their hooks in `AutonomousRealmRaid.cs`, `RealmRaidDungeonRoute.cs`, `AutonomousBotDebates.cs`, `AutonomousBotChatCoordinator.cs`, `AutonomousLivingWorld.cs`, `send.cs`. Server firsts and linkdead are cut out of `AutonomousLivingServer*.cs` and `AutonomousBotSchedule.cs`; `LivingServerTable` has a `persist` flag (memory and nemesis tables are memory-only). On a port, skip upstream edits to these.
+Ported-from-0.1q (by hand, no full merge, 2026-12-22): DR-686 709 710 603 700 699 698 670 693 674 675 676 701 703 704 705 706 708 702 687 688. Not ported: the Windows launcher (707), World Workshop and world-editor files (689, 658, 690), which we do not use. Full merges are retired: read upstream and port.
 
 - DividedRealms: https://github.com/rambodolphin13/DividedRealms, snapshot `e7155da` (2026-10-30, 0.38-dev7), merged up to `67280e9` (2026-12-18, DR-dev-0.1p).
   Upstream history is squashed, so ours is separate from theirs and `git merge` does not work; use `tools/sync-upstream.sh` (below).
@@ -51,9 +53,13 @@ Find them with `grep -rn "daoc-divided-linux:" source`. Everything else we added
 | `LoginRequestHandler.cs` | `NewAccountPrivLevelProvider` (admin roles from `config/admins.json`) |
 | `LoginRequestHandler.cs` (2nd edit) | login takeover: a new login for an account ends its old session at once (`GameClient.LinkDeathQuit()`) instead of denying with "already logged in" / "in logout procedure" for up to 60 s.|
 | `LocalPathfindingMgr.cs`, `BotReleaseBindPoints.cs`, `DetourInterface.cpp/.hpp` | navmesh tile streaming (off by default; `navmesh_tile_streaming`): `LocalPathfindingMgr.ReadMesh` picks the streaming loader, every native query export takes a `NavStreamGuard` first, `BotReleaseBindPoints` resolves binds lazily. New files: `NavStream.cpp/.hpp`, `NavmeshProperties.cs`. Large edits in `LocalPathfindingMgr.cs`: after a sync re-apply from branch `feature/navmesh-streaming` (3-way diff) and keep the CRLF/LF mix of `DetourInterface.cpp` |
+| `AutonomousBotQuests.cs` | `bot_quests` defaults to OFF (bots do not quest; the code stays, gated) |
 | `ConsoleStart.cs`, `CoreServer.csproj`, `DOLLinux.sln` | admin host and Linux build |
 | `AutonomousBotGoalPolicy.cs` | exposes `FilePath` and adds `Apply()` for the admin goals editor |
-| `AutonomousBotSchedule.cs` | "no players, no bots" (`BotPresence`) |
+| `AutonomousBotSchedule.cs` | "no players, no bots" (`BotPresence`) and level-of-detail bots (`BotLod`: `Active`, `Pulse`, `WantsOnline`) |
+| `CharacterCreateRequestHandler.cs` | one call before the character is saved: `BotNameRelease.Release` retires and deletes a bot with that name |
+| `BotRecycle.cs` (new, ours) | level recycling of sleeping level 50 bots (`bot_recycle_*`), no upstream file touched |
+| `invite.cs` | a 5-line hook before the by-target branch: `BotLod.TryWakeForInvite` (wakes a sleeping bot beside the player, then invites) |
 | `BotBrain.cs` (formation destination) | the slot's Z is the floor under it (`FormationGround.SlotZ`), not the leader's height: companions on a hill never counted as arrived and jittered. One line after `leader.Z);`; re-apply after a sync unless upstream fixed it |
 | `PacketLib168.cs` (`SendBotPlayerPosition`) | bots are drawn on the client's ground: the Z goes through `BotClientGround.ZForClient` (setting `bot_client_ground_offset`), a bot with no horizontal speed is sent at its real position (`PositionForPacket`: upstream's 3D "slightly ahead" estimate threw Z 28 units off on hills), and `Trace` (file switch `logs/bot-ground-trace.on`, testing only). **After a sync, check whether upstream fixed bot hover/jumping on slopes; if not, re-apply that one line** (`grep -rn "daoc-divided-linux:" source`). Measurements: `docs/BOT-CLIENT-GROUND.md` |
 
@@ -94,3 +100,5 @@ Passport hooks removed from upstream files (re-check after each sync; `sync-upst
 Also removed (Windows download and install scripts for old Offline DAoC releases, no use in a Linux build): the root
 `GET-OFFLINE-DAOC-*.cmd`, `Get-OfflineDAoC.ps1`, `older-versions/`, `package-files*/`, `READ ME FIRST.txt`,
 `RELEASE VERIFICATION.txt`, `START WORLD EDITOR.cmd` and `DEVELOPMENT - START HERE.md`. They are in `tools/upstream-exclude.txt`.
+
+- BotGoalSettings.cs / BotLevelSpread.Defaults: Enabled true (upstream false). Tests UT_BotLevelSpread, UT_AutonomousBotQuestsCrafting adjusted (spread off and bot_quests on inside that fixture).

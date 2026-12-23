@@ -96,7 +96,7 @@ namespace DOL.UnitTests
                 "FirePrimal",
                 "KingTuscar", "Kvasir", "Jailer", "Fornfrusenen", "Vagn", "SummonerLossren", "Krackenschtein", "Avartack",
                 "Funus", "SkeletalSacristan", "SoulReckoner", "CryptLord", "LichLordSanguis", "Orshom", "DraargusMighty",
-                "PrinceAsmoien",
+                "Behemoth", "Legion", // Darkness Falls still has both rules after the pet restrictions were removed.
             }));
             Assert.That(T.AllDungeonRules, Is.Unique, "each rule once");
             foreach (T.DungeonRule rule in T.AllDungeonRules)

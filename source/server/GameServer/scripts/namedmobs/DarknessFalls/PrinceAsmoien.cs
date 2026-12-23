@@ -92,8 +92,6 @@ namespace DOL.AI.Brain
             AggroRange = 850;
         }
 
-        private long _nextDevourTick;
-
         public override void Think()
         {
             if (!CheckProximityAggro() && DOL.GS.EpicEncounterMechanics.FightIsOver(Body))
@@ -101,21 +99,6 @@ namespace DOL.AI.Brain
                 //set state to RETURN TO SPAWN
                 FSM.SetCurrentState(eFSMStateType.RETURN_TO_SPAWN);
                 Body.Health = Body.MaxHealth;
-            }
-            else
-            {
-                if (GameLoop.GameLoopTime >= _nextDevourTick)
-                {
-                    // A summoned pet (of a player or of a bot), never a bot: BotBrain is a controlled brain too.
-                    GameNPC pet = DOL.GS.EpicEncounterMechanics.NearestDevourablePet(Body, Body.GetNPCsInRadius(2000));
-                    if (pet != null)
-                    {
-                        _nextDevourTick = GameLoop.GameLoopTime + DOL.GS.EpicEncounterMechanics.PetDevourIntervalMilliseconds;
-                        Body.Health += pet.MaxHealth;
-                        pet.Emote(eEmote.SpellGoBoom);
-                        pet.Die(Body);
-                    }
-                }
             }
 
             base.Think();

@@ -24,7 +24,32 @@ namespace DOL.GS.Commands
                     DisplayMessage(client, "Give your trainer a respec stone to obtain another respec.");
                 }
 
+                if (player.HasLevelLineRespec)
+                    DisplayMessage(client, "You have a free single-line respec until your next level.");
+                DisplayMessage(client, "Use /respec buy anywhere to purchase a single-line respec.");
                 DisplayMessage(client, "Target your trainer and use /respec ALL, /respec REALM or /respec <line name>.");
+                return;
+            }
+
+            if (args[1].Equals("buy", StringComparison.OrdinalIgnoreCase))
+            {
+                if (!player.CanBuyRespec)
+                {
+                    DisplayMessage(client, "Use your existing single-line respec first.");
+                    return;
+                }
+
+                byte level = player.Level;
+                int bought = player.RespecBought;
+                client.Out.SendCustomDialog($"Buy a single-line respec for {player.RespecCost} gold? " +
+                    $"Next price at this level: {player.LineRespecPrice(bought + 1)} gold. Unused purchases expire on level-up.",
+                    (p, response) =>
+                    {
+                        if (response == 1 && p == player)
+                            DisplayMessage(client, p.TryBuyLineRespec(level, bought)
+                                ? "Single-line respec purchased. Visit your trainer to use it."
+                                : "Purchase failed. Check your funds, level and available respecs.");
+                    });
                 return;
             }
 
@@ -56,7 +81,7 @@ namespace DOL.GS.Commands
                     apply = p => p.RespecRealm();
                     break;
                 default:
-                    if (!player.HasFreeRespec && player.RespecAmountSingleSkill < 1)
+                    if (!player.HasFreeLineRespec && player.RespecAmountSingleSkill < 1)
                     {
                         DisplayMessage(client, "You don't seem to have any single-line respecs available.");
                         return;

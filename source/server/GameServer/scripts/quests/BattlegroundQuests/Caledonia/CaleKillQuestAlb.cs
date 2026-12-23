@@ -22,7 +22,7 @@ namespace DOL.GS.DailyQuest.Albion
 
 		private const string questTitle = "[Daily] Fen's New Friends";
 		private const int minimumLevel = 30;
-		private const int maximumLevel = 35;
+		private const int maximumLevel = 34;
 
 		private static GameNPC PazzAlb = null; // Start NPC
 

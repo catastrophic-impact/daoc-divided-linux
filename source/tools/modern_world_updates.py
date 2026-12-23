@@ -16,7 +16,8 @@ step (from the same previous release).
 repairs.json beside the steps lists repairs (each a name, a note and SQL statements that only match broken rows). Every new
 step carries all of them, after its row changes, so a world that missed a change in an earlier step is put right by the
 next release whatever it had before. `repair-keeps` writes the DR-483 repair (Old Frontier keeps whose 0.1h move to New
-Frontiers was skipped because the game had changed their level). check --played also brings each start up to date as a
+Frontiers was skipped because the game had changed their level); `repair-expansions` writes the DR-687 repair
+(disabled_expansions still '3;4;5;6' from before 0.1g, which kept the throne rooms closed). check --played also brings each start up to date as a
 played world (every keep taken, claimed and levelled) and requires every keep in its place.
 
 seed rebuilds the chain from the published releases' clean worlds (oldest first, at least two). check applies the whole
@@ -149,6 +150,23 @@ def keep_repair(world: Path) -> dict:
     return {'Name': KEEP_REPAIR, 'Note': 'Old Frontier keeps the 0.1h step could not move to New Frontiers', 'Sql': sql}
 
 
+# DR-687: releases up to DR-dev-0.1f shipped disabled_expansions = '3;4;5;6', which on the Regions.Expansion scale turns
+# off Catacombs (3) and Darkness Rising (4): the throne rooms (regions 360/394/395), so the throne guards only hand out
+# recall stones and nobody can start Champion training at the King. The 0.1g step changed it to '5;6' only where the row
+# still had its released description too, and some played worlds kept '3;4;5;6'. Only that exact old value is changed.
+EXPANSION_REPAIR = 'dr687-throne-rooms-closed-by-old-disabled-expansions'
+EXPANSION_DESCRIPTION = ('Disabled expansions by Regions.Expansion (0 classic, 1 Shrouded Isles, 2 Atlantis, 3 Catacombs, '
+                         '4 Darkness Rising). Catacombs and Darkness Rising were opened 2026-11-09.')
+
+
+def expansion_repair() -> dict:
+    return {'Name': EXPANSION_REPAIR,
+            'Note': "disabled_expansions still '3;4;5;6' from before DR-dev-0.1g: Catacombs, Darkness Rising and the throne "
+                    'rooms stayed closed',
+            'Sql': [f"UPDATE \"ServerProperty\" SET \"Value\" = '5;6', \"Description\" = {sql_value(EXPANSION_DESCRIPTION)} "
+                    "WHERE \"Key\" = 'disabled_expansions' AND \"Value\" = '3;4;5;6'"]}
+
+
 def add_repair(chain: Path, repair: dict) -> list:
     data = [r for r in repairs(chain) if r['Name'] != repair['Name']] + [repair]
     chain.mkdir(parents=True, exist_ok=True)
@@ -270,7 +288,7 @@ def pairs(values: list[str]) -> list[tuple[str, Path]]:
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument('command', choices=('seed', 'check', 'repair-keeps'))
+    parser.add_argument('command', choices=('seed', 'check', 'repair-keeps', 'repair-expansions'))
     parser.add_argument('--played', action='store_true', help='check: also check each start as a played world '
                         '(keeps taken, claimed and levelled): every keep must end where the target has it')
     parser.add_argument('--chain', type=Path, default=CHAIN)
@@ -284,6 +302,9 @@ if __name__ == '__main__':
         if not args.target:
             raise SystemExit('repair-keeps needs --target (a clean world with the New Frontiers keeps)')
         data = add_repair(args.chain.resolve(), keep_repair(args.target))
+        print(json.dumps([{'Name': r['Name'], 'Statements': len(r['Sql'])} for r in data], indent=1))
+    elif args.command == 'repair-expansions':
+        data = add_repair(args.chain.resolve(), expansion_repair())
         print(json.dumps([{'Name': r['Name'], 'Statements': len(r['Sql'])} for r in data], indent=1))
     else:
         if not args.target:

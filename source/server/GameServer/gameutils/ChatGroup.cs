@@ -28,6 +28,32 @@ namespace DOL.GS
 			get{return m_chatgroupMembers;}
 			set{m_chatgroupMembers=value;}
 		}
+        private bool _disbanded;
+
+        public int Count
+        {
+            get { lock (_chatgroupMembersLock) return Members.Count; }
+        }
+
+        public bool Disband(GamePlayer requester)
+        {
+            lock (_chatgroupMembersLock)
+            {
+                if (Members[requester] is not true)
+                    return false;
+
+                // Late invitation replies must not recreate a leaderless group.
+                _disbanded = true;
+                foreach (GamePlayer member in Members.Keys)
+                {
+                    member.TempProperties.RemoveProperty(CHATGROUP_PROPERTY);
+                    member.Out.SendMessage("The chat group has been disbanded.", eChatType.CT_System, eChatLoc.CL_SystemWindow);
+                }
+                Members.Clear();
+                return true;
+            }
+        }
+
 		private bool listen=false;
 		public bool Listen
 		{
@@ -58,7 +84,7 @@ namespace DOL.GS
 			if (player == null) return false;
 			lock (_chatgroupMembersLock)
 			{
-				if (m_chatgroupMembers.Contains(player))
+				if (_disbanded || m_chatgroupMembers.Contains(player))
 					return false;
 				player.TempProperties.SetProperty(CHATGROUP_PROPERTY, this);
 				player.Out.SendMessage("You join the chat group.", eChatType.CT_System, eChatLoc.CL_SystemWindow);

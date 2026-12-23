@@ -611,21 +611,23 @@ namespace DOL.GS
 
         protected virtual void SetHandlers(GameLiving player, bool activate)
         {
-            if (activate)
+            // Bots die through GameLiving too. They have no client or player inventory events,
+            // and subscribing a bot to GamePlayerEvent aborts pickup before the carrier timer starts.
+            SetHandler(GameLivingEvent.Dying);
+            if (player is GamePlayer)
             {
-                GameEventMgr.AddHandler(player, GamePlayerEvent.Quit, new(PlayerAbsence));
-                GameEventMgr.AddHandler(player, GameLivingEvent.Dying, new(PlayerAbsence));
-                GameEventMgr.AddHandler(player, GamePlayerEvent.StealthStateChanged, new(PlayerAbsence));
-                GameEventMgr.AddHandler(player, GamePlayerEvent.Linkdeath, new(PlayerAbsence));
-                GameEventMgr.AddHandler(player, PlayerInventoryEvent.ItemDropped, new(PlayerAbsence));
+                SetHandler(GamePlayerEvent.Quit);
+                SetHandler(GamePlayerEvent.StealthStateChanged);
+                SetHandler(GamePlayerEvent.Linkdeath);
+                SetHandler(PlayerInventoryEvent.ItemDropped);
             }
-            else
+
+            void SetHandler(DOLEvent e)
             {
-                GameEventMgr.RemoveHandler(player, GamePlayerEvent.Quit, new(PlayerAbsence));
-                GameEventMgr.RemoveHandler(player, GameLivingEvent.Dying, new(PlayerAbsence));
-                GameEventMgr.RemoveHandler(player, GamePlayerEvent.StealthStateChanged, new(PlayerAbsence));
-                GameEventMgr.RemoveHandler(player, GamePlayerEvent.Linkdeath, new(PlayerAbsence));
-                GameEventMgr.RemoveHandler(player, PlayerInventoryEvent.ItemDropped, new(PlayerAbsence));
+                if (activate)
+                    GameEventMgr.AddHandler(player, e, PlayerAbsence);
+                else
+                    GameEventMgr.RemoveHandler(player, e, PlayerAbsence);
             }
         }
 

@@ -273,33 +273,37 @@ namespace DOL.GS
 			GamePlayer player = source as GamePlayer;
 			if (player != null)
 			{
-				switch (MithrilBalance.BaseItemId(item.Id_nb))
-				{
-					case "respec_single":
-						{
-							player.Inventory.RemoveCountFromStack(item, 1);
-							InventoryLogging.LogInventoryAction(player, this, eInventoryActionType.Merchant, item.Template);
-							player.RespecAmountSingleSkill++;
-							player.Out.SendMessage(LanguageMgr.GetTranslation(player.Client.Account.Language, "GameTrainer.ReceiveItem.RespecSingle"), eChatType.CT_System, eChatLoc.CL_PopupWindow);
-							return true;
-						}
-					case "respec_full":
-						{
-							player.Inventory.RemoveCountFromStack(item, 1);
-							InventoryLogging.LogInventoryAction(player, this, eInventoryActionType.Merchant, item.Template);
-							player.RespecAmountAllSkill++;
-							player.Out.SendMessage(LanguageMgr.GetTranslation(player.Client.Account.Language, "GameTrainer.ReceiveItem.RespecFull", item.Name), eChatType.CT_System, eChatLoc.CL_PopupWindow);
-							return true;
-						}
-					case "respec_realm":
-						{
-							player.Inventory.RemoveCountFromStack(item, 1);
-							InventoryLogging.LogInventoryAction(player, this, eInventoryActionType.Merchant, item.Template);
-							player.RespecAmountRealmSkill++;
-							player.Out.SendMessage(LanguageMgr.GetTranslation(player.Client.Account.Language, "GameTrainer.ReceiveItem.RespecRealm"), eChatType.CT_System, eChatLoc.CL_PopupWindow);
-							return true;
-						}
-				}
+                string id = MithrilBalance.BaseItemId(item.Id_nb);
+                if (id is "respec_single" or "respec_full" or "respec_realm")
+                {
+                    if (!player.CanAcceptRespecStone(id))
+                    {
+                        player.Out.SendMessage("Use a respec of this type before turning in another stone.", eChatType.CT_System, eChatLoc.CL_PopupWindow);
+                        return false;
+                    }
+                    if (!player.Inventory.RemoveCountFromStack(item, 1))
+                        return false;
+
+                    InventoryLogging.LogInventoryAction(player, this, eInventoryActionType.Merchant, item.Template);
+                    string key;
+                    switch (id)
+                    {
+                        case "respec_single":
+                            player.RespecAmountSingleSkill++;
+                            key = "GameTrainer.ReceiveItem.RespecSingle";
+                            break;
+                        case "respec_full":
+                            player.RespecAmountAllSkill++;
+                            key = "GameTrainer.ReceiveItem.RespecFull";
+                            break;
+                        default:
+                            player.RespecAmountRealmSkill++;
+                            key = "GameTrainer.ReceiveItem.RespecRealm";
+                            break;
+                    }
+                    player.Out.SendMessage(LanguageMgr.GetTranslation(player.Client.Account.Language, key, item.Name), eChatType.CT_System, eChatLoc.CL_PopupWindow);
+                    return true;
+                }
 			}
 			return base.ReceiveItem(source, item);
 		}

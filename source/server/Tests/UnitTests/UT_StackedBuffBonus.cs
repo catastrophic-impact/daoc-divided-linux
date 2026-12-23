@@ -166,6 +166,56 @@ namespace DOL.UnitTests
             GameServer.LoadTestDouble(_previous);
         }
 
+        [TestCase(74028)] // Soul Bolstering Song
+        [TestCase(77683)] // Hymn of Soul Protection
+        [TestCase(79021)] // Elemental Shield
+        public void PermanentRealmResistsSurviveTheDurationMarkerAndSaveForRelog(int id)
+        {
+            var effect = AddMagicResists(id, ushort.MaxValue);
+            int applied = _player.BaseBuffBonusCategory[eProperty.Resist_Body];
+            Assert.That(applied, Is.Positive);
+            SetTime(_now + (ushort.MaxValue + 60L) * 1000);
+            TickEffectsInStore();
+            Assert.That(Listed(effect) && effect.IsActive, Is.True);
+            Assert.That(_player.BaseBuffBonusCategory[eProperty.Resist_Body], Is.EqualTo(applied));
+            Assert.That(effect.GetRemainingTimeForClient(), Is.Zero, "no countdown");
+            DbPlayerXEffect saved = effect.GetSavedEffect();
+            Assert.That(saved.Duration, Is.EqualTo(ushort.MaxValue * 1000), "relogin uses the spell duration marker");
+            effect.End();
+            _player.effectListComponent.BeginTick();
+            Assert.That(_player.BaseBuffBonusCategory[eProperty.Resist_Body], Is.Zero, "can still be cancelled");
+            var restored = AddMagicResists(id, saved.Duration / 1000);
+            Assert.That(restored.ExpireTick, Is.EqualTo(long.MaxValue));
+            Assert.That(_player.BaseBuffBonusCategory[eProperty.Resist_Body], Is.EqualTo(applied));
+        }
+
+        [TestCase(1092)]  // timed item version of Elemental Shield
+        [TestCase(74028)] // old or explicitly timed world
+        public void TimedMagicResistsStillExpire(int id)
+        {
+            var effect = AddMagicResists(id, 1200);
+            Assert.That(effect.GetRemainingTimeForClient(), Is.Positive);
+            SetTime(effect.ExpireTick + 1000);
+            TickEffectsInStore();
+            Assert.That(Listed(effect), Is.False);
+            Assert.That(_player.BaseBuffBonusCategory[eProperty.Resist_Body], Is.Zero);
+        }
+
+        private ECSGameSpellEffect AddMagicResists(int id, int seconds)
+        {
+            Spell spell = new(new DbSpell
+            {
+                SpellID = id, Type = "AllMagicResistsBuff", Name = "Magic resists", Target = "Realm",
+                Range = 1500, Value = 12, Duration = seconds, Icon = 3654, ClientEffect = 3654
+            }, 46);
+            var handler = new AllMagicResistsBuff(_player, spell, Line(_player));
+            var effect = handler.CreateECSEffect(new(_player, spell.Duration, 1, handler));
+            _created.Add(effect);
+            _player.effectListComponent.BeginTick();
+            Assert.That(Listed(effect), Is.True);
+            return effect;
+        }
+
         // Paladin chants and Minstrel songs, as in the class line data.
         // 1084 Chant of Resilience: BaseBuff EnduranceRegenerationAmount +4 (the owner's -4 lines).
         // 1037 Crusader's Protection: a chant, so OtherBuff ArmorFactor +99 (the owner's -99 lines).
@@ -441,12 +491,20 @@ namespace DOL.UnitTests
         private static double BuffEffectiveness(SpellHandler handler) =>
             (double)typeof(SpellHandler).GetMethod("CalculateBuffDebuffEffectiveness", Hidden).Invoke(handler, null);
 
+        private void EnsureCalculators()
+        {
+            if (_calculators != null)
+                return;
+
+            _calculators = Calculators.ToArray();
+            GameLiving.LoadCalculators();
+        }
+
         // A trained specialization, as the trainer leaves it: GamePlayer.GetModifiedSpecLevel reads it, and through
         // GetModified the server's own property calculators (loaded here as at server start, restored in TearDown).
         private void GiveSpec(GamePlayer player, string spec, int level)
         {
-            _calculators ??= Calculators.ToArray();
-            GameLiving.LoadCalculators();
+            EnsureCalculators();
             Field(typeof(GamePlayer), player, "_specializationLock", new System.Threading.Lock());
             Field(typeof(GamePlayer), player, "m_specialization", new Dictionary<string, Specialization> { [spec] = new Specialization(spec, spec, 0) { Level = level } });
         }
@@ -488,6 +546,7 @@ namespace DOL.UnitTests
 
         private int EnduranceRegen(bool sitting)
         {
+            EnsureCalculators(); // MaxEndurance also needs the real calculators when this fixture runs alone.
             _player.Sitting = sitting;
             int regen = new EnduranceRegenerationAmountCalculator().CalcValue(_player, eProperty.EnduranceRegenerationAmount);
             _player.Sitting = false;

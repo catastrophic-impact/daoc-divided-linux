@@ -371,34 +371,6 @@ namespace DOL.GS
         public const int ResetQuietMilliseconds = 8_000;
 
         /// <summary>
-        /// Princes Ba'alorien and Asmoien in Darkness Falls devour pets near them and heal by the pet's health. They ate
-        /// every pet within 2,000 units on every brain turn, so a raid with pet classes could never wound them
-        /// (Asmoien skipped at 100% with raiders beside him, 2026-10-15). Mechanic change (owner, 2026-10-14: change
-        /// mechanics rather than health): one pet every five seconds, the nearest; the heal per pet is unchanged.
-        /// </summary>
-        public const int PetDevourIntervalMilliseconds = 5_000;
-
-        /// <summary>
-        /// What the princes devour: a summoned pet, of a real player or of a bot (alive, its brain a controlled brain), never a
-        /// bot itself. A bot's own brain (BotBrain) is a controlled brain too, so the plain "Brain is IControlledBrain" test
-        /// ate companion bots and autonomous gamebots and healed the prince by each one (a dead bot every five seconds in a
-        /// bot raid; found 2026-11-06 by the Albion lore check).
-        /// </summary>
-        public static bool IsDevourablePet(GameNPC npc) =>
-            npc != null && npc is not GameBot && npc.IsAlive && npc.Brain is DOL.AI.Brain.IControlledBrain;
-
-        /// <summary>The pet a prince devours next: the nearest devourable pet among <paramref name="candidates"/>, or null.</summary>
-        public static GameNPC NearestDevourablePet(GameObject prince, System.Collections.Generic.IEnumerable<GameNPC> candidates)
-        {
-            GameNPC pet = null;
-            if (prince == null || candidates == null) return null;
-            foreach (GameNPC candidate in candidates)
-                if (IsDevourablePet(candidate) && (pet == null || prince.GetDistanceTo(candidate) < prince.GetDistanceTo(pet)))
-                    pet = candidate;
-            return pet;
-        }
-
-        /// <summary>
         /// The size of the force a boss kill notice reports: the real players and the gamebots around the body. The notices
         /// counted real players only, so a bot raid's kill read "slain by a force of 0 warriors" (dragon-fight M4).
         /// </summary>

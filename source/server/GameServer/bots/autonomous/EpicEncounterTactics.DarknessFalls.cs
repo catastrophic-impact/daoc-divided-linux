@@ -5,20 +5,15 @@ using System.Numerics;
 namespace DOL.GS
 {
     /// <summary>
-    /// Darkness Falls encounter rules: the pet-eating princes (wave 2, 1.2) and the parts of Legion's fight the bots play
-    /// (wave 3, 1.2): no bladeturn near him, the wounded step out of his reach, and his throw to the platform takes bots
-    /// too (they come back down by the recovery's recall). These are rules for named encounters, not a Darkness Falls raid
-    /// AI: Legion's platform positions, a walked way down from the platform and add-wave assignments are not built.
+    /// Encounter tactics for the high lords and Legion. Wounded raiders back away from Legion, avoid
+    /// bladeturn while he fights and use the recovery recall after a platform throw. The two princes
+    /// now use normal pet combat. Platform positioning and add assignments remain separate work.
     /// </summary>
     public static partial class EpicEncounterTactics
     {
         [DungeonRules]
         private static IEnumerable<DungeonRule> DarknessFallsRules() =>
         [
-            new(nameof(PrinceAsmoien), [nameof(PrinceAsmoien), nameof(PrinceBaalorien)], PrincesEatPets)
-            {
-                Summary = "A raider with a pet keeps it 2,400 away from the princes (they eat pets to heal).",
-            },
             new("Legion", ["Legion"], LegionWounded)
             {
                 Summary = "A wounded raider (under 35%) who isn't his target steps out of his 1,400 reach until it is healed " +
@@ -89,44 +84,14 @@ namespace DOL.GS
             return BladeturnFeedsLegion(caster, legion);
         }
 
-        /// <summary>Princes Asmoien and Ba'alorien eat the nearest summoned pet within 2,000 every 5 s and heal by its
-        /// health; a raider with a pet keeps it (it follows its owner) this far away.</summary>
-        public const int PrincePetSafeDistance = 2_400;
-
-        /// <summary>The raider's own summoned pet that a prince would eat, or null.</summary>
-        public static GameNPC PetOf(GameLiving raider) =>
-            raider?.ControlledBrain?.Body is GameNPC pet && EpicEncounterMechanics.IsDevourablePet(pet) ? pet : null;
-
-        /// <summary>
-        /// A raider whose pet a prince would eat (and heal by) stays out of the fight with it: it drops the prince, calls its
-        /// pet off (TryHandle) and waits 2,400 away, so the pet that follows it is out of his 2,000 reach. Raiders without a
-        /// pet fight on. (Only real summoned pets are eaten, never a bot: EpicEncounterMechanics.IsDevourablePet.)
-        /// Since the DF raid wave a class whose pet is optional releases it first (ReleasePetForPrince) and fights on, and a
-        /// necromancer or animist stands off whether or not its pet or turret is up (an animist without one would plant
-        /// one beside him: <see cref="PetIsTheFight"/>).
-        /// </summary>
-        private static Advice? PrincesEatPets(RuleContext c) =>
-            PrincePetAdvice(At(c.Raider), c.Target, PetOf(c.Raider) != null || PetIsTheFight(c.ClassId));
-
-        public static Advice? PrincePetAdvice(Vector3 raider, GameNPC prince, bool hasPet)
-        {
-            if (!hasPet) return null;
-            return new Advice(BotAction.StandOff, prince,
-                Flat(raider, At(prince)) < PrincePetSafeDistance - 100 ? PointAway(raider, At(prince), PrincePetSafeDistance) : null,
-                "prince-pets: he eats pets and heals by them; keep yours out of his reach");
-        }
-
-
-        // ==== Darkness Falls raid AI (1.2, "DF raid" wave): the high lords, Oro's copies, the princes' pets ============
+        // ==== Darkness Falls raid AI (1.2, "DF raid" wave): the high lords and Oro's copies ==========================
         //
         // Period sources (2002-2003): an IGN DAoC board guide of April 2003 ("High Lord A ... has two illusionary duplicates
         // of himself, which deal damage ... but do not drop items"; "High Lord Baln ... uses a Point Blank Area of Effect
         // attack sometimes"; "High Lord Saeor ... regaining life whenever they kill a player, making them the most difficult
         // of the four high lords"); Allakhazam's High Lord Oro page ("all three Oros will come", "tanks each engage one",
-        // "a PBAE powertap ... be sure your Healers are a bit away") and Prince Ba'alorien page ("Do not pet this mob");
-        // the Prima eGuide's room key (each high lord's lair has its Dukes and Earls beside it). The scripts already play
-        // those mechanics; these rules teach the bots to play them, nothing is weakened. Autonomous gamebots only
-        // (TryHandle); companion bots and real players are untouched. Tests only: not seen in game yet.
+        // "a PBAE powertap ... be sure your Healers are a bit away") and the Prima eGuide's room key.
+        // These rules apply to autonomous gamebots through TryHandle.
 
         [DungeonRules]
         private static IEnumerable<DungeonRule> DarknessFallsRaidRules() =>
@@ -156,12 +121,6 @@ namespace DOL.GS
                           "Inquisitor Famuel, Mutilator Konapher, Marquis Haurian: within 3,000 of his home) are cleared, " +
                           "again if they respawn, so none comes into his fight.",
                 ClearFirstOf = AntechamberClearsFirst,
-            },
-            new(nameof(PrinceAsmoien), [nameof(PrinceAsmoien), nameof(PrinceBaalorien)], null)
-            {
-                Summary = "Pet classes whose pet is optional (druids, hunters, charmers, casters) release it and fight on; no " +
-                          "bot summons a pet or plants a turret within 3,000 of a fighting prince.",
-                Act = ReleasePetForPrince,
             },
         ];
 
@@ -299,72 +258,6 @@ namespace DOL.GS
             if (legion == null || legion.InCombat) return null;
             return Vector3.Distance(At(npc), new Vector3(legion.SpawnPoint.X, legion.SpawnPoint.Y, legion.SpawnPoint.Z)) <= AntechamberRadius
                 ? legion : null;
-        }
-
-        // ---- the pet-eating princes: no pet near them ----------------------------------------------------------------
-
-        /// <summary>No bot summons a pet or plants a turret within this of a devouring prince in combat (his reach, 2,000,
-        /// plus a pet's walk to its owner's target).</summary>
-        public const int PrinceSummonGuardRadius = 3_000;
-
-        /// <summary>The classes whose pet is their fight (a necromancer's shade, an animist's turrets): they stand off
-        /// (<see cref="PrincePetAdvice"/>); every other class releases its pet and fights the prince without it.</summary>
-        public static bool PetIsTheFight(int classId) =>
-            (eCharacterClass)classId is eCharacterClass.Necromancer or eCharacterClass.Animist;
-
-        private static readonly HashSet<eSpellType> PetSummons =
-        [
-            eSpellType.SummonTheurgistPet, eSpellType.SummonAnimistPet, eSpellType.SummonAnimistFnF, eSpellType.SummonAnimistFnFCustom,
-            eSpellType.SummonAnimistAmbusher, eSpellType.SummonSpiritFighter, eSpellType.SummonHunterPet, eSpellType.SummonUnderhill,
-            eSpellType.SummonDruidPet, eSpellType.SummonSimulacrum, eSpellType.SummonNecroPet, eSpellType.SummonCommander,
-            eSpellType.SummonMinion, eSpellType.Summon, eSpellType.SummonElemental, eSpellType.Charm,
-        ];
-
-        /// <summary>The spell gives its caster a pet or a turret (what the princes eat).</summary>
-        public static bool IsPetSummon(Spell spell) => spell != null && PetSummons.Contains(spell.SpellType);
-
-        private static GameNPC[] _princes = [];
-        private static long _princesLookedUp = long.MinValue;
-
-        private static GameNPC[] LivePrinces(long now)
-        {
-            if (now - _princesLookedUp < 5_000 && now >= _princesLookedUp) return _princes;
-            _princesLookedUp = now;
-            _princes = WorldMgr.GetRegion(DarknessFallsRegion)?.Objects.OfType<GameNPC>()
-                .Where(n => n is PrinceAsmoien or PrinceBaalorien && Present(n)).ToArray() ?? [];
-            return _princes;
-        }
-
-        /// <summary>Whether this summon would feed a prince (pure): a pet or turret summon while a prince who fights stands
-        /// within <see cref="PrinceSummonGuardRadius"/> of the caster or of its target.</summary>
-        public static bool SummonFeeds(bool isPetSummon, IEnumerable<(Vector3 At, bool Fighting)> princes, Vector3 caster, Vector3? target) =>
-            isPetSummon && princes != null && princes.Any(p => p.Fighting &&
-                (Flat(p.At, caster) <= PrinceSummonGuardRadius || target is Vector3 t && Flat(p.At, t) <= PrinceSummonGuardRadius));
-
-        /// <summary>
-        /// GameBot.CastSpell's final gate: an autonomous gamebot (not one in a real player's group) doesn't summon a pet or
-        /// plant a turret near a fighting prince of Darkness Falls (owner's PC, 2026-11-14: 87 animist turrets went up in
-        /// the 15 minutes of Prince Asmoien's fight, each one eaten within 5 s and healing him by its health; the fight
-        /// took 18.5 minutes). Companion bots and real players summon as their player decides.
-        /// </summary>
-        public static bool SummonFeedsPrince(GameBot bot, Spell spell)
-        {
-            if (bot == null || !IsPetSummon(spell) || bot.CurrentRegionID != DarknessFallsRegion || !bot.IsAutonomousWorldBot ||
-                bot.IsPlayerLedGroup) return false;
-            GameNPC[] princes;
-            try { princes = LivePrinces(GameLoop.GameLoopTime); }
-            catch (System.Exception) { return false; }
-            Vector3? target = bot.TargetObject is GameObject t && t.CurrentRegionID == bot.CurrentRegionID ? At(t) : null;
-            return SummonFeeds(true, princes.Where(p => p.CurrentRegionID == bot.CurrentRegionID).Select(p => (At(p), p.InCombat)),
-                At(bot), target);
-        }
-
-        /// <summary>A bot on a prince whose pet is optional releases it (it would be eaten and heal him); the summon gate
-        /// keeps it from summoning another while he fights.</summary>
-        private static void ReleasePetForPrince(GameBot bot, GameNPC prince, IReadOnlyList<GameNPC> live)
-        {
-            if (bot == null || PetIsTheFight(bot.CharacterClass?.ID ?? 0) || PetOf(bot) == null) return;
-            bot.CommandNpcRelease();
         }
     }
 }

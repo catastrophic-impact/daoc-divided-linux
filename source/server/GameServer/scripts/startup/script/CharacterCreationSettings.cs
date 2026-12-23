@@ -134,8 +134,8 @@ namespace DOL.GS.GameEvents
 			}
 
 
-			// Default 2 Respec Realm Skill
-			ch.RespecAmountRealmSkill += 2;
+			// New characters can hold one realm respec. Leave existing balances intact.
+			ch.RespecAmountRealmSkill = 1;
 		}
 	}
 }

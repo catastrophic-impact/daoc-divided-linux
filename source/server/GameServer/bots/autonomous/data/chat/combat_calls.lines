@@ -581,15 +581,6 @@ sphere first! melee hold back
 nukes and arrows on the sphere
 
 @kind combat
-@topic mech_prince_pets
-@who *
-@needs in_player_group
-pets away from {boss}, he eats em
-back off with the pets, {boss} heals off them
-no pets near {boss} pls
-park ur pet, the prince eats it
-
-@kind combat
 @topic mech_adds_first
 @who *
 @needs in_player_group

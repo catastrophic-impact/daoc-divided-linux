@@ -18,7 +18,7 @@ namespace DOL.GS
             new("Abermenai", "Dun Abermenai", 253, 15, 19),
             new("Thidranki", "Thidranki Faste", 252, 20, 24),
             new("Murdaigean", "Dun Murdaigean", 251, 25, 29),
-            new("Caledonia", "Caer Caledon", 250, 30, 35),
+            new("Caledonia", "Caer Caledon", 250, 30, 34),
         };
 
         public static int Count => Period.Length;

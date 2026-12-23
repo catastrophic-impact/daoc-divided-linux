@@ -25,5 +25,12 @@
    "UPDATE \"Keep\" SET \"Name\" = 'Dun Scathaig', \"Region\" = 163, \"X\" = 448113, \"Y\" = 666495, \"Z\" = 6720, \"Heading\" = 180, \"Realm\" = 3, \"Level\" = 4, \"ClaimedGuildName\" = '', \"AlbionDifficultyLevel\" = 5, \"MidgardDifficultyLevel\" = 5, \"HiberniaDifficultyLevel\" = 1, \"OriginalRealm\" = 3, \"KeepType\" = 6, \"BaseLevel\" = 50, \"SkinType\" = 0, \"CreateInfo\" = '' WHERE KeepID = 105 AND Region <> 163",
    "UPDATE \"Keep\" SET \"Name\" = 'Dun Ailinne', \"Region\" = 163, \"X\" = 411649, \"Y\" = 607907, \"Z\" = 8496, \"Heading\" = 0, \"Realm\" = 3, \"Level\" = 4, \"ClaimedGuildName\" = '', \"AlbionDifficultyLevel\" = 5, \"MidgardDifficultyLevel\" = 5, \"HiberniaDifficultyLevel\" = 1, \"OriginalRealm\" = 3, \"KeepType\" = 7, \"BaseLevel\" = 50, \"SkinType\" = 0, \"CreateInfo\" = '' WHERE KeepID = 106 AND Region <> 163"
   ]
+ },
+ {
+  "Name": "dr687-throne-rooms-closed-by-old-disabled-expansions",
+  "Note": "disabled_expansions still '3;4;5;6' from before DR-dev-0.1g: Catacombs, Darkness Rising and the throne rooms stayed closed",
+  "Sql": [
+   "UPDATE \"ServerProperty\" SET \"Value\" = '5;6', \"Description\" = 'Disabled expansions by Regions.Expansion (0 classic, 1 Shrouded Isles, 2 Atlantis, 3 Catacombs, 4 Darkness Rising). Catacombs and Darkness Rising were opened 2026-11-09.' WHERE \"Key\" = 'disabled_expansions' AND \"Value\" = '3;4;5;6'"
+  ]
  }
 ]

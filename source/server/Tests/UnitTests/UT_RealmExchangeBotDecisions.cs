@@ -27,6 +27,12 @@ namespace DOL.UnitTests
             public override int EffectiveLevel => Level;
             public override eRealm Realm { get; set; }
             public override ICharacterClass CharacterClass => new ClassEnchanter();
+            public int SpecReads { get; private set; }
+            public override IList<Specialization> GetSpecList()
+            {
+                SpecReads++;
+                return Array.Empty<Specialization>();
+            }
             public override void RefreshItemBonuses() { }
         }
 
@@ -284,6 +290,39 @@ namespace DOL.UnitTests
                 Assert.That(rolls, Has.All.InRange(minimum, maximum));
                 Assert.That(rolls.Distinct().Count(), Is.GreaterThan(1));
             });
+        }
+
+        [Test]
+        public void ExchangePurchasesReadOneProfilePerScanAndRecheckAfterEquipping()
+        {
+            DecisionBot bot = Bot();
+            GivePersistentRecord(bot, true);
+            const eInventorySlot slot = eInventorySlot.LegsArmor;
+            for (int i = 0; i < 16; i++)
+                AddMarketItem(GameInventoryItem.Create(Item("cloth", 5 + i, 90, (int)slot, 100, i + 1)),
+                    "player", (int)eInventorySlot.Consignment_First + i, 100 + i);
+
+            int reads = bot.SpecReads;
+            var purchase = AutonomousBotEconomy.FindBestUsefulExchangePurchase(bot);
+            Assert.That(purchase.Item, Is.SameAs(_marketItems.Last()));
+            Assert.That(purchase.EquipSlot, Is.EqualTo(slot));
+            Assert.That(bot.SpecReads - reads, Is.EqualTo(1), "one profile for all usable offers");
+
+            Assert.That(bot.Inventory.AddItem(slot, GameInventoryItem.Create(Item("better cloth", 20, 99,
+                (int)slot, 100, 30))), Is.True);
+            reads = bot.SpecReads;
+            Assert.That(AutonomousBotEconomy.FindBestUsefulExchangePurchase(bot), Is.Null);
+            Assert.That(bot.SpecReads - reads, Is.EqualTo(1), "a fresh profile for the next scan");
+        }
+
+        [Test]
+        public void EmptyExchangeSkipsProfileConstruction()
+        {
+            DecisionBot bot = Bot();
+            GivePersistentRecord(bot, true);
+            int reads = bot.SpecReads;
+            Assert.That(AutonomousBotEconomy.FindBestUsefulExchangePurchase(bot), Is.Null);
+            Assert.That(bot.SpecReads, Is.EqualTo(reads));
         }
 
         [Test]

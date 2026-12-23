@@ -13,7 +13,7 @@ namespace DOL.GS.Tests
 {
     /// <summary>
     /// 1.2 polish of the playful features (owner, 2026-11-15): the jokes from after October 2003 are cut, Trials of Atlantis
-    /// and Catacombs are rumours only, Caledonia's quests follow its 30-35 bracket, and the rough edges the inventory found
+    /// and Catacombs are rumours only, Caledonia's quests follow its 30-34 bracket, and the rough edges the inventory found
     /// (a raid named for its boss, holidays, roleplayer words, the GM's Leeroy "now", /lstest list, "tonight" at any hour).
     /// Tests only: none of this has been seen on the owner's PC.
     /// </summary>

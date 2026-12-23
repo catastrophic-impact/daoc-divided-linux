@@ -267,6 +267,60 @@ namespace DOL.GS
             "Princess Nahemah",
         };
 
+        // DR-670. The imported lists are keyed by name, so the same rows are used by actual
+        // Labyrinth mobs. Apply the DF rule at roll time and only to these common spawns.
+        private static readonly HashSet<string> CommonDarknessFallsMobs = new(StringComparer.OrdinalIgnoreCase)
+        {
+            "chaosian", "chthonian crawler", "essence shredder", "mahr",
+            "naburite drinker", "nightmare", "succubus", "umbrood warrior"
+        };
+
+        private sealed class DarknessFallsGear
+        {
+            private readonly List<(DbItemTemplate Item, int Weight)> _eligible = [];
+            private int _weight;
+
+            // Called after realm/armor filtering. Leave seals, the original 15% rows, fixed items
+            // and timed XP items alone. Only the configured bonus generator can award a Mythirian.
+            public bool Collect(DbLootTemplate row, DbItemTemplate item)
+            {
+                if (item.Item_Type == (int)eInventorySlot.Mythical)
+                    return true;
+
+                if (row.Chance is <= 0 or >= 100)
+                    return false;
+
+                // The chaosian import was folded into its own table at the 1% floor.
+                string table = row.TemplateName;
+                if (!string.Equals(table, "official drops 293d1fbdd3", StringComparison.OrdinalIgnoreCase) &&
+                    !string.Equals(table, "official drops armor 7eb33420c8", StringComparison.OrdinalIgnoreCase) &&
+                    !(row.Chance == 1 && string.Equals(table, "chaosian", StringComparison.OrdinalIgnoreCase)))
+                    return false;
+
+                _eligible.Add((item, row.Chance));
+                _weight += row.Chance;
+                return true;
+            }
+
+            public void Roll(LootList loot)
+            {
+                // One 20% roll per kill, retaining the relative weights of eligible entries.
+                if (_weight == 0 || !Util.Chance(20))
+                    return;
+
+                int roll = Util.Random(1, _weight);
+                foreach (var entry in _eligible)
+                {
+                    roll -= entry.Weight;
+                    if (roll <= 0)
+                    {
+                        loot.ReserveRandomDrop(entry.Item);
+                        return;
+                    }
+                }
+            }
+        }
+
         public override LootList GenerateLoot(GameNPC mob, GameObject killer)
         {
             LootList loot = base.GenerateLoot(mob, killer);
@@ -285,6 +339,8 @@ namespace DOL.GS
 
                 if (lootOwner != null)
                 {
+                    DarknessFallsGear gear = mob.CurrentRegionID == AutonomousDarknessFallsPolicy.RegionId &&
+                        CommonDarknessFallsMobs.Contains(mob.Name) ? new DarknessFallsGear() : null;
                     List<DbMobXLootTemplate> killedMobXLootTemplates = null;
 
                     // Graveen: we first privilegiate the loottemplate named 'templateid' if it exists	
@@ -329,6 +385,9 @@ namespace DOL.GS
 
                                     if (CanReceiveRealmDrop(lootOwner, drop))
                                     {
+                                        if (gear?.Collect(lootTemplate, drop) == true)
+                                            continue;
+
                                         if (lootTemplate.Chance < 0 && player != null && !LootSimulator.IsSimulating) // a simulation never moves the XP item timer
                                         {
                                             timedDrops.Add(lootTemplate);
@@ -385,7 +444,7 @@ namespace DOL.GS
                             }
                             List<DbLootTemplate> lootTemplatesToDrop = new List<DbLootTemplate>();
                             loot = GenerateLootFromMobXLootTemplates(mobXLootTemplate, templateName, lootTemplatesToDrop, loot,
-                                lootOwner);
+                                lootOwner, gear);
 
                             if (lootTemplatesToDrop != null)
                             {
@@ -412,6 +471,8 @@ namespace DOL.GS
 
                         ReportXpItemTimer(player, tmp, dropChan);
                     }
+
+                    gear?.Roll(loot);
                 }
             }
             catch (Exception ex)
@@ -537,7 +598,7 @@ namespace DOL.GS
         /// <param name="player">Player used to determine realm</param>
         /// <returns>lootList (for readability)</returns>
         private LootList GenerateLootFromMobXLootTemplates(DbMobXLootTemplate mobXLootTemplates, string templateName,
-            List<DbLootTemplate> lootTemplates, LootList lootList, GameLiving lootOwner)
+            List<DbLootTemplate> lootTemplates, LootList lootList, GameLiving lootOwner, DarknessFallsGear gear)
         {
             if (mobXLootTemplates == null || lootTemplates == null || lootOwner == null)
                 return lootList;
@@ -559,7 +620,11 @@ namespace DOL.GS
 
                     if (CanReceiveRealmDrop(lootOwner, drop))
                     {
-                        if (lootTemplate.Chance == 100)
+                        if (gear?.Collect(lootTemplate, drop) == true)
+                        {
+                            lootList.DropCount = Math.Max(lootList.DropCount, mobXLootTemplates.DropCount);
+                        }
+                        else if (lootTemplate.Chance == 100)
                         {
                             // Added support for specifying drop count in LootTemplate rather than relying on MobXLootTemplate DropCount
                             if (lootTemplate.Count > 0)

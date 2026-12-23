@@ -10,7 +10,7 @@
   "renegades",
   "arawn"
  ],
- "summary": "The last and hardest of the proving fields, an old wild country of walking trees around Caer Caledon, where Arawn's people keep the hills (30-35).",
+ "summary": "The last and hardest of the proving fields, an old wild country of walking trees around Caer Caledon, where Arawn's people keep the hills (30-34).",
  "facts": [
   {
    "text": "Caledon is the battleground for levels 30 to 35 (region 250); level is the only limit in Offline DAoC.",
@@ -79,7 +79,7 @@
   }
  ],
  "story": "Caledonia is the last of the fields, and the realms send their young there when they are nearly ready for the frontier.\n\nThe name is the one Rome gave the wild north, and Albion has kept it. Albion's chroniclers say Arthur fought his seventh battle in the wood of Celidon and raised Caer Caledon after it. Albion's older tellers go further back, to the battle of the trees, when Gwydion sang the wood awake to fight the host of Arawn; the grovewood, slow and rooted and angry, are those trees, still standing in their ranks. Hibernia says the painted people who held Caledonia before Rome came were cousins of the west, and that the caer was a dun before Albion renamed it. Midgard's skalds call it the grey country, and teach their young never to cut green wood there.\n\nArawn's people still keep the hills of the west and north: warriors along the western ridges, shamanesses at the old barrows, headhunters in the far north. Skulking ghouls dig at the barrows and timber cats hunt between the trees. Caer Caledon itself is held by the strongest renegades of the four fields, soldiers of every realm's training under a chieftess who has taken its name, and its walls reach a long way.\n\nEvery soldier who leaves Caledonia goes on to the frontier, and none of them is ever let back in.",
- "legend": "Caledonia is the 30-35 battleground, the last before the frontier. Caer Caledon in the middle is the hardest renegade keep of the four: armsmen, armswomen, huscarls, wizards, a runemaster, a hunter and a ranger, all level 38, under Renegade Chieftess Caledon at 45, and the casters and archers have long aggro range, so you get shot well before you reach the walls. Bring a full group, siege gear from the Siege Masters at your portal keep and healers who can keep up. The Arawnite warriors line the western hills and their headhunters sit in the far north; grovewood, timber cats and skulking ghouls are everywhere and aggro. There is a Void Merchant at the Albion portal keep. Players call it Cale and say the renegades there are tougher than real players.",
+ "legend": "Caledonia is the 30-34 battleground, the last before the frontier. Caer Caledon in the middle is the hardest renegade keep of the four: armsmen, armswomen, huscarls, wizards, a runemaster, a hunter and a ranger, all level 38, under Renegade Chieftess Caledon at 45, and the casters and archers have long aggro range, so you get shot well before you reach the walls. Bring a full group, siege gear from the Siege Masters at your portal keep and healers who can keep up. The Arawnite warriors line the western hills and their headhunters sit in the far north; grovewood, timber cats and skulking ghouls are everywhere and aggro. There is a Void Merchant at the Albion portal keep. Players call it Cale and say the renegades there are tougher than real players.",
  "atmosphere": {
   "firstEntry": [
    "Grey hills and old woods. The trees stand in ranks.",
@@ -159,7 +159,7 @@
    "[heard|word is] the hibs say caer caledon was a dun before the albs renamed it"
   ],
   "tell": [
-   "caledonia? the 30-35 bg, [last one before the frontier|the last bg]. caer caledon in the middle",
+   "caledonia? the 30-34 bg, [last one before the frontier|the last bg]. caer caledon in the middle",
    "is cale hard? the keep is. renegades at 38, the chieftess at 45, and their casters [hit from far off|have long range]",
    "whats in caledonia? grovewood, timber cats, skulking ghouls, and arawnites in the west and north hills",
    "who holds caer caledon? [renegades|the renegade chieftess caledon], deserters from all three realms",

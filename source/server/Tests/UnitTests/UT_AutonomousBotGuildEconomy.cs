@@ -63,7 +63,7 @@ namespace DOL.GS.Tests
 
         [TestCase(2, 6)]
         [TestCase(25, 100)]
-        [TestCase(50, 250)]
+        [TestCase(50, 253)]
         [TestCase(0, 0)]
         public void MeritForLevel_MatchesGuildEvents(int level, int expected)
         {
@@ -119,9 +119,26 @@ namespace DOL.GS.Tests
         private sealed class Member : GamePlayer
         {
             private Member() : base(null, null) { }
+            public override int MLLevel { get; set; }
             public override int RealmLevel { get; set; }
             public override bool IsEligibleToGiveMeritPoints { get; set; }
             public override IPacketLib Out => new BotDummyPacketLib();
+        }
+
+        [TestCase(1, 20)]
+        [TestCase(5, 100)]
+        [TestCase(10, 200)]
+        public void MasterLevelMeritRequiresEligibility(int level, int expected)
+        {
+            var player = (Member)RuntimeHelpers.GetUninitializedObject(typeof(Member));
+            player.ObjectState = GameObject.eObjectState.Inactive;
+            player.Guild = TestGuild("trials", false, 0);
+            player.MLLevel = level;
+            GuildEventHandler.MasterLevelUp(player);
+            Assert.That(player.Guild.MeritPoints, Is.Zero);
+            player.IsEligibleToGiveMeritPoints = true;
+            GuildEventHandler.MasterLevelUp(player);
+            Assert.That(player.Guild.MeritPoints, Is.EqualTo(expected));
         }
 
         [Test]
@@ -218,10 +235,10 @@ namespace DOL.GS.Tests
         {
             Guild guild = TestGuild("player", true, 10);
             Assert.That(Economy.AwardMerit(guild, Economy.MeritForLevels(49, 50) + Economy.MeritForRealmLevels(49, 50)), Is.True);
-            Assert.That(guild.MeritPoints, Is.EqualTo(250 + 75));
+            Assert.That(guild.MeritPoints, Is.EqualTo(253 + 75));
             Assert.That(Economy.AwardMerit(guild, 0), Is.False);
             Assert.That(Economy.AwardMerit(null, 10), Is.False);
-            Assert.That(guild.MeritPoints, Is.EqualTo(325));
+            Assert.That(guild.MeritPoints, Is.EqualTo(328));
         }
 
         [Test]

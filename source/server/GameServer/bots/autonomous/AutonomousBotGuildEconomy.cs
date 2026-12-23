@@ -46,7 +46,7 @@ public static class AutonomousBotGuildEconomy
     }
 
     /// <summary>Merit points for reaching a level (GuildEvents.LevelUp's formula).</summary>
-    public static int MeritForLevel(int level) => level <= 0 ? 0 : (int)(level * (3.0 + level / 25.0));
+    public static int MeritForLevel(int level) => GuildEventHandler.MeritForLevel(level);
 
     /// <summary>Merit points for going from one level to another, one award per level gained.</summary>
     public static long MeritForLevels(int fromLevel, int toLevel)

@@ -457,22 +457,14 @@ namespace DOL.UnitTests
             finally { DOL.GS.ServerProperties.Properties.EPIC_COMPANIONS_STAY_WHEN_THROWN = before; }
         }
 
-        [Test]
-        public void ThePrincesDevourPetsNotBots()
+        [TestCase(typeof(PrinceAsmoien))]
+        [TestCase(typeof(PrinceBaalorien))]
+        public void PrincesRetainHealthAndResistances(Type boss)
         {
-            var prince = Npc<Orb>(10_000, 10_000, 1_000);
-            var companion = Npc<Bot>(10_100, 10_000, 1_000);                    // nearest, with a bot's brain
-            typeof(GameNPC).GetField("m_ownBrain", Hidden)!.SetValue(companion, RuntimeHelpers.GetUninitializedObject(typeof(BotBrain)));
-            Assert.That(companion.Brain, Is.InstanceOf<IControlledBrain>(), "a bot's brain is a controlled brain: the old test matched it");
-            var pet = Npc<Orb>(10_600, 10_000, 1_000);
-            typeof(GameNPC).GetField("m_ownBrain", Hidden)!.SetValue(pet, RuntimeHelpers.GetUninitializedObject(typeof(ControlledMobBrain)));
-            var mob = Npc<Orb>(10_050, 10_000, 1_000);
-            Assert.That(EpicEncounterMechanics.IsDevourablePet(companion), Is.False);
-            Assert.That(EpicEncounterMechanics.IsDevourablePet(mob), Is.False);
-            Assert.That(EpicEncounterMechanics.IsDevourablePet(pet), Is.True, "a summoned pet (of a player or of a bot)");
-            Assert.That(EpicEncounterMechanics.NearestDevourablePet(prince, prince.GetNPCsInRadius(2000)), Is.SameAs(pet),
-                "the nearest pet, past the nearer bot");
-            Assert.That(EpicEncounterMechanics.NearestDevourablePet(prince, [companion, mob]), Is.Null, "no pet: nobody is eaten");
+            var prince = (GameNPC)RuntimeHelpers.GetUninitializedObject(boss);
+            Assert.That(prince.MaxHealth, Is.EqualTo(100_000));
+            Assert.That(prince.GetResist(eDamageType.Body), Is.EqualTo(70));
+            Assert.That(prince.GetResist(eDamageType.Slash), Is.EqualTo(40));
         }
 
         [Test]

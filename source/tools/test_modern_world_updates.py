@@ -132,6 +132,40 @@ class NextReleaseTests(unittest.TestCase):
         self.assertEqual(con.execute('SELECT * FROM Keep').fetchall(), rows, 'the clean world is not touched by its own repair')
         con.close()
 
+    def test_the_expansion_repair_opens_the_throne_rooms_of_old_worlds_only(self):
+        """DR-687: a world still on '3;4;5;6' (shipped up to 0.1f) gets '5;6' from the next step; other values stay."""
+        def props(path: Path, value: str, description: str):
+            con = sqlite3.connect(path)
+            con.execute('CREATE TABLE IF NOT EXISTS ServerProperty (ServerProperty_ID TEXT PRIMARY KEY, Category TEXT, '
+                        '"Key" TEXT, Description TEXT, DefaultValue TEXT, Value TEXT)')
+            con.execute('DELETE FROM ServerProperty')
+            con.execute("INSERT INTO ServerProperty VALUES ('p1', 'system', 'disabled_expansions', ?, '', ?)", (description, value))
+            con.commit()
+            con.close()
+
+        def value(path: Path) -> str:
+            con = sqlite3.connect(path)
+            out = con.execute("SELECT Value FROM ServerProperty WHERE \"Key\"='disabled_expansions'").fetchone()[0]
+            con.close()
+            return out
+
+        for v in ('r1', 'r2', 'r3'):
+            props(self.baselines / f'world-{v}.sqlite3.db', '5;6', m.EXPANSION_DESCRIPTION)
+        m.seed(self.chain, [(v, self.baselines / f'world-{v}.sqlite3.db') for v in ('r1', 'r2', 'r3')])
+        m.add_repair(self.chain, m.expansion_repair())
+        clean = self.tmp / 'clean-r4.db'
+        shutil.copy2(self.baselines / 'world-r3.sqlite3.db', clean)
+        m.add_step(self.chain, 'r4', 'r3', self.baselines / 'world-r3.sqlite3.db', clean)
+        cases = {'old': ('3;4;5;6', 'a description the game or an old setup wrote', '5;6'),
+                 'chosen': ('4;5;6', 'player turned Darkness Rising off', '4;5;6'),
+                 'current': ('5;6', m.EXPANSION_DESCRIPTION, '5;6')}
+        for name, (before, description, after) in cases.items():
+            played = self.tmp / f'played-{name}.db'
+            shutil.copy2(self.baselines / 'world-r1.sqlite3.db', played)
+            props(played, before, description)
+            bring_up_to_date(played, self.chain)
+            self.assertEqual(value(played), after, name)
+
     def test_an_older_label_or_a_missing_world_stops_the_build(self):
         with self.assertRaises(SystemExit):
             m.previous_release(self.chain, 'r2')            # already published and not the last step

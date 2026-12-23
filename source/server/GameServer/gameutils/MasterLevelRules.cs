@@ -99,6 +99,7 @@ namespace DOL.GS
             {
                 player.MLExperience -= player.GetMLExperienceForLevel(player.MLLevel + 1);
                 player.MLLevel++;
+                GuildEventHandler.MasterLevelUp(player);
                 player.Out.SendMessage($"You have reached Master Level {player.MLLevel}!", eChatType.CT_ScreenCenter, eChatLoc.CL_SystemWindow);
             }
             if (player.MLLevel >= GamePlayer.ML_MAX_LEVEL)
@@ -165,6 +166,7 @@ namespace DOL.GS
             if (steps == 0 || player.GetCountMLStepsCompleted((byte)next) < steps)
                 return false;
             player.MLLevel = next;
+            GuildEventHandler.MasterLevelUp(player);
             player.MLExperience = 0;
             player.Out.SendMessage($"You have reached Master Level {player.MLLevel}!", eChatType.CT_ScreenCenter, eChatLoc.CL_SystemWindow);
             Refresh(player);

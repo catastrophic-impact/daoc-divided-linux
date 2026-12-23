@@ -16,7 +16,7 @@ namespace DOL.UnitTests
     {
         [TestCase(14, null)] [TestCase(15, "Abermenai")] [TestCase(19, "Abermenai")]
         [TestCase(20, "Thidranki")] [TestCase(24, "Thidranki")] [TestCase(25, "Murdaigean")] [TestCase(29, "Murdaigean")]
-        [TestCase(30, "Caledonia")] [TestCase(35, "Caledonia")] [TestCase(36, null)] [TestCase(50, null)]
+        [TestCase(30, "Caledonia")] [TestCase(34, "Caledonia")] [TestCase(35, null)] [TestCase(50, null)]
         public void BracketsAreByLevelOnly(int level, string expected) =>
             Assert.That(BattlegroundBrackets.ForLevel(level)?.Name, Is.EqualTo(expected));
 

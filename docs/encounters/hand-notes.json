@@ -784,25 +784,25 @@
   "cuuldurach-s-lair-sheeroe-hills/hibcuuldurach": {
    "notes": "Dragons have their own raid fight (RealmRaidDragonFight). Glare and the roaming glare pick from the whole raid, bots included (EncounterTargets, 1.2); before 1.2 they picked real players only. 1.2: the wing-gust throw is back (OpenDAoC-Core 3513bad, DragonEncounterThrow) and on for this dragon (AllowDragonThrow and AllowBotDisplacement per encounter): bots are thrown too and recover (EncounterDisplacementRecovery). The messenger waves are back behind AllowDragonMessengers, on for this dragon since 1.2 wave 2: the raid's casters and archers kill the runners. Other adds come from DragonEncounterAdds: at most six in a fight, one every 20 s at most, at 85/70/55/40/25/10% health. 1.2 (True 1.65 port): its full-health reset waits until it has been 8 s out of combat (EpicEncounterMechanics.FightIsOver), like every scripted boss; before, a moment with an empty aggro list in a big fight (a tether leash, the 6 s breath cast) healed it to full. 1.2 upstream port (tests only): SpawnHeading always returns the lair heading (OpenDAoC-Core b3b9a24f7's accessor fix), so the landing turn and a reset face the lair even when nothing set the heading. The rest of that commit (the flight ending at the spawn point, keeping FLYING until touchdown) was already done here by DragonFlightLanding; its FSM RETURN_TO_SPAWN call needs upstream's engine change and was not taken. 1.2 upstream port (tests only): its scripts' death overrides run in ProcessDeath instead of Die (OpenDAoC-Core 0b581e3fb), so a death's counters, flags and spawns happen once per death even when Die is called twice; no mechanic changed.",
    "rules": {
-    "immune_while@54": {
+    "immune_while@57": {
      "summary": "Takes no damage while it is out of its lair (DragonLairPlacement.LairRadius from its spawn).",
      "subtype": "out_of_tether",
      "tactic": "Fight it in its lair (RealmRaidDragonFight and AutonomousTetherReset already do).",
      "difficulty": "easy for the current raid AI"
     },
-    "aggro_wipe@465": {
+    "aggro_wipe@468": {
      "summary": "Lands with an empty aggro list: when it touches down at its spawn at the end of its daytime flight it clears the raiders its flight glare put on it; anyone within its aggro range is picked up again (1.2, True 1.65 port: before, a raider glared just before touchdown stayed on the list, so it never healed on a reset and never flew again).",
      "tactic": "Nothing to play: it only takes off with no foes and 30 s out of combat, so this is not a tank losing it in a fight; a raid already in the lair is picked up again at once.",
      "difficulty": "easy for the current raid AI"
     },
-    "heal@345": {
+    "heal@348": {
      "drop": true
     }
    },
    "verified": true,
    "scriptHashes": {
     "source/server/GameServer/scripts/namedmobs/Dragons/DragonEncounterThrow.cs": "d143647fc68985b513dc65eb05c2dd6626479531f8c80ffe56d5c898fd6129a1",
-    "source/server/GameServer/scripts/namedmobs/Dragons/HibCuuldurach.cs": "808d6ed854b4cc407644f0fe53e6c2ab47b62bbc28cea94dc2476f153af6d2fa"
+    "source/server/GameServer/scripts/namedmobs/Dragons/HibCuuldurach.cs": "226ee4f218acca61a61d2ae4b835bb5bda6d75a5be9d48db741bd0411e78ce54"
    },
    "extraRules": [
     {
@@ -957,38 +957,25 @@
    }
   },
   "darkness-falls/princeasmoien": {
-   "rules": {
-    "pet_devour@110": {
-     "summary": "Every 5 s (PetDevourIntervalMilliseconds) the nearest summoned pet within 2,000 (of a player or of a bot) dies and he heals by its maximum health. Never a bot: before 1.2 the check (a controlled brain) matched companion bots and gamebots too and ate one every 5 s (EpicEncounterMechanics.IsDevourablePet).",
-     "tactic": "Pet classes leave or park their pets more than 2,000 away before the pull.",
-     "difficulty": "needs new raid AI"
-    }
-   },
    "verified": true,
    "scriptHashes": {
-    "source/server/GameServer/scripts/namedmobs/DarknessFalls/PrinceAsmoien.cs": "53d2bd1b0496e80129543cca4e017ac6e5504d5410e629011ce357e6e573cadc"
+    "source/server/GameServer/scripts/namedmobs/DarknessFalls/PrinceAsmoien.cs": "5ff36b7c3002e30949c3c7f33bfe1efcff4e092b3250bf3a5fdc8ef8c88fa826"
    },
    "aiTactics": {
-    "summary": "Pets out (1.2): he eats the nearest summoned pet within 2,000 every 5 s and heals by its health (real pets only, never a bot). Since the DF raid wave a class whose pet is optional releases it and fights him; a necromancer or animist (its pet is its fight) waits 2,400 away; no autonomous gamebot summons a pet or plants a turret within 3,000 of a fighting prince (2026-11-14: 87 animist turrets went up in Prince Asmoien's 15-minute fight). Period: 'Do not pet this mob, each time he kills something he heals himself' (Allakhazam, Prince Ba'alorien, 2006). (EpicEncounterTactics.DarknessFalls.cs, DF raid wave)",
+    "summary": "Pet classes remain in the fight and use their usual summons and turrets. This also applies to companions and player-led groups.",
     "since": "1.2"
-   }
+   },
+   "notes": "Pets can attack normally. The prince no longer consumes summons or heals from them. He still returns home and heals after a fight ends."
   },
   "darkness-falls/princebaalorien": {
-   "notes": "Prince of Darkness Falls. Every five seconds he eats the nearest summoned pet within 2,000 (never a bot, 1.2 fix) and heals by the pet's maximum health (changed from every pet on every brain turn, owner 2026-10-14).",
+   "notes": "Pets can attack normally. The prince no longer consumes summons or heals from them. He still returns home and heals after a fight ends.",
    "currentRaidAi": "2026-11-04: Albion and Hibernia's Darkness Falls raids were each defeated at him (two wipes each, Special Forces joined). 2026-11-14 (e3b8238): Midgard 3.5 minutes, Hibernia 5.5. DF raid AI: tests only.",
-   "rules": {
-    "pet_devour@109": {
-     "summary": "Every 5 s (PetDevourIntervalMilliseconds) the nearest summoned pet within 2,000 (of a player or of a bot) dies and he heals by its maximum health. Never a bot: before 1.2 the check (a controlled brain) matched companion bots and gamebots too and ate one every 5 s (EpicEncounterMechanics.IsDevourablePet).",
-     "tactic": "Pet classes leave or park their pets more than 2,000 away before the pull and fight without them.",
-     "difficulty": "needs new raid AI"
-    }
-   },
    "verified": true,
    "scriptHashes": {
-    "source/server/GameServer/scripts/namedmobs/DarknessFalls/PrinceBaalorien.cs": "ec7005401968848e5295ecddf0d94ed26c02da0068e3de07559036cb3d65c0f4"
+    "source/server/GameServer/scripts/namedmobs/DarknessFalls/PrinceBaalorien.cs": "2b58e154dc24d4f29ebf566530a2c8d48d74b3887eba21424f72f402f5238d22"
    },
    "aiTactics": {
-    "summary": "Pets out (1.2): he eats the nearest summoned pet within 2,000 every 5 s and heals by its health (real pets only, never a bot). Since the DF raid wave a class whose pet is optional releases it and fights him; a necromancer or animist (its pet is its fight) waits 2,400 away; no autonomous gamebot summons a pet or plants a turret within 3,000 of a fighting prince (2026-11-14: 87 animist turrets went up in Prince Asmoien's 15-minute fight). Period: 'Do not pet this mob, each time he kills something he heals himself' (Allakhazam, Prince Ba'alorien, 2006). (EpicEncounterTactics.DarknessFalls.cs, DF raid wave)",
+    "summary": "Pet classes remain in the fight and use their usual summons and turrets. This also applies to companions and player-led groups.",
     "since": "1.2"
    }
   },
@@ -1204,19 +1191,19 @@
   "fomor-city/krackenschtein": {
    "verified": true,
    "scriptHashes": {
-    "source/server/GameServer/scripts/namedmobs/Fomor/Krackenschtein.cs": "147e40217973555da2bb68a1e23c4f843b08c5dbd72950246678153b23ffd458"
+    "source/server/GameServer/scripts/namedmobs/Fomor/Krackenschtein.cs": "c36ec2d7dabc7757e0d45a64b6b1a93d62150e290e131c6d87339f8722dd4403"
    },
    "aiTactics": {
     "summary": "Close in: he takes damage only from within 300, so every raider, casters too, fights from within 220-280 of him. His throw (four spots 465 above his floor) takes bots too since 1.2; they fall and walk back.",
     "since": "1.2"
    },
    "rules": {
-    "teleport@189": {
-     "tactic": "Throw: on since 1.2 for bots too (AllowBotDisplacement for Krackenschtein). A moved bot falls 465 at one of four spots by him and walks back to its party (EncounterDisplacementRecovery: no path, no progress or past its budget and it recalls to the raid after 5 s); healers heal displaced raiders first and the party calls it in /group.",
-     "difficulty": "easy for the current raid AI"
-    },
     "immune_while@47": {
      "tactic": "In the raid AI (EpicEncounterTactics.Hibernia): every raider, casters too, fights from within 220-280 of him.",
+     "difficulty": "easy for the current raid AI"
+    },
+    "teleport@191": {
+     "tactic": "Throw: on since 1.2 for bots too (AllowBotDisplacement for Krackenschtein). A moved bot falls 465 at one of four spots by him and walks back to its party (EncounterDisplacementRecovery: no path, no progress or past its budget and it recalls to the raid after 5 s); healers heal displaced raiders first and the party calls it in /group.",
      "difficulty": "easy for the current raid AI"
     }
    }
@@ -1632,25 +1619,25 @@
   "gjalpinulva-s-lair-malmohus/midgjalpinulva": {
    "notes": "Dragons have their own raid fight (RealmRaidDragonFight). Glare and the roaming glare pick from the whole raid, bots included (EncounterTargets, 1.2); before 1.2 they picked real players only. 1.2: the wing-gust throw is back (OpenDAoC-Core 3513bad, DragonEncounterThrow) and on for this dragon (AllowDragonThrow and AllowBotDisplacement per encounter): bots are thrown too and recover (EncounterDisplacementRecovery). The messenger waves are back behind AllowDragonMessengers, on for this dragon since 1.2 wave 2: the raid's casters and archers kill the runners. Other adds come from DragonEncounterAdds: at most six in a fight, one every 20 s at most, at 85/70/55/40/25/10% health. 1.2 (True 1.65 port): its full-health reset waits until it has been 8 s out of combat (EpicEncounterMechanics.FightIsOver), like every scripted boss; before, a moment with an empty aggro list in a big fight (a tether leash, the 6 s breath cast) healed it to full. 1.2 upstream port (tests only): SpawnHeading always returns the lair heading (OpenDAoC-Core b3b9a24f7's accessor fix), so the landing turn and a reset face the lair even when nothing set the heading. The rest of that commit (the flight ending at the spawn point, keeping FLYING until touchdown) was already done here by DragonFlightLanding; its FSM RETURN_TO_SPAWN call needs upstream's engine change and was not taken. 1.2 upstream port (tests only): its scripts' death overrides run in ProcessDeath instead of Die (OpenDAoC-Core 0b581e3fb), so a death's counters, flags and spawns happen once per death even when Die is called twice; no mechanic changed.",
    "rules": {
-    "immune_while@54": {
+    "immune_while@57": {
      "summary": "Takes no damage while it is out of its lair (DragonLairPlacement.LairRadius from its spawn).",
      "subtype": "out_of_tether",
      "tactic": "Fight it in its lair (RealmRaidDragonFight and AutonomousTetherReset already do).",
      "difficulty": "easy for the current raid AI"
     },
-    "aggro_wipe@462": {
+    "aggro_wipe@465": {
      "summary": "Lands with an empty aggro list: when it touches down at its spawn at the end of its daytime flight it clears the raiders its flight glare put on it; anyone within its aggro range is picked up again (1.2, True 1.65 port: before, a raider glared just before touchdown stayed on the list, so it never healed on a reset and never flew again).",
      "tactic": "Nothing to play: it only takes off with no foes and 30 s out of combat, so this is not a tank losing it in a fight; a raid already in the lair is picked up again at once.",
      "difficulty": "easy for the current raid AI"
     },
-    "heal@342": {
+    "heal@345": {
      "drop": true
     }
    },
    "verified": true,
    "scriptHashes": {
     "source/server/GameServer/scripts/namedmobs/Dragons/DragonEncounterThrow.cs": "d143647fc68985b513dc65eb05c2dd6626479531f8c80ffe56d5c898fd6129a1",
-    "source/server/GameServer/scripts/namedmobs/Dragons/MidGjalpinulva.cs": "d8939280fa45b5b6516ffd2a5914a8b35b49f2fac5eac704b29635794c1828cb"
+    "source/server/GameServer/scripts/namedmobs/Dragons/MidGjalpinulva.cs": "e9d5e290d242502d3ead67f32e0cbd9c8a4c9eff7144ef226584a5138e900340"
    },
    "extraRules": [
     {
@@ -1683,24 +1670,24 @@
   "golestandt-s-lair-dartmoor/albgolestandt": {
    "notes": "Dragons have their own raid fight (RealmRaidDragonFight). Glare and the roaming glare pick from the whole raid, bots included (EncounterTargets, 1.2); before 1.2 they picked real players only. 1.2: the wing-gust throw is back (OpenDAoC-Core 3513bad, DragonEncounterThrow) and on for this dragon (AllowDragonThrow and AllowBotDisplacement per encounter): bots are thrown too and recover (EncounterDisplacementRecovery). The messenger waves are back behind AllowDragonMessengers, on for this dragon since 1.2 wave 2: the raid's casters and archers kill the runners. Other adds come from DragonEncounterAdds: at most six in a fight, one every 20 s at most, at 85/70/55/40/25/10% health. 1.2 (True 1.65 port): its full-health reset waits until it has been 8 s out of combat (EpicEncounterMechanics.FightIsOver), like every scripted boss; before, a moment with an empty aggro list in a big fight (a tether leash, the 6 s breath cast) healed it to full. 1.2 upstream port (tests only): SpawnHeading always returns the lair heading (OpenDAoC-Core b3b9a24f7's accessor fix), so the landing turn and a reset face the lair even when nothing set the heading. The rest of that commit (the flight ending at the spawn point, keeping FLYING until touchdown) was already done here by DragonFlightLanding; its FSM RETURN_TO_SPAWN call needs upstream's engine change and was not taken. 1.2 upstream port (tests only): its scripts' death overrides run in ProcessDeath instead of Die (OpenDAoC-Core 0b581e3fb), so a death's counters, flags and spawns happen once per death even when Die is called twice; no mechanic changed.",
    "rules": {
-    "immune_while@55": {
+    "immune_while@58": {
      "summary": "Takes no damage while it is out of its lair (DragonLairPlacement.LairRadius from its spawn).",
      "subtype": "out_of_tether",
      "tactic": "Fight it in its lair (RealmRaidDragonFight and AutonomousTetherReset already do).",
      "difficulty": "easy for the current raid AI"
     },
-    "aggro_wipe@463": {
+    "aggro_wipe@466": {
      "summary": "Lands with an empty aggro list: when it touches down at its spawn at the end of its daytime flight it clears the raiders its flight glare put on it; anyone within its aggro range is picked up again (1.2, True 1.65 port: before, a raider glared just before touchdown stayed on the list, so it never healed on a reset and never flew again).",
      "tactic": "Nothing to play: it only takes off with no foes and 30 s out of combat, so this is not a tank losing it in a fight; a raid already in the lair is picked up again at once.",
      "difficulty": "easy for the current raid AI"
     },
-    "heal@343": {
+    "heal@346": {
      "drop": true
     }
    },
    "verified": true,
    "scriptHashes": {
-    "source/server/GameServer/scripts/namedmobs/Dragons/AlbGolestandt.cs": "0c124d89e2831fb1ce6b05b4826d1179a433407c169382797a4019c8e51adfc0",
+    "source/server/GameServer/scripts/namedmobs/Dragons/AlbGolestandt.cs": "e6e2a19f4885dd1ee1ec864879f3e0764b17eb805b285bf8013e5ef6ba5a9738",
     "source/server/GameServer/scripts/namedmobs/Dragons/DragonEncounterThrow.cs": "d143647fc68985b513dc65eb05c2dd6626479531f8c80ffe56d5c898fd6129a1"
    },
    "extraRules": [
@@ -2720,7 +2707,7 @@
   "open-world/glaciergiant": {
    "verified": true,
    "scriptHashes": {
-    "source/server/GameServer/scripts/namedmobs/GlacierGiant.cs": "12c06112f7f057486c362e7b5faec6604e7739fb03319f9a9c68ad21ab2c9b07"
+    "source/server/GameServer/scripts/namedmobs/GlacierGiant.cs": "75dc4aa55d4b068e72224b6f7c75f6a316a04cf43c32e11038594c2dd12a6d3a"
    },
    "rules": {
     "teleport@180": {

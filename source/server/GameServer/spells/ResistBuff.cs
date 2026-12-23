@@ -99,6 +99,36 @@ namespace DOL.GS.Spells
     {
         public override string ShortDescription => $"Increases the target's resistance to all magic damage by {Spell.Value}%.";
 
+        // The cast resist lines use the 65,535-second marker shown as permanent in the delve.
+        // Keep the marker in saved effects so restoring a self buff recreates the untimed effect.
+        private const int PermanentDuration = ushort.MaxValue * 1000;
+
+        public override ECSGameSpellEffect CreateECSEffect(in ECSGameEffectInitParams initParams)
+        {
+            if (Spell.SpellType != eSpellType.AllMagicResistsBuff || Spell.Duration != PermanentDuration ||
+                Spell.IsPulsing || Spell.IsConcentration)
+                return base.CreateECSEffect(initParams);
+
+            return ECSGameEffectFactory.Create(initParams, static (in i) => new PermanentResistsEffect(i));
+        }
+
+        private sealed class PermanentResistsEffect : StatBuffECSEffect
+        {
+            public PermanentResistsEffect(in ECSGameEffectInitParams initParams) : base(initParams)
+            {
+                Duration = 0;
+                ExpireTick = long.MaxValue;
+            }
+
+            public override DOL.Database.DbPlayerXEffect GetSavedEffect()
+            {
+                var saved = base.GetSavedEffect();
+                if (saved != null)
+                    saved.Duration = PermanentDuration;
+                return saved;
+            }
+        }
+
         public override eBuffBonusCategory BonusCategory1 => eBuffBonusCategory.BaseBuff;
         public override eBuffBonusCategory BonusCategory2 => eBuffBonusCategory.BaseBuff;
         public override eBuffBonusCategory BonusCategory3 => eBuffBonusCategory.BaseBuff;

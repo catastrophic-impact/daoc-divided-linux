@@ -16,7 +16,7 @@ namespace DOL.UnitTests
 {
     /// <summary>
     /// Darkness Falls raid AI (1.2, DF raid wave; Legion's own rules are elsewhere): High Lord Oro and his copies, High
-    /// Lord Saeor's death heal, High Lord Baln's wing, the pet-eating princes, the raid's trail for late members and the
+    /// Lord Saeor's death heal, High Lord Baln's wing, the princes, the raid's trail for late members and the
     /// route's objective rules. The tests stand bosses and bots in a test region and play the pure rules; no world tick,
     /// combat, spell or pathing runs. Tests only: nothing here was seen in game.
     /// </summary>
@@ -225,39 +225,22 @@ namespace DOL.UnitTests
 
         // ---- the princes ------------------------------------------------------------------------------------------------
 
-        [Test]
-        public void OnlyNecromancersAndAnimistsStandOffTheOtherPetClassesReleaseTheirPet()
+        [TestCase(nameof(PrinceAsmoien))]
+        [TestCase(nameof(PrinceBaalorien))]
+        public void PrincesHaveNoPetReleaseOrWithdrawalRule(string prince)
         {
-            Assert.That(EpicEncounterTactics.PetIsTheFight((int)eCharacterClass.Necromancer), Is.True);
-            Assert.That(EpicEncounterTactics.PetIsTheFight((int)eCharacterClass.Animist), Is.True);
-            foreach (var c in new[] { eCharacterClass.Druid, eCharacterClass.Hunter, eCharacterClass.Theurgist, eCharacterClass.Bonedancer,
-                         eCharacterClass.Spiritmaster, eCharacterClass.Enchanter, eCharacterClass.Cabalist, eCharacterClass.Minstrel })
-                Assert.That(EpicEncounterTactics.PetIsTheFight((int)c), Is.False, c.ToString());
-            Assert.That(EpicEncounterTactics.AllDungeonRules.Any(r => r.Targets.Contains(nameof(PrinceBaalorien)) && r.Act != null), Is.True,
-                "a rule on the princes releases the pet");
+            Assert.That(EpicEncounterTactics.AllDungeonRules.Any(r => r.Targets.Contains(prince) &&
+                r.Act != null), Is.False, "keep the raider's existing pet");
+            Assert.That(EpicEncounterTactics.AllDungeonRules.Any(r => r.Targets.Contains(prince) &&
+                r.NoPets != null), Is.False, "pets may attack their owner's target");
         }
 
         [Test]
-        public void NoSummonNearAFightingPrince()
+        public void PrinceSummonRestrictionsAreRemovedFromEveryBotPath()
         {
-            var turret = new Spell(new DbSpell { Type = eSpellType.SummonAnimistPet.ToString(), Name = "Grove's Executioner", Target = "Self" }, 50);
-            var nuke = new Spell(new DbSpell { Type = eSpellType.DirectDamage.ToString(), Name = "Nuke", Target = "Enemy" }, 50);
-            Assert.That(EpicEncounterTactics.IsPetSummon(turret), Is.True);
-            Assert.That(EpicEncounterTactics.IsPetSummon(nuke), Is.False);
-            Vector3 prince = new(24868, 32144, 16086);
-            (Vector3, bool)[] fighting = [(prince, true)];
-            Assert.That(EpicEncounterTactics.SummonFeeds(true, fighting, new(26_000, 32144, 16086), null), Is.True);
-            Assert.That(EpicEncounterTactics.SummonFeeds(true, fighting, new(30_000, 32144, 16086), prince), Is.True,
-                "the caster is far but its target is the prince");
-            Assert.That(EpicEncounterTactics.SummonFeeds(true, fighting, new(30_000, 32144, 16086), null), Is.False);
-            Assert.That(EpicEncounterTactics.SummonFeeds(true, [(prince, false)], new(25_000, 32144, 16086), null), Is.False,
-                "out of combat he eats nothing");
-            Assert.That(EpicEncounterTactics.SummonFeeds(false, fighting, new(25_000, 32144, 16086), null), Is.False);
-            var bot = Npc<Bot>(25_000, 32144, 16086);
-            Assert.That(EpicEncounterTactics.SummonFeedsPrince(bot, turret), Is.False,
-                "a bot that isn't an autonomous gamebot (a companion) summons as its player decides");
-            string cast = Source("bots", "GameBot.cs");
-            Assert.That(cast, Does.Contain("EpicEncounterTactics.SummonFeedsPrince(this, spell)"), "GameBot.CastSpell's gate");
+            Assert.That(Source("bots", "GameBot.cs"), Does.Not.Contain("SummonFeedsPrince"));
+            Assert.That(Source("bots", "BotBrain.cs"), Does.Not.Contain("PetEaterNear"));
+            Assert.That(Source("bots", "autonomous", "AutonomousPetSupport.cs"), Does.Not.Contain("PetEaterNear"));
         }
 
         // ---- the raid's trail -------------------------------------------------------------------------------------------

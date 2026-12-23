@@ -43,7 +43,6 @@ namespace DOL.GS
             ("sanguis-finish", "mech_sanguis"),
             ("cold-fire", "mech_cold_fire"),
             ("sphere-first", "mech_sphere"),
-            ("prince-pets", "mech_prince_pets"),
             ("required-add", "mech_adds_first"),
             ("ranged-add", "mech_ranged_adds"),
             ("hazard", "mech_hazard"),

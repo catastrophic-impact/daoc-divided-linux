@@ -22,7 +22,7 @@ namespace DOL.GS.DailyQuest.Hibernia
 
 		private const string questTitle = "[Daily] Caledonia Conquerer";
 		private const int minimumLevel = 30;
-		private const int maximumLevel = 35;
+		private const int maximumLevel = 34;
 
 		// Capture Goal
 		private const int MAX_CAPTURED = 1;

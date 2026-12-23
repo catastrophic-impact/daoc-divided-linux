@@ -122,6 +122,18 @@ namespace DOL.GS.Commands
 						inviteePlayer.Out.SendCustomDialog(LanguageMgr.GetTranslation(client.Account.Language, "Scripts.Players.Chatgroup.JoinChatGroup", client.Player.Name), new CustomDialogResponse(JoinChatGroup));
 					}
 					break;
+                case "count":
+                case "disband":
+                {
+                    ChatGroup group = client.Player.TempProperties.GetProperty<ChatGroup>(ChatGroup.CHATGROUP_PROPERTY);
+                    if (group == null)
+                        client.Out.SendMessage("You are not in a chat group.", eChatType.CT_System, eChatLoc.CL_SystemWindow);
+                    else if (args[1].Equals("count", System.StringComparison.OrdinalIgnoreCase))
+                        client.Out.SendMessage($"Chat group members: {group.Count}", eChatType.CT_System, eChatLoc.CL_SystemWindow);
+                    else if (!group.Disband(client.Player))
+                        client.Out.SendMessage("Only a chat group leader can disband the group.", eChatType.CT_System, eChatLoc.CL_SystemWindow);
+                    break;
+                }
 				case "who":
 					{
 						ChatGroup mychatgroup = client.Player.TempProperties.GetProperty<ChatGroup>(ChatGroup.CHATGROUP_PROPERTY);
@@ -386,7 +398,8 @@ namespace DOL.GS.Commands
 		}
 
 		public void PrintHelp(GameClient client)
-		{
+        {
+            client.Out.SendMessage("/cg count - Count all members. /cg disband - End the group (leader only).", eChatType.CT_System, eChatLoc.CL_SystemWindow);
 			client.Out.SendMessage(LanguageMgr.GetTranslation(client.Account.Language, "Scripts.Players.Chatgroup.Help.Usage"), eChatType.CT_System, eChatLoc.CL_SystemWindow);
 			client.Out.SendMessage(LanguageMgr.GetTranslation(client.Account.Language, "Scripts.Players.Chatgroup.Help.Help"), eChatType.CT_System, eChatLoc.CL_SystemWindow);
 			client.Out.SendMessage(LanguageMgr.GetTranslation(client.Account.Language, "Scripts.Players.Chatgroup.Help.Invite"), eChatType.CT_System, eChatLoc.CL_SystemWindow);

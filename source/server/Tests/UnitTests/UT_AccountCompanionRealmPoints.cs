@@ -4,6 +4,8 @@ using System.Collections.Generic;
 using System.Reflection;
 using System.Runtime.CompilerServices;
 using DOL.Database;
+using DOL.Events;
+using DOL.GS.ServerProperties;
 using DOL.GS;
 using NUnit.Framework;
 
@@ -22,7 +24,23 @@ namespace DOL.UnitTests
         private sealed class RewardBot : GameBot
         {
             private RewardBot() : base((OfflineWorldBotRecord)null) { }
-            public override int GetModified(eProperty property) => 0;
+            public override byte Level { get; set; }
+            public override eRealm Realm { get; set; }
+            public override ushort CurrentRegionID { get => 1; set { } }
+            public override IList<IArea> CurrentAreas => Array.Empty<IArea>();
+            public override int X => 0;
+            public override int Y => 0;
+            public override int Z => 0;
+            public int BountyBonus;
+            public long NotifiedBounty;
+            public override int GetModified(eProperty property) => property == eProperty.BountyPoints ? BountyBonus : 0;
+            public override IList<Specialization> GetSpecList() => Array.Empty<Specialization>();
+            public override bool IsAlive => true;
+            public override void Notify(DOLEvent e, object sender, EventArgs args)
+            {
+                if (args is GainedBountyPointsEventArgs earned)
+                    NotifiedBounty += earned.BountyPoints;
+            }
         }
 
         // Server properties are not loaded in unit tests (rp_rate reads 0): use the default rate of 1.
@@ -48,6 +66,82 @@ namespace DOL.UnitTests
 
         private static void Set(GameBot bot, string property, object value) =>
             typeof(GameBot).GetProperty(property).SetValue(bot, value);
+
+        [Test]
+        public void CompanionBountyAwardsRespectTheServerRateAndEquipmentAndReachTheSavedCharacter()
+        {
+            var companion = (RewardBot)Bot(false, true, true);
+            var saved = new DbCoreCharacter { BountyPoints = 500 };
+            Set(companion, nameof(GameBot.CompanionBountyPoints), saved.BountyPoints);
+            companion.BountyBonus = 10;
+            double oldRate = Properties.BP_RATE;
+            try
+            {
+                Properties.BP_RATE = 2;
+                companion.GainBountyPoints(30);
+                Assert.That(companion.CompanionBountyPoints, Is.EqualTo(566));
+                Assert.That(companion.NotifiedBounty, Is.EqualTo(66));
+                typeof(GameBot).GetMethod("ApplyCompanionStateTo", BindingFlags.NonPublic | BindingFlags.Instance)!
+                    .Invoke(companion, new object[] { saved });
+                Assert.That(saved.BountyPoints, Is.EqualTo(566));
+            }
+            finally
+            {
+                Properties.BP_RATE = oldRate;
+            }
+        }
+
+        [TestCase(true)]
+        [TestCase(false)]
+        public void EligibleSupportIsIncludedOnceAndWaitsForTheLeaderAward(bool registered)
+        {
+            const BindingFlags hidden = BindingFlags.Instance | BindingFlags.NonPublic;
+            typeof(GameServer).GetField("m_keepManager", hidden)!.SetValue(GameServer.Instance, new DOL.GS.Keeps.DefaultKeepManager());
+            var owner = RvrBotTestKit.RealPlayer(eRealm.Midgard);
+            var victim = RvrBotTestKit.SpecialForce();
+            var companion = Bot(false, true, true);
+            Set(companion, nameof(GameBot.CompanionCharacter), new DbCoreCharacter { GainXP = false });
+            companion.Realm = eRealm.Midgard;
+            companion.Level = 50;
+            owner.ObjectState = companion.ObjectState = GameObject.eObjectState.Active;
+            var group = new Group(owner);
+            var members = (List<GameLiving>)typeof(Group).GetField("_groupMembers", hidden)!.GetValue(group);
+            members.AddRange(new GameLiving[] { owner, companion });
+            owner.Group = companion.Group = group;
+            var contributors = new Dictionary<GameLiving, double> { [owner] = 100 };
+            if (registered)
+                contributors[companion] = 0;
+
+            var recipients = AutonomousBotRealmPointRewards.PayGamebots(victim, 900, 0, contributors, 100);
+            Assert.That(recipients[owner], Is.EqualTo(new[] { companion }));
+            Assert.That(companion.CompanionBountyPoints, Is.Zero);
+        }
+
+        [TestCase(1.0, 31)]
+        [TestCase(0.5, 15)]
+        [TestCase(0.0, 0)]
+        [TestCase(-1.0, 31)]
+        public void AccountCompanionBountiesUseTheConfiguredRateOnce(double rate, long expected)
+        {
+            var companion = Bot(false, true, true);
+            var helper = Bot(false, true, false);
+            var worldBot = Bot(true, false, false);
+            double oldRate = Properties.BP_RATE;
+            try
+            {
+                Properties.BP_RATE = rate;
+                companion.GainBountyPoints(31);
+                helper.GainBountyPoints(31);
+                worldBot.GainBountyPoints(31);
+                Assert.That(companion.CompanionBountyPoints, Is.EqualTo(expected));
+                Assert.That(helper.CompanionBountyPoints, Is.Zero);
+                Assert.That(worldBot.CompanionBountyPoints, Is.Zero);
+            }
+            finally
+            {
+                Properties.BP_RATE = oldRate;
+            }
+        }
 
         [Test]
         public void AccountCompanionsAndGamebotsEarn_SpawnHelpersDoNot()

@@ -85,6 +85,22 @@ namespace DOL.GS
 		}
 
 		/// <summary>
+		/// A group roll has already picked this winner. Consume one of this table's random slots
+		/// and roll any remaining slots now. A later AddAll can raise DropCount again.
+		/// </summary>
+		internal void ReserveRandomDrop(DbItemTemplate winner)
+		{
+			if (DropCount <= 0)
+				return;
+
+			AddFixed(winner, 1);
+			if (--DropCount > 0)
+				foreach (DbItemTemplate item in RollRandomWinners())
+					AddFixed(item, 1);
+			m_randomItemDrops.Clear();
+		}
+
+		/// <summary>
 		/// Merges two list into one big list, containing items of both and having the bigger dropCount
 		/// </summary>
 		/// <param name="list"></param>

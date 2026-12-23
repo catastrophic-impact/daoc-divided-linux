@@ -73,6 +73,26 @@ namespace DOL.GS.Commands
 	{
 		private static readonly Logging.Logger Log = Logging.LoggerManager.Create(System.Reflection.MethodBase.GetCurrentMethod().DeclaringType);
 
+		/// <summary>
+		/// /item salvageinfo lines when no SalvageYield row matches the item. It dereferenced the missing row and threw
+		/// (DR-676). Real salvage (Salvage.BeginWork) refuses an item whose explicit SalvageYieldID has no row and uses
+		/// the calculator for every item without one, so the preview says the same.
+		/// </summary>
+		public static List<string> MissingSalvageYieldLines(bool calculated, Func<DbSalvageYield> calculatedYield)
+		{
+			if (!calculated)
+				return new List<string> { "Salvage refuses this item until that SalvageYield row exists." };
+
+			DbSalvageYield result = calculatedYield();
+			DbItemTemplate resource = GameServer.Database.FindObjectByKey<DbItemTemplate>(result.MaterialId_nb);
+			return new List<string>
+			{
+				"No SalvageYield row; salvage uses the calculator at your skill",
+				$"       Material: {resource?.Name ?? "Not Found!"} ({result.MaterialId_nb})",
+				$"          Count: {result.Count}"
+			};
+		}
+
 		public void OnCommand(GameClient client, string[] args)
 		{
 			if (args.Length < 2)
@@ -1601,6 +1621,13 @@ namespace DOL.GS.Commands
 							}
 
 							list.Add(" ");
+
+							if (yield == null)
+							{
+								list.AddRange(MissingSalvageYieldLines(calculated, () => Salvage.GetCalculatedYield(client.Player, item)));
+								client.Out.SendCustomTextWindow("Salvage info for " + item.Name, list);
+								break;
+							}
 
 							DbItemTemplate material = GameServer.Database.FindObjectByKey<DbItemTemplate>(yield.MaterialId_nb);
 							string materialName = yield.MaterialId_nb;

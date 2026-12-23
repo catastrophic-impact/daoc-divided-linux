@@ -49,8 +49,8 @@
   "source/server/GameServer/scripts/namedmobs/DarknessFalls/HighLordSaeor.cs": "cd2cfb4f2cdd265bf3061f3a33af97ef034bae88712e1f0ed3a40396e2878691",
   "source/server/GameServer/scripts/namedmobs/DarknessFalls/Legion.cs": "125507e83dc024d8ee1fdc985450d0cefdf4f7262c6c9768ceb1af592215de72",
   "source/server/GameServer/scripts/namedmobs/DarknessFalls/PrinceAbdin.cs": "fa9b3318a8cfa33957552bfde7a2659f6438cb4a3c53f4dbbf7b829f6d42db09",
-  "source/server/GameServer/scripts/namedmobs/DarknessFalls/PrinceAsmoien.cs": "53d2bd1b0496e80129543cca4e017ac6e5504d5410e629011ce357e6e573cadc",
-  "source/server/GameServer/scripts/namedmobs/DarknessFalls/PrinceBaalorien.cs": "ec7005401968848e5295ecddf0d94ed26c02da0068e3de07559036cb3d65c0f4",
+  "source/server/GameServer/scripts/namedmobs/DarknessFalls/PrinceAsmoien.cs": "5ff36b7c3002e30949c3c7f33bfe1efcff4e092b3250bf3a5fdc8ef8c88fa826",
+  "source/server/GameServer/scripts/namedmobs/DarknessFalls/PrinceBaalorien.cs": "2b58e154dc24d4f29ebf566530a2c8d48d74b3887eba21424f72f402f5238d22",
   "source/server/GameServer/scripts/namedmobs/DarknessFalls/PrincessNahemah.cs": "152dc9b2cc0985387e922380e7b63646b38d91462eb37bab87dcbdb0b443c282",
   "source/server/GameServer/scripts/namedmobs/Dodens/AI/ArosBrain/ArosBrain.cs": "321880a5267affac2a020ab02f741a95d7eb017665f616d701c3315fc3794f2f",
   "source/server/GameServer/scripts/namedmobs/Dodens/AI/ArosBrain/ArosState.cs": "4a42f12e31066f93f00df4bc2e8cb8fef4ed363aec55e86f0749427a918c3333",
@@ -63,15 +63,16 @@
   "source/server/GameServer/scripts/namedmobs/Dodens/MistressOfRunes.cs": "da70fb4e729d8e9be5a3449afa067388902caee4b584aa87a348d5f4bc96e2f3",
   "source/server/GameServer/scripts/namedmobs/Dodens/SpiritmasterAros.cs": "7b5ba981cd8e53b7200de82429e397f05178dde0c8dea2bb672b2ff5243a294a",
   "source/server/GameServer/scripts/namedmobs/Dodens/ThaneDyggve.cs": "517f5c24ba6f17771c2a4b88fc4901ad0ebf1c39d4f8ec23d65e1d4e8560d4d7",
-  "source/server/GameServer/scripts/namedmobs/Dragons/AlbGolestandt.cs": "0c124d89e2831fb1ce6b05b4826d1179a433407c169382797a4019c8e51adfc0",
+  "source/server/GameServer/scripts/namedmobs/Dragons/AlbGolestandt.cs": "e6e2a19f4885dd1ee1ec864879f3e0764b17eb805b285bf8013e5ef6ba5a9738",
   "source/server/GameServer/scripts/namedmobs/Dragons/DragonCombatGeometry.cs": "3908bdb98f00d2bf319c7e650eac46fed1472b7533a3ab977f31c527f7a59271",
   "source/server/GameServer/scripts/namedmobs/Dragons/DragonDiagnostics.cs": "b1a90e5c650db04f8973ce5015ff5a9175fdd6266a862c965fa39a1fabcb85b9",
   "source/server/GameServer/scripts/namedmobs/Dragons/DragonEncounterAdds.cs": "c1494caffb7ba37b042544eb45e3703bb35429fd543599ad05528ecb75f2f6cd",
   "source/server/GameServer/scripts/namedmobs/Dragons/DragonEncounterThrow.cs": "d143647fc68985b513dc65eb05c2dd6626479531f8c80ffe56d5c898fd6129a1",
   "source/server/GameServer/scripts/namedmobs/Dragons/DragonFlightLanding.cs": "c6dbfb4c0f5ec02c29d9e5a144d7e86d5a945dfbac7f78d8e297f03a3f6ebb8e",
-  "source/server/GameServer/scripts/namedmobs/Dragons/DragonLairPlacement.cs": "574af55d780a64ce63e2f2de89b20044ce1c67cfeaa150e5125d230efcc23391",
-  "source/server/GameServer/scripts/namedmobs/Dragons/HibCuuldurach.cs": "808d6ed854b4cc407644f0fe53e6c2ab47b62bbc28cea94dc2476f153af6d2fa",
-  "source/server/GameServer/scripts/namedmobs/Dragons/MidGjalpinulva.cs": "d8939280fa45b5b6516ffd2a5914a8b35b49f2fac5eac704b29635794c1828cb",
+  "source/server/GameServer/scripts/namedmobs/Dragons/DragonLairPlacement.cs": "2b094e37426535a6eb05653da7b0db1f40ab0f5c0b0044bc1e0ae47a47e6950b",
+  "source/server/GameServer/scripts/namedmobs/Dragons/DragonPlayerReward.cs": "6a8349fa4d96dd5cb72b54d647b27f1c6fb84f3d6c5bf90db94ea7c1598d0743",
+  "source/server/GameServer/scripts/namedmobs/Dragons/HibCuuldurach.cs": "226ee4f218acca61a61d2ae4b835bb5bda6d75a5be9d48db741bd0411e78ce54",
+  "source/server/GameServer/scripts/namedmobs/Dragons/MidGjalpinulva.cs": "e9d5e290d242502d3ead67f32e0cbd9c8a4c9eff7144ef226584a5138e900340",
   "source/server/GameServer/scripts/namedmobs/ElroTheAncient.cs": "fe70a36041bcff4b46b54dc2cf33cb690854e57d698508cd47e08ec3170b1666",
   "source/server/GameServer/scripts/namedmobs/EncounterDisplacement.cs": "ebab87b045c8d05df4de0a23b7b05ae3d4678d8f2eda04153b47d799c2c0b111",
   "source/server/GameServer/scripts/namedmobs/EncounterFloodGuard.cs": "64a95af9f337614ccdfd78221efba27096c87725a2c3c8f3d204f9566412213d",
@@ -79,12 +80,12 @@
   "source/server/GameServer/scripts/namedmobs/EncounterSignals.cs": "28c34dec1840c590c674a26de40d6ac8321c182c004765f3cb553d76c0eca10c",
   "source/server/GameServer/scripts/namedmobs/EncounterTargets.cs": "25da681fa8a3bd7e96d89b02f6d0622363d00ce77445f6c4c3e3444e9a47df39",
   "source/server/GameServer/scripts/namedmobs/EpicEncounterActors.cs": "0118bb340add80b277db0e3372d347f226d4ada760e4cff6f39a5234ee697bbc",
-  "source/server/GameServer/scripts/namedmobs/EpicEncounterMechanics.cs": "5dc125e76917efb343216bca38490453c93fbec7cd1cc32b886dddef0cd3c1fd",
+  "source/server/GameServer/scripts/namedmobs/EpicEncounterMechanics.cs": "14469498f604e6c18791db092dd1a7db5ee8af223d69206cc48f20cf517028bd",
   "source/server/GameServer/scripts/namedmobs/EpicEncounterRestores.cs": "8cf1e4784c92a8b70c3fded764a49b1e1b35ac19c6f4e1e6d363b7343cb8ee37",
   "source/server/GameServer/scripts/namedmobs/EpicSpawnPlacement.cs": "0689986b9d49012042c3ef444cd43b88485992a4b4116b80ef1d5fd875baf1cb",
   "source/server/GameServer/scripts/namedmobs/Evern.cs": "ba4d8e6ed7b5359cff9bb3aa3edb56512f40930c25c1d0e1f102d74560f8407e",
   "source/server/GameServer/scripts/namedmobs/Fomor/Anurigunda.cs": "1c5e602f857d2f65066f9b0de0fd0c6f3274422478efcfd243cfa7af9f3ae06e",
-  "source/server/GameServer/scripts/namedmobs/Fomor/Krackenschtein.cs": "147e40217973555da2bb68a1e23c4f843b08c5dbd72950246678153b23ffd458",
+  "source/server/GameServer/scripts/namedmobs/Fomor/Krackenschtein.cs": "c36ec2d7dabc7757e0d45a64b6b1a93d62150e290e131c6d87339f8722dd4403",
   "source/server/GameServer/scripts/namedmobs/Fomor/Myrddraxis.cs": "8bea60e8080d61f97845eccfd15eabf34a8279d8069d833da719751b6c40cf74",
   "source/server/GameServer/scripts/namedmobs/Fomor/Nogoribando.cs": "597776894fc5a996015c46bf9db6e85e8f9465b8ae5057f0ef85e17ea825ea72",
   "source/server/GameServer/scripts/namedmobs/Galladoria/Aroon.cs": "bdedecd9ae4702c6549ad12fc40a7ef5bfc8b39677fedacf3835c704a16e4e36",
@@ -99,7 +100,7 @@
   "source/server/GameServer/scripts/namedmobs/Galladoria/SpindlerBroodmother.cs": "a520d4f6606866450020b02fc6decfc1c274b611fd57fced859cb7906cc08662",
   "source/server/GameServer/scripts/namedmobs/Galladoria/UaimhLairmaster.cs": "db0a97bcbcffb9823f7c7e3a875be6b4293d04b4642c66eefc96bec4733b148b",
   "source/server/GameServer/scripts/namedmobs/Galladoria/Xaga.cs": "f90f81de1ecc601123d4c42f610a7d2ca45dda7e6abad867dc4de13142b98566",
-  "source/server/GameServer/scripts/namedmobs/GlacierGiant.cs": "12c06112f7f057486c362e7b5faec6604e7739fb03319f9a9c68ad21ab2c9b07",
+  "source/server/GameServer/scripts/namedmobs/GlacierGiant.cs": "75dc4aa55d4b068e72224b6f7c75f6a316a04cf43c32e11038594c2dd12a6d3a",
   "source/server/GameServer/scripts/namedmobs/Gnat.cs": "a20dbb9458a583fbabc70077b6d84e4766d420e9eccff26fa74c4e21dd7d735c",
   "source/server/GameServer/scripts/namedmobs/HallOfTheCorrupt/AidonTheArchwizard.cs": "3eee5a36a26ec129b014ab22dbe4912ff8856fbf063db35c7fd253e283cdc5bf",
   "source/server/GameServer/scripts/namedmobs/HallOfTheCorrupt/CaptainAtwell.cs": "c94e48865f20643eb277b281958f126edd55349c42b9fe015269cf28b8ed04ab",
@@ -535,12 +536,6 @@
    "value": "8000",
    "file": "source/server/GameServer/scripts/namedmobs/EpicEncounterMechanics.cs",
    "line": 371
-  },
-  {
-   "name": "PetDevourIntervalMilliseconds",
-   "value": "5000",
-   "file": "source/server/GameServer/scripts/namedmobs/EpicEncounterMechanics.cs",
-   "line": 379
   }
  ],
  "ruleKinds": {
@@ -691,7 +686,7 @@
    "finals": [
     "AlbGolestandt"
    ],
-   "line": 477
+   "line": 486
   },
   {
    "id": "dragon-midgard",
@@ -703,7 +698,7 @@
    "finals": [
     "MidGjalpinulva"
    ],
-   "line": 478
+   "line": 487
   },
   {
    "id": "dragon-hibernia",
@@ -715,7 +710,7 @@
    "finals": [
     "HibCuuldurach"
    ],
-   "line": 479
+   "line": 488
   },
   {
    "id": "epic-albion",
@@ -727,7 +722,7 @@
    "finals": [
     "Apocalypse"
    ],
-   "line": 480
+   "line": 489
   },
   {
    "id": "epic-midgard",
@@ -740,7 +735,7 @@
     "KingTuscar",
     "QueenKula"
    ],
-   "line": 481
+   "line": 490
   },
   {
    "id": "epic-hibernia",
@@ -752,7 +747,7 @@
    "finals": [
     "Olcasgean"
    ],
-   "line": 482
+   "line": 491
   },
   {
    "id": "summoners-albion",
@@ -764,7 +759,7 @@
    "finals": [
     "GrandSummonerGovannon"
    ],
-   "line": 483
+   "line": 492
   },
   {
    "id": "summoners-midgard",
@@ -776,7 +771,7 @@
    "finals": [
     "GrandSummonerGovannon"
    ],
-   "line": 484
+   "line": 493
   },
   {
    "id": "summoners-hibernia",
@@ -788,7 +783,7 @@
    "finals": [
     "GrandSummonerGovannon"
    ],
-   "line": 485
+   "line": 494
   },
   {
    "id": "darkness-albion",
@@ -800,7 +795,7 @@
    "finals": [
     "Legion"
    ],
-   "line": 486
+   "line": 495
   },
   {
    "id": "darkness-midgard",
@@ -812,7 +807,7 @@
    "finals": [
     "Legion"
    ],
-   "line": 487
+   "line": 496
   },
   {
    "id": "darkness-hibernia",
@@ -824,7 +819,7 @@
    "finals": [
     "Legion"
    ],
-   "line": 488
+   "line": 497
   },
   {
    "id": "openworld-albion-greenknight",
@@ -836,7 +831,7 @@
    "finals": [
     "OFGreenKnight"
    ],
-   "line": 2591
+   "line": 2687
   },
   {
    "id": "openworld-albion-coliath",
@@ -848,7 +843,7 @@
    "finals": [
     "Colialt"
    ],
-   "line": 2593
+   "line": 2689
   },
   {
    "id": "openworld-albion-emthoro",
@@ -860,7 +855,7 @@
    "finals": [
     "SpiritOfLordEmthoro"
    ],
-   "line": 2595
+   "line": 2691
   },
   {
    "id": "openworld-midgard-glaciergiant",
@@ -872,7 +867,7 @@
    "finals": [
     "GlacierGiant"
    ],
-   "line": 2598
+   "line": 2694
   },
   {
    "id": "openworld-midgard-wreth-jotun",
@@ -884,7 +879,7 @@
    "finals": [
     "WrethOfWinterJotun"
    ],
-   "line": 2600
+   "line": 2696
   },
   {
    "id": "openworld-midgard-wreth-arachite",
@@ -896,7 +891,7 @@
    "finals": [
     "WrethOfWinterArachite"
    ],
-   "line": 2602
+   "line": 2698
   },
   {
    "id": "openworld-midgard-wreth-spider",
@@ -908,7 +903,7 @@
    "finals": [
     "WrethOfWinterSpider"
    ],
-   "line": 2604
+   "line": 2700
   },
   {
    "id": "openworld-midgard-wreth-crab",
@@ -920,7 +915,7 @@
    "finals": [
     "WrethOfWinterCrab"
    ],
-   "line": 2606
+   "line": 2702
   },
   {
    "id": "openworld-midgard-wreth-scorpion",
@@ -932,7 +927,7 @@
    "finals": [
     "WrethOfWinterScorp"
    ],
-   "line": 2608
+   "line": 2704
   },
   {
    "id": "openworld-midgard-revenant",
@@ -944,7 +939,7 @@
    "finals": [
     "RaumarikRevenant"
    ],
-   "line": 2610
+   "line": 2706
   },
   {
    "id": "openworld-midgard-mortufoghus",
@@ -956,7 +951,7 @@
    "finals": [
     "Mortufoghus"
    ],
-   "line": 2612
+   "line": 2708
   },
   {
    "id": "openworld-hibernia-evern",
@@ -968,7 +963,7 @@
    "finals": [
     "Evern"
    ],
-   "line": 2615
+   "line": 2711
   },
   {
    "id": "openworld-hibernia-juggernaut",
@@ -980,7 +975,7 @@
    "finals": [
     "EpicJuggernaut"
    ],
-   "line": 2617
+   "line": 2713
   },
   {
    "id": "openworld-hibernia-curengkur",
@@ -992,7 +987,7 @@
    "finals": [
     "Curengkur"
    ],
-   "line": 2619
+   "line": 2715
   },
   {
    "id": "openworld-hibernia-marfoirwort",
@@ -1004,7 +999,7 @@
    "finals": [
     "Marfoirwort"
    ],
-   "line": 2621
+   "line": 2717
   },
   {
    "id": "openworld-hibernia-mollunero",
@@ -1016,7 +1011,7 @@
    "finals": [
     "Mollunero"
    ],
-   "line": 2623
+   "line": 2719
   }
  ],
  "neutralObjectives": {
@@ -1288,10 +1283,10 @@
   "Answered by the owner (2026-11-06): throws and other unique triggers target bots too. Since 1.2 the boss scripts pick through EncounterTargets (real players and bots); picks that move their victim include bots where that encounter's AllowBotDisplacement is on (shipped per encounter, EpicEncounterMechanics.ShippedPerEncounter; globally off), and a move a script still picked for real players only would be listed under 'Player-only mechanics' (none is today)."
  ],
  "counts": {
-  "scripts": 214,
+  "scripts": 215,
   "encounters": 238,
   "encountersWithRules": 233,
-  "rules": 871,
+  "rules": 869,
   "rulesByKind": {
    "adds": 156,
    "aggro_wipe": 14,
@@ -1302,7 +1297,6 @@
    "immune_while": 67,
    "linked_pack": 120,
    "offline_change": 23,
-   "pet_devour": 2,
    "phase": 57,
    "position_puzzle": 10,
    "reflect": 8,
@@ -1310,9 +1304,9 @@
    "teleport": 32,
    "tether": 56
   },
-  "rulesVerified": 871,
+  "rulesVerified": 869,
   "rulesRead": 503,
-  "rulesInferred": 368,
+  "rulesInferred": 366,
   "handEntries": 2
  },
  "scriptsWithoutEncounter": [],
@@ -7344,7 +7338,7 @@
    "file": "source/server/GameServer/scripts/namedmobs/Dragons/HibCuuldurach.cs",
    "lines": [
     13,
-    268
+    271
    ],
    "dungeon": "Cuuldurach's lair (Sheeroe Hills)",
    "region": 200,
@@ -7367,7 +7361,7 @@
      "maxHealth": 1500,
      "level": "(byte)Util.Random(50, 55)",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/HibCuuldurach.cs",
-     "line": 1033
+     "line": 1036
     },
     {
      "class": "CuuldurachSpawnedAdd",
@@ -7380,7 +7374,7 @@
      "maxHealth": 5000,
      "level": "(byte)Util.Random(60, 64)",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/HibCuuldurach.cs",
-     "line": 1361
+     "line": 1364
     }
    ],
    "rules": [
@@ -7388,8 +7382,8 @@
      "kind": "immune_while",
      "summary": "Takes no damage while it is out of its lair (DragonLairPlacement.LairRadius from its spawn).",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/HibCuuldurach.cs",
-     "line": 54,
-     "lineEnd": 71,
+     "line": 57,
+     "lineEnd": 74,
      "anchor": "{",
      "confidence": "inferred",
      "sourceClass": "HibCuuldurach",
@@ -7399,14 +7393,14 @@
      "tactic": "Fight it in its lair (RealmRaidDragonFight and AutonomousTetherReset already do).",
      "difficulty": "easy for the current raid AI",
      "verified": true,
-     "key": "immune_while@54"
+     "key": "immune_while@57"
     },
     {
      "kind": "adds",
      "summary": "Spawns Cuuldurach's messenger (CuuldurachMessenger): on a timer (Util.Random(80000, 90000) ms); count 1 spawn call in SpawnMssengers",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/HibCuuldurach.cs",
-     "line": 869,
-     "lineEnd": 869,
+     "line": 872,
+     "lineEnd": 872,
      "anchor": "CuuldurachMessenger messenger = new CuuldurachMessenger();",
      "confidence": "inferred",
      "sourceClass": "HibCuuldurachBrain",
@@ -7424,14 +7418,14 @@
      "tactic": "On here since 1.2 (AllowDragonMessengers ships on for this encounter: EpicEncounterMechanics.ShippedPerEncounter). Kill the adds as they spawn (the route already puts script-spawned adds near the front first).",
      "difficulty": "easy for the current raid AI",
      "tacticSource": "default for its kind",
-     "key": "adds@869"
+     "key": "adds@872"
     },
     {
      "kind": "adds",
      "summary": "Spawns CuuldurachSpawnedAdd: from SpawnGlimmers; count 1 spawn call in SpawnGlimmers",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/HibCuuldurach.cs",
-     "line": 1335,
-     "lineEnd": 1335,
+     "line": 1338,
+     "lineEnd": 1338,
      "anchor": "CuuldurachSpawnedAdd add = new CuuldurachSpawnedAdd();",
      "confidence": "inferred",
      "sourceClass": "CuuldurachMessengerBrain",
@@ -7450,14 +7444,14 @@
      "tactic": "Off today (AllowDragonMessengers is false). To play it: kill the adds as they come.",
      "difficulty": "off today",
      "tacticSource": "default for its kind",
-     "key": "adds@1335"
+     "key": "adds@1338"
     },
     {
      "kind": "phase",
      "summary": "At 50% health (Think): starts timer SpawnMssengers; calls SetProperty",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/HibCuuldurach.cs",
-     "line": 507,
-     "lineEnd": 512,
+     "line": 510,
+     "lineEnd": 515,
      "anchor": "if (Body.HealthPercent <= 50 && CanSpawnMessengers == false && !IsRestless && EpicEncounterMechanics.AllowDragonMessengersFor(Body))",
      "confidence": "inferred",
      "sourceClass": "HibCuuldurachBrain",
@@ -7470,14 +7464,14 @@
      "tactic": "On here since 1.2 (AllowDragonMessengers ships on for this encounter: EpicEncounterMechanics.ShippedPerEncounter). Know the threshold: get ready for what it starts (adds, a big hit) before pushing it past.",
      "difficulty": "needs new raid AI",
      "tacticSource": "default for its kind",
-     "key": "phase@507"
+     "key": "phase@510"
     },
     {
      "kind": "phase",
      "summary": "At 90/80/70/60/50/40/30/20/10% health (DragonBreath): starts timer DragonCastDebuff; casts Dragon_PBAOE; calls Raise",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/HibCuuldurach.cs",
-     "line": 768,
-     "lineEnd": 839,
+     "line": 771,
+     "lineEnd": 842,
      "anchor": "if (Body.HealthPercent <= 90 && DragonKaboom1 == false && !Body.IsCasting && !IsRestless)",
      "confidence": "inferred",
      "sourceClass": "HibCuuldurachBrain",
@@ -7498,14 +7492,14 @@
      "tactic": "Know the threshold: get ready for what it starts (adds, a big hit) before pushing it past.",
      "difficulty": "needs new raid AI",
      "tacticSource": "default for its kind",
-     "key": "phase@768"
+     "key": "phase@771"
     },
     {
      "kind": "aggro_wipe",
      "summary": "Lands with an empty aggro list: when it touches down at its spawn at the end of its daytime flight it clears the raiders its flight glare put on it; anyone within its aggro range is picked up again (1.2, True 1.65 port: before, a raider glared just before touchdown stayed on the list, so it never healed on a reset and never flew again).",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/HibCuuldurach.cs",
-     "line": 465,
-     "lineEnd": 465,
+     "line": 468,
+     "lineEnd": 468,
      "anchor": "ClearAggroList();",
      "confidence": "inferred",
      "sourceClass": "HibCuuldurachBrain",
@@ -7513,14 +7507,14 @@
      "tactic": "Nothing to play: it only takes off with no foes and 30 s out of combat, so this is not a tank losing it in a fight; a raid already in the lair is picked up again at once.",
      "difficulty": "easy for the current raid AI",
      "verified": true,
-     "key": "aggro_wipe@465"
+     "key": "aggro_wipe@468"
     },
     {
      "kind": "aggro_wipe",
      "summary": "Clears its aggro list in ResetGlareRoam when if (IsRestless)",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/HibCuuldurach.cs",
-     "line": 717,
-     "lineEnd": 717,
+     "line": 720,
+     "lineEnd": 720,
      "anchor": "ClearAggroList();",
      "confidence": "inferred",
      "sourceClass": "HibCuuldurachBrain",
@@ -7529,7 +7523,7 @@
      "tactic": "Off-tanks pick it up after the wipe; healers keep the casters alive.",
      "difficulty": "easy for the current raid AI",
      "tacticSource": "default for its kind",
-     "key": "aggro_wipe@717"
+     "key": "aggro_wipe@720"
     },
     {
      "kind": "teleport",
@@ -7565,7 +7559,7 @@
      "value": null,
      "target": "ENEMY",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/HibCuuldurach.cs",
-     "line": 892,
+     "line": 895,
      "sourceClass": "HibCuuldurachBrain"
     },
     {
@@ -7579,7 +7573,7 @@
      "value": null,
      "target": "ENEMY",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/HibCuuldurach.cs",
-     "line": 920,
+     "line": 923,
      "sourceClass": "HibCuuldurachBrain"
     },
     {
@@ -7593,7 +7587,7 @@
      "value": null,
      "target": "ENEMY",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/HibCuuldurach.cs",
-     "line": 948,
+     "line": 951,
      "sourceClass": "HibCuuldurachBrain"
     },
     {
@@ -7607,7 +7601,7 @@
      "value": null,
      "target": "ENEMY",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/HibCuuldurach.cs",
-     "line": 976,
+     "line": 979,
      "sourceClass": "HibCuuldurachBrain"
     },
     {
@@ -7621,7 +7615,7 @@
      "value": "50",
      "target": "ENEMY",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/HibCuuldurach.cs",
-     "line": 1004,
+     "line": 1007,
      "sourceClass": "HibCuuldurachBrain"
     }
    ],
@@ -8627,8 +8621,8 @@
      "kind": "reset",
      "summary": "Resets when its aggro list is empty: walks home at full health (waits until 8 s out of combat: EpicEncounterMechanics.FightIsOver)",
      "file": "source/server/GameServer/scripts/namedmobs/DarknessFalls/PrinceAsmoien.cs",
-     "line": 99,
-     "lineEnd": 104,
+     "line": 97,
+     "lineEnd": 102,
      "anchor": "if (!CheckProximityAggro() && DOL.GS.EpicEncounterMechanics.FightIsOver(Body))",
      "confidence": "read",
      "sourceClass": "AsmoienBrain",
@@ -8638,25 +8632,7 @@
      "tactic": "Keep someone on its aggro list until it dies; a wipe resets it (the 8 s quiet rule keeps a big raid's gaps from resetting it).",
      "difficulty": "easy for the current raid AI",
      "tacticSource": "default for its kind",
-     "key": "reset@99"
-    },
-    {
-     "kind": "pet_devour",
-     "summary": "Every 5 s (PetDevourIntervalMilliseconds) the nearest summoned pet within 2,000 (of a player or of a bot) dies and he heals by its maximum health. Never a bot: before 1.2 the check (a controlled brain) matched companion bots and gamebots too and ate one every 5 s (EpicEncounterMechanics.IsDevourablePet).",
-     "file": "source/server/GameServer/scripts/namedmobs/DarknessFalls/PrinceAsmoien.cs",
-     "line": 110,
-     "lineEnd": 122,
-     "anchor": "GameNPC pet = DOL.GS.EpicEncounterMechanics.NearestDevourablePet(Body, Body.GetNPCsInRadius(2000));",
-     "confidence": "inferred",
-     "sourceClass": "AsmoienBrain",
-     "method": "Think",
-     "switch": [
-      "PetDevourIntervalMilliseconds"
-     ],
-     "tactic": "Pet classes leave or park their pets more than 2,000 away before the pull.",
-     "difficulty": "needs new raid AI",
-     "verified": true,
-     "key": "pet_devour@110"
+     "key": "reset@97"
     }
    ],
    "spells": [],
@@ -8686,8 +8662,9 @@
     }
    ],
    "raidAi": "generic dungeon route + tactics (EpicEncounterTactics)",
+   "notes": "Pets can attack normally. The prince no longer consumes summons or heals from them. He still returns home and heals after a fight ends.",
    "aiTactics": {
-    "summary": "Pets out (1.2): he eats the nearest summoned pet within 2,000 every 5 s and heals by its health (real pets only, never a bot). Since the DF raid wave a class whose pet is optional releases it and fights him; a necromancer or animist (its pet is its fight) waits 2,400 away; no autonomous gamebot summons a pet or plants a turret within 3,000 of a fighting prince (2026-11-14: 87 animist turrets went up in Prince Asmoien's 15-minute fight). Period: 'Do not pet this mob, each time he kills something he heals himself' (Allakhazam, Prince Ba'alorien, 2006). (EpicEncounterTactics.DarknessFalls.cs, DF raid wave)",
+    "summary": "Pet classes remain in the fight and use their usual summons and turrets. This also applies to companions and player-led groups.",
     "since": "1.2"
    },
    "verified": true
@@ -8718,8 +8695,8 @@
      "kind": "reset",
      "summary": "Resets when its aggro list is empty: walks home at full health (waits until 8 s out of combat: EpicEncounterMechanics.FightIsOver)",
      "file": "source/server/GameServer/scripts/namedmobs/DarknessFalls/PrinceBaalorien.cs",
-     "line": 98,
-     "lineEnd": 103,
+     "line": 97,
+     "lineEnd": 102,
      "anchor": "if (!CheckProximityAggro() && DOL.GS.EpicEncounterMechanics.FightIsOver(Body))",
      "confidence": "read",
      "sourceClass": "BaalorienBrain",
@@ -8729,25 +8706,7 @@
      "tactic": "Keep someone on its aggro list until it dies; a wipe resets it (the 8 s quiet rule keeps a big raid's gaps from resetting it).",
      "difficulty": "easy for the current raid AI",
      "tacticSource": "default for its kind",
-     "key": "reset@98"
-    },
-    {
-     "kind": "pet_devour",
-     "summary": "Every 5 s (PetDevourIntervalMilliseconds) the nearest summoned pet within 2,000 (of a player or of a bot) dies and he heals by its maximum health. Never a bot: before 1.2 the check (a controlled brain) matched companion bots and gamebots too and ate one every 5 s (EpicEncounterMechanics.IsDevourablePet).",
-     "file": "source/server/GameServer/scripts/namedmobs/DarknessFalls/PrinceBaalorien.cs",
-     "line": 109,
-     "lineEnd": 121,
-     "anchor": "GameNPC pet = DOL.GS.EpicEncounterMechanics.NearestDevourablePet(Body, Body.GetNPCsInRadius(2000));",
-     "confidence": "inferred",
-     "sourceClass": "BaalorienBrain",
-     "method": "Think",
-     "switch": [
-      "PetDevourIntervalMilliseconds"
-     ],
-     "tactic": "Pet classes leave or park their pets more than 2,000 away before the pull and fight without them.",
-     "difficulty": "needs new raid AI",
-     "verified": true,
-     "key": "pet_devour@109"
+     "key": "reset@97"
     }
    ],
    "spells": [],
@@ -8777,10 +8736,10 @@
     }
    ],
    "raidAi": "generic dungeon route + tactics (EpicEncounterTactics)",
-   "notes": "Prince of Darkness Falls. Every five seconds he eats the nearest summoned pet within 2,000 (never a bot, 1.2 fix) and heals by the pet's maximum health (changed from every pet on every brain turn, owner 2026-10-14).",
+   "notes": "Pets can attack normally. The prince no longer consumes summons or heals from them. He still returns home and heals after a fight ends.",
    "currentRaidAi": "2026-11-04: Albion and Hibernia's Darkness Falls raids were each defeated at him (two wipes each, Special Forces joined). 2026-11-14 (e3b8238): Midgard 3.5 minutes, Hibernia 5.5. DF raid AI: tests only.",
    "aiTactics": {
-    "summary": "Pets out (1.2): he eats the nearest summoned pet within 2,000 every 5 s and heals by its health (real pets only, never a bot). Since the DF raid wave a class whose pet is optional releases it and fights him; a necromancer or animist (its pet is its fight) waits 2,400 away; no autonomous gamebot summons a pet or plants a turret within 3,000 of a fighting prince (2026-11-14: 87 animist turrets went up in Prince Asmoien's 15-minute fight). Period: 'Do not pet this mob, each time he kills something he heals himself' (Allakhazam, Prince Ba'alorien, 2006). (EpicEncounterTactics.DarknessFalls.cs, DF raid wave)",
+    "summary": "Pet classes remain in the fight and use their usual summons and turrets. This also applies to companions and player-led groups.",
     "since": "1.2"
    },
    "verified": true
@@ -10097,8 +10056,8 @@
      "kind": "reset",
      "summary": "Resets when its aggro list is empty: walks home at full health",
      "file": "source/server/GameServer/scripts/namedmobs/Fomor/Krackenschtein.cs",
-     "line": 207,
-     "lineEnd": 218,
+     "line": 209,
+     "lineEnd": 220,
      "anchor": "if (!CheckProximityAggro())",
      "confidence": "read",
      "sourceClass": "KrackenschteinBrain",
@@ -10107,14 +10066,14 @@
      "tactic": "Keep someone on its aggro list until it dies; a wipe resets it (the 8 s quiet rule keeps a big raid's gaps from resetting it).",
      "difficulty": "easy for the current raid AI",
      "tacticSource": "default for its kind",
-     "key": "reset@207"
+     "key": "reset@209"
     },
     {
      "kind": "teleport",
      "summary": "Throws TeleportTarget into the air or across the room: one of 4 spots (MoveTo 180, 32956, 37669, 16465, 1028; 180, 31879, 38149, 16465, 2109; 180, 31727, 37401, 16465, 3225; 180, 32159, 36387, 16465, 3618)",
      "file": "source/server/GameServer/scripts/namedmobs/Fomor/Krackenschtein.cs",
-     "line": 189,
-     "lineEnd": 192,
+     "line": 191,
+     "lineEnd": 194,
      "anchor": "case 1: EncounterDisplacement.Move(TeleportTarget, 180, 32956, 37669, 16465, 1028, DisplacementKind.Throw, Body); break;",
      "confidence": "inferred",
      "sourceClass": "KrackenschteinBrain",
@@ -10124,14 +10083,14 @@
      "tactic": "Throw: on since 1.2 for bots too (AllowBotDisplacement for Krackenschtein). A moved bot falls 465 at one of four spots by him and walks back to its party (EncounterDisplacementRecovery: no path, no progress or past its budget and it recalls to the raid after 5 s); healers heal displaced raiders first and the party calls it in /group.",
      "difficulty": "easy for the current raid AI",
      "verified": true,
-     "key": "teleport@189"
+     "key": "teleport@191"
     },
     {
      "kind": "linked_pack",
      "summary": "Brings others into the fight: every NPC with PackageID \"KrackenschteinBaf\" (8 in the world database: 7 fomorian gentarn, 1 fomorian wolfentry)",
      "file": "source/server/GameServer/scripts/namedmobs/Fomor/Krackenschtein.cs",
-     "line": 225,
-     "lineEnd": 225,
+     "line": 227,
+     "lineEnd": 227,
      "anchor": "if (npc.IsAlive && npc.PackageID == \"KrackenschteinBaf\")",
      "confidence": "read",
      "sourceClass": "KrackenschteinBrain",
@@ -10141,7 +10100,7 @@
      "tactic": "Pull its linked pack with it on purpose: clear them first or fight them at the muster.",
      "difficulty": "easy for the current raid AI",
      "tacticSource": "default for its kind",
-     "key": "linked_pack@225"
+     "key": "linked_pack@227"
     }
    ],
    "spells": [
@@ -10156,7 +10115,7 @@
      "value": null,
      "target": "ENEMY",
      "file": "source/server/GameServer/scripts/namedmobs/Fomor/Krackenschtein.cs",
-     "line": 246,
+     "line": 248,
      "sourceClass": "KrackenschteinBrain"
     },
     {
@@ -10170,7 +10129,7 @@
      "value": null,
      "target": "AREA",
      "file": "source/server/GameServer/scripts/namedmobs/Fomor/Krackenschtein.cs",
-     "line": 273,
+     "line": 275,
      "sourceClass": "KrackenschteinBrain"
     }
    ],
@@ -14675,7 +14634,7 @@
    "file": "source/server/GameServer/scripts/namedmobs/Dragons/MidGjalpinulva.cs",
    "lines": [
     13,
-    266
+    269
    ],
    "dungeon": "Gjalpinulva's lair (Malmohus)",
    "region": 100,
@@ -14698,7 +14657,7 @@
      "maxHealth": 1500,
      "level": "(byte)Util.Random(50, 55)",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/MidGjalpinulva.cs",
-     "line": 1035
+     "line": 1038
     },
     {
      "class": "GjalpinulvaSpawnedAdd",
@@ -14711,7 +14670,7 @@
      "maxHealth": 5000,
      "level": "(byte)Util.Random(60, 64)",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/MidGjalpinulva.cs",
-     "line": 1352
+     "line": 1355
     }
    ],
    "rules": [
@@ -14719,8 +14678,8 @@
      "kind": "immune_while",
      "summary": "Takes no damage while it is out of its lair (DragonLairPlacement.LairRadius from its spawn).",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/MidGjalpinulva.cs",
-     "line": 54,
-     "lineEnd": 71,
+     "line": 57,
+     "lineEnd": 74,
      "anchor": "{",
      "confidence": "inferred",
      "sourceClass": "MidGjalpinulva",
@@ -14730,14 +14689,14 @@
      "tactic": "Fight it in its lair (RealmRaidDragonFight and AutonomousTetherReset already do).",
      "difficulty": "easy for the current raid AI",
      "verified": true,
-     "key": "immune_while@54"
+     "key": "immune_while@57"
     },
     {
      "kind": "adds",
      "summary": "Spawns Gjalpinulva's messenger (GjalpinulvaMessenger): on a timer (Util.Random(80000, 90000) ms); count 1 spawn call in SpawnMssengers",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/MidGjalpinulva.cs",
-     "line": 868,
-     "lineEnd": 868,
+     "line": 871,
+     "lineEnd": 871,
      "anchor": "GjalpinulvaMessenger messenger = new GjalpinulvaMessenger();",
      "confidence": "inferred",
      "sourceClass": "MidGjalpinulvaBrain",
@@ -14755,14 +14714,14 @@
      "tactic": "On here since 1.2 (AllowDragonMessengers ships on for this encounter: EpicEncounterMechanics.ShippedPerEncounter). Kill the adds as they spawn (the route already puts script-spawned adds near the front first).",
      "difficulty": "easy for the current raid AI",
      "tacticSource": "default for its kind",
-     "key": "adds@868"
+     "key": "adds@871"
     },
     {
      "kind": "adds",
      "summary": "Spawns GjalpinulvaSpawnedAdd: from SpawnDrakulvs; count 1 spawn call in SpawnDrakulvs",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/MidGjalpinulva.cs",
-     "line": 1326,
-     "lineEnd": 1326,
+     "line": 1329,
+     "lineEnd": 1329,
      "anchor": "GjalpinulvaSpawnedAdd add = new GjalpinulvaSpawnedAdd();",
      "confidence": "inferred",
      "sourceClass": "GjalpinulvaMessengerBrain",
@@ -14781,14 +14740,14 @@
      "tactic": "Off today (AllowDragonMessengers is false). To play it: kill the adds as they come.",
      "difficulty": "off today",
      "tacticSource": "default for its kind",
-     "key": "adds@1326"
+     "key": "adds@1329"
     },
     {
      "kind": "phase",
      "summary": "At 50% health (Think): starts timer SpawnMssengers; calls SetProperty",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/MidGjalpinulva.cs",
-     "line": 504,
-     "lineEnd": 509,
+     "line": 507,
+     "lineEnd": 512,
      "anchor": "if (Body.HealthPercent <= 50 && CanSpawnMessengers == false && !IsRestless && EpicEncounterMechanics.AllowDragonMessengersFor(Body))",
      "confidence": "inferred",
      "sourceClass": "MidGjalpinulvaBrain",
@@ -14801,14 +14760,14 @@
      "tactic": "On here since 1.2 (AllowDragonMessengers ships on for this encounter: EpicEncounterMechanics.ShippedPerEncounter). Know the threshold: get ready for what it starts (adds, a big hit) before pushing it past.",
      "difficulty": "needs new raid AI",
      "tacticSource": "default for its kind",
-     "key": "phase@504"
+     "key": "phase@507"
     },
     {
      "kind": "phase",
      "summary": "At 90/80/70/60/50/40/30/20/10% health (DragonBreath): starts timer DragonCastDebuff; casts Dragon_PBAOE; calls Raise",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/MidGjalpinulva.cs",
-     "line": 767,
-     "lineEnd": 838,
+     "line": 770,
+     "lineEnd": 841,
      "anchor": "if (Body.HealthPercent <= 90 && DragonKaboom1 == false && !Body.IsCasting && !IsRestless)",
      "confidence": "inferred",
      "sourceClass": "MidGjalpinulvaBrain",
@@ -14829,14 +14788,14 @@
      "tactic": "Know the threshold: get ready for what it starts (adds, a big hit) before pushing it past.",
      "difficulty": "needs new raid AI",
      "tacticSource": "default for its kind",
-     "key": "phase@767"
+     "key": "phase@770"
     },
     {
      "kind": "aggro_wipe",
      "summary": "Lands with an empty aggro list: when it touches down at its spawn at the end of its daytime flight it clears the raiders its flight glare put on it; anyone within its aggro range is picked up again (1.2, True 1.65 port: before, a raider glared just before touchdown stayed on the list, so it never healed on a reset and never flew again).",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/MidGjalpinulva.cs",
-     "line": 462,
-     "lineEnd": 462,
+     "line": 465,
+     "lineEnd": 465,
      "anchor": "ClearAggroList();",
      "confidence": "inferred",
      "sourceClass": "MidGjalpinulvaBrain",
@@ -14844,14 +14803,14 @@
      "tactic": "Nothing to play: it only takes off with no foes and 30 s out of combat, so this is not a tank losing it in a fight; a raid already in the lair is picked up again at once.",
      "difficulty": "easy for the current raid AI",
      "verified": true,
-     "key": "aggro_wipe@462"
+     "key": "aggro_wipe@465"
     },
     {
      "kind": "aggro_wipe",
      "summary": "Clears its aggro list in ResetGlareRoam when if (IsRestless)",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/MidGjalpinulva.cs",
-     "line": 716,
-     "lineEnd": 716,
+     "line": 719,
+     "lineEnd": 719,
      "anchor": "ClearAggroList();",
      "confidence": "inferred",
      "sourceClass": "MidGjalpinulvaBrain",
@@ -14860,7 +14819,7 @@
      "tactic": "Off-tanks pick it up after the wipe; healers keep the casters alive.",
      "difficulty": "easy for the current raid AI",
      "tacticSource": "default for its kind",
-     "key": "aggro_wipe@716"
+     "key": "aggro_wipe@719"
     },
     {
      "kind": "teleport",
@@ -14896,7 +14855,7 @@
      "value": null,
      "target": "ENEMY",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/MidGjalpinulva.cs",
-     "line": 891,
+     "line": 894,
      "sourceClass": "MidGjalpinulvaBrain"
     },
     {
@@ -14910,7 +14869,7 @@
      "value": null,
      "target": "ENEMY",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/MidGjalpinulva.cs",
-     "line": 919,
+     "line": 922,
      "sourceClass": "MidGjalpinulvaBrain"
     },
     {
@@ -14924,7 +14883,7 @@
      "value": null,
      "target": "ENEMY",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/MidGjalpinulva.cs",
-     "line": 947,
+     "line": 950,
      "sourceClass": "MidGjalpinulvaBrain"
     },
     {
@@ -14938,7 +14897,7 @@
      "value": null,
      "target": "ENEMY",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/MidGjalpinulva.cs",
-     "line": 975,
+     "line": 978,
      "sourceClass": "MidGjalpinulvaBrain"
     },
     {
@@ -14952,7 +14911,7 @@
      "value": "50",
      "target": "ENEMY",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/MidGjalpinulva.cs",
-     "line": 1003,
+     "line": 1006,
      "sourceClass": "MidGjalpinulvaBrain"
     }
    ],
@@ -14993,7 +14952,7 @@
    "file": "source/server/GameServer/scripts/namedmobs/Dragons/AlbGolestandt.cs",
    "lines": [
     13,
-    267
+    270
    ],
    "dungeon": "Golestandt's lair (Dartmoor)",
    "region": 1,
@@ -15016,7 +14975,7 @@
      "maxHealth": 1500,
      "level": "(byte)Util.Random(50, 55)",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/AlbGolestandt.cs",
-     "line": 1029
+     "line": 1032
     },
     {
      "class": "GolestandtSpawnedAdd",
@@ -15029,7 +14988,7 @@
      "maxHealth": 5000,
      "level": "(byte)Util.Random(60, 64)",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/AlbGolestandt.cs",
-     "line": 1357
+     "line": 1360
     }
    ],
    "rules": [
@@ -15037,8 +14996,8 @@
      "kind": "immune_while",
      "summary": "Takes no damage while it is out of its lair (DragonLairPlacement.LairRadius from its spawn).",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/AlbGolestandt.cs",
-     "line": 55,
-     "lineEnd": 72,
+     "line": 58,
+     "lineEnd": 75,
      "anchor": "{",
      "confidence": "inferred",
      "sourceClass": "AlbGolestandt",
@@ -15048,14 +15007,14 @@
      "tactic": "Fight it in its lair (RealmRaidDragonFight and AutonomousTetherReset already do).",
      "difficulty": "easy for the current raid AI",
      "verified": true,
-     "key": "immune_while@55"
+     "key": "immune_while@58"
     },
     {
      "kind": "adds",
      "summary": "Spawns Golestandt's messenger (GolestandtMessenger): on a timer (Util.Random(80000, 90000) ms); count 1 spawn call in SpawnMssengers",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/AlbGolestandt.cs",
-     "line": 865,
-     "lineEnd": 865,
+     "line": 868,
+     "lineEnd": 868,
      "anchor": "GolestandtMessenger messenger = new GolestandtMessenger();",
      "confidence": "inferred",
      "sourceClass": "AlbGolestandtBrain",
@@ -15073,14 +15032,14 @@
      "tactic": "On here since 1.2 (AllowDragonMessengers ships on for this encounter: EpicEncounterMechanics.ShippedPerEncounter). Kill the adds as they spawn (the route already puts script-spawned adds near the front first).",
      "difficulty": "easy for the current raid AI",
      "tacticSource": "default for its kind",
-     "key": "adds@865"
+     "key": "adds@868"
     },
     {
      "kind": "adds",
      "summary": "Spawns GolestandtSpawnedAdd: from SpawnGraniteGiants; count 1 spawn call in SpawnGraniteGiants",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/AlbGolestandt.cs",
-     "line": 1331,
-     "lineEnd": 1331,
+     "line": 1334,
+     "lineEnd": 1334,
      "anchor": "GolestandtSpawnedAdd add = new GolestandtSpawnedAdd();",
      "confidence": "inferred",
      "sourceClass": "GolestandtMessengerBrain",
@@ -15099,14 +15058,14 @@
      "tactic": "Off today (AllowDragonMessengers is false). To play it: kill the adds as they come.",
      "difficulty": "off today",
      "tacticSource": "default for its kind",
-     "key": "adds@1331"
+     "key": "adds@1334"
     },
     {
      "kind": "phase",
      "summary": "At 50% health (Think): starts timer SpawnMssengers; calls SetProperty",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/AlbGolestandt.cs",
-     "line": 505,
-     "lineEnd": 510,
+     "line": 508,
+     "lineEnd": 513,
      "anchor": "if (Body.HealthPercent <= 50 && CanSpawnMessengers == false && !IsRestless && EpicEncounterMechanics.AllowDragonMessengersFor(Body))",
      "confidence": "inferred",
      "sourceClass": "AlbGolestandtBrain",
@@ -15119,14 +15078,14 @@
      "tactic": "On here since 1.2 (AllowDragonMessengers ships on for this encounter: EpicEncounterMechanics.ShippedPerEncounter). Know the threshold: get ready for what it starts (adds, a big hit) before pushing it past.",
      "difficulty": "needs new raid AI",
      "tacticSource": "default for its kind",
-     "key": "phase@505"
+     "key": "phase@508"
     },
     {
      "kind": "phase",
      "summary": "At 90/80/70/60/50/40/30/20/10% health (DragonBreath): starts timer DragonCastDebuff; casts Dragon_PBAOE; calls Raise",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/AlbGolestandt.cs",
-     "line": 764,
-     "lineEnd": 835,
+     "line": 767,
+     "lineEnd": 838,
      "anchor": "if (Body.HealthPercent <= 90 && DragonKaboom1 == false && !Body.IsCasting && !IsRestless)",
      "confidence": "inferred",
      "sourceClass": "AlbGolestandtBrain",
@@ -15147,14 +15106,14 @@
      "tactic": "Know the threshold: get ready for what it starts (adds, a big hit) before pushing it past.",
      "difficulty": "needs new raid AI",
      "tacticSource": "default for its kind",
-     "key": "phase@764"
+     "key": "phase@767"
     },
     {
      "kind": "aggro_wipe",
      "summary": "Lands with an empty aggro list: when it touches down at its spawn at the end of its daytime flight it clears the raiders its flight glare put on it; anyone within its aggro range is picked up again (1.2, True 1.65 port: before, a raider glared just before touchdown stayed on the list, so it never healed on a reset and never flew again).",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/AlbGolestandt.cs",
-     "line": 463,
-     "lineEnd": 463,
+     "line": 466,
+     "lineEnd": 466,
      "anchor": "ClearAggroList();",
      "confidence": "inferred",
      "sourceClass": "AlbGolestandtBrain",
@@ -15162,14 +15121,14 @@
      "tactic": "Nothing to play: it only takes off with no foes and 30 s out of combat, so this is not a tank losing it in a fight; a raid already in the lair is picked up again at once.",
      "difficulty": "easy for the current raid AI",
      "verified": true,
-     "key": "aggro_wipe@463"
+     "key": "aggro_wipe@466"
     },
     {
      "kind": "aggro_wipe",
      "summary": "Clears its aggro list in ResetGlareRoam when if (IsRestless)",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/AlbGolestandt.cs",
-     "line": 713,
-     "lineEnd": 713,
+     "line": 716,
+     "lineEnd": 716,
      "anchor": "ClearAggroList();",
      "confidence": "inferred",
      "sourceClass": "AlbGolestandtBrain",
@@ -15178,7 +15137,7 @@
      "tactic": "Off-tanks pick it up after the wipe; healers keep the casters alive.",
      "difficulty": "easy for the current raid AI",
      "tacticSource": "default for its kind",
-     "key": "aggro_wipe@713"
+     "key": "aggro_wipe@716"
     },
     {
      "kind": "teleport",
@@ -15214,7 +15173,7 @@
      "value": null,
      "target": "ENEMY",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/AlbGolestandt.cs",
-     "line": 888,
+     "line": 891,
      "sourceClass": "AlbGolestandtBrain"
     },
     {
@@ -15228,7 +15187,7 @@
      "value": null,
      "target": "ENEMY",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/AlbGolestandt.cs",
-     "line": 916,
+     "line": 919,
      "sourceClass": "AlbGolestandtBrain"
     },
     {
@@ -15242,7 +15201,7 @@
      "value": null,
      "target": "ENEMY",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/AlbGolestandt.cs",
-     "line": 944,
+     "line": 947,
      "sourceClass": "AlbGolestandtBrain"
     },
     {
@@ -15256,7 +15215,7 @@
      "value": null,
      "target": "ENEMY",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/AlbGolestandt.cs",
-     "line": 972,
+     "line": 975,
      "sourceClass": "AlbGolestandtBrain"
     },
     {
@@ -15270,7 +15229,7 @@
      "value": "50",
      "target": "ENEMY",
      "file": "source/server/GameServer/scripts/namedmobs/Dragons/AlbGolestandt.cs",
-     "line": 1000,
+     "line": 1003,
      "sourceClass": "AlbGolestandtBrain"
     }
    ],

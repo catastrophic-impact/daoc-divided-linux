@@ -162,22 +162,9 @@ namespace DOL.GS.Scripts
 
                 foreach (GamePlayer player in GetPlayersInRadius(500))
                 {
-
-                    // A relic carrier cannot be teleported (relic audit 2026-10-31, L7). Every other teleporter, portal stone
-
-                    // and teleport spell already refused one, and the bots' frontier boarding does; the frontier porter
-
-                    // circle did not, so a player could port a relic home while a bot had to walk it.
-
+                    // The departure callback checks again and explains any refusal.
                     if (GameRelic.IsPlayerCarryingRelic(player))
-
-                    {
-
-                        player.Out.SendMessage("You cannot teleport while carrying a relic.", eChatType.CT_System, eChatLoc.CL_SystemWindow);
-
                         continue;
-
-                    }
 
                     player.Out.SendMessage(this.Name + " says, \"" + portMessage + "\"", eChatType.CT_Say,
                         eChatLoc.CL_ChatWindow);
@@ -586,16 +573,37 @@ namespace DOL.GS.Scripts
                         break;
                 }
 
-                //Move the player to the designated port location.
                 if (PortLocation != null)
-                {
-                    //Remove the Necklace.
-                    player.Inventory.RemoveItem(medallion);
-                    player.MoveTo(PortLocation);
-                }
+                    CompletePort(player, medallion, PortLocation);
             }
 
             return 0;
+        }
+
+        private static void CompletePort(GamePlayer player, DbInventoryItem medallion, GameLocation destination)
+        {
+            // DR-703: both timers rebuild the passenger list. Someone can enter the
+            // circle or pick up a relic after the announcement.
+            var inventory = player.Inventory;
+            if (medallion == null || !ReferenceEquals(inventory.GetItem(eInventorySlot.Mythical), medallion))
+                return;
+
+            if (GameRelic.IsPlayerCarryingRelic(player))
+            {
+                player.Out.SendMessage(GameRelic.CarrierPortRefusal, eChatType.CT_System, eChatLoc.CL_SystemWindow);
+                return;
+            }
+
+            if (!player.MoveTo(destination))
+                return;
+
+            // MoveTo runs region-change handlers. RemoveItem uses a slot number, so
+            // confirm the original ticket still occupies that slot before charging it.
+            lock (inventory.Lock)
+            {
+                if (ReferenceEquals(inventory.GetItem((eInventorySlot)medallion.SlotPosition), medallion))
+                    inventory.RemoveItem(medallion);
+            }
         }
 
         public override bool AddToWorld()

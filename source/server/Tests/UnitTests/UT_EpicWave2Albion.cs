@@ -196,7 +196,7 @@ namespace DOL.UnitTests
             // Albion's rules are dungeon rules (one mechanism for every dungeon since the wave-2 merge).
             Assert.That(EpicEncounterTactics.AllDungeonRules.Select(r => r.Encounter), Is.SupersetOf(new[]
             {
-                "Orshom", "DraargusMighty", "Funus", "PrinceAsmoien", "SkeletalSacristan", "LichLordSanguis", "SoulReckoner",
+                "Orshom", "DraargusMighty", "Funus", "SkeletalSacristan", "LichLordSanguis", "SoulReckoner",
                 "CryptLord",
             }));
             EpicEncounterTactics.Tactic Row(string boss) => EpicEncounterTactics.Catalog.Single(t => t.Boss == boss);
@@ -589,16 +589,16 @@ namespace DOL.UnitTests
         // ---- Darkness Falls ----------------------------------------------------------------------------------------------
 
         [Test]
-        public void PetOwnersKeepTheirPetsAwayFromThePetEatingPrinces()
+        public void PetClassesCanEngageAsmoien()
         {
             var prince = Npc<TestAsmoien>(24868, 32144, 16086);
-            var a = EpicEncounterTactics.PrincePetAdvice(new(25000, 32144, 16086), prince, true);
-            Assert.That(a.Value.Action, Is.EqualTo(EpicEncounterTactics.BotAction.StandOff));
-            Assert.That(Flat(a.Value.StandAt.Value, At(prince)), Is.EqualTo(EpicEncounterTactics.PrincePetSafeDistance).Within(1));
-            Assert.That(EpicEncounterTactics.PrincePetAdvice(new(25000, 32144, 16086), prince, false), Is.Null, "no pet: fight him");
             var bot = Npc<Bot>(25000, 32144, 16086);
-            Assert.That(EpicEncounterTactics.PetOf(bot), Is.Null);
-            Assert.That(EpicEncounterTactics.Decide(bot, prince, [prince], 0, false, 1_000).Action, Is.EqualTo(EpicEncounterTactics.BotAction.None));
+            foreach (var characterClass in new ICharacterClass[] { new ClassTheurgist(), new ClassNecromancer(), new ClassAnimist() })
+            {
+                bot.Class = characterClass;
+                var decision = EpicEncounterTactics.Decide(bot, prince, [prince], 0, false, 1_000);
+                Assert.That(decision.Action, Is.EqualTo(EpicEncounterTactics.BotAction.None), characterClass.GetType().Name);
+            }
         }
 
         [Test]
@@ -634,7 +634,7 @@ namespace DOL.UnitTests
             Assume.That(dir, Is.Not.Null, "the line files are next to the sources");
             string lines = File.ReadAllText(Path.Combine(dir, "GameServer", "bots", "autonomous", "data", "chat", "combat_calls.lines"));
             var reasons = new[] { "funus-puzzle", "sacristan-ambush", "reckoner-room", "sanguis-finish", "cold-fire", "sphere-first",
-                "prince-pets", "required-add", "ranged-add", "hazard", "fight-at-home" };
+                "required-add", "ranged-add", "hazard", "fight-at-home" };
             foreach (string reason in reasons)
                 Assert.That(lines, Does.Contain("@topic " + EncounterMechanicCalls.TopicFor(reason) + "\n").Or.Contain("@topic " + EncounterMechanicCalls.TopicFor(reason) + "\r\n"), reason);
             foreach (var (encounter, suffix) in EncounterDisplacementRecovery.EncounterTopics)

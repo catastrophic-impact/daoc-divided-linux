@@ -1508,9 +1508,17 @@ namespace DOL.GS
                 damageAmount = criticalAmount = 0;
 
             Spells.ModernMauler.Protect(this, source, damageType, ref damageAmount, ref criticalAmount);
-            int maulerOldHealth = Health;
-			Health -= damageAmount + criticalAmount;
-            Spells.ModernMauler.ReceivedDamage(this, source, Math.Max(0, maulerOldHealth - Health));
+            // Combat workers can resolve several hits on one target in the same tick.
+            // Share the target's heal/regen lock so each hit sees the last completed write.
+            int healthLost;
+            lock (_changeHealthLock)
+            {
+                int healthBefore = Health;
+                Health = healthBefore - (damageAmount + criticalAmount);
+                healthLost = Math.Max(0, healthBefore - Health);
+            }
+
+            Spells.ModernMauler.ReceivedDamage(this, source, healthLost);
 
 			if (source is GameLiving && source != this)
 				RealmAbilities.ModernDivineIntervention.Absorb(this, damageAmount + criticalAmount);
@@ -2012,9 +2020,8 @@ namespace DOL.GS
 			}
 		}
 
-		// Temporary locks to help a little with the race condition mess around health, endurance, and power.
-		// This is mainly helpful for concurrent heals / regen ticks. Attacks don't do damage via `ChangeHealth`.
-		private Lock _changeHealthLock = new();
+		// TakeDamage and ChangeHealth must serialize their read-modify-write on this living.
+		private readonly Lock _changeHealthLock = new();
 		private Lock _changeManaLock = new();
 		private Lock _changeEnduranceLock = new();
 

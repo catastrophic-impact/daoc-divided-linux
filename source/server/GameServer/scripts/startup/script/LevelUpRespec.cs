@@ -91,34 +91,16 @@ namespace DOL.GS.GameEvents
                 }
 			}
 			
-			// Fixed Level Respecs
-			switch (player.Level)
-			{
-					// full respec on level 5 since 1.70
-				case 5:
-					//player.RespecAmountAllSkill++;
-					//player.IsLevelRespecUsed = false;
-					break;
-				case 6:
-					//if (player.IsLevelRespecUsed) break;
-					//player.RespecAmountAllSkill--;
-					break;
-
-					// single line respec
-				case 20:
-				case 40:
-					{
-						//player.RespecAmountSingleSkill++; // Give character their free respecs at 20 and 40
-						//player.IsLevelRespecUsed = false;
-						break;
-					}
-				case 21:
-				case 41:
-					{
-						//if (player.IsLevelRespecUsed) break;
-						//player.RespecAmountSingleSkill--; // Remove free respecs if it wasn't used
-						break;
-					}
+            player.ExpirePurchasedLine();
+            switch (player.Level)
+            {
+                case 20:
+                case 40:
+                    // The flag is persisted separately from stones and only valid at this level.
+                    player.IsLevelRespecUsed = player.RespecAmountSingleSkill >= 2;
+                    if (!player.IsLevelRespecUsed)
+                        player.Out.SendMessage("You have a free single-line respec until your next level.", eChatType.CT_Important, eChatLoc.CL_SystemWindow);
+                    break;
                 case 50:
                     {
                         player.RespecAmountAllSkill = 1;

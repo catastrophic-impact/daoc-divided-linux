@@ -5466,11 +5466,6 @@ namespace DOL.AI.Brain
 
             bool casted = false;
 
-            // No pet near an encounter that devours pets (AutonomousPetSupport.PetEaterNear).
-            if ((AutonomousPetSupport.IsMainPetSummon(spell.SpellType) || spell.SpellType == eSpellType.SummonMinion) &&
-                AutonomousPetSupport.PetEaterNear(Body) != null)
-                return false;
-
             Body.TargetObject = null;
 
             if (spell.NeedInstrument)

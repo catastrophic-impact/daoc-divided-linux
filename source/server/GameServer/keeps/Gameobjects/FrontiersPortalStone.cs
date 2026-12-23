@@ -38,16 +38,67 @@ namespace DOL.GS.Keeps
 		public void MoveToPosition(DbKeepPosition position)
 		{ }
 
-		public override eRealm Realm
+		// A few NF stones are standalone WorldObjects inside capturable keeps. Resolve
+		// the live keep just like a component stone, including after a change of owner.
+		private AbstractGameKeep ControllingKeep
 		{
 			get
 			{
-				if (m_component != null)
-					return m_component.Keep.Realm;
-				if (CurrentRegion.ID == 163)
-					return CurrentZone.Realm;
-				return base.Realm;
+				if (Component != null)
+					return Component.Keep;
+				if (CurrentRegionID == DefaultKeepManager.DEFAULT_FRONTIERS_REGION && CurrentZone is Zone zone)
+				{
+					foreach (IArea area in zone.GetAreasOfSpot(this))
+						if (area is KeepArea { Keep: GameKeep keep })
+							return keep;
+				}
+				return null;
 			}
+		}
+
+		private eRealm BorderRealm
+		{
+			get
+			{
+				if (CurrentRegionID != DefaultKeepManager.DEFAULT_FRONTIERS_REGION || CurrentZone is not Zone zone)
+					return base.Realm;
+				if (zone.Realm != eRealm.None)
+					return zone.Realm;
+				if (base.Realm != eRealm.None)
+					return base.Realm;
+
+				// The six NF border zones and their portal stones are neutral in the shipped world.
+				return zone.ID switch
+				{
+					169 or 170 => eRealm.Midgard,  // Yggdra Forest, Uppland
+					173 or 174 => eRealm.Hibernia, // Cruachan Gorge, Mount Collory
+					175 or 176 => eRealm.Albion,   // Snowdonia, Forest Sauvage
+					_ => eRealm.None
+				};
+			}
+		}
+
+		public override eRealm Realm => ControllingKeep?.Realm ?? BorderRealm;
+
+		internal static string KeepRefusal(AbstractGameKeep keep, eRealm realm)
+		{
+			if (keep.Realm != realm)
+				return "Your realm must control " + keep.Name + " to teleport.";
+			if (keep is GameKeep fort)
+			{
+				if (fort.InCombat)
+					return "You can't teleport while " + fort.Name + " is under attack.";
+				if (!fort.OwnsAllTowers)
+					return "Your realm must control all the towers of " + fort.Name + " to teleport.";
+			}
+			return null;
+		}
+
+		internal string SourceRefusal(eRealm realm)
+		{
+			if (ControllingKeep is AbstractGameKeep keep)
+				return KeepRefusal(keep, realm);
+			return BorderRealm == realm ? null : "This portal stone does not belong to your realm.";
 		}
 
 		public override string Name
@@ -70,17 +121,12 @@ namespace DOL.GS.Keeps
 			{
 				if (player.Client.Account.PrivLevel == (int)ePrivLevel.Player)
 				{
-					if (player.Realm != this.Realm)
-						return false;
-
-					if (Component != null && Component.Keep is GameKeep)
+					string refusal = GameRelic.IsPlayerCarryingRelic(player) ? GameRelic.CarrierPortRefusal : SourceRefusal(player.Realm);
+					if (refusal != null)
 					{
-						if ((Component.Keep as GameKeep).OwnsAllTowers == false || (Component.Keep as GameKeep).InCombat)
-							return false;
-					}
-
-					if (GameRelic.IsPlayerCarryingRelic(player))
+						player.Out.SendMessage(refusal, eChatType.CT_System, eChatLoc.CL_SystemWindow);
 						return false;
+					}
 				}
 
 				// open up the warmap window

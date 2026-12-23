@@ -2825,10 +2825,12 @@ namespace DOL.GS
 				if (bot.CharacterClass?.ID == (int)eCharacterClass.Savage)
 				{
 					if (!SavageBotWeaponPolicy.TryBestActiveSlot(bot, out eActiveWeaponSlot savageSlot))
+					{
 						bot.EnsureBotWeaponReady();
-					if (!SavageBotWeaponPolicy.TryBestActiveSlot(bot, out savageSlot))
-						return;
-					if (savageSlot != ActiveWeaponSlot)
+						if (!SavageBotWeaponPolicy.TryBestActiveSlot(bot, out savageSlot))
+							return;
+					}
+					if (!bot.HoldsWeaponSet(savageSlot))
 					{
 						if (attackComponent.AttackState)
 							attackComponent.StopAttack();

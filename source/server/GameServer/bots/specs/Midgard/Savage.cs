@@ -197,6 +197,17 @@ namespace DOL.GS
             if (bot?.Inventory == null || bot.CharacterClass?.ID != (int)eCharacterClass.Savage)
                 return false;
 
+            // DR-706: account companions carry the character's equipment. Use the same
+            // trained/saved selection as at summon time, even when the generated plan differs.
+            if (checkProficiency && bot.IsAccountCompanion)
+            {
+                var equipped = bot.EquippedCompanionWeaponSet();
+                if (!equipped.HasValue)
+                    return false;
+                slot = equipped.Value;
+                return true;
+            }
+
             double oneHand = CombatScore(bot, bot.Inventory.GetItem(eInventorySlot.RightHandWeapon),
                 eInventorySlot.RightHandWeapon, checkProficiency);
             double twoHand = CombatScore(bot, bot.Inventory.GetItem(eInventorySlot.TwoHandWeapon),

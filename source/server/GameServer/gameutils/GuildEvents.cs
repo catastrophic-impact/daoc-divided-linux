@@ -80,19 +80,26 @@ namespace DOL.GS
 
 		#region LevelUp
 
-		public static void LevelUp(DOLEvent e, object sender, EventArgs args)
-		{
-			GamePlayer player = sender as GamePlayer;
+        // Patch 1.76 gives only the endpoints. Fit the existing quadratic to 253 at 50,
+        // retaining integer truncation (6 at 2, 100 at 25).
+        internal static int MeritForLevel(int level) => level < 2 ? 0 : 3 * level + 103 * level * level / 2500;
 
-			if (player != null && player.IsEligibleToGiveMeritPoints)
-			{
-				// This equation is a rough guess based on Mythics documentation:
-				// ... These scale from 6 at level 2 to 253 at level 50.
-				int meritPoints = (int)((double)player.Level * (3.0 + ((double)player.Level / 25.0)));
-				player.Guild.GainMeritPoints(meritPoints);
-				player.Out.SendMessage("You have earned " + meritPoints + " merit points for your guild!", eChatType.CT_Important, eChatLoc.CL_SystemWindow);
-			}
-		}
+        public static void LevelUp(DOLEvent e, object sender, EventArgs args)
+        {
+            if (sender is GamePlayer player)
+                AwardProgressMerit(player, MeritForLevel(player.Level));
+        }
+
+        public static void MasterLevelUp(GamePlayer player) => AwardProgressMerit(player, 20 * player.MLLevel);
+
+        private static void AwardProgressMerit(GamePlayer player, int points)
+        {
+            if (points <= 0 || player.Guild is not Guild guild || !player.IsEligibleToGiveMeritPoints)
+                return;
+
+            guild.GainMeritPoints(points);
+            player.Out.SendMessage($"You have earned {points} merit points for your guild!", eChatType.CT_Important, eChatLoc.CL_SystemWindow);
+        }
 
 		#endregion LevelUp
 

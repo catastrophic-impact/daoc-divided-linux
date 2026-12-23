@@ -50,9 +50,7 @@ namespace DOL.AI.Brain
                 if (player.effectListComponent.ContainsEffectForEffectType(eEffect.Shade))
                     continue;
 
-                WarMapMgr.AddGroup((byte) player.CurrentZone.ID, player.X, player.Y, player.Name, (byte) player.Realm);
-                SendAggroLosCheck(player, player);
-                // We don't know if the LoS check will be positive, so we have to ask other players
+                CheckSightFromPlayer(player, player);
             }
         }
 
@@ -81,10 +79,26 @@ namespace DOL.AI.Brain
                 if (!CanAggroTarget(npc))
                     continue;
 
-                WarMapMgr.AddGroup((byte) player.CurrentZone.ID, player.X, player.Y, player.Name, (byte) player.Realm);
-                SendAggroLosCheck(player, npc);
-                // We don't know if the LoS check will be positive, so we have to ask other players.
+                CheckSightFromPlayer(player, npc);
             }
+        }
+
+        private void CheckSightFromPlayer(GamePlayer player, GameLiving target)
+        {
+            // A proximity snapshot can outlive a zone change. Skip just this sight request
+            // until the player (or pet owner) can see the guard in the same region again.
+            Region region = Body.CurrentRegion;
+            if (region == null || player.CurrentRegion != region || target.CurrentRegion != region)
+                return;
+
+            int x = player.X;
+            int y = player.Y;
+            Zone zone = region.GetZone(x, y);
+            if (zone == null)
+                return;
+
+            WarMapMgr.AddGroup((byte)zone.ID, x, y, player.Name, (byte)player.Realm);
+            SendAggroLosCheck(player, target);
         }
 
         public override bool CanAggroTarget(GameLiving target)
