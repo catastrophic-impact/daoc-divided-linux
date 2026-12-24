@@ -155,8 +155,18 @@ namespace DOL.GS
 
             try
             {
-                PathfindingResult pathfindingResult = PathfindingProvider.Instance.GetPathStraight(zone, position, target, filters, rentedNodeBuffer);
-                if (useRoads && Owner is GameBot &&
+                // daoc-divided-linux (B3): a long bot walk is one wide Detour search that reads hundreds of navmesh tiles; the zone
+                // road graph's proven short legs give the same walk from few tiles. Only a found road route is used here; a miss
+                // falls through to the direct search as before.
+                int roadsFirst = RoadFirstProperties.ROADS_FIRST_DISTANCE;
+                PathfindingResult pathfindingResult = default;
+                bool roadFirst = useRoads && roadsFirst > 0 && Owner is GameBot &&
+                    zone.ZoneRegion?.ID != AutonomousDarknessFallsPolicy.RegionId && AutonomousZoneRoads.Covers(zone) &&
+                    Vector3.DistanceSquared(position, target) >= (long)roadsFirst * roadsFirst &&
+                    TryBuildRoadPath(PathfindingProvider.Instance, zone, position, target, filters, rentedNodeBuffer, MAX_PATH_NODES, out pathfindingResult);
+                if (!roadFirst)
+                    pathfindingResult = PathfindingProvider.Instance.GetPathStraight(zone, position, target, filters, rentedNodeBuffer);
+                if (!roadFirst && useRoads && Owner is GameBot &&
                     TryRoadPath(PathfindingProvider.Instance, zone, position, target, filters, pathfindingResult, rentedNodeBuffer, MAX_PATH_NODES,
                         out PathfindingResult road))
                     pathfindingResult = road;
@@ -251,6 +261,14 @@ namespace DOL.GS
                 zone.ZoneRegion?.ID == AutonomousDarknessFallsPolicy.RegionId ||
                 Vector3.DistanceSquared(nodes[direct.NodeCount - 1].Position, target) <= 256 * 256)
                 return false;
+            return TryBuildRoadPath(nav, zone, position, target, filters, nodes, capacity, out result);
+        }
+
+        /// <summary>The joined Detour paths of the zone road route's proven legs (see <see cref="TryRoadPath"/>); false when there is no road route.</summary>
+        private static bool TryBuildRoadPath(IPathfindingMgr nav, Zone zone, Vector3 position, Vector3 target, EDtPolyFlags[] filters,
+            WrappedPathfindingNode[] nodes, int capacity, out PathfindingResult result)
+        {
+            result = default;
             if (!AutonomousZoneRoads.TryRoute(nav, zone, position, target, out Vector3[] via))
                 return false;
             WrappedPathfindingNode[] leg = ArrayPool<WrappedPathfindingNode>.Shared.Rent(capacity);

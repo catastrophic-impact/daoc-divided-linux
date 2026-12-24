@@ -164,6 +164,7 @@ namespace DOL.GS
             private readonly ZoneQueries _pool;
             private readonly ZoneMesh _mesh;
             public readonly NavMeshQuery Query;
+            public IntPtr MeshPtr => _mesh?.Ptr ?? IntPtr.Zero; // daoc-divided-linux: PathProbe
 
             public QueryLease(ZoneQueries pool, NavMeshQuery query, ZoneMesh mesh)
             {
@@ -793,7 +794,15 @@ namespace DOL.GS
 
         public override PathfindingResult GetPathStraight(Zone zone, Vector3 start, Vector3 end, EDtPolyFlags[] filters, Span<WrappedPathfindingNode> destination)
         {
+            long probeStart = PathProbe.Enabled ? System.Diagnostics.Stopwatch.GetTimestamp() : 0; // daoc-divided-linux: PathProbe
             using QueryLease lease = RentQuery(zone);
+            long probeRent = PathProbe.Enabled ? System.Diagnostics.Stopwatch.GetTimestamp() - probeStart : 0;
+            long probeTiles = 0;
+            if (PathProbe.Enabled && lease.MeshPtr != IntPtr.Zero)
+            {
+                Span<long> before = stackalloc long[5];
+                if (GetNavStreamStats(lease.MeshPtr, before)) probeTiles = before[1];
+            }
             NavMeshQuery query = lease.Query;
             if (query == null)
                 return new(PathfindingStatus.NoPathFound, 0);
@@ -817,6 +826,17 @@ namespace DOL.GS
                 long profiled = NavQueryProfile.Start();
                 EDtStatus status = PathStraight(query, startFloats, endFloats, _defaultHalfExtents, filters, options, out int numNodes, buffer, flags);
                 NavQueryProfile.Stop(NavQueryProfile.Kind.PathStraight, profiled);
+                if (PathProbe.Enabled)
+                {
+                    long queryTicks = System.Diagnostics.Stopwatch.GetTimestamp() - profiled;
+                    long after = probeTiles;
+                    if (lease.MeshPtr != IntPtr.Zero)
+                    {
+                        Span<long> st = stackalloc long[5];
+                        if (GetNavStreamStats(lease.MeshPtr, st)) after = st[1];
+                    }
+                    PathProbe.Record(zone.ID, start, end, probeRent, queryTicks, after - probeTiles, (status & EDtStatus.DT_SUCCESS) == 0);
+                }
 
                 if ((status & EDtStatus.DT_SUCCESS) == 0)
                     return new(PathfindingStatus.NoPathFound, 0);

@@ -754,6 +754,14 @@ namespace DOL.GS
                 return work.CompleteCorridor(zone, start, end, () => CalculateCompleteCorridor(nav, zone, start, end));
             if (nav is not LocalPathfindingMgr || zone == null)
                 return HasDirectCorridor(nav, zone, start, end);
+            // daoc-divided-linux (B3): a long proof is one wide Detour search that reads hundreds of navmesh tiles (the probe:
+            // 2-5% of the queries, 80-90% of the query time). The zone road graph answers it from proven short legs instead.
+            // Only a found route counts here; otherwise the direct check below runs exactly as before.
+            int roadsFirst = RoadFirstProperties.ROADS_FIRST_DISTANCE;
+            if (roadsFirst > 0 && AutonomousZoneRoads.Covers(zone) &&
+                Vector3.DistanceSquared(start, end) >= (long)roadsFirst * roadsFirst &&
+                AutonomousZoneRoads.TryRoute(nav, zone, start, end, out _))
+                return true;
             // Detour's search can stop at a dead end on a long walk that first leads away from the
             // goal; the zone road graph (proven short legs) then still finds the real route, and the
             // bot mover follows the same roads (Pathfinder).
@@ -860,5 +868,15 @@ namespace DOL.GS
             return p.X >= zone.XOffset && p.X < zone.XOffset + zone.Width &&
                 p.Y >= zone.YOffset && p.Y < zone.YOffset + zone.Height;
         }
+    }
+}
+
+namespace DOL.GS
+{
+    /// <summary>Settings for answering long corridor proofs from the zone road graph (daoc-divided-linux addition).</summary>
+    public static class RoadFirstProperties
+    {
+        [DOL.GS.ServerProperties.ServerProperty("pathfinding", "route_roads_first_distance", "A corridor proof between two points at least this far apart (game units) is answered from the zone road graph when it finds a route, instead of a wide navmesh search (which reads many navmesh tiles). 0 = always search the navmesh as before.", 6000)]
+        public static int ROADS_FIRST_DISTANCE;
     }
 }
