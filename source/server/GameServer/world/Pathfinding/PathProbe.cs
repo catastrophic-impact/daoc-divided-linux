@@ -23,26 +23,40 @@ namespace DOL.GS
         private static readonly double[] QueryMs = new double[3], RentMs = new double[3], MaxMs = new double[3];
         private static readonly Dictionary<(ushort, int, int), int> Goals = new();
         private static readonly Dictionary<string, (int Calls, double Ms)> Callers = new();
+        // Every 50th query of any length, by caller: who makes the many short ones.
+        private static readonly Dictionary<string, (int Calls, double Ms)> Sampled = new();
+        private static long _count, _partials, _partialTicks;
         private static long _next = Environment.TickCount64 + 30_000;
 
-        public static void Record(ushort zoneId, Vector3 start, Vector3 end, long rentTicks, long queryTicks, long tilesLoaded, bool failed)
+        private static string Stack(int depth) => string.Join("<", new StackTrace(2, false).GetFrames().Take(depth)
+            .Select(f => { var m = f.GetMethod(); return (m?.DeclaringType?.Name ?? "?") + "." + (m?.Name ?? "?"); }));
+
+        public static void Record(ushort zoneId, Vector3 start, Vector3 end, long rentTicks, long queryTicks, long tilesLoaded, bool failed, bool partial)
         {
+            if (partial)
+            {
+                System.Threading.Interlocked.Increment(ref _partials);
+                System.Threading.Interlocked.Add(ref _partialTicks, queryTicks);
+            }
+            string sample = System.Threading.Interlocked.Increment(ref _count) % 50 == 0 ? Stack(7) : null;
             float dx = end.X - start.X, dy = end.Y - start.Y;
             double dist = Math.Sqrt(dx * dx + dy * dy);
             int b = dist < 1500 ? 0 : dist < 6000 ? 1 : 2;
             double q = queryTicks * 1000.0 / Stopwatch.Frequency, r = rentTicks * 1000.0 / Stopwatch.Frequency;
             string who = null;
             if (b == 2)
-            {
-                var frames = new StackTrace(2, false).GetFrames();
-                who = string.Join("<", frames.Take(4).Select(f => { var m = f.GetMethod(); return (m?.DeclaringType?.Name ?? "?") + "." + (m?.Name ?? "?"); }));
-            }
+                who = Stack(4);
             lock (Gate)
             {
                 if (who != null)
                 {
                     var cur = Callers.GetValueOrDefault(who);
                     Callers[who] = (cur.Calls + 1, cur.Ms + q);
+                }
+                if (sample != null)
+                {
+                    var seen = Sampled.GetValueOrDefault(sample);
+                    Sampled[sample] = (seen.Calls + 1, seen.Ms + q);
                 }
                 Calls[b]++;
                 if (failed) Fails[b]++;
@@ -63,6 +77,10 @@ namespace DOL.GS
                 Array.Clear(Calls); Array.Clear(Fails); Array.Clear(Tiles); Array.Clear(QueryMs); Array.Clear(RentMs); Array.Clear(MaxMs);
                 var top3 = string.Join(" | ", Callers.OrderByDescending(c => c.Value.Ms).Take(4).Select(c => $"{c.Key} n={c.Value.Calls} ms={c.Value.Ms:F0}"));
                 if (top3.Length > 0) Log.Info($"PATHPROBE long callers: {top3}");
+                foreach (var c in Sampled.OrderByDescending(c => c.Value.Calls).Take(5))
+                    Log.Info($"PATHPROBE sampled caller n={c.Value.Calls} ms={c.Value.Ms:F0} {c.Key}");
+                Log.Info($"PATHPROBE partial={System.Threading.Interlocked.Exchange(ref _partials, 0)} partialMs={System.Threading.Interlocked.Exchange(ref _partialTicks, 0) * 1000.0 / Stopwatch.Frequency:F0}");
+                Sampled.Clear();
                 Callers.Clear();
                 Goals.Clear();
             }

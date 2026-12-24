@@ -57,11 +57,12 @@ public static class AutonomousZonePointApproach
 
         Vector3[] ordered = candidates.OrderBy(point => Vector3.DistanceSquared(start, point))
             .Where(point => candidateFilter == null || candidateFilter(point)).ToArray();
-        foreach (Vector3 candidate in ordered)
+        if (TryFirstReachable(ordered,
+                candidate => AutonomousZoneItinerary.HasCompleteCorridor(nav, zone, start, candidate),
+                (candidate, failed) => AutonomousZoneItinerary.HasDirectCorridor(nav, zone, candidate, failed),
+                out Vector3 reached))
         {
-            if (!AutonomousZoneItinerary.HasCompleteCorridor(nav, zone, start, candidate))
-                continue;
-            approach = candidate;
+            approach = reached;
             return true;
         }
         // A far approach the direct search could not prove (it stops at dead ends on walks that
@@ -76,6 +77,30 @@ public static class AutonomousZonePointApproach
             return true;
         }
 
+        return false;
+    }
+
+    /// <summary>
+    /// daoc-divided-linux: the first candidate the actor can reach. A candidate that walks to one already found out of
+    /// reach is out of reach too, so it is not searched: the candidates lie a few steps apart, and a failed search from
+    /// afar is the most expensive kind (some 30 of them made one bot's turn take over a second).
+    /// </summary>
+    public static bool TryFirstReachable(IEnumerable<Vector3> candidates, Func<Vector3, bool> reachable,
+        Func<Vector3, Vector3, bool> walksTo, out Vector3 found)
+    {
+        var failed = new List<Vector3>();
+        foreach (Vector3 candidate in candidates)
+        {
+            if (failed.Any(other => walksTo(candidate, other)))
+                continue;
+            if (reachable(candidate))
+            {
+                found = candidate;
+                return true;
+            }
+            failed.Add(candidate);
+        }
+        found = default;
         return false;
     }
 

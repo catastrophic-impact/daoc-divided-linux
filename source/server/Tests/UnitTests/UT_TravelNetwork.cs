@@ -20,6 +20,19 @@ namespace DOL.UnitTests
         }
 
         [Test]
+        public void VariantsSpreadOverRoutesOfSimilarLengthAndStayStable()
+        {
+            var graph = new AutonomousTravelNetwork.Graph(new[] { new[] { P(0, 0), P(2000, 500), P(4000, 0) }, new[] { P(0, 0), P(2000, -520), P(4000, 0) } });
+            var middles = Enumerable.Range(0, 12).Select(v => graph.Solve(P(0, 0), new[] { 0 }, P(4000, 0), new[] { 2 }, v)[1]).ToArray();
+            Assert.Multiple(() =>
+            {
+                Assert.That(middles[0], Is.EqualTo(P(2000, 500)), "variant 0 is the shortest");
+                Assert.That(middles.Distinct().Count(), Is.EqualTo(2));
+                Assert.That(graph.Solve(P(0, 0), new[] { 0 }, P(4000, 0), new[] { 2 }, 5)[1], Is.EqualTo(middles[5]));
+            });
+        }
+
+        [Test]
         public void SolveRefusesABigDetourAndAnUnjoinedPath()
         {
             var detour = new AutonomousTravelNetwork.Graph(new[] { new[] { P(0, 0), P(0, 20000), P(1000, 20000), P(1000, 0) } });

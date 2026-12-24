@@ -16,6 +16,9 @@ namespace DOL.GS;
 /// </summary>
 public static class AutonomousTravelNetwork
 {
+    /// <summary>How many different ways bots may take between two places; 0 is the shortest.</summary>
+    public const int Variants = 3;
+    private const float VariantSpread = 0.35f;
     private const int NearbyWaypoints = 8;
     private const int EndpointChecks = 4;
     private const float MaximumJoinDistance = 4_000;
@@ -66,8 +69,18 @@ public static class AutonomousTravelNetwork
                 .OrderBy(Score).Take(NearbyWaypoints).ToList();
         }
 
+        // A fixed made-up extra length per link and variant, so the same bot always picks the same way.
+        private static float Weight(int a, int b, int variant)
+        {
+            if (variant == 0) return 1;
+            uint seed = unchecked((uint)Math.Min(a, b) * 73856093u ^ (uint)Math.Max(a, b) * 19349663u ^ (uint)variant * 83492791u);
+            seed ^= seed >> 13;
+            seed = unchecked(seed * 1274126177u);
+            return 1 + VariantSpread * ((seed >> 16) / 65535f);
+        }
+
         /// <summary>The shortest waypoint chain from any entry to any exit, or null when they are not joined.</summary>
-        public Vector3[] Solve(Vector3 start, IReadOnlyCollection<int> entries, Vector3 end, IReadOnlyCollection<int> exits)
+        public Vector3[] Solve(Vector3 start, IReadOnlyCollection<int> entries, Vector3 end, IReadOnlyCollection<int> exits, int variant = 0)
         {
             var cost = new float[Points.Length];
             var previous = new int[Points.Length];
@@ -92,17 +105,22 @@ public static class AutonomousTravelNetwork
                 }
                 foreach (int next in _next[current])
                 {
-                    float candidate = item.Cost + Vector3.Distance(Points[current], Points[next]);
+                    float candidate = item.Cost + Vector3.Distance(Points[current], Points[next]) * Weight(current, next, variant);
                     if (candidate >= cost[next]) continue;
                     cost[next] = candidate;
                     previous[next] = current;
                     open.Enqueue((next, candidate), candidate + Vector3.Distance(Points[next], end));
                 }
             }
-            if (reached < 0 || best > Vector3.Distance(start, end) * MaximumDetourFactor + DetourAllowance) return null;
+            if (reached < 0) return null;
             var path = new List<Vector3>();
             for (int node = reached; node >= 0; node = previous[node]) path.Add(Points[node]);
             path.Reverse();
+            // The detour limit is on the distance really walked, not on the weighted cost.
+            float length = Vector3.Distance(start, path[0]) + Vector3.Distance(path[^1], end);
+            for (int i = 1; i < path.Count; i++) length += Vector3.Distance(path[i - 1], path[i]);
+            if (length > Vector3.Distance(start, end) * MaximumDetourFactor + DetourAllowance)
+                return variant == 0 ? null : Solve(start, entries, end, exits);
             return path.ToArray();
         }
     }
@@ -111,7 +129,7 @@ public static class AutonomousTravelNetwork
     public static long WalksByNetwork, WalksByRoads;
 
     private static Lazy<Dictionary<ushort, Graph>> _data = new(() => Load(FilePath));
-    private static readonly ConcurrentDictionary<(ushort, int, int, int, int, int, int, long), (Vector3[] Via, long Until)> Routes = new();
+    private static readonly ConcurrentDictionary<(ushort, int, int, int, int, int, int, long, int), (Vector3[] Via, long Until)> Routes = new();
 
     public static string FilePath => File.Exists(Path.Combine(AppContext.BaseDirectory, "navmesh", "travel.json"))
         ? Path.Combine(AppContext.BaseDirectory, "navmesh", "travel.json")
@@ -120,17 +138,17 @@ public static class AutonomousTravelNetwork
     public static bool Covers(Zone zone) => zone != null && _data.Value.ContainsKey(zone.ID);
 
     /// <summary>The waypoints to walk through from start to end inside one zone.</summary>
-    public static bool TryRoute(IPathfindingMgr nav, Zone zone, Vector3 start, Vector3 end, out Vector3[] via)
+    public static bool TryRoute(IPathfindingMgr nav, Zone zone, Vector3 start, Vector3 end, out Vector3[] via, int variant = 0)
     {
         via = null;
         if (nav == null || zone == null || !_data.Value.TryGetValue(zone.ID, out Graph graph)) return false;
         long now = GameLoop.GameLoopTime;
         var key = (zone.ID, (int)start.X >> 7, (int)start.Y >> 7, (int)start.Z >> 7, (int)end.X >> 7, (int)end.Y >> 7,
-            (int)end.Z >> 7, NavigationGeometryRevision.Read(zone));
+            (int)end.Z >> 7, NavigationGeometryRevision.Read(zone), variant);
         if (Routes.TryGetValue(key, out var known) && now < known.Until) return (via = known.Via) != null;
         List<int> entries = Proven(nav, zone, graph, start, true);
         List<int> exits = entries.Count == 0 ? entries : Proven(nav, zone, graph, end, false);
-        if (exits.Count > 0) via = graph.Solve(start, entries, end, exits);
+        if (exits.Count > 0) via = graph.Solve(start, entries, end, exits, variant);
         if (Routes.Count > RouteMemoryCapacity) Routes.Clear();
         Routes[key] = (via, now + RouteMemoryMilliseconds);
         return via != null;

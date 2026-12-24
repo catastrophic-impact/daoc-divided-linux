@@ -43,6 +43,52 @@ namespace DOL.GS
         private static ConcurrentDictionary<ProjectionKey, Vector3> _buildingProjections = new();
         private static IPathfindingMgr _projectionProvider;
 
+        private static CampPointCache _pointCache;
+        // The server runs from bin/; data/ beside it is what survives an upgrade.
+        private static readonly string PointCachePath = System.IO.Path.Combine(AppContext.BaseDirectory, "..", "data", "camp-points.txt");
+
+        private static long NavMeshSize(ushort zoneId)
+        {
+            var file = new System.IO.FileInfo(System.IO.Path.Join("navmesh", $"zone{zoneId:D3}.nav"));
+            return file.Exists ? file.Length : 0;
+        }
+
+        private static CampPointCache LoadPointCache()
+        {
+            var cache = new CampPointCache(NavMeshSize);
+            try { cache.Load(PointCachePath); }
+            catch (Exception exception) { Log.Warn("Camp points could not be read; they are worked out again.", exception); }
+            return cache;
+        }
+
+        private static void SavePointCache()
+        {
+            CampPointCache cache = _pointCache;
+            System.Threading.Tasks.Task.Run(() =>
+            {
+                try { lock (cache) cache.SaveIfChanged(PointCachePath); }
+                catch (Exception exception) { Log.Warn("Camp points could not be saved.", exception); }
+            });
+        }
+
+        // The geometry revision each zone had when first looked at: loading a mesh and setting its doors raise it. Saved
+        // points are for that state only, so a zone whose doors change afterwards is checked live again.
+        private static readonly ConcurrentDictionary<ushort, long> StartRevisions = new();
+
+        private static bool TryChooseCampPoint(Zone zone, int x, int y, int z, long revision, out Vector3 point)
+        {
+            IPathfindingMgr nav = PathfindingProvider.Instance;
+            bool keep = nav.HasNavmesh(zone) && StartRevisions.GetOrAdd(zone.ID, revision) == revision;
+            if (keep && _pointCache.TryGet(zone.ID, x, y, z, out Vector3? known))
+            {
+                point = known ?? default;
+                return known.HasValue;
+            }
+            bool found = AutonomousRendezvousNavigation.TryChoosePoint(nav, zone, new Vector3(x, y, z), out point);
+            if (keep) _pointCache.Store(zone.ID, x, y, z, found ? point : null);
+            return found;
+        }
+
         /// <summary>Called once by the NPC service owner, before actor dispatch.
         /// Pure grouping/filtering happens independently; bounded native checks
         /// run in the existing parallel phase, never across movement/door phases.</summary>
@@ -60,6 +106,7 @@ namespace DOL.GS
         private static void PrepareCampPlanningTickCore()
         {
             long now = GameLoop.GameLoopTime;
+            _pointCache ??= LoadPointCache();
             _campBuilder ??= new("CampSnapshotPlanner", BuildCampCatalogDraft);
             if (_campBuilder.TryTake(out CampCatalogCell[] draft, out Exception error))
             {
@@ -124,6 +171,7 @@ namespace DOL.GS
                         .Where(cell => cell.IsDungeon)
                         .Select(cell => (cell.Id, cell.RegionId, cell.LiveMobCount)));
                     _previousProjections = _buildingProjections;
+                    SavePointCache();
                     _hasCampCatalog = true;
                     _campDraft = _campProjected = null;
                     // Start ahead of the previous 45-second expiry, preserving
@@ -133,10 +181,53 @@ namespace DOL.GS
             }
 
             if (_campBuildInFlight || _campDraft != null || now < _nextCampCaptureTick) return;
+            if (ReadSleepingAreas()) return; // more next tick; the list is built once they are all read
             CampMonster[] snapshot = CaptureCampMonsters();
             _campCapturedTick = now;
             _campBuildInFlight = _campBuilder.TryRequest(snapshot);
         }
+
+        private const long AreaReadBudgetMilliseconds = 25;
+        private static int _areasReadThisRound;
+
+        // daoc-divided-linux: creating every sleeping area in one tick stalled the server about 4 s at start, so they are
+        // read a slice per tick. True while this tick read something.
+        private static bool ReadSleepingAreas()
+        {
+            var clock = System.Diagnostics.Stopwatch.StartNew();
+            int read = 0;
+            foreach (Region region in WorldMgr.GetAllRegions())
+            {
+                if (!IsCampRegion(region) || region.LazyCells is not { } lazy) continue;
+                int got;
+                do
+                {
+                    got = lazy.ReadSleeping(CampMonstersOf(region), 4);
+                    read += got;
+                }
+                while (got > 0 && clock.ElapsedMilliseconds < AreaReadBudgetMilliseconds);
+                if (clock.ElapsedMilliseconds >= AreaReadBudgetMilliseconds) break;
+            }
+            _areasReadThisRound += read;
+            if (read == 0 && _areasReadThisRound > 0)
+            {
+                Log.Info($"LAZY_CAPTURE {_areasReadThisRound} sleeping areas read for the camp list");
+                _areasReadThisRound = 0;
+            }
+            return read > 0;
+        }
+
+        private static bool IsCampRegion(Region region) =>
+            region != null && (AutonomousCapnBryGoalCatalog.IsClassicOrShroudedIslesExpansion(region.Expansion) ||
+                               AutonomousAtlantisPolicy.IsAtlantisRegion(region.ID));
+
+        private static Func<GameNPC, (List<CampMonster>, List<(ushort RegionId, int X, int Y, int Level)>)> CampMonstersOf(Region region) => npc =>
+        {
+            var m = new List<CampMonster>();
+            var a = new List<(ushort RegionId, int X, int Y, int Level)>();
+            AddCampMonster(npc, region, m, a);
+            return (m, a);
+        };
 
         private static CampMonster[] CaptureCampMonsters()
         {
@@ -144,8 +235,7 @@ namespace DOL.GS
             var aggressors = new List<(ushort RegionId, int X, int Y, int Level)>();
             foreach (Region region in WorldMgr.GetAllRegions())
             {
-                if (region == null || !AutonomousCapnBryGoalCatalog.IsClassicOrShroudedIslesExpansion(region.Expansion) &&
-                    !AutonomousAtlantisPolicy.IsAtlantisRegion(region.ID)) continue;
+                if (!IsCampRegion(region)) continue;
                 foreach (GameObject actor in region.Objects)
                 {
                     if (actor is GameNPC npc)
@@ -154,13 +244,7 @@ namespace DOL.GS
                 // daoc-divided-linux: monsters of lazy_region_mobs areas that nobody is near are not in the world: each such area is created once for a moment,
                 // read the same way, and its result kept (a few hundred bytes a monster instead of 10 KB), so camps in sleeping areas still exist for bots.
                 if (region.LazyCells is { } lazy)
-                    foreach (object captured in lazy.CaptureSleeping(npc =>
-                    {
-                        var m = new List<CampMonster>();
-                        var a = new List<(ushort RegionId, int X, int Y, int Level)>();
-                        AddCampMonster(npc, region, m, a);
-                        return (m, a);
-                    }, 240))
+                    foreach (object captured in lazy.CaptureSleeping(CampMonstersOf(region), 0))
                     {
                         var (m, a) = ((List<CampMonster>, List<(ushort RegionId, int X, int Y, int Level)>))captured;
                         monsters.AddRange(m);
@@ -215,8 +299,7 @@ namespace DOL.GS
             if (starter && StarterRouteFailures.ContainsKey(key))
                 return;
             if (_previousProjections.TryGetValue(key, out Vector3 point) ||
-                AutonomousRendezvousNavigation.TryChoosePoint(PathfindingProvider.Instance, cell.Zone,
-                    new Vector3(cell.X, cell.Y, cell.Z), out point) &&
+                TryChooseCampPoint(cell.Zone, cell.X, cell.Y, cell.Z, key.Revision, out point) &&
                 (!starter || HasStarterRouteFromZoneHub(cell.Zone, point, key)))
             {
                 _buildingProjections.TryAdd(key, point);
@@ -233,8 +316,7 @@ namespace DOL.GS
             {
                 var alternate = new ProjectionKey(cell.Zone, fallback[i], fallback[i + 1], fallback[i + 2], key.Revision);
                 if (_previousProjections.TryGetValue(alternate, out point) ||
-                    AutonomousRendezvousNavigation.TryChoosePoint(PathfindingProvider.Instance, cell.Zone,
-                        new Vector3(fallback[i], fallback[i + 1], fallback[i + 2]), out point))
+                    TryChooseCampPoint(cell.Zone, fallback[i], fallback[i + 1], fallback[i + 2], key.Revision, out point))
                 {
                     _buildingProjections.TryAdd(alternate, point);
                     _campProjected[index] = cell with
@@ -298,6 +380,8 @@ namespace DOL.GS
             _previousProjections.Clear();
             _buildingProjections.Clear();
             _projectionProvider = null;
+            _pointCache = null;
+            StartRevisions.Clear();
         }
     }
 }

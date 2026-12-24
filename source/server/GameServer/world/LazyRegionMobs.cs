@@ -241,6 +241,18 @@ namespace DOL.GS
         /// </summary>
         public IEnumerable<object> CaptureSleeping<T>(Func<GameNPC, T> map, int maxNewAreas)
         {
+            ReadSleeping(map, maxNewAreas);
+            var all = new List<object>();
+            lock (_sync)
+                foreach (Cell cell in _cells.Values)
+                    if (cell.Live == null && cell.Captured != null)
+                        all.AddRange(cell.Captured);
+            return all;
+        }
+
+        /// <summary>The reading half of <see cref="CaptureSleeping"/>: reads unread areas and returns how many it read.</summary>
+        public int ReadSleeping<T>(Func<GameNPC, T> map, int maxNewAreas)
+        {
             List<(int X, int Y)> positions = _region.LivePositions();
             int radius = Math.Max(CellSize, Properties.LAZY_MOB_WAKE_DISTANCE) + CellSize;
             var fresh = new List<(long Key, Cell Cell)>();
@@ -270,15 +282,7 @@ namespace DOL.GS
                     cell.Live = null;
                 }
             }
-            if (fresh.Count > 0 && Log.IsInfoEnabled)
-                lock (_sync)
-                    Log.Info($"LAZY_CAPTURE region {_region.ID}: {fresh.Count} areas read now, {_cells.Values.Count(c => c.Captured != null)} captured, {_cells.Values.Count(c => c.Live == null && c.Captured == null)} still unread of {_cells.Count}");
-            var all = new List<object>();
-            lock (_sync)
-                foreach (Cell cell in _cells.Values)
-                    if (cell.Live == null && cell.Captured != null)
-                        all.AddRange(cell.Captured);
-            return all;
+            return fresh.Count;
         }
 
         /// <summary>A monster that can be removed without losing anything: alive, in the world, not fighting, no target, at its spawn point, no pets.</summary>
@@ -330,18 +334,29 @@ namespace DOL.GS
 
         private static long _lastCollect;
 
-        /// <summary>Freed monsters leave garbage the runtime may keep for a long time: collect at most once a minute so the memory comes back.</summary>
+        private static long _heapAfterCollect;
+        private const long CollectGrowthMegabytes = 400;
+
+        /// <summary>A forced full collect stops the server for over a second, so it is only worth it once the heap has really grown.</summary>
+        public static bool WorthCollecting(long heapMegabytes, long heapAfterLastCollect) =>
+            heapMegabytes >= heapAfterLastCollect + CollectGrowthMegabytes;
+
+        /// <summary>Freed monsters leave garbage the runtime may keep for a long time: collect (at most once a minute) when the heap has grown, so the memory comes back.</summary>
         private static void CollectAfterFree()
         {
             long now = Environment.TickCount64;
             if (now - Interlocked.Read(ref _lastCollect) < 60_000)
                 return;
-            Interlocked.Exchange(ref _lastCollect, now);
             long before = GC.GetTotalMemory(false) >> 20;
+            if (!WorthCollecting(before, Interlocked.Read(ref _heapAfterCollect)))
+                return;
+            Interlocked.Exchange(ref _lastCollect, now);
             System.Runtime.GCSettings.LargeObjectHeapCompactionMode = System.Runtime.GCLargeObjectHeapCompactionMode.CompactOnce;
             GC.Collect(2, GCCollectionMode.Forced, true, true);
+            long after = GC.GetTotalMemory(false) >> 20;
+            Interlocked.Exchange(ref _heapAfterCollect, after);
             if (Log.IsInfoEnabled)
-                Log.Info($"LAZY_GC heap {before} -> {GC.GetTotalMemory(false) >> 20} MB");
+                Log.Info($"LAZY_GC heap {before} -> {after} MB");
         }
 
         private void LogFreed(int areas, int mobs)

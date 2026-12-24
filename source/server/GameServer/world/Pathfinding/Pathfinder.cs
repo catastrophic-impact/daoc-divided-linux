@@ -21,6 +21,9 @@ namespace DOL.GS
         public const int DOOR_SEARCH_DISTANCE = 128;
 
         public GameNPC Owner { get; }
+
+        // Stable while the bot is in the world, so a path planned again mid-walk does not turn it back.
+        private int TravelVariant => Owner is GameBot ? (int)((uint)Owner.ObjectID % AutonomousTravelNetwork.Variants) : 0;
         public bool ForceReplot { get; set; }
         public PathfindingStatus PathfindingStatus { get; private set; }
 
@@ -164,7 +167,7 @@ namespace DOL.GS
                     zone.ZoneRegion?.ID != AutonomousDarknessFallsPolicy.RegionId &&
                     (AutonomousTravelNetwork.Covers(zone) || AutonomousZoneRoads.Covers(zone)) &&
                     Vector3.DistanceSquared(position, target) >= (long)roadsFirst * roadsFirst &&
-                    TryBuildRoadPath(PathfindingProvider.Instance, zone, position, target, filters, rentedNodeBuffer, MAX_PATH_NODES, out pathfindingResult);
+                    TryBuildRoadPath(PathfindingProvider.Instance, zone, position, target, filters, rentedNodeBuffer, MAX_PATH_NODES, TravelVariant, out pathfindingResult);
                 if (!roadFirst)
                     pathfindingResult = PathfindingProvider.Instance.GetPathStraight(zone, position, target, filters, rentedNodeBuffer);
                 if (!roadFirst && useRoads && Owner is GameBot &&
@@ -262,15 +265,15 @@ namespace DOL.GS
                 zone.ZoneRegion?.ID == AutonomousDarknessFallsPolicy.RegionId ||
                 Vector3.DistanceSquared(nodes[direct.NodeCount - 1].Position, target) <= 256 * 256)
                 return false;
-            return TryBuildRoadPath(nav, zone, position, target, filters, nodes, capacity, out result);
+            return TryBuildRoadPath(nav, zone, position, target, filters, nodes, capacity, 0, out result);
         }
 
         /// <summary>The joined Detour paths of the zone road route's proven legs (see <see cref="TryRoadPath"/>); false when there is no road route.</summary>
         private static bool TryBuildRoadPath(IPathfindingMgr nav, Zone zone, Vector3 position, Vector3 target, EDtPolyFlags[] filters,
-            WrappedPathfindingNode[] nodes, int capacity, out PathfindingResult result)
+            WrappedPathfindingNode[] nodes, int capacity, int variant, out PathfindingResult result)
         {
             result = default;
-            bool network = AutonomousTravelNetwork.TryRoute(nav, zone, position, target, out Vector3[] via);
+            bool network = AutonomousTravelNetwork.TryRoute(nav, zone, position, target, out Vector3[] via, variant);
             if (!network && !AutonomousZoneRoads.TryRoute(nav, zone, position, target, out via))
                 return false;
             System.Threading.Interlocked.Increment(ref network

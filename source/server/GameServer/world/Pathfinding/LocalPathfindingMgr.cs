@@ -835,7 +835,8 @@ namespace DOL.GS
                         Span<long> st = stackalloc long[5];
                         if (GetNavStreamStats(lease.MeshPtr, st)) after = st[1];
                     }
-                    PathProbe.Record(zone.ID, start, end, probeRent, queryTicks, after - probeTiles, (status & EDtStatus.DT_SUCCESS) == 0);
+                    PathProbe.Record(zone.ID, start, end, probeRent, queryTicks, after - probeTiles, (status & EDtStatus.DT_SUCCESS) == 0,
+                        (status & EDtStatus.DT_PARTIAL_RESULT) != 0);
                 }
 
                 if ((status & EDtStatus.DT_SUCCESS) == 0)

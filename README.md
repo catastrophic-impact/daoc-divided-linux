@@ -2,23 +2,22 @@
 
 A portable **Linux server build of [DividedRealms](https://github.com/rambodolphin13/DividedRealms)**: a free, offline
 Dark Age of Camelot world with every modern class, Master and Champion Levels, mounts, and a world full of bots that level,
-talk, raid and siege on their own. DividedRealms is a Windows package; this project turns its server into one self-contained
+talk and fight for the frontiers on their own, and raid with you. DividedRealms is a Windows package; this project turns its server into one self-contained
 folder that runs on Linux (including SteamOS / Steam Deck), with a terminal admin screen to run it.
 
 You play with the **original retail 1.130 client**. No game files are included in this project.
 
-> **Status: development. Based on DividedRealms DR-dev-0.1p (2026-12-18).** The server builds and runs on
-> Linux and its ~10,000 unit tests pass (tests only). The six expansion classes (Vampiir, Bainshee, Heretic, Valkyrie, Warlock, Mauler)
-> and the battleground bracket bots were played in-game on the stock client with the earlier DR-dev-0.1a build; nothing from 0.1b to
-> 0.1p has been played in-game here yet. Everything else DividedRealms offers is included as it ships upstream and has not been
-> separately tested here. See [Known gaps](#known-gaps).
+> **Status: development. Based on DividedRealms DR-dev-0.1p (2026-12-18), with parts of 0.1q ported by hand.** The server builds
+> and runs on Linux and its ~10,000 unit tests pass. In-game testing of this project's changes is limited: bot movement was checked
+> in one Midgard zone (smooth, no lag); most of the bot changes below have only unit tests or runs without a player. The six expansion
+> classes and the battleground bracket bots were played with the earlier DR-dev-0.1a build. See [Known gaps](#known-gaps).
 
 ## What is in this version
 
-Everything in DividedRealms DR-dev-0.1p, plus the Linux layer:
+DividedRealms DR-dev-0.1p, plus the Linux layer and our [bot and server load changes](#our-changes-to-bots-and-server-load):
 
-- **From DividedRealms (see their [changelog](CHANGELOG.md)):** fishing (own rod model, camps, cooking, `/fish`); gamebots that do
-  classic quests, craft, and trade crafted gear; guild merit and dues for bots you invite; faster power regeneration; bots with
+- **From DividedRealms (see their [changelog](CHANGELOG.md)):** fishing (own rod model, camps, cooking, `/fish`); gamebots that can do
+  classic quests (off by default here), craft, and trade crafted gear; guild merit and dues for bots you invite; faster power regeneration; bots with
   player-like armor; safer world-database saving with daily backups; relic carriers that keep the relic across regions; many bot AI
   and loot-table fixes.
 - **Added here:** the terminal admin screen, portable Linux packaging, world updates on start, the client patch toggle and
@@ -36,9 +35,60 @@ Everything in DividedRealms DR-dev-0.1p, plus the Linux layer:
 | Godot "new client", Passport Desk (bring a character to a friend's world), Host/Join Friend | Included | **Not included** (Windows launcher features, left out on purpose) |
 | Updates | Launcher applies world updates in place | `daoc-server.sh start` applies them automatically, with a backup (see [Upgrading](#upgrading)) |
 
-The game logic, bots, classes, world data and navmeshes are DividedRealms' own. We change as little of their code as possible
-so their updates stay easy to merge (each edit is marked `daoc-divided-linux` in the source and listed in [UPSTREAM.md](UPSTREAM.md);
-`tools/sync-upstream.sh` brings in a newer DividedRealms).
+The classes, world data and navmeshes are DividedRealms' own, and so is most of the game logic. The bots and the server's load
+handling have been changed a lot (next section), so newer DividedRealms versions are now ported by hand, one change at a time.
+Our edits to their files are marked `daoc-divided-linux` in the source where practical; see [UPSTREAM.md](UPSTREAM.md).
+
+## Our changes to bots and server load
+
+**Our goal is a world that still feels reasonably alive, runs much lighter and carries less bloat.** DividedRealms aims for very
+lifelike player bots. We give up some of that realism on purpose: far-away bots are approximated, several simulated-personality
+features are gone, and bots share travel routes. We think the gains outweigh it, and the social side that matters when you play
+is still there:
+
+- Bots show in `/who` and your friends list, answer tells and use `/region` and guild chat, even while they are far away.
+- They invite you to groups and accept your invites, form guilds, and can join yours (and then stay for good).
+- Near you they are full bots: they group, fight, siege and raid with you.
+
+The numbers below come from short test runs on one machine (a Steam Deck), mostly without a player. Switches are server
+properties (Options tab or `./daoc-admin options`).
+
+### Fewer bots and monsters in memory
+
+| Change | What you gain | What it costs |
+|---|---|---|
+| **Level of detail** (`bot_lod_enabled`, on): a bot far from every player logs out and lives on as a saved record | Large bot rosters cost little: no thinking or pathfinding for far bots | A far bot's life is approximated, not played |
+| **Far-bot simulation** (`bot_sim_enabled`, on): records walk to camps, fight, rest, die, skirmish and take keeps | The world keeps moving; a bot logs in where it would be | Simple rules, straight-line walking, no dungeons |
+| **Sleeping bots stay social**: `/who`, friends, tells, invites, `/region` and guild chat | The world does not look empty | Short prepared lines, not the full bot chat |
+| **Lazy monsters** (`lazy_region_mobs`, on): plain monsters exist only near a player or bot | 143,000 monsters at start became 24,000; idle memory 2.6 GB instead of 4.5 GB in a test with 18 bots | Monsters are recreated when someone approaches; quests and keeps with it are not play-tested |
+| **Navmesh tile streaming** (`navmesh_tile_streaming`, on): only the map tiles near a route are loaded | Idle memory 4.5 GB instead of 7.6 GB | Long route searches get slower; in a 210-bot siege the game loop ran at 75-90% of its rate, 94-100% with streaming off (measured before the travel changes below) |
+
+### Bot travel
+
+| Change | What you gain | What it costs |
+|---|---|---|
+| **Travel network** (built in): long walks inside a zone follow prepared straight paths between teleporters, stables, borders, keeps and camps | Cheap long walks; in a test on the real meshes it served 80% of walkable long trips, at 1.27 times the straight distance | Bots spread over up to three routes where the network has a choice, but still share lines; the other 20% use the zone roads; not in dungeons, Atlantis, battlegrounds or housing |
+| **Roads first** (`route_roads_first_distance`, 6000) and reuse of each road leg | Fewer wide map searches | Routes can be a little longer than the shortest one |
+| **Saved camp points** (`data/camp-points.txt`): the walkable spot of each hunting camp is kept between starts | In a test with 15 bots, path searches in the first 4.5 minutes fell from 184,000 to 20,000 and the first camp list was ready in about 60-70 s instead of 113 s | The first start still does the full work. Delete the file after changing navmeshes by hand |
+| **Fewer server freezes**: sleeping monster areas are read a slice at a time, and the forced memory cleanup runs only when memory has grown | In startup runs the worst freezes went from 4.7 s to under 2 s, and the 1.3 s freeze every minute stopped | The first camp list is ready a little later; a rare slow route search can still pause the server for a few seconds |
+| **Fewer wasted searches at zone crossings**: once one spot by a crossing is out of reach, the spots next to it are not searched | No bot turn over 1 second in the last siege test (there were turns of 1-1.4 s just before) | None known |
+| **New Frontiers closed** | No bot or player ends up in zones without navmeshes | New Frontiers cannot be visited (GMs excepted) until meshes exist |
+
+### How bots behave
+
+| Change | What you gain | What it costs |
+|---|---|---|
+| **Level spread and recycling** (`bot_recycle_enabled`, on): spare level 50 bots start again lower, with a new name and class | Bots at every level, with a usable class mix | A recycled bot is gone; only a few named level 50s per realm and bots in your guild are permanent |
+| **Raids only when a player calls one** (`/raid`, or whisper your King) | Nothing runs without you | No raids happen on their own |
+| **Companions** (`/spawn`, `/companion`) need a GM or Admin account | No private army in the frontiers | Ordinary players lose them |
+| **Removed**: bot grudges, server firsts, linkdead freezes, storylines, Leeroy, gold spammers, beggars, player reputation | Less load and less noise | Less of DividedRealms' simulated server life |
+| **Bot quests** off by default (`bot_quests`) | Less load | Bots level by hunting only |
+| **Higher level 50 gear and realm ranks** vary per bot | Some opponents are clearly stronger than others | Fights are less even |
+| Ordinary first names, guild bots that stay, small idle movements, horse speed for travelling bots (`bot_horse_enabled`, off) | A more natural world | Horses are speed only; no horse is drawn |
+
+### Server protection
+
+"No players, no bots" and the load governor are described under [Keeping the server light](#keeping-the-server-light).
 
 ## Quick start
 
@@ -218,7 +268,7 @@ bundled Python, which carries Pillow and NumPy for the previews (about 90 MB; bu
 5. Writes `dist/daoc-divided/` and the tarball.
 
 Building directly with .NET also works: `cd source/server && dotnet build DOLLinux.sln -c Release` then
-`dotnet test Tests/Tests.csproj -c Release --no-build` (about 8,200 tests).
+`dotnet test Tests/Tests.csproj -c Release --no-build` (about 10,000 tests).
 
 ## Upgrading
 
@@ -241,14 +291,14 @@ DividedRealms' own updater (`tools/world_update.py`).
 - **New in DR-dev-0.1a to 0.1g, not separately tested here:** Catacombs and Darkness Rising (they may need client files the Client tab does not install yet), crafting, bot quests and crafting, fishing, and the new bot armor rules (`bot_quests`,
   `bot_crafting` and `bot_craft_orders` switch the first three off). The bracket bots' behaviour in a full battleground is
   upstream's: a realm with 8 or more bots in a battleground marches on the central keep, a smaller group roams.
-- **Not separately tested:** Master Levels, Champion Levels, the bot raids and sieges, mounts and Trials of Atlantis items are included
-  as DividedRealms ships them. They are not independently verified here.
+- **Not separately tested:** Master Levels, Champion Levels, the bot raids and sieges, mounts and Trials of Atlantis items are not
+  independently verified here.
+- **No navmeshes:** New Frontiers (closed), housing and many Catacombs zones; bots cannot find their way there.
 - **Battleground exit portal has no graphic:** the exit portal in each portal keep exists, but the arch draws without the portal graphic with the 1.130 client, so you have to know where it is. Cosmetic; not fixed.
 - **Battlegrounds need the Battleground fix on the client:** the plain 1.130 client maps the battlegrounds to other regions (and has no Abermenai), so the server sends you to the login screen when you enter one. The Client tab's full client patch includes the zone table and the zone files DividedRealms changes (older builds had a smaller **Battleground fix** that swapped only `zones/zones.mpk`).
 - **Startup log noise:** about 45 ERR lines at startup are upstream data issues (items referring to missing spells, and so on), not
   failures of this build.
-- **Gating:** flying mounts, account companions and the invented classes ship as upstream has them; switches to turn them off are
-  planned.
+- **Gating:** flying mounts and the invented classes ship as upstream has them; switches to turn them off are planned.
 - **World Workshop editor:** works on Linux through `./world-editor.sh`, except its collision-floor feature, which needs a Windows tool.
 - x86-64 only.
 

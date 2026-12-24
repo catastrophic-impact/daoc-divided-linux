@@ -1,6 +1,11 @@
 CHANGES (short tldr, newest first)
 
 2026-12-24
+- Bot travel: when a bot cannot reach a spot beside a zone crossing, the spots joined to it are no longer searched one by one (each search was the expensive kind; some bot turns took over a second).
+- Fewer freezes: monsters of sleeping areas are read for the camp list a slice per tick (was one 4 s step at start), and the forced memory cleanup after removing monsters runs only when memory has grown by 400 MB (it froze the server about 1.3 s every minute).
+- Server start: the walkable point of each hunting camp is saved (data/camp-points.txt) and reused, so later starts do far fewer path searches (184,000 to 20,000 in the first 4.5 minutes of a test) and the camp list is ready about twice as soon.
+- Bot travel: bots now spread over up to three routes through the travel network where there is a choice, each bot keeping to its own.
+- README: new section on what we changed in bots and server load, with gains and costs.
 - New Frontiers is closed while it has no navmeshes: players (below GM) and bots cannot enter it, teleporters no longer list it and bots no longer plan routes into it. The upstream code is unchanged apart from one switch.
 - Bot travel: new build tool that draws a travel network per zone (main routes between teleporters, stables, border crossings and keeps, plus a side path to each camp) as long straight segments. Bots now use it for long walks inside a zone (6,000+ units), falling back to the zone roads where it has no good way.
 
