@@ -1,0 +1,171 @@
+using System;
+using System.Collections.Concurrent;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Numerics;
+using System.Text.Json;
+
+namespace DOL.GS;
+
+/// <summary>
+/// The bots' travel network for one zone (navmesh/travel.json, drawn offline by UT_TravelNetworkBuild): main paths
+/// between stops and a side path to each camp, as waypoints joined by straight walkable lines. A long walk joins the
+/// network near the bot, follows its waypoints and leaves it near the goal; only joining and leaving are checked live.
+/// Without the file, for a zone it does not list, or when the network way is a big detour, nothing changes.
+/// </summary>
+public static class AutonomousTravelNetwork
+{
+    private const int NearbyWaypoints = 8;
+    private const int EndpointChecks = 4;
+    private const float MaximumJoinDistance = 4_000;
+    public const float MaximumDetourFactor = 1.6f;
+    public const float DetourAllowance = 3_000;
+    private const long RouteMemoryMilliseconds = 300_000;
+    private const int RouteMemoryCapacity = 20_000;
+
+    public sealed class Graph
+    {
+        public readonly Vector3[] Points;
+        private readonly int[][] _next;
+
+        public Graph(IEnumerable<Vector3[]> paths)
+        {
+            var index = new Dictionary<Vector3, int>();
+            var points = new List<Vector3>();
+            var next = new List<HashSet<int>>();
+            int Node(Vector3 point)
+            {
+                if (index.TryGetValue(point, out int known)) return known;
+                index[point] = points.Count;
+                points.Add(point);
+                next.Add(new());
+                return points.Count - 1;
+            }
+            foreach (Vector3[] path in paths)
+                for (int i = 1; i < path.Length; i++)
+                {
+                    int a = Node(path[i - 1]), b = Node(path[i]);
+                    if (a == b) continue;
+                    next[a].Add(b);
+                    next[b].Add(a);
+                }
+            Points = points.ToArray();
+            _next = next.Select(set => set.ToArray()).ToArray();
+        }
+
+        /// <summary>Waypoints near a point, nearest first (height counts double).</summary>
+        public List<int> Nearby(Vector3 point)
+        {
+            float Score(int i)
+            {
+                float dz = (Points[i].Z - point.Z) * 2;
+                return Vector2.DistanceSquared(new(Points[i].X, Points[i].Y), new(point.X, point.Y)) + dz * dz;
+            }
+            return Enumerable.Range(0, Points.Length).Where(i => Score(i) <= MaximumJoinDistance * MaximumJoinDistance)
+                .OrderBy(Score).Take(NearbyWaypoints).ToList();
+        }
+
+        /// <summary>The shortest waypoint chain from any entry to any exit, or null when they are not joined.</summary>
+        public Vector3[] Solve(Vector3 start, IReadOnlyCollection<int> entries, Vector3 end, IReadOnlyCollection<int> exits)
+        {
+            var cost = new float[Points.Length];
+            var previous = new int[Points.Length];
+            Array.Fill(cost, float.MaxValue);
+            Array.Fill(previous, -1);
+            var open = new PriorityQueue<(int Node, float Cost), float>();
+            foreach (int entry in entries)
+            {
+                cost[entry] = Vector3.Distance(start, Points[entry]);
+                open.Enqueue((entry, cost[entry]), cost[entry] + Vector3.Distance(Points[entry], end));
+            }
+            float best = float.MaxValue;
+            int reached = -1;
+            while (open.TryDequeue(out var item, out float estimate) && estimate < best)
+            {
+                int current = item.Node;
+                if (item.Cost > cost[current]) continue;
+                if (exits.Contains(current))
+                {
+                    float total = item.Cost + Vector3.Distance(Points[current], end);
+                    if (total < best) (best, reached) = (total, current);
+                }
+                foreach (int next in _next[current])
+                {
+                    float candidate = item.Cost + Vector3.Distance(Points[current], Points[next]);
+                    if (candidate >= cost[next]) continue;
+                    cost[next] = candidate;
+                    previous[next] = current;
+                    open.Enqueue((next, candidate), candidate + Vector3.Distance(Points[next], end));
+                }
+            }
+            if (reached < 0 || best > Vector3.Distance(start, end) * MaximumDetourFactor + DetourAllowance) return null;
+            var path = new List<Vector3>();
+            for (int node = reached; node >= 0; node = previous[node]) path.Add(Points[node]);
+            path.Reverse();
+            return path.ToArray();
+        }
+    }
+
+    // Long walks by the route that served them, for the PATHPROBE line.
+    public static long WalksByNetwork, WalksByRoads;
+
+    private static Lazy<Dictionary<ushort, Graph>> _data = new(() => Load(FilePath));
+    private static readonly ConcurrentDictionary<(ushort, int, int, int, int, int, int, long), (Vector3[] Via, long Until)> Routes = new();
+
+    public static string FilePath => File.Exists(Path.Combine(AppContext.BaseDirectory, "navmesh", "travel.json"))
+        ? Path.Combine(AppContext.BaseDirectory, "navmesh", "travel.json")
+        : Path.Combine(Environment.CurrentDirectory, "navmesh", "travel.json");
+
+    public static bool Covers(Zone zone) => zone != null && _data.Value.ContainsKey(zone.ID);
+
+    /// <summary>The waypoints to walk through from start to end inside one zone.</summary>
+    public static bool TryRoute(IPathfindingMgr nav, Zone zone, Vector3 start, Vector3 end, out Vector3[] via)
+    {
+        via = null;
+        if (nav == null || zone == null || !_data.Value.TryGetValue(zone.ID, out Graph graph)) return false;
+        long now = GameLoop.GameLoopTime;
+        var key = (zone.ID, (int)start.X >> 7, (int)start.Y >> 7, (int)start.Z >> 7, (int)end.X >> 7, (int)end.Y >> 7,
+            (int)end.Z >> 7, NavigationGeometryRevision.Read(zone));
+        if (Routes.TryGetValue(key, out var known) && now < known.Until) return (via = known.Via) != null;
+        List<int> entries = Proven(nav, zone, graph, start, true);
+        List<int> exits = entries.Count == 0 ? entries : Proven(nav, zone, graph, end, false);
+        if (exits.Count > 0) via = graph.Solve(start, entries, end, exits);
+        if (Routes.Count > RouteMemoryCapacity) Routes.Clear();
+        Routes[key] = (via, now + RouteMemoryMilliseconds);
+        return via != null;
+    }
+
+    private static List<int> Proven(IPathfindingMgr nav, Zone zone, Graph graph, Vector3 point, bool entering)
+    {
+        var proven = new List<int>(2);
+        foreach (int node in graph.Nearby(point).Take(EndpointChecks))
+        {
+            if (entering ? AutonomousZoneItinerary.HasDirectCorridor(nav, zone, point, graph.Points[node])
+                         : AutonomousZoneItinerary.HasDirectCorridor(nav, zone, graph.Points[node], point))
+                proven.Add(node);
+            if (proven.Count == 2) break;
+        }
+        return proven;
+    }
+
+    public static Dictionary<ushort, Graph> Load(string path)
+    {
+        var result = new Dictionary<ushort, Graph>();
+        try
+        {
+            if (!File.Exists(path)) return result;
+            using JsonDocument document = JsonDocument.Parse(File.ReadAllText(path));
+            foreach (JsonProperty zone in document.RootElement.GetProperty("zones").EnumerateObject())
+                result[ushort.Parse(zone.Name)] = new Graph(zone.Value.GetProperty("paths").EnumerateArray()
+                    .Select(p => p.GetProperty("points").EnumerateArray()
+                        .Select(v => new Vector3(v[0].GetSingle(), v[1].GetSingle(), v[2].GetSingle())).ToArray()));
+        }
+        catch (Exception exception)
+        {
+            DOL.Logging.LoggerManager.Create(typeof(AutonomousTravelNetwork)).Warn("navmesh/travel.json could not be read; long walks use the zone roads", exception);
+            result.Clear();
+        }
+        return result;
+    }
+}

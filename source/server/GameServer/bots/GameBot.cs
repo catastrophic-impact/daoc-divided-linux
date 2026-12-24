@@ -3664,7 +3664,7 @@ namespace DOL.GS
 
         public override bool MoveTo(ushort regionID, int x, int y, int z, ushort heading)
         {
-            if (RefuseCorpseMove("MoveTo", regionID, x, y, z))
+            if (RefuseCorpseMove("MoveTo", regionID, x, y, z) || AutonomousNewFrontiersPolicy.Blocks(CurrentRegionID, regionID))
                 return false;
             SetSeatedForClients(false);     // never arrives seated
             // Owner 2026-10-07: travelling the old frontiers, the pets of the player's /spawn and /raid companions died

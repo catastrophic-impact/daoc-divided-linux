@@ -1,5 +1,9 @@
 CHANGES (short tldr, newest first)
 
+2026-12-24
+- New Frontiers is closed while it has no navmeshes: players (below GM) and bots cannot enter it, teleporters no longer list it and bots no longer plan routes into it. The upstream code is unchanged apart from one switch.
+- Bot travel: new build tool that draws a travel network per zone (main routes between teleporters, stables, border crossings and keeps, plus a side path to each camp) as long straight segments. Bots now use it for long walks inside a zone (6,000+ units), falling back to the zone roads where it has no good way.
+
 2026-12-23
 - Bot travel: the walk between two road points is now searched once and reused by every bot that follows the same road, so long trips cost almost no navmesh work after the first bot.
 - Bot travel: long walks (6,000+ units) now follow the zone road graph first and only fall back to the wide navmesh search when no road route exists (route_roads_first_distance, 0 = off); fewer long searches, less navmesh reading. An optional measuring probe (environment variable DAOC_PATHPROBE=1) logs path query cost by route length.

@@ -18,7 +18,16 @@ public static class AutonomousNewFrontiersPolicy
     /// <summary>How long a warband keeps its theatre pick before it is rolled again.</summary>
     public const long TheatreWindowMilliseconds = 2 * 60 * 60_000L;
 
-    public static int SharePercent => Math.Clamp(ServerProperties.Properties.RVR_NEW_FRONTIERS_SHARE, 0, 100);
+    /// <summary>
+    /// daoc-divided-linux: New Frontiers has no navmeshes, so nobody is let in (players below GM, and bots). The code
+    /// stays for upstream; set this to true once meshes exist (rvr_new_frontiers_share then applies).
+    /// </summary>
+    public static readonly bool Reachable = false;
+
+    /// <summary>Whether a move from one region to another is refused because it enters the closed New Frontiers.</summary>
+    public static bool Blocks(ushort fromRegion, ushort toRegion) => !Reachable && toRegion == RegionId && fromRegion != RegionId;
+
+    public static int SharePercent => Reachable ? Math.Clamp(ServerProperties.Properties.RVR_NEW_FRONTIERS_SHARE, 0, 100) : 0;
 
     public static bool Enabled => SharePercent > 0;
 

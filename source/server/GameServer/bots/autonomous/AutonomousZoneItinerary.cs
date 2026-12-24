@@ -758,9 +758,9 @@ namespace DOL.GS
             // 2-5% of the queries, 80-90% of the query time). The zone road graph answers it from proven short legs instead.
             // Only a found route counts here; otherwise the direct check below runs exactly as before.
             int roadsFirst = RoadFirstProperties.ROADS_FIRST_DISTANCE;
-            if (roadsFirst > 0 && AutonomousZoneRoads.Covers(zone) &&
-                Vector3.DistanceSquared(start, end) >= (long)roadsFirst * roadsFirst &&
-                AutonomousZoneRoads.TryRoute(nav, zone, start, end, out _))
+            if (roadsFirst > 0 && Vector3.DistanceSquared(start, end) >= (long)roadsFirst * roadsFirst &&
+                (AutonomousTravelNetwork.TryRoute(nav, zone, start, end, out _) ||
+                 AutonomousZoneRoads.TryRoute(nav, zone, start, end, out _)))
                 return true;
             // Detour's search can stop at a dead end on a long walk that first leads away from the
             // goal; the zone road graph (proven short legs) then still finds the real route, and the

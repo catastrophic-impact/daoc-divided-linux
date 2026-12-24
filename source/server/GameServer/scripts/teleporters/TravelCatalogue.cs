@@ -78,7 +78,7 @@ namespace DOL.GS.Scripts
             var names = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
             void Add(DbTeleport row)
             {
-                if (row == null || row.RegionID <= 0 || string.IsNullOrWhiteSpace(row.TeleportID) || !names.Add(row.TeleportID)) return;
+                if (row == null || row.RegionID <= 0 || (!AutonomousNewFrontiersPolicy.Reachable && row.RegionID == NewFrontiersRegion) || string.IsNullOrWhiteSpace(row.TeleportID) || !names.Add(row.TeleportID)) return;
                 stops.Add(new Stop(FamilyOf((ushort)row.RegionID), row));
             }
             foreach (DbTeleport row in WorldMgr.GetTeleportLocations(realm, OwnType))

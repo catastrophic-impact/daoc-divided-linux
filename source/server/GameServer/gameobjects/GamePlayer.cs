@@ -8137,6 +8137,11 @@ namespace DOL.GS
                 Out.SendMessage(GameRelic.CarrierPortRefusal, eChatType.CT_System, eChatLoc.CL_SystemWindow);
                 return false;
             }
+            if (AutonomousNewFrontiersPolicy.Blocks(CurrentRegionID, regionID) && Client?.Account?.PrivLevel <= 1)
+            {
+                Out.SendMessage("New Frontiers is closed for now.", eChatType.CT_System, eChatLoc.CL_SystemWindow);
+                return false;
+            }
             // Where a living player left from: gamebots in the player's group standing there go along (a release is no trip).
             TemporaryGroupStableTravel.MarkTransferOrigin(this);
             // If we are jumping somewhere away from our house not using house.Exit, we need to make the server know we have left the house.

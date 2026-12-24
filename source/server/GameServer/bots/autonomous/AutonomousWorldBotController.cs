@@ -6998,6 +6998,7 @@ namespace DOL.GS
             {
                 _zonePoints ??= DOLDB<DbZonePoint>.SelectAllObjects()
                     .Where(IsAuthoritativeZonePointEdge)
+                    .Where(point => !AutonomousNewFrontiersPolicy.Blocks(point.SourceRegion, point.TargetRegion))
                     .Concat(AutonomousAtlantisPolicy.GatewayEdges())
                     .ToArray();
                 return _zonePoints;

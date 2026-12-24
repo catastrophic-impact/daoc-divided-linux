@@ -79,5 +79,17 @@ namespace DOL.UnitTests
         [TestCase((ushort)249, 35, false)]
         public void FrontierRegions(ushort region, int share, bool frontier) =>
             Assert.That(AutonomousNewFrontiersPolicy.IsFrontierRegion(region, share), Is.EqualTo(frontier));
+
+        [Test]
+        public void NewFrontiersIsClosedUntilItHasMeshes()
+        {
+            Assert.Multiple(() =>
+            {
+                Assert.That(AutonomousNewFrontiersPolicy.Blocks(1, 163), Is.True);
+                Assert.That(AutonomousNewFrontiersPolicy.Blocks(163, 1), Is.False, "anyone already there can leave");
+                Assert.That(AutonomousNewFrontiersPolicy.Blocks(1, 100), Is.False);
+                Assert.That(AutonomousNewFrontiersPolicy.SharePercent, Is.Zero);
+            });
+        }
     }
 }

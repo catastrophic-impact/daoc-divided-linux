@@ -161,7 +161,8 @@ namespace DOL.GS
                 int roadsFirst = RoadFirstProperties.ROADS_FIRST_DISTANCE;
                 PathfindingResult pathfindingResult = default;
                 bool roadFirst = useRoads && roadsFirst > 0 && Owner is GameBot &&
-                    zone.ZoneRegion?.ID != AutonomousDarknessFallsPolicy.RegionId && AutonomousZoneRoads.Covers(zone) &&
+                    zone.ZoneRegion?.ID != AutonomousDarknessFallsPolicy.RegionId &&
+                    (AutonomousTravelNetwork.Covers(zone) || AutonomousZoneRoads.Covers(zone)) &&
                     Vector3.DistanceSquared(position, target) >= (long)roadsFirst * roadsFirst &&
                     TryBuildRoadPath(PathfindingProvider.Instance, zone, position, target, filters, rentedNodeBuffer, MAX_PATH_NODES, out pathfindingResult);
                 if (!roadFirst)
@@ -269,8 +270,11 @@ namespace DOL.GS
             WrappedPathfindingNode[] nodes, int capacity, out PathfindingResult result)
         {
             result = default;
-            if (!AutonomousZoneRoads.TryRoute(nav, zone, position, target, out Vector3[] via))
+            bool network = AutonomousTravelNetwork.TryRoute(nav, zone, position, target, out Vector3[] via);
+            if (!network && !AutonomousZoneRoads.TryRoute(nav, zone, position, target, out via))
                 return false;
+            System.Threading.Interlocked.Increment(ref network
+                ? ref AutonomousTravelNetwork.WalksByNetwork : ref AutonomousTravelNetwork.WalksByRoads);
             WrappedPathfindingNode[] leg = ArrayPool<WrappedPathfindingNode>.Shared.Rent(capacity);
             try
             {

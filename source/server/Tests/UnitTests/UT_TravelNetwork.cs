@@ -1,0 +1,31 @@
+using System;
+using System.Linq;
+using System.Numerics;
+using DOL.GS;
+using NUnit.Framework;
+
+namespace DOL.UnitTests
+{
+    [TestFixture]
+    public class UT_TravelNetwork
+    {
+        private static Vector3 P(float x, float y) => new(x, y, 0);
+
+        [Test]
+        public void SolveFollowsSharedWaypointsAcrossPaths()
+        {
+            var graph = new AutonomousTravelNetwork.Graph(new[] { new[] { P(0, 0), P(2000, 0), P(4000, 0) }, new[] { P(2000, 0), P(2000, 2000) } });
+            var via = graph.Solve(P(0, 0), new[] { 0 }, P(2000, 2100), graph.Nearby(P(2000, 2100)).Take(1).ToArray());
+            Assert.That(via, Is.EqualTo(new[] { P(0, 0), P(2000, 0), P(2000, 2000) }));
+        }
+
+        [Test]
+        public void SolveRefusesABigDetourAndAnUnjoinedPath()
+        {
+            var detour = new AutonomousTravelNetwork.Graph(new[] { new[] { P(0, 0), P(0, 20000), P(1000, 20000), P(1000, 0) } });
+            Assert.That(detour.Solve(P(0, 0), new[] { 0 }, P(1000, 0), new[] { 3 }), Is.Null);
+            var split = new AutonomousTravelNetwork.Graph(new[] { new[] { P(0, 0), P(1000, 0) }, new[] { P(3000, 0), P(4000, 0) } });
+            Assert.That(split.Solve(P(0, 0), new[] { 0 }, P(4000, 0), new[] { 3 }), Is.Null);
+        }
+    }
+}

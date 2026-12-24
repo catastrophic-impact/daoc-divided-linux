@@ -108,6 +108,7 @@ cp "$REPO/deploy/world-editor.sh" "$OUT/"
 echo "== Navmeshes"
 mkdir -p "$OUT/navmesh"
 cp -r "$DATA"/navmesh/. "$OUT/navmesh/"
+cp "$REPO/deploy/travel.json" "$OUT/navmesh/"   # daoc-divided-linux: bot travel network (UT_TravelNetworkBuild)
 
 tarball="$DIST/daoc-divided-$VERSION-linux-x64.tar.gz"
 tar -C "$DIST" "${KEEP[@]/#/--exclude=daoc-divided/}" -czf "$tarball" daoc-divided
