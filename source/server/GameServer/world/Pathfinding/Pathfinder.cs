@@ -279,7 +279,16 @@ namespace DOL.GS
                 for (int i = 0; i <= via.Length; i++)
                 {
                     Vector3 to = i < via.Length ? via[i] : target;
-                    PathfindingResult part = nav.GetPathStraight(zone, from, to, filters, leg);
+                    // daoc-divided-linux (B3): a leg between two road anchors is the same walk for every bot, so it is searched once
+                    // and its nodes are kept (RoadLegCache); only the first and last leg (to and from the bot's own spot) are live.
+                    bool anchorLeg = i >= 1 && i < via.Length;
+                    PathfindingResult part;
+                    if (anchorLeg && RoadLegCache.TryGet(zone, from, to, filters, leg, out part)) { }
+                    else
+                    {
+                        part = nav.GetPathStraight(zone, from, to, filters, leg);
+                        if (anchorLeg && part.NodeCount >= 1 && part.NodeCount <= capacity) RoadLegCache.Store(zone, from, to, filters, leg, part);
+                    }
                     if (part.NodeCount < 1 || part.NodeCount > capacity) break;
                     // Each leg starts where the previous one ended; keep that node once.
                     int skip = count == 0 ? 0 : 1;

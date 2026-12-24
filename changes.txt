@@ -1,6 +1,7 @@
 CHANGES (short tldr, newest first)
 
 2026-12-23
+- Bot travel: the walk between two road points is now searched once and reused by every bot that follows the same road, so long trips cost almost no navmesh work after the first bot.
 - Bot travel: long walks (6,000+ units) now follow the zone road graph first and only fall back to the wide navmesh search when no road route exists (route_roads_first_distance, 0 = off); fewer long searches, less navmesh reading. An optional measuring probe (environment variable DAOC_PATHPROBE=1) logs path query cost by route length.
 - Companions: /spawn, /companion and /bot create|spawn now need a GM or Admin account (new setting companion_gm_only, default on); players can never bring companions into the frontier or a battleground.
 - Realm raids no longer start by themselves: the schedule is off by default (realm_raid_schedule_minutes 0); a raid starts when a player calls one (/raid).

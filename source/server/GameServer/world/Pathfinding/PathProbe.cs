@@ -59,7 +59,7 @@ namespace DOL.GS
                 int top = Goals.Values.OrderByDescending(v => v).Take(10).Sum();
                 var parts = Enumerable.Range(0, 3).Select(i =>
                     $"[{Names[i]} calls={Calls[i]} fail={Fails[i]} queryMs={QueryMs[i]:F0} rentMs={RentMs[i]:F0} maxMs={MaxMs[i]:F0} tilesLoaded={Tiles[i]}]");
-                Log.Info($"PATHPROBE total={total} distinctGoals={Goals.Count} top10goalsShare={(total == 0 ? 0 : 100 * top / total)}% {string.Join(" ", parts)}");
+                Log.Info($"PATHPROBE roadLegCache hit={RoadLegCache.Hits} miss={RoadLegCache.Misses} size={RoadLegCache.Count}"); Log.Info($"PATHPROBE total={total} distinctGoals={Goals.Count} top10goalsShare={(total == 0 ? 0 : 100 * top / total)}% {string.Join(" ", parts)}");
                 Array.Clear(Calls); Array.Clear(Fails); Array.Clear(Tiles); Array.Clear(QueryMs); Array.Clear(RentMs); Array.Clear(MaxMs);
                 var top3 = string.Join(" | ", Callers.OrderByDescending(c => c.Value.Ms).Take(4).Select(c => $"{c.Key} n={c.Value.Calls} ms={c.Value.Ms:F0}"));
                 if (top3.Length > 0) Log.Info($"PATHPROBE long callers: {top3}");
