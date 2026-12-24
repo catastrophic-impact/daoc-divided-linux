@@ -57,6 +57,44 @@ public static class AutonomousTravelNetwork
             _next = next.Select(set => set.ToArray()).ToArray();
         }
 
+        /// <summary>One graph of several zones: their own links, plus a link wherever two zones' waypoints come close (a border).</summary>
+        public static Graph Join(IReadOnlyList<Graph> zones, float seamDistance, float seamHeight)
+        {
+            var links = new List<Vector3[]>();
+            var cells = new Dictionary<(int, int), List<(int Zone, Vector3 Point)>>();
+            (int X, int Y) Cell(Vector3 p) => ((int)MathF.Floor(p.X / seamDistance), (int)MathF.Floor(p.Y / seamDistance));
+            for (int zone = 0; zone < zones.Count; zone++)
+            {
+                Graph graph = zones[zone];
+                for (int a = 0; a < graph.Points.Length; a++)
+                {
+                    foreach (int b in graph._next[a])
+                        if (a < b) links.Add(new[] { graph.Points[a], graph.Points[b] });
+                    var cell = Cell(graph.Points[a]);
+                    if (!cells.TryGetValue(cell, out var list)) cells[cell] = list = new();
+                    list.Add((zone, graph.Points[a]));
+                }
+            }
+            for (int zone = 0; zone < zones.Count; zone++)
+                foreach (Vector3 point in zones[zone].Points)
+                {
+                    var nearest = new Dictionary<int, (float Distance, Vector3 Point)>();
+                    var (x, y) = Cell(point);
+                    for (int dx = -1; dx <= 1; dx++)
+                        for (int dy = -1; dy <= 1; dy++)
+                            if (cells.TryGetValue((x + dx, y + dy), out var list))
+                                foreach (var other in list)
+                                {
+                                    float distance = Vector2.Distance(new(point.X, point.Y), new(other.Point.X, other.Point.Y));
+                                    if (other.Zone != zone && distance <= seamDistance && Math.Abs(point.Z - other.Point.Z) <= seamHeight &&
+                                        (!nearest.TryGetValue(other.Zone, out var best) || distance < best.Distance))
+                                        nearest[other.Zone] = (distance, other.Point);
+                                }
+                    foreach (var other in nearest.Values) links.Add(new[] { point, other.Point });
+                }
+            return new Graph(links);
+        }
+
         /// <summary>Waypoints near a point, nearest first (height counts double).</summary>
         public List<int> Nearby(Vector3 point)
         {
@@ -80,7 +118,8 @@ public static class AutonomousTravelNetwork
         }
 
         /// <summary>The shortest waypoint chain from any entry to any exit, or null when they are not joined.</summary>
-        public Vector3[] Solve(Vector3 start, IReadOnlyCollection<int> entries, Vector3 end, IReadOnlyCollection<int> exits, int variant = 0)
+        public Vector3[] Solve(Vector3 start, IReadOnlyCollection<int> entries, Vector3 end, IReadOnlyCollection<int> exits, int variant = 0,
+            bool limitDetour = true)
         {
             var cost = new float[Points.Length];
             var previous = new int[Points.Length];
@@ -119,7 +158,7 @@ public static class AutonomousTravelNetwork
             // The detour limit is on the distance really walked, not on the weighted cost.
             float length = Vector3.Distance(start, path[0]) + Vector3.Distance(path[^1], end);
             for (int i = 1; i < path.Count; i++) length += Vector3.Distance(path[i - 1], path[i]);
-            if (length > Vector3.Distance(start, end) * MaximumDetourFactor + DetourAllowance)
+            if (limitDetour && length > Vector3.Distance(start, end) * MaximumDetourFactor + DetourAllowance)
                 return variant == 0 ? null : Solve(start, entries, end, exits);
             return path.ToArray();
         }
@@ -134,6 +173,8 @@ public static class AutonomousTravelNetwork
     public static string FilePath => File.Exists(Path.Combine(AppContext.BaseDirectory, "navmesh", "travel.json"))
         ? Path.Combine(AppContext.BaseDirectory, "navmesh", "travel.json")
         : Path.Combine(Environment.CurrentDirectory, "navmesh", "travel.json");
+
+    public static IReadOnlyDictionary<ushort, Graph> Zones => _data.Value;
 
     public static bool Covers(Zone zone) => zone != null && _data.Value.ContainsKey(zone.ID);
 

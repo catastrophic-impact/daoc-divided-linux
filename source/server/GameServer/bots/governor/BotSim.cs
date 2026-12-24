@@ -78,6 +78,7 @@ namespace DOL.GS
             public bool Pvp;
             public double AwaySeconds; // time since it was released outside a frontier
             public long Opponent; // BotId of the enemy it is fighting, 0 = none
+            public BotSimRoute.Trip Trip; // the walk it is on, null = none planned
         }
 
         private static readonly ConcurrentDictionary<long, State> States = new();
@@ -299,9 +300,8 @@ namespace DOL.GS
                     if (StepDead(state, record, seconds))
                         continue;
                     double speed = SpeedFor(record);
-                    double left = Advance(ref state.X, ref state.Y, spot.X, spot.Y, speed, seconds);
                     int campZ = CampZ.TryGetValue(record.CurrentCampId, out int z) ? z : record.Z;
-                    state.Z = left <= 0 ? campZ : state.Z + (campZ - state.Z) * Math.Min(1, seconds * speed / Math.Max(1, left + seconds * speed));
+                    double left = Travel(state, record.BotId, spot.X, spot.Y, campZ, speed * seconds);
                     state.AtCamp = left <= ArriveRadius;
                     if (state.AtCamp)
                     {
@@ -331,7 +331,7 @@ namespace DOL.GS
                 if (now - _lastSummary > 60_000)
                 {
                     _lastSummary = now;
-                    Log.Info($"SIM_ tracking {States.Count} sleeping bots, {States.Values.Count(v => v.AtCamp)} at their camp, {sleeping.Count} asleep in all; " +
+                    Log.Info($"SIM_ tracking {States.Count} sleeping bots, {States.Values.Count(v => v.AtCamp)} at their camp, {sleeping.Count} asleep in all; walks {BotSimRoute.Planned}, by network {BotSimRoute.ByNetwork}; " +
                              $"pvp {States.Values.Count(v => v.Pvp)} (engaged {States.Values.Count(v => v.Pvp && v.Opponent != 0)}, dead {States.Values.Count(v => v.Pvp && v.Dead)}) " +
                              string.Join(" ", States.Values.Where(v => v.Pvp).Take(3).Select(v => $"[{(int)v.X},{(int)v.Y}]")));
                 }
@@ -346,6 +346,41 @@ namespace DOL.GS
 
         private static long _lastStep, _lastSummary;
         private static bool _ticked;
+
+        /// <summary>Walks a sleeping bot along the travel network (straight where there is none). Returns the distance left.</summary>
+        private static double Travel(State state, long botId, double x, double y, double z, double distance)
+        {
+            if (state.Trip == null || !state.Trip.Leads(state.Region, x, y))
+                state.Trip = BotSimRoute.Plan(state.Region, new((float)state.X, (float)state.Y, (float)state.Z), x, y, z,
+                    (int)((ulong)botId % AutonomousTravelNetwork.Variants));
+            return state.Trip.Walk(ref state.X, ref state.Y, ref state.Z, distance);
+        }
+
+        /// <summary>A sleeping battleground bot roams from place to place; one released outside goes back in.</summary>
+        private static void StepBattleground(State state, OfflineWorldBotRecord record, double seconds)
+        {
+            if (BattlegroundBrackets.IsBattlegroundRegion(state.Region))
+            {
+                if (BotSimRoute.TryGetRoamSpot(state.Region, record.BotId, Environment.TickCount64 / 1000, out var spot))
+                    Travel(state, record.BotId, spot.X, spot.Y, spot.Z, SpeedFor(record) * seconds);
+                return;
+            }
+            state.AwaySeconds += seconds;
+            BattlegroundBrackets.Bracket bracket = BattlegroundBrackets.ForLevel(record.Level);
+            if (state.AwaySeconds < BotSimProperties.RETURN_SECONDS || bracket == null)
+                return;
+            var arrival = BattlegroundBrackets.BotArrival(bracket, (eRealm)record.Realm);
+            if (arrival == null)
+                return;
+            state.Region = arrival.RegionID;
+            state.X = arrival.X;
+            state.Y = arrival.Y;
+            state.Z = arrival.Z;
+            state.AwaySeconds = 0;
+            state.Trip = null;
+            record.RegionId = arrival.RegionID;
+            Log.Info($"SIM_ return bot={record.BotId} to {bracket.Name}");
+        }
 
         /// <summary>A dead simulated bot lies still until its release time is over, then goes to its bind point. True while it is dead (or just released).</summary>
         private static bool StepDead(State state, OfflineWorldBotRecord record, double seconds)
@@ -416,6 +451,7 @@ namespace DOL.GS
                             f.State.Y = keep.Position.Y;
                             f.State.Z = keep.Position.Z;
                             f.State.AwaySeconds = 0;
+                            f.State.Trip = null;
                             f.Record.RegionId = keep.RegionId;
                             Log.Info($"SIM_ return bot={f.Record.BotId} to {keep.Name}");
                         }
@@ -423,8 +459,10 @@ namespace DOL.GS
                     else if (f.Record.ObjectiveKind == "RvR" && TryGetFront(f.State.Region, out double fx, out double fy))
                     {
                         (double tx, double ty) = FrontSpot(fx, fy, f.Record.BotId, radius * 0.6);
-                        Advance(ref f.State.X, ref f.State.Y, tx, ty, SpeedFor(f.Record), f.Seconds);
+                        Travel(f.State, f.Record.BotId, tx, ty, double.NaN, SpeedFor(f.Record) * f.Seconds);
                     }
+                    else if (f.Record.ObjectiveKind == "Battleground")
+                        StepBattleground(f.State, f.Record, f.Seconds);
                     // Nobody to fight: recover (a full recovery takes about two minutes).
                     double heal = f.Seconds / 120.0;
                     f.State.Health = Math.Min(1, f.State.Health + heal);
@@ -472,6 +510,7 @@ namespace DOL.GS
             state.Opponent = 0;
             state.AtCamp = false;
             state.CycleSeconds = 0;
+            state.Trip = null;
             state.Health = state.Mana = state.Endurance = 1;
             Log.Info($"SIM_ release bot={record.BotId} at={(int)state.X},{(int)state.Y},{(int)state.Z}");
         }
