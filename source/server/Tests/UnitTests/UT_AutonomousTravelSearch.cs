@@ -17,6 +17,8 @@ public class UT_AutonomousTravelSearch
         public bool Door;
         public override bool IsAvailable => true;
         public override bool HasNavmesh(Zone zone) => true;
+        public override Vector3? GetClosestPoint(Zone zone, Vector3 position, float xRange, float yRange, float zRange,
+            EDtPolyFlags[] filters) => position;
         public override PathfindingResult GetPathStraight(Zone zone, Vector3 start, Vector3 end,
             EDtPolyFlags[] filters, Span<WrappedPathfindingNode> nodes)
         {
@@ -50,6 +52,22 @@ public class UT_AutonomousTravelSearch
         }
         Assert.Fail("The search never completed");
         return false;
+    }
+
+    [Test]
+    public void ApproachPointSearchSpansTurnsAndAnswersAsAnUnslicedOne()
+    {
+        // Only the far side of the portal can be walked to, so many candidates fail first.
+        var nav = new Mesh { Reachable = (_, end) => end.X > 5100 };
+        Zone zone = Map(62046);
+        Vector3 start = new(1000, 5000, 0), portal = new(5000, 5000, 0);
+        Vector3 approach = default;
+        bool Plan() => AutonomousZonePointApproach.TryResolve(nav, zone, start, portal, 200, out approach);
+
+        Assert.That(Finish(nav, zone, start, portal, Plan), Is.True);
+        Vector3 sliced = approach;
+        Assert.That(Plan(), Is.True);
+        Assert.That(sliced, Is.EqualTo(approach));
     }
 
     [Test]

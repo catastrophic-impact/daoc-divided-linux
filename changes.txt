@@ -142,3 +142,5 @@ CHANGES (short tldr, newest first)
 - Fixed an error in bot guild upkeep when no bot was left to place.
 - Each bot now picks its own next activity from the goal percentages for its level; the server no longer balances the numbers across all bots.
 - Removed unused bot decision code left over from the old design.
+- Added an optional debug log (slow_turn_log_ms, off by default) that reports what made a bot turn slow.
+- Bots now work out where to stand at a gate, trainer or merchant over several turns, to avoid long freezes.

@@ -54,7 +54,9 @@ namespace DOL.GS
             if (!AtRegionCrossing(bot, leg, distance))
             {
                 Vector3 raw = CrossingApproachPoint(leg);
-                if (!TryResolveConnectedApproach(bot, raw, CrossingApproachRadius(leg), out Vector3 approach))
+                bool? resolved = TryResolveConnectedApproach(bot, raw, CrossingApproachRadius(leg), out Vector3 approach);
+                if (resolved == null) return true;
+                if (resolved == false)
                 {
                     QuarantineZonePoint(bot, leg);
                     AbandonCamp(bot, $"Capital gate {leg.Id} has no connected approach from the current surface");

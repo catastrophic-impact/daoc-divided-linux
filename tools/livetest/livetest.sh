@@ -31,7 +31,7 @@ start() { setsid nohup ./daoc-server.sh start --detach >/dev/null 2>&1 </dev/nul
 start
 ./daoc-admin bots delete-all --yes >> "$OUT" 2>&1
 sleep 20
-./daoc-admin bots create --realm $REALM --count $BOTS --level $LEVEL >> "$OUT" 2>&1
+for ((left=BOTS; left>0; left-=100)); do ./daoc-admin bots create --realm $REALM --count $((left<100?left:100)) --level $LEVEL >> "$OUT" 2>&1; sleep 2; done  # the admin command takes at most 100
 sleep 10
 if [ -n "$SQL" ]; then  # edit the saved bot records offline, then restart so the roster reloads
   ./daoc-server.sh stop >/dev/null 2>&1; sleep 15

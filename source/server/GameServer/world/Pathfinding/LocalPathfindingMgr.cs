@@ -165,6 +165,7 @@ namespace DOL.GS
             private readonly ZoneQueries _pool;
             private readonly ZoneMesh _mesh;
             public readonly NavMeshQuery Query;
+            private readonly long _tilesBefore; // daoc-divided-linux: SlowTurnLog
             public IntPtr MeshPtr => _mesh?.Ptr ?? IntPtr.Zero; // daoc-divided-linux: PathProbe
 
             public QueryLease(ZoneQueries pool, NavMeshQuery query, ZoneMesh mesh)
@@ -172,10 +173,13 @@ namespace DOL.GS
                 _pool = pool;
                 Query = query;
                 _mesh = mesh;
+                _tilesBefore = SlowTurnLog.Active ? TilesRead(mesh) : -1;
             }
 
             public void Dispose()
             {
+                // Other threads reading the same zone's tiles are counted too: close enough to name the zone and asker.
+                if (_mesh != null && _tilesBefore >= 0) SlowTurnLog.AddTiles(TilesRead(_mesh) - _tilesBefore);
                 if (Query != null) _pool.Return(Query);
                 if (_mesh != null) Release(_mesh);
             }
@@ -897,9 +901,20 @@ namespace DOL.GS
             return (status & EDtStatus.DT_SUCCESS) != 0;
         }
 
+        /// <summary>daoc-divided-linux: tiles this zone's mesh has read from disk so far (0 without tile streaming).</summary>
+        private static long TilesRead(ZoneMesh mesh)
+        {
+            Span<long> stats = stackalloc long[5];
+            return GetNavStreamStats(mesh.Ptr, stats) ? stats[1] : 0;
+        }
+
         private static QueryLease RentQuery(Zone zone)
         {
-            if (!TryAcquire(zone, out ZoneMesh mesh))
+            long waited = SlowTurnLog.Active ? System.Diagnostics.Stopwatch.GetTimestamp() : 0;
+            bool acquired = TryAcquire(zone, out ZoneMesh mesh);
+            if (waited != 0)
+                SlowTurnLog.AddMeshWait(System.Diagnostics.Stopwatch.GetTimestamp() - waited);
+            if (!acquired)
                 return default;
 
             try

@@ -187,7 +187,9 @@ namespace DOL.GS
             if (bot.IsWithinRadius(stop, radius))
                 return false;
             Vector3 raw = new(stop.X, stop.Y, stop.Z);
-            if (!TryResolveConnectedApproach(bot, raw, Math.Max(16, radius - 16), out Vector3 point))
+            bool? resolved = TryResolveConnectedApproach(bot, raw, Math.Max(16, radius - 16), out Vector3 point);
+            if (resolved == null) return true;
+            if (resolved == false)
                 point = raw;
             if (TryBeginFasterStableRoute(bot, point, stop.Name))
                 return true;

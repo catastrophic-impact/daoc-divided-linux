@@ -106,6 +106,7 @@ namespace DOL.GS
         private AutonomousTravelSearch _boundarySearch;
         private Vector3 _resolvedBoundaryGoal;
         private AutonomousTravelSearch _serviceSearch;
+        private AutonomousTravelSearch _approachSearch;
         private long _nextDarknessFallsEvacuationProbeTick;
         private Vector3 _lastDarknessFallsEvacuationPosition;
         private long _lastDarknessFallsEvacuationProgressTick;
@@ -363,6 +364,7 @@ namespace DOL.GS
                 long nowTick = GameLoop.GameLoopTime;
                 if (_boundarySearch?.Expired == true) _boundarySearch = null;
                 if (_serviceSearch?.Expired == true) _serviceSearch = null;
+                if (_approachSearch?.Expired == true) _approachSearch = null;
                 if (_stableSearch?.Expired == true) _stableSearch = null;
                 if (_townPortSearch?.Expired == true) _townPortSearch = null;
                 // Living Server body language for a bot that is just standing around (no-op when the switch is off).
@@ -1111,7 +1113,9 @@ namespace DOL.GS
             bool hasConnectedApproach = false;
             for (int attempt = 0; attempt < 6; attempt++)
             {
-                if (TryResolveConnectedApproach(bot, rawWaypoint, CrossingApproachRadius(crossing), out waypoint))
+                bool? resolved = TryResolveConnectedApproach(bot, rawWaypoint, CrossingApproachRadius(crossing), out waypoint);
+                if (resolved == null) return true; // Still searching: nothing is rejected yet.
+                if (resolved == true)
                 {
                     hasConnectedApproach = true;
                     break;
@@ -1285,7 +1289,7 @@ namespace DOL.GS
                         return TryResolveConnectedApproach(bot, rawPoint, Math.Max(16, interactionRadius - 16), out point,
                             needed == eWorldServiceKind.RealmExchange
                                 ? AutonomousZonePointApproach.ClearSightOf(nav, _serviceNpc.CurrentZone, rawPoint)
-                                : null);
+                                : null) == true; // Never "not yet" here: the enclosing Run does the pausing.
                     }
                     bool? connected = bot.CurrentZone == _serviceNpc.CurrentZone
                         ? AutonomousTravelSearch.Run(ref _serviceSearch, nav, bot.CurrentZone,
@@ -1462,7 +1466,12 @@ namespace DOL.GS
 
                 _nextTrainingDecisionTick = GameLoop.GameLoopTime + 60_000 + bot.ObjectID % 20_000;
                 // The once-per-task boundary roll already chose this trainer visit.
-                _trainingTrainer = FindReachableClassTrainer(bot);
+                _trainingTrainer = FindReachableClassTrainer(bot, out bool searching);
+                if (searching)
+                {
+                    _nextTrainingDecisionTick = 0;
+                    return true;
+                }
                 if (_trainingTrainer == null)
                     return false;
 
@@ -1484,7 +1493,9 @@ namespace DOL.GS
             if (distance > 300)
             {
                 Vector3 rawDestination = new(trainer.X, trainer.Y, trainer.Z);
-                if (!TryResolveConnectedApproach(bot, rawDestination, 280, out Vector3 destination))
+                bool? resolved = TryResolveConnectedApproach(bot, rawDestination, 280, out Vector3 destination);
+                if (resolved == null) return true;
+                if (resolved == false)
                 {
                     RejectTrainerAnchor(bot, trainer, "The trainer has no connected interaction approach from this surface");
                     return true;
@@ -1551,7 +1562,9 @@ namespace DOL.GS
             }
 
             Vector3 rawWaypoint = CrossingApproachPoint(crossing);
-            if (!TryResolveConnectedApproach(bot, rawWaypoint, CrossingApproachRadius(crossing), out Vector3 waypoint))
+            bool? resolved = TryResolveConnectedApproach(bot, rawWaypoint, CrossingApproachRadius(crossing), out Vector3 waypoint);
+            if (resolved == null) return true;
+            if (resolved == false)
             {
                 RejectTrainerAnchor(bot, trainer,
                     $"Zone connection {crossing.Id} has no connected approach from the current surface");
@@ -1566,8 +1579,9 @@ namespace DOL.GS
             return true;
         }
 
-        private GameTrainer FindReachableClassTrainer(GameBot bot)
+        private GameTrainer FindReachableClassTrainer(GameBot bot, out bool searching)
         {
+            searching = false;
             foreach (GameTrainer expired in _failedTrainerAnchors
                          .Where(pair => pair.Value <= GameLoop.GameLoopTime).Select(pair => pair.Key).ToArray())
                 _failedTrainerAnchors.Remove(expired);
@@ -1588,9 +1602,16 @@ namespace DOL.GS
                 .ToArray();
             foreach (GameTrainer trainer in candidates)
             {
-                if (trainer.CurrentRegionID != bot.CurrentRegionID ||
-                    TryResolveConnectedApproach(bot, new(trainer.X, trainer.Y, trainer.Z), 280, out _))
+                if (trainer.CurrentRegionID != bot.CurrentRegionID)
                     return trainer;
+                bool? resolved = TryResolveConnectedApproach(bot, new(trainer.X, trainer.Y, trainer.Z), 280, out _);
+                if (resolved == true)
+                    return trainer;
+                if (resolved == null)
+                {
+                    searching = true;
+                    return null;
+                }
                 _failedTrainerAnchors[trainer] = GameLoop.GameLoopTime + 30 * 60_000;
             }
             return null;
@@ -1676,8 +1697,11 @@ namespace DOL.GS
                 bot.StopFollowing();
                 // Resolve well inside the slot's attendance boundary. The
                 // mover's own completion tolerance must fit inside it too.
-                if (!TryResolveConnectedApproach(bot, formation, arrivalRadius, out Vector3 approach) &&
-                    !TryRaidHubWayToFormation(bot, directive, formation, out approach))
+                bool? resolved = TryResolveConnectedApproach(bot, formation, arrivalRadius, out Vector3 approach);
+                if (resolved == false)
+                    resolved = TryRaidHubWayToFormation(bot, directive, formation, out approach);
+                if (resolved == null) return true;
+                if (resolved == false)
                 {
                     AutonomousBotGroupCoordinator.ReportUnreachableRendezvous(
                         bot, directive.GroupId,
@@ -1951,7 +1975,9 @@ namespace DOL.GS
             }
 
             Vector3 rawWaypoint = CrossingApproachPoint(crossing);
-            if (!TryResolveConnectedApproach(bot, rawWaypoint, CrossingApproachRadius(crossing), out Vector3 waypoint))
+            bool? resolved = TryResolveConnectedApproach(bot, rawWaypoint, CrossingApproachRadius(crossing), out Vector3 waypoint);
+            if (resolved == null) return true;
+            if (resolved == false)
             {
                 AutonomousBotGroupCoordinator.ReportUnreachableRendezvous(bot, directive.GroupId,
                     $"Zone connection {crossing.Id} has no connected approach from the current surface");
@@ -5102,7 +5128,7 @@ namespace DOL.GS
         /// hub. Logged as REALM_RAID_HUB_ROUTE_VIA so the owner's log shows which way was taken. Without a mesh nothing
         /// changes (TryResolveConnectedApproach already passes then).
         /// </summary>
-        private bool TryRaidHubWayToFormation(GameBot bot, AutonomousBotGroupCoordinator.Directive directive, Vector3 formation,
+        private bool? TryRaidHubWayToFormation(GameBot bot, AutonomousBotGroupCoordinator.Directive directive, Vector3 formation,
             out Vector3 approach)
         {
             approach = formation;
@@ -5114,8 +5140,11 @@ namespace DOL.GS
             {
                 // Never a way to where it already stands: from there the slot failed, so it is reported as before.
                 if (Vector3.DistanceSquared(point, formation) < 16 * 16 ||
-                    Vector2.Distance(new(bot.X, bot.Y), new(point.X, point.Y)) <= radius ||
-                    !TryResolveConnectedApproach(bot, point, radius, out approach))
+                    Vector2.Distance(new(bot.X, bot.Y), new(point.X, point.Y)) <= radius)
+                    continue;
+                bool? resolved = TryResolveConnectedApproach(bot, point, radius, out approach);
+                if (resolved == null) return null;
+                if (resolved == false)
                     continue;
                 long now = GameLoop.GameLoopTime;
                 if (now >= _nextHubWayLog)
@@ -5132,7 +5161,8 @@ namespace DOL.GS
             return false;
         }
 
-        private bool TryResolveConnectedApproach(
+        /// <returns>Null while the search is still running: ask again next turn and treat nothing as unreachable.</returns>
+        private bool? TryResolveConnectedApproach(
             GameBot bot,
             Vector3 rawTarget,
             int arrivalRadius,
@@ -5187,8 +5217,19 @@ namespace DOL.GS
                 AutonomousZonePointApproach.TryResolve(nav, currentZone, from, rawTarget, searchRadius, out point, filter) ||
                 searchRadius != arrivalRadius && AutonomousZonePointApproach.TryResolve(nav, currentZone,
                     from, rawTarget, arrivalRadius, out point, filter);
-            if (!(preferredCandidate != null && Resolve(preferredCandidate, out approach)) &&
-                !Resolve(null, out approach))
+            Vector3 point = rawTarget;
+            bool Choose() => preferredCandidate != null && Resolve(preferredCandidate, out point) || Resolve(null, out point);
+            // A plan that is already sliced (the service approach) does its own pausing.
+            bool? found = AutonomousTravelSearch.For(nav) != null
+                ? Choose()
+                : AutonomousTravelSearch.Run(ref _approachSearch, nav, currentZone, from, rawTarget, Choose);
+            if (found == null)
+            {
+                ResumeTravelSearchSoon(bot);
+                return null;
+            }
+            approach = point;
+            if (found == false)
             {
                 _failedApproachTarget = rawTarget;
                 _failedApproachFrom = from;
@@ -6551,6 +6592,7 @@ namespace DOL.GS
         {
             _boundarySearch = null;
             _serviceSearch = null;
+            _approachSearch = null;
             _stableSearch = null;
             _townPortSearch = null;
             _capitalTransit = null;
