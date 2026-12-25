@@ -1250,6 +1250,12 @@ public static class AutonomousBotChatCoordinator
                                                      AutonomousChatLiveAnswers.WhereIAm(bot, player, Random.Shared));
         string family = last?.Family;
         var slots = new Dictionary<string, string>(StringComparer.Ordinal) { ["player"] = player?.Name };
+        // daoc-divided-linux: "why?" is answered about what the line was about (loot, camp, death...) when a line for it exists.
+        if (word == "why")
+            foreach (string concept in WhyTopics(last?.Text))
+                if (AutonomousBotVoices.TryLine(bot, "reply", out VC.Picked about, answers: "followup_why", slots: slots, relax: true,
+                        filter: line => line.Topic == concept))
+                    return about.Text;
         if (!string.IsNullOrEmpty(family) && AutonomousBotVoices.TryLine(bot, "reply", out VC.Picked fit, answers: "followup_" + word,
                 slots: slots, relax: true, filter: line => line.Topic == family))
             return fit.Text;
@@ -1257,6 +1263,15 @@ public static class AutonomousBotChatCoordinator
             filter: line => line.Topic is "general" or "")
             ? any.Text
             : null;
+    }
+
+    /// <summary>The "about_..." follow-up topics for a line, from the things it names. Pure.</summary>
+    public static string[] WhyTopics(string text)
+    {
+        if (string.IsNullOrWhiteSpace(text))
+            return [];
+        string idea = AutonomousChatFiller.IdeaOf(null, text);
+        return idea[(idea.IndexOf(':') + 1)..].Split('+').Select(concept => "about_" + concept).ToArray();
     }
 
     private static GameBot BotById(long id, eRealm realm) => id <= 0 ? null

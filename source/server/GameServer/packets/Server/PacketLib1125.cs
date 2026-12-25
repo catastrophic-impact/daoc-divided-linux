@@ -3,8 +3,10 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
+using System.Text;
 using DOL.Database;
 using DOL.GS.Housing;
+using DOL.Network;
 
 namespace DOL.GS.PacketHandler
 {
@@ -501,116 +503,137 @@ namespace DOL.GS.PacketHandler
 		{
 			using (var pak = PooledObjectFactory.GetForTick<GSTCPPacketOut>().Init(GetPacketCode(eServerPackets.MarketExplorerWindow)))
 			{
-				pak.WriteByte((byte)items.Count);
-				pak.WriteByte(page);
-				pak.WriteByte(maxpage);
-				pak.WriteByte(0);
-				foreach (DbInventoryItem item in items)
-				{
-					pak.WriteByte((byte)items.IndexOf(item));
-					pak.WriteByte((byte)item.Level);
-					int value1; // some object types use this field to display count
-					int value2; // some object types use this field to display count
-					switch (item.Object_Type)
-					{
-						case (int)eObjectType.Arrow:
-						case (int)eObjectType.Bolt:
-						case (int)eObjectType.Poison:
-						case (int)eObjectType.GenericItem:
-							value1 = item.PackSize;
-							value2 = item.SPD_ABS; break;
-						case (int)eObjectType.Thrown:
-							value1 = item.DPS_AF;
-							value2 = item.PackSize; break;
-						case (int)eObjectType.Instrument:
-							value1 = (item.DPS_AF == 2 ? 0 : item.DPS_AF); // 0x00 = Lute ; 0x01 = Drum ; 0x03 = Flute
-							value2 = 0; break; // unused
-						case (int)eObjectType.Shield:
-							value1 = item.Type_Damage;
-							value2 = item.DPS_AF; break;
-						case (int)eObjectType.GardenObject:
-						case (int)eObjectType.HouseWallObject:
-						case (int)eObjectType.HouseFloorObject:
-							value1 = 0;
-							value2 = item.SPD_ABS; break;
-						default:
-							value1 = item.DPS_AF;
-							value2 = item.SPD_ABS; break;
-					}
-					pak.WriteByte((byte)value1);
-					pak.WriteByte((byte)value2);
-					if (item.Object_Type == (int)eObjectType.GardenObject)
-					{
-						pak.WriteByte((byte)(item.DPS_AF));
-					}
-					else
-					{
-						pak.WriteByte((byte)(item.Hand << 6));
-					}
-
-					pak.WriteByte((byte)((item.Type_Damage > 3 ? 0 : item.Type_Damage << 6) | item.Object_Type));
-					pak.WriteByte((byte)(m_gameClient.Player.HasAbilityToUseItem(item.Template) ? 0 : 1));
-					pak.WriteShortLowEndian((ushort)(item.PackSize > 1 ? item.Weight * item.PackSize : item.Weight)); //
-
-					pak.WriteByte((byte)item.ConditionPercent);
-					pak.WriteByte((byte)item.DurabilityPercent);
-					pak.WriteByte((byte)item.Quality);
-					pak.WriteByte((byte)item.Bonus);
-					pak.WriteShortLowEndian((ushort)item.Model);
-
-					if (item.Emblem != 0)
-					{
-						pak.WriteShortLowEndian((ushort)item.Emblem); // untested for low endian but probabaly
-					}
-					else
-					{
-						pak.WriteShortLowEndian((ushort)item.Color); // untested for low endian but probabaly
-					}
-
-					pak.WriteShortLowEndian((byte)item.Effect); // untested for low endian but probabaly
-					pak.WriteShortLowEndian(item.OwnerLot);//lot
-					pak.WriteIntLowEndian((uint)item.SellPrice);
-
-					if (ServerProperties.Properties.CONSIGNMENT_USE_BP)
-					{
-						string bpPrice = string.Empty;
-						if (item.SellPrice > 0)
-						{
-							bpPrice = "[" + item.SellPrice.ToString() + " BP";
-						}
-
-						if (item.Count > 1)
-						{
-							pak.WritePascalStringIntLE(item.Count + " " + item.Name);
-						}
-						else if (item.PackSize > 1)
-						{
-							pak.WritePascalStringIntLE(item.PackSize + " " + item.Name + bpPrice);
-						}
-						else
-						{
-							pak.WritePascalStringIntLE(item.Name + bpPrice);
-						}
-					}
-					else
-					{
-						if (item.Count > 1)
-						{
-							pak.WritePascalStringIntLE(item.Count + " " + item.Name);
-						}
-						else if (item.PackSize > 1)
-						{
-							pak.WritePascalStringIntLE(item.PackSize + " " + item.Name);
-						}
-						else
-						{
-							pak.WritePascalStringIntLE(item.Name);
-						}
-					}
-				}
-
+				WriteMarketExplorerPage(pak, m_gameClient.Player, items, page, maxpage, ServerProperties.Properties.CONSIGNMENT_USE_BP);
 				SendTCP(pak);
 			}
+		}
+
+		protected static void WriteMarketExplorerPage(GSTCPPacketOut pak, GamePlayer viewer, IList<DbInventoryItem> items,
+			byte page, byte maxpage, bool useBountyPoints)
+		{
+			pak.WriteByte((byte)items.Count);
+			pak.WriteByte(page);
+			pak.WriteByte(maxpage);
+			pak.WriteByte(0);
+			foreach (DbInventoryItem item in items)
+			{
+				pak.WriteByte((byte)items.IndexOf(item));
+				pak.WriteByte((byte)item.Level);
+				int value1; // some object types use this field to display count
+				int value2; // some object types use this field to display count
+				switch (item.Object_Type)
+				{
+					case (int)eObjectType.Arrow:
+					case (int)eObjectType.Bolt:
+					case (int)eObjectType.Poison:
+					case (int)eObjectType.GenericItem:
+						value1 = item.PackSize;
+						value2 = item.SPD_ABS; break;
+					case (int)eObjectType.Thrown:
+						value1 = item.DPS_AF;
+						value2 = item.PackSize; break;
+					case (int)eObjectType.Instrument:
+						value1 = (item.DPS_AF == 2 ? 0 : item.DPS_AF); // 0x00 = Lute ; 0x01 = Drum ; 0x03 = Flute
+						value2 = 0; break; // unused
+					case (int)eObjectType.Shield:
+						value1 = item.Type_Damage;
+						value2 = item.DPS_AF; break;
+					case (int)eObjectType.GardenObject:
+					case (int)eObjectType.HouseWallObject:
+					case (int)eObjectType.HouseFloorObject:
+						value1 = 0;
+						value2 = item.SPD_ABS; break;
+					default:
+						value1 = item.DPS_AF;
+						value2 = item.SPD_ABS; break;
+				}
+				pak.WriteByte((byte)value1);
+				pak.WriteByte((byte)value2);
+				if (item.Object_Type == (int)eObjectType.GardenObject)
+				{
+					pak.WriteByte((byte)(item.DPS_AF));
+				}
+				else
+				{
+					pak.WriteByte((byte)(item.Hand << 6));
+				}
+
+				pak.WriteByte((byte)((item.Type_Damage > 3 ? 0 : item.Type_Damage << 6) | item.Object_Type));
+				pak.WriteByte((byte)(viewer.HasAbilityToUseItem(item.Template) ? 0 : 1));
+				pak.WriteShortLowEndian((ushort)(item.PackSize > 1 ? item.Weight * item.PackSize : item.Weight)); //
+
+				pak.WriteByte((byte)item.ConditionPercent);
+				pak.WriteByte((byte)item.DurabilityPercent);
+				pak.WriteByte((byte)item.Quality);
+				pak.WriteByte((byte)item.Bonus);
+				pak.WriteShortLowEndian((ushort)item.Model);
+
+				if (item.Emblem != 0)
+				{
+					pak.WriteShortLowEndian((ushort)item.Emblem); // untested for low endian but probabaly
+				}
+				else
+				{
+					pak.WriteShortLowEndian((ushort)item.Color); // untested for low endian but probabaly
+				}
+
+				pak.WriteShortLowEndian((byte)item.Effect); // untested for low endian but probabaly
+				pak.WriteShortLowEndian(item.OwnerLot);//lot
+				pak.WriteIntLowEndian((uint)item.SellPrice);
+				pak.WritePascalStringIntLE(MarketExplorerLabel(item, useBountyPoints));
+			}
+		}
+
+		private static string MarketExplorerLabel(DbInventoryItem item, bool useBountyPoints)
+		{
+			// Preserve the existing count, pack and BP conventions. A stack takes priority over a pack and omits the BP suffix.
+			int quantity = item.Count > 1 ? item.Count : item.PackSize;
+			string prefix = quantity > 1 ? quantity + " " : string.Empty;
+			string price = useBountyPoints && item.Count <= 1 && item.SellPrice > 0 ? "[" + item.SellPrice + " BP" : string.Empty;
+			string name = item.Name ?? string.Empty;
+
+			// 1.130 rejects the whole page if any declared label exceeds 48 bytes including the NUL.
+			// Keep the end (e.g. a volume number) so books with a common title remain distinguishable.
+			const int maxLabelBytes = 47;
+			const string separator = "...";
+			var encoding = BaseServer.DefaultEncoding;
+			int available = maxLabelBytes - encoding.GetByteCount(prefix) - encoding.GetByteCount(price);
+			int excess = encoding.GetByteCount(name) - available;
+			if (excess <= 0)
+				return prefix + name + price;
+
+			if (price.Length > 0)
+				name = AbbreviateMarketWords(name, excess);
+
+			if (encoding.GetByteCount(name) > available)
+			{
+				// The packet encoding is single-byte Windows-1252. Even two 10-digit numbers leave 22 name bytes.
+				byte[] bytes = encoding.GetBytes(name);
+				int tailBytes = Math.Min(10, available / 4);
+				int headBytes = available - encoding.GetByteCount(separator) - tailBytes;
+				name = encoding.GetString(bytes, 0, headBytes) + separator + encoding.GetString(bytes, bytes.Length - tailBytes, tailBytes);
+			}
+
+			return prefix + name + price;
+		}
+
+		// A BP price can push the whole modifier (e.g. Adroit or Mighty) out of the middle of a shield name.
+		// Save one byte at a time inside the earlier words, retaining initials, endings and the final ten characters.
+		private static string AbbreviateMarketWords(string name, int excess)
+		{
+			var result = new StringBuilder(name.Length);
+			for (int i = 0; i < name.Length; i++)
+			{
+				if (excess > 0 && i > 0 && i < name.Length - 10 &&
+					((name[i] == ' ' && name[i - 1] == ' ') ||
+					("aeiou".Contains(name[i]) && char.IsLetter(name[i - 1]) && char.IsLetter(name[i + 1]))))
+				{
+					excess--;
+					continue;
+				}
+				result.Append(name[i]);
+			}
+			return result.ToString();
 		}
 
 		/// <summary>

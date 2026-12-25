@@ -85,6 +85,16 @@ public class UT_ArrowMissChance
         Assert.That(mob.attackComponent.GetMissChance(action, ad, null, bow), Is.EqualTo(expectedMissPercent).Within(0.01));
     }
 
+    // DR-763: Throw Weapon has no weapon swing behind it; it rolls as a melee hit instead of failing with a null error.
+    [Test]
+    public void AThrownWeaponRollsLikeAMeleeHit()
+    {
+        Fighter thrower = Fighter.At(50), target = Fighter.At(51);
+        DbInventoryItem sword = GameInventoryItem.Create(new DbItemTemplate { Object_Type = (int)eObjectType.SlashingWeapon });
+        var ad = new AttackData { Attacker = thrower, Target = target };
+        Assert.That(target.attackComponent.GetMissChance(null, ad, null, sword), Is.EqualTo(14.33).Within(0.01));
+    }
+
     [Test]
     public void BaseMissIsLiveThirteenPercentForWeaponWieldersOnly()
     {

@@ -16,6 +16,7 @@ namespace DOL.GS.Spells
 
         protected readonly SpellLine _buffSpellLine;
         protected readonly Spell _procSpell;
+        public Spell ProcSpell => _procSpell; // daoc-divided-linux: ProcECSGameEffect compares it
         protected SpellLine _procSpellLine;
 
         protected abstract DOLEvent EventType { get; }

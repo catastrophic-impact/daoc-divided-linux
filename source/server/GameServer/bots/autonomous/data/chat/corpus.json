@@ -257998,6 +257998,690 @@
   },
   {
    "kind": "reply",
+   "topic": "about_loot",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "the drops, what else",
+   "id": "2f69332b89b8"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_loot",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "loot has been weird lately",
+   "id": "09b9fba998b2"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_loot",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "you know how drops are",
+   "id": "595c6d4005a5"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_camp",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "that camp has a mind of its own",
+   "id": "59605a0f9e37"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_camp",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "spawns, you know how it is",
+   "id": "fe7f81ccee93"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_camp",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "been on enough camps to say so",
+   "id": "403c40c09812"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_pull",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "one bad pull and you learn",
+   "id": "cad99a946c60"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_pull",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "pulls never go the way you plan",
+   "id": "ca7946f951b6"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_pull",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "adds. its always adds",
+   "id": "c727d6ec046e"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_death",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "ask my gravestone",
+   "id": "4be6694b5971"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_death",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "the deaths speak for themselves",
+   "id": "a72b1ec4218a"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_death",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "died enough to have an opinion",
+   "id": "085b144f9e35"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_xp",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "the xp bar moves so slow",
+   "id": "43004a4f94d0"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_xp",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "been staring at the xp bar too long",
+   "id": "24270900ed91"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_xp",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "leveling does that to you",
+   "id": "ad5b28e96aa0"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_money",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "my purse says so",
+   "id": "28d4a40243e2"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_money",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "coin disappears fast round here",
+   "id": "76a5d0f3b4bc"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_money",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "being broke teaches you things",
+   "id": "ce18e42f0910"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_gear",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "good gear is hard to come by",
+   "id": "deefff842338"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_gear",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "my armor has seen better days",
+   "id": "2d4954a446c7"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_gear",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "gear is never quite right",
+   "id": "dd111842f415"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_rvr",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "the frontier never sits still",
+   "id": "77c6bd11ddd9"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_rvr",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "thats rvr for you",
+   "id": "46ea1a193a3f"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_rvr",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "seen it happen at enough keeps",
+   "id": "1f5b9fc89201"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "a good group makes all the difference",
+   "id": "07c8325cced3"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "soloing gets old",
+   "id": "74a0d6b96658"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "grouping is half the fun",
+   "id": "f6cb7e6f5618"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_craft",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "the forge has opinions of its own",
+   "id": "e93f664e29b8"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_craft",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "crafting will do that to you",
+   "id": "bbeb5364e606"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_craft",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "skill ups dont come easy",
+   "id": "05ce69384db5"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_travel",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "the roads are long out here",
+   "id": "baf7bb983c18"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_travel",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "ive walked enough of this realm",
+   "id": "fd918c2d59c0"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_travel",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "horse rides give you time to think",
+   "id": "1312fef643e8"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_heal",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "a good healer changes everything",
+   "id": "38e6a888dc33"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_heal",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "seen what happens without heals",
+   "id": "51ccc4cc8d5e"
+  },
+  {
+   "kind": "reply",
+   "topic": "about_heal",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "followup_why"
+   ],
+   "text": "healers carry us all",
+   "id": "df7fd00bbe5c"
+  },
+  {
+   "kind": "reply",
    "topic": "general",
    "realm": "*",
    "class": [],

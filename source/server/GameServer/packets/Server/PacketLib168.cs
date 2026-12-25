@@ -929,12 +929,16 @@ namespace DOL.GS.PacketHandler
 				return;
 
 			GameNPC mount = bot.StableRouteMountForClient;
-			GameObject target = bot.IsAttacking ? bot.TargetObject : null;
-			bool moving = bot.IsMoving && !bot.IsAtDestination;
+			bool attacking = bot.IsAttacking;
+			GameObject target = attacking ? bot.TargetObject : null;
+			bool moving = bot.IsMoving;
+			bool travelling = moving && !bot.IsAtDestination;
+			bool seated = bot.IsSeatedForClients && !moving && !attacking && !bot.IsCasting;
 			ushort heading = mount?.ObjectState is GameObject.eObjectState.Active ? mount.ObjectID :
-				!moving && target?.ObjectState is GameObject.eObjectState.Active ? bot.GetHeading(target) : bot.Heading;
+				!travelling && target?.ObjectState is GameObject.eObjectState.Active ? bot.GetHeading(target) : bot.Heading;
 			byte action = (byte) (bot.IsStealthed ? PlayerPositionUpdateHandler.ActionFlags.DIVING_IN__STEALTHED_OUT : 0);
-			byte state = BotPlayerPresentation.StateFlags(!bot.IsAlive, mount != null, (bot.Flags & GameNPC.eFlags.FLYING) != 0, BotPlayerPresentation.Swimming(bot));
+			byte state = BotPlayerPresentation.StateFlags(!bot.IsAlive, mount != null, (bot.Flags & GameNPC.eFlags.FLYING) != 0,
+				BotPlayerPresentation.Swimming(bot), seated);
 			byte health = (byte) (bot.HealthPercent + (bot.attackComponent.AttackState ? 0x80 : 0));
 
 			if (udp)
@@ -953,15 +957,15 @@ namespace DOL.GS.PacketHandler
 			void Write(PacketOut pak)
 			{
 				var estimated = bot.movementComponent.PositionForClient;
-				float horizontalSpeed = moving ? (float) bot.movementComponent.HorizontalVelocityForClient : 0f;
+				float horizontalSpeed = travelling ? (float) bot.movementComponent.HorizontalVelocityForClient : 0f;
 				// daoc-divided-linux: a bot with no horizontal speed is drawn where it really is (BotClientGround.PositionForPacket)
 				var (px, py, pz) = BotClientGround.PositionForPacket((estimated.X, estimated.Y, estimated.Z), (bot.RealX, bot.RealY, bot.RealZ), horizontalSpeed);
 				var position = new System.Numerics.Vector3(px, py, pz);
 				pak.WriteFloatLowEndian(position.X);
 				pak.WriteFloatLowEndian(position.Y);
 				pak.WriteFloatLowEndian(BotClientGround.ZForClient(position.Z)); // daoc-divided-linux: the client's ground is below the navmesh floor (BotClientGround)
-				pak.WriteFloatLowEndian(moving ? (float) bot.movementComponent.HorizontalVelocityForClient : 0f);
-				BotClientGround.Trace(bot, position.Z, BotClientGround.ZForClient(position.Z), moving, moving ? (float) bot.movementComponent.HorizontalVelocityForClient : 0f, session); // daoc-divided-linux: testing only
+				pak.WriteFloatLowEndian(travelling ? (float) bot.movementComponent.HorizontalVelocityForClient : 0f);
+				BotClientGround.Trace(bot, position.Z, BotClientGround.ZForClient(position.Z), travelling, travelling ? (float) bot.movementComponent.HorizontalVelocityForClient : 0f, session); // daoc-divided-linux: testing only
 				pak.WriteFloatLowEndian(0f); // Fall speed.
 				pak.WriteShort(session);
 				pak.WriteShort((ushort) bot.ObjectID);

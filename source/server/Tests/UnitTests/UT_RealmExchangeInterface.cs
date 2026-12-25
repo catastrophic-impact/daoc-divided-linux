@@ -167,6 +167,20 @@ public sealed class UT_RealmExchangeInterface
     }
 
     [Test]
+    public void HouseLots_FollowOurHousingZones()
+    {
+        // DR-724: the old ranges (1382 / 2573 / 4398) put these lots in the wrong realm or none.
+        // Our zones: Albion 1-1800, Midgard 2001-3800, Hibernia 4001-5800.
+        Assert.That(MarketSearchEngine.GetRealmOfLot(1), Is.EqualTo(eRealm.Albion));
+        Assert.That(MarketSearchEngine.GetRealmOfLot(1800), Is.EqualTo(eRealm.Albion));
+        Assert.That(MarketSearchEngine.GetRealmOfLot(2001), Is.EqualTo(eRealm.Midgard));
+        Assert.That(MarketSearchEngine.GetRealmOfLot(3800), Is.EqualTo(eRealm.Midgard));
+        Assert.That(MarketSearchEngine.GetRealmOfLot(4001), Is.EqualTo(eRealm.Hibernia));
+        Assert.That(MarketSearchEngine.GetRealmOfLot(5800), Is.EqualTo(eRealm.Hibernia));
+        Assert.That(MarketSearchEngine.GetRealmOfLot(0), Is.EqualTo(eRealm.None));
+    }
+
+    [Test]
     public void GetClientInventory_OnSecondHumanListingPageMapsTheSecondHundredSlots()
     {
         RealmExchangeBroker broker = (RealmExchangeBroker)RuntimeHelpers.GetUninitializedObject(typeof(RealmExchangeBroker));

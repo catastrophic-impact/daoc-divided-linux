@@ -781,6 +781,125 @@ namespace DOL.UnitTests
                 Is.EqualTo(typeof(GameLiving)));
         }
 
+        // Capture the real 1.130 position payload in memory. TCP and UDP share the same body writer.
+        private sealed class PosePackets : PacketLib1130
+        {
+            public readonly List<byte> States = new();
+            public readonly List<byte> Emotes = new();
+            public GamePlayer Observer => m_gameClient.Player;
+            public PosePackets(GameClient client) : base(client) { }
+
+            public override void SendObjectUpdate(GameObject obj, bool udp = true)
+            {
+                Assert.That(udp, Is.False, "A posture change must reach a stationary viewer reliably.");
+                base.SendObjectUpdate(obj, true);
+            }
+
+            public override void SendUDP(GSUDPPacketOut packet)
+            {
+                Assert.That(packet.Code, Is.EqualTo((byte)eServerPackets.PlayerPosition));
+                States.Add(packet.ToArray()[5 + 26]); // UDP header, then the high byte of the state word.
+            }
+
+            public override void SendEmoteAnimation(GameObject obj, eEmote emote)
+            {
+                Emotes.Add((byte)emote);
+            }
+
+            public void Observe(GameBot bot)
+            {
+                base.SendObjectUpdate(bot, true);
+            }
+        }
+
+        [TestCase(false)]
+        [TestCase(true)]
+        public void RestSendsOneSitAndStandAndKeepsThePoseForNewViewers(bool temporary)
+        {
+            var region = new Region(new RegionData { Id = 1, Name = "test", Description = "test", Mobs = [] });
+            region.Zones.Add(new Zone(region, 1, "test", 0, 0, 65536, 65536, 1, false, 0, false, 0, 0, 0, 0, 0));
+            Bot bot = NewBot(typeof(ClassSkald));
+            Field(typeof(GameBot), bot, "<IsTemporaryGroupHelper>k__BackingField", temporary);
+            bot.CurrentRegion = region;
+            var viewers = new List<GamePlayer>();
+            FieldInfo cacheLock = typeof(GameObject).GetField("_objectInRadiusCachesLock", Hidden);
+            cacheLock.SetValue(bot, Activator.CreateInstance(cacheLock.FieldType));
+            FieldInfo caches = typeof(GameObject).GetField("_objectsInRadiusCaches", Hidden);
+            var cache = (IDictionary)Activator.CreateInstance(caches.FieldType);
+            cache.Add(eGameObjectType.PLAYER, Activator.CreateInstance(caches.FieldType.GetGenericArguments()[1],
+                viewers, (ushort)WorldMgr.VISIBILITY_DISTANCE, long.MaxValue));
+            caches.SetValue(bot, cache);
+
+            PosePackets Viewer(GameClient.eClientVersion version = GameClient.eClientVersion.Version1130, bool playing = true)
+            {
+                Player player = Actor<Player>();
+                player.CurrentRegion = region;
+                var client = (GameClient)RuntimeHelpers.GetUninitializedObject(typeof(BotDummyClient));
+                Field(typeof(GamePlayer), player, "m_client", client);
+                client.Version = version;
+                if (playing)
+                    client.ClientState = GameClient.eClientState.Playing;
+                client.Player = player;
+                var packets = new PosePackets(client);
+                player.Packets = packets;
+                viewers.Add(player);
+                return packets;
+            }
+
+            bool saved = GS.ServerProperties.Properties.BOT_SHOW_AS_PLAYERS;
+            GS.ServerProperties.Properties.BOT_SHOW_AS_PLAYERS = true;
+            try
+            {
+                PosePackets first = Viewer();
+                PosePackets legacy = Viewer(GameClient.eClientVersion.Version1127);
+                PosePackets loading = Viewer(playing: false);
+                PosePackets departed = Viewer();
+                departed.Observer.CurrentRegion = null; // Still in the radius cache, already out of view.
+                Assert.That(temporary ? bot.BeginTemporaryCompanionRest() : bot.BeginRecoveryRest(), Is.True);
+                bot.BeginRecoveryRest();
+                Assert.That(first.States, Is.EqualTo(new byte[] { 0x10 }));
+                Assert.That(bot.IsSitting, Is.False);
+                PosePackets late = Viewer();
+                late.Observe(bot);
+                Assert.That(late.States, Is.EqualTo(new byte[] { 0x10 }));
+
+                // Movement or an active action overrides a stale pose even before the next AI tick.
+                bot.Moving = true;
+                late.Observe(bot);
+                bot.Moving = false;
+                bot.Attacking = true;
+                late.Observe(bot);
+                bot.Attacking = false;
+                Active(bot, Song("HealthRegenBuff", 3, 1));
+                late.Observe(bot);
+                Field(typeof(CastingComponent), bot.castingComponent, "<SpellHandler>k__BackingField", null);
+                late.Observe(bot);
+                bot.WakeRecoveryRest();
+                bot.WakeRecoveryRest();
+                Assert.That(first.States, Is.EqualTo(new byte[] { 0x10, 0 }));
+                Assert.That(late.States, Is.EqualTo(new byte[] { 0x10, 0, 0, 0, 0x10, 0 }));
+                Assert.That(first.Emotes, Is.Empty);
+                Assert.That(late.Emotes, Is.Empty);
+                Assert.That(legacy.States, Is.Empty);
+                Assert.That(legacy.Emotes, Is.EqualTo(new byte[] { 240, 241 }));
+                Assert.That(loading.States, Is.Empty);
+                Assert.That(loading.Emotes, Is.Empty);
+                Assert.That(departed.States, Is.Empty);
+                Assert.That(departed.Emotes, Is.Empty);
+
+                GS.ServerProperties.Properties.BOT_SHOW_AS_PLAYERS = false;
+                bot.BeginRecoveryRest();
+                bot.WakeRecoveryRest();
+                Assert.That(first.States, Has.Count.EqualTo(2));
+                Assert.That(first.Emotes, Is.Empty);
+            }
+            finally
+            {
+                BotPlayerPresentation.Release(bot);
+                GS.ServerProperties.Properties.BOT_SHOW_AS_PLAYERS = saved;
+            }
+        }
+
         [Test]
         public void StrictTemporaryCompanionRestRejectsStaleMovementFollowAndAttack()
         {

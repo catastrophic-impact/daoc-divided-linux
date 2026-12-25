@@ -110,9 +110,8 @@ namespace DOL.GS
                 if (!HasPendingAutonomousTraining || BotSpec == null || IsTemporaryGroupHelper)
                     return false;
                 int points = m_leftOverSpecPoints;
-                bool catchingUp = Level - _lastAutonomousTrainedLevel > 1;
                 for (int level = _lastAutonomousTrainedLevel + 1; level <= Level; level++)
-                    points += GetSpecPointsForLevel(level, catchingUp);
+                    points += SpecPointsForLevel(level, CharacterClass.SpecPointsMultiplier);
                 return BotSpec.SpecLines.Any(line => (line.levelRatio > 0 || Level >= 50) &&
                     GetSpecializationByName(line.Spec) is Specialization spec && spec.Trainable &&
                     spec.Level < Math.Min(Level, line.SpecCap) && points >= spec.Level + 1);
@@ -341,9 +340,8 @@ namespace DOL.GS
 
         #region Resting seated (visual)
 
-        // Bots sit down to rest, visibly (owner 2026-10-31). The NPC packets carry no sit state, so a seated bot is shown by
-        // emote 0xF0 (sit down, then sit-idle) and stood up by 0xF1, sent on each change to the players who see it and
-        // again by SendNPCCreate to a player who first sees it seated. Visual only: recovery and its timing are unchanged.
+        // 1.130 reads a remote player's pose from position updates and ignores emotes 240/241.
+        // Keep those emotes for legacy NPC viewers. Neither path changes recovery or GameLiving.IsSitting.
         internal const eEmote SitEmote = (eEmote)0xF0;
         internal const eEmote StandEmote = (eEmote)0xF1;
         private bool _seatedForClients;
@@ -358,7 +356,15 @@ namespace DOL.GS
             if (ObjectState != eObjectState.Active)
                 return;
             foreach (GamePlayer player in GetPlayersInRadius(WorldMgr.VISIBILITY_DISTANCE))
-                player.Out.SendEmoteAnimation(this, seated ? SitEmote : StandEmote);
+            {
+                if (player.Client?.ClientState != GameClient.eClientState.Playing || !IsVisibleTo(player) || !player.CanDetect(this))
+                    continue;
+
+                if (BotPlayerPresentation.TryGetSession(player.Client, this, out _))
+                    player.Out.SendObjectUpdate(this, udp: false);
+                else if (player.Client.Version < GameClient.eClientVersion.Version1130)
+                    player.Out.SendEmoteAnimation(this, seated ? SitEmote : StandEmote);
+            }
         }
 
         #endregion
@@ -3056,6 +3062,7 @@ namespace DOL.GS
                              $"trainer=\"(arrived trained)\" trainedFrom=1 trainedThrough={Level} " +
                              $"specializations=\"{string.Join(",", GetSpecList().Where(spec => spec.Trainable && spec.Level > 1).Select(spec => $"{spec.KeyName}:1->{spec.Level}"))}\" unspent={m_leftOverSpecPoints}");
             }
+            RepairHalfLevelSpecPoints();
             RefreshSpecDependantSkills(false);
             SetBotSpells();
             SortStyles();
@@ -3278,7 +3285,7 @@ namespace DOL.GS
         /// <summary>
         /// Temporary companions expose their general recovery lock to the
         /// player-led coordination layer. The underlying recovery state is also
-        /// used by autonomous playerbots and never changes actor presentation.
+        /// used by autonomous playerbots. The visual pose can change independently during a song.
         /// </summary>
         public bool IsTemporaryCompanionRestLocked =>
             IsTemporaryGroupHelper && _recoveryRestLocked;
@@ -3308,7 +3315,7 @@ namespace DOL.GS
             StopMovingOnPath();
             StopMoving();
             _recoveryRestLocked = true;
-            SetSeatedForClients(true);      // sits down for the rest, visibly (0xF0)
+            SetSeatedForClients(true);
             UpdateHealthManaEndu();
             StartEnhancedRecoveryTimers();
             return true;
@@ -3328,7 +3335,7 @@ namespace DOL.GS
         public void WakeRecoveryRest()
         {
             _recoveryRestLocked = false;
-            SetSeatedForClients(false);     // stands up before it moves, casts or fights (0xF1)
+            SetSeatedForClients(false);
         }
 
         /// <summary>
@@ -4398,80 +4405,98 @@ namespace DOL.GS
 
             BotSpec.SpecLines = BotSpec.SpecLines.OrderByDescending(ratio => ratio.levelRatio).ToList();
 
-            int leftOverSpecPoints = m_leftOverSpecPoints;
-            bool spentPoints = true;
-            bool spendLeftOverPoints = false;
-            bool botCreation = level - previousLevel > 1;
-
             byte index = (byte)(previousLevel + 1);
 
             if (level == previousLevel)
                 index = level;
 
             for (int i = index; i <= Level; i++) // DR-517: a byte counter wraps at Level 255 and never ends
+                m_leftOverSpecPoints = SpendSpecPointsAtLevel(i, SpecPointsForLevel(i, CharacterClass.SpecPointsMultiplier) + m_leftOverSpecPoints);
+        }
+
+        /// <summary>Spends points as at a trainer at level <paramref name="atLevel"/>: the build's ratios first, then what is
+        /// left into lines still under their caps. Returns the points left.</summary>
+        private int SpendSpecPointsAtLevel(int atLevel, int points)
+        {
+            bool spentPoints = true;
+            bool spendLeftOverPoints = false;
+
+            while (spentPoints)
             {
-                spentPoints = true;
-                spendLeftOverPoints = false;
+                spentPoints = false;
 
-                int totalSpecPointsThisLevel = GetSpecPointsForLevel(i, botCreation) + leftOverSpecPoints;
-
-                while (spentPoints)
+                foreach (BotSpecLine specLine in BotSpec.SpecLines)
                 {
-                    spentPoints = false;
+                    if (specLine.levelRatio <= 0 && Level < 50)
+                        continue;
 
-                    foreach (BotSpecLine specLine in BotSpec.SpecLines)
+                    Specialization spec = GetSpecializationByName(specLine.Spec);
+
+                    if (spec == null || spec.Level >= specLine.SpecCap || spec.Level >= atLevel)
+                        continue;
+
+                    if (!spendLeftOverPoints && spec.Level >= (int)(atLevel * specLine.levelRatio))
+                        continue;
+
+                    int totalCost = spec.Level + 1;
+
+                    if (points >= totalCost)
                     {
-                        if (specLine.levelRatio <= 0 && Level < 50)
-                            continue;
-
-                        Specialization spec = GetSpecializationByName(specLine.Spec);
-
-                        if (spec != null)
-                        {
-                            if (spec.Level < specLine.SpecCap && spec.Level < i)
-                            {
-                                int specRatio = (int)(i * specLine.levelRatio);
-
-                                if (!spendLeftOverPoints && spec.Level >= specRatio)
-                                    continue;
-
-                                int totalCost = spec.Level + 1;
-
-                                if (totalSpecPointsThisLevel >= totalCost)
-                                {
-                                    totalSpecPointsThisLevel -= totalCost;
-                                    spec.Level++;
-                                    spentPoints = true;
-                                }
-                            }
-                        }
-                    }
-
-                    if (!spentPoints && !spendLeftOverPoints)
-                    {
-                        spendLeftOverPoints = true;
+                        points -= totalCost;
+                        spec.Level++;
                         spentPoints = true;
                     }
                 }
 
-                m_leftOverSpecPoints = leftOverSpecPoints = totalSpecPointsThisLevel;
+                if (!spentPoints && !spendLeftOverPoints)
+                {
+                    spendLeftOverPoints = true;
+                    spentPoints = true;
+                }
             }
+
+            return points;
         }
 
-        private int GetSpecPointsForLevel(int level, bool botCreation)
+        /// <summary>
+        /// The spec points a player has gained once it leaves this level's first bar behind: the level itself plus, above 40,
+        /// the half level before it. DR-761: bots that trained one level at a time never got the half levels.
+        /// </summary>
+        public static int SpecPointsForLevel(int level, int multiplier)
         {
-            int specpoints = 0;
+            if (level < 2)
+                return 0;
+            int points = level > 5 ? multiplier * level / 10 : level;
+            return level > 40 ? points + multiplier * (level - 1) / 20 : points;
+        }
 
-            if (botCreation)
-                if (level > 40)
-                    specpoints += CharacterClass.SpecPointsMultiplier * (level - 1) / 20;
+        /// <summary>
+        /// The half-level points a bot trained through <paramref name="trainedLevel"/> is still owed, given what it has
+        /// (<paramref name="spent"/> plus <paramref name="unspent"/>). Never more than the half levels themselves. Pure.
+        /// </summary>
+        public static int MissingHalfLevelPoints(int trainedLevel, int spent, int unspent, int multiplier)
+        {
+            int halfLevels = 0;
+            for (int level = 41; level <= Math.Min(trainedLevel, AccountCompanionRules.MaxLevel); level++)
+                halfLevels += multiplier * (level - 1) / 20;
+            int earned = AccountCompanionRules.EarnedSpecPoints(trainedLevel, false, multiplier);
+            return Math.Clamp(earned - spent - unspent, 0, halfLevels);
+        }
 
-            if (level > 5)
-                specpoints += CharacterClass.SpecPointsMultiplier * level / 10;
-            else if (level >= 2)
-                specpoints = level;
-
-            return specpoints;
+        /// <summary>DR-761: hands a bot saved before the fix its missing half-level points, once, into its own build.</summary>
+        private void RepairHalfLevelSpecPoints()
+        {
+            if (IsEpicSpecialForce || BotSpec == null || _lastAutonomousTrainedLevel <= 40)
+                return;
+            int spent = GetSpecList().Where(spec => spec.Trainable).Sum(spec => AccountCompanionRules.LineCost(Math.Max(1, spec.Level)));
+            int missing = MissingHalfLevelPoints(_lastAutonomousTrainedLevel, spent, m_leftOverSpecPoints, CharacterClass.SpecPointsMultiplier);
+            if (missing == 0)
+                return;
+            m_leftOverSpecPoints = SpendSpecPointsAtLevel(_lastAutonomousTrainedLevel, m_leftOverSpecPoints + missing);
+            MarkAutonomousStateDirty();
+            if (AutonomousDiagnosticsProperties.Training)
+                log.Info($"AUTONOMOUS_TRAINING bot=\"{Name}\" id={DatabaseID} class=\"{ClassName}\" level={Level} " +
+                         $"trainer=\"(half-level repair)\" added={missing} unspent={m_leftOverSpecPoints}");
         }
 
         public virtual void RefreshSpecDependantSkills(bool sendMessages)

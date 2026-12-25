@@ -1636,6 +1636,7 @@ namespace DOL.GS
         /// <summary>
         /// Returns the result of an enemy attack
         /// </summary>
+        /// <param name="action">Null when no weapon swing or shot is behind the attack (Throw Weapon, DR-763): treated as melee.</param>
         public virtual eAttackResult CalculateEnemyAttackResult(WeaponAction action, AttackData ad, DbInventoryItem attackerWeapon, ref double effectiveness)
         {
             if (owner.EffectList.CountOfType<NecromancerShadeEffect>() > 0)
@@ -1702,7 +1703,7 @@ namespace DOL.GS
                 GameLiving attacker = ad.Attacker;
                 GamePlayer tempPlayerAttacker = playerAttacker ?? ((attacker as GameNPC)?.Brain as IControlledBrain)?.GetPlayerOwner();
 
-                if (tempPlayerAttacker != null && action.ActiveWeaponSlot != eActiveWeaponSlot.Distance)
+                if (tempPlayerAttacker != null && action?.ActiveWeaponSlot != eActiveWeaponSlot.Distance)
                 {
                     GamePlayer bodyguard = playerOwner.Bodyguard;
 
@@ -1938,7 +1939,7 @@ namespace DOL.GS
         private double CheckEffectivenessAgainstBladeturn(GameLiving attacker, WeaponAction action, ECSGameEffect bladeturn)
         {
             // 1.62: Longshot and Volley always penetrate.
-            if (action.RangedAttackType is eRangedAttackType.Long or eRangedAttackType.Volley)
+            if (action?.RangedAttackType is eRangedAttackType.Long or eRangedAttackType.Volley)
                 return 1.0;
 
             // 1.62: Penetrating Arrow penetrates only if the caster != target.
@@ -2258,7 +2259,7 @@ namespace DOL.GS
         public double GetMissChance(WeaponAction action, AttackData ad, AttackData lastAD, DbInventoryItem weapon)
         {
             // No miss if the target is sitting or for Volley attacks.
-            if (((owner is GamePlayer or IGamePlayer) && owner.IsSitting) || action.RangedAttackType is eRangedAttackType.Volley)
+            if (((owner is GamePlayer or IGamePlayer) && owner.IsSitting) || action?.RangedAttackType is eRangedAttackType.Volley)
                return 0;
 
             // In 1.117C, every weapon was given the intrinsic 5% flat bonus special weapons (such as artifacts) had, lowering the base miss rate to 13%.
@@ -2315,7 +2316,7 @@ namespace DOL.GS
             if (lastAD != null && lastAD.AttackResult is eAttackResult.HitStyle && lastAD.Style != null)
                 missChance += lastAD.Style.BonusToDefense;
 
-            if (action.ActiveWeaponSlot is eActiveWeaponSlot.Distance)
+            if (action?.ActiveWeaponSlot is eActiveWeaponSlot.Distance)
             {
                 DbInventoryItem ammo = GetAttackAmmo(action);
 

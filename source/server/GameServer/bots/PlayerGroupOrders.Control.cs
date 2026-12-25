@@ -51,6 +51,15 @@ namespace DOL.GS
         public static bool ControlFailed(bool held, int tries, long sinceLastCast) =>
             !held && tries >= ControlTries && sinceLastCast >= ControlRetryMilliseconds;
 
+        /// <summary>A caster that can still cast but hasn't for this long (no way to a clear spot, the target reserved) is stuck.
+        /// Long enough to walk into range. A design value.</summary>
+        public const long ControlStuckMilliseconds = 15_000;
+
+        /// <summary>DR-762: the caster can't go on, so the order gives up instead of sparing the target for good. Without a hold it
+        /// can cast (power, timers, immunity) it waits only for the last cast to land. Pure.</summary>
+        public static bool ControlStalled(bool held, bool casting, bool canCast, long sinceProgress) =>
+            !held && !casting && sinceProgress >= (canCast ? ControlStuckMilliseconds : ControlRetryMilliseconds);
+
         /// <summary>Normal damage is held back while the controller prepares the spell, too.</summary>
         public static bool Spares(GroupOrder order, bool orderedTarget) => order == GroupOrder.Control && orderedTarget;
 

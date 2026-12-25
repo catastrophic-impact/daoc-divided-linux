@@ -98,8 +98,8 @@ public static class BotPlayerPresentation
     /// </summary>
     public static int UpdateInterval(bool moving, bool wasMoving) => moving || wasMoving ? MovingUpdateInterval : StandingUpdateInterval;
 
-    /// <summary>The player state a bot's position packet carries. Dead comes first: a dead bot on a route is not riding. Pure.</summary>
-    public static byte StateFlags(bool dead, bool riding, bool flying, bool underwater)
+    /// <summary>Bits 2-4 select one pose. Combining seated with swimming, for example, would signal death.</summary>
+    public static byte StateFlags(bool dead, bool riding, bool flying, bool underwater, bool seated)
     {
         PlayerPositionUpdateHandler.StateFlags flags = default;
         if (dead)
@@ -110,6 +110,8 @@ public static class BotPlayerPresentation
             flags = PlayerPositionUpdateHandler.StateFlags.FLYING;
         else if (underwater)
             flags = PlayerPositionUpdateHandler.StateFlags.SWIMMING;
+        else if (seated)
+            flags = PlayerPositionUpdateHandler.StateFlags.SITTING;
         return (byte)flags;
     }
 

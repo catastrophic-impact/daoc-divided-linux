@@ -246,7 +246,10 @@ namespace DOL.GS
                         bool held = HeldNow(state.Target);
                         released = state.WasHeld && !held;
                         state.WasHeld |= held;
-                        failed = !Obeys(state.Controller, player) || ControlFailed(held, state.ControlTries, now - state.ControlCastAt);
+                        failed = !Obeys(state.Controller, player) || ControlFailed(held, state.ControlTries, now - state.ControlCastAt) ||
+                            ControlStalled(held, state.Controller.IsCasting || state.Controller.castingComponent?.HasPendingSkillRequests == true,
+                                (state.Controller.Brain as BotBrain)?.BestOrderedHold(state.Target) != null,
+                                now - System.Math.Max(state.GivenAt, state.ControlCastAt));
                     }
                     var facts = new GroupOrderFacts(state.SawFight, fighting, now - state.LastFight, now - state.GivenAt,
                         targetGone, order == GroupOrder.Regroup && Obeying(player).TrueForAll(bot => bot.IsWithinRadius(player, RegroupRadius)),

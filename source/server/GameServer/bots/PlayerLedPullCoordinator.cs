@@ -284,6 +284,14 @@ namespace DOL.GS
             return victim == player || player.Group?.IsInTheGroup(victim) == true;
         }
 
+        /// <summary>
+        /// The leader is fighting their target: attacking it, or casting harmful magic at it that is not a mesmerize,
+        /// stun or root. DR-454: the idle and follow states of a companion took any harmful cast as a fight, walked onto
+        /// the monster the player was mesmerizing and, with nothing else to fight, woke it the moment the mez landed.
+        /// </summary>
+        public static bool LeaderFights(bool attacking, bool casting, Spell spell) =>
+            attacking || casting && spell?.IsHarmful == true && !IsCrowdControl(spell);
+
         /// <summary>A spell that holds a monster rather than hurts it: mesmerize, stun, root.</summary>
         public static bool IsCrowdControl(Spell spell) =>
             spell?.SpellType is eSpellType.Mesmerize or eSpellType.Mez or eSpellType.Stun or eSpellType.Amnesia ||

@@ -2,6 +2,7 @@
 
 Merged-upstream: 67280e9bd69f474c182c8f03b8c1ab1c594c87e2
 Removed on purpose (2026-12-22, owner): `AutonomousRaidLeeroy.cs`, `AutonomousBotStorylines.cs`, `AutonomousGoldSpammers.cs`, `data/chat/storylines.lines`, `AutonomousBotBonds.cs`, `AutonomousPlayerDeeds.cs`, `AutonomousBeggars.cs` (its charity-ask reader moved to `AutonomousCharityAsk.cs`), `data/chat/deeds.lines`, `data/chat/beggars.lines`, `data/chat/bonds.lines`, `data/chat/spammers.lines` (corpus.json is rebuilt with `tools/bot-voices/build_corpus.py`), plus their hooks in `AutonomousRealmRaid.cs`, `RealmRaidDungeonRoute.cs`, `AutonomousBotDebates.cs`, `AutonomousBotChatCoordinator.cs`, `AutonomousLivingWorld.cs`, `send.cs`. Server firsts and linkdead are cut out of `AutonomousLivingServer*.cs` and `AutonomousBotSchedule.cs`; `LivingServerTable` has a `persist` flag (memory and nemesis tables are memory-only). On a port, skip upstream edits to these.
+Ported-from-bot-ai-trips (by hand, 2026-12-25, unreleased branch): DR-454 721 724 726 761 762 763. Not taken: DR-571 champion weapon class lock (owner).
 Ported-from-0.1q (by hand, no full merge, 2026-12-22): DR-686 709 710 603 700 699 698 670 693 674 675 676 701 703 704 705 706 708 702 687 688. Not ported: the Windows launcher (707), World Workshop and world-editor files (689, 658, 690), which we do not use. Full merges are retired: read upstream and port.
 
 - DividedRealms: https://github.com/rambodolphin13/DividedRealms, snapshot `e7155da` (2026-10-30, 0.38-dev7), merged up to `67280e9` (2026-12-18, DR-dev-0.1p).
@@ -62,6 +63,10 @@ Find them with `grep -rn "daoc-divided-linux:" source`. Everything else we added
 | `invite.cs` | a 5-line hook before the by-target branch: `BotLod.TryWakeForInvite` (wakes a sleeping bot beside the player, then invites) |
 | `BotBrain.cs` (formation destination) | the slot's Z is the floor under it (`FormationGround.SlotZ`), not the leader's height: companions on a hill never counted as arrived and jittered. One line after `leader.Z);`; re-apply after a sync unless upstream fixed it |
 | `PacketLib168.cs` (`SendBotPlayerPosition`) | bots are drawn on the client's ground: the Z goes through `BotClientGround.ZForClient` (setting `bot_client_ground_offset`), a bot with no horizontal speed is sent at its real position (`PositionForPacket`: upstream's 3D "slightly ahead" estimate threw Z 28 units off on hills), and `Trace` (file switch `logs/bot-ground-trace.on`, testing only). **After a sync, check whether upstream fixed bot hover/jumping on slopes; if not, re-apply that one line** (`grep -rn "daoc-divided-linux:" source`). Measurements: `docs/BOT-CLIENT-GROUND.md` |
+| `ProcECSGameEffect`, `ProcSpellHandler.cs` | proc buffs compared by the triggered spell (OpenDAoC 0e81760, by hand) |
+| `GameServiceUtils.cs` | a client that hit a service error stays in the store; disconnected if not in the world |
+| `GameKeepDoor.cs` (`LoadFromDatabase`) | keep doors load at full health, as walls do; a door saved broken is repaired and saved |
+| `guildchat.cs`, `AutonomousBotChatCoordinator.cs` (`FollowUpReply`) | sleeping guild bots answer `/gu`; "why?" picks a line about what was said (`about_*` topics in `followups.lines`) |
 
 ## The client patch (our own port, not an upstream file)
 

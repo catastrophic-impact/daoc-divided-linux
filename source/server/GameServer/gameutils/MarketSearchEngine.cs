@@ -150,13 +150,20 @@ namespace DOL.GS
             if (lot == RealmExchangeBroker.AlbionOwnerLot) return eRealm.Albion;
             if (lot == RealmExchangeBroker.MidgardOwnerLot) return eRealm.Midgard;
             if (lot == RealmExchangeBroker.HiberniaOwnerLot) return eRealm.Hibernia;
+            // The house knows its realm. Fixed lot number ranges (1382 / 2573 / 4398) do not match our housing zones
+            // (Albion 1-1800, Midgard 2001-3800, Hibernia 4001-5800) and put most lots in the wrong realm (OpenDAoC #106).
             if (lot > 0)
             {
-                if (lot <= 1382)
+                // A built house has a realm-specific model. An empty lot (model 0) would read as Albion.
+                if (Housing.HouseMgr.GetHouse(lot) is { Model: > 0 } house)
+                    return house.Realm;
+
+                // No built house known (not loaded yet, or tests): fall back to our housing zones' lot numbers.
+                if (lot <= 2000)
                     return eRealm.Albion;
-                else if (lot <= 2573)
+                else if (lot <= 4000)
                     return eRealm.Midgard;
-                else if (lot <= 4398)
+                else if (lot <= 6000)
                     return eRealm.Hibernia;
             }
 

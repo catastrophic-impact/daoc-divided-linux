@@ -1,6 +1,13 @@
 CHANGES (short tldr, newest first)
 
 2026-12-25
+- Competing proc buffs are ranked by the strength of what they trigger, not by spell ID number (an 11% haste proc could switch off a 25% one). Same fix as OpenDAoC.
+- From DividedRealms (development branch): bots get half-level spec points above 40; resting bots show as sitting; companion mez, stun and root order fixes; Battlemaster Throw Weapon hit roll; Market Explorer house realm and labels.
+- A player connection that hits a server error is disconnected and cleaned up instead of being left behind (same leak OpenDAoC fixed; written here).
+- Bots answer "why?" about what they just said (loot, camp, deaths, money and so on) instead of only shrugging.
+- Sleeping bots in your guild now answer you in guild chat when no bot of the guild is in the world.
+- Keep doors start at full health when the server starts, instead of staying broken and repairing 5% every 30 minutes.
+- Tests: the specialization tests now set up their own test server, so stealth tests no longer fail depending on run order.
 - Bots no longer learn which monsters are too strong from their own wins and deaths (bot_mob_lessons); camps and route fights go by con colour, and harder camps are still tried now and then.
 - Bots no longer learn to avoid camps: the "camp found empty" and "bots keep dying here" lists are gone. Crowd spreading and unreachable-camp checks stay.
 - Removed bot personalities (bot_personalities_enabled, /personality): every bot now draws goals, camps, town breaks and chat lines the same way. About one in seven still talks more than the rest.

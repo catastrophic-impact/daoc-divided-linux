@@ -848,6 +848,24 @@ namespace DOL.UnitTests
             Assert.That(CompanionPvpEngagement.Focused(damage, enemy), Is.False);
         }
 
+        [Test] public void LeaderCastingCrowdControlIsNotAFightForIdleCompanions()
+        {
+            Spell Make(string type, double value = 0) =>
+                new(new DbSpell { Name = "Test " + type, Type = type, Target = "Enemy", Duration = 60, Value = value }, 50);
+            Assert.Multiple(() =>
+            {
+                // DR-454: the idle and follow states joined any harmful cast, so a mez pulled the companions onto its target.
+                Assert.That(PlayerLedPullCoordinator.LeaderFights(false, true, Make("Mesmerize")), Is.False);
+                Assert.That(PlayerLedPullCoordinator.LeaderFights(false, true, Make("Stun")), Is.False);
+                Assert.That(PlayerLedPullCoordinator.LeaderFights(false, true, Make("SpeedDecrease", 99)), Is.False);
+                Assert.That(PlayerLedPullCoordinator.LeaderFights(false, true, Make("SpeedDecrease", 35)), Is.True);
+                Assert.That(PlayerLedPullCoordinator.LeaderFights(false, true, Make("DirectDamage")), Is.True);
+                Assert.That(PlayerLedPullCoordinator.LeaderFights(true, true, Make("Mesmerize")), Is.True);
+                Assert.That(PlayerLedPullCoordinator.LeaderFights(false, false, Make("DirectDamage")), Is.False);
+                Assert.That(PlayerLedPullCoordinator.LeaderFights(false, true, null), Is.False);
+            });
+        }
+
         [Test] public void CrowdControlMemoryOutlastsMezWithoutChangingItsDuration()
         {
             var (player, _, damage, _, enemy) = PvpParty(true);

@@ -56,6 +56,7 @@ namespace DOL.GS.Commands
 			AutonomousBotGuildSocial.OnPlayerGuildChat(client.Player, text);
 			// Gamebot members may answer (AutonomousBotGuilds).
 			AutonomousBotGuilds.OnPlayerGuildChat(client.Player, text);
+			BotSleepGuildChat.OnPlayerGuildChat(client.Player, text); // daoc-divided-linux: sleeping members answer
 		}
 	}
 

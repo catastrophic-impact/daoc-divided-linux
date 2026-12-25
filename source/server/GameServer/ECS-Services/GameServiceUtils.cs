@@ -24,7 +24,8 @@ namespace DOL.GS
 
         public static void HandleServiceException<T>(Exception exception, string serviceName, T entity, GameObject entityOwner) where T : class, IServiceObject
         {
-            if (entity != null)
+            // daoc-divided-linux: a client stays in the service store. Removed, it was never processed or cleaned up again.
+            if (entity != null && entity is not GameClient)
                 ServiceObjectStore.Remove(entity);
 
             List<string> logMessages = [$"Critical error encountered in {serviceName}: {exception}"];
@@ -35,6 +36,13 @@ namespace DOL.GS
 
             switch (entityOwner)
             {
+                // daoc-divided-linux: not in the world (login, character screen, or already sent there): disconnect, which cleans up.
+                case var _ when entity is GameClient client && client.ClientState is not GameClient.eClientState.Playing:
+                {
+                    action = () => client.Disconnect();
+                    actionMessage = $"Disconnecting ({nameof(entity)}: {client})";
+                    break;
+                }
                 case GamePlayer player:
                 {
                     action = () => KickPlayerToCharScreen(player);

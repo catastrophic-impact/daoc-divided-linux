@@ -13,6 +13,11 @@ namespace DOL.UnitTests;
 [TestFixture, NonParallelizable]
 public sealed class UT_BotModernClasses
 {
+    // SkillBase reads translations from the server when it first loads; without one it stays broken for the whole run.
+    private ModernRaTestScope _scope;
+    [SetUp] public void LoadServer() => _scope = new ModernRaTestScope();
+    [TearDown] public void UnloadServer() => _scope.Dispose();
+
     private static readonly eCharacterClass[] ModernClasses =
     [
         eCharacterClass.Heretic, eCharacterClass.MaulerAlb, eCharacterClass.DeathKnight, eCharacterClass.PendragonSovereign,

@@ -22,8 +22,8 @@ namespace DOL.GS
     /// waiting for its group or resting between pulls looks around, emotes now and then, takes a step or two in
     /// town, turns and waves at a real player of its realm who walks up, and cheers a ding nearby. Everything is
     /// done with what the game already sends for an NPC (heading, emote animation, a short walk), only while a
-    /// real player can see the bot, and never in a fight. Bots can't jump or sit: the game's NPC updates have no
-    /// such state. Companion bots and real players are never changed.
+    /// real player can see the bot, and never in a fight. Resting posture is handled separately by
+    /// BotPlayerPresentation. Companion bots and real players are never changed by these idle actions.
     /// </summary>
     public static class AutonomousBotBodyLanguage
     {

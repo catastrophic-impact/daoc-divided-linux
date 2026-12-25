@@ -240,6 +240,9 @@ namespace DOL.GS.Housing
 		{
 			// search thru each housing region, and if a house is found with
 			// the given house number, return it
+			if (_houseList == null)
+				return null; // housing not loaded (unit tests, or before HouseMgr.Start)
+
 			foreach (var housingRegion in _houseList.Values)
 			{
 				if (housingRegion.TryGetValue(houseNumber, out House house))

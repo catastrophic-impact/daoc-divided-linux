@@ -80,6 +80,14 @@ namespace DOL.UnitTests
             Assert.That(ControlFailed(false, 2, 4_999), Is.False);
             Assert.That(ControlFailed(false, 2, 5_000), Is.True);
             Assert.That(ControlFailed(true, 2, 5_000), Is.False);
+
+            // DR-762: one resisted cast and no power for another, or no way to see the target, still ends the order.
+            Assert.That(ControlStalled(held: false, casting: false, canCast: false, 4_999), Is.False, "the last cast may still land");
+            Assert.That(ControlStalled(false, false, false, 5_000), Is.True);
+            Assert.That(ControlStalled(false, false, true, 14_999), Is.False, "walking into range");
+            Assert.That(ControlStalled(false, false, true, 15_000), Is.True);
+            Assert.That(ControlStalled(false, true, false, 60_000), Is.False, "casting now");
+            Assert.That(ControlStalled(true, false, false, 60_000), Is.False, "the target is held");
         }
 
         [Test]

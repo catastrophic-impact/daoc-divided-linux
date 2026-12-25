@@ -3374,7 +3374,7 @@ namespace DOL.AI.Brain
                         && !BotPartyRoles.IsSupport(_brain.BotBody)
                         && PlayerLedPullCoordinator.Available(_brain.BotBody, leader)
                         && _brain.Body.IsWithinRadius(ownerTarget, GROUP_DEFENSE_ASSIST_RADIUS)
-                        && (leader.IsAttacking || (leader.IsCasting && leader.castingComponent?.SpellHandler?.Spell?.IsHarmful == true))
+                        && PlayerLedPullCoordinator.LeaderFights(leader.IsAttacking, leader.IsCasting, leader.castingComponent?.SpellHandler?.Spell)
                         && _brain.CanAggroTarget(ownerTarget))
                     {
                         _brain.AddToAggroList(ownerTarget, 1);
@@ -3432,7 +3432,7 @@ namespace DOL.AI.Brain
                     return;
 
                 // Check if owner is in combat or attacking something
-                if (leader.IsAttacking || (leader.IsCasting && leader.castingComponent?.SpellHandler?.Spell?.IsHarmful == true))
+                if (PlayerLedPullCoordinator.LeaderFights(leader.IsAttacking, leader.IsCasting, leader.castingComponent?.SpellHandler?.Spell))
                 {
                     // Try to get owner's target
                     if (leader.TargetObject is GameLiving ownerTarget

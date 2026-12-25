@@ -241,12 +241,14 @@ namespace DOL.UnitTests
         }
 
         [Test]
-        public void StateFlags_DeadComesFirst()
+        public void StateFlags_SittingOnlyAppliesToAnOtherwiseStandingBot()
         {
-            Assert.That(BotPlayerPresentation.StateFlags(false, false, false, false), Is.Zero);
-            Assert.That(BotPlayerPresentation.StateFlags(true, true, true, true), Is.EqualTo((byte)PlayerPositionUpdateHandler.StateFlags.DEAD));
-            Assert.That(BotPlayerPresentation.StateFlags(false, true, false, false), Is.EqualTo((byte)PlayerPositionUpdateHandler.StateFlags.RIDING));
-            Assert.That(BotPlayerPresentation.StateFlags(false, false, false, true), Is.EqualTo((byte)PlayerPositionUpdateHandler.StateFlags.SWIMMING));
+            Assert.That(BotPlayerPresentation.StateFlags(false, false, false, false, false), Is.Zero);
+            Assert.That(BotPlayerPresentation.StateFlags(false, false, false, false, true), Is.EqualTo(0x10));
+            Assert.That(BotPlayerPresentation.StateFlags(true, true, true, true, true), Is.EqualTo((byte)PlayerPositionUpdateHandler.StateFlags.DEAD));
+            Assert.That(BotPlayerPresentation.StateFlags(false, true, true, true, true), Is.EqualTo((byte)PlayerPositionUpdateHandler.StateFlags.RIDING));
+            Assert.That(BotPlayerPresentation.StateFlags(false, false, true, true, true), Is.EqualTo((byte)PlayerPositionUpdateHandler.StateFlags.FLYING));
+            Assert.That(BotPlayerPresentation.StateFlags(false, false, false, true, true), Is.EqualTo((byte)PlayerPositionUpdateHandler.StateFlags.SWIMMING));
         }
 
         [Test]

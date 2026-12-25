@@ -477,6 +477,16 @@ namespace DOL.GS.Keeps
                 }
             }
 
+            // daoc-divided-linux: keep doors start repaired, as walls do. A door saved broken would otherwise stay
+            // broken after a restart, and repair is only 5% every 30 minutes.
+            if (Component?.Keep != null && IsAttackableDoor && Health < MaxHealth)
+            {
+                _oldMaxHealth = MaxHealth;
+                Health = MaxHealth;
+                _oldHealthPercent = HealthPercent;
+                SaveIntoDatabase();
+            }
+
             // HealthPercent relies on MaxHealth, which returns 0 if used before adding the door to the world and setting Component.Keep
             // Keep doors are always closed if they have more than DOOR_CLOSE_THRESHOLD% health. Otherwise the value is retrieved from the DB.
             // Postern doors are always closed.
