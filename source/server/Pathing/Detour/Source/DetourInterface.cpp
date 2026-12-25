@@ -126,6 +126,17 @@ DLLEXPORT bool FreeNavMeshQuery(dtNavMeshQuery *queryPtr)
 	return true;
 }
 
+// daoc-divided-linux: a limit on one search, per thread, set before each PathStraight (0 = none). maxPad stops a streamed
+// mesh from widening the loaded box further for a path that came back partial (the widest box loads most of a zone).
+extern thread_local int g_dtPathNodeLimit;
+static thread_local int g_pathMaxPad = 0;
+
+DLLEXPORT void SetPathSearchLimit(int maxNodes, int maxPad)
+{
+	g_dtPathNodeLimit = maxNodes;
+	g_pathMaxPad = maxPad;
+}
+
 static dtStatus PathStraightImpl(dtNavMeshQuery *query, float start[], float end[], float polyPickExt[], dtPolyFlags queryFilter[], dtStraightPathOptions pathOptions, int *pointCount, float *pointBuffer, dtPolyFlags *pointFlags)
 {
 	*pointCount = 0;
@@ -176,7 +187,7 @@ static dtStatus PathStraightImpl(dtNavMeshQuery *query, float start[], float end
 					pointFlags[i] = (dtPolyFlags) flags;
 				}
 
-				return isPartialPath ? (DT_SUCCESS | DT_PARTIAL_RESULT) : DT_SUCCESS;
+				return isPartialPath ? (DT_SUCCESS | DT_PARTIAL_RESULT | (pathStatus & DT_OUT_OF_NODES)) : DT_SUCCESS;
 			}
 		}
 		else
@@ -200,9 +211,14 @@ DLLEXPORT dtStatus PathStraight(dtNavMeshQuery *query, float start[], float end[
 	dtStatus status = DT_FAILURE;
 	for (int pad : pads)
 	{
+		if (g_pathMaxPad > 0 && pad > g_pathMaxPad)
+			break;
 		NAV_STREAM_GUARD(query, mn, mx, pad);
 		status = PathStraightImpl(query, start, end, polyPickExt, queryFilter, pathOptions, pointCount, pointBuffer, pointFlags);
 		if (dtStatusSucceed(status) && (status & DT_PARTIAL_RESULT) == 0)
+			break;
+		// A wider box cannot help a search that already used all the steps it is allowed.
+		if (g_dtPathNodeLimit > 0 && (status & DT_OUT_OF_NODES) != 0)
 			break;
 	}
 	return status;

@@ -75,7 +75,10 @@ namespace DOL.GS
         // points are for that state only, so a zone whose doors change afterwards is checked live again.
         private static readonly ConcurrentDictionary<ushort, long> StartRevisions = new();
 
-        private static bool TryChooseCampPoint(Zone zone, int x, int y, int z, long revision, out Vector3 point)
+        private static bool TryChooseCampPoint(Zone zone, int x, int y, int z, long revision, out Vector3 point) =>
+            TryChooseWalkablePoint(zone, x, y, z, revision, out point) && AutonomousTravelNetwork.TryFixCamp(zone.ID, ref point);
+
+        private static bool TryChooseWalkablePoint(Zone zone, int x, int y, int z, long revision, out Vector3 point)
         {
             IPathfindingMgr nav = PathfindingProvider.Instance;
             bool keep = nav.HasNavmesh(zone) && StartRevisions.GetOrAdd(zone.ID, revision) == revision;

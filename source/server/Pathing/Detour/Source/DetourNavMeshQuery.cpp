@@ -970,6 +970,9 @@ dtStatus dtNavMeshQuery::queryPolygons(const float* center, const float* halfExt
 /// The start and end positions are used to calculate traversal costs. 
 /// (The y-values impact the result.)
 ///
+// daoc-divided-linux: most nodes one findPath on this thread may open (0 = the whole pool); see SetPathSearchLimit.
+thread_local int g_dtPathNodeLimit = 0;
+
 dtStatus dtNavMeshQuery::findPath(dtPolyRef startRef, dtPolyRef endRef,
 								  const float* startPos, const float* endPos,
 								  const dtQueryFilter* filter,
@@ -1028,6 +1031,12 @@ dtStatus dtNavMeshQuery::findPath(dtPolyRef startRef, dtPolyRef endRef,
 		if (bestNode->id == endRef)
 		{
 			lastBestNode = bestNode;
+			break;
+		}
+		
+		if (g_dtPathNodeLimit > 0 && m_nodePool->getNodeCount() >= g_dtPathNodeLimit)
+		{
+			outOfNodes = true;
 			break;
 		}
 		

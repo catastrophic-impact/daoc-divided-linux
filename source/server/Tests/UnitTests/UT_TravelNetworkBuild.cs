@@ -4,6 +4,7 @@ using System.IO;
 using System.Linq;
 using System.Numerics;
 using System.Text.Json;
+using System.Text.Json.Nodes;
 using DOL.GS;
 using NUnit.Framework;
 
@@ -22,7 +23,10 @@ namespace DOL.UnitTests
         /// <summary>Each stop gets an arterial to this many of its nearest stops, so there are alternative ways.</summary>
         private const int ArterialNeighbours = 3;
         private const int StreetTries = 6;
+        private const int StartSpread = 3000;
         private const float Arrived = 96f;
+        /// <summary>A camp this close to a waypoint that walks to it and back needs no street of its own.</summary>
+        private const float CampCovered = 2500f;
         /// <summary>Long segments get a waypoint about this often, so a bot can join the line near where it stands.</summary>
         private const float WaypointSpacing = 2000f;
         /// <summary>Waypoints this close with a clear straight line get a shortcut when the network way is much longer.</summary>
@@ -64,6 +68,158 @@ namespace DOL.UnitTests
                 rides = document.RootElement.GetProperty("rides"),
                 zones = zonesOut
             }));
+        }
+
+        /// <summary>A camp no walk ends at is moved to where one does end, when that is this close.</summary>
+        private const float CampMoveLimit = 700f;
+        private const int RepairTries = 24;
+
+        /// <summary>
+        /// Repairs a built network in place for the audit's unreached camps (OFFLINE_DAOC_UNREACHED): draws a path from a
+        /// reached piece; else moves the camp to the end of the nearest walk, if a monster of the camp
+        /// (OFFLINE_DAOC_MOBS, from travel_net/campmobs.py) can be walked to or seen from there; else drops it ("campFixes").
+        /// </summary>
+        [Test]
+        public void RepairTravelNetwork()
+        {
+            string root = Environment.GetEnvironmentVariable("OFFLINE_DAOC_NAV_ROOT");
+            string list = Environment.GetEnvironmentVariable("OFFLINE_DAOC_UNREACHED");
+            string file = Environment.GetEnvironmentVariable("OFFLINE_DAOC_NETWORK_OUT");
+            string mobFile = Environment.GetEnvironmentVariable("OFFLINE_DAOC_MOBS");
+            Assume.That(root != null && list != null && file != null && mobFile != null);
+            var mobs = File.ReadLines(mobFile).Select(l => l.Split('\t')).ToLookup(
+                f => (f[0], float.Parse(f[1]), float.Parse(f[2]), float.Parse(f[3])),
+                f => new Vector3(float.Parse(f[4]), float.Parse(f[5]), float.Parse(f[6])));
+            string previous = Environment.CurrentDirectory;
+            Environment.CurrentDirectory = root;
+            NavmeshProperties.NAVMESH_TILE_STREAMING = false;
+            var nav = PathfindingProvider.LocalPathfindingMgr;
+            var network = JsonNode.Parse(File.ReadAllText(file));
+            var fixes = network["campFixes"]?.AsObject() ?? new JsonObject();
+            network["campFixes"] = fixes;
+            static Vector3 V(JsonNode a) => new((float)a[0], (float)a[1], (float)a[2]);
+            static JsonArray Point(Vector3 v) => new((int)MathF.Round(v.X), (int)MathF.Round(v.Y), (int)MathF.Round(v.Z));
+            try
+            {
+                foreach (var group in File.ReadLines(list).Select(l => l.Split('\t')).GroupBy(f => f[0]))
+                {
+                    ushort id = ushort.Parse(group.Key);
+                    var zone = new Zone(null, id, $"zone{id}", 0, 0, 65536, 65536, id, false, 0, false, 0, 0, 0, 0, 0);
+                    var data = network["zones"][group.Key];
+                    var camps = group.Select(f => new Vector3(float.Parse(f[1]), float.Parse(f[2]), float.Parse(f[3]))).ToList();
+
+                    // Start from pieces that hold a stop or a camp a bot gets to, never one holding an unreached camp.
+                    var next = new Dictionary<Vector3, List<Vector3>>();
+                    foreach (var path in data["paths"].AsArray())
+                    {
+                        var points = path["points"].AsArray().Select(V).ToArray();
+                        for (int i = 0; i < points.Length; i++)
+                        {
+                            if (!next.ContainsKey(points[i])) next[points[i]] = new();
+                            if (i == 0) continue;
+                            next[points[i]].Add(points[i - 1]);
+                            next[points[i - 1]].Add(points[i]);
+                        }
+                    }
+                    var places = data["stops"].AsArray().Where(s => (string)s["kind"] is "porter" or "arrival" or "entrance").Select(s => V(s["at"]))
+                        .Where(at => camps.All(c => Vector3.DistanceSquared(c, at) > 200 * 200)).ToList();
+                    // Only a camp the audit found on a cut-off piece marks that piece; one it merely cannot walk to says nothing.
+                    var cutOff = group.Where(f => f[4].Contains("piece")).Select(f => camps[group.ToList().IndexOf(f)]).ToList();
+                    var bad = cutOff.SelectMany(c => next.Keys.Where(n => Vector3.DistanceSquared(n, c) <= 100 * 100)).ToList();
+                    var seen = new HashSet<Vector3>(bad);
+                    var cut = new Queue<Vector3>(bad);
+                    while (cut.TryDequeue(out var at))
+                        foreach (var other in next[at])
+                            if (seen.Add(other)) cut.Enqueue(other);
+                    var reached = new HashSet<Vector3>();
+                    var open = new Queue<Vector3>(next.Keys.Where(n => !seen.Contains(n) &&
+                        places.Any(p => Vector3.DistanceSquared(n, p) <= 1000 * 1000)));
+                    while (open.TryDequeue(out var at))
+                        if (reached.Add(at))
+                            foreach (var other in next[at]) open.Enqueue(other);
+
+                    // No stop near any piece (keeps, dungeon mouths far off): every piece not cut off will do.
+                    if (reached.Count == 0) reached.UnionWith(next.Keys.Where(n => !seen.Contains(n)));
+
+                    LocalPathfindingMgr.LoadNavMesh(zone);
+                    try
+                    {
+                        var zoneFixes = fixes[group.Key]?.AsArray() ?? new JsonArray();
+                        foreach (Vector3 camp in camps)
+                        {
+                            // The nearest reached waypoints, and the ones by the stops (the nearest can all be behind a wall).
+                            var froms = reached.OrderBy(n => Vector3.DistanceSquared(n, camp)).Take(RepairTries)
+                                .Concat(places.OrderBy(p => Vector3.DistanceSquared(p, camp)).Take(8)
+                                    .SelectMany(p => reached.OrderBy(n => Vector3.DistanceSquared(n, p)).Take(1)))
+                                // and the nearest of each further square of ground, as the builder's streets start.
+                                .Concat(reached.OrderBy(n => Vector3.DistanceSquared(n, camp)).Skip(RepairTries)
+                                    .GroupBy(n => ((int)n.X / StartSpread, (int)n.Y / StartSpread)).Select(g => g.First()).Take(RepairTries))
+                                .Distinct().ToList();
+                            bool Add(Vector3 from, Vector3 to)
+                            {
+                                Vector3[] street = Draw(nav, zone, from, to);
+                                if (street == null) return false;
+                                var made = new List<(int From, int To, bool Arterial, Vector3[] Points)> { (-1, -1, false, street) };
+                                Verify(nav, zone, made);
+                                if (made.Count != 1 || made[0].Points[0] != from || made[0].Points[^1] != to) return false;
+                                data["paths"].AsArray().Add(new JsonObject
+                                {
+                                    ["from"] = -1, ["to"] = -1, ["arterial"] = false,
+                                    ["points"] = new JsonArray(made[0].Points.Select(p => (JsonNode)Point(p)).ToArray())
+                                });
+                                foreach (Vector3 p in made[0].Points) reached.Add(new Vector3(MathF.Round(p.X), MathF.Round(p.Y), MathF.Round(p.Z)));
+                                return true;
+                            }
+
+                            string did = null;
+                            if (froms.Any(from => Add(from, camp))) did = "path added";
+                            else
+                            {
+                                Vector3? end = froms.Select(from => End(nav, zone, from, camp))
+                                    .Where(e => Vector3.Distance(e, camp) <= CampMoveLimit)
+                                    .OrderBy(e => Vector3.DistanceSquared(e, camp)).Select(e => (Vector3?)e).FirstOrDefault();
+                                bool Fights(Vector3 spot) => mobs[(group.Key, camp.X, camp.Y, camp.Z)].Any(mob =>
+                                {
+                                    Vector3 floor = nav.GetClosestPoint(zone, mob, 128, 128, 256, nav.DefaultFilters) ?? mob;
+                                    return Vector3.Distance(floor, mob) < 200 && AutonomousZoneItinerary.HasDirectCorridor(nav, zone, spot, floor) ||
+                                           nav.HasLineOfSight(zone, spot, floor, nav.DefaultFilters);
+                                });
+                                if (end is Vector3 near && Fights(near) && froms.Any(from => Add(from, near)))
+                                {
+                                    zoneFixes.Add(new JsonObject { ["at"] = Point(camp), ["to"] = Point(near) });
+                                    did = $"moved {Vector3.Distance(near, camp):F0}";
+                                }
+                                else
+                                {
+                                    zoneFixes.Add(new JsonObject { ["at"] = Point(camp), ["to"] = null });
+                                    did = "dropped";
+                                }
+                            }
+                            TestContext.Progress.WriteLine(FormattableString.Invariant($"REPAIR {id} {camp.X:F0} {camp.Y:F0} {camp.Z:F0} {did}"));
+                        }
+                        if (zoneFixes.Count > 0 && zoneFixes.Parent == null) fixes[group.Key] = zoneFixes;
+                    }
+                    finally { LocalPathfindingMgr.UnloadNavMesh(zone); }
+                }
+            }
+            finally { Environment.CurrentDirectory = previous; }
+            File.WriteAllText(file, network.ToJsonString());
+        }
+
+        /// <summary>Where a walk towards a point gets to.</summary>
+        private static Vector3 End(IPathfindingMgr nav, Zone zone, Vector3 start, Vector3 end)
+        {
+            var nodes = new WrappedPathfindingNode[512];
+            Vector3 here = start;
+            for (int segment = 0; segment < 16; segment++)
+            {
+                PathfindingResult result = nav.GetPathStraight(zone, here, end, nav.DefaultFilters, nodes);
+                if (result.NodeCount < 1 || result.NodeCount > nodes.Length) break;
+                Vector3 last = nodes[result.NodeCount - 1].Position;
+                if (Vector3.Distance(last, here) < 64) break;
+                here = last;
+            }
+            return here;
         }
 
         private sealed record Stop(string Kind, string Name, Vector3 At);
@@ -111,27 +267,58 @@ namespace DOL.UnitTests
             var nodes = paths.SelectMany(p => p.Points).Concat(hubs.Select(h => h.At)).Distinct().ToList();
             var pending = camps.OrderBy(c => nodes.Count == 0 ? 0 : nodes.Min(n => Vector3.DistanceSquared(n, c.At))).ToList();
             var connected = new List<Stop>();
-            foreach (Stop camp in pending)
+            int covered = 0;
+            bool Covered(Stop camp) => nodes.Where(n => Vector3.DistanceSquared(n, camp.At) <= CampCovered * CampCovered)
+                .OrderBy(n => Vector3.DistanceSquared(n, camp.At)).Take(4)
+                .Any(n => AutonomousZoneItinerary.HasDirectCorridor(nav, zone, n, camp.At) &&
+                          AutonomousZoneItinerary.HasDirectCorridor(nav, zone, camp.At, n));
+
+            // Where a street may start: the nearest waypoints, then (the nearest can all be on a ledge or behind a wall)
+            // the nearest of each further square of ground, then the nearest stops. Same walkable area first.
+            IEnumerable<Vector3> Starts(Stop camp)
             {
-                Vector3[] street = null;
-                foreach (Vector3 from in nodes.OrderBy(n => Vector3.DistanceSquared(n, camp.At)).Take(StreetTries))
-                    if ((street = Draw(nav, zone, from, camp.At)) != null) break;
-                if (street == null) { unconnected.Add(camp); continue; }
-                paths.Add((-1, hubs.Count + connected.Count, false, street));
-                connected.Add(camp);
-                nodes.AddRange(street.Skip(1));
+                var sorted = nodes.OrderBy(n => Vector3.DistanceSquared(n, camp.At)).ToList();
+                var spread = sorted.Skip(StreetTries)
+                    .GroupBy(n => ((int)n.X / StartSpread, (int)n.Y / StartSpread)).Select(g => g.First()).Take(StreetTries);
+                var area = AutonomousZoneRoads.AreaAt(zone, camp.At);
+                return sorted.Take(StreetTries).Concat(spread)
+                    .Concat(hubs.Select(h => h.At).OrderBy(h => Vector3.DistanceSquared(h, camp.At)).Take(4)).Distinct()
+                    .OrderBy(n => AutonomousZoneRoads.AreaAt(zone, n) == area ? 0 : 1);
             }
 
+            // Two rounds: a camp that could not be reached may be once later streets have grown towards it.
+            for (int round = 0; round < 2; round++)
+            {
+                var failed = new List<Stop>();
+                foreach (Stop camp in pending)
+                {
+                    // A dungeon may have no stop at all: its first camp starts the network.
+                    if (nodes.Count == 0) { nodes.Add(camp.At); continue; }
+                    if (Covered(camp)) { covered++; continue; }
+                    Vector3[] street = null;
+                    foreach (Vector3 from in Starts(camp))
+                        if ((street = Draw(nav, zone, from, camp.At)) != null) break;
+                    if (street == null) { failed.Add(camp); continue; }
+                    paths.Add((-1, hubs.Count + connected.Count, false, street));
+                    connected.Add(camp);
+                    nodes.AddRange(street.Skip(1));
+                }
+                pending = failed;
+            }
+            unconnected.AddRange(pending);
+
             int shortcuts = AddShortcuts(nav, zone, paths);
+
+            var (redrawn, removed) = Verify(nav, zone, paths);
 
             int pieces = Enumerable.Range(0, hubs.Count).Select(Find).Distinct().Count();
             int segments = paths.Sum(p => p.Points.Length - 1);
             double length = paths.Sum(p => Enumerable.Range(1, p.Points.Length - 1)
                 .Sum(i => (double)Vector3.Distance(p.Points[i - 1], p.Points[i])));
             TestContext.Progress.WriteLine($"zone {zone.ID}: {hubs.Count} stops in {pieces} connected group(s), " +
-                $"{paths.Count(p => p.Arterial)} arterials, {connected.Count}/{camps.Count} camps on a street, " +
+                $"{paths.Count(p => p.Arterial)} arterials, {connected.Count}/{camps.Count} camps on a street, {covered} already covered, " +
                 $"{segments} straight segments, average {length / Math.Max(1, segments):F0} units, " +
-                $"{unconnected.Count} unconnected, {shortcuts} shortcuts, {watch.Elapsed.TotalSeconds:F0}s");
+                $"{unconnected.Count} unconnected, {redrawn} stretches redrawn, {removed} removed, {shortcuts} shortcuts, {watch.Elapsed.TotalSeconds:F0}s");
             foreach (var isolated in Enumerable.Range(0, hubs.Count).GroupBy(Find).OrderByDescending(g => g.Count()).Skip(1))
                 TestContext.Progress.WriteLine($"  cut off: {string.Join(", ", isolated.Select(i => $"{hubs[i].Kind} {hubs[i].Name}"))}");
 
@@ -142,6 +329,54 @@ namespace DOL.UnitTests
                 paths = paths.Select(p => new { from = p.From, to = p.To, arterial = p.Arterial, points = p.Points.Select(Point) }),
                 unconnected = unconnected.Select(s => new { kind = s.Kind, name = s.Name, at = Point(s.At) })
             };
+        }
+
+        /// <summary>A stretch a bot can walk both ways, without going a long way round.</summary>
+        private static bool Sound(IPathfindingMgr nav, Zone zone, Vector3 a, Vector3 b)
+        {
+            float limit = Vector3.Distance(a, b) * 1.5f + 500;
+            return AutonomousZoneItinerary.CorridorLength(nav, zone, a, b) <= limit &&
+                   AutonomousZoneItinerary.CorridorLength(nav, zone, b, a) <= limit; // NaN (no way) is never <=
+        }
+
+        /// <summary>
+        /// Checks every stretch of the finished network. A bad one (a corner was cut past something, or a point added on a
+        /// long line landed on other ground) is redrawn along the real walk; what still fails is left out.
+        /// </summary>
+        private static (int Redrawn, int Removed) Verify(IPathfindingMgr nav, Zone zone,
+            List<(int From, int To, bool Arterial, Vector3[] Points)> paths)
+        {
+            int redrawn = 0, removed = 0;
+            var result = new List<(int From, int To, bool Arterial, Vector3[] Points)>();
+            foreach (var path in paths)
+            {
+                var run = new List<Vector3> { path.Points[0] };
+                void End()
+                {
+                    if (run.Count > 1) result.Add((path.From, path.To, path.Arterial, run.ToArray()));
+                    run = new List<Vector3>();
+                }
+                for (int i = 1; i < path.Points.Length; i++)
+                {
+                    Vector3 a = path.Points[i - 1], b = path.Points[i];
+                    if (a == b || Sound(nav, zone, a, b)) { run.Add(b); continue; }
+                    List<Vector3> walk = Walk(nav, zone, a, b);
+                    if (walk != null && Vector3.DistanceSquared(walk[^1], b) > 1) walk.Add(b);
+                    if (walk != null && walk.Count > 2 && Enumerable.Range(1, walk.Count - 1).All(k => Sound(nav, zone, walk[k - 1], walk[k])))
+                    {
+                        run.AddRange(walk.Skip(1));
+                        redrawn++;
+                        continue;
+                    }
+                    removed++;
+                    End();
+                    run.Add(b);
+                }
+                End();
+            }
+            paths.Clear();
+            paths.AddRange(result);
+            return (redrawn, removed);
         }
 
         /// <summary>Streets alone form a tree; shortcuts give short ways between branches, and alternative ways.</summary>

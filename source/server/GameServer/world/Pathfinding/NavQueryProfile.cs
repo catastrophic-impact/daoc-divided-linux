@@ -18,6 +18,40 @@ namespace DOL.GS
         [ThreadStatic] private static long[] _ticks;
         [ThreadStatic] private static List<(string Site, long Ticks)> _sites;
 
+        /// <summary>Whose turn this thread is running (a brain or movement turn), for the NAV_SLOW line. Null = none.</summary>
+        [ThreadStatic] public static GameNPC Actor;
+
+        /// <summary>Who asked for a slow search, what it was doing, how far from a player it was, and the code path.</summary>
+        public static string DescribeAsker()
+        {
+            string who = "actor=none";
+            if (Actor is { } npc)
+            {
+                who = $"actor=\"{npc.Name}\" type={npc.GetType().Name} zone={npc.CurrentZone?.ID} {BotLod.DescribePlayerDistance(npc.CurrentRegionID, npc.X, npc.Y)}";
+                if (npc is GameBot bot)
+                    who += $" level={bot.Level} realm={bot.Realm} goal=\"{bot.PersistentRecord?.ObjectiveKind}\" activity=\"{bot.PersistentRecord?.Activity}\" grouped={bot.Group != null}";
+            }
+            return $"{who} askedBy={AskerPath()}";
+        }
+
+        /// <summary>The server code that led to this search, nearest first, without the pathfinding manager itself.</summary>
+        public static string AskerPath()
+        {
+            var path = new StringBuilder();
+            int kept = 0;
+            foreach (var frame in new StackTrace(1, false).GetFrames())
+            {
+                var method = frame.GetMethod();
+                Type type = method?.DeclaringType;
+                if (type?.Namespace?.StartsWith("DOL", StringComparison.Ordinal) != true || type.Name is "LocalPathfindingMgr" or "NavQueryProfile" or "SearchLedger")
+                    continue;
+                path.Append(kept > 0 ? "<" : "").Append(type.Name).Append('.').Append(method.Name);
+                if (++kept == 8)
+                    break;
+            }
+            return path.ToString();
+        }
+
         public static void Reset()
         {
             _sites?.Clear();

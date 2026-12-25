@@ -40,5 +40,21 @@ namespace DOL.UnitTests
             var split = new AutonomousTravelNetwork.Graph(new[] { new[] { P(0, 0), P(1000, 0) }, new[] { P(3000, 0), P(4000, 0) } });
             Assert.That(split.Solve(P(0, 0), new[] { 0 }, P(4000, 0), new[] { 3 }), Is.Null);
         }
+
+        [Test]
+        public void CampFixMovesOrDropsTheCampAndLeavesOthersAlone()
+        {
+            var fixes = new (System.Numerics.Vector3 At, System.Numerics.Vector3? To)[]
+            {
+                (new(100, 100, 0), new System.Numerics.Vector3(500, 100, 0)),
+                (new(9000, 100, 0), null)
+            };
+            System.Numerics.Vector3 moved = new(110, 100, 0), dropped = new(9000, 100, 0), other = new(3000, 3000, 0);
+            Assert.That(DOL.GS.AutonomousTravelNetwork.ApplyCampFix(fixes, ref moved), Is.True);
+            Assert.That(moved, Is.EqualTo(new System.Numerics.Vector3(500, 100, 0)));
+            Assert.That(DOL.GS.AutonomousTravelNetwork.ApplyCampFix(fixes, ref dropped), Is.False);
+            Assert.That(DOL.GS.AutonomousTravelNetwork.ApplyCampFix(fixes, ref other), Is.True);
+            Assert.That(other, Is.EqualTo(new System.Numerics.Vector3(3000, 3000, 0)));
+        }
     }
 }

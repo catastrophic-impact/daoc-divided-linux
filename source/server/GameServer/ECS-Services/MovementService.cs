@@ -52,7 +52,9 @@ namespace DOL.GS
                     Interlocked.Increment(ref Instance.EntityCount);
 
                 long startTick = MonotonicTime.NowMs;
+                NavQueryProfile.Actor = movementComponent.Owner as GameNPC;
                 movementComponent.Tick();
+                NavQueryProfile.Actor = null;
                 long stopTick = MonotonicTime.NowMs;
 
                 if (stopTick - startTick > Diagnostics.LongTickThreshold)

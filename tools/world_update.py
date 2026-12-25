@@ -15,6 +15,7 @@ import base64
 import hashlib
 import json
 import re
+import shutil
 import sqlite3
 import sys
 import time
@@ -186,7 +187,17 @@ def prepare(home, check_only=False, say=print):
     for step in todo:
         apply_step(database, home / "world-updates" / step["File"], step["Version"], record)
     (backup / "UPDATE-REPORT.txt").write_text("\n".join(log) + "\n", encoding="utf-8")
+    prune_backups(home / "backups")
     return [s["Version"] for s in todo]
+
+
+def prune_backups(backups, keep=3):
+    """Deletes all but the newest world-update backups (each is a whole copy of the world); other folders stay."""
+    stamp = re.compile(r"^world-update-.+-(\d{8}-\d{6})$")
+    found = sorted((p for p in backups.iterdir() if p.is_dir() and stamp.match(p.name)),
+                   key=lambda p: stamp.match(p.name).group(1))
+    for old in found[:-keep]:
+        shutil.rmtree(old, ignore_errors=True)
 
 
 def main(argv):

@@ -90,9 +90,11 @@ namespace DOL.GS
 
                     long startTick = MonotonicTime.NowMs;
                     NavQueryProfile.Reset();
+                    NavQueryProfile.Actor = npc;
                     // AI_PROFILE: every turn is charged to the kind of its body (gamebot, companion, pet or NPC).
                     using (AiProfile.Enabled ? AiProfile.Scope(AiProfile.ThinkKind(brain, npc)) : default)
                         brain.Think();
+                    NavQueryProfile.Actor = null;
                     long stopTick = MonotonicTime.NowMs;
 
                     long elapsed = stopTick - startTick;

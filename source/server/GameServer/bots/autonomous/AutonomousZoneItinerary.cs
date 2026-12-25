@@ -748,20 +748,21 @@ namespace DOL.GS
             // dungeons retain the existing bounded partial continuation.
             if (zone?.ZoneRegion?.ID == AutonomousDarknessFallsPolicy.RegionId)
                 return AutonomousDarknessFallsNavigation.HasStrictSegment(nav, zone, start, end);
+            // daoc-divided-linux (B3): a long proof is one wide Detour search that reads hundreds of navmesh tiles (the probe:
+            // 2-5% of the queries, 80-90% of the query time). The zone road graph answers it from proven short legs instead.
+            // Only a found route counts here; otherwise the direct check below runs exactly as before.
+            // Keep planning (RvrPlanningNavigation) asks here too: it used to return before this and searched the mesh every time.
+            int roadsFirst = RoadFirstProperties.ROADS_FIRST_DISTANCE;
+            if (roadsFirst > 0 && zone != null && nav is LocalPathfindingMgr or RvrPlanningNavigation && Vector3.DistanceSquared(start, end) >= (long)roadsFirst * roadsFirst &&
+                (AutonomousTravelNetwork.TryRoute(nav, zone, start, end, out _) ||
+                 AutonomousZoneRoads.TryRoute(nav, zone, start, end, out _)))
+                return true;
             // Opt-in memoization/yielding for keep planning ONLY. Every other
             // caller and the ordinary PvE corridor cache retain their behavior.
             if (nav is RvrPlanningNavigation work)
                 return work.CompleteCorridor(zone, start, end, () => CalculateCompleteCorridor(nav, zone, start, end));
             if (nav is not LocalPathfindingMgr || zone == null)
                 return HasDirectCorridor(nav, zone, start, end);
-            // daoc-divided-linux (B3): a long proof is one wide Detour search that reads hundreds of navmesh tiles (the probe:
-            // 2-5% of the queries, 80-90% of the query time). The zone road graph answers it from proven short legs instead.
-            // Only a found route counts here; otherwise the direct check below runs exactly as before.
-            int roadsFirst = RoadFirstProperties.ROADS_FIRST_DISTANCE;
-            if (roadsFirst > 0 && Vector3.DistanceSquared(start, end) >= (long)roadsFirst * roadsFirst &&
-                (AutonomousTravelNetwork.TryRoute(nav, zone, start, end, out _) ||
-                 AutonomousZoneRoads.TryRoute(nav, zone, start, end, out _)))
-                return true;
             // Detour's search can stop at a dead end on a long walk that first leads away from the
             // goal; the zone road graph (proven short legs) then still finds the real route, and the
             // bot mover follows the same roads (Pathfinder).
@@ -782,7 +783,9 @@ namespace DOL.GS
             if (cache == null || !cache.TryGet(key, out answer))
             {
                 answer = CalculateCompleteCorridor(nav, zone, start, end, work, key);
-                if (cache != null && NavigationGeometryRevision.Read(zone) == key.Revision) cache.Store(key, answer);
+                // A refused search (a bot, far apart) says nothing about the map: others must not read it from the shared cache.
+                bool refused = !answer && LocalPathfindingMgr.LastSearchRefused;
+                if (cache != null && !refused && NavigationGeometryRevision.Read(zone) == key.Revision) cache.Store(key, answer);
             }
             work?.Remember(zone, key, false, answer);
             return answer;

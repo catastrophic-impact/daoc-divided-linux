@@ -334,29 +334,31 @@ namespace DOL.GS
 
         private static long _lastCollect;
 
-        private static long _heapAfterCollect;
+        private static long _heapLow;
         private const long CollectGrowthMegabytes = 400;
 
-        /// <summary>A forced full collect stops the server for over a second, so it is only worth it once the heap has really grown.</summary>
-        public static bool WorthCollecting(long heapMegabytes, long heapAfterLastCollect) =>
-            heapMegabytes >= heapAfterLastCollect + CollectGrowthMegabytes;
+        /// <summary>A collect is only worth asking for once the heap has really grown above its lowest recent size.</summary>
+        public static bool WorthCollecting(long heapMegabytes, long lowestSinceLastCollect) =>
+            heapMegabytes >= lowestSinceLastCollect + CollectGrowthMegabytes;
 
-        /// <summary>Freed monsters leave garbage the runtime may keep for a long time: collect (at most once a minute) when the heap has grown, so the memory comes back.</summary>
+        /// <summary>
+        /// Freed monsters leave garbage the runtime may keep for a long time, so ask for a full collect (at most once a minute)
+        /// when the heap has grown. It runs in the background and does not compact: the forced compacting collect used before
+        /// stopped the whole server for up to 2 s, and was the cause of every long collection pause in the test logs.
+        /// </summary>
         private static void CollectAfterFree()
         {
+            long heap = GC.GetTotalMemory(false) >> 20;
+            if (heap < Interlocked.Read(ref _heapLow))
+                Interlocked.Exchange(ref _heapLow, heap);
             long now = Environment.TickCount64;
-            if (now - Interlocked.Read(ref _lastCollect) < 60_000)
-                return;
-            long before = GC.GetTotalMemory(false) >> 20;
-            if (!WorthCollecting(before, Interlocked.Read(ref _heapAfterCollect)))
+            if (now - Interlocked.Read(ref _lastCollect) < 60_000 || !WorthCollecting(heap, Interlocked.Read(ref _heapLow)))
                 return;
             Interlocked.Exchange(ref _lastCollect, now);
-            System.Runtime.GCSettings.LargeObjectHeapCompactionMode = System.Runtime.GCLargeObjectHeapCompactionMode.CompactOnce;
-            GC.Collect(2, GCCollectionMode.Forced, true, true);
-            long after = GC.GetTotalMemory(false) >> 20;
-            Interlocked.Exchange(ref _heapAfterCollect, after);
+            Interlocked.Exchange(ref _heapLow, heap);
+            GC.Collect(2, GCCollectionMode.Forced, blocking: false);
             if (Log.IsInfoEnabled)
-                Log.Info($"LAZY_GC heap {before} -> {after} MB");
+                Log.Info($"LAZY_GC background collect at heap {heap} MB");
         }
 
         private void LogFreed(int areas, int mobs)

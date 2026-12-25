@@ -4,7 +4,10 @@ Per zone: town teleporters and their arrival points, stable masters and horse-ri
 crossings (navmesh/seams.json), keeps, and camps (groups of monsters). Also lists the horse rides and
 teleport arrivals, which the network uses as fixed links. UT_TravelNetworkBuild draws the paths.
 
-python travelstops.py <db> <navdir> <out.json> <zone ids, comma separated>
+python travelstops.py <db> <navdir> <out.json> <zone ids, comma separated> [camp-points.txt]
+
+With a server's data/camp-points.txt the camps are the ones its bots can pick (for the zones it lists); without it,
+camps are guessed from the database.
 """
 import json, os, sqlite3, sys
 from collections import defaultdict
@@ -80,6 +83,20 @@ def main():
                     x, y = (line + inward, along) if vertical else (along, line + inward)
                     add("seam", f"to zone {border['to']}", int(region), x, y, height)
 
+    # Ways into a zone that has no teleporter or border crossing (dungeons).
+    for target, region, x, y, z in con.execute("select Id, TargetRegion, TargetX, TargetY, TargetZ from ZonePoint where TargetX>0"):
+        add("entrance", f"zone point {target}", region, x, y, z)
+
+    bot_camps = defaultdict(set)  # zone -> the walkable points of the camps the server's bots know
+    if len(sys.argv) > 5:
+        for line in open(sys.argv[5]):
+            f = line.split()
+            if len(f) == 8 and f[0] == "a" and int(f[1]) in wanted:
+                bot_camps[int(f[1])].add(tuple(round(float(v)) for v in f[5:8]))
+    for zone, points in bot_camps.items():
+        for x, y, z in sorted(points):
+            stops[zone].append({"kind": "camp", "name": "camp", "x": x, "y": y, "z": z})
+
     camps = defaultdict(list)
     for name, region, x, y, z in con.execute("select Name, Region, X, Y, Z from Mob where Realm=0 and Level>0"):
         camps[(region, x // CAMP_CELL, y // CAMP_CELL)].append((name, x, y, z))
@@ -89,7 +106,8 @@ def main():
         cx = sum(m[1] for m in mobs) / len(mobs)
         cy = sum(m[2] for m in mobs) / len(mobs)
         name, x, y, z = min(mobs, key=lambda m: (m[1] - cx) ** 2 + (m[2] - cy) ** 2)  # a real floor spot
-        add("camp", name, region, x, y, z)
+        if zone_of(region, x, y) not in bot_camps:
+            add("camp", name, region, x, y, z)
 
     result = {"version": 1, "rides": rides,
               "zones": {str(z): {**zones[z], "stops": stops[z]} for z in wanted}}

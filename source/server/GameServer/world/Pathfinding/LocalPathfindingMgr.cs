@@ -3,6 +3,7 @@ using System.Buffers;
 using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.IO;
+using System.Linq;
 using System.Numerics;
 using System.Reflection;
 using System.Runtime.InteropServices;
@@ -215,6 +216,10 @@ namespace DOL.GS
 
         [LibraryImport("lib/Detour")]
         [UnmanagedCallConv(CallConvs = [typeof(System.Runtime.CompilerServices.CallConvCdecl)])]
+        private static partial int SetNavMeshKeepWhole(IntPtr meshPtr, [MarshalAs(UnmanagedType.I1)] bool keep);
+
+        [LibraryImport("lib/Detour")]
+        [UnmanagedCallConv(CallConvs = [typeof(System.Runtime.CompilerServices.CallConvCdecl)])]
         [return: MarshalAs(UnmanagedType.Bool)]
         private static partial bool GetNavStreamStats(IntPtr meshPtr, Span<long> stats);
 
@@ -362,6 +367,7 @@ namespace DOL.GS
             if (NavmeshProperties.NAVMESH_TILE_STREAMING)
             {
                 _sweeper = new Timer(static _ => SweepIdle(), null, SweepIntervalMs, SweepIntervalMs);
+                _wholeZones = new Timer(static _ => KeepPlayerZonesWhole(), null, WholeZoneCheckMs, Timeout.Infinite);
 
                 if (log.IsInfoEnabled)
                     log.Info($"Navmesh tile streaming is on: {_meshes.Count} zones indexed; an unused tile is freed after {Math.Max(30, NavmeshProperties.NAVMESH_TILE_IDLE_SECONDS)} seconds.");
@@ -625,6 +631,119 @@ namespace DOL.GS
             }
         }
 
+        /// <summary>How close to a zone a player must be for it to be read whole: it is ready before they cross the border.</summary>
+        public const int WholeZoneMargin = 8_192;
+        // A zone stays whole this long after the last player left, so walking along a border does not reload it.
+        private const long WholeZoneLingerMs = 120_000;
+        private const int WholeZoneCheckMs = 3_000;
+        private static Timer _wholeZones;
+        private static readonly int NavSlowMilliseconds = int.TryParse(Environment.GetEnvironmentVariable("DAOC_NAV_SLOW_MS"), out int slow) ? slow : 200;
+        private static readonly Dictionary<ushort, long> _wholeSince = new(); // zone -> last time a player was near; one check at a time
+
+        /// <summary>The points that decide which zones are near a position: itself and eight around it. Pure.</summary>
+        public static IEnumerable<(int X, int Y)> WholeZoneProbes(int x, int y)
+        {
+            for (int dx = -1; dx <= 1; dx++)
+                for (int dy = -1; dy <= 1; dy++)
+                    yield return (x + dx * WholeZoneMargin, y + dy * WholeZoneMargin);
+        }
+
+        // Player positions are read on the game thread; the map files are read on a pool thread.
+        private static void KeepPlayerZonesWhole()
+        {
+            NpcService.Instance.Post(static _ =>
+            {
+                HashSet<ushort> near = ZonesNearPlayers();
+                ThreadPool.QueueUserWorkItem(static zones => ApplyWholeZones((HashSet<ushort>)zones), near);
+            }, 0);
+        }
+
+        private static HashSet<ushort> ZonesNearPlayers()
+        {
+            var near = new HashSet<ushort>();
+
+            if (!NavmeshProperties.NAVMESH_WHOLE_ZONES_NEAR_PLAYERS)
+                return near;
+
+            foreach (GamePlayer player in ClientService.Instance.GetPlayers())
+            {
+                Region region = player.CurrentRegion;
+
+                if (region == null)
+                    continue;
+
+                foreach ((int x, int y) in WholeZoneProbes(player.X, player.Y))
+                {
+                    if (region.GetZone(x, y) is { } zone)
+                        near.Add(zone.ID);
+                }
+            }
+
+            // For measuring without a client: zone ids to treat as if a player were there.
+            foreach (string id in (Environment.GetEnvironmentVariable("DAOC_NAV_WHOLE_ZONES") ?? "").Split(',', StringSplitOptions.RemoveEmptyEntries))
+            {
+                if (ushort.TryParse(id, out ushort forced))
+                    near.Add(forced);
+            }
+
+            return near;
+        }
+
+        private static void ApplyWholeZones(HashSet<ushort> near)
+        {
+            try
+            {
+                long now = Environment.TickCount64;
+
+                foreach (ushort id in near)
+                {
+                    bool already = _wholeSince.ContainsKey(id);
+                    _wholeSince[id] = now;
+
+                    if (!already)
+                        SetWhole(id, true);
+                }
+
+                foreach (ushort id in _wholeSince.Where(p => now - p.Value >= WholeZoneLingerMs).Select(p => p.Key).ToArray())
+                {
+                    _wholeSince.Remove(id);
+                    SetWhole(id, false);
+                }
+            }
+            catch (Exception e)
+            {
+                if (log.IsErrorEnabled)
+                    log.Error("Keeping player zones whole failed", e);
+            }
+            finally
+            {
+                // The next check is only set once this one is done, so two never run at once.
+                try { _wholeZones?.Change(WholeZoneCheckMs, Timeout.Infinite); }
+                catch (ObjectDisposedException) { }
+            }
+        }
+
+        private static void SetWhole(ushort id, bool keep)
+        {
+            if (!TryAcquire(WorldMgr.GetZone(id), out ZoneMesh mesh))
+                return;
+
+            try
+            {
+                long started = Environment.TickCount64;
+                int read = SetNavMeshKeepWhole(mesh.Ptr, keep);
+
+                if (log.IsInfoEnabled)
+                    log.Info(keep
+                        ? $"NAV_WHOLE zone {id} kept whole for a nearby player ({read} tiles read in {Environment.TickCount64 - started} ms)"
+                        : $"NAV_WHOLE zone {id} released");
+            }
+            finally
+            {
+                Release(mesh);
+            }
+        }
+
         /// <summary>Tile streaming: frees tiles nobody has queried for navmesh_tile_idle_seconds, zone by zone.</summary>
         private static void SweepIdleTiles()
         {
@@ -678,6 +797,9 @@ namespace DOL.GS
         {
             _sweeper?.Dispose();
             _sweeper = null;
+            _wholeZones?.Dispose();
+            _wholeZones = null;
+            _wholeSince.Clear();
 
             foreach (ushort zoneId in _queryPools.Keys)
                 if (_queryPools.TryRemove(zoneId, out ZoneQueries queries))
@@ -792,8 +914,44 @@ namespace DOL.GS
             }
         }
 
+        [LibraryImport("lib/Detour")]
+        [UnmanagedCallConv(CallConvs = [typeof(System.Runtime.CompilerServices.CallConvCdecl)])]
+        private static partial void SetPathSearchLimit(int maxNodes, int maxPad);
+
+        /// <summary>Test and measurement tools only: this limit instead of the one for whoever is asking.</summary>
+        public static (int Nodes, int Pad)? SearchLimitOverride;
+
+        /// <summary>
+        /// The one limit on how much a search may cost, here because every path search goes through this class.
+        /// Bots are limited during their own turns; monsters, and the server's own startup checks (whose answers are
+        /// kept), are not. A search that hits the limit answers "partial".
+        /// </summary>
+        private static (int Nodes, int Pad) SearchLimit() => SearchLimitOverride ??
+            (NavQueryProfile.Actor is GameBot
+                ? (NavmeshProperties.NAVMESH_BOT_SEARCH_NODES, NavmeshProperties.NAVMESH_BOT_SEARCH_PAD) : (0, 0));
+
+        /// <summary>True on this thread when the last search asked for was refused, not run: its "no way" is not a fact about the map.</summary>
+        [ThreadStatic] public static bool LastSearchRefused;
+
+        /// <summary>The rule that keeps bots from searching a long way: they follow the travel network there. Pure.</summary>
+        public static bool RefusesLongSearch(bool bot, double distance, int limit, bool zoneHasNetwork, bool networkStretch,
+            bool ordinaryFilters) =>
+            bot && limit > 0 && distance >= limit && zoneHasNetwork && !networkStretch && ordinaryFilters;
+
         public override PathfindingResult GetPathStraight(Zone zone, Vector3 start, Vector3 end, EDtPolyFlags[] filters, Span<WrappedPathfindingNode> destination)
         {
+            // Door detours keep their own filters and still search; Darkness Falls has its own strict navigation.
+            double apart = Vector3.Distance(start, end);
+            LastSearchRefused = NavQueryProfile.Actor is GameBot && apart >= NavmeshProperties.NAVMESH_BOT_LONG_SEARCH &&
+                RefusesLongSearch(true, apart, NavmeshProperties.NAVMESH_BOT_LONG_SEARCH,
+                    zone.ZoneRegion?.ID != AutonomousDarknessFallsPolicy.RegionId && AutonomousTravelNetwork.Covers(zone),
+                    AutonomousTravelNetwork.IsStretch(zone, start, end), ReferenceEquals(filters, DefaultFilters));
+            if (LastSearchRefused)
+            {
+                if (PathProbe.Enabled) SearchLedger.Refuse();
+                return new(PathfindingStatus.NoPathFound, 0);
+            }
+
             long probeStart = PathProbe.Enabled ? System.Diagnostics.Stopwatch.GetTimestamp() : 0; // daoc-divided-linux: PathProbe
             using QueryLease lease = RentQuery(zone);
             long probeRent = PathProbe.Enabled ? System.Diagnostics.Stopwatch.GetTimestamp() - probeStart : 0;
@@ -823,6 +981,8 @@ namespace DOL.GS
                 Span<float> buffer = rentedBuffer.AsSpan(0, MAX_POLY * 3);
                 Span<EDtPolyFlags> flags = rentedFlags.AsSpan(0, MAX_POLY);
 
+                (int limitNodes, int limitPad) = SearchLimit();
+                SetPathSearchLimit(limitNodes, limitPad);
                 long profiled = NavQueryProfile.Start();
                 EDtStatus status = PathStraight(query, startFloats, endFloats, _defaultHalfExtents, filters, options, out int numNodes, buffer, flags);
                 NavQueryProfile.Stop(NavQueryProfile.Kind.PathStraight, profiled);
@@ -835,6 +995,10 @@ namespace DOL.GS
                         Span<long> st = stackalloc long[5];
                         if (GetNavStreamStats(lease.MeshPtr, st)) after = st[1];
                     }
+                    if (queryTicks > System.Diagnostics.Stopwatch.Frequency * NavSlowMilliseconds / 1000 && log.IsInfoEnabled) // NAV_SLOW: which zone a slow search is in
+                        log.Info($"NAV_SLOW zone={zone.ID} region={zone.ZoneRegion?.ID} ms={queryTicks * 1000 / System.Diagnostics.Stopwatch.Frequency} tilesRead={after - probeTiles} straight={(int)Vector3.Distance(start, end)} {NavQueryProfile.DescribeAsker()}");
+                    SearchLedger.Record(Vector3.Distance(start, end), after - probeTiles, queryTicks * 1000.0 / System.Diagnostics.Stopwatch.Frequency,
+                        (status & EDtStatus.DT_SUCCESS) == 0 || (status & EDtStatus.DT_PARTIAL_RESULT) != 0, limitNodes > 0 || limitPad > 0);
                     PathProbe.Record(zone.ID, start, end, probeRent, queryTicks, after - probeTiles, (status & EDtStatus.DT_SUCCESS) == 0,
                         (status & EDtStatus.DT_PARTIAL_RESULT) != 0);
                 }

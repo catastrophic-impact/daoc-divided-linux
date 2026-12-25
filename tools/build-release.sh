@@ -110,6 +110,9 @@ mkdir -p "$OUT/navmesh"
 cp -r "$DATA"/navmesh/. "$OUT/navmesh/"
 cp "$REPO/deploy/travel.json" "$OUT/navmesh/"   # daoc-divided-linux: bot travel network (UT_TravelNetworkBuild)
 
+# NO_TARBALL=1: test builds skip packing the download (several minutes).
+if [ -n "${NO_TARBALL:-}" ]; then echo "== Done (no tarball): $OUT"; exit 0; fi
+
 tarball="$DIST/daoc-divided-$VERSION-linux-x64.tar.gz"
 tar -C "$DIST" "${KEEP[@]/#/--exclude=daoc-divided/}" -czf "$tarball" daoc-divided
 # Keep only the newest tarball: each build is ~1 GB and they pile up in dist/.

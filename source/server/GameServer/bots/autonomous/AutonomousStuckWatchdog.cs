@@ -791,6 +791,8 @@ public static class AutonomousStuckWatchdog
         return true;
     }
 
+    private const string NoMapReason = "no map for";
+
     private static bool TryDescribeInvalidPosition(GameBot bot, out string reason)
     {
         reason = string.Empty;
@@ -808,8 +810,18 @@ public static class AutonomousStuckWatchdog
             return true;
         }
 
-        if (!PathfindingProvider.Instance.IsAvailable || !PathfindingProvider.Instance.HasNavmesh(zone))
+        if (!PathfindingProvider.Instance.IsAvailable)
             return false;
+
+        // daoc-divided-linux: no map here (catacombs and the like), so a bot on its own can never walk out; with a
+        // player it follows the player.
+        if (!PathfindingProvider.Instance.HasNavmesh(zone))
+        {
+            if (HasHumanCompany(bot)) return false;
+            reason = $"{NoMapReason} {zone.Description}";
+            Log.Warn($"RECALL_NO_MAP bot=\"{bot.Name}\" region={bot.CurrentRegionID} zone=\"{zone.Description}\" at={bot.X},{bot.Y},{bot.Z}");
+            return true;
+        }
 
         Vector3 snapped = new(bot.X, bot.Y, bot.Z);
         if (!PathfindingProvider.Instance.TrySnapToMesh(zone, ref snapped, PositionSnapRange))

@@ -359,7 +359,8 @@ public static class AutonomousBotRealmGuilds
                 Interlocked.Exchange(ref _followUpRequested, 1);
             }
         }
-        if (guilds.Count == 0)
+        // Nobody to place (every bot just deleted): TargetSizes then returns no sizes at all.
+        if (guilds.Count == 0 || memberTarget <= 0 && !Members.Values.Any(m => guilds.Any(g => g.GuildId == m.GuildId)))
             return;
 
         var realmGuildIds = guilds.Select(info => info.GuildId).ToHashSet(StringComparer.Ordinal);

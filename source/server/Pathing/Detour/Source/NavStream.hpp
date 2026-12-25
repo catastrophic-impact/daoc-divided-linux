@@ -27,6 +27,7 @@ struct NavStream
 	std::atomic<long> loadedCount{0};
 	std::atomic<long> loadedBytes{0};
 	std::atomic<long> loads{0}, unloads{0};
+	std::atomic<bool> keepWhole{false};                // the sweep leaves every tile (a player is in the zone)
 	dtNavMesh* mesh = nullptr;
 	int fd = -1; // read-only descriptor for pread, closed with the stream
 	NavStream() = default;

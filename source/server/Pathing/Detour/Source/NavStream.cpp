@@ -226,6 +226,7 @@ DLLEXPORT int SweepNavMeshTiles(dtNavMesh* mesh, int maxIdleSeconds)
 	{
 	std::unique_lock<std::shared_mutex> u(s->lock);
 	const int64_t now = NowSeconds();
+	if (s->keepWhole.load()) return 0;
 	for (size_t i = 0; i < s->tiles.size(); i++)
 	{
 		if (!s->loaded[i].load() || s->pinned[i]) continue;
@@ -242,6 +243,30 @@ DLLEXPORT int SweepNavMeshTiles(dtNavMesh* mesh, int maxIdleSeconds)
 	if (freed > 0) malloc_trim(0);
 #endif
 	return freed;
+}
+
+// Whole zone on or off. On reads every missing tile now, a few at a time so queries are not held up; off lets the
+// sweep free them again once they are idle. Returns how many tiles were read. Call it off the game thread.
+DLLEXPORT int SetNavMeshKeepWhole(dtNavMesh* mesh, bool keep)
+{
+	NavStream* s = NavStreamFor(mesh);
+	if (!s) return 0;
+	s->keepWhole.store(keep);
+	if (!keep) return 0;
+	const long before = s->loads.load();
+	const size_t batch = 32;
+	for (size_t from = 0; from < s->tiles.size(); from += batch)
+	{
+		std::vector<int> missing;
+		for (size_t i = from; i < s->tiles.size() && i < from + batch; i++)
+			if (!s->loaded[i].load(std::memory_order_acquire)) missing.push_back((int)i);
+		if (missing.empty()) continue;
+		std::vector<Pending> pend;
+		ReadTiles(s, missing, pend);
+		std::unique_lock<std::shared_mutex> u(s->lock);
+		AddTiles(s, pend);
+	}
+	return (int)(s->loads.load() - before);
 }
 
 // Stats for logs and tests: out[0]=tiles in file, [1]=loaded, [2]=loaded bytes, [3]=loads so far, [4]=unloads so far. False if not streaming.

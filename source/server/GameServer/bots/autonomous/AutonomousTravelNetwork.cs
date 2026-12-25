@@ -31,6 +31,7 @@ public static class AutonomousTravelNetwork
     {
         public readonly Vector3[] Points;
         private readonly int[][] _next;
+        private readonly Dictionary<Vector3, int> _index;
 
         public Graph(IEnumerable<Vector3[]> paths)
         {
@@ -55,7 +56,12 @@ public static class AutonomousTravelNetwork
                 }
             Points = points.ToArray();
             _next = next.Select(set => set.ToArray()).ToArray();
+            _index = index;
         }
+
+        /// <summary>True when the two points are waypoints joined by one stretch of the network.</summary>
+        public bool Linked(Vector3 a, Vector3 b) =>
+            _index.TryGetValue(a, out int from) && _index.TryGetValue(b, out int to) && Array.IndexOf(_next[from], to) >= 0;
 
         /// <summary>One graph of several zones: their own links, plus a link wherever two zones' waypoints come close (a border).</summary>
         public static Graph Join(IReadOnlyList<Graph> zones, float seamDistance, float seamHeight)
@@ -176,6 +182,9 @@ public static class AutonomousTravelNetwork
 
     public static IReadOnlyDictionary<ushort, Graph> Zones => _data.Value;
 
+    public static bool IsStretch(Zone zone, Vector3 start, Vector3 end) =>
+        zone != null && _data.Value.TryGetValue(zone.ID, out Graph graph) && graph.Linked(start, end);
+
     public static bool Covers(Zone zone) => zone != null && _data.Value.ContainsKey(zone.ID);
 
     /// <summary>The waypoints to walk through from start to end inside one zone.</summary>
@@ -189,7 +198,8 @@ public static class AutonomousTravelNetwork
         if (Routes.TryGetValue(key, out var known) && now < known.Until) return (via = known.Via) != null;
         List<int> entries = Proven(nav, zone, graph, start, true);
         List<int> exits = entries.Count == 0 ? entries : Proven(nav, zone, graph, end, false);
-        if (exits.Count > 0) via = graph.Solve(start, entries, end, exits, variant);
+        // Where bots may not search the whole way there is nothing to prefer over a long network way.
+        if (exits.Count > 0) via = graph.Solve(start, entries, end, exits, variant, NavmeshProperties.NAVMESH_BOT_LONG_SEARCH == 0);
         if (Routes.Count > RouteMemoryCapacity) Routes.Clear();
         Routes[key] = (via, now + RouteMemoryMilliseconds);
         return via != null;
@@ -206,6 +216,46 @@ public static class AutonomousTravelNetwork
             if (proven.Count == 2) break;
         }
         return proven;
+    }
+
+    // Camps whose point no walk ends at (travel.json "campFixes", written by UT_TravelNetworkBuild's repair step):
+    // moved to where the walk does end, or dropped when that is too far off.
+    private const float CampFixMatch = 64;
+    private static readonly Lazy<Dictionary<ushort, (Vector3 At, Vector3? To)[]>> CampFixes = new(() => LoadCampFixes(FilePath));
+
+    /// <summary>False when bots must not use this camp; otherwise the point is replaced if it has a fix.</summary>
+    public static bool TryFixCamp(ushort zone, ref Vector3 point) =>
+        !CampFixes.Value.TryGetValue(zone, out var fixes) || ApplyCampFix(fixes, ref point);
+
+    public static bool ApplyCampFix(IEnumerable<(Vector3 At, Vector3? To)> fixes, ref Vector3 point)
+    {
+        foreach (var (at, to) in fixes)
+        {
+            if (Vector3.DistanceSquared(at, point) > CampFixMatch * CampFixMatch) continue;
+            if (to is not Vector3 moved) return false;
+            point = moved;
+            return true;
+        }
+        return true;
+    }
+
+    public static Dictionary<ushort, (Vector3 At, Vector3? To)[]> LoadCampFixes(string path)
+    {
+        try
+        {
+            if (!File.Exists(path)) return new();
+            using JsonDocument document = JsonDocument.Parse(File.ReadAllText(path));
+            if (!document.RootElement.TryGetProperty("campFixes", out JsonElement all)) return new();
+            static Vector3 Point(JsonElement v) => new(v[0].GetSingle(), v[1].GetSingle(), v[2].GetSingle());
+            return all.EnumerateObject().ToDictionary(z => ushort.Parse(z.Name), z => z.Value.EnumerateArray()
+                .Select(f => (Point(f.GetProperty("at")),
+                    f.GetProperty("to").ValueKind == JsonValueKind.Null ? (Vector3?)null : Point(f.GetProperty("to")))).ToArray());
+        }
+        catch (Exception exception)
+        {
+            DOL.Logging.LoggerManager.Create(typeof(AutonomousTravelNetwork)).Warn("Camp fixes in navmesh/travel.json could not be read", exception);
+            return new();
+        }
     }
 
     public static Dictionary<ushort, Graph> Load(string path)

@@ -326,6 +326,16 @@ namespace DOL.GS
             return new Spot(current.Region, current.X + (int)dx, current.Y + (int)dy);
         }
 
+        /// <summary>"playerDistance=N" to the nearest player (or pretended one) in the region, for diagnostics.</summary>
+        public static string DescribePlayerDistance(int region, int x, int y)
+        {
+            double best = double.MaxValue;
+            foreach (Spot player in _players)
+                if (player.Region == region)
+                    best = Math.Min(best, Math.Sqrt((double)(player.X - x) * (player.X - x) + (double)(player.Y - y) * (player.Y - y)));
+            return best == double.MaxValue ? "playerDistance=none-in-region" : $"playerDistance={best:F0}";
+        }
+
         private static void Tick(object state)
         {
             try
@@ -348,6 +358,10 @@ namespace DOL.GS
                             list.Add(ahead);
                     }
                 _lastSeen = seen;
+                // For measuring without a client: "region,x,y" where a player is pretended to stand.
+                if (Environment.GetEnvironmentVariable("DAOC_LOD_FAKE_PLAYER")?.Split(',') is { Length: 3 } fake &&
+                    int.TryParse(fake[0], out int fakeRegion) && int.TryParse(fake[1], out int fakeX) && int.TryParse(fake[2], out int fakeY))
+                    list.Add(new Spot((ushort)fakeRegion, fakeX, fakeY));
                 _players = list.ToArray();
             }
             catch (Exception exception)

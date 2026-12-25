@@ -1,6 +1,11 @@
 CHANGES (short tldr, newest first)
 
 2026-12-24
+- Travel network rebuilt from the camps bots actually use: 98 zones, 99.7% of hunting camps reachable.
+- Bots no longer run long path searches in zones with a travel network; they follow it (navmesh_bot_long_search_distance, default 6000).
+- Fewer stalls: when a bot's route check finds no way, the server no longer loads most of the zone's map looking further (navmesh_bot_search_pad, default 8).
+- Diagnostics: probe runs (DAOC_PATHPROBE=1) now total every path search by who asked, and tools/search_report.py shows which ones cost too much.
+- Fewer freezes: the memory cleanup after removing idle monsters now runs in the background without compacting. It stopped the whole server for up to 2 seconds and caused every long memory pause seen in our test logs.
 - Simulated far bots now walk the travel network, across zone borders, instead of straight lines, without loading any navmesh. Battleground bots roam their battleground instead of standing still, and go back in after being released outside. The four battlegrounds have a travel network too, which awake bots also use for long walks there.
 - Bot travel: when a bot cannot reach a spot beside a zone crossing, the spots joined to it are no longer searched one by one (each search was the expensive kind; some bot turns took over a second).
 - Fewer freezes: monsters of sleeping areas are read for the camp list a slice per tick (was one 4 s step at start), and the forced memory cleanup after removing monsters runs only when memory has grown by 400 MB (it froze the server about 1.3 s every minute).
@@ -109,3 +114,7 @@ CHANGES (short tldr, newest first)
 - Level-50 gamebots can now wear real top-end items (level 50, quality 99, droppable, usable by their class: raid, epic and dungeon pieces) in place of the launcher's plain level-50 kit, more often with a high realm rank and by chance, so some bots are clearly better geared than others (bot_gear_tier_enabled). The copies cannot be traded.
 - A gamebot recruited into a player guild is now persistent: it is never recycled or renamed while it stays in that guild, and is disposable again once it leaves. A player guild may hold at most 25 gamebots (player_guild_bot_cap).
 - When one realm holds every relic, each of its players online at that moment gets 25% of the realm points from their current realm level to the next (all_relics_bonus_percent, 0 = off). Once per holding.
+- Bots no longer aim for camps they cannot walk to: paths added to the travel network, some camp spots moved to the nearest reachable ground (within 700 units), and 37 camps dropped.
+- Only the newest 3 world-update backups are kept; older ones are deleted after an update.
+- A bot on its own in a place with no map (such as catacombs) is now sent back to its realm capital within about 30 seconds, and the server log records it.
+- Fixed an error in bot guild upkeep when no bot was left to place.
