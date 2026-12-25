@@ -736,6 +736,8 @@ namespace DOL.GS
                     // goal the moment a party forms.
                 }
 
+                AutonomousBattlegroundParties.LeaveIfGone(bot); // daoc-divided-linux
+                if (!bot.IsStealthed && AutonomousBattlegroundParties.StaysHidden(bot)) bot.Stealth(true);
                 if (objectiveKind == eAutonomousObjectiveKind.RvR)
                     return ExecuteRvr(brain, bot);
 

@@ -45,9 +45,13 @@ namespace DOL.GS
 
             AbstractGameKeep central = GameServer.KeepManager.GetKeepsOfRegion(bracket.RegionId)
                 .FirstOrDefault(keep => !keep.IsPortalKeep); // starts neutral (realm none); taken from any realm
-            // daoc-divided-linux: the keep is only gone for when the realm's bots called it (else roam and hunt)
-            bool assault = central != null && central.Realm != bot.Realm &&
-                AutonomousBattlegroundKeepCall.Wants(bracket.RegionId, bot.Realm, central.InCombat);
+            // daoc-divided-linux: parties (solo to eight), and the keep only for the share of the realm that follows its stance
+            AutonomousBattlegroundParties.Join(bot, bracket);
+            AutonomousBattlegroundKeepCall.Stance stance = central == null ? default
+                : AutonomousBattlegroundKeepCall.StanceFor(bracket.RegionId, bot.Realm, central.Realm, central.InCombat);
+            bool follows = AutonomousBattlegroundKeepCall.Follows(AutonomousBattlegroundParties.KeyOf(bot), stance.Share);
+            bool assault = central != null && central.Realm != bot.Realm && follows &&
+                stance.Order == AutonomousBattlegroundKeepCall.Order.Attack;
             if (central != null)
             {
                 // Rebuilt only when the target changes (no per-turn allocation).
@@ -69,7 +73,7 @@ namespace DOL.GS
             bool tooFew = assault && AutonomousBattlegroundWave.TooFewForAssault(bot.Realm, bracket, central);
             _rvrIntent = assault && !tooFew ? AutonomousRvrEventLayer.Intent.AssaultKeep : AutonomousRvrEventLayer.Intent.Roam;
             if (tooFew)
-                return RoamBattleground(bot, bracket, central);
+                return FieldBattleground(brain, bot, bracket, central, default);
 
             if (assault)
             {
@@ -230,15 +234,84 @@ namespace DOL.GS
                 return true;
             }
 
-            // Own (or no) central keep: a third of the realm's bots hold its walls, the rest roam the field.
-            if (central != null && bot.DatabaseID % 3 == 0)
+            // Own central keep under attack: the share that answers holds its walls, the rest stay in the field.
+            if (central != null && central.Realm == bot.Realm && follows && stance.Order == AutonomousBattlegroundKeepCall.Order.Defend)
             {
                 if (bot.GetDistanceTo(new Point3D(central.X, central.Y, central.Z)) > 3500)
                     return TravelToDefensivePost(bot, central, new(central.X, central.Y, central.Z));
                 SetBattlegroundStatus(bot, bracket, $"Defending {central.Name}", "Holding the realm's central keep");
                 return HoldDefensiveKeepPost(bot, central);
             }
+            return FieldBattleground(brain, bot, bracket, central, follows ? stance : default);
+        }
+
+        private long _nextBattlegroundChoiceTick;
+        private bool _battlegroundGrinding;
+
+        /// <summary>Away from the keep: follow the party leader; a leader or solo bot grinds monsters or roams for enemies.</summary>
+        private bool FieldBattleground(BotBrain brain, GameBot bot, BattlegroundBrackets.Bracket bracket, AbstractGameKeep central,
+            AutonomousBattlegroundKeepCall.Stance stance)
+        {
+            bool backstab = stance.Order == AutonomousBattlegroundKeepCall.Order.Backstab && central != null &&
+                BattlegroundBrackets.BotArrival(bracket, stance.Against) != null;
+            if (bot.Group?.LivingLeader is GameBot leader && leader != bot && leader.IsAlive &&
+                leader.CurrentRegionID == bot.CurrentRegionID && AutonomousBattlegroundParties.IsParty(bot.Group))
+            {
+                if (leader.InCombat && leader.TargetObject is GameNPC prey && prey.IsAlive && IsExperienceMonster(prey) &&
+                    bot.IsWithinRadius(prey, 1_500))
+                    return PullInBattleground(brain, bot, bracket, prey);
+                if (!bot.IsWithinRadius(leader, 350))
+                    IssuePath(bot, new Vector3(leader.X + bot.ObjectID % 160 - 80, leader.Y + bot.ObjectID / 7 % 160 - 80, leader.Z),
+                        retargetWhileMoving: true);
+                else
+                {
+                    bot.StopMovingOnPath();
+                    bot.StopMoving();
+                }
+                SetBattlegroundStatus(bot, bracket, "Following the party", $"With {leader.Name}");
+                return true;
+            }
+
+            if (backstab)
+            {
+                GameLocation enemy = BattlegroundBrackets.BotArrival(bracket, stance.Against);
+                IssueVariedRvrPath(bot, BattlegroundRoamAnchorOutside(new(central.X, central.Y, central.Z), new(enemy.X, enemy.Y, enemy.Z)));
+                SetBattlegroundStatus(bot, bracket, "Hitting the attackers from behind",
+                    $"{GlobalConstants.RealmToName(stance.Against)} is going for {central.Name}");
+                return true;
+            }
+
+            long now = GameLoop.GameLoopTime;
+            if (now >= _nextBattlegroundChoiceTick)
+            {
+                _battlegroundGrinding = Random.Shared.Next(2) == 0;
+                _nextBattlegroundChoiceTick = now + Random.Shared.Next(3 * 60_000, 8 * 60_000);
+            }
+            if (_battlegroundGrinding && !bot.InCombat)
+            {
+                int hardest = bot.Group?.MemberCount >= 4 ? (int)ConColor.ORANGE : (int)ConColor.YELLOW;
+                GameNPC prey = bot.GetNPCsInRadius(2_000).Where(npc =>
+                    {
+                        if (!npc.IsAlive || !IsExperienceMonster(npc)) return false;
+                        int con = (int)ConLevels.GetConColor(bot.GetConLevel(npc));
+                        return con > (int)ConColor.GREY && con <= hardest && GameServer.ServerRules.IsAllowedToAttack(bot, npc, true);
+                    })
+                    .OrderBy(npc => bot.GetDistanceTo(npc)).FirstOrDefault();
+                if (prey != null)
+                    return PullInBattleground(brain, bot, bracket, prey);
+            }
             return RoamBattleground(bot, bracket, central);
+        }
+
+        private bool PullInBattleground(BotBrain brain, GameBot bot, BattlegroundBrackets.Bracket bracket, GameNPC prey)
+        {
+            bot.StopMovingOnPath();
+            bot.StopMoving();
+            bot.TargetObject = prey;
+            brain.AddToAggroList(prey, Math.Max(25, prey.EffectiveLevel * 10));
+            brain.FSM.SetCurrentState(eFSMStateType.AGGRO);
+            SetBattlegroundStatus(bot, bracket, "Grinding monsters", $"Fighting {prey.Name}", prey.Name);
+            return false;
         }
 
         /// <summary>

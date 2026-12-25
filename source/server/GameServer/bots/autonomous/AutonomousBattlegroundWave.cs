@@ -76,7 +76,8 @@ public static class AutonomousBattlegroundWave
                 int total = 0, levels = 0;
                 foreach (GameBot other in AutonomousBotRegistry.Snapshot())
                 {
-                    if (!other.IsAlive || other.Realm != realm || other.CurrentRegionID != bracket.RegionId) continue;
+                    if (!other.IsAlive || other.Realm != realm || other.CurrentRegionID != bracket.RegionId ||
+                        !AutonomousBattlegroundKeepCall.Attacks(other)) continue; // daoc-divided-linux
                     total++;
                     levels += other.Level;
                 }
@@ -268,7 +269,8 @@ public static class AutonomousBattlegroundWave
                 var keepPoint = new Point3D(central.X, central.Y, central.Z);
                 GameBot[] inside = AutonomousBotRegistry.Snapshot().Where(other => other.IsAlive &&
                     other.CurrentRegionID == bracket.RegionId).ToArray();
-                GameBot[] realmBots = inside.Where(other => other.Realm == bot.Realm).ToArray();
+                // daoc-divided-linux: the wave is made of the parties that follow the attack, not the whole realm
+                GameBot[] realmBots = inside.Where(other => other.Realm == bot.Realm && AutonomousBattlegroundKeepCall.Attacks(other)).ToArray();
                 wave.HolderNearKeep = central.Realm == eRealm.None ? 0
                     : inside.Count(other => other.Realm == central.Realm && other.IsWithinRadius(keepPoint, 2_500));
                 wave.Total = realmBots.Length;

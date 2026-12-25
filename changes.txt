@@ -144,3 +144,6 @@ CHANGES (short tldr, newest first)
 - Removed unused bot decision code left over from the old design.
 - Added an optional debug log (slow_turn_log_ms, off by default) that reports what made a bot turn slow.
 - Bots now work out where to stand at a gate, trainer or merchant over several turns, to avoid long freezes.
+- Battleground bots now form parties from solo to full eight, grind monsters or roam, and follow their party leader.
+- Keep attempts draw a random share of a realm; a random share defends, and the third realm sometimes joins the grab or hits the attackers from behind.
+- Stealthers alone or with other stealthers stay hidden on battlegrounds and frontiers.

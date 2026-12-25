@@ -315,7 +315,7 @@ public static partial class AutonomousBotGroupCoordinator
             }
 
             Group group = bot.Group;
-            if (group == null)
+            if (group == null || AutonomousBattlegroundParties.IsParty(group)) // daoc-divided-linux: not a task group
                 return null;
 
             GameBot[] members = BotMembers(group);
@@ -1850,6 +1850,8 @@ public static partial class AutonomousBotGroupCoordinator
 
     public static void OnMemberRemoved(Group group, GameLiving living)
     {
+        // daoc-divided-linux: a battleground party is no task group; leaving it keeps the bot's goal
+        if (AutonomousBattlegroundParties.IsParty(group)) return;
         if (living is GamePlayer player)
         {
             OnHostedPlayerRemoved(group, player);

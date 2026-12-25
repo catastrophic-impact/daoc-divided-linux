@@ -4011,12 +4011,14 @@ namespace DOL.AI.Brain
             // Idle is not a reason to hide (and slow travel). Stealth belongs to
             // the approach to a legal enemy player/bot, not random PvE pauses,
             // or to a companion hidden with its hidden player (CompanionStealth).
+            // daoc-divided-linux: stealthers alone or together stay hidden on battlegrounds and frontiers
+            if (AutonomousBattlegroundParties.StaysHidden(BotBody)) { if (!Body.IsStealthed) Body.Stealth(true); return; }
             if (Body.IsStealthed && !CompanionStealth.HoldsStealth(BotBody)) Body.Stealth(false);
         }
 
         private bool TryApproachAmbush(GameLiving target)
         {
-            if (!BotRvrAmbush.CanApproach(BotBody, target)) return false;
+            if (!BotRvrAmbush.CanApproach(BotBody, target) || AutonomousBattlegroundParties.InMixedGroup(BotBody)) return false; // daoc-divided-linux
             int range = Body.MeleeAttackRange;
             if (BotRangedCombat.IsDedicatedArcher((eCharacterClass)BotBody.CharacterClass.ID) &&
                 BotRangedCombat.CanUse(BotBody, BotBody.Inventory.GetItem(eInventorySlot.DistanceWeapon)))
