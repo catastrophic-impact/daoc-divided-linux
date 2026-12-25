@@ -1,0 +1,20 @@
+{
+ "Format": 1,
+ "Steps": [
+  {
+   "Version": "DDL-camp-sauvage-1",
+   "File": "camp-sauvage-1.json",
+   "Sha256": "8DFE9ACBC695F07B5756D203A435A97F42C5936B767EC7906063CCDB57536BDD"
+  },
+  {
+   "Version": "DDL-camp-svasud-1",
+   "File": "camp-svasud-1.json",
+   "Sha256": "05AE87ECDBF9C43FDEF726C39A94FE86A93351AA599D8D166B0F52558960F2FD"
+  },
+  {
+   "Version": "DDL-camp-druim-1",
+   "File": "camp-druim-1.json",
+   "Sha256": "639934B11B1EFFA77B2CDAF28DDD5D8A3C83AAFDC393CE2CA61F8F15F17097CC"
+  }
+ ]
+}

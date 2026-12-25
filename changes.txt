@@ -1,6 +1,7 @@
 CHANGES (short tldr, newest first)
 
 2026-12-25
+- The merchants outside Castle Sauvage, Svasud Faste and Druim Ligen stand in four small camps (war, supply, artisans, hunters) with tents, banners and campfires instead of in rows.
 - Competing proc buffs are ranked by the strength of what they trigger, not by spell ID number (an 11% haste proc could switch off a 25% one). Same fix as OpenDAoC.
 - From DividedRealms (development branch): bots get half-level spec points above 40; resting bots show as sitting; companion mez, stun and root order fixes; Battlemaster Throw Weapon hit roll; Market Explorer house realm and labels.
 - A player connection that hits a server error is disconnected and cleaned up instead of being left behind (same leak OpenDAoC fixed; written here).

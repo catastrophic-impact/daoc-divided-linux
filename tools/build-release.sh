@@ -87,6 +87,7 @@ echo "== Admin screen (bundled Python + Textual)"
 mkdir -p "$OUT/tui"
 cp "$REPO/tui/daoc_admin_tui.py" "$REPO/tui/client_tools.py" "$REPO/tui/client_patch.py" "$OUT/tui/"   # client_patch.py: daoc-divided-linux, the full client patch
 mkdir -p "$OUT/tui/classslots" "$OUT/tools"
+cp "$REPO"/deploy/world-updates/* "$OUT/world-updates/"   # our own steps (ours.json), after DividedRealms'
 cp "$REPO/tools/world_update.py" "$OUT/tools/"
 cp "$SRC/../tools/classslots/patch_class_slots.py" "$OUT/tui/classslots/"
 cp "$DATA/tools/connect-local1130.exe" "$OUT/tools/"

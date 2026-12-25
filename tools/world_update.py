@@ -166,6 +166,10 @@ def prepare(home, check_only=False, say=print):
     chain = json.loads(index.read_text(encoding="utf-8"))
     if chain.get("Format") != 1:
         raise UpdateError("This server does not know the world update list's format.")
+    # daoc-divided-linux: our own steps are listed apart (ours.json), so replacing DividedRealms' list keeps them; they run last.
+    ours = home / "world-updates" / "ours.json"
+    if ours.is_file():
+        chain = {**chain, "Steps": chain["Steps"] + json.loads(ours.read_text(encoding="utf-8"))["Steps"]}
     todo = pending_steps(database, chain)
     if check_only or not todo:
         return [s["Version"] for s in todo]

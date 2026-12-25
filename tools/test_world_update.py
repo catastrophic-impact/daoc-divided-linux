@@ -17,6 +17,7 @@ try:
     db = home / "data" / "opendaoc.sqlite3.db"
     shutil.copy2(clean, db)
     shutil.copytree(updates, home / "world-updates")
+    (home / "world-updates" / "ours.json").unlink(missing_ok=True)  # daoc-divided-linux steps are not part of DR's chain
 
     con = sqlite3.connect(db, isolation_level=None)
     q = w.q
