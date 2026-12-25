@@ -15,43 +15,6 @@ public interface ILivingServerRow
     DataObject CopyForSave();
 }
 
-/// <summary>What an autonomous gamebot remembers about one character it met (Living Server, docs/LIVING-SERVER.md).</summary>
-[DataTable(TableName = "offline_bot_memory")]
-public sealed class OfflineBotMemoryRecord : DataObject, ILivingServerRow
-{
-    public DataObject CopyForSave() => (OfflineBotMemoryRecord)MemberwiseClone();
-
-    [DataElement(AllowDbNull = false, Index = true)] public long BotId { get; set; }
-    [DataElement(AllowDbNull = false, Varchar = 64)] public string PlayerName { get; set; } = string.Empty;
-    [DataElement(AllowDbNull = false, Varchar = 32)] public string PlayerClass { get; set; } = string.Empty;
-    [DataElement(AllowDbNull = false)] public int PlayerRealm { get; set; }
-    [DataElement(AllowDbNull = false)] public int Grouped { get; set; }
-    [DataElement(AllowDbNull = false)] public int Rezzed { get; set; }
-    [DataElement(AllowDbNull = false)] public int Abused { get; set; }
-    [DataElement(AllowDbNull = false, Varchar = 16)] public string LastTopic { get; set; } = string.Empty;
-    [DataElement(AllowDbNull = false, Varchar = 64)] public string LastPlace { get; set; } = string.Empty;
-    [DataElement(AllowDbNull = false)] public string FirstMetUtc { get; set; } = string.Empty;
-    [DataElement(AllowDbNull = false)] public string LastSeenUtc { get; set; } = string.Empty;
-}
-
-/// <summary>An enemy who killed an autonomous gamebot, and how often (Living Server nemesis; the Herald's Most Wanted).</summary>
-[DataTable(TableName = "offline_bot_nemesis")]
-public sealed class OfflineBotNemesisRecord : DataObject, ILivingServerRow
-{
-    public DataObject CopyForSave() => (OfflineBotNemesisRecord)MemberwiseClone();
-
-    [DataElement(AllowDbNull = false, Index = true)] public long BotId { get; set; }
-    [DataElement(AllowDbNull = false, Varchar = 64)] public string KillerName { get; set; } = string.Empty;
-    [DataElement(AllowDbNull = false)] public int KillerRealm { get; set; }
-    [DataElement(AllowDbNull = false, Varchar = 32)] public string KillerClass { get; set; } = string.Empty;
-    [DataElement(AllowDbNull = false, Varchar = 32)] public string KillerRace { get; set; } = string.Empty;
-    [DataElement(AllowDbNull = false)] public bool KillerIsPlayer { get; set; }
-    [DataElement(AllowDbNull = false)] public int Kills { get; set; }
-    [DataElement(AllowDbNull = false)] public int Revenges { get; set; }
-    [DataElement(AllowDbNull = false, Varchar = 64)] public string LastPlace { get; set; } = string.Empty;
-    [DataElement(AllowDbNull = false)] public string LastUtc { get; set; } = string.Empty;
-}
-
 /// <summary>
 /// Rows of one Living Server table, cached in memory and written in batches off the game loop
 /// under the shared database write lock (the pattern of the bot guild memberships). A failed batch
@@ -73,7 +36,7 @@ public sealed class LivingServerTable<TKey, TRow> where TRow : DataObject, ILivi
     private readonly Func<IObjectDatabase> _database;
 
     /// <param name="database">The database to write to (tests pass their own; the server's by default).</param>
-    /// <param name="persist">False for a table that lives in memory only (what a bot remembers about a player, and its nemeses): nothing is
+    /// <param name="persist">False for a table that lives in memory only: nothing is
     /// written, and a restart forgets it.</param>
     public LivingServerTable(string name, Func<TRow, TKey> keyOf, IEqualityComparer<TKey> comparer = null, Func<IObjectDatabase> database = null,
         bool persist = true)

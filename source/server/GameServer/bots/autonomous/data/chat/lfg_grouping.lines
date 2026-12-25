@@ -2,7 +2,6 @@
 
 @kind lfg
 @topic lfg
-@who *
 @needs solo
 @levels 1-50
 lfg {level} {class}, pst
@@ -36,7 +35,6 @@ tank lfg, {level}, i hold aggro and complain about it
 
 @kind lfg
 @topic lfm
-@who *
 @needs in_group
 @levels 1-50
 lfm at {camp}, {count} spots open

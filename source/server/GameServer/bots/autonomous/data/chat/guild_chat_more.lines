@@ -9,7 +9,6 @@
 # ---------------- Hellos and checking in ----------------
 @kind guild
 @topic social
-@who *
 @invites ask_howareyou
 [hey|hi|hiya|heya] [guild|guildies|folks], [hows everyone doing|how is everybody|hows it going]?
 [so|ok] how is [the guild|everybody] [doing|holding up] [tonight|these days]?
@@ -44,24 +43,19 @@ the usual suspects are online i see
 @needs night
 the night shift reporting for duty
 @needs
-@who Socialite
 [hey hey|hello hello|well hello], [my favorite people are on|the gang is here|look who is around]
 missed this channel, its the best part of logging in
-@who NoLifer
 @needs night
 still here, of course, where else would i be
 @needs
-@who *
 @invites ask
 did i miss anything good in here?
 @invites chat
-@who Leveler
 hi all, quick hello and back to the grind
 
 # ---------------- Not long left for me ----------------
 @kind guild
 @topic social
-@who *
 @invites player_rl_late
 @needs night
 [eyes are getting heavy|i can barely keep my eyes open|yawning nonstop], [probably not much longer for me|might call it soon|one more hour tops]
@@ -90,7 +84,6 @@ on my lunch break, cant stay long
 # ---------------- Ribbing ----------------
 @kind guild
 @topic social
-@who *
 @invites joke
 [whoever|the person who] [pulled the whole room|trained that camp|ran off the ledge] last [night|week], [you know who you are|your secret is safe with me]
 [our tank|our puller|someone here] [still|probably still] owes me [a rez|five gold|a potion] from last time
@@ -119,14 +112,10 @@ for the record, i was not the one who ran into that room
 our guild chat is ninety percent jokes and ten percent pull timers
 heard someone in here tried to fight a guard once, not naming names
 the only thing faster than our puller is our puller running away
-@who Daredevil
 [purple con|big named|whole camp], [no problem|easy|why not], said the guild member we will miss
 called it a calculated risk, the guild called it a wipe
-@who Socialite
 you lot make even the slow nights fun, dont let it go to your heads
-@who Leveler
 [some of us|a few of us] are [leveling|grinding] while [the rest|others] [chat|gossip] all night, just saying
-@who NoLifer
 @needs night
 [the late crew|us night owls] [is|are] the real guild, the day people just visit
 @needs
@@ -134,7 +123,6 @@ you lot make even the slow nights fun, dont let it go to your heads
 # ---------------- Ribbing about leveling ----------------
 @kind guild
 @topic leveling
-@who *
 @invites joke
 [at this rate|the way i level] ill [hit|reach] the next level [some time next year|by spring|eventually]
 [our healers|the healers] level so fast because [nobody lets them solo|everyone wants them|we keep them busy]
@@ -152,7 +140,6 @@ someone here leveled three times this week and still asks for tips
 # ---------------- Real life: work ----------------
 @kind guild
 @topic social
-@who *
 @invites player_rl_work
 @needs !day
 finally home from work [and|,] [ready to relax|ready to unwind|glad to be here]
@@ -176,7 +163,6 @@ payday today, which means new armor tomorrow
 # ---------------- Real life: school ----------------
 @kind guild
 @topic social
-@who *
 @invites player_rl_school
 [got a|have a|another] [test|exam|quiz] tomorrow, [should be studying|studying between fights|notes are open next to the keyboard]
 [homework|this essay|my book report] can wait [one more hour|until after this level|a little longer], right?
@@ -198,7 +184,6 @@ dorm internet is slow but the company here makes up for it
 # ---------------- Real life: family and home ----------------
 @kind guild
 @topic social
-@who *
 @invites chat
 @needs !day
 [the kids are|the little ones are|my kids are] finally asleep, [time for some peace|the house is quiet|now i can play]
@@ -220,13 +205,11 @@ my mom called during a fight, i love her but the timing
 my kid drew a picture of my character, it has six legs
 my roommate keeps asking if i have seen the sun lately
 explained the guild to my parents, they think i joined a club, which is fair
-@who Socialite
 my partner says hi to the guild and asks who keeps making me laugh
 
 # ---------------- Real life: food and drink ----------------
 @kind guild
 @topic social
-@who *
 @invites player_rl_food
 [pizza|chinese food|takeout] [just showed up|is here|arrived], [best part of the night|eating and leveling|keyboard is in danger]
 [pasta|chili|soup|tacos] on the stove, [smells amazing|almost ready|nothing fancy but it works]
@@ -252,7 +235,6 @@ spilled my drink on the desk, the keyboard survived, my pride did not
 # ---------------- Real life: weather ----------------
 @kind guild
 @topic social
-@who *
 @invites player_rl_weather
 [pouring rain|storming|snowing like crazy] [here|outside], [perfect excuse to stay in|glad to be inside|good excuse to play]
 [power flickered|the lights flickered] [twice|again], [storm outside|thunder is loud] [, hope it holds|, fingers crossed|]
@@ -267,7 +249,6 @@ icy roads all week, so i am staying put
 # ---------------- Real life: sleep and late nights ----------------
 @kind guild
 @topic social
-@who *
 @invites player_rl_late
 @needs night
 [its almost|its nearly|its past] [two|three] am and [i am still here|im still at it|the guild is still going]
@@ -277,13 +258,11 @@ alarm goes off in five hours, this is fine
 @needs
 [running on|living on] [four hours|no] sleep [this week|again], [send help|send coffee|ill be fine]
 [tired|exhausted|so tired] but [this level|the guild|the company] is too good to log
-@who NoLifer
 sleep is for people who are not this close to a ding
 
 # ---------------- Real life: pets ----------------
 @kind guild
 @topic social
-@who *
 @invites player_rl_pet
 [my|the] [cat|dog] [keeps sitting on the keyboard|wants attention|just knocked my drink over]
 [the cat|my cat] is asleep on my [lap|mouse hand|notes], [cant move now|guess i live here now|typing one handed]
@@ -295,7 +274,6 @@ my cat watches the screen like she wants to join the group
 # ---------------- Real life: movies, books, tv ----------------
 @kind guild
 @topic social
-@who *
 @invites player_rl_media
 [saw|watched] a [great|really good] movie [last night|this weekend], [no spoilers|highly recommend it|still thinking about it]
 [reading|halfway through] a [great|really good] [fantasy|mystery] book, [cant put it down|almost as good as leveling]
@@ -306,7 +284,6 @@ finally watched that movie everyone keeps quoting, now i get the jokes
 # ---------------- Real life: computers and connections ----------------
 @kind guild
 @topic social
-@who *
 @invites player_rl_tech
 [my|the] [connection|internet|dsl] [keeps dropping|is acting up|has been flaky] tonight, [sorry if i vanish|bear with me|fingers crossed]
 [new video card|new graphics card] [is in|arrived], [everything looks amazing|no more slideshow in big fights]
@@ -319,7 +296,6 @@ new keyboard, still finding where all the keys went
 # ---------------- Real life: aches ----------------
 @kind guild
 @topic social
-@who *
 @invites player_rl_body
 [my back|my neck] [hurts|is sore] from [this chair|all this sitting|hunching over the desk]
 [mouse hand|my wrist] is [cramping|aching], [too many|so many] [clicks|fights] tonight
@@ -330,7 +306,6 @@ need a better chair, this one is older than my character
 # ---------------- Asking how guildies are ----------------
 @kind guild
 @topic general
-@who *
 @invites chat
 [if anyone had a rough day|to whoever had a rough week], [hang in there|guild chat is here for you|pull up a chair]
 [havent|have not] seen [some of you|a few of you] in a while, [hope all is well|hope life is treating you ok]
@@ -341,15 +316,12 @@ who had the best day today? share it
 @invites ask_howareyou
 [hey|hi] all, how is everybody feeling tonight?
 everyone surviving the week?
-@who Socialite
 @invites ask_howareyou
 [so|ok], [real question|honest question], how is everyone actually doing?
-@who *
 
 # ---------------- Guild plans, vague ----------------
 @kind guild
 @topic general
-@who *
 @invites chat
 we should [get everyone together|do a big guild night|all group up] [sometime|one of these weekends|soon]
 [would be fun|it would be nice] to [fill a whole group with guildies|get a guild picture together|run something as a full guild] [sometime|one of these days]
@@ -368,19 +340,14 @@ a guild trip to see the other capitals would be a laugh some time
 @invites ask
 [anyone up for|thoughts on|who would want] a [guild hunt|guild night|lowbie fun night] [some weekend|sometime]?
 any interest in a guild duel night some time? just for fun
-@who Socialite
 @invites chat
 [we should|lets] have a [guild night|guild hangout] where nobody is allowed to talk about xp
-@who Explorer
 we should all go sightseeing as a guild some night, no xp, just views
-@who Leveler
 when the slow levels are behind us, lets plan something big
-@who *
 
 # ---------------- Crafting: asks and offers ----------------
 @kind guild
 @topic crafting
-@who *
 @invites ask_anyone
 [anyone|any crafters] [able|willing] to [fix up|redo] [my armor|my weapon] [sometime|at some point]?
 @invites chat
@@ -394,7 +361,6 @@ our crafters are the unsung heroes of this guild
 whoever made my last weapon, it is still going strong, ty
 @invites joke
 my armor is so mismatched people think im wearing a costume
-@who Crafter
 @invites chat
 [if anyone|whoever] has spare [leather|cloth|metal|wood] lying around, [i could use some|my skill bar would love it]
 [skilling up|grinding] [tailoring|armorcraft|weaponcraft|fletching|alchemy], [send me|toss me] your [leftovers|scraps] if you have any
@@ -409,12 +375,10 @@ nothing like a crafting session to empty the purse
 @invites complaint
 [another|yet another] 99 percent piece, [the craft gods mock me|one day it will be 100|i want to scream]
 [my|the] [crafting|skill] bar [barely|hardly] moved [tonight|in an hour], [this is a long road|send encouragement|patience is a virtue]
-@who *
 
 # ---------------- Small wins ----------------
 @kind guild
 @topic general
-@who *
 @invites boast
 [finally|at last] [got|found] a [drop|piece of loot] [worth keeping|for my class|that i can use], [small wins|happy dance|good night so far]
 [made|earned] [some|a bit of] [decent|good] coin today, [new boots fund is growing|the bank thanks me|for once]
@@ -426,16 +390,12 @@ got a lucky crit on a yellow, felt like a hero for five seconds
 my first big sale, the merchant didnt even blink
 got a compliment on my armor from a stranger, best moment of the night
 killed something orange solo and nobody saw it, so you will have to trust me
-@who Explorer
 [found|stumbled on] a [quiet|pretty] spot nobody seems to know about, [keeping it secret|might share it someday]
-@who Daredevil
 [pulled|took on] something [way|much] above me and lived, [dont tell the healers|ill be insufferable now]
-@who *
 
 # ---------------- Small losses ----------------
 @kind guild
 @topic general
-@who *
 @invites complaint
 [lost|dropped] [a bubble|two bubbles] to [a silly|a dumb|one bad] [pull|mistake] [earlier|tonight], [lesson learned|ouch|back to work]
 [sold|vendored] [something|an item] for [nothing|a few copper] and found out [later|after] it was [worth a lot|rare|worth a fortune]
@@ -452,7 +412,6 @@ fell off a ledge i have walked past a hundred times, no idea how
 # ---------------- Inside jokes ----------------
 @kind guild
 @topic general
-@who *
 @invites joke
 [never|we never] [forget|speak of] the [great pull|bridge incident|night of the ten adds]
 [as the guild motto goes|like we always say|as tradition demands], [it was blue when i pulled it|if in doubt, run|rez first, ask later]
@@ -469,18 +428,14 @@ we should hang a plaque for the most dramatic death of the month
 every guild needs one person who jumps off ledges for fun, and we have three
 somewhere out there is a mob that still remembers us, and it is not happy
 our guild has a long and proud tradition of running the wrong way
-@who Socialite
 i keep a list of the funniest things said in this channel, it is getting long
-@who NoLifer
 @needs night
 the late crew has seen things the day crew would not believe
 @needs
-@who *
 
 # ---------------- Small talk with no time of day ----------------
 @kind guild
 @topic general
-@who *
 @invites chat
 [i love|theres nothing like|gotta love] a [quiet|lazy|slow] night with [the guild|you lot|good company]
 [best|nicest] thing about this guild is [nobody yells|everyone helps|the stories]
@@ -500,25 +455,18 @@ honestly the game would be lonely without this channel
 @invites joke
 my character has more gold than i do in real life
 my bags hold more junk than my garage
-@who Socialite
 @invites chat
 [i talk|we talk] more than we play some nights and i would not change it
-@who Explorer
 spent an hour just running around looking at things, no regrets
-@who Crafter
 i craft, you fight, the guild runs on teamwork
-@who Leveler
 @invites complaint
 xp is slow but the chat is good, so it evens out
-@who Daredevil
 @invites boast
 one day i will tell you all about the time i survived three adds, oh wait i already did
-@who *
 
 # ---------------- More hellos ----------------
 @kind guild
 @topic social
-@who *
 @invites chat
 hi all, the usual crowd i see
 hello hello, who is around
@@ -547,7 +495,6 @@ anyone have good news to share?
 # ---------------- More winding down ----------------
 @kind guild
 @topic social
-@who *
 @invites player_rl_late
 @needs night
 i keep saying one more, i have said it six times
@@ -561,7 +508,6 @@ probably heading off after this hour, depends how it goes
 # ---------------- More ribbing ----------------
 @kind guild
 @topic social
-@who *
 @invites joke
 [we|this guild] [could|would] get lost in [a straight hallway|a single room|an empty field]
 [rumor has it|word is|i hear] [someone|one of you] [cried|screamed] when [they|he] lost that roll
@@ -585,7 +531,6 @@ i still have the screenshot, nobody is safe
 # ---------------- More real life ----------------
 @kind guild
 @topic social
-@who *
 @invites chat
 [mowed the lawn|did the laundry|cleaned the whole house] [today|], i have earned this
 [went for a run|went to the gym|took a long walk] [earlier|today], [feeling good|legs are jelly|now i deserve this]
@@ -628,7 +573,6 @@ the boss finally said thanks today, i almost fell over
 # ---------------- More small wins and losses ----------------
 @kind guild
 @topic general
-@who *
 @invites boast
 [best|luckiest] [drop|roll] of my [week|month] [earlier|tonight], [cant stop smiling|ill frame it]
 finally finished that long quest, the reward was a plain ring and i am thrilled anyway
@@ -646,7 +590,6 @@ spent my coin on a weapon and the next mob dropped a better one
 # ---------------- More crafting ----------------
 @kind guild
 @topic crafting
-@who *
 @invites ask_anyone
 [anyone|any crafters] [making|selling] [arrows|potions|cloaks] these days?
 @invites chat
@@ -654,7 +597,6 @@ anyone else think the dye merchants should sell more colors?
 my cloak and armor do not match and i have stopped caring
 i owe our crafters a thank you, my whole suit is their work
 repair bills are eating me alive, a guild crafter would save my purse
-@who Crafter
 [tailoring|fletching|armorcraft|weaponcraft] is [slow|tedious] but [i love it|it pays|someone has to do it]
 if anyone wants a lowbie weapon for an alt, i make them for skill points anyway
 crafting tip from a tired crafter: buy your materials in bulk
@@ -662,12 +604,10 @@ need someone to talk to while i craft for an hour
 @invites boast
 got my first masterpiece in a while, it lives in my bags now
 skill went up five points in a row, i thought the game was broken
-@who *
 
 # ---------------- More guild plans ----------------
 @kind guild
 @topic general
-@who *
 @invites chat
 [a|one] [costume|dye] night where everyone wears [the same color|their ugliest gear] would be [fun|hilarious]
 would love to see everyone in one place for a guild screenshot some day
@@ -679,7 +619,6 @@ a guild race some time would be fun, last one there buys potions
 # ---------------- Leveling guild banter ----------------
 @kind guild
 @topic leveling
-@who *
 @invites chat
 [i|we] [will|shall] [ding|level] [eventually|someday|before the guild retires], one bubble at a time
 [anyone else feel like|anyone else think] [this level|the xp] [is cursed|never ends]?
@@ -691,7 +630,6 @@ leveling is better with guild chat open, the bubbles go faster
 # ---------------- RvR guild banter ----------------
 @kind guild
 @topic rvr
-@who *
 @levels 20-50
 @invites chat
 the frontier is more fun with guildies, even when we lose
@@ -703,7 +641,6 @@ my corpse has seen more of the frontier than i have
 # ---------------- Odds and ends ----------------
 @kind guild
 @topic social
-@who *
 @invites chat
 you lot are the reason i keep renewing my subscription
 real life has been busy, but i always make time for this channel

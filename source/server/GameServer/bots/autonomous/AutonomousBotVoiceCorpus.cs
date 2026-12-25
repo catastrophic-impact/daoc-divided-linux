@@ -17,7 +17,7 @@ public sealed class AutonomousBotVoiceCorpus
 {
     public const int MaxLength = 160;
 
-    public sealed record Line(string Id, string Kind, string Topic, string[] Who, string Realm, string[] Classes,
+    public sealed record Line(string Id, string Kind, string Topic, string Realm, string[] Classes,
         int LevelLow, int LevelHigh, string[] Needs, string Intent, string Mood, double Weight, string Text)
     {
         /// <summary>An opener's invitation: what kind of answer it asks for (none, chat, joke, boast, ask_where...).</summary>
@@ -38,8 +38,8 @@ public sealed class AutonomousBotVoiceCorpus
         public bool IsPause => Role == "~";
     }
 
-    /// <summary>Who may play a scene role: personality types, classes and, for lines like "i am not 50 yet", levels.</summary>
-    public sealed record RoleSpec(string[] Types, string[] Classes, int LevelLow = 1, int LevelHigh = 50, string Task = null)
+    /// <summary>Who may play a scene role: classes and, for lines like "i am not 50 yet", levels.</summary>
+    public sealed record RoleSpec(string[] Classes, int LevelLow = 1, int LevelHigh = 50, string Task = null)
     {
         public bool LevelFits(int level) => level >= LevelLow && level <= LevelHigh;
 
@@ -53,8 +53,6 @@ public sealed class AutonomousBotVoiceCorpus
         /// <summary>Time-of-day flags the scene needs ("night", "!day"); empty for any time.</summary>
         public string[] Needs { get; init; } = [];
 
-        /// <summary>A role that logs off when the scene plays to its end ("@exit A": the dunce who rage quits); empty for none.</summary>
-        public string Exit { get; init; } = string.Empty;
 
         public string[] SpeakingRoles => Beats.Where(beat => !beat.IsPause).Select(beat => beat.Role).Distinct().ToArray();
     }
@@ -64,7 +62,7 @@ public sealed class AutonomousBotVoiceCorpus
         IReadOnlyDictionary<string, string> Expand, string[] Emotes, double EmoteChance, double TypoChance);
 
     /// <summary>Who is speaking, as plain values (built from a live bot by AutonomousBotVoices).</summary>
-    public sealed record Speaker(long Id, string Name, eRealm Realm, string ClassName, int Level, BotPersonalityType Type,
+    public sealed record Speaker(long Id, string Name, eRealm Realm, string ClassName, int Level,
         IReadOnlySet<string> Flags);
 
     public Line[] Lines { get; }
@@ -132,7 +130,7 @@ public sealed class AutonomousBotVoiceCorpus
     {
         (int low, int high) = Levels(e);
         string realm = Str(e, "realm");
-        return new Line(Str(e, "id"), Str(e, "kind"), Str(e, "topic"), Strs(e, "who"), realm.Length == 0 ? "*" : realm,
+        return new Line(Str(e, "id"), Str(e, "kind"), Str(e, "topic"), realm.Length == 0 ? "*" : realm,
             Strs(e, "class"), low, high, Strs(e, "needs"), Str(e, "intent"), Str(e, "mood"), Num(e, "weight", 1.0), Str(e, "text"))
         {
             Invites = Str(e, "invites"),
@@ -150,7 +148,7 @@ public sealed class AutonomousBotVoiceCorpus
             foreach (JsonProperty role in r.EnumerateObject())
             {
                 (int roleLow, int roleHigh) = Levels(role.Value);
-                roles[role.Name] = new RoleSpec(Strs(role.Value, "type"), Strs(role.Value, "class"), roleLow, roleHigh,
+                roles[role.Name] = new RoleSpec(Strs(role.Value, "class"), roleLow, roleHigh,
                     role.Value.TryGetProperty("task", out JsonElement task) ? task.GetString() : null);
             }
         var beats = e.GetProperty("beats").EnumerateArray().Select(b =>
@@ -165,7 +163,6 @@ public sealed class AutonomousBotVoiceCorpus
         return new Scene(Str(e, "id"), Str(e, "topic"), realm.Length == 0 ? "*" : realm, low, high, roles, beats)
         {
             Needs = Strs(e, "needs"),
-            Exit = Str(e, "exit"),
         };
     }
 
@@ -201,9 +198,6 @@ public sealed class AutonomousBotVoiceCorpus
 
     public static bool ClassFits(string[] classes, string className) =>
         classes.Length == 0 || classes.Any(c => string.Equals(c, className, StringComparison.OrdinalIgnoreCase));
-
-    public static bool TypeFits(string[] types, BotPersonalityType type) =>
-        types.Length == 0 || types.Any(t => string.Equals(t, type.ToString(), StringComparison.OrdinalIgnoreCase));
 
     /// <summary>
     /// True when the speaker's flags meet every need: "in_group" must be set, "!in_group" must not be
@@ -285,8 +279,6 @@ public sealed class AutonomousBotVoiceCorpus
             score++;
         if (line.Answers.Length > 0)
             score += line.Answers.Any(answer => answer.Contains('_')) ? 2 : 1;
-        if (line.Who.Length > 0)
-            score++;
         if (line.Realm != "*")
             score++;
         if (line.Classes.Length > 0)
@@ -296,10 +288,6 @@ public sealed class AutonomousBotVoiceCorpus
         score += line.Needs.Length;
         return score;
     }
-
-    /// <summary>A line's draw weight for this speaker: lines written for its personality type count triple.</summary>
-    public static double WeightFor(Line line, Speaker speaker) =>
-        Math.Max(0.01, line.Weight) * (line.Who.Length > 0 && TypeFits(line.Who, speaker.Type) ? 3.0 : line.Who.Length > 0 ? 0.0 : 1.0);
 
     /// <summary>
     /// Picks, fills and styles a line, skipping lines heard in this realm recently and lines whose
@@ -395,7 +383,7 @@ public sealed class AutonomousBotVoiceCorpus
             .Where(line => request.RequireNeed == null || line.Needs.Contains(request.RequireNeed, StringComparer.Ordinal))
             .Where(line => request.Filter == null || request.Filter(line))
             .Where(allowed)
-            .Select(line => (Line: line, Weight: WeightFor(line, speaker)))
+            .Select(line => (Line: line, Weight: Math.Max(0.01, line.Weight)))
             .Where(entry => entry.Weight > 0)
             .ToList();
         while (pool.Count > 0)
@@ -573,7 +561,7 @@ public sealed class AutonomousBotVoiceCorpus
     public Voice VoiceFor(long botId)
     {
         double total = Voices.Sum(voice => voice.Share);
-        double draw = AutonomousBotPersonality.Mix(botId, 2) % 1_000_000 / 1_000_000.0 * total;
+        double draw = BotHash.Mix(botId, 2) % 1_000_000 / 1_000_000.0 * total;
         foreach (Voice voice in Voices)
         {
             if (draw < voice.Share)

@@ -325,16 +325,6 @@ public class UT_ChatAfterRC6
         Assert.That(back, Is.GreaterThan(0), "a bot back from its brb may say so");
     }
 
-    [Test]
-    public void ALoginHelloFitsTheTimeOfDay()
-    {
-        for (int i = 0; i < 300; i++)
-        {
-            Assert.That(Evening.IsMatch(Engagement.LoginTell("Manawatch", i % 2 == 0, new Random(i), 10)), Is.False);
-            Assert.That(Engagement.LoginTell("Manawatch", false, new Random(i), 21), Does.Not.Contain("morning"));
-        }
-    }
-
     // ---- F4: market replies --------------------------------------------------------------------------------------------------
 
     [TestCase("lfg rvr 50 friar", 50, false)]
@@ -363,14 +353,4 @@ public class UT_ChatAfterRC6
         Assert.That(Market.PosterAnswer("bubbles", Market.Post.Lfg, "lfg 50 friar", Facts(4, "Friar", 50), null, false, false, new Random(1)), Is.Null);
     }
 
-    // ---- F5: offers to group ----------------------------------------------------------------------------------------------------
-
-    [TestCase(false, false, BotGroupInvite.Duty.None, false, 30, 31, true)]
-    [TestCase(false, false, BotGroupInvite.Duty.None, true, 30, 31, false)]
-    [TestCase(false, false, BotGroupInvite.Duty.StableRoute, false, 30, 31, false)]
-    [TestCase(true, false, BotGroupInvite.Duty.None, false, 30, 31, false)]
-    [TestCase(false, true, BotGroupInvite.Duty.None, false, 30, 31, false)]
-    [TestCase(false, false, BotGroupInvite.Duty.None, false, 30, 34, false)]
-    public void AnOfferToGroupNeedsAFreeBot(bool playerGrouped, bool botGrouped, BotGroupInvite.Duty duty, bool riding, int bot, int player, bool free) =>
-        Assert.That(AutonomousLivingServer.FreeToOffer(playerGrouped, botGrouped, duty, riding, bot, player), Is.EqualTo(free));
 }

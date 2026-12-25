@@ -2,7 +2,6 @@
 # and never a promise the server can't keep. New writing (see docs/bot-voices/TALKING-UPDATE-CONTENT.md).
 
 @kind closing
-@who *
 
 # ---- ask ------------------------------------------------------------------------------------
 @answers ask

@@ -6,7 +6,6 @@
 @kind ambient
 @topic class
 @realm alb
-@who *
 @class Armsman
 @invites complaint
 armsman endurance runs out right when the fight gets good
@@ -151,7 +150,6 @@ what pet do you run at {level} as a necro?
 @kind ambient
 @topic class
 @realm mid
-@who *
 @class Warrior
 @invites complaint
 everyone wants a zerker, nobody remembers warriors exist
@@ -276,7 +274,6 @@ what pets do you run as a bd at {level}?
 @kind ambient
 @topic class
 @realm hib
-@who *
 @class Hero
 @invites complaint
 everyone wants a hero to tank, nobody wants to heal one

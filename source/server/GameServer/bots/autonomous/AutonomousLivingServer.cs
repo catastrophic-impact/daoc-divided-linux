@@ -15,7 +15,7 @@ namespace DOL.GS;
 
 /// <summary>
 /// The Living Server (docs/LIVING-SERVER.md): autonomous gamebots remember you, congratulate dings,
-/// celebrate server firsts, ask for and give rezzes, raise frontier alarms and keep nemeses. Every
+/// celebrate server firsts, ask for and give rezzes, raise frontier alarms. Every
 /// part has its own server setting (category "bots"), all off by default, and only autonomous
 /// gamebots speak; companion bots and real players are never changed. Lines come from the voices
 /// corpus (living_server.lines and memory.lines) and are only said where a real player can hear.
@@ -24,63 +24,38 @@ public static partial class AutonomousLivingServer
 {
     private static readonly Logger Log = LoggerManager.Create(MethodBase.GetCurrentMethod().DeclaringType);
 
-    public static bool MemoryOn => Properties.BOT_LIVING_MEMORY;
     public static bool GratsOn => Properties.BOT_LIVING_GRATS;
     public static bool DeathOn => Properties.BOT_LIVING_DEATH;
     public static bool AlarmsOn => Properties.BOT_LIVING_ALARMS;
-    public static bool NemesisOn => Properties.BOT_LIVING_NEMESIS;
 
-    public static bool AnyOn => MemoryOn || GratsOn || DeathOn || AlarmsOn || NemesisOn ||
-                                AutonomousBotSchedule.Active;
+    public static bool AnyOn => GratsOn || DeathOn || AlarmsOn ||
+                                BotOnline.Active;
 
     public const int FlushIntervalMs = 5_000;
 
-    internal static readonly LivingServerTable<(long BotId, string Player), OfflineBotMemoryRecord> Memories =
-        new("memory", row => (row.BotId, row.PlayerName), new BotNameComparer(), persist: false);
-    internal static readonly LivingServerTable<(long BotId, string Killer), OfflineBotNemesisRecord> Nemeses =
-        new("nemesis", row => (row.BotId, row.KillerName), new BotNameComparer(), persist: false);
-
     private static Timer _flushTimer;
     private static long _nextPulse;
-
-    private sealed class BotNameComparer : IEqualityComparer<(long, string)>
-    {
-        public bool Equals((long, string) a, (long, string) b) =>
-            a.Item1 == b.Item1 && string.Equals(a.Item2, b.Item2, StringComparison.OrdinalIgnoreCase);
-
-        public int GetHashCode((long, string) key) =>
-            HashCode.Combine(key.Item1, StringComparer.OrdinalIgnoreCase.GetHashCode(key.Item2 ?? string.Empty));
-    }
 
     #region Server lifecycle
 
     [GameServerStartedEvent]
     public static void OnServerStarted(DOLEvent e, object sender, EventArgs args)
     {
-        Load("mob lessons", () => AutonomousMobLessons.Lessons.Load(GameServer.Database.SelectAllObjects<OfflineMobLessonRecord>()));
-        Load("bot quests", () => AutonomousBotQuests.Load(GameServer.Database.SelectAllObjects<OfflineBotQuestRecord>()));
         Load("craft orders", () => AutonomousBotCraftOrders.Load(GameServer.Database.SelectAllObjects<OfflineBotCraftOrderRecord>()));
         GameEventMgr.AddHandler(GamePlayerEvent.LevelUp, new DOLEventHandler(OnPlayerLevelUp));
         GameEventMgr.AddHandler(GameLivingEvent.Dying, new DOLEventHandler(OnLivingDying));
-        GameEventMgr.AddHandler(GamePlayerEvent.GameEntered, new DOLEventHandler(OnPlayerEnteredEngage));
-        _nextNemesisPrune = Environment.TickCount64 + NemesisPruneIntervalMs;
         _flushTimer = new Timer(_ =>
         {
-            PruneOldNemesesIfDue();
             AutonomousBotCraftOrders.Pulse();
             FlushAll();
         }, null, FlushIntervalMs, FlushIntervalMs);
         if (Log.IsInfoEnabled)
-            Log.Info($"Living Server: {Memories.Count} memories, {Nemeses.Count} nemesis rows " +
-                     $"(memory {MemoryOn}, grats {GratsOn}, death {DeathOn}, alarms {AlarmsOn}, " +
-                     $"nemesis {NemesisOn}, schedule {Properties.BOT_SCHEDULE_MODE}, breaks {Properties.BOT_LIVING_BREAKS}).");
+            Log.Info($"Living Server: grats {GratsOn}, death {DeathOn}, alarms {AlarmsOn}.");
     }
 
     /// <summary>The talking update audit: a real player died; groupmate gamebots react (AutonomousBotGroupChatter).</summary>
     private static void OnLivingDying(DOLEvent e, object sender, EventArgs args)
     {
-        if (sender is GameLiving dead)
-            AutonomousMobLessons.OnDeath(dead, (args as DyingEventArgs)?.Killer);
         // 1.1.3: a solo player's death is seen by the bots standing by (AutonomousLivingServer.Engage.cs).
         if (sender is GamePlayer { Group: null } solo)
         {
@@ -110,7 +85,6 @@ public static partial class AutonomousLivingServer
     {
         GameEventMgr.RemoveHandler(GamePlayerEvent.LevelUp, new DOLEventHandler(OnPlayerLevelUp));
         GameEventMgr.RemoveHandler(GameLivingEvent.Dying, new DOLEventHandler(OnLivingDying));
-        GameEventMgr.RemoveHandler(GamePlayerEvent.GameEntered, new DOLEventHandler(OnPlayerEnteredEngage));
         _flushTimer?.Dispose();
         _flushTimer = null;
         FlushAll(wait: true);
@@ -118,56 +92,8 @@ public static partial class AutonomousLivingServer
 
     public static void FlushAll(bool wait = false)
     {
-        Memories.Flush(wait);
-        Nemeses.Flush(wait);
-        AutonomousMobLessons.Lessons.Flush(wait);
-        AutonomousBotQuests.Quests.Flush(wait);
         AutonomousBotCraftOrders.Orders.Flush(wait);
     }
-
-    #region Pruning (start-up and the flush timer, never the game loop; deletes go through the batched writer)
-
-    /// <summary>What a bot remembers about a player, and who killed it, is kept in memory only and for hours, not for good (owner 2026-12-22).</summary>
-    public static readonly TimeSpan OldNemesisAge = TimeSpan.FromHours(3);
-    public static readonly TimeSpan OldMemoryAge = TimeSpan.FromHours(6);
-    public const long NemesisPruneIntervalMs = 15 * 60_000L;
-    private static long _nextNemesisPrune;
-
-    /// <summary>Removes nemesis rows older than the nemesis age. Returns how many.</summary>
-    public static int PruneOldNemeses(LivingServerTable<(long BotId, string Killer), OfflineBotNemesisRecord> table) =>
-        table.RemoveWhere(row => IsOlderThan(row.LastUtc, OldNemesisAge));
-
-    private static void PruneOldNemesesIfDue()
-    {
-        if (Environment.TickCount64 < Volatile.Read(ref _nextNemesisPrune))
-            return;
-        Volatile.Write(ref _nextNemesisPrune, Environment.TickCount64 + NemesisPruneIntervalMs);
-        try
-        {
-            int pruned = PruneOldNemeses(Nemeses) + Memories.RemoveWhere(row => IsOlderThan(row.LastSeenUtc, OldMemoryAge));
-            if (pruned > 0 && Log.IsInfoEnabled)
-                Log.Info($"Living Server: forgot {pruned} old memory/nemesis row(s)");
-        }
-        catch (Exception exception)
-        {
-            Log.Warn("Living Server: could not prune old nemesis rows", exception);
-        }
-    }
-
-    /// <summary>
-    /// Removes the rows of bots that are not in the roster (offline_world_bots). An empty roster prunes nothing,
-    /// so a roster that could not be read never wipes the table. Returns how many.
-    /// </summary>
-    public static int PruneOrphans<TKey, TRow>(LivingServerTable<TKey, TRow> table, Func<TRow, long> botOf, IReadOnlySet<long> roster)
-        where TRow : DOL.Database.DataObject, ILivingServerRow =>
-        roster == null || roster.Count == 0 ? 0 : table.RemoveWhere(row => !roster.Contains(botOf(row)));
-
-    #endregion
-
-    /// <summary>True only for a readable time older than the age (an unreadable time is kept).</summary>
-    internal static bool IsOlderThan(string utc, TimeSpan age) =>
-        DateTime.TryParse(utc, System.Globalization.CultureInfo.InvariantCulture, System.Globalization.DateTimeStyles.RoundtripKind,
-            out DateTime when) && DateTime.UtcNow - when.ToUniversalTime() > age;
 
     private static void Load(string what, Action load)
     {
@@ -189,9 +115,7 @@ public static partial class AutonomousLivingServer
         _nextPulse = now + 1_000;
         try
         {
-            AutonomousBotSchedule.Pulse(now);
-            if (MemoryOn)
-                MemoryPulse(now);
+            BotOnline.Pulse(now);
             // Bot-led groups: a gamebot leader may invite the player (bot_group_invite_player; /lfg asks anyway).
             BotLedGroups.Pulse(now);
             EngagePulse(now);
@@ -233,8 +157,6 @@ public static partial class AutonomousLivingServer
     {
         if (string.IsNullOrWhiteSpace(text) || !IsSpeaker(bot))
             return false;
-        if (channel is Channel.Group or Channel.Guild)
-            text = AutonomousRoleplayers.Voice(bot, text);   // /say goes through GameBot.Say, /faction through BroadcastFaction
         switch (channel)
         {
             case Channel.Say:
@@ -375,7 +297,7 @@ public static partial class AutonomousLivingServer
     {
         if (string.IsNullOrWhiteSpace(text) || !IsSpeaker(bot) || player?.Client == null)
             return;
-        text = AutonomousBotVoiceCorpus.ForNow(AutonomousRoleplayers.Voice(bot, text));
+        text = AutonomousBotVoiceCorpus.ForNow(text);
         ChatUtil.SendSendMessage(player.Client, "Social.ReceiveMessage.Private.Sends", bot.Name, text);
         BotChatTranscript.Bot("tell", bot.Name, bot.Realm, text, player.Name);
         // The talking update: the player's next tell to this bot continues this exchange.

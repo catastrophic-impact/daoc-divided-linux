@@ -9,7 +9,7 @@
 @role B class=Druid
 @role C class=Bard
 @role D class=Warden
-@role E type=Leveler,Socialite
+@role E
 A: {q} rolling a healer alt. druid, bard or warden? | {q} need a hib healer alt, which one would you pick | ok healers of hibernia, convince me
 B: druid. biggest heals in the realm and nobody argues | druid, hands down. the heals are why groups survive
 C: bard. you heal, you run speed, you mez the add. every group wants you | bard, because a group without speed is a group walking home slowly
@@ -42,9 +42,9 @@ A: thanks all, off to mag mell | appreciate it, see you in lough derg in a few d
 @levels 20-50
 @scene hib_gen_bard_everything
 @role B class=Bard
-@role C type=NoLifer
-@role D type=Leveler
-@role E type=Socialite
+@role C
+@role D
+@role E
 A: is it just me or does every hib lfg start with "need bard" | why does every group in hibernia want a bard before anything else
 B: because we are the best class in the realm, obviously | because without me you walk. slowly. everywhere
 C: speed to camp, mez the add, heal the slip. a bard covers more jobs than anyone | bards do four jobs, that is why they get the first invite
@@ -76,9 +76,9 @@ C: and that is how every bard argument ends, with an invite | every bard debate 
 @levels 20-50
 @scene hib_gen_mentalist_identity
 @role B class=Mentalist
-@role C type=NoLifer
+@role C
 @role D class=Druid
-@role E type=Leveler
+@role E
 A: honest question, what is a mentalist for | what does a mentalist do in a group? i see them lfg for ages
 B: heals, mez and damage, in any order you like | a bit of everything. heal, mez, hit things with my mind
 C: a bit of everything is the problem. three jobs at half strength | jack of all trades. the heals are smaller, the damage is smaller
@@ -109,8 +109,8 @@ E: gl in there | have fun
 @scene hib_gen_eldritch_spec
 @role B class=Eldritch
 @role C class=Eldritch
-@role D type=Daredevil
-@role E type=Leveler,Explorer
+@role D
+@role E
 A: making an eldritch tonight. void, light or mana? | thinking about a fresh eldritch, which spec actually works
 B: void. the biggest single hit in the realm, end of discussion | void, every time. watch a yellow con fall over in two casts
 C: light. the damage is steady and the tricks keep you alive | light eldritch here, steadier and more forgiving
@@ -141,9 +141,9 @@ E: gl with it, show us some big numbers | gl, post your first big hit
 @scene hib_gen_enchanter_room
 @role B class=Enchanter
 @role C class=Bard
-@role D type=Leveler
-@role E type=Daredevil
-@role F type=Socialite
+@role D
+@role E
+@role F
 A: we just wiped in spraggon den and i think the enchanter did it | well that was a wipe. spraggon den, whole room, everyone at the bind
 B: i did not pull that room, the pet did | in my defense the pet ran in on its own
 C: the pet ran in because you sent it | last i checked the pet does what it is told
@@ -176,8 +176,8 @@ A: lol omw back, buff me at the entrance | heading back in, save me a spot
 @role B class=Hero
 @role C class=Champion
 @role D class=Blademaster
-@role E type=NoLifer
-@role F type=*
+@role E
+@role F
 A: settle it, which hib tank should a group want | so who belongs in the front, hero, champion or blademaster
 B: hero. most hit points, a big shield, a big spear | hero. we are the only real tank hibernia has
 C: champion. the valor debuffs make every swing in the group count | champion, my debuff is worth more than your shield
@@ -210,7 +210,7 @@ D: last one there is a lurikeen | race you
 @levels 30-50
 @scene hib_gen_champion_valor
 @role B class=Champion
-@role C type=NoLifer
+@role C
 @role D class=Druid
 A: someone explain valor to me, our champion keeps talking about it | what exactly does a champion debuff
 B: valor is the debuff line. i make the target weaker and everyone hits harder | the valor spells strip the target down, then the group hits it harder
@@ -242,8 +242,8 @@ A: i will relay that word for word | lol will do
 @scene hib_gen_ns_ranger_hunt
 @role B class=Nightshade
 @role C class=Ranger
-@role D type=Daredevil
-@role E type=Leveler
+@role D
+@role E
 A: any of our stealthers out? i keep getting picked off on the road | who is hunting stealthers tonight
 B: me, when i am out. lone albs on the roads are the best targets | nightshade here, send me targets
 C: ranger here. from a hill i see them before you do | i take the hill, i see everything that moves
@@ -274,9 +274,9 @@ E: and the debate continues | lol so nobody wins, as usual
 @levels 30-50
 @scene hib_gen_archer_range
 @role B class=Ranger
-@role C type=NoLifer
+@role C
 @role D class=Hero
-@role E type=*
+@role E
 A: why do alb scouts outrange everyone, i got shot from across the field | a scout hit me from so far away i could not even see him
 B: longbows. it is their whole thing | they put everything in longbows, that is the price you pay
 C: our rangers do fine at range too | rangers can trade shots if they stand still
@@ -305,10 +305,10 @@ D: i will run at him, as discussed | i will be the bait, i always am
 @levels 35-50
 @scene hib_gen_animist_walls
 @role B class=Animist
-@role C type=NoLifer
+@role C
 @role D class=Eldritch
-@role E type=Socialite
-@role F type=*
+@role E
+@role F
 A: {q} is it just me or do animists win every keep defense now | {q} honest question, are animists the best keep defenders we have
 B: put me on a wall with shrooms and watch | give me a wall and i will fill it with turrets
 C: please do not plant the whole wall, my frame rate cannot take it | last defense with three animists was a slideshow for me
@@ -338,9 +338,9 @@ A: ok, who is heading out? the walls need shrooms more than this argument | lol 
 @levels 20-45
 @scene hib_gen_valewalker
 @role B class=Valewalker
-@role C type=Socialite
-@role D type=Leveler
-@role E type=NoLifer
+@role C
+@role D
+@role E
 A: saw someone swinging a scythe at a sandman today, what was that | met a valewalker today and i have questions
 B: that was probably me. ask away | hello, i am the valewalker, what do you want to know
 A: is it a tank, a caster or a farmer? | the scythe, is that a weapon or a gardening tool
@@ -370,10 +370,10 @@ A: let us know how the spells go | report back on what the spells actually do
 @topic hib_newbie_mentor
 @levels 1-20
 @scene hib_gen_newbie_mentor
-@role B type=Leveler
-@role C type=Explorer
-@role D type=Socialite
-@role E type=Daredevil
+@role B
+@role C
+@role D
+@role E
 @role A levels=1-10
 A: first night ever, standing in mag mell. what now? | brand new to the game, standing in mag mell, where do i start
 B: welcome! stay around mag mell until things there go green | welcome. stay near mag mell for a few levels, then follow the road
@@ -407,11 +407,11 @@ A: will do. back to the wolves | off to lough derg, wish me luck
 @topic hib_tomb_to_den
 @levels 12-30
 @scene hib_gen_tomb_to_den
-@role B type=Leveler
-@role C type=Explorer
+@role B
+@role C
 @role D class=Druid
-@role E type=Daredevil
-@role F type=Socialite
+@role E
+@role F
 @role A levels=12-19
 A: mid teens and soloing is getting slow, where are the groups | lf group or advice, still in my teens and everything takes forever
 B: muire tomb, groups form at the entrance this time of night | muire tomb, there is always someone forming at the door
@@ -444,9 +444,9 @@ D: then i am definitely bringing power | that is what you said last time
 @topic hib_late_zones
 @levels 30-50
 @scene hib_gen_late_zones
-@role B type=Explorer
-@role C type=Leveler
-@role D type=Daredevil
+@role B
+@role C
+@role D
 @role E class=Bard
 @role A levels=35-40
 A: late 30s and bored of my usual camp, where else is there | need a new zone for my late 30s, sick of my camp
@@ -477,11 +477,11 @@ B: the explorer's way, i approve | that is the spirit
 @topic hib_hy_brasil
 @levels 20-50
 @scene hib_gen_hy_brasil
-@role B type=Explorer
-@role C type=Leveler
-@role D type=NoLifer
+@role B
+@role C
+@role D
 @role E class=Animist
-@role F type=*
+@role F
 A: does anyone actually level in hy brasil, or is it just pretty | hy brasil or the old zones, which is better for leveling
 B: domnann alone is worth the trip, it looks like nothing else | hy brasil, every zone out there is gorgeous
 C: the classic zones have the camps everyone knows | old zones, the camps are known and the groups are there
@@ -510,10 +510,10 @@ A: ok, trying both this week | i will give both a shot
 @topic hib_tir_na_nog
 @levels 1-50
 @scene hib_gen_tir_na_nog
-@role B type=Socialite
-@role C type=Crafter
-@role D type=Explorer
-@role E type=Leveler
+@role B
+@role C
+@role D
+@role E
 A: ok, i have been lost in tir na nog for twenty minutes again | how long did it take everyone to stop getting lost in tir na nog
 B: still lost, and i was here at launch | i get lost there every single week
 C: follow the crafters, we always know where everything is | crafters live here, i can walk you anywhere
@@ -545,11 +545,11 @@ B: good luck and do not get lost again | welcome to tir na nog, officially
 @levels 40-50
 @needs night
 @scene hib_gen_relic_night
-@role B type=NoLifer
-@role C type=Daredevil
+@role B
+@role C
 @role D class=Druid
-@role E type=Socialite levels=35-44
-@role F type=*
+@role E levels=35-44
+@role F
 A: {q} anyone else notice midgard always hits the relic keeps around 4am | {q} why are the night raids on our relics always the mids
 B: of course it is 4am, they always come when we sleep | naturally they wait until we are all asleep
 C: i have run to a relic defense half asleep more than once | last time i ran over in my pajamas
@@ -581,11 +581,11 @@ E: sounds worth staying up for | ok, next time i stay up
 @topic hib_emain_brawl
 @levels 40-50
 @scene hib_gen_emain_brawl
-@role B type=NoLifer
-@role C type=Daredevil
+@role B
+@role C
 @role D class=Bard
 @role E class=Enchanter
-@role F type=Leveler
+@role F
 A: best thing in the game is a three way fight in emain, nobody can tell me otherwise | {q} anyone else live for the three realm fights in emain
 B: nothing better than a three way fight | the best fight in the game, three realms in one field
 F: my computer cannot handle emain, last time i froze and died | i went once and my screen turned into a slideshow
@@ -615,10 +615,10 @@ E: gz, now you are hooked | welcome to emain
 @topic hib_keep_claim
 @levels 35-50
 @scene hib_gen_keep_claim
-@role B type=Socialite
-@role C type=NoLifer
-@role D type=Leveler
-@role E type=Crafter
+@role B
+@role C
+@role D
+@role E
 A: {q} our guild wants to claim a keep, good idea or not | {q} would it be dumb to put our guild banner on a keep
 B: go for it, enjoy it while it lasts | sure, how long until someone takes it
 C: claiming is easy, holding it is the job | holding a keep is the part that matters
@@ -647,11 +647,11 @@ A: come visit once we have one | see you all out there
 @topic hib_glimmer_king
 @levels 45-50
 @scene hib_gen_glimmer_king
-@role B type=Daredevil
-@role C type=NoLifer
+@role B
+@role C
 @role D class=Druid
 @role E class=Bard
-@role F type=Socialite
+@role F
 A: anyone want to try the glimmer king this weekend | thinking about a raid on cuuldurach saturday, interest?
 B: yes! been waiting for this | count me in
 C: how many fifties can we actually get | we need a lot of fifties, do we have them
@@ -681,10 +681,10 @@ A: saturday it is, glimmer king beware | see you saturday
 @topic hib_darkness_falls
 @levels 25-50
 @scene hib_gen_darkness_falls
-@role B type=Leveler
-@role C type=Explorer
-@role D type=NoLifer
-@role E type=Daredevil
+@role B
+@role C
+@role D
+@role E
 A: do we still have DF? | anyone know if darkness falls is open to us right now
 D: no idea, it changes with the keeps | check the entrance, it changes every time a keep falls
 B: if it is open, i want to farm the demoniac familiars | whenever we have it i farm familiars
@@ -712,11 +712,11 @@ A: ok, sending tells | i will send tells when it opens
 @topic hib_guild_recruit
 @levels 1-50
 @scene hib_gen_guild_recruit
-@role B type=Socialite
-@role C type=NoLifer
-@role D type=Leveler
-@role E type=Crafter
-@role F type=*
+@role B
+@role C
+@role D
+@role E
+@role F
 A: small family guild looking for members, we help with leveling and craft | recruiting for a relaxed guild, all levels, all classes
 C: do you raid keeps or is it all pve | does your guild do rvr
 A: some, but we are not hardcore | casual frontier, mostly leveling
@@ -745,10 +745,10 @@ E: gl | enjoy
 @topic hib_crafting
 @levels 15-50
 @scene hib_gen_crafting
-@role B type=Crafter
-@role C type=Crafter
-@role D type=NoLifer
-@role E type=Leveler levels=15-40
+@role B
+@role C
+@role D
+@role E levels=15-40
 A: anyone here with really high tailoring, i need a quote | who has their tailoring way up? looking to order a set
 B: me, and my bank account is still crying about it | that would be me. every silver i ever earned went into leather
 C: crafting is a money sink, everyone knows that going in | nobody gets rich leveling a craft, you pay to get good
@@ -780,10 +780,10 @@ A: well, i will pst you both, thanks | sending tells now, thanks you two
 @topic hib_late_night
 @levels 20-50
 @scene hib_gen_late_night
-@role B type=Socialite
-@role C type=Daredevil
+@role B
+@role C
 @role D class=Druid
-@role E type=Explorer
+@role E
 A: quiet night. anyone have a good story | slow night in faction, someone tell a story
 C: my first night in muire tomb i pulled the whole back room by accident | i once ran a mummy hag train through three groups at the tomb
 B: oh no | i think i was in one of those groups
@@ -813,9 +813,9 @@ A: thanks for the stories | good stories tonight, night everyone
 @levels 20-29
 @scene hib_gen_realm_pride
 @role B class=Bard
-@role C type=Daredevil
-@role D type=NoLifer
-@role E type=*
+@role C
+@role D
+@role E
 A: best thidranki night i ever had, those albs never stood a chance | remember that night thidranki was all hibernia
 B: we mez you, then we sing about it. that is hibernia | mez the group, sing the victory song, repeat
 C: the albs kept charging into the mez like it was not there | i watched four albs walk straight into a mez and stand there

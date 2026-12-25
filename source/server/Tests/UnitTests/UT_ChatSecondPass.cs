@@ -221,12 +221,12 @@ public class UT_ChatSecondPass
     [Test]
     public void ATemplatesOtherWaysRestAfterOneIsSaid()
     {
-        var a = new VC.Line("a1", "ambient", "general", [], "*", [], 1, 50, [], "", "", 1, "that horse ride took so long i aged a year") { Family = "f1" };
+        var a = new VC.Line("a1", "ambient", "general", "*", [], 1, 50, [], "", "", 1, "that horse ride took so long i aged a year") { Family = "f1" };
         var b = a with { Id = "a2", Text = "that horse ride took so long i grew a beard" };
         var c = a with { Id = "c1", Family = "", Text = "anyone near prydwen want to duo" };
         VC corpus = Corpus();
         var recent = new VC.RecentLines();
-        var speaker = new VC.Speaker(7, "Bot", eRealm.Albion, "Armsman", 30, BotPersonalityType.Leveler, new System.Collections.Generic.HashSet<string>());
+        var speaker = new VC.Speaker(7, "Bot", eRealm.Albion, "Armsman", 30, new System.Collections.Generic.HashSet<string>());
         var now = new DateTime(2026, 11, 4, 20, 0, 0, DateTimeKind.Utc);
         recent.Use(eRealm.Albion, a.Id, now);
         recent.Use(eRealm.Albion, "f:" + a.Family, now);
@@ -244,7 +244,7 @@ public class UT_ChatSecondPass
     [Test]
     public void QuipsAndPreachyLinesAreRareFactionOpenersOnly()
     {
-        var quip = new VC.Line("q", "ambient", "banter", [], "*", [], 1, 50, [], "", "", 1, "the healer npc greets me by name now") { Invites = "joke" };
+        var quip = new VC.Line("q", "ambient", "banter", "*", [], 1, 50, [], "", "", 1, "the healer npc greets me by name now") { Invites = "joke" };
         var preachy = quip with { Invites = "chat", Text = "asking before u loot is basic manners" };
         Assert.That(AutonomousChatFiller.AmbientAllowed(quip, false, new FixedRandom(0.0)), Is.False);
         Assert.That(AutonomousChatFiller.AmbientAllowed(quip, true, new FixedRandom(0.5)), Is.False);

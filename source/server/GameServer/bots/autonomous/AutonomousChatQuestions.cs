@@ -19,7 +19,7 @@ public static class AutonomousChatQuestions
     /// <param name="Equipped">Worn armor, weapon and jewelry pieces; <paramref name="Crafted"/> of them made by a crafter (IsCrafted).</param>
     /// <param name="Busy">In a fight, or on something it can't leave (a keep, a relic, a raid).</param>
     /// <param name="Spec">Beta 1.1.2: its trained spec, as a player says it ("44 shield, 30 slash"), or null.</param>
-    public sealed record BotFacts(long Id, int Level, string ClassName, eRealm Realm, int RealmLevel, BotPersonalityType Type,
+    public sealed record BotFacts(long Id, int Level, string ClassName, eRealm Realm, int RealmLevel,
         bool HasSpeed, int Potions, string Guild, int Equipped = 0, int Crafted = 0, bool Busy = false, string Name = null, string Zone = null,
         int GroupSize = 1, string Target = null, string Spec = null, string Weapon = null, int WeaponQuality = 0);
 
@@ -240,12 +240,11 @@ public static class AutonomousChatQuestions
                     _ => "yeah a few",
                 };
             case "playing":
-                return (bot.Id % 4, bot.Type) switch
+                return (bot.Id % 4) switch
                 {
-                    (_, BotPersonalityType.NoLifer) => "since release, dont ask",
-                    (0, _) => "since launch pretty much",
-                    (1, _) => "a few months",
-                    (2, _) => "since last summer",
+                    0 => "since launch pretty much",
+                    1 => "a few months",
+                    2 => "since last summer",
                     _ => "a while, on and off",
                 };
             case "epic":
@@ -293,9 +292,7 @@ public static class AutonomousChatQuestions
             case "selling":
                 return random.Next(2) == 0 ? "nah, not selling" : "not selling, sorry, i use it";
             case "craft":
-                return bot.Type == BotPersonalityType.Crafter
-                    ? random.Next(2) == 0 ? "yeah, what do you need?" : "sure, send me what you need made"
-                    : random.Next(2) == 0 ? "not a crafter, sorry" : "i dont craft, ask around";
+                return random.Next(2) == 0 ? "not a crafter, sorry" : "i dont craft, ask around";
             case "progress":
                 return bot.Level >= 50 ? "50 now, done leveling" : random.Next(2) == 0 ? $"{bot.Level} now, slow but getting there" : $"ok, {bot.Level} now";
             case "late":
@@ -325,24 +322,10 @@ public static class AutonomousChatQuestions
                     return bot.Level >= 50 ? "done leveling, 50 now" : random.Next(2) == 0 ? "yeah, still leveling" : $"still leveling, {bot.Level} now";
                 // "whatcha up to tonight" is open; "u goin to emain later" a yes or no.
                 if (Regex.IsMatch(t, @"^(what|wat|whatcha|watcha|where|wyd)\b|\b(what|where) (are |r )?(you|u)\b|whatcha|watcha|anywhere|somewhere"))
-                    return bot.Type switch
-                    {
-                        BotPersonalityType.Daredevil => "probably the frontier if theres a fight",
-                        BotPersonalityType.Crafter => "crafting mostly",
-                        BotPersonalityType.Explorer => "might wander somewhere new",
-                        BotPersonalityType.Socialite => "whatever the guild is doing",
-                        _ => bot.Level >= 50 ? "not sure yet" : random.Next(2) == 0 ? "prob just leveling" : "leveling, same as always",
-                    };
-                return bot.Type switch
-                {
-                    BotPersonalityType.Daredevil => random.Next(2) == 0 ? "probably, if theres a fight" : "maybe, depends whats going on",
-                    BotPersonalityType.Crafter => random.Next(2) == 0 ? "prob just crafting" : "crafting more likely",
-                    BotPersonalityType.Explorer => random.Next(2) == 0 ? "might wander somewhere new" : "not sure yet, maybe explore a bit",
-                    BotPersonalityType.Socialite => random.Next(2) == 0 ? "whatever the guild is doing" : "if people are going, sure",
-                    _ => bot.Level >= 50
+                    return bot.Level >= 50 ? "not sure yet" : random.Next(2) == 0 ? "prob just leveling" : "leveling, same as always";
+                return bot.Level >= 50
                         ? random.Next(2) == 0 ? "maybe, not sure yet" : "probably at some point"
-                        : random.Next(2) == 0 ? "nah, leveling" : "prob just leveling",
-                };
+                        : random.Next(2) == 0 ? "nah, leveling" : "prob just leveling";
             case "age":
             {
                 // One answer per bot, the same each time it is asked.

@@ -7,7 +7,6 @@
 
 @kind ambient
 @topic holiday
-@who *
 @invites chat
 @needs holiday_halloween
 [anyone|who else is] dressing up for halloween this year?
@@ -17,11 +16,8 @@ carved a pumpkin [with|of] a [{class}|healer] symbol on it. nobody gets it
 halloween party this weekend, going as a [necromancer|skeleton|zombie]. very original i know
 everything in this game is a skeleton anyway, its halloween all year for us
 [best|worst] time of year to be a necromancer
-@who Socialite
 [guild|realm] costume party at the bindstone, wear your ugliest armor
-@who NoLifer
 halloween means nobody else is online. more xp for me
-@who *
 @invites ask_plans
 any halloween plans, realm?
 anyone doing anything for halloween or just playing?
@@ -36,7 +32,6 @@ all hallows eve soon. the dead dont need an invitation in albion, they just show
 
 @kind ambient
 @topic holiday
-@who *
 @invites chat
 @needs holiday_halloween,holiday_today
 happy halloween realm!
@@ -53,7 +48,6 @@ blessed samhain, hibernia
 
 @kind group
 @topic holiday
-@who *
 @needs holiday_halloween,in_player_group,!in_combat
 these {monsters} are dressed up for halloween too. scary
 brb [10|5], trick or treaters
@@ -64,7 +58,6 @@ brb, doorbell
 
 @kind reply
 @intent greeting
-@who *
 @weight 8
 @needs holiday_halloween
 happy halloween!
@@ -78,21 +71,17 @@ happy samhain [:)|]
 
 @kind ambient
 @topic holiday
-@who *
 @invites chat
 @needs holiday_thanksgiving
 long weekend coming. [so much|four days of] leveling time
 thanksgiving at my [aunts|folks|in-laws]. hoping they have a phone line i can borrow
 [my mom|my grandma] says no computer during dinner. i said what about after
-@who Crafter
 black friday is for suckers. i do my shopping at the {capital} merchants
-@who *
 @invites ask_plans
 anyone else hiding from family and playing over the holiday?
 
 @kind ambient
 @topic holiday
-@who *
 @invites chat
 @needs holiday_thanksgiving,holiday_today
 happy thanksgiving realm
@@ -104,14 +93,12 @@ back from dinner, [three|two] plates in. what did i miss
 
 @kind group
 @topic holiday
-@who *
 @needs holiday_thanksgiving,in_player_group,!in_combat
 brb, pie
 [so full|stuffed], might fall asleep on the keyboard. wake me if i die
 
 @kind reply
 @intent greeting
-@who *
 @weight 8
 @needs holiday_thanksgiving
 happy thanksgiving!
@@ -122,7 +109,6 @@ you too, hope you ate well
 
 @kind ambient
 @topic holiday
-@who *
 @invites chat
 @needs holiday_christmas
 [christmas shopping done?|anyone done their christmas shopping?] i havent started
@@ -130,11 +116,8 @@ you too, hope you ate well
 the {capital} merchants should put up some [lights|decorations] for christmas
 [got|bought] my [brother|sister|kid] this game for christmas. [now i need a healer in the family|dont tell them]
 asked for a new video card for christmas. [fingers crossed|probably getting socks]
-@who Crafter
 christmas sale at my stall, everything slightly less overpriced
-@who NoLifer
 two weeks off work. see you all at 50
-@who *
 @invites ask_plans
 anyone getting time off for the holidays?
 @invites chat
@@ -147,7 +130,6 @@ long night of the year is close. good time for stories by the fire
 
 @kind ambient
 @topic holiday
-@who *
 @invites chat
 @needs holiday_christmas,holiday_today
 merry christmas realm!
@@ -162,7 +144,6 @@ nollaig shona, hibernia
 
 @kind group
 @topic holiday
-@who *
 @needs holiday_christmas,in_player_group,!in_combat
 merry christmas group [:)|]
 [best|only] christmas present is a group that doesnt wipe
@@ -171,7 +152,6 @@ brb, family wants pictures
 
 @kind reply
 @intent greeting
-@who *
 @weight 8
 @needs holiday_christmas
 merry christmas!
@@ -184,7 +164,6 @@ god jul! [:)|]
 
 @kind ambient
 @topic holiday
-@who *
 @invites chat
 @needs holiday_newyear
 new years resolution: [hit 50|stop dying to adds|actually finish a set of armor|less time in game]. one of those is a lie
@@ -192,12 +171,10 @@ new years resolution: [hit 50|stop dying to adds|actually finish a set of armor|
 @invites ask_plans
 anyone ringing in the new year in game?
 @invites chat
-@who NoLifer
 [best|only] new years plan: double xp from nobody else being online
 
 @kind ambient
 @topic holiday
-@who *
 @invites chat
 @needs holiday_newyear,holiday_today
 happy new year realm!
@@ -209,7 +186,6 @@ happy new year from the realm, [dont drink and pull|stay safe out there]
 
 @kind reply
 @intent greeting
-@who *
 @weight 8
 @needs holiday_newyear
 happy new year!
@@ -219,17 +195,14 @@ happy new year to you too [:)|]
 
 @kind ambient
 @topic holiday
-@who *
 @invites chat
 @needs holiday_valentines
 [playing|in game] on valentines day. [dont tell my girlfriend|she thinks im at work]
 my valentine is my [healer|minstrel|tank]. [true love|they never let me die]
-@who Socialite
 roses are red, my health is too. heal me
 
 @kind ambient
 @topic holiday
-@who *
 @invites chat
 @needs holiday_stpatricks
 everyone is irish today
@@ -241,7 +214,6 @@ green beer tonight. if i pull a whole camp, thats why
 
 @kind ambient
 @topic holiday
-@who *
 @invites chat
 @needs holiday_aprilfools
 [heard|patch notes say] they are giving everyone free level 50s today. [april fools|lol]
@@ -250,7 +222,6 @@ my guild leader said hes quitting. checked the date, back to leveling
 
 @kind reply
 @intent greeting
-@who *
 @weight 6
 @needs holiday_valentines
 happy valentines day [:)|]
@@ -261,7 +232,6 @@ happy st patricks!
 
 @kind ambient
 @topic holiday
-@who *
 @invites chat
 @needs holiday_easter
 [family|easter] dinner tomorrow, getting my levels in tonight
@@ -270,7 +240,6 @@ happy st patricks!
 
 @kind ambient
 @topic holiday
-@who *
 @invites chat
 @needs holiday_midsummer
 [longest day of the year|midsummer] and im spending it [in game|indoors]. [no regrets|perfect]
@@ -281,7 +250,6 @@ the fae dance on midsummer night. or so my grandmother said
 
 @kind reply
 @intent greeting
-@who *
 @weight 6
 @needs holiday_easter
 happy easter [:)|]

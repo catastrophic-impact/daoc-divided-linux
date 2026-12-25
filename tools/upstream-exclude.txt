@@ -3,6 +3,8 @@
 source/new-client
 source/tools/OfflineDaoc.Launcher
 source/tools/OfflineDaoc.Launcher.Tests
+source/tools/LauncherLayoutCheck
+tools/installer
 # Passport Desk (bring a character to a friend's world). Windows launcher feature; see UPSTREAM.md for the hooks we cut out.
 source/tools/OfflineDaoc.Passport
 source/tools/OfflineDaoc.Passport.Cli

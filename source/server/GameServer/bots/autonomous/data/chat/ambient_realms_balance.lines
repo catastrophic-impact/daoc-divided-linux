@@ -5,7 +5,6 @@
 # ---- Midgard ----------------------------------------------------------------------------------
 @kind ambient
 @realm mid
-@who *
 [the snow|the cold|the wind] [up here|in midgard] [keeps you honest|makes you tough|teaches you to keep moving]
 [a good fire|a warm hearth|a mug of mead] [after a long hunt|after a hard camp|after a cold walk] [is all a viking needs|beats any treasure]
 [the gods|odin and thor] [watch|are watching] [every fight|every pull], [make it a good one|so dont run|so fight well]
@@ -46,23 +45,16 @@
 [odins gate|the gate at odins] [has|holds] [our|the realms] [pride|honor], [never|dont ever] [let|leave] it [fall|undefended]
 @about
 @levels 1-50
-@who Socialite
 [love|i love] [how|that] [mids|midgard folk] [share|split] [mead|their last mug] [with|even with] [strangers|anyone]
-@who NoLifer
 [been|lived] in [midgard|the north] [since|from] [day one|the first day], [never|wouldnt] [trade|swap] it
-@who Explorer
 [every|each] [fjord|valley|ridge] [up here|in midgard] [hides|has] [something|a cave|a story] [nobody|no one] [talks about|mentions]
-@who Crafter
 [dwarven|a dwarven] [forge|smith] [makes|turns out] [the best|better] [axes|mail] [in any realm|than albs ever will]
-@who Daredevil
 [give me|i want] [a cliff|a frozen lake|a troll camp] [and a dare|and a bet], [i will|ill] [take it|do it]
-@who Leveler
 [midgard|the north] [rewards|pays] [the patient|the steady|those who grind], [keep|just keep] [swinging|pulling]
 
 # ---- Albion -----------------------------------------------------------------------------------
 @kind ambient
 @realm alb
-@who *
 @about place
 [albion|our realm] [was built|stands] on [stubbornness|tea and stubbornness|old stone and old grudges]
 [a good|any good] [armsman|paladin] [is|makes] [a wall|the best wall] [nobody|no hib|no mid] [gets past|walks through]
@@ -76,9 +68,7 @@
 [avalon marsh|the marsh] [smells|reeks] [like|of] [old magic|wet stone|something buried]
 [salisbury|salisbury plains] [is|looks] [peaceful|calm] [until|right up until] [the giants|something big] [walk past|turn up]
 @about
-@who Explorer
 [albion|this realm] [still|has] [corners|paths|caves] [i have not|i havent] [found|walked], [and i|i] [have looked|keep looking]
-@who Socialite
 [albs|albion folk] [may be|are] [stubborn|proud], [but|and] [they|we] [never|dont] [leave|abandon] [a friend|a groupmate|anyone] [behind|in a fight]
 [a|any] [cleric|friar] [worth|who is worth] [the name|their robe] [has|keeps] [a hymn|a prayer|a joke] [for every|ready for any] [occasion|fight]
 [albion|our realm] [remembers|honors] [arthur|the old king] [in|with] [every|each] [banner|knight|stone]
@@ -94,21 +84,15 @@
 [the tomb of mithra|mithra] [is|was] [where|the place] [i|half the realm] [learned|first learned] [what fear|what a train] [feels like|is]
 [snowdonia|the snowdonia hills] [are|feel] [cold|colder] than [they look|you expect|any map says]
 @about
-@who Explorer
 [i swear|honestly] [every|each] [hill|ridge|valley] [in albion|in this realm] [has|hides] [a cave|a ruin|a path] [nobody|no one] [mapped|marked]
-@who Crafter
 [albion|albion's] [smiths|crafters] [make|turn out] [the|some of the] [finest|best] [plate|armor] [anywhere|in any realm], [no arguing|dont argue]
-@who NoLifer
 [albion|this realm] [since|from] [day one|the very first night], [and i still havent seen|still havent seen] [it all|everything]
-@who Daredevil
 [the|any] [giants|big ones] [out on the plains|up in the hills] [look like|are] [a challenge|fun], [someone hold|anyone want to hold] my [ale|helm]
-@who Leveler
 [albion|our realm] [rewards|pays back] [the steady grinders|those who keep pulling|those who grind], [one bubble|one level] at a time
 
 # ---- Hibernia ---------------------------------------------------------------------------------
 @kind ambient
 @realm hib
-@who *
 [the|our] [music|songs] [in|of] [hibernia|this realm] [never|dont] [stop|really stop], [even|not even] [in|during] [a fight|the worst of it]
 [the sidhe|the old folk] [are|is] [watching|listening], [my|our] [grandmother|elders] [always|used to] [said so|say so]
 [lurikeens|a lurikeen] [are|is] [small|tiny] [but|and] [never|nobody] [forget|forgets] [a slight|an insult|a debt]
@@ -137,15 +121,9 @@ a sylvan standing [still|so still] looks [just|exactly] like [a tree|a stump], a
 [emain|emain macha] [belongs|was always meant] [to|for] [hibernia|us], [the|those] [albs|mids] [just|only] [visit|borrow it]
 [a|any] [hib|hibernian] [group|zerg] [on|in] [the move|full song] [sounds|is] [like|as] [a festival|a storm|a wedding] [with|but with] [swords|mezzes]
 @about
-@who Socialite
 [hibs|hibernia folk] [will|always] [share|split] [a song|a fire|their last pot] [with|even with] [a|any] [stranger|newcomer]
-@who Explorer
 [every|each] [glen|hill|lake] in [hibernia|this realm] [hides|has] [something|a cave|a story] [nobody|no one] [talks about|mentions]
-@who Crafter
 [hib|hibernian] [tailors|crafters] [make|turn out] [the finest|the best] [cloth|leather|bows] [in any realm|anywhere]
-@who NoLifer
 [been|lived] in [hibernia|this realm] [since|from] [day one|the first night], [would not|wouldnt] [trade|swap] it
-@who Daredevil
 [give me|show me] [a|the] [darkest|deepest] [glen|cave|bog] [and|plus] [a bet|a dare], [i will|ill] [do it|go first]
-@who Leveler
 [hibernia|this realm] [rewards|pays] [the patient hunter|the steady ones|those who grind], [keep|just keep] [pulling|going]

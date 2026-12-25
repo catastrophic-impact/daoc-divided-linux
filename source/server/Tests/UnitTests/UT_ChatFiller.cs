@@ -10,7 +10,7 @@ namespace DOL.GS.Tests;
 public class UT_ChatFiller
 {
     private static VC.Line Line(string kind, string topic, string text, params string[] needs) =>
-        new("x", kind, topic, [], "*", [], 1, 50, needs, "", "", 1, text);
+        new("x", kind, topic, "*", [], 1, 50, needs, "", "", 1, text);
 
     private sealed class FixedRandom(double value) : Random
     {

@@ -80,50 +80,12 @@ namespace DOL.GS.Tests
         public void GearPlansAndBusyAnswersComeFromTheBot()
         {
             var r = new Random(2);
-            var bare = new AutonomousChatQuestions.BotFacts(1, 20, "Thane", eRealm.Midgard, 0, BotPersonalityType.Leveler, false, 0, null, 0, 0);
+            var bare = new AutonomousChatQuestions.BotFacts(1, 20, "Thane", eRealm.Midgard, 0, false, 0, null, 0, 0);
             Assert.That(AutonomousChatQuestions.AnswerSelf("gear", "nice armor where from", bare, r), Does.Contain("gear").Or.Contains("any"));
             var crafted = bare with { Equipped = 8, Crafted = 6 };
             Assert.That(AutonomousChatQuestions.AnswerSelf("gear", "whered u get that armor", crafted, r), Does.Contain("craft"));
             Assert.That(AutonomousChatQuestions.AnswerSelf("plans", "u goin to emain later", bare, r), Does.Contain("level"));
             Assert.That(AutonomousChatQuestions.AnswerSelf("busy", "u busy", bare with { Busy = true }, r), Does.Contain("busy").Or.Contains("middle"));
-        }
-
-        [Test]
-        public void TheDunceRageQuitsAndComesBack()
-        {
-            var assembly = typeof(AutonomousBotVoiceCorpus).Assembly;
-            string Read(string suffix)
-            {
-                string name = assembly.GetManifestResourceNames().Single(n => n.EndsWith(suffix, StringComparison.Ordinal));
-                using var stream = assembly.GetManifestResourceStream(name);
-                using var reader = new System.IO.StreamReader(stream);
-                return reader.ReadToEnd();
-            }
-            var corpus = AutonomousBotVoiceCorpus.Parse(Read("chat.corpus.json"), Read("chat.voices.json"));
-            var dunces = corpus.Scenes.Where(scene => scene.Exit.Length > 0).ToArray();
-            Assert.That(dunces.Length, Is.GreaterThanOrEqualTo(6));
-            foreach (var scene in dunces)
-            {
-                // The dunce speaks, and at least five others pile on.
-                Assert.That(scene.Beats.Any(beat => beat.Role == scene.Exit), scene.Id);
-                Assert.That(scene.SpeakingRoles.Length, Is.GreaterThanOrEqualTo(6), scene.Id);
-            }
-            Assert.That(corpus.Lines.Count(line => line.Kind == "session" && line.Topic == "ragequit_back"), Is.GreaterThanOrEqualTo(6));
-            var r = new Random(4);
-            for (int i = 0; i < 200; i++)
-                Assert.That(AutonomousBotSchedule.RageQuitAway(r).TotalHours, Is.InRange(2.0, 6.0));
-            Assert.That(AutonomousBotSchedule.RageQuitting(123456, DateTime.UtcNow), Is.False);
-            // A saved rage quit (offline_bot_ragequits) keeps the dunce away after a restart, until its time is up.
-            DateTime now = DateTime.UtcNow;
-            AutonomousBotSchedule.RestoreRageQuit(987_654_321, now.AddHours(2), now);
-            Assert.That(AutonomousBotSchedule.RageQuitting(987_654_321, now), Is.True);
-            Assert.That(AutonomousBotSchedule.RageQuitting(987_654_321, now.AddHours(3)), Is.False);
-            // The roasts never call the dunce "he" (the dunce may be any bot).
-            foreach (var scene in dunces)
-            foreach (var beat in scene.Beats.Where(beat => beat.Role != scene.Exit))
-            foreach (string variant in beat.Variants)
-                Assert.That(System.Text.RegularExpressions.Regex.IsMatch(variant, @"\b(he|he's|hes|him|his|himself)\b") &&
-                            !System.Text.RegularExpressions.Regex.IsMatch(variant, @"\b(friend|king|guard)\b"), Is.False, $"{scene.Id}: {variant}");
         }
 
         private static readonly string[] Debate =
@@ -199,7 +161,7 @@ namespace DOL.GS.Tests
             Assert.That(AutonomousChatThreads.FollowUpWord("how many?"), Is.EqualTo("howmany"));
             Assert.That(AutonomousChatQuestions.SelfQuestion("are u a crafter?"), Is.EqualTo("craft"));
             Assert.That(AutonomousChatQuestions.SelfQuestion("r u 2 duoing"), Is.Not.EqualTo("level"));
-            var mid = new AutonomousChatQuestions.BotFacts(1, 34, "Thane", eRealm.Midgard, 0, BotPersonalityType.Leveler, false, 0, null);
+            var mid = new AutonomousChatQuestions.BotFacts(1, 34, "Thane", eRealm.Midgard, 0, false, 0, null);
             Assert.That(AutonomousChatQuestions.AnswerSelf("level", "im 30, what lvl r u", mid, r), Does.Contain("34").And.Not.Contain("nope"));
             Assert.That(AutonomousChatQuestions.AnswerSelf("plans", "u still lvling?", mid, r), Does.Not.StartWith("nah"));
             Assert.That(AutonomousChatIntentModel.Predict("are you a noob friendly guild?"), Is.Not.EqualTo(eAutonomousChatIntent.Abuse));
@@ -264,7 +226,7 @@ namespace DOL.GS.Tests
         public void ABotAnswersAboutItselfFromWhatIsTrue()
         {
             var r = new Random(3);
-            var healer = new AutonomousChatQuestions.BotFacts(7, 50, "Druid", eRealm.Hibernia, 25, BotPersonalityType.Crafter, true, 0, "Tir Guard");
+            var healer = new AutonomousChatQuestions.BotFacts(7, 50, "Druid", eRealm.Hibernia, 25, true, 0, "Tir Guard");
             Assert.That(AutonomousChatQuestions.AnswerSelf("level", "r u 50 yet", healer, r), Does.Contain("50"));
             Assert.That(AutonomousChatQuestions.AnswerSelf("class", "are u a healer", healer, r), Does.StartWith("yep"));
             Assert.That(AutonomousChatQuestions.AnswerSelf("rank", "whats ur rr", healer, r), Does.Contain("3L5"));

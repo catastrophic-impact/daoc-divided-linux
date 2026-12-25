@@ -4,7 +4,6 @@
 # ---- thanks: the player said "ty", "thx" -------------------------------------------------
 @kind reply
 @intent thanks
-@who *
 np
 yw
 anytime
@@ -21,19 +20,14 @@ dont mention it
 np {player}
 yw, safe travels
 np, pay it forward
-@who Socialite
 aww np, anytime!
-@who NoLifer
 np. back to it
-@who Daredevil
 np, now go pull something big
-@who Crafter
 np, come back if it breaks
 
 # ---- congrats: someone congratulated the bot ---------------------------------------------
 @kind reply
 @intent congrats
-@who *
 ty!
 thanks
 finally
@@ -48,19 +42,14 @@ ty, the grind continues
 ty, that one hurt
 thx, slow and steady
 ty, next one is the hard one
-@who Socialite
 aww ty {player}!!
-@who Leveler
 ty, right on pace
-@who NoLifer
 ty. onward
-@who Daredevil
 ty, only died twice on the way
 
 # ---- ding: the player announced a level ---------------------------------------------------
 @kind reply
 @intent ding
-@who *
 gz {player}
 grats {player}
 gratz
@@ -74,23 +63,16 @@ congrats {player}
 gratz! new spells?
 gz, the grind pays off
 big gz
-@who Socialite
 yay grats {player}!!
-@who Leveler
 gz, keep that pace up
-@who NoLifer
 gz. next one
-@who Daredevil
 gz, now go pull something orange
-@who Crafter
 gz, need anything made for the new level?
-@who Explorer
 gz, more of the map opens up now
 
 # ---- laugh: "lol", "haha", "rofl" ----------------------------------------------------------
 @kind reply
 @intent laugh
-@who *
 :)
 ikr
 haha
@@ -108,17 +90,13 @@ haha good one
 lol nice
 ok that got me
 @answers
-@who Socialite
 hahaha
-@who NoLifer
 heh. yep
-@who Daredevil
 lol, worth it
 
 # ---- away: "brb", "afk" -------------------------------------------------------------------
 @kind reply
 @intent away
-@who *
 k
 kk
 take ur time
@@ -132,11 +110,8 @@ k, dont get eaten while afk
 ok, ill be around
 go go
 k, ill med up
-@who Socialite
 k! dont be long
-@who NoLifer
 k. ill keep going
-@who Leveler
 k, ill keep killing
 @needs in_group
 k, we will hold here
@@ -144,7 +119,6 @@ k, we will hold here
 # ---- back: "back", "re" -------------------------------------------------------------------
 @kind reply
 @intent back
-@who *
 wb
 wb {player}
 welcome back
@@ -158,17 +132,13 @@ wb, you didnt miss much
 wb, ready to go?
 wb, still alive over here
 yay wb
-@who Socialite
 wb!! missed you
-@who Leveler
 wb, lets get moving
-@who Crafter
 wb, bags emptied?
 
 # ---- rez: "rez pls", "anyone rez?" --------------------------------------------------------
 @kind reply
 @intent rez
-@who *
 ouch, where did you die?
 shout, someone might be close
 oof, what got you?
@@ -206,7 +176,6 @@ sec, almost there
 # ---- alarm: "inc", "inc 10 mids" ----------------------------------------------------------
 @kind reply
 @intent alarm
-@who *
 where?
 how many?
 what classes?
@@ -235,7 +204,6 @@ rgr, omw
 # ---- classtalk: class and spec questions and opinions -------------------------------------
 @kind reply
 @intent classtalk
-@who *
 depends on your spec
 fun but squishy
 every class is fine with a good group
@@ -286,7 +254,6 @@ nightshades are in every bush lately
 # ---- botcheck: "are you a bot?" -----------------------------------------------------------
 @kind reply
 @intent botcheck
-@who *
 lol no
 do i type like one?
 i wish, id level while i sleep
@@ -302,15 +269,12 @@ if i was a bot id pull better
 ask me again in a few hours
 lol, my family asks the same thing
 would a bot get lost this often?
-@who NoLifer
 hard to tell after this many hours
-@who Socialite
 haha no, but thats a new one
 
 # ---- more for older intents ---------------------------------------------------------------
 @kind reply
 @intent unknown
-@who *
 what?
 lol ok
 true
@@ -330,7 +294,6 @@ really?
 
 @kind reply
 @intent grouping
-@who *
 sorry, solo for now
 keep at it, someone will bite
 what level range?
@@ -351,7 +314,6 @@ ask our leader, might be a spot
 
 @kind reply
 @intent greeting
-@who *
 hiya
 heya {player}
 hey all
@@ -370,7 +332,6 @@ evening all
 
 @kind reply
 @intent trading
-@who *
 no idea what its worth
 check the exchange
 pst me
@@ -384,12 +345,10 @@ pst me the stats
 not my class, sorry
 post it on the exchange and wait a bit
 i would just vendor it
-@who Crafter
 pst me what you need made
 
 @kind reply
 @intent help
-@who *
 what is it?
 sure, whats up?
 shoot

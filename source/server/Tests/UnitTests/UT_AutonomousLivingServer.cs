@@ -7,12 +7,22 @@ using System.Runtime.CompilerServices;
 using DOL.Database;
 using DOL.GS.ServerProperties;
 using NUnit.Framework;
-using Schedule = DOL.GS.AutonomousBotSchedule;
 using Living = DOL.GS.AutonomousLivingServer;
 using VC = DOL.GS.AutonomousBotVoiceCorpus;
 
 namespace DOL.GS.Tests
 {
+    /// <summary>A row of its own for the table store's tests.</summary>
+    [DOL.Database.Attributes.DataTable(TableName = "test_living_rows")]
+    public sealed class TableTestRecord : DataObject, ILivingServerRow
+    {
+        public DataObject CopyForSave() => (TableTestRecord)MemberwiseClone();
+
+        [DOL.Database.Attributes.DataElement(AllowDbNull = false, Unique = true, Varchar = 128)] public string Lesson { get; set; } = string.Empty;
+        [DOL.Database.Attributes.DataElement(AllowDbNull = false)] public int Wins { get; set; }
+        [DOL.Database.Attributes.DataElement(AllowDbNull = false)] public int Deaths { get; set; }
+    }
+
     /// <summary>The Living Server's rules that need no running world (docs/LIVING-SERVER.md).</summary>
     [TestFixture]
     public class UT_AutonomousLivingServer
@@ -23,146 +33,19 @@ namespace DOL.GS.Tests
         public void TheChatPartsAreOnAndTheRestOffByDefault()
         {
             var fields = typeof(Properties).GetFields();
-            // The chat-only parts are on: bot voices, bot memory, grats, rezzes, frontier alarms, nemesis talk and body language (owner 2026-12-22).
-            foreach (string name in new[] { "BOT_VOICES_ENABLED", "BOT_LIVING_MEMORY", "BOT_LIVING_GRATS", "BOT_VOICES_TELLS",
-                         "BOT_LIVING_DEATH", "BOT_LIVING_ALARMS", "BOT_LIVING_NEMESIS", "BOT_LIVING_BODY_LANGUAGE" })
+            // The chat-only parts are on: bot voices, grats, rezzes, frontier alarms, body language (owner 2026-12-22).
+            foreach (string name in new[] { "BOT_VOICES_ENABLED", "BOT_LIVING_GRATS", "BOT_VOICES_TELLS",
+                         "BOT_LIVING_DEATH", "BOT_LIVING_ALARMS", "BOT_LIVING_BODY_LANGUAGE" })
             {
                 var field = fields.Single(f => f.Name == name);
                 var attribute = (ServerPropertyAttribute)Attribute.GetCustomAttribute(field, typeof(ServerPropertyAttribute));
                 Assert.That(attribute.DefaultValue, Is.EqualTo(true), name);
             }
-            foreach (string name in new[] { "BOT_LIVING_BREAKS" })
-            {
-                var field = fields.Single(f => f.Name == name);
-                var attribute = (ServerPropertyAttribute)Attribute.GetCustomAttribute(field, typeof(ServerPropertyAttribute));
-                Assert.That(attribute.DefaultValue, Is.EqualTo(false), name);
-                Assert.That(attribute.Category, Is.EqualTo("bots"), name);
-            }
-            var mode = (ServerPropertyAttribute)Attribute.GetCustomAttribute(fields.Single(f => f.Name == "BOT_SCHEDULE_MODE"), typeof(ServerPropertyAttribute));
-            Assert.That(mode.DefaultValue, Is.EqualTo("off"));
-            Assert.That(Schedule.Parse((string)mode.DefaultValue), Is.EqualTo(Schedule.Mode.Off));
-        }
-
-        [TestCase("off", Schedule.Mode.Off)]
-        [TestCase("", Schedule.Mode.Off)]
-        [TestCase(null, Schedule.Mode.Off)]
-        [TestCase("nonsense", Schedule.Mode.Off)]
-        [TestCase("realclock", Schedule.Mode.Off)]
-        [TestCase("session", Schedule.Mode.Session)]
-        [TestCase(" Session ", Schedule.Mode.Session)]
-        [TestCase("clock", Schedule.Mode.Clock)]
-        [TestCase("CLOCK", Schedule.Mode.Clock)]
-        public void ScheduleModesParseLikeTheLauncherWritesThem(string text, Schedule.Mode expected) =>
-            Assert.That(Schedule.Parse(text), Is.EqualTo(expected));
-
-        [Test]
-        public void WithTheScheduleOffEveryBotWantsToBeOnline()
-        {
-            string mode = Properties.BOT_SCHEDULE_MODE;
-            bool breaks = Properties.BOT_LIVING_BREAKS;
-            try
-            {
-                Properties.BOT_SCHEDULE_MODE = "off";
-                Properties.BOT_LIVING_BREAKS = false;
-                Assert.That(Schedule.Active, Is.False);
-                for (long id = 1; id < 200; id++)
-                    Assert.That(Schedule.WantsOnline(new OfflineWorldBotRecord { BotId = id }, DateTime.UtcNow), Is.True);
-            }
-            finally
-            {
-                Properties.BOT_SCHEDULE_MODE = mode;
-                Properties.BOT_LIVING_BREAKS = breaks;
-            }
-        }
-
-        #endregion
-
-        #region Schedule math
-
-        [Test]
-        public void MixIsStableAndSpreadsIds()
-        {
-            Assert.That(Schedule.Mix(42, 1), Is.EqualTo(Schedule.Mix(42, 1)));
-            Assert.That(Schedule.Mix(42, 1), Is.Not.EqualTo(Schedule.Mix(43, 1)));
-            Assert.That(Schedule.Mix(42, 1), Is.Not.EqualTo(Schedule.Mix(42, 2)));
-            double mean = Enumerable.Range(1, 10_000).Average(id => Schedule.Unit(id, 7));
-            Assert.That(mean, Is.InRange(0.48, 0.52));
-        }
-
-        [Test]
-        public void SessionsLastOneToFourHoursWithShortTimesAway()
-        {
-            for (long id = 1; id <= 2_000; id++)
-            {
-                (int online, int away) = Schedule.SessionLengths(id, BotPersonalityType.Leveler);
-                Assert.That(online, Is.InRange(60, 240));
-                Assert.That(away, Is.InRange(20, 120));
-            }
-            (int noLiferOnline, int noLiferAway) = Schedule.SessionLengths(5, BotPersonalityType.NoLifer);
-            (int levelerOnline, int levelerAway) = Schedule.SessionLengths(5, BotPersonalityType.Leveler);
-            Assert.That(noLiferOnline, Is.GreaterThan(levelerOnline));
-            Assert.That(noLiferAway, Is.LessThan(levelerAway));
-        }
-
-        [Test]
-        public void SessionModeKeepsMostBotsOnAndChangesSlowly()
-        {
-            var at = TimeSpan.FromMinutes(300);
-            double share = Enumerable.Range(1, 4_000).Count(id => Schedule.SessionOnline(id, BotPersonalityType.Leveler, at)) / 4000.0;
-            Assert.That(share, Is.InRange(0.55, 0.80), "most of the roster is online at any time");
-            for (long id = 1; id <= 300; id++)
-            {
-                int changes = 0;
-                bool last = Schedule.SessionOnline(id, BotPersonalityType.Leveler, TimeSpan.Zero);
-                for (int minute = 1; minute <= 8 * 60; minute++)
-                {
-                    bool now = Schedule.SessionOnline(id, BotPersonalityType.Leveler, TimeSpan.FromMinutes(minute));
-                    if (now != last) changes++;
-                    last = now;
-                }
-                Assert.That(changes, Is.LessThanOrEqualTo(12), $"bot {id} does not flicker");
-            }
-        }
-
-        [Test]
-        public void ClockModeIsBusyInTheEveningAndQuietOvernight()
-        {
-            var tuesdayEvening = new DateTime(2026, 10, 13, 21, 0, 0, DateTimeKind.Local);
-            var tuesdayDawn = new DateTime(2026, 10, 13, 5, 0, 0, DateTimeKind.Local);
-            var saturdayAfternoon = new DateTime(2026, 10, 17, 15, 0, 0, DateTimeKind.Local);
-            Assert.That(Schedule.ClockShare(tuesdayEvening), Is.GreaterThanOrEqualTo(0.9));
-            Assert.That(Schedule.ClockShare(tuesdayDawn), Is.LessThanOrEqualTo(0.25));
-            Assert.That(Schedule.ClockShare(saturdayAfternoon), Is.GreaterThan(Schedule.ClockShare(tuesdayDawn.AddHours(10))));
-            double Share(DateTime local) => Enumerable.Range(1, 5_000).Count(id => Schedule.ClockOnline(id, BotPersonalityType.Leveler, local)) / 5000.0;
-            Assert.That(Share(tuesdayEvening), Is.EqualTo(Schedule.ClockShare(tuesdayEvening)).Within(0.04));
-            Assert.That(Share(tuesdayDawn), Is.EqualTo(Schedule.ClockShare(tuesdayDawn)).Within(0.04));
-            double noLifers = Enumerable.Range(1, 5_000).Count(id => Schedule.ClockOnline(id, BotPersonalityType.NoLifer, tuesdayDawn)) / 5000.0;
-            Assert.That(noLifers, Is.GreaterThan(Share(tuesdayDawn)), "no-lifers stay up late");
-        }
-
-        [Test]
-        public void ClockModeKeepsTheSameBotsOnAsTheEveningFillsUp()
-        {
-            var dawn = new DateTime(2026, 10, 14, 5, 0, 0, DateTimeKind.Local);
-            var evening = dawn.AddHours(16);
-            for (long id = 1; id <= 3_000; id++)
-                if (Schedule.ClockOnline(id, BotPersonalityType.Leveler, dawn))
-                    Assert.That(Schedule.ClockOnline(id, BotPersonalityType.Leveler, evening), Is.True,
-                        "a bot up at dawn is still up when the evening crowd arrives");
         }
 
         #endregion
 
         #region Memory, alarms, names
-
-        [TestCase(0, 0, 0, "neutral")]
-        [TestCase(1, 0, 0, "friendly")]
-        [TestCase(0, 1, 0, "friendly")]
-        [TestCase(1, 0, 1, "cool")]
-        [TestCase(3, 1, 1, "friendly")]
-        [TestCase(0, 0, 2, "cool")]
-        public void MoodFollowsWhatTheBotRemembers(int grouped, int rezzed, int abused, string mood) =>
-            Assert.That(Living.MoodOf(grouped, rezzed, abused), Is.EqualTo(mood));
 
         [TestCase(3, "3")]
         [TestCase(8, "8")]
@@ -187,12 +70,11 @@ namespace DOL.GS.Tests
         [Test]
         public void TablesChangeRowsInPlace()
         {
-
-            var nemesis = new LivingServerTable<(long, string), OfflineBotNemesisRecord>("test", r => (r.BotId, r.KillerName));
+            var lessons = new LivingServerTable<string, TableTestRecord>("test", r => r.Lesson);
             for (int i = 0; i < 3; i++)
-                nemesis.Change((7, "Brannoc"), () => new OfflineBotNemesisRecord { BotId = 7, KillerName = "Brannoc" }, r => r.Kills++);
-            Assert.That(nemesis.Count, Is.EqualTo(1));
-            Assert.That(nemesis.TryGet((7, "Brannoc"), out var killer) && killer.Kills == 3, Is.True);
+                lessons.Change("bear", () => new TableTestRecord { Lesson = "bear" }, r => r.Wins++);
+            Assert.That(lessons.Count, Is.EqualTo(1));
+            Assert.That(lessons.TryGet("bear", out var bear) && bear.Wins == 3, Is.True);
         }
 
         [Test]
@@ -204,25 +86,24 @@ namespace DOL.GS.Tests
             {
                 var database = DOL.Database.ObjectDatabase.GetObjectDatabase(DOL.Database.Connection.EConnectionType.DATABASE_SQLITE,
                     $"Data Source={Path.Combine(folder, "living.db")};Pooling=False");
-                database.RegisterDataObject(typeof(OfflineBotNemesisRecord));
-                LivingServerTable<(long, string), OfflineBotNemesisRecord> Table() =>
-                    new("test", r => (r.BotId, r.KillerName), null, () => database);
+                database.RegisterDataObject(typeof(TableTestRecord));
+                LivingServerTable<string, TableTestRecord> Table() => new("test", r => r.Lesson, null, () => database);
                 var table = Table();
-                OfflineBotNemesisRecord Create(long bot, string killer) => new() { BotId = bot, KillerName = killer };
-                table.Change((1, "Troll"), () => Create(1, "Troll"), r => r.Kills++);
-                table.Change((1, "Kobold"), () => Create(1, "Kobold"), r => r.Kills++);
+                TableTestRecord Create(string lesson) => new() { Lesson = lesson };
+                table.Change("troll", () => Create("troll"), r => r.Wins++);
+                table.Change("kobold", () => Create("kobold"), r => r.Wins++);
                 table.Flush();
-                table.Change((1, "Troll"), () => Create(1, "Troll"), r => r.Kills++);
-                table.Change((1, "Troll"), () => Create(1, "Troll"), r => r.Revenges++);
+                table.Change("troll", () => Create("troll"), r => r.Wins++);
+                table.Change("troll", () => Create("troll"), r => r.Deaths++);
                 table.Flush();
-                Assert.That(table.RemoveWhere(r => r.KillerName == "Kobold"), Is.EqualTo(1));
+                Assert.That(table.RemoveWhere(r => r.Lesson == "kobold"), Is.EqualTo(1));
                 table.Flush(wait: true);
 
                 var reloaded = Table();
-                reloaded.Load(database.SelectAllObjects<OfflineBotNemesisRecord>());
+                reloaded.Load(database.SelectAllObjects<TableTestRecord>());
                 Assert.That(reloaded.Count, Is.EqualTo(1), "the removed row is deleted");
-                Assert.That(reloaded.TryGet((1, "Troll"), out var troll), Is.True);
-                Assert.That((troll.Kills, troll.Revenges), Is.EqualTo((2, 1)), "changes after the first insert are saved");
+                Assert.That(reloaded.TryGet("troll", out var troll), Is.True);
+                Assert.That((troll.Wins, troll.Deaths), Is.EqualTo((2, 1)), "changes after the first insert are saved");
             }
             finally
             {
@@ -252,111 +133,22 @@ namespace DOL.GS.Tests
             return slots;
         }
 
-        private static VC.Speaker Speaker(BotPersonalityType type, params string[] flags) =>
-            new(11, "Aldwin", eRealm.Albion, "Cleric", 30, type, new HashSet<string>(flags, StringComparer.Ordinal));
-
-        [Test]
-        public void NemesisLinesNameARaceAndClassNeverAName()
-        {
-            var random = new Random(4);
-            var slots = Slots(("killer", "troll"), ("killer_class", "berserker"), ("place", "Caer Benowyc"));
-            var seen = new HashSet<string>();
-            for (int i = 0; i < 200; i++)
-                foreach (string kind in new[] { "nemesis", "revenge" })
-                    if (Corpus.TryPick(kind, Speaker((BotPersonalityType)(i % 6)), slots, null, DateTime.UtcNow, random, out string text, out _))
-                        seen.Add(text.ToLowerInvariant());
-            Assert.That(seen, Is.Not.Empty);
-            Assert.That(seen.Any(text => text.Contains("berserker")), Is.True);
-            Assert.That(seen.All(text => !text.Contains('{')), Is.True, "every slot was filled");
-        }
+        private static VC.Speaker Speaker(params string[] flags) =>
+            new(11, "Aldwin", eRealm.Albion, "Cleric", 30, new HashSet<string>(flags, StringComparer.Ordinal));
 
         [Test]
         public void AlarmLinesNeedTheFrontierAndFillEverySlot()
         {
             var random = new Random(8);
             var slots = Slots(("size", "8"), ("enemy", "mids"), ("place", "Caer Benowyc"), ("classes", "healer, warrior"));
-            Assert.That(Corpus.TryPick("alarm", Speaker(BotPersonalityType.Leveler), slots, null, DateTime.UtcNow, random, out _, out _),
+            Assert.That(Corpus.TryPick("alarm", Speaker(), slots, null, DateTime.UtcNow, random, out _, out _),
                 Is.False, "no alarm outside the frontier");
             for (int i = 0; i < 30; i++)
             {
-                Assert.That(Corpus.TryPick("alarm", Speaker(BotPersonalityType.Daredevil, "in_rvr"), slots, null, DateTime.UtcNow, random,
+                Assert.That(Corpus.TryPick("alarm", Speaker("in_rvr"), slots, null, DateTime.UtcNow, random,
                     out string text, out _), Is.True);
                 Assert.That(text, Does.Not.Contain("{"));
             }
-        }
-
-        [Test]
-        public void GreetingsFollowTheRememberedMood()
-        {
-            var random = new Random(2);
-            var slots = Slots(("player", "Chrisplays"), ("player_class", "cleric"), ("place", "Tomb of Mithra"));
-            var byId = Corpus.Lines.ToDictionary(line => line.Id);
-            foreach (string mood in new[] { "friendly", "neutral", "cool" })
-                for (int i = 0; i < 20; i++)
-                {
-                    Assert.That(Corpus.TryPick("greet", Speaker(BotPersonalityType.Socialite, "knows_player", "player_nearby"), slots, null,
-                        DateTime.UtcNow, random, out _, out string id, mood: mood), Is.True, mood);
-                    Assert.That(byId[id].Mood, Is.EqualTo(mood));
-                }
-        }
-
-        [Test]
-        public void GossipAboutGettingAPlayerIntoAGuildOnlyWhenTheyHaveNone()
-        {
-            // In-game check 2026-10-17: "we should get Claudecheck into a guild" while Claudecheck was in a bot guild.
-            var random = new Random(4);
-            var slots = Slots(("player", "Claudecheck"), ("player_class", "cleric"), ("place", "Campacorentin Forest"));
-            var picked = new Dictionary<bool, HashSet<string>> { [false] = new(), [true] = new() };
-            foreach (bool guildless in new[] { false, true })
-                for (int i = 0; i < 400; i++)
-                    if (Corpus.TryPick("gossip", guildless ? Speaker(BotPersonalityType.Socialite, "knows_player", "player_guildless")
-                                                           : Speaker(BotPersonalityType.Socialite, "knows_player"),
-                            slots, null, DateTime.UtcNow, random, out string text, out _, mood: "friendly"))
-                        picked[guildless].Add(text);
-            Assert.That(picked[false].Where(text => text.Contains("into a guild")), Is.Empty);
-            Assert.That(picked[true].Where(text => text.Contains("into a guild")), Is.Not.Empty);
-        }
-
-        [Test]
-        public void GossipAboutARezOnlyFromABotThePlayerRezzed()
-        {
-            // In-game check 2026-10-18: "Claudecheck rezzed half our group at Campacorentin Forest tonight, what a
-            // legend" from a bot whose memory had 3 groups and no rez, on a day they hadn't met.
-            var random = new Random(5);
-            var slots = Slots(("player", "Claudecheck"), ("player_class", "cleric"), ("place", "Campacorentin Forest"));
-            var picked = new Dictionary<bool, HashSet<string>> { [false] = new(), [true] = new() };
-            foreach (bool rezzed in new[] { false, true })
-                for (int i = 0; i < 400; i++)
-                    if (Corpus.TryPick("gossip", rezzed ? Speaker(BotPersonalityType.Leveler, "knows_player", "player_rezzed_me")
-                                                        : Speaker(BotPersonalityType.Leveler, "knows_player"),
-                            slots, null, DateTime.UtcNow, random, out string text, out _, mood: "friendly"))
-                        picked[rezzed].Add(text);
-            Assert.That(picked[false].Where(text => text.Contains("rez")), Is.Empty);
-            Assert.That(picked[true].Where(text => text.Contains("rez")), Is.Not.Empty);
-            Assert.That(picked[false].Concat(picked[true]).Where(text => text.Contains("tonight")), Is.Empty,
-                "memory has no date, so no gossip claims tonight");
-        }
-
-
-
-        [Test]
-        public void ARememberedPlayerIsAnsweredByNameForEveryOrdinaryIntent()
-        {
-            // In-game check 2026-10-17: known replies were drawn from the general pool too, so few used the name.
-            var random = new Random(6);
-            var slots = Slots(("player", "Chrisplays"), ("player_class", "cleric"), ("place", "Tomb of Mithra"));
-            foreach (string intent in new[] { "greeting", "grouping", "farewell", "grinding", "travel", "help", "banter", "rvr",
-                         "dungeon", "trading", "unknown" })
-                for (int i = 0; i < 12; i++)
-                {
-                    Assert.That(Corpus.TryPick("reply", Speaker((BotPersonalityType)(i % 6), "knows_player"), slots, null, DateTime.UtcNow,
-                        random, out string text, out _, intent, "player"), Is.True, intent);
-                    Assert.That(text, Does.Contain("Chrisplays").IgnoreCase, intent);
-                }
-            Assert.That(Corpus.Lines.Where(line => line.Kind == "reply" && line.Topic == "player").All(line => line.Text.Contains("{player}")),
-                Is.True, "every known-player reply uses the name");
-            Assert.That(Corpus.TryPick("reply", Speaker(BotPersonalityType.Leveler), slots, null, DateTime.UtcNow, random, out _, out _,
-                "greeting", "player"), Is.False, "only for a bot that knows the player");
         }
 
         [Test]
@@ -368,8 +160,8 @@ namespace DOL.GS.Tests
             if (dir == null)
                 Assert.Ignore("docs/LIVING-SERVER.md not found beside the tests.");
             string doc = File.ReadAllText(Path.Combine(dir, "docs", "LIVING-SERVER.md"));
-            foreach (string key in new[] { "bot_living_memory", "bot_living_grats", "bot_living_firsts", "bot_living_death",
-                         "bot_living_alarms", "bot_living_nemesis", "bot_schedule_mode", "bot_living_breaks" })
+            foreach (string key in new[] { "bot_living_grats", "bot_living_firsts", "bot_living_death",
+                         "bot_living_alarms" })
                 Assert.That(doc, Does.Contain(key));
         }
 

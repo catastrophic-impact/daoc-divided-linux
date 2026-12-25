@@ -167,7 +167,7 @@ public class UT_PhysicalSiegeRally
     {
         var force = new AutonomousRvrEventLayer.Force("weight", eRealm.Albion, 8, 50, 2);
         Assert.That(Enumerable.Range(0, 100).Count(i => AutonomousRvrEventLayer.ChooseIntent(force, false, true, true, i / 100d) == AutonomousRvrEventLayer.Intent.AssaultRelicKeep), Is.EqualTo(15));
-        var rolls = Enumerable.Range(0, 100).Select(i => AutonomousObjectiveAssignments.RollLevelFiftyObjective(new FixedRoll(i / 100d))).ToArray();
+        var rolls = Enumerable.Range(0, 100).Select(i => AutonomousBotGoalPolicy.Choose(50, new FixedRoll(i / 100d))).ToArray();
         Assert.That(rolls.Count(k => k == eAutonomousObjectiveKind.RvR), Is.EqualTo(40));
         Assert.That(rolls.Count(k => k == eAutonomousObjectiveKind.GroupPve), Is.EqualTo(40));
         Assert.That(rolls.Count(k => k == eAutonomousObjectiveKind.SoloPve), Is.EqualTo(20));

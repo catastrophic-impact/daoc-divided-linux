@@ -58,18 +58,18 @@ namespace DOL.GS.Tests
             Assert.That(mate.Min, Is.LessThan(area.Min));
             Assert.That(BotIncomingFireReaction.MaxHoldMilliseconds, Is.EqualTo(2_500));
             Assert.That(BotIncomingFireReaction.DelayRange(BotIncomingFireKind.None), Is.EqualTo((0, 0)));
-            Assert.That(BotIncomingFireReaction.DelayMilliseconds(BotIncomingFireKind.None, 1, 1, 0.5), Is.Zero);
-            Assert.That(BotIncomingFireReaction.DelayMilliseconds(BotIncomingFireKind.Area, 1.15, 1.3, 0.99, unseen: true),
+            Assert.That(BotIncomingFireReaction.DelayMilliseconds(BotIncomingFireKind.None, 1, 0.5), Is.Zero);
+            Assert.That(BotIncomingFireReaction.DelayMilliseconds(BotIncomingFireKind.Area, 1.15, 0.99, unseen: true),
                 Is.EqualTo(BotIncomingFireReaction.MaxHoldMilliseconds), "the slowest draw is capped");
-            Assert.That(BotIncomingFireReaction.DelayMilliseconds(BotIncomingFireKind.Area, 1, 1, 0.0),
-                Is.LessThan(BotIncomingFireReaction.DelayMilliseconds(BotIncomingFireKind.Area, 1, 1, 0.99)));
+            Assert.That(BotIncomingFireReaction.DelayMilliseconds(BotIncomingFireKind.Area, 1, 0.0),
+                Is.LessThan(BotIncomingFireReaction.DelayMilliseconds(BotIncomingFireKind.Area, 1, 0.99)));
         }
 
         [Test]
         public void An_unseen_attacker_takes_half_a_second_to_a_second_longer_to_find()
         {
-            int seen = BotIncomingFireReaction.DelayMilliseconds(BotIncomingFireKind.Direct, 1, 1, 0.5);
-            int unseen = BotIncomingFireReaction.DelayMilliseconds(BotIncomingFireKind.Direct, 1, 1, 0.5, unseen: true);
+            int seen = BotIncomingFireReaction.DelayMilliseconds(BotIncomingFireKind.Direct, 1, 0.5);
+            int unseen = BotIncomingFireReaction.DelayMilliseconds(BotIncomingFireKind.Direct, 1, 0.5, unseen: true);
             Assert.That(unseen - seen, Is.InRange(BotIncomingFireReaction.UnseenMinMilliseconds, BotIncomingFireReaction.UnseenMaxMilliseconds + 1));
         }
 
@@ -82,22 +82,8 @@ namespace DOL.GS.Tests
             Assert.That(Role(eCharacterClass.Eldritch), Is.EqualTo(1.15));
             Assert.That(Role(eCharacterClass.Cleric), Is.EqualTo(1.0), "a healer heals during the hold anyway");
             Assert.That(Role(eCharacterClass.Mercenary), Is.EqualTo(1.0));
-            Assert.That(BotIncomingFireReaction.DelayMilliseconds(BotIncomingFireKind.Area, Role(eCharacterClass.Armsman), 1, 0.5),
-                Is.LessThan(BotIncomingFireReaction.DelayMilliseconds(BotIncomingFireKind.Area, Role(eCharacterClass.Cabalist), 1, 0.5)));
-        }
-
-        [Test]
-        public void Personality_risk_scales_the_delay_and_no_personality_is_neutral()
-        {
-            Assert.That(BotIncomingFireReaction.PersonalityFactor(0), Is.EqualTo(1.3).Within(1e-9), "a cautious bot is slower");
-            Assert.That(BotIncomingFireReaction.PersonalityFactor(9), Is.EqualTo(0.75).Within(1e-9), "a daredevil is quicker");
-            Assert.That(BotIncomingFireReaction.PersonalityFactor(-3), Is.EqualTo(BotIncomingFireReaction.PersonalityFactor(0)), "clamped");
-            Assert.That(BotIncomingFireReaction.PersonalityFactor(12), Is.EqualTo(BotIncomingFireReaction.PersonalityFactor(9)), "clamped");
-            Assert.That(BotIncomingFireReaction.PersonalityFactor(null), Is.EqualTo(1.0), "personalities off: neutral");
-            Assert.That(BotIncomingFireReaction.DelayMilliseconds(BotIncomingFireKind.Direct, 1, BotIncomingFireReaction.PersonalityFactor(9), 0.5),
-                Is.LessThan(BotIncomingFireReaction.DelayMilliseconds(BotIncomingFireKind.Direct, 1, BotIncomingFireReaction.PersonalityFactor(1), 0.5)));
-            // Daredevil risk band 7-9 against Crafter 0-3 (AutonomousBotPersonality): a Daredevil reacts faster.
-            Assert.That(BotIncomingFireReaction.PersonalityFactor(7), Is.LessThan(BotIncomingFireReaction.PersonalityFactor(3)));
+            Assert.That(BotIncomingFireReaction.DelayMilliseconds(BotIncomingFireKind.Area, Role(eCharacterClass.Armsman), 0.5),
+                Is.LessThan(BotIncomingFireReaction.DelayMilliseconds(BotIncomingFireKind.Area, Role(eCharacterClass.Cabalist), 0.5)));
         }
 
         [TestCase(true, true, false, false, false, true, TestName = "Applies: an autonomous gamebot on its own")]

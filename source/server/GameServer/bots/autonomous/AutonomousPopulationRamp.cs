@@ -13,6 +13,11 @@ public static class AutonomousPopulationRamp
     public const double EarlyPopulationFraction = 0.33d;
     public const int EarlyRampMinutes = 5;
 
+    /// <summary>daoc-divided-linux: with level-of-detail only the bots near a player log in, so the long ramp only kept them waiting.</summary>
+    public const int LodRampMinutes = 2;
+
+    public static int Minutes(int setting, bool levelOfDetail) => levelOfDetail ? Math.Min(setting, LodRampMinutes) : setting;
+
     public static int DesiredActiveCount(bool enabled, int rosterCount, int rampMinutes, TimeSpan sinceStartup)
     {
         if (!enabled || rosterCount <= 0)

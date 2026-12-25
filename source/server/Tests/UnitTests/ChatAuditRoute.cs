@@ -27,7 +27,7 @@ namespace DOL.GS.Tests
         }
 
         internal static readonly AutonomousChatQuestions.BotFacts Me =
-            new(501, 30, "Thane", eRealm.Midgard, 13, BotPersonalityType.Leveler, false, 2, null, Name: "Brannoc", Zone: "Myrkwood Forest",
+            new(501, 30, "Thane", eRealm.Midgard, 13, false, 2, null, Name: "Brannoc", Zone: "Myrkwood Forest",
                 Target: "Large Frost Giant", Spec: "39 hammer, 30 shield");
 
         internal static AutonomousChatQuestions.WorldFacts World => new(eRealm.Hibernia,

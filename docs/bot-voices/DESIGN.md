@@ -298,8 +298,7 @@ ding in /faction gets 1-3, a "lol" usually none, a named bot always answers. A s
 `bot_voices_faction_rate`) and `bot_voices_tells` exist; see [TALKING-UPDATE.md](TALKING-UPDATE.md). The table below is
 the original plan.
 
-**Status (2026-10-12):** `bot_voices_enabled` and `bot_voices_debates` exist (see
-[../BOT-PERSONALITIES.md](../BOT-PERSONALITIES.md)). The others come with memory (step 3) and aren't
+**Status (2026-10-12):** `bot_voices_enabled` and `bot_voices_debates` exist. The others come with memory (step 3) and aren't
 in the server yet.
 
 | Setting | Default | Meaning |
@@ -334,8 +333,7 @@ in the server yet.
 
 **Status (2026-10-12):** steps 1, 2 and 4 are in the server on `feature/bot-personalities`, off by
 default, with unit tests; nothing has been checked in game yet. Step 3 (memory) hasn't started, so
-lines with `{player}`, `{place}` or `{player_class}` are skipped. Details:
-[../BOT-PERSONALITIES.md](../BOT-PERSONALITIES.md).
+lines with `{player}`, `{place}` or `{player_class}` are skipped. Personalities were removed on 2026-12-25.
 
 1. **Research brief, this design and the first corpus** (this branch). No game code yet.
 2. **Voices:**

@@ -1,5 +1,27 @@
 CHANGES (short tldr, newest first)
 
+2026-12-25
+- Bots no longer learn which monsters are too strong from their own wins and deaths (bot_mob_lessons); camps and route fights go by con colour, and harder camps are still tried now and then.
+- Bots no longer learn to avoid camps: the "camp found empty" and "bots keep dying here" lists are gone. Crowd spreading and unreachable-camp checks stay.
+- Removed bot personalities (bot_personalities_enabled, /personality): every bot now draws goals, camps, town breaks and chat lines the same way. About one in seven still talks more than the rest.
+- Removed the bot nemesis feature (bot_living_nemesis): bots no longer remember who killed them or talk about revenge.
+- Removed channel follow-ups: bots no longer ask later how a group search, camp hunt, death or debate turned out.
+- Removed bot memory of you: no remembered greetings, gossip, friend tells or out-of-the-blue messages (bot_living_memory). Reactions to your death or new gear, rez offers, replies and group invites stay.
+- Bots below 50 now get a chance of better merchant gear for their level when they log in (bot_level_gear_chance_percent, 50 per slot, 0 = off). Better earned items are never replaced.
+- Bots no longer say goodbye when they go to sleep or log out.
+- Removed the Windows launcher and Windows installer (this is a Linux-only project).
+- Removed the bot login schedule (bot_schedule_mode), "brb" breaks (bot_living_breaks) and rage quits, including the "dunce" argument scenes. "No players, no bots" works as before.
+- Removed bot quests (bot_quests). Bots level by hunting; player quests are unchanged.
+- /buffme (free full buffs) is off by default (buffme_enabled).
+- Removed the roleplayer bots (thee-and-thou speech and the realm mocking them). Bots still answer a player's own roleplay lines.
+- Fixed: sleeping bots could be placed at camps in another realm's lands. Already misplaced ones are moved on their own.
+- Fixed: inviting a far, sleeping bot could wake it at its old spot instead of beside you (another zone in the group window, greetings naming the wrong place).
+- Fixed: the group window is refreshed when a grouped bot changes region.
+- Battleground bots no longer always go for the central keep: each realm decides together every 5 to 15 minutes (18% chance, bot_battleground_keep_chance_percent), else they roam.
+- Fixed: a sleeping bot parked in another region than its camp never moved.
+- Recycled bots no longer remember the players their old selves met.
+- With level-of-detail bots on, the login ramp after a server start takes at most 2 minutes instead of 15.
+
 2026-12-24
 - Travel network rebuilt from the camps bots actually use: 98 zones, 99.7% of hunting camps reachable.
 - Bots no longer run long path searches in zones with a travel network; they follow it (navmesh_bot_long_search_distance, default 6000).
@@ -118,3 +140,5 @@ CHANGES (short tldr, newest first)
 - Only the newest 3 world-update backups are kept; older ones are deleted after an update.
 - A bot on its own in a place with no map (such as catacombs) is now sent back to its realm capital within about 30 seconds, and the server log records it.
 - Fixed an error in bot guild upkeep when no bot was left to place.
+- Each bot now picks its own next activity from the goal percentages for its level; the server no longer balances the numbers across all bots.
+- Removed unused bot decision code left over from the old design.

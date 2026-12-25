@@ -7,7 +7,7 @@ namespace DOL.GS;
 
 /// <summary>
 /// The periodic part of the living-world features (AutonomousLivingServer.Pulse, once a second on the game loop): reputation
-/// roleplayers' in-character lines and true rumours. Each part has its own
+/// true rumours. Each part has its own
 /// switch and timing, and one failing part never stops the others.
 /// </summary>
 public static class AutonomousLivingWorld
@@ -30,13 +30,12 @@ public static class AutonomousLivingWorld
     public static void Pulse(long now)
     {
         Run("session openers", () => Sessions(now));
-        Run("roleplayers", () => AutonomousRoleplayers.Pulse(now));
         Run("rumours", () => AutonomousRumours.Pulse(now));
     }
 
     /// <summary>
     /// The first half hour of a session has the signature moments (owner 2026-10-28: "I really want this update to feel
-    /// like a major difference"): the first /faction scene comes 5-10 minutes in and a roleplayer speaks 6-18 minutes in.
+    /// like a major difference"): the first /faction scene comes 5-10 minutes in.
     /// A friend's first tell already comes 4-10 minutes in (AutonomousLivingServer).
     /// </summary>
     private static void Sessions(long now)
@@ -57,7 +56,6 @@ public static class AutonomousLivingWorld
             Log.Info($"LIVING_SESSION_START realm={GlobalConstants.RealmToName(realm)} away_minutes={(goneSince > 0 ? (now - goneSince) / 60_000 : -1)}");
             Run("session debates", () => AutonomousBotDebates.OnSessionStart(realm, now));
             Run("session tales", () => AutonomousTales.OnSessionStart(realm, now));
-            Run("session roleplayers", () => AutonomousRoleplayers.OnSessionStart(realm, now));
         }
     }
 

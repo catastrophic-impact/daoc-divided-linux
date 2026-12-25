@@ -29,7 +29,7 @@ public static class AutonomousChatReplyBudget
     {
         if (busy)
             return BusyAcks[random.Next(BusyAcks.Length)];
-        int own = (int)(AutonomousBotPersonality.Mix(botId, 53) % (ulong)Acks.Length);
+        int own = (int)(BotHash.Mix(botId, 53) % (ulong)Acks.Length);
         return random.NextDouble() < 0.7 ? Acks[(own + random.Next(3)) % Acks.Length] : Acks[random.Next(Acks.Length)];
     }
 

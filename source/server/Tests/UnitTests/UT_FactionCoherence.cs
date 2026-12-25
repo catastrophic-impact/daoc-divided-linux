@@ -289,17 +289,14 @@ public class UT_FactionCoherence
     // ---- 3. reactions -------------------------------------------------------------------------------------------------------
 
     [Test]
-    public void ABotsOwnMomentDrawsOneOrTwoReactionsAndNewsAtMostThree()
+    public void NewsDrawsAtMostThreeReactions()
     {
         var random = new Random(10);
         for (int i = 0; i < 1_000; i++)
         {
-            Assert.That(AutonomousChatBursts.CappedSize("revenge", 6, 900, random), Is.InRange(1, 2));
-            Assert.That(AutonomousChatBursts.CappedSize("nemesis", 6, 900, random), Is.InRange(1, 2));
             Assert.That(AutonomousChatBursts.CappedSize("keep_lost", 8, 100, random), Is.InRange(1, 3));
             Assert.That(AutonomousChatBursts.CappedSize("keep_lost", 8, 1_000, random), Is.InRange(1, 3), "a full realm too");
         }
-        Assert.That(AutonomousChatBursts.SpreadMs("revenge", AutonomousChatBudget.Current), Is.LessThanOrEqualTo(20_000), "and soon after it");
         Assert.That(AutonomousChatBursts.SpreadMs("keep_lost", AutonomousChatBudget.Current), Is.LessThanOrEqualTo(45_000));
     }
 
@@ -333,11 +330,10 @@ public class UT_FactionCoherence
         Assert.That(Ex.Fits(6.5, 7.0), Is.True, "exactly at the ceiling fits");
         Assert.That(Ex.ExemptFromCeiling(new Ex.Source("event", 1, 0, "teller")), Is.True);
         Assert.That(Ex.ExemptFromCeiling(new Ex.Source("player", 0, 0, "answerer")), Is.True);
-        foreach (string feature in new[] { "thread", "story", "burst", "nemesis", "revenge", "news", "debate", "exchange_ad", "ambient", "field", "reaction" })
+        foreach (string feature in new[] { "thread", "story", "burst", "news", "debate", "exchange_ad", "ambient", "field", "reaction" })
             Assert.That(Ex.ExemptFromCeiling(new Ex.Source(feature, 1, 0, "x")), Is.False, feature);
         Assert.That(Ex.ExemptFromCeiling(null), Is.False, "an untagged line waits its turn too");
         Assert.That(AutonomousChatBursts.IsEvent("keep_lost") && AutonomousChatBursts.IsEvent("relic_won") && AutonomousChatBursts.IsEvent("first"), Is.True);
-        Assert.That(AutonomousChatBursts.IsEvent("nemesis") || AutonomousChatBursts.IsEvent("revenge"), Is.False);
     }
 
     [Test]
@@ -404,16 +400,16 @@ public class UT_FactionCoherence
     }
 
     /// <summary>
-    /// Every scene in the corpus (the dunce's roasts, storyline episodes, debates), played by the beat rules (a model of
+    /// Every scene in the corpus (storyline episodes, debates), played by the beat rules (a model of
     /// PlayBeat's decisions), with the first speaker, right after its first line, busy for minutes in one run and gone from the
     /// game in another: a role is said by one bot only, never a stand-in once it has spoken. A busy one is waited for and then
-    /// says its lines (the scene plays to its end, a dunce to its rage quit); one that left ends the scene.
+    /// says its lines (the scene plays to its end); one that left ends the scene.
     /// </summary>
     [Test]
     public void ARoleIsSaidByOneBotInEveryScene()
     {
         VC.Scene[] scenes = AutonomousBotVoices.Corpus.Scenes;
-        int dunces = 0, debates = 0, ended = 0, busyPlayedOut = 0, busyOthers = 0;
+        int debates = 0, ended = 0, busyPlayedOut = 0, busyOthers = 0;
         foreach (VC.Scene scene in scenes)
             foreach (string mode in new[] { "leaves", "busy" })
             {
@@ -467,12 +463,8 @@ public class UT_FactionCoherence
                     if (!end)
                         busyPlayedOut++;
                 }
-                if (scene.Exit.Length > 0)
-                    dunces++;
-                else
-                    debates++;
+                debates++;
             }
-        Assert.That(dunces, Is.GreaterThanOrEqualTo(12), "the dunce scenes, both ways");
         Assert.That(debates, Is.GreaterThan(0));
         Assert.That(ended, Is.GreaterThan(0), "scenes whose first speaker left ended");
         Assert.That(busyPlayedOut, Is.EqualTo(busyOthers), "a busy speaker that spoke is waited for and goes on: every dunce scene and debate plays out");
@@ -511,19 +503,6 @@ public class UT_FactionCoherence
         }
     }
 
-    /// <summary>The RC1 live check: Cabowyn greeted Manawatch twice a second apart (a GM test had cleared the cooldowns).</summary>
-    [Test]
-    public void ABotGreetsAPlayerOncePerMeeting()
-    {
-        const long now = 50 * 60_000, never = long.MinValue / 2;
-        Assert.That(AutonomousLivingServer.MayGreet(never, 0, now), Is.True);
-        Assert.That(AutonomousLivingServer.MayGreet(never, now + 1_500, now), Is.False, "a greeting on its way");
-        Assert.That(AutonomousLivingServer.MayGreet(now - 1_000, 0, now), Is.False, "greeted a second ago");
-        Assert.That(AutonomousLivingServer.MayGreet(now - AutonomousLivingServer.MeetingMs + 1, 0, now), Is.False);
-        Assert.That(AutonomousLivingServer.MayGreet(now - AutonomousLivingServer.MeetingMs, 0, now), Is.True, "a new meeting");
-    }
-
-
     [Test]
     public void ASceneBeatWaitsForRoomAndOnlyACutSceneLosesItsEnd()
     {
@@ -532,10 +511,6 @@ public class UT_FactionCoherence
         Assert.That(AutonomousBotDebates.DecideRoom(false, AutonomousBotDebates.MaxRoomWaits - 1), Is.EqualTo(AutonomousBotDebates.RoomDecision.Wait));
         Assert.That(AutonomousBotDebates.DecideRoom(false, AutonomousBotDebates.MaxRoomWaits), Is.EqualTo(AutonomousBotDebates.RoomDecision.Cut));
         Assert.That(AutonomousBotDebates.DecideRoom(true, AutonomousBotDebates.MaxRoomWaits), Is.EqualTo(AutonomousBotDebates.RoomDecision.Speak));
-        // A dunce cut short after its own lines still rage quits; one cut before it spoke doesn't.
-        Assert.That(AutonomousBotDebates.ExitOnCut("A", ["A", "B", "C"]), Is.True);
-        Assert.That(AutonomousBotDebates.ExitOnCut("A", ["B"]), Is.False);
-        Assert.That(AutonomousBotDebates.ExitOnCut("", ["A"]), Is.False, "a scene with no exit");
         Assert.That(Ex.IsScene(new Ex.Source("debate", 1, 0, "A")) && Ex.IsScene(new Ex.Source("storyline", 1, 0, "B")), Is.True);
         Assert.That(Ex.IsScene(new Ex.Source("thread", 1, 0, "asker")), Is.False);
         // A tale is a scene too: its own lines go while it holds the channel (PC check 2026-11-10: they were held with the rest).
@@ -546,20 +521,20 @@ public class UT_FactionCoherence
     }
 
     /// <summary>
-    /// Every scene in the corpus (debates, storyline episodes, the dunce's roasts) played as AutonomousBotDebates.PlayBeat plays
+    /// Every scene in the corpus (debates, storyline episodes) played as AutonomousBotDebates.PlayBeat plays
     /// it, on a realm whose /faction is already at its ceiling: the two minutes before are full, every other line yields to the
     /// scene (BroadcastFactionAsWritten), and a realm event's capped burst lands in the middle. Each beat waits for room
-    /// (DecideRoom), never longer than the cut, and the scene plays every line in order to its end, so a dunce's exit runs.
+    /// (DecideRoom), never longer than the cut, and the scene plays every line in order to its end, so its exit runs.
     /// A model of the beat loop, not the game's timers: no bots log off here.
     /// </summary>
     [Test]
     public void EveryScenePlaysToItsEndOnARealmAtItsCeiling()
     {
         var settings = AutonomousChatBudget.Current;
-        var band = AutonomousChatBudget.Band(settings, AutonomousChatBudget.Channel.Faction, SimRealmBots, 20, false, 1.0);
+        var band = AutonomousChatBudget.Band(settings, AutonomousChatBudget.Channel.Faction, SimRealmBots, 20, 1.0);
         VC.Scene[] scenes = AutonomousBotVoices.Corpus.Scenes;
         Assert.That(scenes.Length, Is.GreaterThan(20));
-        int dunces = 0, stories = 0, debates = 0;
+        int stories = 0, debates = 0;
         foreach (VC.Scene scene in scenes)
         {
             var meter = new AutonomousChatBudget.ChannelMeter();
@@ -612,15 +587,8 @@ public class UT_FactionCoherence
             Assert.That(cut, Is.False, $"{scene.Id} was cut at a full channel");
             Assert.That(said, Is.EqualTo(scene.Beats.Where(beat => !beat.IsPause && beat.Variants.Length > 0).Select(beat => beat.Role).ToList()),
                 $"{scene.Id}: every line, in order");
-            if (scene.Exit.Length > 0)
-            {
-                dunces++;
-                Assert.That(said, Does.Contain(scene.Exit), $"{scene.Id}: the dunce spoke, so its exit runs at the end");
-            }
-            else
                 debates++;
         }
-        Assert.That(dunces, Is.GreaterThanOrEqualTo(6), "the dunce scenes");
         Assert.That(debates, Is.GreaterThan(0), "debates");
     }
 
@@ -755,7 +723,6 @@ public class UT_FactionCoherence
 
     [TestCase("AutonomousBotChatCoordinator.TryField", "field")]
     [TestCase("AutonomousBotDebates.PlayBeat", "debate")]
-    [TestCase("AutonomousLivingServer.RecordKill~", "nemesis")]
     [TestCase("AutonomousBotChatCoordinator.SayNews", "news")]
     [TestCase("Something.Else", "other")]
     public void ALineOutsideAnExchangeStillNamesItsFeature(string via, string feature) => Assert.That(BotChatTranscript.FeatureOf(via), Is.EqualTo(feature));
@@ -807,7 +774,7 @@ public class UT_FactionCoherence
     /// <summary>
     /// An evening of a realm's /faction on a simulated clock, with every path that writes to it: unprompted openers (through
     /// the real budget meter: field lines and written remarks), the threads and single reactions they draw, stories from deaths
-    /// and wipes, nemesis and revenge lines with their bursts, keep news (an event) with its burst, debate scenes, and Realm
+    /// and wipes, keep news (an event) with its burst, debate scenes, and Realm
     /// Exchange adverts. <paramref name="fixedCode"/> false plays it the old way: every line of an exchange on its own timer with
     /// the old spacing rule, a busy speaker's thread line dropped, bursts of 3-6 (by the crowd) over 90 s that may overlap, no
     /// short-reaction window, only openers and burst lines held by the ceiling, adverts 3 minutes apart. True plays the same
@@ -825,7 +792,7 @@ public class UT_FactionCoherence
         var stance = new AutonomousChatStance();
         var meter = new AutonomousChatBudget.ChannelMeter();
         AutonomousChatBudget.Settings settings = AutonomousChatBudget.Current;
-        var band = AutonomousChatBudget.Band(settings, AutonomousChatBudget.Channel.Faction, SimRealmBots, 20, false, 1.0);
+        var band = AutonomousChatBudget.Band(settings, AutonomousChatBudget.Channel.Faction, SimRealmBots, 20, 1.0);
         evening.Band = band;
         const long key = 1;
         var bots = Enumerable.Range(0, 160).Select(i => new SimBot
@@ -1023,16 +990,6 @@ public class UT_FactionCoherence
                 if (story.Count > 0)
                     Start(now, new Plan(Ex.NewId(), "story", Ex.FromSteps(story.Select(st => st with { AtMs = st.AtMs + 2_000 }), ["teller", "riff", "riff"],
                         step => step.Who == 2), [teller, mate, third]), firstIndex: 0);
-            }
-            // A nemesis or a revenge about every three minutes, and its burst (none when the line itself was held).
-            if (random.NextDouble() < 1 / 180.0 && !debate)
-            {
-                SimBot teller = bots[random.Next(bots.Count)];
-                bool revenge = random.NextDouble() < 0.5;
-                long ex = Ex.NewId();
-                if (Say(now, teller, revenge ? "revenge" : "nemesis", ex, 0, "teller",
-                        revenge ? "got that dwarf berserker. we are even" : "same norseman spiritmaster got me at caledon again"))
-                    Burst(now, teller, ex, revenge ? "revenge" : "nemesis", revenge ? boasts : complaints);
             }
             // A keep lost about every 25 minutes: the realm's event, with its burst.
             if (random.NextDouble() < 1 / 1_500.0 && !debate)
@@ -1258,7 +1215,7 @@ public class UT_FactionCoherence
         string Line(string name, Evening e) =>
             $"{name}: {e.Said.Count} lines ({e.Said.Count / 180.0:0.00}/min; band {e.Band.Target:0.0}/{e.Band.Ceiling:0.0}; peak {Rate(e).Max:0.0}/min, " +
             $"{Rate(e).SecondsOver} s over the ceiling), out of order {OutOfOrder(e)}, role swaps {RoleSwaps(e)}, untrue answers {RoleFalse(e)}, " +
-            $"thread lines after a missing one {Orphans(e)}, personal bursts over two {BurstsOver(e, "nemesis", 2) + BurstsOver(e, "revenge", 2)}, " +
+            $"thread lines after a missing one {Orphans(e)}, " +
             $"event bursts over three {BurstsOver(e, "event", 3) + BurstsOver(e, "news", 3)}, most exchanges in 10 s after a debate {AfterScene(e)}, reaction repeats in 10 min {ReactionRepeats(e)}, exchange adverts {Adverts(e)}, " +
             $"features due {e.Due.Count} (spammer {e.Due.Count(d => d.Feature == "spammer")}, rumour {e.Due.Count(d => d.Feature == "rumour")}, " +
             $"roleplayer {e.Due.Count(d => d.Feature == "roleplayer")}), silent {Silent(e)}, given up {e.Dropped}, " +
@@ -1271,7 +1228,7 @@ public class UT_FactionCoherence
         Assert.That(RoleSwaps(after), Is.Zero);
         Assert.That(RoleFalse(after), Is.Zero);
         Assert.That(Orphans(after), Is.Zero);
-        Assert.That(BurstsOver(after, "nemesis", 2) + BurstsOver(after, "revenge", 2) + BurstsOver(after, "event", 3), Is.Zero);
+        Assert.That(BurstsOver(after, "event", 3), Is.Zero);
         Assert.That(ReactionRepeats(after), Is.Zero);
         Assert.That(Adverts(after), Is.LessThanOrEqualTo(12), "one in 15 minutes at most");
         // Every spammer, rumour and roleplayer line that was due was said.

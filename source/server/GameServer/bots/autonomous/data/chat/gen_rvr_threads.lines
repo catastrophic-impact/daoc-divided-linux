@@ -8,10 +8,10 @@
 @topic keep_raid_plan
 @levels 35-50
 @scene rvr_keep_raid_plan
-@role B type=NoLifer
-@role C type=Daredevil
-@role D type=Socialite
-@role E type=Crafter
+@role B
+@role C
+@role D
+@role E
 A: {q} who wants to take a keep tonight? we have been sitting at home all week | ok real talk, when did we last take a keep that wasnt ours already
 B: depends which one. the close ones always have half their realm parked next to them | which keep tho. the near ones get defended in two minutes
 C: hit the far one. by the time they notice we are inside | go deep, nobody watches the back keeps at this hour
@@ -45,9 +45,9 @@ D: on my way, two minutes | omw, saddling up
 @topic keep_door_defense
 @levels 35-50
 @scene rvr_door_defense
-@role B type=NoLifer
-@role C type=Leveler,Explorer
-@role D type=Socialite,Crafter
+@role B
+@role C
+@role D
 A: {q} next time they ram a door, where does everyone actually stand? | {q} serious question, how do we hold a door when they bring rams
 B: numbers matter more than anything | numbers first, always
 A: say fifteen, two rams, a few casters on the hill. the usual | usually fifteen or so, rams on the door and casters behind them
@@ -78,9 +78,9 @@ A: ok enough, who is going out? doors need defenders more than they need this ar
 @topic siege_engines
 @levels 35-50
 @scene rvr_siege_engines
-@role B type=NoLifer
-@role C type=Daredevil,Socialite
-@role D type=Crafter
+@role B
+@role C
+@role D
 A: {q} why does nobody ever build a catapult | serious question, has anyone actually used a catapult in a raid
 B: because a ram does the job and catapults take forever to set up | rams hit the door, catapults hit the wall, only one of those matters
 C: catapults are for the defenders, hit the crowd at the ram | from inside the catapult is great, it drops on people bunched at the door
@@ -109,10 +109,10 @@ D: lol | deal, ram is yours
 @topic guild_keep_claim
 @levels 35-50
 @scene rvr_guild_keep_claim
-@role B type=NoLifer
-@role C type=Leveler
-@role D type=Socialite
-@role E type=Explorer,Daredevil
+@role B
+@role C
+@role D
+@role E
 A: {q} would your guild claim a keep if it could? i want our banner on a wall | {q} anyone else want to see their guild banner over a keep
 B: sure, then you get to defend it every time someone sneezes | then enjoy waking up for every raid on it
 C: wait guilds can own keeps? | how does claiming even work, i thought keeps belonged to the realm
@@ -141,9 +141,9 @@ A: and if it falls, it was {enemy}'s fault, not ours :P | if we lose it, blame t
 @levels 40-50
 @needs night
 @scene rvr_relic_4am
-@role B type=NoLifer
-@role C type=Daredevil
-@role D type=Leveler,Crafter
+@role B
+@role C
+@role D
 A: {q} anyone else up? this is exactly when {enemy} likes to move on the relics | {q} why does {enemy} always go for the relics at this hour
 B: its 4am, of course this is when they come | they always come when we are all asleep
 C: i am up, cant sleep, whats the topic | here, insomnia club reporting in
@@ -174,11 +174,11 @@ D: wake me when it is time | ok now i am really going to bed
 @topic relic_retake
 @levels 40-50
 @scene rvr_relic_retake
-@role B type=NoLifer
-@role C type=Daredevil
-@role D type=Socialite
-@role E type=Explorer,NoLifer
-@role F type=Leveler levels=35-49
+@role B
+@role C
+@role D
+@role E
+@role F levels=35-49
 A: {q} does the relic bonus actually matter or is it in our heads | {q} honest question, does anyone actually feel the relic bonus in a fight
 B: you dont feel it, its in your head | the difference is smaller than people think
 C: tell that to my damage | my melee says otherwise
@@ -210,9 +210,9 @@ C: then stay home, more realm points for us | then you can guard {capital} while
 @topic df_swings
 @levels 30-50
 @scene rvr_df_swings
-@role B type=Leveler
-@role C type=Explorer,Socialite
-@role D type=NoLifer
+@role B
+@role C
+@role D
 A: nothing worse than darkness falls closing on you mid pull | {q} anyone else lose a whole camp when df closes on us
 B: happened to me once, out i went | lost a whole camp to that once, booted to the surface
 C: and it always means someone took a keep from us | which means a keep fell and nobody was home
@@ -238,8 +238,8 @@ B: never | we will see about that
 @topic realm_point_pace
 @levels 40-50
 @scene rvr_rp_pace
-@role B type=NoLifer
-@role C type=Leveler,Daredevil
+@role B
+@role C
 A: {q} how long did it take you to get your first realm rank | how long is the grind to rr2 for a normal person
 B: depends how you play. an 8man gets there fast, the zerg slower | small group is way faster than following the zerg
 C: i got mine defending keeps mostly, took forever | slow and steady, keep defense mainly
@@ -266,10 +266,10 @@ C: shake it off and run back | release and go again
 @topic first_realm_ability_long
 @levels 40-50
 @scene rvr_first_ra_choice
-@role B type=NoLifer
-@role C type=Socialite
-@role D type=Daredevil
-@role E type=Leveler,Explorer
+@role B
+@role C
+@role D
+@role E
 A: finally have enough realm points for my first ability, what do i get | first realm ability is in reach, help me not waste it
 B: purge, dont even think | purge, every time
 C: depends on your class, what are you | what class? that changes everything
@@ -297,10 +297,10 @@ E: lol
 @topic eightman_vs_zerg
 @levels 35-50
 @scene rvr_eightman_zerg
-@role B type=Leveler,Socialite
-@role C type=NoLifer
-@role D type=Socialite
-@role E type=Daredevil
+@role B
+@role C
+@role D
+@role E
 A: {q} the zerg ran over our 8man again, forty of them | forty people chasing eight, very brave of them
 B: thats rvr. bring more people | more people is a strategy too
 C: it is not a strategy, it is a crowd | the zerg isnt strategy, its gravity
@@ -328,9 +328,9 @@ D: will do :) | deal, we will come rescue you
 @topic assist_after_wipe
 @levels 35-50
 @scene rvr_assist_wipe
-@role B type=Daredevil
-@role C type=NoLifer
-@role D type=Leveler
+@role B
+@role C
+@role D
 A: ok who was hitting the tank | why was half the group on their tank
 B: me, sorry, he was hitting our healer | guilty, he was right in front of me
 C: thats exactly why you hit their healer, so he goes down after | the tank doesnt die, ever. their healer does
@@ -360,9 +360,9 @@ D: macro made! | got my assist key set up, lets go
 @topic stealther_travelers
 @levels 35-50
 @scene rvr_stealth_roads
-@role B type=Leveler
-@role C type=Socialite
-@role D class=Infiltrator,Scout,Shadowblade,Hunter,Nightshade,Ranger type=Daredevil,NoLifer
+@role B
+@role C
+@role D class=Infiltrator,Scout,Shadowblade,Hunter,Nightshade,Ranger
 A: dead on the road. again. never even saw him | took three steps out of the gate and died, didnt see a thing
 B: stealther? | let me guess, a stealther
 A: what else | yes. the third one tonight
@@ -387,9 +387,9 @@ A: whatever works | i am not proud, i will take it
 @topic archers_range
 @levels 35-50
 @scene rvr_archers_range
-@role B type=Leveler,Socialite
-@role C type=Daredevil
-@role D type=NoLifer
+@role B
+@role C
+@role D
 A: {q} how do you fight an archer who wont come closer | archer pinned me on a hill for ten minutes, how do you even fight that
 B: you dont, you leave LoS | break line of sight and make him come to you
 A: there was no LoS to break, open field | i was in a field, nothing to hide behind
@@ -415,10 +415,10 @@ A: ok i am going back out, with a group this time | lesson learned, groups only
 @topic healers_focused
 @levels 35-50
 @scene rvr_healers_focused
-@role B type=NoLifer
-@role C type=Socialite
-@role D type=Daredevil
-@role E class=Armsman,Paladin,Warrior,Thane,Hero,Champion type=Leveler
+@role B
+@role C
+@role D
+@role E class=Armsman,Paladin,Warrior,Thane,Hero,Champion
 @role A class=Cleric,Friar,Healer,Shaman,Druid,Bard,Warden,Mentalist
 A: is it just me or does every {enemy} group go straight for the healers | died four fights in a row as the first target
 B: thats every group, healers die first or the fight lasts forever | of course, kill the healer first, thats rvr
@@ -446,9 +446,9 @@ D: i give that plan one fight | we will see how long that lasts
 @topic speed_retreat
 @levels 35-50
 @scene rvr_speed_retreat
-@role B type=NoLifer
-@role C type=Leveler
-@role D class=Minstrel,Skald,Bard type=Socialite,Explorer
+@role B
+@role C
+@role D class=Minstrel,Skald,Bard
 A: {q} why did everyone run in a different direction | that retreat was a disaster, who called it
 B: nobody called it, everyone just ran | it wasnt a retreat, it was a scatter
 C: and we lost our speed when the speed class died first | our speed singer was the first one they killed
@@ -475,10 +475,10 @@ C: running is a skill too | lol we have had practice at that
 @topic bridge_hold
 @levels 35-50
 @scene rvr_bridge_hold
-@role B type=NoLifer
-@role C type=Daredevil
-@role D type=Explorer
-@role E type=Socialite,Leveler
+@role B
+@role C
+@role D
+@role E
 A: {q} anyone else think a bridge is the best place to fight | {q} if the {enemy} zerg ever has to cross a bridge, shouldnt we be holding it
 B: bridges are the best spot in {frontier}. they have to come to us | love a bridge, nowhere for them to spread out
 C: tanks hold the middle, casters hang back on our side? | casters at the end, tanks on the middle?
@@ -507,9 +507,9 @@ E: and knowing the zerg, they turn around | knowing our luck they go around | kn
 @topic big_fight_lag
 @levels 35-50
 @scene rvr_big_fight_lag
-@role B type=Daredevil
-@role C type=Socialite
-@role D type=Crafter,Explorer
+@role B
+@role C
+@role D
 A: did anyone else freeze in that last siege | that last big keep fight was a slideshow
 B: froze, came back dead | i saw three frames and a death screen
 C: my computer sounded like it was taking off | my fan was louder than the battle
@@ -535,10 +535,10 @@ A: the real enemy was the lag all along | {enemy} doesnt beat us, the lag does
 @topic population_imbalance
 @levels 35-50
 @scene rvr_population
-@role B type=NoLifer
-@role C type=Daredevil
-@role D type=Socialite
-@role E type=Leveler,Crafter
+@role B
+@role C
+@role D
+@role E
 A: {q} the biggest realm always wins, why even fight | does anyone else think the biggest realm just holds everything
 B: they have more people at every hour, thats it | its just math, they have more on at night
 C: more people doesnt mean better people | numbers are not everything
@@ -566,9 +566,9 @@ E: maybe a sensible hour first | tomorrow at prime time then, like sensible peop
 @topic friendly_trash_talk
 @levels 35-50
 @scene rvr_friendly_trash_talk
-@role B type=Socialite
-@role C type=Daredevil
-@role D type=Explorer,NoLifer
+@role B
+@role C
+@role D
 A: {q} ever watch an {enemy} zerg spend twenty minutes looking for a door | once watched an {enemy} group walk into a keep wall for five minutes
 B: lol they do that, its a tradition | they always get lost near the keeps
 C: to be fair we did the same last week | we arent much better, i saw our zerg get lost in fog
@@ -593,10 +593,10 @@ D: lol | most polite war in history
 @topic thidranki_twinks
 @levels 20-24
 @scene rvr_thid_twinks
-@role B type=Socialite
-@role C type=NoLifer
-@role D type=Crafter,Daredevil
-@role E type=Leveler
+@role B
+@role C
+@role D
+@role E
 A: just got farmed by a twink in thidranki | some twink in thidranki killed me in two hits
 B: welcome to the bg | thats thidranki, half of them are twinks
 C: crafted gear, all spellcrafted, dyed black. classic twink | best gear money can buy at 24, i know the type
@@ -623,9 +623,9 @@ B: the twink escort service, now open | lol, twink bodyguard
 @topic thidranki_first_night
 @levels 20-24
 @scene rvr_thid_first_night
-@role B type=Socialite
-@role C type=Explorer
-@role D type=Daredevil
+@role B
+@role C
+@role D
 A: {q} first time in thidranki, what do i do | new to the battlegrounds, is thidranki worth it
 B: yes! go now, its the best part of the game | absolutely, best fun at your level
 C: find the keep in the middle, thats where the action is | stick with a group, follow the crowd to the keep
@@ -653,9 +653,9 @@ A: running back in, i love this place | going back in, this is so much fun
 @topic murdaigean_night
 @levels 25-29
 @scene rvr_murdaigean_night
-@role B type=Leveler
-@role C type=NoLifer
-@role D type=Socialite
+@role B
+@role C
+@role D
 A: murdaigean is so much better than thidranki | anyone else enjoying murdaigean more than thidranki
 B: same, fewer twinks, more real fights | less twink, more fighting, yes
 C: there are still twinks, they just look older | twinks exist here too, trust me
@@ -681,11 +681,11 @@ B: no promises | hurry
 @topic war_stories
 @levels 35-50
 @scene rvr_war_stories
-@role B type=NoLifer
-@role C type=Daredevil
-@role D type=Socialite
-@role E type=Leveler
-@role F type=Explorer
+@role B
+@role C
+@role D
+@role E
+@role F
 A: did anyone see that last big keep fight? i still cant believe we won | that last keep fight was the best one all month
 B: i was there, we were down to two healers and still held | two healers left and we still held, amazing
 C: i got the killing blow on their main caster, my hands were shaking | three kills before dying, my best night ever
@@ -714,10 +714,10 @@ D: meet at {keep} | same place, {keep}?
 @topic rvr_guild_recruiting
 @levels 35-50
 @scene rvr_guild_recruit
-@role B type=NoLifer
-@role C type=Leveler
-@role D type=Socialite levels=30-49
-@role E type=Crafter,Explorer
+@role B
+@role C
+@role D levels=30-49
+@role E
 A: {q} our guild is recruiting for rvr, anyone who wants regular raids | small rvr guild looking for people who like fighting more than leveling
 B: what time do you raid | when do you play
 A: most evenings, prime time, sometimes late | evenings mostly, weekends late
@@ -745,10 +745,10 @@ B: look at that, a guild is born | recruiting works, who knew
 @levels 40-50
 @scene rvr_newbie_frontier
 @role A task=rvr
-@role B type=NoLifer
-@role C type=Socialite
-@role D type=Daredevil
-@role E type=Leveler,Explorer
+@role B
+@role C
+@role D
+@role E
 A: {q} first night in the frontier, how do i even start | just went to the frontier for the first time, where do i go
 B: find a group, never walk alone | first rule: never alone
 C: go to {keep} and see who is there | head to {keep}, someone is always around there

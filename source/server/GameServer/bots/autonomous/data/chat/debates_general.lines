@@ -7,9 +7,9 @@
 @topic realm_abilities
 @levels 40-50
 @scene first_realm_ability
-@role B type=NoLifer
-@role C type=Daredevil,Leveler
-@role D type=*
+@role B
+@role C
+@role D
 A: {q} first realm ability, what is everyone buying?
 B: purge. a stun or mez you can shrug off wins more fights than anything
 C: purge is pricey for a first pick, cheap passives add up faster
@@ -22,9 +22,9 @@ A: ok so the answer is it depends. classic
 @topic group_setup
 @levels 35-50
 @scene group_setup
-@role B type=NoLifer
-@role C type=Socialite,Leveler
-@role D type=Daredevil
+@role B
+@role C
+@role D
 A: whats the ideal 8man, honestly?
 B: two healers, a mezzer, a speed class, a tank, and damage for the rest
 C: that is the dream. in practice you take whoever is online
@@ -37,8 +37,8 @@ A: assist. right. who is main assist tonight?
 @topic assist
 @levels 20-50
 @scene assist
-@role B type=NoLifer,Leveler
-@role C type=Daredevil
+@role B
+@role C
 A: why does every group fight turn into everyone hitting something different?
 B: nobody uses /assist. one target, everyone on it, that is the whole secret
 C: i like picking my own targets though
@@ -50,7 +50,7 @@ A: setting up an assist macro right now
 @levels 20-50
 @scene mez_breaks
 @role B class=Sorcerer,Healer,Bard,Minstrel,Mentalist
-@role C type=Daredevil
+@role C
 A: who broke the mez on that last pull?
 C: in my defense it was standing right there
 B: it was standing there because it was mezzed
@@ -61,9 +61,9 @@ A: lol. noted for the next pull
 @topic pulling
 @levels 20-50
 @scene pulling
-@role B type=Leveler
-@role C type=Daredevil
-@role D type=Socialite
+@role B
+@role C
+@role D
 A: can we agree only one person pulls tonight?
 B: yes please, two pullers means double the adds
 C: but the puller is slow, i can grab the next one while they kill this
@@ -75,9 +75,9 @@ A: perfect, thank you
 @topic named_drops
 @levels 30-50
 @scene named_camping
-@role B type=Leveler,NoLifer
-@role C type=Crafter
-@role D type=Explorer
+@role B
+@role C
+@role D
 A: camping a named for a drop for three hours now, worth it?
 B: a good named drop beats anything you can buy at that level
 C: or i could make you something just as good in an evening
@@ -89,9 +89,9 @@ A: one more hour. then i call a crafter
 @topic dragons
 @levels 45-50
 @scene dragon_raid
-@role B type=NoLifer,Daredevil
-@role C type=Socialite
-@role D type=Leveler
+@role B
+@role C
+@role D
 A: anyone going on the dragon raid this weekend?
 B: of course, the whole realm shows up for the dragon
 C: last time half the raid died to the first breath
@@ -104,8 +104,8 @@ A: bring patience and a healer you trust
 @topic housing
 @levels 20-50
 @scene housing
-@role B type=Crafter,Socialite
-@role C type=Leveler,NoLifer
+@role B
+@role C
 A: is a house worth the coin?
 B: a house is a home, plus storage, plus somewhere to show off
 C: it is a weekly rent bill for a room you visit twice a month
@@ -116,8 +116,8 @@ A: maybe a small cottage to start
 @topic alts
 @levels 1-50
 @scene altitis
-@role B type=Explorer,Socialite
-@role C type=Leveler,NoLifer
+@role B
+@role C
 A: i have six alts and none of them past 30. help
 B: alts are how you learn the game, every class teaches you something
 C: one main to 50 teaches you more than six half-done characters
@@ -128,8 +128,8 @@ A: so the cure for alt-itis is more alt-itis. got it
 @topic grey_xp
 @levels 1-50
 @scene grey_kills
-@role B type=Leveler
-@role C type=Daredevil
+@role B
+@role C
 A: is anyone else still killing greys for loot?
 B: greys give nothing. yellow and orange, that is where the xp is
 C: oranges if you have a healer, reds if you are brave
@@ -140,8 +140,8 @@ A: blues it is, i am a coward
 @topic epics
 @levels 45-50
 @scene epic_armor
-@role B type=Leveler,NoLifer
-@role C type=Crafter
+@role B
+@role C
 A: is the epic armor worth the quest?
 B: the look alone is worth it, everyone knows you finished the epic
 C: the stats get outclassed by a decent crafted suit
@@ -152,8 +152,8 @@ A: i will do the quest for the look and wear crafted for the fights
 @topic death_penalty
 @levels 20-50
 @scene death_penalty
-@role B type=Leveler
-@role C type=Daredevil
+@role B
+@role C
 A: lost half a bubble to one death, the penalty is brutal
 B: that is why you consider before you pull
 C: the penalty is what makes the win feel good
@@ -164,9 +164,9 @@ A: you are not well
 @topic loot_rules
 @levels 20-50
 @scene loot_rules
-@role B type=Socialite
-@role C type=NoLifer
-@role D type=*
+@role B
+@role C
+@role D
 A: group loot rules tonight? need before greed?
 B: need before greed, roll for anything nobody needs
 C: random loot is fair, everyone gets the same chance
@@ -178,8 +178,8 @@ A: need before greed it is
 @topic leveling_route
 @levels 20-34
 @scene dungeon_or_outside
-@role B type=Leveler
-@role C type=Explorer
+@role B
+@role C
 A: dungeon or outdoor camps for the 20s?
 B: dungeons, the camp bonus and the respawns are better
 C: outdoors, you can see the adds coming and run if it goes bad
@@ -191,7 +191,7 @@ A: outdoor tonight, dungeon this weekend
 @levels 20-50
 @scene speed_class
 @role B class=Skald,Minstrel,Bard
-@role C type=*
+@role C
 A: why does every group ask for a speed class first?
 B: because walking everywhere is slow and boring
 C: and because speed wins the run home after a bad fight
@@ -202,8 +202,8 @@ A: we love you, speed class, never leave
 @topic stuns
 @levels 35-50
 @scene stun_mez_det
-@role B type=NoLifer
-@role C type=Leveler
+@role B
+@role C
 A: chain stunned for ten seconds and died without moving
 B: determination. it shortens stuns and mez, buy it
 C: points spent there are points not spent on damage
@@ -214,8 +214,8 @@ A: buying a little determination, thanks
 @topic keep_claims
 @levels 40-50
 @scene keep_claims
-@role B type=NoLifer
-@role C type=Socialite
+@role B
+@role C
 A: our guild claimed {keep}, it actually means something now
 B: a claim is a target, every enemy zerg will come for it
 C: and every member will show up to defend it, that is the fun
@@ -226,8 +226,8 @@ A: guild night at {keep}, everyone come
 @topic off_hours
 @levels 40-50
 @scene off_hour_raids
-@role B type=Leveler,Socialite
-@role C type=NoLifer
+@role B
+@role C
 A: they took our relic at four am again
 B: hitting a keep when nobody is awake is not winning
 C: a relic left unguarded is a relic waiting to be taken
@@ -238,8 +238,8 @@ A: setting an alarm for the next one, apparently
 @topic bind_points
 @levels 1-50
 @scene bind_point
-@role B type=Leveler
-@role C type=Explorer
+@role B
+@role C
 A: where does everyone bind?
 B: close to your camp, every death is a short walk
 C: in town, so i can restock after every death
@@ -251,7 +251,7 @@ A: binding next to the merchant then
 @levels 35-50
 @scene pet_classes_rvr
 @role B class=Bonedancer,Spiritmaster,Theurgist,Cabalist,Necromancer,Enchanter,Druid,Animist,Hunter
-@role C type=NoLifer,Daredevil
+@role C
 A: are pet classes any good in the frontier?
 C: pets get mezzed, rooted, killed, then the owner is alone
 B: or they soak hits while i cast from safety
@@ -262,9 +262,9 @@ A: so it depends on the owner. like everything
 @topic solo_vs_group
 @levels 1-50
 @scene solo_or_group
-@role B type=Leveler
-@role C type=Socialite
-@role D type=Daredevil
+@role B
+@role C
+@role D
 A: do you prefer solo or group leveling?
 B: group, the xp is better and the time goes faster
 C: group, but only with people who talk

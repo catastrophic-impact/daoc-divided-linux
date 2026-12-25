@@ -55,7 +55,7 @@ public class UT_ChatWhy
     [Test]
     public void ALinesScoreCountsTheCriteriaItNames()
     {
-        var vague = new VC.Line("a", "reply", "general", [], "*", [], 1, 50, [], "", "", 1, "lol");
+        var vague = new VC.Line("a", "reply", "general", "*", [], 1, 50, [], "", "", 1, "lol");
         var social = vague with { Intent = "thanks" };
         var specific = vague with { Answers = ["ask_where"], Realm = "alb", Needs = ["in_capital"] };
         Assert.That(VC.Specificity(null), Is.EqualTo(0));

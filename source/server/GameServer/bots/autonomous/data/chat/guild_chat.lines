@@ -5,7 +5,6 @@
 # ---------------- Leveling guilds ----------------
 @kind guild
 @topic leveling
-@who *
 {level} {class} here, anyone close in level?
 @invites lfg
 who is leveling tonight? could use the company
@@ -42,7 +41,6 @@ dinged {level}, slowly getting there
 # ---------------- Social guilds ----------------
 @kind guild
 @topic social
-@who *
 @invites ask
 hey all, how is everyone?
 what is everyone doing tonight?
@@ -89,7 +87,6 @@ hanging around {capital} chatting, come say hi
 # ---------------- RvR guilds ----------------
 @kind guild
 @topic rvr
-@who *
 @levels 20-50
 @invites ask_anyone
 who is up for the frontier tonight?
@@ -137,7 +134,6 @@ small group out in {frontier}, room for a healer if anyone is on
 # ---------------- Raiding guilds ----------------
 @kind guild
 @topic raiding
-@who *
 @levels 30-50
 @invites ask_anyone
 {dungeon} run this weekend, who is in?
@@ -178,7 +174,6 @@ who has a full crafted suit for raids?
 # ---------------- Crafting guilds ----------------
 @kind guild
 @topic crafting
-@who *
 skilling up tonight if anyone wants to keep me company
 hit a new skill tier, finally
 found a dye color i actually like, finally
@@ -208,7 +203,6 @@ making arrows all night, my fingers hurt
 # ---------------- Any guild ----------------
 @kind guild
 @topic general
-@who *
 anyone on?
 hey guild
 slow night, anyone doing anything?
@@ -256,7 +250,6 @@ lost a chunk of xp on that death, ugh
 # The talking update audit: said only right after the bot died
 @kind guild
 @topic general
-@who *
 @realm *
 @levels 1-50
 @needs just_died
@@ -266,7 +259,6 @@ just died to a grey con, dont ask
 # The talking update audit: only a bot with full bags heads to sell
 @kind guild
 @topic general
-@who *
 @realm *
 @levels 1-50
 @needs bag_full

@@ -21,6 +21,39 @@ namespace DOL.UnitTests.Gameserver
         }
 
         [Test]
+        public void Pin_PutsTheBotBesideThePlayerAndGetsADeadOneUp()
+        {
+            var state = new BotSim.State { Region = 1, X = 5, Y = 6, AtCamp = true, Dead = true, DeadSeconds = 40, Health = 0, Opponent = 7 };
+            BotSim.Pin(state, 100, 800, 900, 10, 1_000);
+            Assert.That((state.Region, state.X, state.Y, state.Z), Is.EqualTo(((ushort)100, 800.0, 900.0, 10.0)));
+            Assert.That((state.Dead, state.AtCamp, state.Opponent), Is.EqualTo((false, false, 0L)));
+            Assert.That(state.Health, Is.GreaterThan(0));
+            Assert.That(state.PinnedUntilMs, Is.EqualTo(31_000));
+        }
+
+        [Test]
+        public void StartupRamp_IsShortWithLevelOfDetail()
+        {
+            Assert.That(AutonomousPopulationRamp.Minutes(15, true), Is.EqualTo(2));
+            Assert.That(AutonomousPopulationRamp.Minutes(1, true), Is.EqualTo(1), "a shorter setting stays");
+            Assert.That(AutonomousPopulationRamp.Minutes(15, false), Is.EqualTo(15));
+        }
+
+        [Test]
+        public void BattlegroundKeepCall_HoldsUntilItsTimeAndKeepsAFightGoing()
+        {
+            var random = new Random(1);
+            var no = AutonomousBattlegroundKeepCall.Decide(default, 1_000, false, 0, random);
+            Assert.That(no.Attack, Is.False);
+            Assert.That(no.UntilMs - 1_000, Is.InRange(5 * 60_000, 15 * 60_000));
+            Assert.That(AutonomousBattlegroundKeepCall.Decide(no, no.UntilMs - 1, false, 100, random), Is.EqualTo(no), "no new roll early");
+            var yes = AutonomousBattlegroundKeepCall.Decide(no, no.UntilMs, false, 100, random);
+            Assert.That(yes.Attack, Is.True);
+            Assert.That(AutonomousBattlegroundKeepCall.Decide(yes, yes.UntilMs, true, 0, random).Attack, Is.True, "still fighting");
+            Assert.That(AutonomousBattlegroundKeepCall.Decide(yes, yes.UntilMs, false, 0, random).Attack, Is.False);
+        }
+
+        [Test]
         public void Cycle_FallsInTheFightAndRecoversInTheRest()
         {
             var start = BotSim.Cycle(0, 60, 30);

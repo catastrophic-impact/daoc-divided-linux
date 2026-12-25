@@ -15,8 +15,6 @@ def who(role, spec):
     parts = []
     if spec.get('class'):
         parts.append('/'.join(spec['class']))
-    if spec.get('type'):
-        parts.append('/'.join(spec['type']))
     return f"{role} ({', '.join(parts)})" if parts else role
 
 

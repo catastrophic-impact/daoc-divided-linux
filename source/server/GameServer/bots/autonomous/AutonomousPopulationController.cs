@@ -49,7 +49,7 @@ public static class AutonomousPopulationController
         Interlocked.Increment(ref _loginGeneration);
         _rampFinished = false;
         _startedUtc = DateTime.UtcNow;
-        AutonomousBotSchedule.NoteServerStarted(_startedUtc);
+        BotOnline.NoteServerStarted(_startedUtc);
         OfflineWorldBotRecord[] previouslyOnline = DOLDB<OfflineWorldBotRecord>
             .SelectObjects(DB.Column("IsOnline").IsEqualTo(true))
             .ToArray();
@@ -105,20 +105,20 @@ public static class AutonomousPopulationController
             OfflineWorldBotRecord[] roster = _cachedRoster;
             int desired = AutonomousPopulationRamp.DesiredActiveCount(_cachedEnabled, roster.Length, _cachedRampMinutes, nowUtc - _startedUtc);
             int online = AutonomousBotRegistry.Count;
-            // Living Server schedules (off by default): only bots scheduled online are logged in, and the
-            // count is of those, so bots still finishing a fight before logging out don't block the rest.
-            bool scheduled = AutonomousBotSchedule.Active;
+            // Presence and level-of-detail: only wanted bots are logged in, and the count is of those,
+            // so bots still finishing a fight before logging out don't block the rest.
+            bool filtered = BotOnline.Active;
             int missing;
-            if (scheduled)
+            if (filtered)
             {
-                OfflineWorldBotRecord[] wanted = roster.Where(record => AutonomousBotSchedule.WantsOnline(record, nowUtc)).ToArray();
-                // 1.1.3: the startup ramp spreads the schedule's number over its minutes (it ramped the whole roster and
-                // capped that, so at 5 a.m. the few hundred scheduled bots all came in within the first two minutes).
+                OfflineWorldBotRecord[] wanted = roster.Where(BotOnline.WantsOnline).ToArray();
+                // 1.1.3: the startup ramp spreads the wanted number over its minutes (it ramped the whole roster and
+                // capped that, so a few hundred wanted bots all came in within the first two minutes).
                 desired = AutonomousPopulationRamp.DesiredActiveCount(_cachedEnabled, wanted.Length, _cachedRampMinutes, nowUtc - _startedUtc);
                 online = wanted.Count(record => AutonomousBotRegistry.Contains(record.BotId));
-                // Scheduled-off bots still finishing something (often a group) stay online (AutonomousBotSchedule.LoginsWanted).
-                missing = AutonomousBotSchedule.LoginsWanted(desired, online, AutonomousBotRegistry.Count,
-                    AutonomousBotSchedule.RecentOverstays, PendingSpawns.Count);
+                // Unwanted bots still finishing something (often a group) stay online (BotOnline.LoginsWanted).
+                missing = BotOnline.LoginsWanted(desired, online, AutonomousBotRegistry.Count,
+                    BotOnline.RecentOverstays, PendingSpawns.Count);
             }
             else
                 missing = desired - online - PendingSpawns.Count;
@@ -140,9 +140,7 @@ public static class AutonomousPopulationController
             List<OfflineWorldBotRecord> available = roster
                 .Where(record => !record.IsOnline && !AutonomousBotRegistry.Contains(record.BotId) && !PendingSpawns.ContainsKey(record.BotId))
                 .Where(record => !BracketBotService.IsManaged(record.BotId)) // daoc-divided-linux: bracket bots log in only while a player is in their battleground
-                .Where(record => !scheduled || AutonomousBotSchedule.WantsOnline(record, nowUtc))
-                // A rage quitter stays away even with schedules off.
-                .Where(record => !AutonomousBotSchedule.RageQuitting(record.BotId, nowUtc))
+                .Where(record => !filtered || BotOnline.WantsOnline(record))
                 .ToList();
 
             // Ten thousand actors require about eleven scheduled logins per
@@ -331,7 +329,8 @@ public static class AutonomousPopulationController
             record.ObjectiveProgress = "Entered world through staggered login queue";
             bot.MarkAutonomousStateDirty();
             AutonomousBotStatusPersistence.QueueLogin(bot);
-            AutonomousBotSchedule.OnLoggedIn(bot);
+            AutonomousStarterGear.RollLevelGear(bot);
+            BotOnline.OnLoggedIn(bot);
             Log.Info($"Autonomous character {record.Name} entered the live world from the staggered queue.");
         }
         catch (Exception exception)
@@ -451,7 +450,7 @@ public static class AutonomousPopulationController
         // Pure reads: SQLite WAL readers never block the writer, so this no
         // longer holds the shared write lock that game-loop transactions wait on.
         _cachedEnabled = ReadBool("population_enabled", false);
-        _cachedRampMinutes = ReadInt("startup_ramp_minutes", 15);
+        _cachedRampMinutes = AutonomousPopulationRamp.Minutes(ReadInt("startup_ramp_minutes", 15), BotLod.Enabled); // daoc-divided-linux
         _cachedRoster = DOLDB<OfflineWorldBotRecord>
             .SelectObjects(DB.Column("IsRetired").IsEqualTo(false))
             .OrderBy(record => record.BotId)

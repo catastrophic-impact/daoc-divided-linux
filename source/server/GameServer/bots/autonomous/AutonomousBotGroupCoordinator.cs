@@ -2025,9 +2025,8 @@ public static partial class AutonomousBotGroupCoordinator
             .Where(bot => !bot.IsTemporaryGroupHelper && AutonomousObjectiveAssignments.Is(bot, objectiveKind))
             .ToArray();
         int groupedCount = activeRoster.Count(bot => bot.Group != null);
-        // Allocation has already capped the GroupPve cohort at its population
-        // target. Applying the legacy 40% cap again here would reduce it to 16%
-        // of the full roster.
+        // The GroupPve cohort is already only the bots that rolled a group. Applying
+        // the legacy 40% cap again here would reduce it to 16% of the full roster.
         int maximumGrouped = MaximumGroupedForObjective(objectiveKind, activeRoster.Length);
         int availableGroupSlots = maximumGrouped - groupedCount;
         if (objectiveKind != eAutonomousObjectiveKind.RvR && availableGroupSlots < 2)
@@ -2043,7 +2042,7 @@ public static partial class AutonomousBotGroupCoordinator
             .Where(bot => bot.IsAlive && !bot.IsTemporaryGroupHelper && !BotDutyLeases.IsSpokenForByPlayer(bot) && bot.Group == null && bot.CurrentRegion != null &&
                           !AutonomousRealmRaid.IsReserved(bot) &&
                           // A bot the schedule is sending home finishes and logs off; it starts no new party (1.1.3).
-                          !AutonomousBotSchedule.LeavingSoon(bot) &&
+                          !BotOnline.LeavingSoon(bot) &&
                           // siege recruits are merged into full parties by FormSiegeParties, not random warbands
                           !(objectiveKind == eAutonomousObjectiveKind.RvR &&
                             AutonomousRvrEventLayer.IsForceCommitted($"rvr-{bot.DatabaseID}", GameLoop.GameLoopTime)) &&

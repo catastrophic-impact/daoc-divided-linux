@@ -36,7 +36,6 @@ public static partial class AutonomousLivingServer
             if (GratsOn)
                 Grats(who, level);
             if (who is GamePlayer player)
-                EngageLevelUp(player, level);
             AutonomousBotBodyLanguage.CheerDing(who);
         }
         catch (Exception exception)
@@ -209,31 +208,15 @@ public static partial class AutonomousLivingServer
 
     #endregion
 
-    #region Nemesis and death
-
-    private static readonly ConcurrentDictionary<long, long> NextNemesisLine = new();
-    public const long NemesisLineCooldownMs = 20 * 60_000;
-    public const int NemesisKills = 2;
-
-    /// <summary>The living a kill belongs to (a pet's owner).</summary>
-    internal static GameLiving KillerOf(GameObject killer) => killer switch
-    {
-        GameNPC { Brain: DOL.AI.Brain.IControlledBrain controlled } => controlled.GetLivingOwner() ?? killer as GameLiving,
-        GameLiving living => living,
-        _ => null,
-    };
+    #region Death
 
     /// <summary>An autonomous gamebot died (after the game's own death handling).</summary>
-    public static void OnBotDied(GameBot bot, GameObject killerObject)
+    public static void OnBotDied(GameBot bot)
     {
         if (!IsSpeaker(bot))
             return;
         try
         {
-            GameLiving killer = KillerOf(killerObject);
-            if (NemesisOn && !bot.IsEpicSpecialForce && killer is GamePlayer or GameBot { IsAutonomousWorldBot: true } &&
-                killer.Realm != bot.Realm && killer.Realm != eRealm.None)
-                RecordKill(bot, killer);
             if (DeathOn)
                 AskForRez(bot);
         }
@@ -241,90 +224,6 @@ public static partial class AutonomousLivingServer
         {
             Log.Warn($"Living Server: death handling for {bot.Name} failed", exception);
         }
-    }
-
-    public const int NemesisRowsPerBot = 8;
-
-    private static void RecordKill(GameBot bot, GameLiving killer)
-    {
-        string place = FrontierPlaceOf(bot);
-        // Each bot keeps at most 8 killers: a new one replaces the row with the fewest kills, oldest first (review 2026-10-16).
-        if (!Nemeses.TryGet((bot.DatabaseID, killer.Name), out _))
-        {
-            OfflineBotNemesisRecord[] mine = Nemeses.Where(row => row.BotId == bot.DatabaseID);
-            if (mine.Length >= NemesisRowsPerBot)
-            {
-                OfflineBotNemesisRecord oldest = mine.OrderBy(row => row.Kills).ThenBy(row => row.LastUtc, StringComparer.Ordinal).First();
-                Nemeses.RemoveWhere(row => ReferenceEquals(row, oldest));
-            }
-        }
-        OfflineBotNemesisRecord row = Nemeses.Change((bot.DatabaseID, killer.Name), () => new OfflineBotNemesisRecord
-        {
-            BotId = bot.DatabaseID, KillerName = killer.Name,
-        }, r =>
-        {
-            r.KillerRealm = (int)killer.Realm;
-            r.KillerClass = ClassOf(killer);
-            r.KillerRace = RaceOf(killer);
-            r.KillerIsPlayer = killer is GamePlayer;
-            r.Kills++;
-            r.LastPlace = place;
-            r.LastUtc = DateTime.UtcNow.ToString("O");
-        });
-        long now = GameLoop.GameLoopTime;
-        if (row.Kills < NemesisKills || NextNemesisLine.TryGetValue(bot.DatabaseID, out long next) && now < next ||
-            Random.Shared.NextDouble() >= 0.6 || !RealmHasPlayer(bot.Realm))
-            return;
-        NextNemesisLine[bot.DatabaseID] = now + NemesisLineCooldownMs;
-        var slots = NemesisSlots(row);
-        Later(bot, 4_000 + Random.Shared.Next(6_000), () => !AutonomousBotDebates.IsRunning(bot.Realm), () =>
-        {
-            if (AutonomousBotVoices.TryEventLine(bot, "nemesis", out string line, slots: slots))
-            {
-                long exchange = AutonomousChatExchange.NewId();
-                bool said;
-                using (AutonomousChatExchange.Tag("nemesis", exchange, 0, "teller", bot))
-                    said = Speak(bot, Channel.Faction, line);
-                // Beta 1.1.2: the realm commiserates, a short burst (1.1.3: one or two of them, and none when the line was held).
-                if (said)
-                    AutonomousChatBursts.React(bot, bot.Realm, "nemesis", line, ["complaint"],
-                    new Dictionary<string, string>(StringComparer.Ordinal) { ["player"] = bot.Name }, exchange: exchange);
-            }
-        });
-    }
-
-    private static Dictionary<string, string> NemesisSlots(OfflineBotNemesisRecord row) => new(StringComparer.Ordinal)
-    {
-        // Enemy names are hidden in the frontier: the realm sees a race and a class.
-        ["killer"] = string.IsNullOrEmpty(row.KillerRace) ? null : row.KillerRace,
-        ["killer_class"] = string.IsNullOrEmpty(row.KillerClass) ? null : row.KillerClass.ToLowerInvariant(),
-        ["place"] = string.IsNullOrEmpty(row.LastPlace) ? null : row.LastPlace,
-    };
-
-    /// <summary>An autonomous gamebot killed someone: revenge on a nemesis (one who killed it twice or more).</summary>
-    public static void OnBotKilled(GameBot bot, GameLiving victim)
-    {
-        if (!NemesisOn || !IsSpeaker(bot) || victim == null || victim.Realm == bot.Realm ||
-            !Nemeses.TryGet((bot.DatabaseID, victim.Name), out OfflineBotNemesisRecord row) || row.Kills < NemesisKills)
-            return;
-        Nemeses.Change((bot.DatabaseID, victim.Name), () => row, r => r.Revenges++);
-        if (Random.Shared.NextDouble() >= 0.7 || !RealmHasPlayer(bot.Realm))
-            return;
-        var slots = NemesisSlots(row);
-        Later(bot, 1_500 + Random.Shared.Next(2_500), () => bot.IsAlive && !AutonomousBotDebates.IsRunning(bot.Realm), () =>
-        {
-            if (AutonomousBotVoices.TryEventLine(bot, "revenge", out string line, slots: slots))
-            {
-                long exchange = AutonomousChatExchange.NewId();
-                bool said;
-                using (AutonomousChatExchange.Tag("revenge", exchange, 0, "teller", bot))
-                    said = Speak(bot, Channel.Faction, line);
-                // Beta 1.1.2: a nemesis paid back draws cheers, a short burst (1.1.3: one or two of them, and none when the line was held).
-                if (said)
-                    AutonomousChatBursts.React(bot, bot.Realm, "revenge", line, ["boast"],
-                    new Dictionary<string, string>(StringComparer.Ordinal) { ["player"] = bot.Name }, exchange: exchange);
-            }
-        });
     }
 
     private static readonly ConcurrentDictionary<long, long> AskedAtDeath = new();
@@ -444,15 +343,13 @@ public static partial class AutonomousLivingServer
 
     /// <summary>
     /// The bot was rezzed. Returns true when a Living Server thank-you was scheduled (the caller then
-    /// skips its old line). Also remembers the rezzer when memory is on.
+    /// skips its old line).
     /// </summary>
     public static bool OnBotResurrected(GameBot bot, GameLiving caster)
     {
         if (!IsSpeaker(bot))
             return false;
         AskedAtDeath.TryRemove(bot.DatabaseID, out _);
-        if (MemoryOn && caster is GamePlayer player && player.Realm == bot.Realm)
-            Remember(bot, player, "rez");
         if (!DeathOn)
             return false;
         var slots = new Dictionary<string, string>(StringComparer.Ordinal) { ["target"] = caster?.Name };

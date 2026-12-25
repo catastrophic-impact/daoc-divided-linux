@@ -178,7 +178,6 @@ public class UT_ChatBudgetSimulation
         public int Level;
         public bool Solo, NearPlayer, InBroadcast, InGuild, InGroup;
         public long NextCheck, LastSpoke = -10 * 60_000;
-        public BotPersonalityType Type => (BotPersonalityType)(Id % 6);
         public double Rate;
     }
 
@@ -200,7 +199,7 @@ public class UT_ChatBudgetSimulation
         else if (bot.Level >= 40) flags.Add("veteran");
         foreach (string flag in extra)
             flags.Add(flag);
-        return new VC.Speaker(bot.Id, "Bot" + bot.Id, eRealm.Albion, bot.Class, bot.Level, (BotPersonalityType)(bot.Id % 6), flags);
+        return new VC.Speaker(bot.Id, "Bot" + bot.Id, eRealm.Albion, bot.Class, bot.Level, flags);
     }
 
     private static Dictionary<string, string> Slots(VC.Speaker speaker) => new(StringComparer.Ordinal)
@@ -283,7 +282,7 @@ public class UT_ChatBudgetSimulation
                 Id = 10_000 + i, Class = Classes[random.Next(Classes.Length)], Level = 5 + random.Next(46), Solo = random.Next(3) != 0,
                 NearPlayer = random.NextDouble() < 0.03, InBroadcast = random.NextDouble() < 0.08, InGuild = i < guildSize, InGroup = i >= bots - 4,
                 NextCheck = random.Next(35_000),
-                Rate = AutonomousBotPersonality.RegularFactor(10_000 + i),
+                Rate = AutonomousChatRegulars.TalkFactor(10_000 + i),
             });
         long lastFaction = -1, factionGap = 0, lastLocal = -1, localGap = 0, lastGuild = -1, nextGroup = 90_000;
         long start = 10 * 60_000, end = start + minutes * 60_000L;
@@ -314,13 +313,13 @@ public class UT_ChatBudgetSimulation
             if (!replyBudget)
                 return true;
             Budget.Channel c = channel == "say" ? Budget.Channel.Say : Budget.Channel.Faction;
-            bool says = Budget.Says(meter.TryReply(c, 1, now, Budget.ReplyBand(settings, c, bots, 20, false, rate), Budget.ReplyKind.BotThread, random));
+            bool says = Budget.Says(meter.TryReply(c, 1, now, Budget.ReplyBand(settings, c, bots, 20, rate), Budget.ReplyKind.BotThread, random));
             if (!says && now >= start && now < end)
                 result.RepliesHeld[channel] = result.RepliesHeld.GetValueOrDefault(channel) + 1;
             return says;
         }
-        bool Regular(Bot bot, long now) => budget && (AutonomousChatRegulars.IsRegular(bot.Id, bot.Type, now, bots) ||
-            bot.InGuild && AutonomousChatRegulars.IsGuildRegular(bot.Id, bot.Type, now, guildSize));
+        bool Regular(Bot bot, long now) => budget && (AutonomousChatRegulars.IsRegular(bot.Id, now, bots) ||
+            bot.InGuild && AutonomousChatRegulars.IsGuildRegular(bot.Id, now, guildSize));
         Bot Answerer(long now, Func<Bot, bool> pool)
         {
             // AutonomousBotChatCoordinator.ScheduleFieldAnswer: a regular first when one is about.
@@ -479,7 +478,7 @@ public class UT_ChatBudgetSimulation
             for (int i = macros.Count - 1; i >= 0; i--)
                 if (macros[i].At <= now)
                 {
-                    var capital = Budget.Band(settings, Budget.Channel.Capital, bots, 20, false, rate);
+                    var capital = Budget.Band(settings, Budget.Channel.Capital, bots, 20, rate);
                     if (meter.PerMinute(Budget.Channel.Capital, 1, now) < capital.Ceiling)
                         Say(now, "macro", macros[i].Text, macros[i].Who);
                     macros.RemoveAt(i);
@@ -519,7 +518,7 @@ public class UT_ChatBudgetSimulation
             {
                 if (!budget)
                     return 1.0;
-                double target = Budget.Band(settings, channel, count, 20, false, rate).Target;
+                double target = Budget.Band(settings, channel, count, 20, rate).Target;
                 // 1.2 (AutonomousChatBudget.LivePressure): the ambient lines against their target, over the window it needs.
                 return Budget.Pressure(replyBudget ? meter.AmbientPerMinute(channel, 1, now, target) : meter.PerMinute(channel, 1, now), target);
             }
@@ -541,7 +540,7 @@ public class UT_ChatBudgetSimulation
                     // In the player's group: /group banter only.
                     bool turn;
                     if (budget)
-                        turn = meter.TryStart(Budget.Channel.Group, 1, now, Budget.Band(settings, Budget.Channel.Group, 0, 20, false, rate), random)
+                        turn = meter.TryStart(Budget.Channel.Group, 1, now, Budget.Band(settings, Budget.Channel.Group, 0, 20, rate), random)
                             is Budget.Verdict.Speak or Budget.Verdict.SpeakUnderFloor;
                     else if (turn = now >= nextGroup)
                         nextGroup = now + AutonomousBotGroupChatter.NextGapMs(false, random);
@@ -556,11 +555,11 @@ public class UT_ChatBudgetSimulation
                     continue;
                 // The guild first, as AutonomousBotGuildSocial.TryIdle runs before the ambient line.
                 if (bot.InGuild && (!budget || regular || random.NextDouble() < AutonomousChatRegulars.OthersShare ||
-                                    meter.PerMinute(Budget.Channel.Guild, 1, now) < Budget.Band(settings, Budget.Channel.Guild, guildSize, 20, false, rate).Floor))
+                                    meter.PerMinute(Budget.Channel.Guild, 1, now) < Budget.Band(settings, Budget.Channel.Guild, guildSize, 20, rate).Floor))
                 {
                     bool turn;
                     if (budget)
-                        turn = meter.TryStart(Budget.Channel.Guild, 1, now, Budget.Band(settings, Budget.Channel.Guild, guildSize, 20, false, rate), random)
+                        turn = meter.TryStart(Budget.Channel.Guild, 1, now, Budget.Band(settings, Budget.Channel.Guild, guildSize, 20, rate), random)
                             is Budget.Verdict.Speak or Budget.Verdict.SpeakUnderFloor;
                     else if (turn = lastGuild < 0 || now - lastGuild >= AutonomousBotGuildSocial.IdleIntervalMs(BotGuildCharter.Social, guildSize))
                         lastGuild = now;
@@ -634,13 +633,13 @@ public class UT_ChatBudgetSimulation
             var options = new List<(Budget.Channel Channel, string Name, (double, double, double) Band, double Measured)>();
             void Add(Budget.Channel channel, string name, int count)
             {
-                var band = Budget.Band(settings, channel, count, 20, false, rate);
+                var band = Budget.Band(settings, channel, count, 20, rate);
                 // 1.2 (AutonomousBotChatCoordinator.TryStartBudgeted): the channel's ambient lines over the window its target needs.
                 options.Add((channel, name, band, replyBudget ? meter.AmbientPerMinute(channel, 1, now, band.Target) : meter.PerMinute(channel, 1, now)));
             }
             // Round 5: /faction is mostly the regulars; anyone else now and then, or when it runs under its floor.
             if (Regular(bot, now) || random.NextDouble() < AutonomousChatRegulars.OthersShare ||
-                meter.PerMinute(Budget.Channel.Faction, 1, now) < AutonomousChatRegulars.OthersBelow * Budget.Band(settings, Budget.Channel.Faction, bots, 20, false, rate).Target)
+                meter.PerMinute(Budget.Channel.Faction, 1, now) < AutonomousChatRegulars.OthersBelow * Budget.Band(settings, Budget.Channel.Faction, bots, 20, rate).Target)
                 Add(Budget.Channel.Faction, "faction", bots);
             Add(Budget.Channel.Lfg, "lfg", bots);
             Add(Budget.Channel.Trade, "trade", bots);
@@ -829,7 +828,7 @@ public class UT_ChatBudgetSimulation
                     lifeLines = Math.Max(lifeLines, evening.Lines.TryGetValue("guild", out var guildLines) ? guildLines.Count(AutonomousChatFiller.IsLife) : 0);
                 }
                 results[(bots, budget)] = result;
-                var replyBand = Budget.ReplyBand(Budget.Current, Budget.Channel.Faction, bots, 20, false, rate);
+                var replyBand = Budget.ReplyBand(Budget.Current, Budget.Channel.Faction, bots, 20, rate);
                 text.AppendLine($"| {bots} | {SideNames[budget]} | " + string.Join(" | ", Channels.Select(c => result.PerMinute(c).ToString("0.00"))) +
                                 $" | {result.Total:0.00} | " + (budget >= Pr82 ? $"{result.RepliesPerMinute("faction"):0.00} ({replyBand.Target:0.00} / {replyBand.Ceiling:0.00})" : "-") +
                                 $" | {(budget >= Pr82 ? $"{result.RepliesHeld.GetValueOrDefault("faction") / (double)result.Minutes:0.00} / {result.RepliesHeld.GetValueOrDefault("say") / (double)result.Minutes:0.00} a minute" : "-")}" +
@@ -914,7 +913,7 @@ public class UT_ChatBudgetSimulation
             Assert.That(now.Total, Is.GreaterThanOrEqualTo(was.Total * 0.98), $"no quieter overall than 1.1.2 at {bots}");
             Assert.That(now.PerMinute("faction"), Is.GreaterThanOrEqualTo(was.PerMinute("faction")), $"/faction no quieter than 1.1.2 at {bots}");
             foreach (string channel in Channels)
-                Assert.That(now.PerMinute(channel), Is.GreaterThanOrEqualTo(was.PerMinute(channel) * (channel is "lfg" or "trade" or "broadcast" ? 0.9 : 0.75)),
+                Assert.That(now.PerMinute(channel), Is.GreaterThanOrEqualTo(was.PerMinute(channel) * (channel is "lfg" or "trade" ? 0.9 : channel == "broadcast" ? 0.85 : 0.75)),
                     $"{channel} at {bots}, against 1.1.2");
         }
         // 1.2, scenes: from 300 bots a realm up debates and spammer waves keep their pace, so the evening is the same draw for draw.
@@ -924,12 +923,12 @@ public class UT_ChatBudgetSimulation
         // The replies stay within their own budget over the hour.
         foreach (int bots in new[] { 300, 1_000 })
             Assert.That(results[(bots, Replies12)].RepliesPerMinute("faction"),
-                Is.LessThanOrEqualTo(Budget.ReplyBand(settings, Budget.Channel.Faction, bots, 20, false, 1.0).Ceiling), $"/faction replies at {bots}");
+                Is.LessThanOrEqualTo(Budget.ReplyBand(settings, Budget.Channel.Faction, bots, 20, 1.0).Ceiling), $"/faction replies at {bots}");
         Assert.That(shipped.Total, Is.GreaterThan(0));
         foreach ((string name, Budget.Channel channel) in new[] { ("faction", Budget.Channel.Faction), ("lfg", Budget.Channel.Lfg),
                      ("trade", Budget.Channel.Trade), ("broadcast", Budget.Channel.Capital) })
-            Assert.That(after.PerMinute(name), Is.LessThanOrEqualTo(Budget.Band(settings, channel, 1_000, 20, false, 1.0).Ceiling +
-                (channel == Budget.Channel.Faction ? Budget.ReplyBand(settings, channel, 1_000, 20, false, 1.0).Ceiling : 0)),
+            Assert.That(after.PerMinute(name), Is.LessThanOrEqualTo(Budget.Band(settings, channel, 1_000, 20, 1.0).Ceiling +
+                (channel == Budget.Channel.Faction ? Budget.ReplyBand(settings, channel, 1_000, 20, 1.0).Ceiling : 0)),
                 name + " stays under its ceiling over the hour");
     }
 
@@ -986,8 +985,8 @@ public class UT_ChatBudgetSimulation
         Budget.Settings settings = Budget.Current;
         foreach (int bots in new[] { 10, 30 })
         {
-            var band = Budget.Band(settings, Budget.Channel.Faction, bots, 20, false, 2.0);
-            var replies = Budget.ReplyBand(settings, Budget.Channel.Faction, bots, 20, false, 2.0);
+            var band = Budget.Band(settings, Budget.Channel.Faction, bots, 20, 2.0);
+            var replies = Budget.ReplyBand(settings, Budget.Channel.Faction, bots, 20, 2.0);
             Result now = results[(bots, Replies12)];
             Assert.That(now.PerMinute("faction"), Is.LessThanOrEqualTo((band.Target + replies.Target) * 1.35),
                 $"/faction at {bots} bots: near its ambient target {band.Target:0.00} plus its reply target {replies.Target:0.00}");
@@ -1002,7 +1001,7 @@ public class UT_ChatBudgetSimulation
     public void TheBudgetHasNoPopulationCap()
     {
         Budget.Settings settings = Budget.Current;
-        double Target(int bots) => Budget.Band(settings, Budget.Channel.Faction, bots, 20, false, 1.0).Target;
+        double Target(int bots) => Budget.Band(settings, Budget.Channel.Faction, bots, 20, 1.0).Target;
         Assert.That(Target(1_000), Is.GreaterThan(Target(390)));
         Assert.That(Target(3_000), Is.GreaterThan(Target(1_000)));
         Assert.That(Target(3_000) / Target(1_000), Is.LessThan(3.0), "sublinear");

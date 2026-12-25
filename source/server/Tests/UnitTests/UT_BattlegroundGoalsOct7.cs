@@ -70,20 +70,5 @@ namespace DOL.UnitTests
             // A battleground-only row grinds solo while no bracket fits.
             Assert.That(new BotGoalWeights(0, 0, 0, 100).Choose(0.5, excludeBattlegrounds: true), Is.EqualTo(0));
         }
-
-        [TestCase(10, 20, 30, 40, 100, 40)]
-        [TestCase(10, 20, 30, 40, 25, 25)]
-        [TestCase(10, 20, 30, 40, 0, 0)]
-        public void UnusableBattlegroundSlotsReturnToPve(int solo, int group, int rvr, int battlegrounds, int eligible, int expected)
-        {
-            var target = new AutonomousObjectiveAssignments.Allocation(solo, group, rvr, battlegrounds);
-            var limited = AutonomousObjectiveAssignments.LimitBattlegrounds(target, eligible);
-            Assert.Multiple(() =>
-            {
-                Assert.That(limited.Battlegrounds, Is.EqualTo(expected));
-                Assert.That(limited.RvR, Is.EqualTo(rvr));
-                Assert.That(limited.SoloPve + limited.GroupPve + limited.RvR + limited.Battlegrounds, Is.EqualTo(solo + group + rvr + battlegrounds));
-            });
-        }
     }
 }

@@ -37,6 +37,10 @@ namespace DOL.GS
         [ServerProperty("autonomous_population", "ai_profile", "AI cost profiler. Once a minute the server log gets one AI_PROFILE line (game-loop tick p50/p95/p99/max, serial planning and parallel brain time, lock waits, the ten costliest AI systems) and logs/ai-profile.csv gets one row per system; /lsprofile shows the last minute. It only measures; about 50-100 ns per timed call.", true)]
         public static bool AI_PROFILE;
 
+        // daoc-divided-linux: debug aid, off in deployed servers; test runs set it.
+        [ServerProperty("autonomous_population", "slow_turn_log_ms", "Debug: a bot turn longer than this many ms writes a SLOW_TURN line (bot, zone, who searched, ms, tiles loaded, GC pause). 0 = off.", 0)]
+        public static int SLOW_TURN_LOG_MS;
+
         [ServerProperty("autonomous_population", "world_actor_only", "Require every progressing bot to remain a real loaded world actor.", true)]
         public static bool WORLD_ACTOR_ONLY;
     }

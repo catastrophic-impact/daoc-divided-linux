@@ -9,37 +9,6 @@ namespace DOL.GS.Tests;
 public class UT_AutonomousBotDecisionEngine
 {
     [Test]
-    public void Choose_NeverSelectsGreyEnemyRealmOrUnreachableCamp()
-    {
-        var state = State();
-        var camps = new[]
-        {
-            Camp("grey", eRealm.Albion, ConColor.GREY, true),
-            Camp("enemy", eRealm.Midgard, ConColor.YELLOW, true),
-            Camp("blocked", eRealm.Albion, ConColor.YELLOW, false),
-            Camp("valid", eRealm.Albion, ConColor.BLUE, true),
-        };
-
-        var decision = AutonomousBotDecisionEngine.Choose(state, camps, Array.Empty<AutonomousBotDecisionEngine.Service>(), new Random(7));
-        Assert.That(decision.TargetId, Is.EqualTo("valid"));
-    }
-
-    [Test]
-    public void Choose_AfterRepeatedDeathsMovesToGreenButNotGrey()
-    {
-        var state = State() with { DeathsAtCurrentCamp = 3, CurrentCampId = "hard" };
-        var camps = new[]
-        {
-            Camp("grey", eRealm.Albion, ConColor.GREY, true),
-            Camp("hard", eRealm.Albion, ConColor.ORANGE, true),
-            Camp("safe", eRealm.Albion, ConColor.GREEN, true),
-        };
-
-        var decision = AutonomousBotDecisionEngine.Choose(state, camps, Array.Empty<AutonomousBotDecisionEngine.Service>(), new Random(11));
-        Assert.That(decision.TargetId, Is.EqualTo("safe"));
-    }
-
-    [Test]
     public void DeathFallbackChoosesSafestAvailableNonGreyAlternative()
     {
         var camps = new[]
@@ -71,7 +40,6 @@ public class UT_AutonomousBotDecisionEngine
     [Test]
     public void OutdoorSelectionIsWeightedByLiveSpawnsWithoutNearestBias()
     {
-        var state = State();
         var camps = new[]
         {
             new AutonomousBotDecisionEngine.Camp("near-crowded", "Near", "large frog", eRealm.Albion, 1,
@@ -143,22 +111,9 @@ public class UT_AutonomousBotDecisionEngine
             Assert.That(AutonomousRestPolicy.NeedsRecovery(100, 44, 100, true), Is.True);
             Assert.That(AutonomousRestPolicy.NeedsRecovery(100, 100, 34, true), Is.True);
             Assert.That(AutonomousRestPolicy.NeedsRecovery(100, 40, 100, false), Is.False);
-            Assert.That(AutonomousRestPolicy.CanSit(false, false, false, 50, 0, 0, true), Is.False);
-            Assert.That(AutonomousRestPolicy.CanSit(true, true, false, 50, 0, 0, true), Is.False);
-            Assert.That(AutonomousRestPolicy.CanSit(true, false, false, 50, 0, 0, true), Is.True);
             Assert.That(AutonomousRestPolicy.IsFullyRecovered(100, 100, 100, true), Is.True);
             Assert.That(AutonomousRestPolicy.IsFullyRecovered(100, 99, 100, true), Is.False);
         });
-    }
-
-    [Test]
-    public void GroupLifecycle_CapsSizeAndEventuallyDisbands()
-    {
-        Assert.That(AutonomousGroupLifecycle.ShouldInvite(5, true, true, true, new Random(1)), Is.False);
-        Assert.That(AutonomousGroupLifecycle.ShouldDisband(new(4, 20, 13, 8, 0, false, false), new Random(1)), Is.True);
-        Assert.That(AutonomousGroupLifecycle.ShouldDisband(new(4, 120, 0, 0, 0, false, true), new Random(1)), Is.False);
-        Assert.That(AutonomousGroupLifecycle.AreLevelsCompatible(new[] { 20, 22, 25 }), Is.True);
-        Assert.That(AutonomousGroupLifecycle.AreLevelsCompatible(new[] { 20, 26 }), Is.False);
     }
 
     [Test]
@@ -204,10 +159,6 @@ public class UT_AutonomousBotDecisionEngine
             Assert.That(BotPartyRoles.CanFill(eCharacterClass.Armsman, BotPveGroupRole.Tank), Is.True);
             Assert.That(BotPartyRoles.CanFill(eCharacterClass.Bard, BotPveGroupRole.Healer), Is.False);
             Assert.That(BotPartyRoles.CanFill(eCharacterClass.Bard, BotPveGroupRole.Buffer), Is.True);
-            Assert.That(AutonomousObjectiveAssignments.IsProtectedGroupMatchmakingState(
-                eAutonomousObjectiveKind.GroupPve, false), Is.True);
-            Assert.That(AutonomousObjectiveAssignments.IsProtectedGroupMatchmakingState(
-                eAutonomousObjectiveKind.GroupPve, true), Is.False);
             Assert.That(AutonomousBotGroupCoordinator.IsProtectedWatchdogPhase(
                 "Leader staging", false, false, false), Is.True);
             Assert.That(AutonomousBotGroupCoordinator.IsProtectedWatchdogPhase(
@@ -368,25 +319,6 @@ public class UT_AutonomousBotDecisionEngine
     }
 
     [Test]
-    public void ObjectiveAllocation_UsesRequestedLevelBandTargets()
-    {
-        AutonomousObjectiveAssignments.Allocation level20To49 = AutonomousObjectiveAssignments.TargetForPopulation(10, false);
-        AutonomousObjectiveAssignments.Allocation level50 = AutonomousObjectiveAssignments.TargetForPopulation(10, true);
-
-        Assert.Multiple(() =>
-        {
-            Assert.That(level20To49, Is.EqualTo(new AutonomousObjectiveAssignments.Allocation(4, 4, 2)));
-            Assert.That(level50, Is.EqualTo(new AutonomousObjectiveAssignments.Allocation(2, 4, 4)));
-            Assert.That(AutonomousObjectiveAssignments.TargetForLowLevelPopulation(10), Is.EqualTo(new AutonomousObjectiveAssignments.Allocation(6, 4, 0)));
-            Assert.That(AutonomousObjectiveAssignments.TargetForLowLevelPopulation(3), Is.EqualTo(new AutonomousObjectiveAssignments.Allocation(2, 1, 0)));
-            Assert.That(AutonomousObjectiveAssignments.TargetForPopulation(2, false), Is.EqualTo(new AutonomousObjectiveAssignments.Allocation(1, 1, 0)));
-            Assert.That(AutonomousObjectiveAssignments.TargetForPopulation(2, true), Is.EqualTo(new AutonomousObjectiveAssignments.Allocation(0, 1, 1)));
-            Assert.That(AutonomousObjectiveAssignments.Parse("RvR"), Is.EqualTo(eAutonomousObjectiveKind.RvR));
-            Assert.That(AutonomousObjectiveAssignments.Parse("unknown"), Is.EqualTo(eAutonomousObjectiveKind.SoloPve));
-        });
-    }
-
-    [Test]
     public void RvrTenure_StaysBoundedAndRequiresPersistedPveIntermission()
     {
         Assert.That(Enumerable.Range(0, 200)
@@ -411,13 +343,10 @@ public class UT_AutonomousBotDecisionEngine
     }
 
     [Test]
-    public void RvrTenure_PveIntermissionAllocationNeverSelectsRvr()
-    {
-        AutonomousObjectiveAssignments.Allocation target = AutonomousObjectiveAssignments.TargetForPopulation(10, true);
+    public void RvrTenure_PveIntermissionRollNeverSelectsRvr() =>
         Assert.That(Enumerable.Range(0, 100)
-            .Select(seed => AutonomousObjectiveAssignments.ChoosePveObjective(target, 0, 0, new Random(seed))),
+            .Select(seed => AutonomousObjectiveAssignments.RollObjective(50, false, new Random(seed))),
             Has.None.EqualTo(eAutonomousObjectiveKind.RvR));
-    }
 
     [Test]
     public void FreshStartPlacementNeverRepositionsSavedOrAlreadyPlacedCharacters()
@@ -431,58 +360,6 @@ public class UT_AutonomousBotDecisionEngine
             Assert.That(AutonomousPopulationController.IsFreshUnplacedLevelOneRecord(fresh), Is.True);
             Assert.That(AutonomousPopulationController.IsFreshUnplacedLevelOneRecord(saved), Is.False);
             Assert.That(AutonomousPopulationController.IsFreshUnplacedLevelOneRecord(legacyMissingPosition), Is.False);
-        });
-    }
-
-    [Test]
-    public void TownDowntime_IsLowWeightAndNeverAppliesToPartyHelpers()
-    {
-        Assert.Multiple(() =>
-        {
-            Assert.That(AutonomousTownDowntime.StartChancePerEligibilityCheck, Is.EqualTo(0.15));
-            Assert.That(AutonomousTownDowntime.ShouldStart(true, false, false, true, false, false, false, 0.01), Is.True);
-            Assert.That(AutonomousTownDowntime.ShouldStart(true, true, false, true, false, false, false, 0.01), Is.False);
-            Assert.That(AutonomousTownDowntime.ShouldStart(true, false, true, true, false, false, false, 0.01), Is.False);
-            Assert.That(AutonomousTownDowntime.ShouldStart(true, false, false, true, false, false, true, 0.01), Is.False);
-            Assert.That(AutonomousTownDowntime.ShouldStart(true, false, false, true, false, false, false, 0.50), Is.False);
-        });
-    }
-
-    [Test]
-    public void TownDowntime_DurationStaysWithinSeveralMinutes()
-    {
-        for (int seed = 0; seed < 50; seed++)
-        {
-            TimeSpan duration = AutonomousTownDowntime.RollDuration(new Random(seed));
-            Assert.That(duration, Is.InRange(AutonomousTownDowntime.MinimumDuration, AutonomousTownDowntime.MaximumDuration));
-        }
-    }
-
-    [Test]
-    public void Choose_TownDowntimeNeverDisplacesUrgentVendorWork()
-    {
-        var state = State() with { InventoryUsedPercent = 95, InSafeTown = true };
-        var services = new[]
-        {
-            new AutonomousBotDecisionEngine.Service(eWorldServiceKind.Vendor, "Merchant", eRealm.Albion, 1, true, 0),
-        };
-
-        var decision = AutonomousBotDecisionEngine.Choose(state, Array.Empty<AutonomousBotDecisionEngine.Camp>(), services, new FixedRandom(0.0));
-        Assert.That(decision.Activity, Is.EqualTo(eAutonomousActivity.Vendor));
-    }
-
-    [Test]
-    public void Choose_OrdinarySafeTownDecisionRemainsBiasedTowardGrinding()
-    {
-        var state = State() with { InSafeTown = true };
-        var camps = new[] { Camp("valid", eRealm.Albion, ConColor.BLUE, true) };
-
-        var grind = AutonomousBotDecisionEngine.Choose(state, camps, Array.Empty<AutonomousBotDecisionEngine.Service>(), new FixedRandom(0.50));
-        var breakTime = AutonomousBotDecisionEngine.Choose(state, camps, Array.Empty<AutonomousBotDecisionEngine.Service>(), new FixedRandom(0.01));
-        Assert.Multiple(() =>
-        {
-            Assert.That(grind.Activity, Is.EqualTo(eAutonomousActivity.Grind));
-            Assert.That(breakTime.Activity, Is.EqualTo(eAutonomousActivity.TownDowntime));
         });
     }
 
@@ -531,9 +408,6 @@ public class UT_AutonomousBotDecisionEngine
                 new FixedRandom(0.99)), Is.EqualTo(crowded), "Crowding is pressure, never a hard ban");
         });
     }
-
-    private static AutonomousBotDecisionEngine.State State() =>
-        new(eRealm.Albion, 20, 100, 100, 100, 20, 0, 0, 0, 0, 5, string.Empty, 1, false, false, false);
 
     private static AutonomousBotDecisionEngine.Camp Camp(string id, eRealm realm, ConColor con, bool reachable) =>
         new(id, "Test Zone", "boar", realm, 1, con, con, reachable, false, false, 20, 0, 1);

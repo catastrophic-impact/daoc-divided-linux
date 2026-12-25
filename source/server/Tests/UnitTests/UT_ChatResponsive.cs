@@ -120,7 +120,7 @@ public class UT_ChatResponsive
         Assert.That(AutonomousChatContext.Format((3, "p"), 0.25), Is.EqualTo("750g"));
     }
 
-    private static readonly AutonomousChatQuestions.BotFacts Me = new(501, 30, "Thane", eRealm.Midgard, 13, BotPersonalityType.Leveler, false, 2, null,
+    private static readonly AutonomousChatQuestions.BotFacts Me = new(501, 30, "Thane", eRealm.Midgard, 13, false, 2, null,
         Name: "Brannoc", Zone: "Myrkwood Forest", GroupSize: 3, Target: "Large Frost Giant", Spec: "39 hammer, 30 shield");
 
     [TestCase("whats ur name?", "name", "Brannoc")]

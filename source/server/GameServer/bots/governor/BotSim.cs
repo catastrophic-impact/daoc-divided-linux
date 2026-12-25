@@ -79,6 +79,7 @@ namespace DOL.GS
             public double AwaySeconds; // time since it was released outside a frontier
             public long Opponent; // BotId of the enemy it is fighting, 0 = none
             public BotSimRoute.Trip Trip; // the walk it is on, null = none planned
+            public long PinnedUntilMs; // being woken beside a player: the simulation leaves the bot where the wake put it
         }
 
         private static readonly ConcurrentDictionary<long, State> States = new();
@@ -242,6 +243,11 @@ namespace DOL.GS
                 {
                     if (!record.IsAlive || record.RegionId <= 0)
                         continue;
+                    if (States.TryGetValue(record.BotId, out State pinned) && pinned.PinnedUntilMs > now)
+                    {
+                        keep.Add(record.BotId);
+                        continue;
+                    }
                     if (record.ObjectiveKind is "RvR" or "Battleground")
                     {
                         if (!BotSimProperties.PVP_ENABLED)
@@ -264,6 +270,28 @@ namespace DOL.GS
                     }
                     if (record.ObjectiveKind is not ("SoloPve" or "GroupPve"))
                         continue;
+                    // A camp in another realm's lands (an earlier build picked them): drop it, a new one is picked below.
+                    if (!string.IsNullOrEmpty(record.CurrentCampId) && AutonomousCampCompetition.TryGetSpot(record.CurrentCampId, out AutonomousCampCompetition.CampSpot old) &&
+                        !old.Dungeon && !CampAllowed((eRealm)record.Realm, old.Region, old.X, old.Y))
+                    {
+                        Log.Info($"SIM_ badcamp bot={record.BotId} realm={record.Realm} camp={record.CurrentCampId}");
+                        record.CurrentCampId = string.Empty;
+                        States.TryRemove(record.BotId, out _);
+                    }
+                    // A camp in another region than the record (logged out on the way there) can't be walked to: it is at the camp now.
+                    if (!string.IsNullOrEmpty(record.CurrentCampId) && AutonomousCampCompetition.TryGetSpot(record.CurrentCampId, out AutonomousCampCompetition.CampSpot away) &&
+                        !away.Dungeon && away.Region != record.RegionId &&
+                        AutonomousWorldBotController.TryFindSimCamp(record.CurrentCampId, out ushort campRegion, out int campX, out int campY, out int campHeight))
+                    {
+                        record.RegionId = campRegion;
+                        record.X = campX + Random.Shared.Next(-300, 301);
+                        record.Y = campY + Random.Shared.Next(-300, 301);
+                        record.Z = campHeight;
+                        record.Dirty = true;
+                        GameServer.Database.SaveObject(record);
+                        States.TryRemove(record.BotId, out _);
+                        Log.Info($"SIM_ moved bot={record.BotId} to its camp's region {campRegion}");
+                    }
                     // daoc-divided-linux: a bot that was never awake has a task but no camp: put it at one that fits (disposable bots), so the world runs without a login
                     if (string.IsNullOrEmpty(record.CurrentCampId) && AutonomousWorldBotController.TryPickSimCamp(record.Realm, record.Level, Random.Shared,
                             out string pickedCamp, out ushort pickedRegion, out int pickedX, out int pickedY, out int pickedZ))
@@ -513,6 +541,38 @@ namespace DOL.GS
             state.Trip = null;
             state.Health = state.Mana = state.Endurance = 1;
             Log.Info($"SIM_ release bot={record.BotId} at={(int)state.X},{(int)state.Y},{(int)state.Z}");
+        }
+
+        private static bool CampAllowed(eRealm realm, ushort region, int x, int y)
+        {
+            Zone zone = WorldMgr.GetRegion(region)?.GetZone(x, y);
+            return zone == null || AutonomousRealmBoundary.Allows(realm, region, zone.ID);
+        }
+
+        /// <summary>A sleeping bot is about to log in beside a player: that spot wins over the simulated one.</summary>
+        public static void MoveForWake(long botId, ushort region, int x, int y, int z)
+        {
+            if (States.TryGetValue(botId, out State state))
+                Pin(state, region, x, y, z, Environment.TickCount64);
+        }
+
+        /// <summary>Puts a simulated bot at a spot and holds it there for half a minute. A dead one gets up hurt. Pure.</summary>
+        public static void Pin(State state, ushort region, int x, int y, int z, long nowMs)
+        {
+            state.Region = region;
+            state.X = x;
+            state.Y = y;
+            state.Z = z;
+            state.Trip = null;
+            state.AtCamp = false;
+            state.Opponent = 0;
+            if (state.Dead)
+            {
+                state.Dead = false;
+                state.DeadSeconds = 0;
+                state.Health = state.Mana = state.Endurance = 1.0 / 3;
+            }
+            state.PinnedUntilMs = nowMs + 30_000;
         }
 
         /// <summary>Remembers the height of a camp from a bot that really stands there (the camp catalog has none).</summary>

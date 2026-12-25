@@ -24,7 +24,6 @@ SAMPLE = {
                 dungeon='Muire Tomb', keep='Dun Crauchon', frontier='Emain Macha', monster='pit spraggon',
                 classes=['Druid', 'Bard', 'Hero', 'Eldritch', 'Enchanter'], player_class='Druid'),
 }
-TYPES = ['Leveler', 'Crafter', 'Socialite', 'Explorer', 'Daredevil', 'NoLifer']
 
 
 def voice_apply(text, voice, rng):

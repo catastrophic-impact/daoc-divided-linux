@@ -10,7 +10,7 @@
 @topic camp_check
 @levels 10-40
 @scene sh_camp_check_taken
-@role B type=Leveler
+@role B
 A: anyone at {camp}? | {q} is {camp} taken right now | camp check {camp}, anybody there
 B: we are, full group, sorry | yeah we have it, been here a while | taken, but we might pack up soon
 A: how long are you staying | any idea when you are done | ok, mind if i wait close by
@@ -21,8 +21,8 @@ A: ty, heading over | cool thanks | ok np, gl with the pulls
 @topic camp_sharing
 @levels 15-45
 @scene sh_camp_share
-@role B type=Daredevil
-@role C type=Socialite
+@role B
+@role C
 A: someone just pulled our spawn at {camp} | some solo guy keeps tagging our pulls at {camp} | who keeps grabbing mobs at {camp}
 B: that was me, didnt see a group there | oops, my bad, thought it was free | sorry, it looked like nobody was on it
 A: we have been here two hours lol | we have the camp, check before you pull pls | there are six of us standing right here
@@ -34,8 +34,8 @@ B: deal | ty, i will stay out of your way | works for me
 @topic trainer
 @levels 1-10
 @scene sh_trainer_where
-@role B type=*
-@role C type=Socialite
+@role B
+@role C
 A: where do i find my trainer? | how do i train, cant find the guy | {q} where are the trainers
 B: every starter town has trainers, and {capital} has all of them | look for the npc with your class guild in the title
 C: and spend your points while you are there | dont forget to train your specs when you visit
@@ -46,7 +46,7 @@ A: on my way, ty | heading there now, thx both | ok running to town
 @topic stable_master
 @levels 5-30
 @scene sh_stable_master
-@role C type=Socialite
+@role C
 A: where is the stable master? | how do i get a horse to {zone} | anyone know where the horse guy is
 B: find the stable master and buy a ticket, the horse knows the way | look for the horses and the guy standing next to them
 C: you dont get to steer btw, the horse goes where it goes | its a ticket, not a pet, and it picks the road for you
@@ -57,7 +57,7 @@ A: lol ok ty | sounds relaxing actually | fine by me
 @topic rez_request
 @levels 10-50
 @scene sh_need_rez
-@role B type=*
+@role B
 A: anyone have a rez near {zone}? | died in {zone}, any healer close for a rez | lf rez in {zone}, will owe you big
 B: where exactly? | omw, which part of the zone | i can come, give me a minute
 A: right by the {monster} spawn | near where the {monster} hangs out, you will see my body | by the {monster}, sorry, its a bad spot
@@ -68,8 +68,8 @@ A: ty ty, saved me the run | owe you one | thank you, the walk back is brutal
 @topic ding
 @levels 10-49
 @scene sh_ding_gz_joke
-@role B type=Socialite
-@role C type=*
+@role B
+@role C
 A: ding {level}! | DING {level} | finally, ding {level}
 B: gz! | grats | gz, about time
 C: grats, only a few dozen levels to go | gz, see you at the next ding in a week | nice, still a long walk to 50 though
@@ -80,8 +80,8 @@ C: hey, my grats was sincere | in my defense i said grats first | i was being su
 @topic price_check
 @levels 20-50
 @scene sh_price_check
-@role B type=Crafter
-@role C type=*
+@role B
+@role C
 A: pc on {item}? | price check {item}, anyone | what does {item} usually go for
 B: depends on the bonuses, what does it have | hard to say without knowing what it does | what stats are on it
 ?A: some strength, some con, nothing crazy | decent bonuses, nothing fancy | it has a proc, thats all i know
@@ -92,8 +92,8 @@ A: ok ill start high and drop | fair, putting it up to see what bites | guess i 
 @topic selling_drop
 @levels 15-50
 @scene sh_selling_drop
-@role B type=*
-@role C type=*
+@role B
+@role C
 A: selling {item}, pst | wts {item}, decent bonuses, pst offers | got {item} off a named, anyone want it
 B: what class can use it | is it any good for casters | what bonuses does it have
 A: good for melee mostly | it has strength on it, so probably not you | a tank would love it
@@ -104,8 +104,8 @@ A: np | ty, still open to offers | ok, holding it for a bit
 @topic mez_break
 @levels 20-50
 @scene sh_mez_break_blame
-@role B type=*
-@role C type=Daredevil
+@role B
+@role C
 A: who broke mez, the whole camp just woke up | mez broke and we wiped, who did it | someone broke the mez again
 C: i only had one dot out... oh | uh, does a dot count | i might have put a dot on the wrong one
 B: the dot. the dot broke it | dots break mez, every time, every single time | that dot ticked on the mezzed one
@@ -116,8 +116,8 @@ A: run back and rebuff, we go again | lol fine, everyone run back | ok, regroup 
 @topic spec_question
 @levels 5-30
 @scene sh_spec_deep_or_wide
-@role B type=NoLifer
-@role C type=Leveler
+@role B
+@role C
 A: {q} should a {class} go deep in one line or spread out? | is it better to spread spec points or put them all in one line
 B: deep. one line high beats two lines halfway | go deep in your main line, everything else is filler
 C: spread it, leveling is easier with a few tools | a little of everything solos better early on
@@ -129,8 +129,8 @@ C: spread | spread, trust me instead
 @topic guild_search
 @levels 10-40
 @scene sh_lf_guild_casual
-@role B type=Socialite
-@role C type=*
+@role B
+@role C
 A: any guilds recruiting? casual, evenings mostly | lf a guild, nothing hardcore, just people to group with | looking for a small guild, anyone
 B: we are small, mostly evenings, pst | my guild is like six people and a dog, want in? | we would take you, we have a few at your level
 C: ask what they do first, some guilds only do rvr | make sure people actually log on, half the guilds are empty rosters
@@ -142,8 +142,8 @@ A: tell on its way | pst incoming | sent you a tell
 @topic keep_inc
 @levels 35-50
 @scene sh_inc_keep_ram
-@role B type=NoLifer
-@role C type=Daredevil
+@role B
+@role C
 A: {q} what do you do when a keep call comes and nobody is home | {q} ever been the only one at a keep when the rams show up | {q} how many of us actually answer a keep call
 B: numbers decide it | depends on the group size | how big a group, usually
 A: last time it was two groups, maybe more | once it was a full zerg, couldnt even count them | usually one group and some stragglers
@@ -155,7 +155,7 @@ B: next time, call it in faction and hold on | hang in there, someone always com
 @topic stealther_warning
 @levels 30-50
 @scene sh_stealther_on_road
-@role B type=*
+@role B
 A: {q} why do stealthers always camp the roads to the keeps | stealthers love the frontier roads, watch yourselves | {enemy} stealthers camp the keep roads every night
 B: what class usually | which kind gets you | do you ever see who it is
 A: no idea, i am dead before i see anything | couldnt tell you, two hits and gone | something with daggers, that narrows it down lol
@@ -166,7 +166,7 @@ A: ty, i will wait at the door next time | ok, next time i wait for a group | th
 @topic afk_jokes
 @levels 5-50
 @scene sh_afk_dinner_joke
-@role B type=Socialite
+@role B
 A: brb, dinner | afk, food | brb, getting called down to eat
 B: dont die | take your time, the monsters will wait | bring some back for us
 ?C: famous last words, they come back to a corpse | betting they come back dead
@@ -177,8 +177,8 @@ C: thats what the last guy said | sure, until someone trains a guard on you | ok
 @topic back_from_afk
 @levels 5-50
 @scene sh_back_from_dinner
-@role B type=*
-@role C type=Socialite
+@role B
+@role C
 A: back, what did i miss | back from dinner | ok back, anything happen
 B: you missed a whole wipe, it was beautiful | we leveled twice while you ate | the healer quit, its just us now
 A: really? | wait what | ugh, of course
@@ -190,8 +190,8 @@ A: pasta | leftovers, nothing exciting | something my mom made, cant complain
 @levels 1-50
 @needs night
 @scene sh_still_awake
-@role B type=Leveler
-@role C type=*
+@role B
+@role C
 A: anyone else still up | its so late and im still pulling | why am i still awake
 B: one more level, then sleep | the camp never sleeps so neither do i | always one more pull
 C: the sun is coming up here lol | work in a few hours, this is fine | the birds are singing outside, i should log
@@ -202,8 +202,8 @@ B: night shift crew | real players log off at sunrise | last one awake turns off
 @topic newbie_greys
 @levels 1-15
 @scene sh_newbie_grey_xp
-@role B type=*
-@role C type=Socialite
+@role B
+@role C
 A: why am i getting no xp | been killing these for ages and my bar wont move | is xp broken? nothing moves
 B: what color do they con | check the con color, grey gives nothing | are they grey to you?
 A: grey i think | whats con | they look kind of grey yeah
@@ -214,8 +214,8 @@ A: oh. ty | that explains a lot lol | ok moving on
 @topic newbie_bind
 @levels 1-15
 @scene sh_newbie_bind_point
-@role B type=*
-@role C type=*
+@role B
+@role C
 A: died and woke up across the zone?? | why did i come back so far away | i released and now im lost
 B: you went back to your bind point, bind closer to where you hunt | release sends you to your bind, set it in the nearest town
 C: everyone forgets that the first time | classic, been there | that one gets all of us
@@ -226,8 +226,8 @@ A: ty, binding now | cool, wont make that mistake again | got it
 @topic realm_pride
 @levels 20-50
 @scene sh_enemy_cant_hold
-@role B type=NoLifer
-@role C type=Socialite
+@role B
+@role C
 A: {q} {enemy} take one keep and act like they own the frontier | {enemy} sit in our keeps like they own them | watching {enemy} take a keep is like watching paint dry
 B: they win on numbers, not skill | they have more people online, thats all | numbers, always numbers
 C: be nice, somebody has to give us realm points | we need them, who else would feed us rps | without them we would just be fighting guards
@@ -237,8 +237,8 @@ B: we always get them back by morning | we take them back at night | give it a n
 @topic crafting_brag
 @levels 20-50
 @scene sh_first_masterpiece
-@role B type=Crafter
-@role C type=*
+@role B
+@role C
 A: just got a masterpiece!! | first mp ever | finally hit a masterpiece
 B: gz, what was it | nice, what piece | grats, what did you make
 A: a chest piece, perfect quality | a weapon, finally | a helm, after a mountain of materials lol
@@ -249,8 +249,8 @@ A: friend price is full price | sure, bring the materials and a lot of coin | fo
 @topic dungeon_invite
 @levels 25-45
 @scene sh_dungeon_lfm
-@role B type=Daredevil
-@role C type=Leveler
+@role B
+@role C
 A: going into {dungeon}, need two more | lfm {dungeon}, have a healer | {dungeon} run, any takers
 B: me! | im in | invite pls, bored out of my mind
 C: how deep are you going | is it ok for my level | which part of it
@@ -261,7 +261,7 @@ A: inviting, meet at the entrance | sending invites, see you at the zone in | in
 @topic lf_healer
 @levels 20-45
 @scene sh_lfm_healer_camp
-@role B type=*
+@role B
 A: lf healer, rest of the group ready | need a healer, full group otherwise | lfm healer, good camp, steady xp
 B: what level | where at | how many in group
 A: {level}ish, at {camp} | at {camp}, levels around {level} | {camp}, seven of us waiting
@@ -272,8 +272,8 @@ A: ty, saving the spot | awesome, we wait | great, we sit until you get here
 @topic kill_stealing
 @levels 10-40
 @scene sh_ks_quick
-@role B type=Daredevil
-@role C type=*
+@role B
+@role C
 A: who just ks'd me at {camp} | someone is stealing my pulls at {camp} | was that a ks at {camp}? really?
 B: it was on nobody, i swear | it wasnt tagged when i hit it | sorry, i thought it was free
 A: it was running at me | i was halfway done with it | i had it on the way back to me
@@ -284,8 +284,8 @@ A: ty | fine | ok, sure
 @topic train
 @levels 15-45
 @scene sh_train_out_dungeon
-@role B type=*
-@role C type=*
+@role B
+@role C
 A: TRAIN coming out of {dungeon}! | train at the entrance of {dungeon}, move! | everyone near {dungeon}, train heading out
 B: how many | which way is it going | how big
 A: a lot, just run | half the dungeon, maybe more | too many to count, heading your way
@@ -296,8 +296,8 @@ B: everyone out | running | too late, i see them
 @topic lfg
 @levels 10-40
 @scene sh_lfg_bored_solo
-@role B type=Leveler
-@role C type=*
+@role B
+@role C
 A: lfg, anyone, anything | so bored of soloing, lfg | lfg {level} {class}, will do whatever
 B: we have a spot at {camp}, slow but steady | need one more at {camp}, interested?
 A: yes pls | anything beats solo | sure, inv
@@ -308,8 +308,8 @@ A: omw | thx
 @topic real_weather
 @levels 1-50
 @scene sh_storm_outside
-@role B type=*
-@role C type=*
+@role B
+@role C
 A: thunderstorm here, if i drop its the power | storm outside, might lose power any minute | snowing here, perfect night to stay in and play
 B: im playing until mine cuts out too | unplug before you fry your modem | sounds cozy, have fun
 ?C: its sunny where i am lol | no storm here, just a long night | its raining here too
@@ -319,8 +319,8 @@ B: lol | go save your pc | good luck
 @topic lag
 @levels 1-50
 @scene sh_lag_spike
-@role B type=*
-@role C type=*
+@role B
+@role C
 A: anyone else lagging | is the server lagging for everyone | huge lag spike just now
 B: yeah | same | it is not just you
 C: rubberbanding all over {zone} | i ran into a wall three times | my spell went off way late
@@ -330,8 +330,8 @@ B: seems better now | ok, smooth again | gone now
 @topic guild_recruiting
 @levels 1-50
 @scene sh_guild_recruits
-@role B type=*
-@role C type=Socialite
+@role B
+@role C
 A: my guild is recruiting all levels, pst | recruiting, friendly guild, pst for info | small guild looking for active people, pst
 B: what do you do | rvr or pve | how many are active
 A: a bit of everything | mostly leveling and a raid now and then | we try to do keep raids on weekends
@@ -342,8 +342,8 @@ A: plenty of night owls | we have a few who never sleep | always someone on late
 @topic battleground
 @levels 18-24
 @scene sh_thid_tonight
-@role B type=Daredevil
-@role C type=*
+@role B
+@role C
 A: anyone going to thidranki? | thid tonight? | heading to thidranki soon, who is in
 B: im in | sure, i need rps anyway | after this pull
 C: watch out for twinks, they eat newbies | bring a healer, the twinks are everywhere | last time a twink farmed me all night, have fun
@@ -353,8 +353,8 @@ B: see you in there | ok, meet you inside | group up when we get there
 @topic spellcraft
 @levels 35-50
 @scene sh_need_spellcrafter
-@role B type=Crafter
-@role C type=*
+@role B
+@role C
 A: any spellcrafters around? | need a spellcrafter, i have the gems | lf spellcrafter, can pay
 B: me, what do you need | i craft, what pieces | depends what you want, pst
 A: full suit eventually, one piece tonight | just one piece to start | a weapon to begin with
@@ -365,8 +365,8 @@ A: ty | omw | great, heading in
 @topic pets
 @levels 5-30
 @scene sh_pet_runs_off
-@role B type=*
-@role C type=*
+@role B
+@role C
 A: my pet just pulled half the camp | pet decided to go solo again | why does my pet attack everything
 ?B: lol pets | pets have a mind of their own | thats what pets do
 C: put it on passive before the next pull | set it to passive, then pick targets yourself
@@ -377,8 +377,8 @@ A: ok ty | trying it now
 @topic named_spotted
 @levels 15-45
 @scene sh_named_up
-@role B type=Explorer
-@role C type=*
+@role B
+@role C
 A: anyone seen the named in {zone}? | is there a named up in {zone} right now | heard a named roams {zone}, true?
 B: just killed it, sorry lol | it died a few minutes ago, sorry | a group just took it down
 A: aw | what did it drop | of course
@@ -389,8 +389,8 @@ A: next time | ok, ill wait for the repop | figures
 @topic darkness_falls
 @levels 30-49
 @scene sh_df_open
-@role B type=*
-@role C type=*
+@role B
+@role C
 A: is df open for us? | do we have df right now | can we get into darkness falls
 B: only if we hold enough keeps, check the entrance | it changes with the keeps, go look | if it lets you in, go go
 ?C: if it is open, get in while it lasts | when its ours, go while it lasts | if it is open, hurry before {enemy} take keeps back
@@ -401,7 +401,7 @@ A: ty | ok, will check the door | ok, see you inside if it is open
 @topic death_penalty
 @levels 10-50
 @scene sh_pray_at_grave
-@role B type=*
+@role B
 A: just died twice in a row | lost a big chunk of xp, ugh | died to an add, there goes my evening
 B: did you pray at your grave | go back and pray at the gravestone, you get some back | /pray at your grave, it helps
 A: forgot about that | wait, where is it | i always forget that
@@ -412,8 +412,8 @@ A: ok | heading back | going now
 @topic speed
 @levels 5-45
 @scene sh_speed_taxi
-@role B type=*
-@role C type=Socialite
+@role B
+@role C
 A: any speed classes around {capital}? | can someone give me speed out to the zone | lf speed to {zone}
 B: im here, follow me | on my way out of town, tag along | sure, stay close
 ?C: speed taxi, open late | the speed bus is leaving lol | free rides tonight
@@ -423,8 +423,8 @@ B: dont fall behind | stay in range or you lose it | keep up, i dont stop
 @topic realm_ranks
 @levels 30-50
 @scene sh_first_rr
-@role B type=Daredevil
-@role C type=*
+@role B
+@role C
 A: got my first realm rank! | finally have some realm points | first rr, feels good
 B: gz, now buy something useful | grats, what will you spend it on
 A: no idea, ideas? | purge maybe? | thinking about something simple
@@ -436,8 +436,8 @@ A: helpful, thanks all | lol ok
 @topic crafting_grind
 @levels 10-50
 @scene sh_craft_bar_boredom
-@role B type=Crafter
-@role C type=*
+@role B
+@role C
 A: crafting for hours, so boring | anyone else grinding crafting tonight | my eyes glaze over watching the progress bar
 B: you get used to it | put on music, helps | thats the job
 ?C: why do it then | is it even worth it | i could never
@@ -447,8 +447,8 @@ A: one more skill point then bed | ok back to the bar | lol back to clicking
 @topic loot_rules
 @levels 20-50
 @scene sh_loot_rules
-@role B type=*
-@role C type=*
+@role B
+@role C
 A: we rolling on drops or free for all | loot rules? | who gets drops in this group
 B: roll for what you can use | roll, but only if its an upgrade | rolls, and no rolling on stuff to sell
 C: the healer gets first pick, keep the healer happy | whoever needs it, healer first
@@ -458,8 +458,8 @@ B: fine by me | agreed | works
 @topic alts
 @levels 20-50
 @scene sh_which_alt
-@role B type=*
-@role C type=*
+@role B
+@role C
 A: making an alt, any ideas | bored of my main, alt time | what alt should i roll
 B: a healer, everyone needs one | something different from your main | a stealther, for a change of pace
 C: roll something that solos, alts never find groups | pet class, it practically levels itself
@@ -470,8 +470,8 @@ B: good choice | gl | have fun
 @topic wrong_channel
 @levels 1-50
 @scene sh_wrong_channel
-@role B type=*
-@role C type=Socialite
+@role B
+@role C
 A: ok mom, one more pull | yes i took out the trash | coming down for dinner, one more pull
 B: lol | wrong channel | uh
 C: aww | we are all very proud of you | tell your mom we said hi
@@ -482,8 +482,8 @@ A: wrong channel | oops | ugh, wrong window
 @levels 1-50
 @needs day
 @scene sh_morning_all
-@role B type=*
-@role C type=*
+@role B
+@role C
 A: morning all | good morning realm | morning, coffee in hand
 B: morning | hey | mornin
 C: its nighttime here lol | have you even slept | its afternoon for me
@@ -494,8 +494,8 @@ B: respect | lol | fair enough
 @topic group_wipe
 @levels 15-50
 @scene sh_wipe_laugh
-@role B type=Daredevil
-@role C type=*
+@role B
+@role C
 A: wiped at {camp}, anyone near for a rez | full group wipe at {camp}, lol | we all died at {camp}, it was glorious
 B: how | what happened | who pulled
 A: two adds and a patrol | the puller grabbed the whole room | someone pulled the wrong one
@@ -506,8 +506,8 @@ A: ty | we will be here, lying down | great, we are not going anywhere
 @topic dragon_raid
 @levels 45-50
 @scene sh_dragon_raid_call
-@role B type=Daredevil
-@role C type=*
+@role B
+@role C
 A: dragon raid tonight, who is in? | anyone want to try the dragon tonight | raid on the dragon later, need people
 B: in | count me in | what time
 A: after dinner | when we have enough people | as soon as we fill up
@@ -518,8 +518,8 @@ A: meet in {capital} | gathering soon, pst for invite | ill post when we form up
 @topic heal_thanks
 @levels 10-50
 @scene sh_random_heal_thanks
-@role B type=*
-@role C type=*
+@role B
+@role C
 A: ty to whoever healed me in {zone} | thanks random healer, saved my life | whoever healed me just now, ty
 B: that was me | np | yw
 C: realm love | nice | thats how it should be
@@ -529,8 +529,8 @@ B: anytime | np, happens | no problem
 @topic frontier_quiet
 @levels 35-50
 @scene sh_frontier_quiet
-@role B type=*
-@role C type=NoLifer
+@role B
+@role C
 A: is {frontier} quiet tonight? | anything happening in {frontier} | any action out there
 B: usually dead at this hour | {enemy} are probably all asleep | most nights its just guards standing around
 C: they come and go, never in the same spot twice | small groups roam it all night | quiet before the storm, usually
@@ -544,7 +544,7 @@ B: try later, they come out late | the late crowd will show up | wait for the la
 @levels 40-50
 @scene sh_mid_spindel_check
 @role B class=Healer,Shaman
-@role C type=Leveler
+@role C
 A: anyone in spindelhalla? looking for a spot | spindel check, which camps are open | {q} is spindelhalla packed tonight
 B: two groups deep inside, the entrance is free | we are on the arachite krigare, rest looks open | busy, but the entrance camps were empty
 A: need a healer for the entrance then | any healers want to come along | if a healer joins we can take the open spot
@@ -555,8 +555,8 @@ A: saving you a spot | ok, waiting by the entrance | great, see you down there
 @topic directions
 @levels 10-18
 @scene sh_mid_nisse_newbie
-@role B type=*
-@role C type=Daredevil
+@role B
+@role C
 A: where is nisse's lair? | how do i find nisse's lair, heard its good for my level | lf group for nisse's lair, never been
 B: dungeon full of tomtes, ask for a group and someone will lead | follow a group the first time, its easy to find after that
 ?C: watch the tomte caitiffs, they hit harder than they look | bring friends, tomtes come in bunches
@@ -594,7 +594,7 @@ C: bow | trust the bow
 @levels 5-25
 @scene sh_mid_bonedancer_alt
 @role B class=Bonedancer
-@role C type=*
+@role C
 A: are bonedancers any good? thinking of rolling one | anyone play a bonedancer, how is it | bonedancer alt, worth it?
 B: spec bone army and you have a whole crew of skeletons | best solo class in midgard if you ask me | lots of pets, lots of fun
 C: until you lag the zone with skeletons | lol, the skeleton parade | they look so creepy marching around
@@ -605,8 +605,8 @@ B: welcome to the bone side | have fun with the crew | dont forget your pets
 @topic keep_inc
 @levels 35-50
 @scene sh_mid_inc_bledmeer
-@role B type=NoLifer
-@role C type=Daredevil
+@role B
+@role C
 A: {q} why do the albs always ram the same door first | {q} anyone else think the albs only know one keep | {q} is it just me or do albs always hit the closest keep first
 B: alb or hib, they all do it | big zerg or a group, same door every time | its the closest one, thats all
 A: albs bring a full group plus every time | albion, always at least a group | and always with a ram
@@ -618,8 +618,8 @@ A: trying | lol | the door never lasts though
 @topic jordheim
 @levels 5-20
 @scene sh_mid_jordheim_lost
-@role B type=*
-@role C type=Socialite
+@role B
+@role C
 A: lost in jordheim, where are the trainers? | jordheim is huge, where is my trainer | how do i find anything in jordheim
 B: the trainers are spread around the city, walk the halls | follow the main hall, you will find them | which class? i can tell you where to look
 C: everyone gets lost in jordheim the first time | the layout is a maze, give it a week | i still get lost and i have been here for ages
@@ -630,8 +630,8 @@ A: found it! | ty | ok found him finally
 @topic leveling_zones
 @levels 40-50
 @scene sh_mid_aegir_or_classic
-@role B type=Explorer
-@role C type=Leveler
+@role B
+@role C
 A: raumarik or aegir for the last few levels? | is aegir worth it or should i stay in raumarik | iarnwood or malmohus for my next few levels
 B: aegir, the zones are pretty and nobody is there | faraheim is great, and empty | delling crater, try it once at least
 C: raumarik, everyone is there and groups are easy | malmohus, the drakulv are good xp | stay in the classic zones, thats where the groups are
@@ -643,7 +643,7 @@ A: hm, maybe both | trying aegir tonight | ok, raumarik it is
 @levels 20-49
 @scene sh_mid_runie_ding
 @role B class=Runemaster
-@role C type=Socialite
+@role C
 A: who dinged, i saw grats flying | {q} someone dinged, who | was that a ding?
 B: me, ding {level} on my runemaster | that was me, {level} runie | me, finally
 C: gz! now go outdamage the thane | grats, more darkness more fun | gz runie
@@ -655,7 +655,7 @@ A: gz from me too | grats | nice, gz
 @levels 47-50
 @scene sh_mid_gjalp_raid
 @role B class=Healer,Shaman
-@role C type=Daredevil
+@role C
 A: gjalpinulva raid tonight, who wants in | dragon raid on gjalpinulva later, need healers | anyone up for gjalpinulva
 B: healer here, in | i can heal | how many so far
 A: enough to try | a few groups | we need more healers though
@@ -667,7 +667,7 @@ A: meet in jordheim | gathering in jordheim soon | pst for an invite
 @levels 18-28
 @scene sh_mid_cursed_tomb_rez
 @role B class=Healer,Shaman
-@role C type=*
+@role C
 A: anyone near the cursed tomb for a rez? | died in the cursed tomb, need a rez | lf rez in the cursed tomb, draugr got me
 B: omw, where | coming, which room | im at the entrance, how deep are you
 A: just past the entrance | by the draugr warriors | not far, first hall
@@ -679,7 +679,7 @@ A: ty healer | owe you | thanks a lot
 @levels 35-50
 @scene sh_mid_hunt_the_stealther
 @role B class=Shadowblade
-@role C type=Socialite
+@role C
 A: {q} infiltrators love the roads near our keeps, careful out there | hib nightshades camp our frontier roads every night | someone always gets stabbed near the keeps
 B: i like hunting them myself | stealth vs stealth, my favorite | i always go hunt them
 C: shadowblade on the job lol | go get them, shadow | let the blade handle it
@@ -690,8 +690,8 @@ A: nice | ty for trying anyway | heh, next time
 @topic selling_drop
 @levels 40-50
 @scene sh_mid_malmohus_drop
-@role B type=Crafter
-@role C type=*
+@role B
+@role C
 A: got a nice drop from a drakulv in malmohus, selling | wts a drop from malmohus, pst | malmohus drop up for sale, caster stats
 B: crafted is close enough and cheaper | i could make you something similar | is it better than crafted though
 A: it has a proc | crafted cant do this one | trust me, its good
@@ -716,8 +716,8 @@ C: zerk | zerker, always
 @topic relics
 @levels 30-50
 @scene sh_mid_relics_home
-@role B type=NoLifer
-@role C type=*
+@role B
+@role C
 A: {q} how long have our relics stayed home, anyone counting | {q} do our relics ever leave home | anyone know when we last lost a relic
 B: no idea, i stopped counting | grallarhorn faste gets tested every week | the albs try every few nights
 C: midgard holds, mostly | we have the numbers, usually | relics stay home if we show up
@@ -731,8 +731,8 @@ A: lol | knocking on wood
 @topic camp_check
 @levels 38-50
 @scene sh_alb_barrows_check
-@role B type=Leveler
-@role C type=*
+@role B
+@role C
 A: camp check stonehenge barrows | anyone in the barrows right now | barrows check, need a spot for a group
 B: deep goblins are taken, the fallen warriors look free | one group on the goblins, the rest is open | busy, but there is room further in
 A: ty, heading in | ok, we will try further in | cool, thanks for the info
@@ -743,8 +743,8 @@ A: will do | noted | ok, ty
 @topic newbie
 @levels 1-10
 @scene sh_alb_cotswold_start
-@role B type=*
-@role C type=Socialite
+@role B
+@role C
 A: just made a char, im in cotswold, what now | new to albion, what do i do in cotswold | {q} new here, where should i go first
 B: see your trainer, then hunt outside town in camelot hills | camelot hills is right outside, start there
 C: snakes and young boars first, bandits once you have a few levels | start small, emerald snakes and young boars, then work up
@@ -755,8 +755,8 @@ A: ty! | ok going | thanks both
 @topic dungeon_invite
 @levels 7-14
 @scene sh_alb_mithra_run
-@role B type=Daredevil
-@role C type=*
+@role B
+@role C
 A: lfm tomb of mithra, newbie run | tomb of mithra, need a few more | anyone want to do mithra with me
 B: me | im in | invite please
 C: its dark and full of ghosts, have fun | the haunting glooms used to give me nightmares | mithra, good memories, go
@@ -768,7 +768,7 @@ B: works for me | ok | lets go
 @levels 10-40
 @scene sh_alb_cleric_solo
 @role B class=Cleric
-@role C type=*
+@role C
 A: can a cleric solo? | is a smite cleric any good alone | thinking cleric alt, can it level alone
 B: a smite cleric solos fine, just slowly | with smite, yes, slow but steady | rejuvenation clerics, not so much, smite clerics yes
 C: why solo, every group in albion wants a cleric | you will get invites all day, why bother | just group, clerics never wait for groups
@@ -780,7 +780,7 @@ A: cleric it is | ok rolling one | thanks
 @levels 10-45
 @scene sh_alb_minstrel_ride
 @role B class=Minstrel
-@role C type=*
+@role C
 A: any minstrels in camelot for speed? | minstrel speed out to salisbury plains? | need speed out of camelot
 B: here, follow | sure, leaving now | stay close
 C: minstrels, the taxis of albion | minstrel bus leaving, all aboard | a minstrel is the best friend you can have
@@ -791,8 +791,8 @@ A: ok | yep | got it
 @topic keep_inc
 @levels 35-50
 @scene sh_alb_inc_benowyc
-@role B type=NoLifer
-@role C type=Daredevil
+@role B
+@role C
 A: {q} why do the mids always hit the gate first | {q} anyone else think the mids only ever ram the closest keep | {q} the mids love a gate, have you noticed
 B: they always bring numbers | its always a crowd, never a small group | zerg or small group, always the gate
 A: big, and they always bring a ram | two groups, three on a good night | a lot of them, and a lot of healers
@@ -804,8 +804,8 @@ A: lol | ok | true
 @topic camp_check
 @levels 20-35
 @scene sh_alb_avalon_isle
-@role B type=Explorer
-@role C type=Leveler
+@role B
+@role C
 A: anyone on avalon isle? looking for drakoran | drakoran camp check on avalon isle | avalon isle, any good spots open
 B: the marauders are free | lots of space, nobody there | quiet tonight, take your pick
 A: ty | heading there | great
@@ -818,7 +818,7 @@ B: empty beats crowded | avalon isle is more fun | to each their own
 @scene sh_alb_necro_shade
 @role A class=Necromancer
 @role B class=Necromancer
-@role C type=*
+@role C
 A: necro question, why did i turn into a shadow | i cast my pet and became a shade?? | what is shade form, am i bugged
 B: thats normal, you are a shade and the pet does the work | not bugged, the pet is your real body in a fight
 C: necros are so weird, love them | necromancers, the strangest class in albion
@@ -830,7 +830,7 @@ A: ok | weird but ok | interesting
 @levels 20-49
 @scene sh_alb_wizard_ding
 @role B class=Wizard
-@role C type=*
+@role C
 B: ding {level} on my wizard | ding {level}, wiz life | ding! {level} wizard
 C: gz, now go burn things | grats, fire or cold | gz, which line are you
 B: fire, always fire | cold, for the snares | earth, dont judge
@@ -841,7 +841,7 @@ A: gz | grats | gz wiz
 @topic dragon_raid
 @levels 47-50
 @scene sh_alb_golestandt
-@role B type=Daredevil
+@role B
 @role C class=Cleric,Friar
 A: golestandt raid forming | anyone for golestandt tonight | dragon raid, golestandt, need people
 B: in | count me | what time
@@ -854,7 +854,7 @@ A: pst for invite | will post when we form | ok
 @levels 30-50
 @scene sh_alb_scout_complaints
 @role B class=Scout
-@role C type=*
+@role C
 A: everyone hates our scouts lol | heard the mids want our scouts nerfed | hibs crying about scouts again
 B: longbows are just good | let them come closer then | scouts have the range, deal with it
 C: maybe stop shooting people from across the zone | your scouts are why my healer logged off | it is a little unfair, admit it
@@ -866,7 +866,7 @@ C: one day they nerf it | enjoy it while it lasts | wait for the next patch
 @levels 35-50
 @scene sh_alb_infil_watch
 @role B class=Infiltrator
-@role C type=*
+@role C
 A: {q} mid shadowblades love the roads near our keeps, careful | their stealthers camp our frontier every night | nightshades by the keeps, i die to one every week
 B: i sweep the roads when i can | i go out stealthed and look | i always look for them
 C: and here i am riding alone every night | thanks, i stay near the keeps now | i wait for a group before i ride out now
@@ -902,8 +902,8 @@ A: i will try both | ok, thanks | fair, ill see
 @topic relics
 @levels 30-50
 @scene sh_alb_lost_relic
-@role B type=NoLifer
-@role C type=*
+@role B
+@role C
 A: {q} how do we keep losing relics to night raids | {q} why is it always a night raid when a relic goes | {q} anyone know how relics usually get taken
 B: the mids come in the middle of the night | nobody is online to defend | they hit it when we are all asleep
 C: and we take it back on the weekend | we need a standing raid for that | we always get them back
@@ -917,8 +917,8 @@ A: sigh | ok | we should organize
 @topic camp_check
 @levels 18-26
 @scene sh_hib_spraggon_check
-@role B type=Leveler
-@role C type=*
+@role B
+@role C
 A: anyone in spraggon den? | spraggon den check | {q} is spraggon den full tonight
 B: we have the pit spraggons, the rest looks open | one group in there, plenty of room | the cutters are free, we are on the sprites
 A: ty, coming down | ok heading over | cool
@@ -930,7 +930,7 @@ A: will do | ok | noted, thanks
 @levels 12-18
 @scene sh_hib_muire_rez
 @role B class=Druid,Bard
-@role C type=*
+@role C
 A: died in muire tomb, need a rez | muire tomb, a mummy hag got me, rez anyone | rez in muire pls, near the entrance
 B: omw | coming, how deep | i can, give me a minute
 A: right inside | near the tomb creepers | not far in
@@ -941,8 +941,8 @@ A: ty! | thanks, owe you one | saved me a long run
 @topic stable_master
 @levels 5-20
 @scene sh_hib_tnn_horse
-@role B type=*
-@role C type=Socialite
+@role B
+@role C
 A: where is the stable master in tir na nog? | how do i get out of tir na nog fast | horse route from tir na nog?
 B: look for the horses, the stable master sells tickets | find the stable master, buy a ticket, enjoy the ride
 C: tir na nog is a maze the first time | i still get lost in tir na nog | everyone wanders tir na nog for a week
@@ -966,7 +966,7 @@ A: run back, regroup | ok, back to camp | rebuffing
 @levels 15-50
 @scene sh_hib_shroom_fields
 @role B class=Animist
-@role C type=*
+@role C
 A: who planted all the shrooms on the hill | there are mushrooms everywhere in the camp | why is the road covered in mushrooms
 B: me, sorry | thats me, the shrooms are my friends | my turrets, dont touch them
 C: animists, the gardeners of hibernia | lol, the mushroom farm | i walked into them by accident
@@ -977,8 +977,8 @@ B: thanks | heh | ty
 @topic keep_inc
 @levels 35-50
 @scene sh_hib_inc_crauchon
-@role B type=NoLifer
-@role C type=Daredevil
+@role B
+@role C
 A: {q} albs always hit the door first, never the walls | {q} anyone else think the albs only know one way into a keep | {q} the albs love a door, have you noticed
 B: always | they never try anything else | its a zerg every time
 A: a full group, sometimes more | lots, and they always bring a ram | two groups and their scouts, usually
@@ -1003,8 +1003,8 @@ A: ok | helpful as always | i will try one and see
 @topic newbie
 @levels 1-10
 @scene sh_hib_mag_mell_start
-@role B type=*
-@role C type=Socialite
+@role B
+@role C
 A: just started, im in mag mell, what now | new hib, what do i do in mag mell | {q} new here, where do i hunt
 B: kill the small stuff around town, lough wolves and orchard nippers | start outside mag mell, the wolves and the nippers
 C: talk to your trainer first, they give you a few tasks | see your trainer and spend your points
@@ -1030,7 +1030,7 @@ C: nightshade | ns, always
 @levels 47-50
 @scene sh_hib_glimmer_king
 @role B class=Druid,Bard,Warden
-@role C type=Daredevil
+@role C
 A: raid on cuuldurach the glimmer king tonight | anyone for the glimmer king | glimmer king raid, need healers
 B: im in for heals | count me in | ill bring heals
 C: in, wanted that for ages | finally, count me in | yes please
@@ -1041,8 +1041,8 @@ A: gathering in tir na nog | soon, will post | pst me
 @topic leveling_zones
 @levels 35-50
 @scene sh_hib_hy_brasil
-@role B type=Explorer
-@role C type=Leveler
+@role B
+@role C
 A: anyone leveling in hy brasil? | is domnann worth it | {q} any good spots in hy brasil
 B: domnann is beautiful and empty | world's end is worth the trip | hy brasil is empty, great xp
 C: empty means no group though | the classic zones have the groups | i stay where the people are
@@ -1054,7 +1054,7 @@ C: have fun alone | send a postcard | gl
 @levels 5-40
 @scene sh_hib_valewalker
 @role B class=Valewalker
-@role C type=*
+@role C
 A: valewalker question, scythe or arboreal path | new valewalker, what do i spec | {q} valewalkers, which line first
 B: scythe for leveling, arboreal path later | scythe early, arboreal path once you have the levels
 C: nobody knows how valewalkers work yet | valewalkers, still a mystery | i have never even grouped with one
@@ -1067,7 +1067,7 @@ A: thanks | ok trying it
 @levels 20-49
 @scene sh_hib_druid_ding
 @role B class=Druid
-@role C type=Socialite
+@role C
 B: ding {level} on my druid | ding! {level} druid | ding {level}, finally
 C: gz! now heal me | grats druid | gz, groups everywhere want you
 ?D: druids, the most wanted class in hibernia | gz, nature druid?
@@ -1077,8 +1077,8 @@ A: gz | grats | gz druid
 @topic relics
 @levels 30-50
 @scene sh_hib_relic_check
-@role B type=NoLifer
-@role C type=*
+@role B
+@role C
 A: {q} how often do our relics actually leave home | {q} anyone know when we last lost a relic | relics, do we ever lose them?
 B: not often | not as often as the mids think | rarely, for now
 C: hibernia holds | mids tried last week | the albs keep trying

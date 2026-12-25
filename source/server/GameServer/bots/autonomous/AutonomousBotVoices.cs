@@ -16,7 +16,7 @@ namespace DOL.GS;
 /// <summary>
 /// Bot voices (docs/bot-voices/DESIGN.md, part of the Living Server): live bots say lines from
 /// the embedded corpus instead of the generic phrase lists, chosen by kind, realm, class, level,
-/// personality and situation, written in the bot's own style, never repeating a line in a realm
+/// situation, written in the bot's own style, never repeating a line in a realm
 /// within 6 hours. Every caller keeps its old line when nothing fits or the setting is off.
 /// </summary>
 public static class AutonomousBotVoices
@@ -36,7 +36,7 @@ public static class AutonomousBotVoices
 
     /// <summary>
     /// Parses the 1.27 MB corpus at start-up, off the game loop, when bot voices or any Living Server part is on.
-    /// Audit 2026-10-17: it loaded lazily on a game-loop thread the first time a line or /personality needed it.
+    /// Audit 2026-10-17: it loaded lazily on a game-loop thread the first time a line needed it.
     /// A caller that needs it before the preload finishes waits for that one load (Lazy is thread-safe).
     /// </summary>
     [GameServerStartedEvent]
@@ -154,7 +154,7 @@ public static class AutonomousBotVoices
         if (AutonomousHolidays.On) flags.UnionWith(AutonomousHolidays.Flags(AutonomousHolidays.Now));
         AddTalkingUpdateFlags(bot, flags);
         return new VC.Speaker(bot.DatabaseID, bot.Name, bot.Realm, bot.CharacterClass?.Name ?? bot.ClassName ?? string.Empty,
-            bot.Level, AutonomousBotPersonality.For(bot).Type, flags);
+            bot.Level, flags);
     }
 
     /// <summary>
@@ -564,7 +564,7 @@ public static class AutonomousBotVoices
         try
         {
             long id = -1 - Math.Abs((long)StringComparer.OrdinalIgnoreCase.GetHashCode(name));
-            var speaker = new VC.Speaker(id, name, realm, string.Empty, 1, BotPersonalityType.Leveler, new HashSet<string>(StringComparer.Ordinal));
+            var speaker = new VC.Speaker(id, name, realm, string.Empty, 1, new HashSet<string>(StringComparer.Ordinal));
             var all = new Dictionary<string, string>(StringComparer.Ordinal) { ["me"] = name };
             if (slots != null)
                 foreach (var pair in slots)
@@ -642,18 +642,21 @@ public static class AutonomousBotVoices
         }
     }
 
-    /// <summary>Picks the kind of an unprompted line from the bot's situation and personality.</summary>
+    /// <summary>A bot's talk-rate multiplier for ambient chat (1.0 = no voices).</summary>
+    public static double ChatRateFactor(GameBot bot) =>
+        Enabled && bot != null ? AutonomousChatRegulars.TalkFactor(bot.DatabaseID) * Math.Clamp(Properties.BOT_VOICES_CHAT_RATE, 0.0, 3.0) : 1.0;
+
+    /// <summary>Picks the kind of an unprompted line from the bot's situation.</summary>
     public static string AmbientKind(GameBot bot, bool faction, Random random)
     {
         var speaker = SpeakerFor(bot);
-        BotPersonalityType type = speaker.Type;
         var options = new List<(string Kind, double Weight)> { ("ambient", 6) };
         if (speaker.Flags.Contains("solo") && bot.Level >= 5)
-            options.Add(("lfg", type is BotPersonalityType.Socialite or BotPersonalityType.Leveler ? 3 : 1.5));
-        if (type == BotPersonalityType.Crafter || speaker.Flags.Contains("bag_full"))
-            options.Add(("trade", type == BotPersonalityType.Crafter ? 3 : 1.5));
-        if (speaker.Flags.Contains("in_rvr") || bot.Level >= 40 && type is BotPersonalityType.NoLifer or BotPersonalityType.Daredevil)
-            options.Add(("rvr", speaker.Flags.Contains("in_rvr") ? 4 : 1));
+            options.Add(("lfg", 2));
+        if (speaker.Flags.Contains("bag_full"))
+            options.Add(("trade", 1.5));
+        if (speaker.Flags.Contains("in_rvr") || bot.Level >= 40)
+            options.Add(("rvr", speaker.Flags.Contains("in_rvr") ? 4 : 0.5));
         if (!faction && speaker.Flags.Contains("at_camp"))
             options.Add(("camp", 2));
         // A bot group near the player talks among itself in /say (0.36-se.4: these lines went to /faction).

@@ -2,7 +2,6 @@
 
 @kind trade
 @topic selling
-@who *
 @needs has_listing
 @levels 1-50
 selling {item} on the exchange, fair price
@@ -12,7 +11,6 @@ anyone need {item}? listed it at the broker
 put {item} on the exchange, make me an offer
 @kind trade
 @topic buying
-@who *
 @levels 1-50
 wtb a better weapon for my {class}, anything in my level range
 @invites trade
@@ -27,7 +25,6 @@ looking for a spellcrafter, want to fix my stats before 50
 
 @kind trade
 @topic crafting
-@who Crafter
 @levels 1-50
 @invites joke
 crafting skill up at last, materials cost more than my house
@@ -66,7 +63,6 @@ masterpiece weapons on request, prices are fair, i promise
 
 @kind trade
 @topic crafting
-@who *
 @levels 1-50
 @invites ask_craft
 what is everyone's craft? thinking about picking one up
@@ -79,7 +75,6 @@ dont sell your drops to the merchant before asking a crafter
 # Answers to "what is everyone's craft?" (0.36-se.4).
 @kind reply
 @answers ask_craft
-@who *
 armorcraft, someone always needs armor
 weaponcraft, slow to level but people pay well
 tailoring, cloth and leather for half the realm

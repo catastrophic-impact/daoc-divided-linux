@@ -5,7 +5,6 @@
 
 # ---- which one? (the bot can't name it, so it says so) --------------------------------------
 @kind reply
-@who *
 @answers followup_which
 cant remember the name lol
 the big one, you cant miss it
@@ -20,7 +19,6 @@ i always forget the name
 
 # ---- when? -----------------------------------------------------------------------------------
 @kind reply
-@who *
 @answers followup_when
 soon i hope
 whenever people show up
@@ -33,7 +31,6 @@ when enough people are on
 
 # ---- the one by the inn? / now? / for you too? (a yes, roughly) ------------------------------
 @kind reply
-@who *
 @answers followup_confirm
 yep yep
 yeah that one
@@ -48,7 +45,6 @@ sounds right
 
 # ---- how long did that take? / how high? -----------------------------------------------------
 @kind reply
-@who *
 @answers followup_howlong
 too long lol
 a few nights
@@ -61,7 +57,6 @@ lost count honestly
 
 # ---- a player's good news: gz -----------------------------------------------------------------
 @kind reply
-@who *
 @answers player_goodnews
 gz!! nice
 grats on that
@@ -75,14 +70,11 @@ woot gz
 gz gz gz
 well done, gz
 congrats
-@who Socialite
 gz!! so happy for you
-@who NoLifer
 gz, now the real grind starts
 
 # ---- an offer: buffs, help, an item ------------------------------------------------------------
 @kind reply
-@who *
 @answers player_offer
 oh ty!
 sure, ty
@@ -97,7 +89,6 @@ im ok for now, ty
 
 # ---- wait: dont rez me yet, hold the pull, wait up -------------------------------------------
 @kind reply
-@who *
 @answers player_wait
 k, holding up
 ok, holding
@@ -110,7 +101,6 @@ sure, waiting
 
 # ---- either or: more picks (the pool of 9 ran dry in an evening) -----------------------------
 @kind reply
-@who *
 @answers ask_choice
 id go with the first
 second, no question
@@ -129,7 +119,6 @@ the second, trust me
 
 # ---- a player's warning ("stealthers near the dock watch out", "adds!!" in /group) ----------
 @kind reply
-@who *
 @answers player_headsup
 thanks for the heads up, watching
 got it
@@ -142,7 +131,6 @@ k, ty
 
 # ---- a player's real-life remark (guild, group and tell chat) --------------------------------
 @kind reply
-@who *
 @answers player_rl_late
 get some sleep lol
 same, i should sleep too
@@ -186,7 +174,6 @@ long day huh
 
 # ---- closings: a plain yes to the bot's question ("ya go" to "ready to pull?") --------------
 @kind closing
-@who *
 @answers ask_yes
 cool
 ok good
@@ -201,7 +188,6 @@ nice, ok
 
 # ---- closings: a no ("nah not my thing", "nah im good ty") -----------------------------------
 @kind closing
-@who *
 @answers ask_no
 ah ok, np
 fair enough, np
@@ -214,7 +200,6 @@ np, just checking
 
 # ---- closings: an answer to a question about the player ("since beta lol") ------------------
 @kind closing
-@who *
 @answers ask_personal
 oh cool
 heh nice
@@ -229,7 +214,6 @@ nice nice
 
 # ---- an order to a groupmate ("Aldric pull the next one", "ok follow me") --------------------
 @kind reply
-@who *
 @answers player_order
 k np
 kk will try
@@ -240,7 +224,6 @@ roger
 
 # ---- "wb Sigrun": the bot welcomed back ------------------------------------------------------
 @kind reply
-@who *
 @answers player_wb
 ty ty, back now
 thx, good to be back
@@ -252,7 +235,6 @@ glad to be back
 # ---- the player died in the bot's group (a groupmate says something) --------------------------
 @kind combat
 @topic player_down
-@who *
 @needs in_player_group
 noooo
 ouch, sorry
@@ -268,7 +250,6 @@ hang on, ill rez you
 dont release, rezzing after this
 # ---- the holdout check: where did they go, what stats, aches from sitting --------------------
 @kind reply
-@who *
 @answers followup_whereto
 no idea, lost track of them
 looked like they headed north
@@ -307,7 +288,6 @@ too many lol
 
 # ---- a player joins a running debate (AutonomousBotDebates.TryAnswerPlayer) ----------------
 @kind reply
-@who *
 @answers debate_agreed
 see, {player} gets it
 thank you {player}

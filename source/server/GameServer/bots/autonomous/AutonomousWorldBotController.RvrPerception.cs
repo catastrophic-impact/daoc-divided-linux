@@ -46,7 +46,7 @@ public sealed partial class AutonomousWorldBotController
 
     private static int RvrReactionDelay(GameBot bot, RvrAwarenessProfile profile) =>
         AutonomousRvrPerception.ReactionDelayMilliseconds(bot.Level,
-            AutonomousBotPersonality.Applies(bot) ? AutonomousBotPersonality.For(bot) : null, Random.Shared.NextDouble(), profile);
+            Random.Shared.NextDouble(), profile);
 
     /// <summary>
     /// What this bot is busy with, for answering a call. Living Server keeps a duty lease per bot; we read the same

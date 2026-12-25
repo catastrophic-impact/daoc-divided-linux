@@ -18,7 +18,8 @@ public sealed partial class AutonomousWorldBotController
         CampCatalogCell[] fits = catalog
             .Where(cell => cell != null && !cell.IsDungeon && !cell.IsFrontier && cell.LiveMobCount > 0 && cell.Zone != null &&
                            cell.Levels is { Length: > 0 } && cell.Levels.Min() <= level + 2 && cell.Levels.Max() >= level - 4 &&
-                           AutonomousOrdinaryPveRealmPolicy.CanAssignCamp((eRealm)realm, cell.RegionId, cell.Zone.ID, level, cell.NewbieShore))
+                           AutonomousOrdinaryPveRealmPolicy.CanAssignCamp((eRealm)realm, cell.RegionId, cell.Zone.ID, level, cell.NewbieShore) &&
+                           AutonomousRealmBoundary.Allows((eRealm)realm, cell.RegionId, cell.Zone.ID)) // never another realm's lands
             .ToArray();
         if (fits.Length == 0)
         {
@@ -31,6 +32,17 @@ public sealed partial class AutonomousWorldBotController
         }
         CampCatalogCell pick = fits[random.Next(fits.Length)];
         campId = pick.Id; region = pick.RegionId; x = pick.X; y = pick.Y; z = pick.Z;
+        return true;
+    }
+
+    /// <summary>Where a known camp is (false before the camp list is built, or for a camp no longer on it).</summary>
+    internal static bool TryFindSimCamp(string campId, out ushort region, out int x, out int y, out int z)
+    {
+        region = 0; x = y = z = 0;
+        CampCatalogCell cell = CampCatalogSnapshot().FirstOrDefault(c => c != null && string.Equals(c.Id, campId, StringComparison.OrdinalIgnoreCase));
+        if (cell == null)
+            return false;
+        region = cell.RegionId; x = cell.X; y = cell.Y; z = cell.Z;
         return true;
     }
 }

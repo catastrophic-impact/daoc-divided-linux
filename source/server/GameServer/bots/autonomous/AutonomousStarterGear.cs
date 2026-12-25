@@ -222,13 +222,7 @@ namespace DOL.GS
                     given.Add((want.Slot, dropPiece.Template));
                     continue;
                 }
-                DbInventoryItem best = PickBest(
-                    catalog.Where(template => FitsWant(template, want, bot.Level))
-                        .Select(GameInventoryItem.Create)
-                        .Where(item => item != null && AutonomousBotEconomy.CanUseEquipment(bot, item) &&
-                                       (want.IsArmor || want.Shield ||
-                                        BotWeaponStats.FitsConfiguredSlot(bot, item, want.Slot))),
-                    AutonomousBotEconomy.EquipmentValue, item => item.Id_nb ?? string.Empty);
+                DbInventoryItem best = BestMerchantPiece(bot, want, catalog);
                 if (best == null)
                     continue;
                 if (bot.Inventory.AddItem(want.Slot, best))
@@ -238,6 +232,47 @@ namespace DOL.GS
                 ? new Result(true, given, string.Empty)
                 : new Result(false, given, "no merchant item fits its class and level");
         }
+
+        /// <summary>Whether this bot's slot gets a fresh merchant piece at this level (daoc-divided-linux): fixed per bot, slot and
+        /// level, so logging in again doesn't roll again. Pure.</summary>
+        public static bool LevelRollHits(long botId, eInventorySlot slot, int level, int chancePercent) =>
+            BotHash.Mix(botId, (ulong)((int)slot * 100 + level)) % 100 < (ulong)Math.Clamp(chancePercent, 0, 100);
+
+        /// <summary>
+        /// At login (daoc-divided-linux): bots level with little fighting while nobody is near, so their loot falls behind. Each
+        /// slot that wins its roll is offered the best merchant item for the bot's level; the usual upgrade rule decides whether it
+        /// beats what is worn, so better earned items stay. Replaced merchant gear is destroyed, replaced loot goes to the backpack.
+        /// </summary>
+        public static void RollLevelGear(GameBot bot)
+        {
+            int chance = ServerProperties.Properties.BOT_LEVEL_GEAR_CHANCE_PERCENT;
+            if (chance <= 0 || bot?.IsAutonomousWorldBot != true || bot.IsTemporaryGroupHelper || bot.IsEpicSpecialForce ||
+                bot.Inventory == null || bot.Level < 2 || bot.Level >= 50)
+                return;
+            DbItemTemplate[] catalog = RealmCatalog(bot.Realm);
+            foreach (SlotWant want in bot.LevelGearSlots())
+            {
+                if (!LevelRollHits(bot.DatabaseID, want.Slot, bot.Level, chance))
+                    continue;
+                DbInventoryItem best = BestMerchantPiece(bot, want, catalog);
+                eInventorySlot free = bot.Inventory.FindFirstEmptySlot(eInventorySlot.FirstBackpack, eInventorySlot.LastBackpack);
+                if (best == null || free == eInventorySlot.Invalid || !bot.Inventory.AddItem(free, best))
+                    continue;
+                DbInventoryItem old = bot.Inventory.GetItem(want.Slot);
+                if (!AutonomousBotEconomy.TryEquipOwnedUpgrade(bot, best, "level-roll"))
+                    bot.Inventory.RemoveItem(best);
+                else if (old != null && bot.Inventory.AllItems.Contains(old) && old.Template != null && IsCommonMerchantGear(old.Template))
+                    bot.Inventory.RemoveItem(old);
+            }
+        }
+
+        private static DbInventoryItem BestMerchantPiece(GameBot bot, SlotWant want, DbItemTemplate[] catalog) =>
+            PickBest(
+                catalog.Where(template => FitsWant(template, want, bot.Level))
+                    .Select(GameInventoryItem.Create)
+                    .Where(item => item != null && AutonomousBotEconomy.CanUseEquipment(bot, item) &&
+                                   (want.IsArmor || want.Shield || BotWeaponStats.FitsConfiguredSlot(bot, item, want.Slot))),
+                AutonomousBotEconomy.EquipmentValue, item => item.Id_nb ?? string.Empty);
 
         /// <summary>Chance, per slot, that a level-50 bot starts with a real top-end item instead of merchant gear (owner 2026-12-23, gear tiers):
         /// half from its realm rank (0..1 of the rank scale), half from a random draw that makes the top rare. Pure.</summary>

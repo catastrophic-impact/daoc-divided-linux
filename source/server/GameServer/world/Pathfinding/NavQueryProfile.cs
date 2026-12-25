@@ -43,7 +43,7 @@ namespace DOL.GS
             {
                 var method = frame.GetMethod();
                 Type type = method?.DeclaringType;
-                if (type?.Namespace?.StartsWith("DOL", StringComparison.Ordinal) != true || type.Name is "LocalPathfindingMgr" or "NavQueryProfile" or "SearchLedger")
+                if (type?.Namespace?.StartsWith("DOL", StringComparison.Ordinal) != true || type.DeclaringType?.Name is "LocalPathfindingMgr" or "NavQueryProfile" || type.Name is "LocalPathfindingMgr" or "NavQueryProfile" or "SearchLedger" or "SlowTurnLog")
                     continue;
                 path.Append(kept > 0 ? "<" : "").Append(type.Name).Append('.').Append(method.Name);
                 if (++kept == 8)
@@ -86,6 +86,8 @@ namespace DOL.GS
             if (kind is Kind.PathStraight or Kind.ClosestPoint or Kind.OtherQuery)
                 AiProfile.AddLeaf(kind == Kind.PathStraight ? AiSystem.NavPath :
                     kind == Kind.ClosestPoint ? AiSystem.NavClosestPoint : AiSystem.NavOther, ticks);
+            if (SlowTurnLog.Active && kind is Kind.PathStraight or Kind.ClosestPoint or Kind.OtherQuery)
+                SlowTurnLog.AddQuery(kind == Kind.PathStraight, ticks, static () => AskerPath());
             if (_calls == null) return;
             _calls[(int)kind]++;
             _ticks[(int)kind] += ticks;

@@ -110,7 +110,7 @@ changes that.
 | Group loot | `Group.TryAutoPickUpMoney/Item` | `Group.Leader` is `LivingLeader as GamePlayer`. With a bot leading it is null, and coin and items go to the bots only: **a player following a bot would get nothing.** |
 | Leader succession | `Group.RemoveMember` | When the leader leaves, the first `GamePlayer` is made leader: a bot-led group would silently become player-led. |
 | Group chat | `AutonomousBotCombatCalls`, `AutonomousBotGroupChatter` | Keyed on `GroupHasPlayer`, so they already speak in a bot-led group. |
-| Breaks and logouts | `AutonomousBotSchedule.CanLogOut` | Grouped bots never take a break or log out; only the linkdead roll applies to bots grouped with you. |
+| Breaks and logouts | `BotOnline.CanLogOut` | Grouped bots never log out. |
 
 ### The changes
 

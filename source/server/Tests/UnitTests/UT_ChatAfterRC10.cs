@@ -2,7 +2,6 @@ using System;
 using System.Linq;
 using NUnit.Framework;
 using Field = DOL.GS.AutonomousChatFieldTalk;
-using Recall = DOL.GS.AutonomousChatRecall;
 
 namespace DOL.GS.Tests;
 
@@ -73,27 +72,6 @@ public class UT_ChatAfterRC10
     [TestCase("anyone selling dye in tir na nog?", "Tir na Nog", true)]
     public void ACapitalIsNoPlaceToHunt(string text, string zone, bool fits) =>
         Assert.That(Field.FitsCapital(text, zone), Is.EqualTo(fits));
-
-    [TestCase("got one ty", true)]
-    [TestCase("ty, inv", true)]
-    [TestCase("kk inv", true)]
-    [TestCase("inv sent", true)]
-    [TestCase("nobody? ok lol", false)]
-    [TestCase("ty", false)]
-    [TestCase("still looking", false)]
-    public void AnAskerThatFoundOneSaysSo(string text, bool found) => Assert.That(Recall.SaysFound(text), Is.EqualTo(found));
-
-    [Test]
-    public void AFoundGroupIsNotAskedAfter()
-    {
-        var store = new Recall.Store();
-        store.Add(new Recall.Note(Recall.Kind.AskedGroup, 7, "Ishimissa", "healers", 1_000));
-        store.Add(new Recall.Note(Recall.Kind.AskedCamp, 7, "Ishimissa", "camp", 1_000));
-        store.Add(new Recall.Note(Recall.Kind.AskedGroup, 8, "Other", "grp", 1_000));
-        store.Settle(7, Recall.Kind.AskedGroup);
-        Assert.That(store.Notes.Select(note => (note.BotId, note.Kind)),
-            Is.EquivalentTo(new[] { (7L, Recall.Kind.AskedCamp), (8L, Recall.Kind.AskedGroup) }));
-    }
 
     [TestCase("hey, im {level}, you?", "50 lf xp grp", false)]
     [TestCase("hey, im {level}, you?", "lfg", true)]

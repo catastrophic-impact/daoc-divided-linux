@@ -36,7 +36,7 @@ public static class AutonomousChatBudget
     public enum LineKind { Ambient, Reply }
 
     public sealed record Settings(int DesignBots, double PopulationExponent, IReadOnlyDictionary<Channel, ChannelBand> Channels,
-        double[] Hours, double[] HoursClock, double MacroChance, int MacroRepeatMinS, int MacroRepeatMaxS, int MacroLastMinS, int MacroLastMaxS,
+        double[] Hours, double MacroChance, int MacroRepeatMinS, int MacroRepeatMaxS, int MacroLastMinS, int MacroLastMaxS,
         int BurstMin, int BurstMax, int BurstSpreadS, int MinReplyFit, int PileOnCap, int WpmMin, int WpmMax)
     {
         public ChannelBand Band(Channel channel) => Channels.TryGetValue(channel, out ChannelBand band) ? band : new ChannelBand(0, 0, 0, "none");
@@ -107,7 +107,7 @@ public static class AutonomousChatBudget
         root.TryGetProperty("texture", out JsonElement texture);
         root.TryGetProperty("reply", out JsonElement reply);
         return new Settings((int)Math.Max(1, Num(root, "design_bots_per_realm", 1000)), Math.Clamp(Num(root, "population_exponent", 0.75), 0.1, 1.5),
-            channels, Curve(root, "hours"), Curve(root, "hours_clock_schedule"),
+            channels, Curve(root, "hours"),
             Math.Clamp(Num(texture, "macro_chance", 0.5), 0, 1), (int)Num(texture, "macro_repeat_min_s", 180), (int)Num(texture, "macro_repeat_max_s", 480),
             (int)Num(texture, "macro_last_min_s", 900), (int)Num(texture, "macro_last_max_s", 2400),
             (int)Num(texture, "burst_min", 3), (int)Num(texture, "burst_max", 6), (int)Num(texture, "burst_spread_s", 90),
@@ -135,15 +135,15 @@ public static class AutonomousChatBudget
         };
     }
 
-    /// <summary>The hour's factor (prime time 1). With the clock schedule the population already falls at night.</summary>
-    public static double HourFactor(Settings settings, int localHour, bool clockSchedule) =>
-        (clockSchedule ? settings.HoursClock : settings.Hours)[((localHour % 24) + 24) % 24];
+    /// <summary>The hour's factor (prime time 1).</summary>
+    public static double HourFactor(Settings settings, int localHour) =>
+        settings.Hours[((localHour % 24) + 24) % 24];
 
     /// <summary>A channel's floor, target and ceiling now, in lines per minute (rate: bot_voices_chat_rate, 0 = none).</summary>
-    public static (double Floor, double Target, double Ceiling) Band(Settings settings, Channel channel, int count, int localHour, bool clockSchedule, double rate)
+    public static (double Floor, double Target, double Ceiling) Band(Settings settings, Channel channel, int count, int localHour, double rate)
     {
         ChannelBand band = settings.Band(channel);
-        double scale = PopulationFactor(settings, band, count) * HourFactor(settings, localHour, clockSchedule) * Math.Clamp(rate, 0.0, 3.0);
+        double scale = PopulationFactor(settings, band, count) * HourFactor(settings, localHour) * Math.Clamp(rate, 0.0, 3.0);
         return (band.Floor * scale, band.Target * scale, band.Ceiling * scale);
     }
 
@@ -152,12 +152,12 @@ public static class AutonomousChatBudget
     /// and the hour, and by bot_voices_chat_rate but never below 1, so "0 = bots only answer" still answers. (0, 0) for a channel
     /// that doesn't count its replies apart.
     /// </summary>
-    public static (double Target, double Ceiling) ReplyBand(Settings settings, Channel channel, int count, int localHour, bool clockSchedule, double rate)
+    public static (double Target, double Ceiling) ReplyBand(Settings settings, Channel channel, int count, int localHour, double rate)
     {
         ChannelBand band = settings.Band(channel);
         if (!band.BudgetsReplies)
             return (0, 0);
-        double scale = PopulationFactor(settings, band, count) * HourFactor(settings, localHour, clockSchedule) * Math.Max(1.0, Math.Clamp(rate, 0.0, 3.0));
+        double scale = PopulationFactor(settings, band, count) * HourFactor(settings, localHour) * Math.Max(1.0, Math.Clamp(rate, 0.0, 3.0));
         return (band.ReplyTarget * scale, band.ReplyCeiling * scale);
     }
 
@@ -304,13 +304,12 @@ public static class AutonomousChatBudget
     public static double ChoiceWeight(double target, double measured) =>
         target <= 0.0005 ? 0.0001 : Math.Max(0.05, (target - measured) / target);
 
-    /// <summary>A bot's typing speed in words per minute, fixed from its id within the budget's range; NoLifers type fastest.</summary>
-    public static int TypingWpm(Settings settings, long botId, BotPersonalityType type)
+    /// <summary>A bot's typing speed in words per minute, fixed from its id within the budget's range.</summary>
+    public static int TypingWpm(Settings settings, long botId)
     {
         int low = Math.Min(settings.WpmMin, settings.WpmMax), high = Math.Max(settings.WpmMin, settings.WpmMax);
-        double roll = AutonomousBotPersonality.Mix(botId, 41) % 1000 / 1000.0;
-        double tilt = type switch { BotPersonalityType.NoLifer => 0.25, BotPersonalityType.Socialite => 0.15, BotPersonalityType.Crafter => -0.15, _ => 0 };
-        return (int)Math.Round(low + (high - low) * Math.Clamp(roll + tilt, 0, 1));
+        double roll = BotHash.Mix(botId, 41) % 1000 / 1000.0;
+        return (int)Math.Round(low + (high - low) * roll);
     }
 
     #endregion
@@ -485,12 +484,12 @@ public static class AutonomousChatBudget
 
     /// <summary>The live band of a channel for a realm's bots online, the PC's hour and bot_voices_chat_rate.</summary>
     public static (double Floor, double Target, double Ceiling) LiveBand(Channel channel, int count) =>
-        Band(Current, channel, count, DateTime.Now.Hour, AutonomousBotSchedule.CurrentMode == AutonomousBotSchedule.Mode.Clock,
+        Band(Current, channel, count, DateTime.Now.Hour,
             ServerProperties.Properties.BOT_VOICES_CHAT_RATE);
 
     /// <summary>The live reply band of a channel (1.2): (0, 0) where replies aren't counted apart.</summary>
     public static (double Target, double Ceiling) LiveReplyBand(Channel channel, int count) =>
-        ReplyBand(Current, channel, count, DateTime.Now.Hour, AutonomousBotSchedule.CurrentMode == AutonomousBotSchedule.Mode.Clock,
+        ReplyBand(Current, channel, count, DateTime.Now.Hour,
             ServerProperties.Properties.BOT_VOICES_CHAT_RATE);
 
     /// <summary>

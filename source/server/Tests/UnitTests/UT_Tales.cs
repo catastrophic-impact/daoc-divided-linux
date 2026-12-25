@@ -139,18 +139,17 @@ namespace DOL.GS.Tests
         }
 
         [Test]
-        public void TheStorytellerIsATalkerAndAVeteran()
+        public void TheStorytellerIsAVeteran()
         {
             var pool = new[]
             {
-                new Tales.TellerCandidate(5, "Grinder", BotPersonalityType.NoLifer, 50),
-                new Tales.TellerCandidate(7, "Wanderer", BotPersonalityType.Explorer, 50),
-                new Tales.TellerCandidate(9, "Young", BotPersonalityType.Socialite, 38),
-                new Tales.TellerCandidate(3, "Elder", BotPersonalityType.Socialite, 50),
+                new Tales.TellerCandidate(5, "Grinder", 50),
+                new Tales.TellerCandidate(7, "Wanderer", 50),
+                new Tales.TellerCandidate(9, "Young", 38),
+                new Tales.TellerCandidate(3, "Elder", 50),
             };
-            Assert.That(Tales.PickTeller(pool)?.Name, Is.EqualTo("Elder"), "a talker first, the veteran among them");
-            Assert.That(Tales.PickTeller(pool, new HashSet<long> { 3 })?.Name, Is.EqualTo("Young"), "the second storyteller is another bot");
-            Assert.That(Tales.PickTeller(pool.Where(c => c.Type != BotPersonalityType.Socialite))?.Name, Is.EqualTo("Wanderer"));
+            Assert.That(Tales.PickTeller(pool)?.Name, Is.EqualTo("Elder"), "the highest level, then the lowest id");
+            Assert.That(Tales.PickTeller(pool, new HashSet<long> { 3 })?.Name, Is.EqualTo("Grinder"), "the second storyteller is another bot");
             Assert.That(Tales.PickTeller(pool.Reverse())?.Name, Is.EqualTo("Elder"), "whoever is listed first");
             Assert.That(Tales.PickTeller([]), Is.Null);
         }

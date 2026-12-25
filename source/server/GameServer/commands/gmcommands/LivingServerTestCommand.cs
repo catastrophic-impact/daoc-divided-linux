@@ -14,13 +14,9 @@ namespace DOL.GS.Commands;
     ePrivLevel.GM,
     "Fire a Living Server moment now, to check it in game",
     "/lstest list - every part, on or off",
-    "/lstest debate | dunce - the next /faction scene starts now (any debate, a dunce rage quit)",
-    "/lstest roleplayer | rumour - a roleplayer's line, a rumour about a rare named in this region",
+    "/lstest debate - the next /faction debate starts now",
+    "/lstest rumour - a rumour about a rare named in this region",
     "/lstest tale [boss] [raid] | fireside - the realm's storyteller tells a tale in /faction now (of that boss: legion, golestandt, ...; with raid: the rumour after it is the raid, when it can form); fireside: sit down in a boss's place with a gamebot in your group and a groupmate tells the short one",
-    "/lstest tell - a bot starts a tell to you",
-    "/lstest memory - what bots remember about you",
-    "/lstest remember - your target (or the nearest gamebot) remembers a good group with you; walk away and back to be greeted",
-    "/lstest greet | gossip - a remembered bot near you greets you; a bot that likes you mentions you in /faction",
     "/lstest holiday <name|off> - bots treat today as that holiday (newyear valentines stpatricks aprilfools easter midsummer halloween thanksgiving christmas)",
     "/lstest raid [dragon] [alb|mid|hib] - a realm's automatic raid opens now, sized to its free level 50s (launcher raids need 300)",
     "/lstest lore - which lore place you are in; its first-entry, area and lair lines may show again (atmosphere lines)")]
@@ -40,14 +36,6 @@ public sealed class LivingServerTestCommandHandler : AbstractCommandHandler, ICo
                 return;
             case "debate":
                 Scene(client, realm, "", "a debate");
-                return;
-            case "dunce":
-                Scene(client, realm, "dunce", "a dunce rage quit");
-                return;
-            case "roleplayer":
-                int roleplayers = AutonomousRoleplayers.SpeakSoon(realm);
-                Say(client, Off(Properties.BOT_LIVING_CHARACTERS, "bot_living_characters") ??
-                    (roleplayers > 0 ? $"One of {roleplayers} roleplayer(s) online speaks in /faction {WhenFaction(realm)} (and may be mocked)." : "No roleplayer of your realm is online and free to talk."));
                 return;
             case "tale":
                 if (Off(Properties.BOT_LIVING_TALES, "bot_living_tales") is string talesOff)
@@ -88,27 +76,6 @@ public sealed class LivingServerTestCommandHandler : AbstractCommandHandler, ICo
                 else
                     Say(client, AutonomousRumours.TellNow(gm, out string about) ? $"A bot tells /faction about {about}." : $"No rumour: {about}.");
                 return;
-            case "tell":
-                Say(client, AutonomousLivingServer.TellNow(gm, out why) is { } tell
-                    ? $"{tell.Bot.Name} sends you a tell now ({tell.Topic.Replace('_', ' ')})."
-                    : $"No tell: {why}.");
-                return;
-            case "memory":
-                Memory(client, gm);
-                return;
-            case "remember":
-                Remember(client, gm);
-                return;
-            case "greet":
-                Say(client, AutonomousLivingServer.GreetNow(gm, out why) is GameBot greeter
-                    ? $"{greeter.Name} greets you in /say within a few seconds."
-                    : $"No greeting: {why}.");
-                return;
-            case "gossip":
-                Say(client, AutonomousLivingServer.GossipNow(gm, out why) is GameBot gossip
-                    ? $"{gossip.Name} mentions you in /faction."
-                    : $"No gossip: {why}.");
-                return;
             case "holiday":
                 Holiday(client, arg);
                 return;
@@ -142,36 +109,6 @@ public sealed class LivingServerTestCommandHandler : AbstractCommandHandler, ICo
         // "" is any debate.
         bool started = AutonomousBotDebates.StartSoon(realm, string.IsNullOrEmpty(topic) ? null : topic, out string why);
         Say(client, started ? $"{char.ToUpper(what[0])}{what[1..]} starts in /faction within a few seconds, if enough bots of your realm are free to play it." : $"Not now: {why}.");
-    }
-
-    private static void Memory(GameClient client, GamePlayer gm)
-    {
-        var rows = AutonomousLivingServer.MemoriesOf(gm);
-        if (rows.Length == 0)
-        {
-            Say(client, "No bot remembers you yet. Group with one, rez one or be rezzed (or /lstest remember).");
-            return;
-        }
-        Say(client, $"{rows.Length} bot(s) remember you:");
-        foreach (var row in rows.Take(15))
-        {
-            string name = AutonomousBotRegistry.TryGet(row.BotId, out GameBot bot) ? bot.Name : $"bot {row.BotId} (offline)";
-            Say(client, $"  {name}: {AutonomousLivingServer.MoodOf(row)}, grouped {row.Grouped}, rezzed {row.Rezzed}, insulted {row.Abused}, last {row.LastTopic} at {row.LastPlace}");
-        }
-    }
-
-    private static void Remember(GameClient client, GamePlayer gm)
-    {
-        GameBot bot = gm.TargetObject as GameBot ?? gm.GetNPCsInRadius(1_500).OfType<GameBot>()
-            .Where(b => b.IsAutonomousWorldBot && b.Realm == gm.Realm).OrderBy(b => b.GetDistanceTo(gm)).FirstOrDefault();
-        if (bot == null)
-        {
-            Say(client, "Target a gamebot of your realm, or stand near one.");
-            return;
-        }
-        Say(client, AutonomousLivingServer.RememberForTest(bot, gm)
-            ? $"{bot.Name} now remembers two good groups with you. /lstest greet while it is out of combat and near you, or /lstest gossip from afar."
-            : $"{bot.Name} can't remember you (bot memory off, or it is not a gamebot of your realm).");
     }
 
     private static void Holiday(GameClient client, string name)
@@ -212,8 +149,8 @@ public sealed class LivingServerTestCommandHandler : AbstractCommandHandler, ICo
     public static string[] ListLines() =>
     [
         "Living Server parts (on/off):",
-        $"  voices {OnOff(AutonomousBotVoices.Enabled)}, debates {OnOff(AutonomousBotDebates.Enabled)}, tells {OnOff(Properties.BOT_VOICES_TELLS)}, memory {OnOff(AutonomousLivingServer.MemoryOn)}",
-        $"  roleplayers {OnOff(Properties.BOT_LIVING_CHARACTERS)}, rumours {OnOff(Properties.BOT_LIVING_RUMOURS)}",
+        $"  voices {OnOff(AutonomousBotVoices.Enabled)}, debates {OnOff(AutonomousBotDebates.Enabled)}, tells {OnOff(Properties.BOT_VOICES_TELLS)}",
+        $"  rumours {OnOff(Properties.BOT_LIVING_RUMOURS)}",
         $"  tales {OnOff(Properties.BOT_LIVING_TALES)}, tale raids {OnOff(Properties.BOT_LIVING_TALE_RAIDS)}",
         $"  atmosphere lines {OnOff(Properties.LIVING_ATMOSPHERE_LINES)}, cosmetics {OnOff(Properties.BOT_COSMETICS)}",
         $"  holidays {OnOff(AutonomousHolidays.On)} (today: {(AutonomousHolidays.TestDate is DateTime d ? d.ToString("yyyy-MM-dd") + ", test date" : DateTime.Now.ToString("yyyy-MM-dd"))})",

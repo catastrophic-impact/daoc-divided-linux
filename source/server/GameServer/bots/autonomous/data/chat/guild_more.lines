@@ -5,7 +5,6 @@
 # ---------------- Leveling guilds ----------------
 @kind guild
 @topic leveling
-@who *
 anyone want to duo for a bit? {level} {class}
 who needs xp tonight? lets get a guild group going
 tips for {camp}? never been
@@ -29,7 +28,6 @@ soloing in {zone}, shout if you want company
 # ---------------- Social guilds ----------------
 @kind guild
 @topic social
-@who *
 afk 10, dinner
 brb, kids are up
 brb phone
@@ -42,18 +40,15 @@ long week at work, glad to be on
 up way too late again, work in 6 hours
 @needs day
 on my lunch break, just checking in
-@who Socialite
 @needs
 we should do a guild screenshot at the keep sometime
 who wants to do a guild run through all the capitals?
-@who *
 anyone remember the name of that bard who helped us last week?
 i owe whoever buffed me in town, ty stranger
 
 # ---------------- RvR guilds ----------------
 @kind guild
 @topic rvr
-@who *
 who has purge? asking for our next fight
 assist train worked well last night, lets keep it
 anyone want to practice duels? need to learn my class
@@ -77,7 +72,6 @@ out in the frontier, group up if you are near
 # ---------------- Raiding guilds ----------------
 @kind guild
 @topic raiding
-@who *
 raid at 8, bring potions and resists
 who has the most rez classes on tonight?
 need a raid leader for the next one, anyone?
@@ -97,7 +91,6 @@ we hold darkness falls, who needs seals?
 # ---------------- Crafting guilds ----------------
 @kind guild
 @topic crafting
-@who *
 who is our best weaponcrafter these days?
 anyone have a tailor who can do a full suit?
 need someone to spellcraft my armor, will pay
@@ -113,7 +106,6 @@ whats the best metal to buy for skilling right now?
 # ---------------- Any guild ----------------
 @kind guild
 @topic general
-@who *
 anyone have a spare horse ticket?
 who is on? say hi
 guild meeting this weekend, sound good?

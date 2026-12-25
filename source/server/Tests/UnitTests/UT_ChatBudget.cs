@@ -49,17 +49,15 @@ public class UT_ChatBudget
     public void VolumeRisesWithBotsWithoutACapAndWithTheHour()
     {
         Budget.Settings settings = Budget.Current;
-        double At(int bots, int hour = 21) => Budget.Band(settings, Budget.Channel.Faction, bots, hour, false, 1.0).Target;
+        double At(int bots, int hour = 21) => Budget.Band(settings, Budget.Channel.Faction, bots, hour, 1.0).Target;
         Assert.That(At(390), Is.LessThan(At(1_000)));
         Assert.That(At(1_000), Is.LessThan(At(3_000)));
         Assert.That(At(3_000), Is.LessThan(At(10_000)));
         Assert.That(At(1_000) / At(300), Is.LessThan(1_000 / 300.0), "sublinear");
         Assert.That(At(1_000, 4), Is.LessThan(At(1_000, 21)));
-        Assert.That(Budget.Band(settings, Budget.Channel.Faction, 1_000, 21, false, 0).Target, Is.EqualTo(0), "bot_voices_chat_rate 0");
-        Assert.That(Budget.Band(settings, Budget.Channel.Faction, 1_000, 4, true, 1.0).Target, Is.GreaterThan(At(1_000, 4)),
-            "with the clock schedule the night's thinner crowd already lowers it");
+        Assert.That(Budget.Band(settings, Budget.Channel.Faction, 1_000, 21, 0).Target, Is.EqualTo(0), "bot_voices_chat_rate 0");
         // A guild grows with its members online, sublinearly (2003: 2.5 a minute at 50 online, 6 at 150).
-        double Guild(int online) => Budget.Band(settings, Budget.Channel.Guild, online, 21, false, 1.0).Target;
+        double Guild(int online) => Budget.Band(settings, Budget.Channel.Guild, online, 21, 1.0).Target;
         Assert.That(Guild(150) / Guild(50), Is.InRange(2.0, 3.0));
         Assert.That(Guild(5), Is.LessThan(Guild(50)));
     }
@@ -128,11 +126,11 @@ public class UT_ChatBudget
     public void TypingSpeedsSpreadOverTheRangeAndStayFixedPerBot()
     {
         Budget.Settings settings = Budget.Current;
-        int[] speeds = Enumerable.Range(1, 500).Select(id => Budget.TypingWpm(settings, id, BotPersonalityType.Leveler)).ToArray();
+        int[] speeds = Enumerable.Range(1, 500).Select(id => Budget.TypingWpm(settings, id)).ToArray();
         Assert.That(speeds.Min(), Is.GreaterThanOrEqualTo(settings.WpmMin));
         Assert.That(speeds.Max(), Is.LessThanOrEqualTo(settings.WpmMax));
         Assert.That(speeds.Distinct().Count(), Is.GreaterThan(15));
-        Assert.That(Budget.TypingWpm(settings, 42, BotPersonalityType.Leveler), Is.EqualTo(Budget.TypingWpm(settings, 42, BotPersonalityType.Leveler)));
+        Assert.That(Budget.TypingWpm(settings, 42), Is.EqualTo(Budget.TypingWpm(settings, 42)));
     }
 
     [Test]

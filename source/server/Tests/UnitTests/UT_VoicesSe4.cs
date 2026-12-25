@@ -205,11 +205,11 @@ namespace DOL.GS.Tests
         [Test]
         public void AboutOneBotInSevenIsARegular()
         {
-            int regulars = Enumerable.Range(1, 10_000).Count(id => AutonomousBotPersonality.RegularFactor(id) > 1);
-            int quiet = Enumerable.Range(1, 10_000).Count(id => AutonomousBotPersonality.RegularFactor(id) < 1);
+            int regulars = Enumerable.Range(1, 10_000).Count(id => AutonomousChatRegulars.TalkFactor(id) > 1);
+            int quiet = Enumerable.Range(1, 10_000).Count(id => AutonomousChatRegulars.TalkFactor(id) < 1);
             Assert.That(regulars, Is.InRange(1_100, 1_700));
             Assert.That(quiet, Is.InRange(2_900, 3_700));
-            Assert.That(AutonomousBotPersonality.RegularFactor(42), Is.EqualTo(AutonomousBotPersonality.RegularFactor(42)), "Fixed per bot.");
+            Assert.That(AutonomousChatRegulars.TalkFactor(42), Is.EqualTo(AutonomousChatRegulars.TalkFactor(42)), "Fixed per bot.");
         }
 
         #endregion
@@ -343,7 +343,7 @@ namespace DOL.GS.Tests
         [Test]
         public void ARelaxedPickReusesAShortReplyHeardLongEnoughAgo()
         {
-            var speaker = new VC.Speaker(7, "Test", eRealm.Albion, "Cleric", 20, BotPersonalityType.Leveler, new HashSet<string> { "solo", "outdoors" });
+            var speaker = new VC.Speaker(7, "Test", eRealm.Albion, "Cleric", 20, new HashSet<string> { "solo", "outdoors" });
             var recent = new VC.RecentLines();
             DateTime now = new(2026, 10, 18, 12, 0, 0, DateTimeKind.Utc);
             var slots = new Dictionary<string, string> { ["player"] = "Wrenfield" };
@@ -499,9 +499,9 @@ namespace DOL.GS.Tests
             VC.Scene scene = Corpus.Scenes.Single(s => s.Id == "rvr_guild_recruit");
             Assert.That(scene.Roles["D"].LevelHigh, Is.EqualTo(49), "D says \"i am not 50 yet, can i join\".");
             var random = new Random(4);
-            var fifties = Enumerable.Range(1, 8).Select(i => new AutonomousBotDebates.Candidate(i, BotPersonalityType.Socialite, "Cleric", 50)).ToList();
+            var fifties = Enumerable.Range(1, 8).Select(i => new AutonomousBotDebates.Candidate(i, "Cleric", 50)).ToList();
             Assert.That(AutonomousBotDebates.Cast(scene, fifties, random), Is.Null, "Nobody below 50 to play D: the scene isn't cast.");
-            var mixed = fifties.Append(new AutonomousBotDebates.Candidate(99, BotPersonalityType.Socialite, "Cleric", 42)).ToList();
+            var mixed = fifties.Append(new AutonomousBotDebates.Candidate(99, "Cleric", 42)).ToList();
             for (int i = 0; i < 20; i++)
                 Assert.That(AutonomousBotDebates.Cast(scene, mixed, random)?["D"], Is.EqualTo(99));
             Assert.That(Corpus.Scenes.Where(s => s.Roles.Values.Any(r => r.LevelLow != 1 || r.LevelHigh != 50)).Select(s => s.Id),
@@ -553,16 +553,14 @@ namespace DOL.GS.Tests
         public void WhatABotIsDoingIsAnsweredFromWhatItIsDoing()
         {
             // /gu "welcome all! what are you up to?" drew "lol what" (live test of 0.37-se.1, 2026-10-18).
-            var traveling = new VC.Speaker(1, "Ranenenwin", eRealm.Albion, "Scout", 6, BotPersonalityType.Explorer,
-                new HashSet<string> { "solo", "traveling", "outdoors", "evening" });
+            var traveling = new VC.Speaker(1, "Ranenenwin", eRealm.Albion, "Scout", 6, new HashSet<string> { "solo", "traveling", "outdoors", "evening" });
             var slots = new Dictionary<string, string> { ["destination"] = "Prydwen Keep", ["level"] = "6", ["zone"] = "Black Mountains South" };
             var picked = Enumerable.Range(0, 60).Select(i => Corpus.TryPick(new VC.Request("reply", traveling, slots, null, DateTime.UtcNow,
                 new Random(i)) { Answers = "ask_doing" }, out VC.Picked p) ? p.Text : null).ToList();
             Assert.That(picked, Has.None.Null);
             Assert.That(picked, Has.Some.Contains("Prydwen Keep"));
             Assert.That(picked, Has.None.Contains("{").And.None.Contains("bags are full").And.None.Contains("in town"));
-            var inCamelot = new VC.Speaker(2, "Haroorren", eRealm.Albion, "Mercenary", 6, BotPersonalityType.Leveler,
-                new HashSet<string> { "in_group", "in_capital", "evening" });
+            var inCamelot = new VC.Speaker(2, "Haroorren", eRealm.Albion, "Mercenary", 6, new HashSet<string> { "in_group", "in_capital", "evening" });
             Assert.That(Corpus.Candidates("reply", inCamelot).Where(l => l.Answers.Contains("ask_doing")).Select(l => l.Text),
                 Is.Not.Empty.And.None.Contains("kill").And.None.Contains("grind").And.None.Contains("xp"));
             Assert.That(Corpus.Lines.Single(l => l.Text == "what is everyone doing tonight?").Invites, Is.EqualTo("ask_plans"));
@@ -590,12 +588,10 @@ namespace DOL.GS.Tests
             for (double roll = 0; roll < 1; roll += 0.05)
                 Assert.That(DOL.GS.AutonomousBotGuildSocial.ResponderCount(DOL.GS.AutonomousBotGuildChatLines.ReplyKind.Question, 5, roll),
                     Is.InRange(1, 2));
-            var inFrontier = new VC.Speaker(3, "Gisaorelle", eRealm.Albion, "Cleric", 50, BotPersonalityType.Daredevil,
-                new HashSet<string> { "in_group", "in_rvr", "outdoors", "evening" });
+            var inFrontier = new VC.Speaker(3, "Gisaorelle", eRealm.Albion, "Cleric", 50, new HashSet<string> { "in_group", "in_rvr", "outdoors", "evening" });
             var lines = Corpus.Candidates("reply", inFrontier).Where(l => l.Answers.Contains("ask_whereall")).Select(l => l.Text).ToList();
             Assert.That(lines, Has.Some.Contains("rvr").Or.Some.Contains("frontier"));
-            var inCamelot = new VC.Speaker(4, "Oserorhelm", eRealm.Albion, "Paladin", 50, BotPersonalityType.Leveler,
-                new HashSet<string> { "solo", "in_capital", "evening" });
+            var inCamelot = new VC.Speaker(4, "Oserorhelm", eRealm.Albion, "Paladin", 50, new HashSet<string> { "solo", "in_capital", "evening" });
             Assert.That(Corpus.Candidates("reply", inCamelot).Where(l => l.Answers.Contains("ask_whereall")).Select(l => l.Text),
                 Is.Not.Empty.And.None.Contains("kill"));
         }
@@ -627,8 +623,7 @@ namespace DOL.GS.Tests
         [Test]
         public void AGroupInACapitalDoesntTalkAboutPulls()
         {
-            var inCamelot = new VC.Speaker(1, "Theaenorelle", eRealm.Albion, "Cleric", 8, BotPersonalityType.Socialite,
-                new HashSet<string> { "in_group", "in_player_group", "in_capital", "evening" });
+            var inCamelot = new VC.Speaker(1, "Theaenorelle", eRealm.Albion, "Cleric", 8, new HashSet<string> { "in_group", "in_player_group", "in_capital", "evening" });
             var lines = Corpus.Candidates("group", inCamelot).Select(l => l.Text).ToList();
             Assert.That(lines, Is.Not.Empty);
             Assert.That(lines, Has.None.Contains("pull").And.None.Contains("oom").And.None.Contains("camp"));

@@ -107,8 +107,7 @@ namespace DOL.GS.Tests
         {
             VC corpus = Load();
             var random = new Random(21);
-            var speaker = new VC.Speaker(7, "Ysenorbel", eRealm.Albion, "Cleric", 24, BotPersonalityType.Leveler,
-                new HashSet<string> { "solo", "outdoors", "day", "can_rez" });
+            var speaker = new VC.Speaker(7, "Ysenorbel", eRealm.Albion, "Cleric", 24, new HashSet<string> { "solo", "outdoors", "day", "can_rez" });
             string[] lines =
             [
                 "hi", "hey all", "how is everyone?", "anyone on?", "lfg 24 cleric", "anyone want to group?", "where is a good place to level at 24?",
@@ -139,8 +138,7 @@ namespace DOL.GS.Tests
         {
             VC corpus = Load();
             var random = new Random(7);
-            var speaker = new VC.Speaker(9, "Haroorren", eRealm.Albion, "Mercenary", 24, BotPersonalityType.Leveler,
-                new HashSet<string> { "solo", "outdoors", "day" });
+            var speaker = new VC.Speaker(9, "Haroorren", eRealm.Albion, "Mercenary", 24, new HashSet<string> { "solo", "outdoors", "day" });
             var openers = corpus.Lines.Where(line => line.Kind is "ambient" or "lfg" or "trade" or "rvr" && line.Invites is { Length: > 0 } and not "none")
                 .OrderBy(_ => random.Next()).Take(60)
                 .Concat(corpus.Lines.Where(line => line.Kind is "ambient" or "rvr" && (line.Text.Contains(" or ") && line.Text.Contains('?') || line.Text.Contains("ram on") || line.Text.Contains("8man")))).ToList();

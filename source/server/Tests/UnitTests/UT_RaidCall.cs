@@ -112,13 +112,13 @@ namespace DOL.GS.Tests
             var tellers = new HashSet<long> { 1, 2 };
             var candidates = new[]
             {
-                new AutonomousTales.TellerCandidate(1, "Thotavyn", BotPersonalityType.Socialite, 50),
-                new AutonomousTales.TellerCandidate(3, "Young", BotPersonalityType.Socialite, 20),
-                new AutonomousTales.TellerCandidate(4, "Veteran", BotPersonalityType.Leveler, 50),
-                new AutonomousTales.TellerCandidate(5, "Talker", BotPersonalityType.Socialite, 40),
+                new AutonomousTales.TellerCandidate(1, "Thotavyn", 50),
+                new AutonomousTales.TellerCandidate(3, "Young", 20),
+                new AutonomousTales.TellerCandidate(4, "Veteran", 50),
+                new AutonomousTales.TellerCandidate(5, "Talker", 40),
             };
-            Assert.That(AutonomousTales.PickStandIn(candidates, tellers)?.Name, Is.EqualTo("Talker"),
-                "a talker of level 35 or more, never a storyteller, never under 35");
+            Assert.That(AutonomousTales.PickStandIn(candidates, tellers)?.Name, Is.EqualTo("Veteran"),
+                "the highest level, never a storyteller, never under 35");
             Assert.That(AutonomousTales.PickStandIn([candidates[1]], tellers), Is.Null);
         }
     }

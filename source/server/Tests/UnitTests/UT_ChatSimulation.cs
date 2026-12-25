@@ -61,7 +61,7 @@ namespace DOL.GS.Tests
         }
 
         private static VC.Speaker Speaker(Sim sim, eRealm realm, string cls, int level, long id, IEnumerable<string> flags) =>
-            new(id, Names[(int)(id % Names.Length)], realm, cls, level, (BotPersonalityType)(id % 6),
+            new(id, Names[(int)(id % Names.Length)], realm, cls, level,
                 new HashSet<string>(flags.Append(VC.TimeFlag(20)), StringComparer.Ordinal));
 
         private static Dictionary<string, string> Slots(VC.Speaker speaker, string zone, Dictionary<string, string> extra = null)

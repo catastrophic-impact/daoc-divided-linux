@@ -2,7 +2,6 @@
 
 @kind ambient
 @topic leveler
-@who Leveler
 @levels 1-50
 xp per hour matters more than anything
 @invites boast
@@ -35,7 +34,6 @@ another night, another level, another trainer visit
 
 @kind ambient
 @topic crafter
-@who Crafter
 @levels 1-50
 @invites complaint
 the price of metal bars went up again
@@ -71,7 +69,6 @@ the exchange prices tonight are wild
 
 @kind ambient
 @topic socialite
-@who Socialite
 @levels 1-50
 @invites ask_howareyou
 how is everyone tonight?
@@ -101,7 +98,6 @@ i remember everyone i group with, it is a problem
 # "who is up for a group just for the company?").
 @kind ambient
 @topic socialite
-@who Socialite
 @needs solo
 @levels 1-50
 anyone want to hang out in {capital} for a bit?
@@ -112,7 +108,6 @@ who is up for a group just for the company?
 
 @kind ambient
 @topic explorer
-@who Explorer
 @levels 1-50
 @needs outdoors
 there is a spot near {zone} where the sunset is perfect
@@ -149,7 +144,6 @@ i will be in {zone} if anyone wants to see something cool
 
 @kind ambient
 @topic daredevil
-@who Daredevil
 @levels 1-50
 @invites joke
 solo an orange, they said. it would be fine, they said
@@ -180,7 +174,6 @@ life is short, pull the big one
 
 @kind ambient
 @topic nolifer
-@who NoLifer
 @levels 20-50
 @invites boast
 already have my 50 template planned on paper
@@ -218,7 +211,6 @@ i measure my nights in realm points
 
 @kind ambient
 @topic newbie
-@who *
 @levels 1-12
 @invites ask_xpneeded
 is there a way to see how much xp i need?
@@ -249,7 +241,6 @@ are the other realms going to attack me here?
 
 # Answers to the newbie questions above (0.36-se.4: before, they got "hm" or a camp tip).
 @kind reply
-@who *
 @answers ask_xpneeded
 watch the xp bar, every bubble is a tenth of a level
 ten bubbles on the bar and you ding
@@ -311,7 +302,6 @@ nope, only in rvr zones, relax and level
 
 @kind ambient
 @topic veteran
-@who *
 @levels 40-50
 tip for new folks: train your skills every level, it adds up
 dont rush, the 20s are where you learn your class
@@ -328,7 +318,6 @@ crafters are your friends, be nice to them
 
 @kind ambient
 @topic humor
-@who *
 @levels 1-50
 @invites joke
 spent more time running back from my bind than fighting tonight
@@ -354,7 +343,6 @@ my pet has better gear than me
 # Answers to "how is everyone tonight?" (0.36-se.4).
 @kind reply
 @answers ask_howareyou
-@who *
 good, slow xp but good
 not bad, you?
 tired but still leveling
@@ -364,7 +352,6 @@ doing ok, just trying not to die
 # The talking update audit: only a power user goes oom
 @kind ambient
 @topic humor
-@who *
 @realm *
 @class Wizard,Theurgist,Sorcerer,Cabalist,Necromancer,Cleric,Friar,Minstrel,Healer,Shaman,Runemaster,Spiritmaster,Bonedancer,Skald,Eldritch,Enchanter,Mentalist,Animist,Druid,Bard,Warden
 @levels 1-50
@@ -374,7 +361,6 @@ i swear the monsters respawn faster when i am oom
 # The talking update audit: not said by a 50
 @kind ambient
 @topic explorer
-@who Explorer
 @realm *
 @levels 1-49
 @invites chat

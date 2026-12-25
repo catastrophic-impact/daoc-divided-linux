@@ -5,7 +5,7 @@ namespace DOL.GS;
 /// <summary>
 /// The regulars (Beta 1.1.2, round 5: in the stream test every /faction line had a new speaker, and nobody talked twice;
 /// on a real server the top tenth of speakers produce most of the lines). Each realm has a rotating set of talkative bots,
-/// about 8-15 at a busy peak, chosen by personality (Socialites most, then the always-online), who carry a large share of
+/// about 8-15 at a busy peak, who carry a large share of
 /// /faction and guild chat, follow up their own lines and answer each other; most other bots speak there rarely. Who is a
 /// regular follows from the bot's id and a six-hour rotation, so it needs no state and costs nothing per tick. Pure.
 /// 1.1.3 (owner's PC, RC3: 301 bots spoke in /faction in 2.5 hours, the busiest 34 lines, the top ten a quarter of them): the
@@ -36,51 +36,43 @@ public static class AutonomousChatRegulars
     /// <summary>How many regulars a guild has with this many members online: a fifth of them, 2 to 6.</summary>
     public static int GuildTargetCount(int online) => Math.Clamp((int)Math.Round(online * 0.2), 2, 6);
 
-    /// <summary>A personality's pull towards being a regular (Socialites three times, the always-online one and a half).</summary>
-    public static double Weight(BotPersonalityType type) => type switch
+    /// <summary>
+    /// About one bot in seven talks two and a half times as often and about a third half as often (0.36-se.4): real chat is
+    /// uneven, so the same few names come up. Fixed from the bot's id.
+    /// </summary>
+    public static double TalkFactor(long botId)
     {
-        BotPersonalityType.Socialite => 3.0,
-        BotPersonalityType.NoLifer => 1.5,
-        _ => 1.0,
-    };
-
-    /// <summary>The average weight over the six personalities, which are spread evenly.</summary>
-    private const double MeanWeight = (3.0 + 1.5 + 4 * 1.0) / 6;
+        ulong roll = BotHash.Mix(botId, 7) % 100;
+        return roll < 14 ? 2.5 : roll < 47 ? 0.5 : 1.0;
+    }
 
     /// <summary>Whether a bot is one of its realm's regulars now.</summary>
-    public static bool IsRegular(long botId, BotPersonalityType type, long now, int realmBots) =>
-        Drawn(botId, type, now, realmBots, TargetCount(realmBots), 71);
+    public static bool IsRegular(long botId, long now, int realmBots) =>
+        Drawn(botId, now, realmBots, TargetCount(realmBots), 71);
 
     /// <summary>Whether a bot is one of its guild's regulars now.</summary>
-    public static bool IsGuildRegular(long botId, BotPersonalityType type, long now, int guildOnline) =>
-        Drawn(botId, type, now, guildOnline, GuildTargetCount(guildOnline), 73);
+    public static bool IsGuildRegular(long botId, long now, int guildOnline) =>
+        Drawn(botId, now, guildOnline, GuildTargetCount(guildOnline), 73);
 
-    private static bool Drawn(long botId, BotPersonalityType type, long now, int population, int target, ulong salt)
+    private static bool Drawn(long botId, long now, int population, int target, ulong salt)
     {
         if (population <= 0 || botId <= 0)
             return false;
         long slot = Math.Max(0, now) / RotationMs;
-        double p = Math.Min(1.0, target / (double)population * Weight(type) / MeanWeight);
-        return AutonomousBotPersonality.Mix(botId ^ (slot * 7_919), salt) % 1_000_000 / 1_000_000.0 < p;
+        double p = Math.Min(1.0, target / (double)population);
+        return BotHash.Mix(botId ^ (slot * 7_919), salt) % 1_000_000 / 1_000_000.0 < p;
     }
 
-    /// <summary>The part a regular plays in its realm's chat, fixed from its id and personality.</summary>
+    /// <summary>The part a regular plays in its realm's chat, fixed from its id.</summary>
     public enum Archetype { Helper, Joker, Complainer, Recruiter, Veteran }
 
-    /// <summary>A regular's part: Socialites are mostly helpers and jokers, the always-online mostly old hands. Pure.</summary>
-    public static Archetype ArchetypeOf(long botId, BotPersonalityType type, bool guildOfficer)
+    /// <summary>A regular's part, drawn from its id. Pure.</summary>
+    public static Archetype ArchetypeOf(long botId, bool guildOfficer)
     {
-        if (guildOfficer && AutonomousBotPersonality.Mix(botId, 79) % 3 == 0)
+        if (guildOfficer && BotHash.Mix(botId, 79) % 3 == 0)
             return Archetype.Recruiter;
-        int roll = (int)(AutonomousBotPersonality.Mix(botId, 83) % 100);
-        return type switch
-        {
-            BotPersonalityType.Socialite => roll < 45 ? Archetype.Helper : roll < 85 ? Archetype.Joker : Archetype.Complainer,
-            BotPersonalityType.NoLifer => roll < 60 ? Archetype.Veteran : roll < 80 ? Archetype.Complainer : Archetype.Helper,
-            BotPersonalityType.Daredevil => roll < 55 ? Archetype.Joker : roll < 85 ? Archetype.Complainer : Archetype.Veteran,
-            BotPersonalityType.Leveler => roll < 50 ? Archetype.Complainer : roll < 80 ? Archetype.Helper : Archetype.Joker,
-            _ => roll < 40 ? Archetype.Helper : roll < 70 ? Archetype.Joker : roll < 90 ? Archetype.Complainer : Archetype.Veteran,
-        };
+        int roll = (int)(BotHash.Mix(botId, 83) % 100);
+        return roll < 40 ? Archetype.Helper : roll < 70 ? Archetype.Joker : roll < 90 ? Archetype.Complainer : Archetype.Veteran;
     }
 
     // The running bits: each regular has two of its part's lines (by id) and comes back to them through the evening, so the
@@ -130,8 +122,8 @@ public static class AutonomousChatRegulars
     public static string BitOf(long botId, Archetype archetype, string guildName, int turn)
     {
         string[] pool = BitsOf(archetype);
-        int first = (int)(AutonomousBotPersonality.Mix(botId, 89) % (ulong)pool.Length);
-        int second = (first + 1 + (int)(AutonomousBotPersonality.Mix(botId, 97) % (ulong)(pool.Length - 1))) % pool.Length;
+        int first = (int)(BotHash.Mix(botId, 89) % (ulong)pool.Length);
+        int second = (first + 1 + (int)(BotHash.Mix(botId, 97) % (ulong)(pool.Length - 1))) % pool.Length;
         string line = pool[Math.Abs(turn) % 2 == 0 ? first : second];
         if (line.Contains("{guild}"))
         {
@@ -143,7 +135,7 @@ public static class AutonomousChatRegulars
     }
 
     /// <summary>A regular comes back to its bit every 35-65 minutes (the same rest for the same bot).</summary>
-    public static long BitRestMs(long botId) => 35 * 60_000 + (long)(AutonomousBotPersonality.Mix(botId, 101) % 30) * 60_000;
+    public static long BitRestMs(long botId) => 35 * 60_000 + (long)(BotHash.Mix(botId, 101) % 30) * 60_000;
 
     /// <summary>
     /// Whether a bot tells its own death or wipe in /faction: a regular always; anyone else about four times in ten (RC3: 180

@@ -91,7 +91,7 @@ public static class AutonomousBotChat
         random ??= Random.Shared;
         if (regular)
             return random.NextDouble() < AutonomousChatRegulars.RegularChance;
-        // rateFactor: a personality's chattiness (1.0 = unchanged; AutonomousBotPersonality).
+        // rateFactor: the bot's chattiness (1.0 = unchanged).
         return random.NextDouble() < 0.012 * Math.Clamp(rateFactor, 0.0, 3.0) * pressure;
     }
 

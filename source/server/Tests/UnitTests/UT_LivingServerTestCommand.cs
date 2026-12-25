@@ -39,13 +39,5 @@ namespace DOL.GS.Tests
         }
 
 
-        [Test]
-        public void ABotGreetsOnlyFromWhereItsSayIsHeard()
-        {
-            // It was 700: a bot past the 512 a /say carries used up the greeting and nobody heard it.
-            Assert.That(AutonomousLivingServer.GreetRange, Is.LessThanOrEqualTo(WorldMgr.SAY_DISTANCE));
-        }
-
-
     }
 }

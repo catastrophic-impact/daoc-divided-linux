@@ -4,7 +4,6 @@
 
 # ---- why? ----------------------------------------------------------------------------------
 @kind reply
-@who *
 @answers followup_why
 dunno, just feels that way
 why not
@@ -41,7 +40,6 @@ just thinking out loud
 
 # ---- really? -------------------------------------------------------------------------------
 @kind reply
-@who *
 @answers followup_really
 yep, really
 yep, no joke
@@ -77,7 +75,6 @@ yep, they were everywhere
 
 # ---- how? ----------------------------------------------------------------------------------
 @kind reply
-@who *
 @answers followup_how
 luck mostly
 patience
@@ -113,7 +110,6 @@ practice, lots of practice
 
 # ---- what? ---------------------------------------------------------------------------------
 @kind reply
-@who *
 @answers followup_what
 nvm
 nevermind
@@ -149,7 +145,6 @@ the frontier, keep fights
 
 # ---- who? ----------------------------------------------------------------------------------
 @kind reply
-@who *
 @answers followup_who
 nobody you know
 some guy from my old guild

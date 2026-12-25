@@ -8,7 +8,6 @@
 @about place
 
 # ---------------- The hidden road: Odin's Gate, the sealed hall, the first city (explorers) ----------------
-@who Explorer
 @levels 15-50
 they call it odin's gate. i have walked every hill of it and never found a gate
 my grandfather swore the real road to asgard starts behind a waterfall. he never said which waterfall
@@ -41,7 +40,6 @@ modernagrav wasnt on any map i owned a while back. now there is a whole island. 
 the green lights over the north are the bifrost [folded up|shut tight], [an old seer told me|my grandmother used to say]. she never said who folded it
 
 # The hidden road, said by veterans and the curious
-@who NoLifer,Socialite
 @levels 25-50
 [back when i was new|when i started], [we|people] thought malmohus was the edge of the world. [funny|look at us] now
 i remember when nobody knew what was across the water. everyone just told stories about it
@@ -50,7 +48,6 @@ i remember when nobody knew what was across the water. everyone just told storie
 heard a troll in jordheim say his grandfather walked the first city under the ice. then he changed the subject
 
 # ---------------- Gjalpinulva, the wolf-headed dragon of Malmohus ----------------
-@who *
 @levels 35-50
 gjalpinulva is a daughter of the fenris wolf, which is why she looks the way she does
 skona's werewolves wont set foot in malmohus. think about that
@@ -68,19 +65,16 @@ malmohus is little known and less explored, said the old scouts. still true if y
 somewhere fenris is still chained. his daughter sits in malmohus, so lets hope the chain holds
 [i keep a respec stone|keeping a luminescent stone] [for luck|in my bag], [from|out of] a dragon raid i [barely|only] watched from the hill
 
-@who NoLifer
 @levels 40-50
 the first dragon raid i ever saw had more people than jordheim on a holiday. it lasted about three minutes
 i remember watching our realm's first dragon raid form up outside jordheim. most of us never even reached malmohus
 [the old raids|raids back then] [fought|stood] inside the ruins, because anyone [hitting|attacking] from outside [pulled|drew] the breath on everyone
 
-@who Daredevil
 @levels 40-50
 one day im walking into malmohus alone just to see the dragon's face. tell my guild i was brave
 [bet|i bet] nobody here has [tagged|touched] the dragon solo and walked out. [i want to be the first|i want to try]
 
 # ---------------- The Glacier Giant of Odin's Gate ----------------
-@who *
 @levels 30-50
 [the glacier giant|glacier giant] throws people. [like|i mean] [across the zone|half a mile], not a figure of speech
 my old group used to bet on where people would land when the glacier giant threw them. best was near uppland
@@ -89,12 +83,10 @@ the glacier giant is the biggest thing in the world, i think. nobody ive met has
 got thrown by the glacier giant once and landed next to a hib stealther. we both just stood there
 ran past the glacier giant at 20 once to see how close i could get. i got about ten steps
 
-@who Daredevil
 @levels 30-50
 [dare|i dare] [anyone|someone] to stand still next to the glacier giant for ten seconds. [nobody has|no one ever has]
 
 # ---------------- Gods and their houses (class trainers' lore) ----------------
-@who *
 @levels 5-50
 @class Bonedancer
 the house of bodgar is older than the other houses, whatever the priests of odin tell you
@@ -202,7 +194,6 @@ the horn of valhalla blows when its carried off, some say. i have never heard it
 old frontier vets get quiet when you ask what thor's hammer looked like on its stand
 
 # ---------------- Crafters and drop myths ----------------
-@who Crafter
 @levels 20-50
 [a smith|some crafter] told me dragon scale would make [armor|plate] [nobody|no one] can [pierce|crack]. never seen a scale myself
 heard hrimthursa ice never melts. if you could forge it no blade would ever dull
@@ -211,7 +202,6 @@ the forgemaster in delling crater knows a recipe from before the gods, [so the d
 [some say|i heard] a dverge in muspelheim can [work|fold] fire into a blade. [never met one who would talk|they never talk to me]
 
 # ---------------- Levelers: is it worth it ----------------
-@who Leveler
 @levels 35-50
 the drakulv camps in malmohus give decent xp, but every pull feels like the dragon is watching
 i skip the iarnwood until 50. two-headed wolves are twice the biting for no extra xp
@@ -227,10 +217,10 @@ they tell new groups about the wretch of winter in raumarik to scare them. it wo
 @topic lore_mid_odins_gate
 @levels 5-50
 @scene lore_mid_odins_gate
-@role B type=Explorer
-@role C type=NoLifer,Leveler levels=35-50
-@role D type=* levels=5-25
-@role E type=Socialite,Daredevil
+@role B
+@role C levels=35-50
+@role D levels=5-25
+@role E
 A: {q} odin's gate has a giant, a glacier and no gate. anyone else think the road to asgard starts up there? | {q} a zone called odin's gate and not a door in sight. i keep wondering what it is the gate to
 ?D: wait, asgard like where the gods live? i thought odin's gate was just the frontier zone with the huge giant in it | asgard as in the gods' home? i only know odin's gate as the snowy frontier zone with the big giant
 B: in the old tale asgard sits above midgard and the only road up is bifrost, a burning rainbow bridge. a bridge ends at a gate | the old tale is clear: you reach asgard over bifrost, the rainbow bridge, and someone keeps the far end. that is your gate
@@ -267,10 +257,10 @@ B: count them. last time there were nine. heimdall had nine mothers | count the 
 @topic lore_mid_first_city
 @levels 5-50
 @scene lore_mid_first_city
-@role B type=Explorer
-@role C type=NoLifer levels=30-50
-@role D type=* levels=5-25
-@role E type=Crafter,Socialite
+@role B
+@role C levels=30-50
+@role D levels=5-25
+@role E
 A: {q} if trollheim was the troll fathers' city, where did they live before it? nobody builds halls like that on the first try | {q} trollheim cant be the troll fathers' first city. it's too deep and too well made. so where was the first
 D: who are the troll fathers? i play a troll and nobody ever told me | troll fathers? like trolls' grandparents? my race text never said
 C: the old ones of aegir. they came before trolls and kobolds both, built trollheim, and tamed morvalt until the morvalt took it from them | precursors. trolls and kobolds both come down from them. their city is trollheim, out on aegir, and the morvalt overran it
@@ -300,9 +290,9 @@ A: if a rock waves back, send me a tell | if one of them waves, i want to know f
 @levels 5-50
 @scene lore_mid_dragon_gender
 @role B class=Healer,Shaman,Skald
-@role C type=NoLifer,Leveler levels=35-50
-@role D type=* levels=5-25
-@role E type=Socialite,Daredevil
+@role C levels=35-50
+@role D levels=5-25
+@role E
 A: {q} settle something for my guild. gjalpinulva, he or she? half of us say one, half the other | {q} raid chat fought for an hour over this: is our dragon a he or a she
 C: every raid leader i ever followed into malmohus called the dragon he. he's turning, he's breathing, get out of his face | he. every raid i stood in, the leader said he. nobody argues grammar while on fire
 B: the malmohus lore calls her a daughter of the fenris wolf. daughter. that's not a guess, it's what the old scouts wrote | the scouts' report on malmohus calls her fenris's daughter, plain as that
@@ -331,9 +321,9 @@ C: write it in the guild notes: whoever lives longest at the next raid gets to n
 @topic lore_mid_giant_fire
 @levels 15-50
 @scene lore_mid_giant_fire
-@role B type=NoLifer levels=40-50
-@role C type=Leveler,Crafter levels=35-50
-@role D type=* levels=15-30
+@role B levels=40-50
+@role C levels=35-50
+@role D levels=15-30
 @role E class=Runemaster,Spiritmaster,Healer,Shaman
 A: {q} anyone still believe killing the glacier giant takes the fire out of the dragon? an old raid leader told me it like gospel | {q} heard it again: drop the glacier giant first and the dragon in malmohus breathes less. any truth in that
 B: the story's as old as the dragon raids. in the first months a guild swore her breath was weak the week someone dropped the giant | i remember when it started. first winter of dragon raids. a guild said the breath went soft right after the giant fell, and it stuck
@@ -360,9 +350,9 @@ A: i'll hold your notes if the breath gets you first | ill take the tally if you
 @topic lore_mid_ragnarok
 @levels 5-50
 @scene lore_mid_ragnarok
-@role B type=NoLifer,Socialite levels=30-50
-@role C type=Leveler,Explorer
-@role D type=* levels=5-25
+@role B levels=30-50
+@role C
+@role D levels=5-25
 @role E class=Spiritmaster,Runemaster,Shaman,Bonedancer
 A: {q} serious one. has ragnarok already happened and we just live in the after? the more i look the more i think so | {q} anyone else think we missed ragnarok? giants everywhere, gods quiet, wolves in every cave
 D: what is ragnarok exactly? people say it like i should know | ragnarok? i hear it in jordheim but nobody explains
@@ -395,10 +385,10 @@ B: trim your nails tonight then. just in case | either way, cut your nails. it c
 @topic lore_mid_valkyn_trust
 @levels 5-50
 @scene lore_mid_valkyn_trust
-@role B type=NoLifer,Leveler levels=30-50
+@role B levels=30-50
 @role C class=Bonedancer
-@role D type=* levels=5-25
-@role E type=Explorer,Socialite
+@role D levels=5-25
+@role E
 A: {q} be honest, do you all trust the valkyn? they turned on the troll fathers once. what stops them turning on us | {q} question nobody likes: the valkyn guard our towns on aegir. should they?
 D: who are the valkyn? i saw guards in bjarken with that name | i only know valkyn as the guards in bjarken. whats their story
 B: they were morvalt, the savages of aegir. the troll fathers tamed some, and those broke the leash and came over to us | morvalt, tamed by the troll fathers and made into soldiers. they rebelled against their masters and sided with midgard
@@ -425,9 +415,9 @@ C: come by bjarken some time. the valkyn at the gate nod at bonedancers. stand n
 @topic lore_mid_mother
 @levels 5-50
 @scene lore_mid_mother
-@role B type=Explorer
-@role C type=Leveler,NoLifer levels=40-50
-@role D type=* levels=5-25
+@role B
+@role C levels=40-50
+@role D levels=5-25
 @role E class=Shaman,Healer,Skald
 A: {q} what do you think the morvalt are really digging up on modernagrav? they call it the mother | {q} the mother on modernagrav. old bones, or something thats going to wake up
 D: modernagrav? i've never heard of it | is modernagrav on aegir? i only know aegir's landing
@@ -456,10 +446,10 @@ C: and if it moos, run. and i get your horse | if anything moos at you, leave. a
 @topic lore_mid_oldest
 @levels 5-50
 @scene lore_mid_oldest
-@role B type=Crafter,Leveler
+@role B
 @role C class=Shaman,Bonedancer,Runemaster
-@role D type=Explorer
-@role E type=* levels=5-25
+@role D
+@role E levels=5-25
 A: {q} what's the oldest thing in midgard? not the oldest player, the oldest thing | {q} tavern argument: who or what was in midgard first
 B: the dwarves. oldest race, devoted to the elder gods. it's in the race text and every dwarf will read it to you | dwarves. the race text says it outright: oldest race in midgard, devoted to the elder gods
 C: older than the dwarves are the giants. ymir was first of all, before gods and men | the giants were here before the dwarves. ymir came before anything that has a name
@@ -488,10 +478,10 @@ B: take a dwarf. they know how to dig, and not as maggots | bring a dwarf along.
 @topic lore_mid_glacier_bones
 @levels 5-50
 @scene lore_mid_glacier_bones
-@role B type=NoLifer levels=40-50
-@role C type=Explorer
-@role D type=* levels=5-25
-@role E type=Crafter,Daredevil
+@role B levels=40-50
+@role C
+@role D levels=5-25
+@role E
 A: {q} whose bones did the ice queen build her citadel on? somebody killed a dragon up there before the hrimthursa came | {q} the citadel in tuscaran sits on a dragon's bones. which dragon? nobody ever says
 D: what citadel? whats tuscaran? | tuscaran glacier? i only know the name
 B: the ice dungeon on aegir. the hrimthursa frost giants rule it: queen kula, king tuscar, an elder council and their icelords | the glacier dungeon on the isle. hrimthursa frost giants, queen kula on top, king tuscar beside her, a council of elders, icelords
@@ -520,10 +510,10 @@ B: bring a raid. the elders hit hard | bring forty friends. the council doesnt l
 @topic lore_mid_relic_third
 @levels 5-50
 @scene lore_mid_relic_third
-@role B type=NoLifer,Socialite levels=35-50
-@role C type=Crafter,Leveler
-@role D type=Daredevil,Explorer
-@role E type=* levels=5-25
+@role B levels=35-50
+@role C
+@role D
+@role E levels=5-25
 A: {q} was there ever a third midgard relic? the old skalds sing about one besides the hammer and the horn | {q} two relics, thor's hammer and the horn of valhalla. anyone else think there should be a third
 E: what do the relics even do? i just see people running them around | sorry, whats a relic for? i see the raids but never understood
 B: while they sit in their temples, thor's hammer makes our fighters hit harder and the horn our spells. lose one and everyone feels it | the hammer strengthens our melee, the horn our casters. as long as they're home in mjollner faste and grallarhorn faste
@@ -552,9 +542,9 @@ B: if you find it, send me a tell before anyone else. i want to carry it to the 
 @topic lore_tale_werewolves_malmohus
 @levels 5-50
 @scene mid_tale_werewolves_malmohus
-@role B type=NoLifer,Explorer levels=30-50
-@role C type=* levels=5-25
-@role D type=Socialite,Daredevil
+@role B levels=30-50
+@role C levels=5-25
+@role D
 A: {q} ever wondered why the werewolves of skona won't set foot in malmohus? an old ranger told me the story once | {q} here's a story for you: why skona's werewolves stay clear of malmohus
 B: the scouts wrote the first part plainly: werewolves avoid the place and the svartalfar spy on it from the edges. the why is the old part | the malmohus report says the werewolves won't go in. what it doesn't say is why
 C: werewolves? like the ones in skona ravine? | skona has werewolves? i've only been to the edge of it
@@ -574,9 +564,9 @@ D: feel sorry all you like, they still drop coin | i'll still kill them. pity do
 @topic lore_tale_fenris_daughter
 @levels 5-50
 @scene mid_tale_fenris_daughter
-@role B type=* levels=5-25
-@role C type=NoLifer,Leveler levels=35-50
-@role D type=Socialite,Crafter
+@role B levels=5-25
+@role C levels=35-50
+@role D
 A: {q} want the tale of how the fenris wolf got a daughter with wings? my grandmother told it every winter | {q} gather round, i'll tell the one about the wolf's daughter in malmohus
 B: the dragon has a story? i thought she was just a raid boss | the dragon? isnt she just a dragon?
 A: first the father. fenris grew till only tyr dared feed him. the gods made two chains, leyding and dromi, and he snapped both | first the father. only tyr was brave enough to feed fenris. the gods made two chains for him, and the wolf broke them like straw
@@ -596,8 +586,8 @@ A: that's how gran told it. it's why she sent every one of us to malmohus once w
 @topic lore_tale_troll_fathers
 @levels 5-50
 @scene mid_tale_troll_fathers
-@role B type=* levels=5-25
-@role C type=NoLifer levels=35-50
+@role B levels=5-25
+@role C levels=35-50
 @role D class=Bonedancer,Warrior,Shaman,Thane
 A: {q} want the tale of the troll fathers and the morvalt? it's why aegir looks the way it does | {q} let me tell you how trollheim fell. a troll in bjarken told it to me over too many ales
 B: troll fathers? are they real trolls? | real trolls, or old stories?
@@ -618,9 +608,9 @@ B: now i want to see trollheim. from very far away | i want to see those gates s
 @topic lore_tale_ice_queen
 @levels 5-50
 @scene mid_tale_ice_queen
-@role B type=* levels=5-25
-@role C type=Explorer
-@role D type=NoLifer,Daredevil levels=40-50
+@role B levels=5-25
+@role C
+@role D levels=40-50
 A: {q} here's the tale of how queen kula raised her citadel on a dragon's bones. a skald in jordheim sings it if you pay him | {q} i'll tell the ice queen's story the way a skald sang it to me
 B: ice queen? is she the boss of tuscaran? | whose queen? the frost giants'?
 A: she rules the hrimthursa, the rime giants of the glacier. in the old tale they come from bergelmir, who outlived the flood when ymir died | the hrimthursa are the rime giants, children of bergelmir, who rode out the flood of ymir's blood when the gods killed him
@@ -640,9 +630,9 @@ C: he says the dragon's skull sits behind her throne. i want to see that before 
 @topic lore_tale_fenrirs_folly
 @levels 5-50
 @scene mid_tale_fenrirs_folly
-@role B type=Socialite levels=20-50
-@role C type=* levels=5-25
-@role D type=NoLifer,Leveler levels=30-50
+@role B levels=20-50
+@role C levels=5-25
+@role D levels=30-50
 A: {q} anyone heard silvertone in vasudheim tell fenrir's folly? i got him going not long ago and remember most of it | {q} silvertone told me fenrir's folly again. here's how it went, near as i remember
 C: who's silvertone? | silvertone? is that a merchant?
 B: an old fellow in vasudheim with a tale for every ale. fenrir's folly is his big one | a storyteller in vasudheim. buy him a drink and you get the tale whether you want it or not
@@ -664,7 +654,6 @@ D: bring coin. the good ending comes after the third ale | bring coin. the best 
 @realm mid
 @topic lore
 @about place
-@who *
 [my grandfather|an old skald|a shaman in jordheim] [swore|used to swear] [the road to asgard|the true road to asgard] [starts|begins] [behind a waterfall|under the ice], [and|but] [never said|nobody knows] [where|which one]
 [heard|they say] [gjalpinulva|the wolf headed dragon] [is|was] a daughter of [fenris|the fenris wolf], [and|so] [the drakulvs|her wolves] [are|count as] [family|her children]
 [the werewolves|even the werewolves] of skona [will not|wont] [set foot|go] [in|near] malmohus. [ask yourself|think about] [why|what they know]
@@ -679,18 +668,12 @@ D: bring coin. the good ending comes after the third ale | bring coin. the best 
 [the valkyn|valkyn] [pray|still pray] to bodgar, [a god|the god] of the dead [older than|from before] odin. [nobody|no one] [asks|wants to ask] them [about it|why]
 [thor's hammer|the hammer of thor] and [the horn|the horn of valhalla] [stay|belong] [home|in midgard]. [the albs|the hibs] [only|can only] [dream|wish]
 [ragnarok|the end of days] [already happened|came and went], [my old guild|an old dwarf] [swore|swears]. [we|all of us] [live|are living] in [the long afterward|what came after]
-@who Explorer
 [i keep|i still keep] [walking|searching] [odins gate|the gate hills] [for|looking for] [a door|the gate|a stair] [nobody|no one] [has found|ever found]
 [swam|i swam] [north|out] [past|beyond] [the ice|the coast] [once|one time], the sea just kept [going|getting colder]. [turned back|came back] before it got too [cold|dark]
 [the old maps mark|my old map marks] [a waterfall|a hall] in [gripklosa|the mountains] that [nobody|no one] [has found|can find]. [still looking|i keep looking]
-@who NoLifer
 @levels 40-50
 [back then|in the first months], [we|everyone] [swore|believed] [the north|the ice] [hid|held] [a whole city|a city of the troll fathers]. [then|and then] [aegir|the isle] [opened|turned up] and [we were right|it did]
-@who Socialite
 [gossip|word] in jordheim [says|is that] [someone|a hunter] [saw|found] [lights|a stair] [behind|under] [a waterfall|the ice] [again|last week]. [nobody|no one] has found [it|the spot] since
-@who Daredevil
 [dare|i dare you]: [walk|climb] [up to|right up to] the glacier giant [and|then] [wave|say hello]. [see|lets see] [how far|where] [you|you] [land|end up]
-@who Crafter
 [a|any] [dwarven|old dwarven] [smith|crafter] will [swear|tell you] that [steel|iron] [cooled|quenched] in [muspelheim|fire giant] [ash|coals] never [breaks|cracks]
-@who Leveler
 is [trollheim|tuscaran glacier|the iarnwood] [worth|really worth] it at our levels? the [stories|tales] alone keep [me|most of us] out

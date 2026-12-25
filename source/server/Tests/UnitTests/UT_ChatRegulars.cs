@@ -26,27 +26,21 @@ public class UT_ChatRegulars
     // ---- 1. regulars ----------------------------------------------------------------------------------------------------------
 
     [Test]
-    public void ARealmHasAboutAPercentOfItsBotsAsRegularsMostlySocialites()
+    public void ARealmHasAboutAPercentOfItsBotsAsRegulars()
     {
-        int Count(int bots, long now, Func<long, BotPersonalityType> type) =>
-            Enumerable.Range(1, bots).Count(id => Regulars.IsRegular(id, type(id), now, bots));
+        int Count(int bots, long now) => Enumerable.Range(1, bots).Count(id => Regulars.IsRegular(id, now, bots));
         // Averaged over ten evenings: about 12 at 1,000 bots (8-15 at a busy peak), about 5 at 300.
-        double Mean(int bots) => Enumerable.Range(0, 10).Average(night => Count(bots, night * 24 * 60 * 60_000L, id => (BotPersonalityType)(id % 6)));
+        double Mean(int bots) => Enumerable.Range(0, 10).Average(night => Count(bots, night * 24 * 60 * 60_000L));
         Assert.That(Mean(1_000), Is.InRange(8.0, 18.0), "8-15 at a busy peak");
         Assert.That(Mean(300), Is.InRange(3.0, 8.0));
-        int socialites = Enumerable.Range(1, 6_000).Count(id => id % 6 == (int)BotPersonalityType.Socialite &&
-            Regulars.IsRegular(id, BotPersonalityType.Socialite, 0, 6_000));
-        int levelers = Enumerable.Range(1, 6_000).Count(id => id % 6 == (int)BotPersonalityType.Leveler &&
-            Regulars.IsRegular(id, BotPersonalityType.Leveler, 0, 6_000));
-        Assert.That(socialites, Is.GreaterThan(levelers * 2), "Socialites three times as likely");
     }
 
     [Test]
     public void TheSetRotatesOverAnEveningButHoldsForAnHour()
     {
-        var first = Enumerable.Range(1, 1_000).Where(id => Regulars.IsRegular(id, (BotPersonalityType)(id % 6), 10 * 60_000, 1_000)).ToHashSet();
-        var hourLater = Enumerable.Range(1, 1_000).Where(id => Regulars.IsRegular(id, (BotPersonalityType)(id % 6), 70 * 60_000, 1_000)).ToHashSet();
-        var nextNight = Enumerable.Range(1, 1_000).Where(id => Regulars.IsRegular(id, (BotPersonalityType)(id % 6), 24 * 60 * 60_000L, 1_000)).ToHashSet();
+        var first = Enumerable.Range(1, 1_000).Where(id => Regulars.IsRegular(id, 10 * 60_000, 1_000)).ToHashSet();
+        var hourLater = Enumerable.Range(1, 1_000).Where(id => Regulars.IsRegular(id, 70 * 60_000, 1_000)).ToHashSet();
+        var nextNight = Enumerable.Range(1, 1_000).Where(id => Regulars.IsRegular(id, 24 * 60 * 60_000L, 1_000)).ToHashSet();
         Assert.That(first.Intersect(hourLater).Count(), Is.GreaterThanOrEqualTo(first.Count / 2), "most of an hour's regulars are still there");
         Assert.That(first.SetEquals(nextNight), Is.False, "a different set another night");
     }
@@ -153,7 +147,7 @@ public class UT_ChatRegulars
     [Test]
     public void LoreIsNeverRecitedUnprompted()
     {
-        var lore = new VC.Line("l", "ambient", "lore", [], "*", [], 1, 50, [], "", "chat", 1, "merlin sleeps under the stones, or so they say");
+        var lore = new VC.Line("l", "ambient", "lore", "*", [], 1, 50, [], "", "chat", 1, "merlin sleeps under the stones, or so they say");
         Assert.That(AutonomousChatFiller.AmbientFilter(true, new FixedRandom(0.0))(lore), Is.False);
     }
 
@@ -166,7 +160,7 @@ public class UT_ChatRegulars
     [Test]
     public void AMusingDrawsAFittingReactionOrNothing()
     {
-        var musing = new VC.Line("m", "ambient", "general", [], "*", [], 1, 50, [], "", "chat", 1, "some nights the mobs carry nothing but bones");
+        var musing = new VC.Line("m", "ambient", "general", "*", [], 1, 50, [], "", "chat", 1, "some nights the mobs carry nothing but bones");
         var joke = musing with { Invites = "joke", Text = "my pet has better gear than me" };
         var random = new Random(5);
         string[] reactions = Enumerable.Range(0, 400).Select(_ => AutonomousBotChatCoordinator.WrittenReaction(musing, random)).ToArray();

@@ -4,7 +4,6 @@
 # ---- the spawn ------------------------------------------------------------------------------
 @kind camp
 @topic spawn
-@who *
 @needs at_camp
 spawn is slow tonight
 {monsters} popping right on top of me
@@ -16,15 +15,12 @@ they spawn two at a time over there
 {monsters} up again
 spawn just reset, its all clear for a sec
 whole camp just respawned at once, yikes
-@who Explorer
 anyone seen the named around {camp}?
-@who Leveler
 waiting on the {monster} to pop, it always comes back here
 
 # ---- the monsters ---------------------------------------------------------------------------
 @kind camp
 @topic monsters
-@who *
 @needs at_camp
 these {monsters} hit harder than they look
 watch out, {monsters} here bring friends
@@ -35,18 +31,14 @@ the {monster} by the rocks is a caster, careful
 the big {monster} near the fire hits like a truck
 anyone know if the {monster} drops anything good?
 {monsters} are greening out for me, time to move soon
-@who Daredevil
 the orange ones here are worth the risk
-@who Crafter
 {monsters} drop decent hides here, nice for the coin bags
-@who *
 @needs at_camp,night
 {monsters} look creepier after dark
 
 # ---- the pulls ------------------------------------------------------------------------------
 @kind camp
 @topic pulls
-@who *
 @needs at_camp
 careful pulling here, they link
 pull from the edge or you get the whole group
@@ -61,14 +53,12 @@ our group pulls from here, give us some room
 @needs at_camp,solo
 just me here, pulling slow
 solo here, mind if i take the odd stray?
-@who Daredevil
 @needs at_camp
 two at a time is fine here if you are careful
 
 # ---- neighbours -----------------------------------------------------------------------------
 @kind camp
 @topic neighbours
-@who *
 @needs at_camp
 hey, who else is here?
 plenty of {monsters} for everyone
@@ -83,8 +73,6 @@ good camp, decent view of {zone}
 best camp in {zone} if you ask me
 @needs at_camp,in_dungeon
 dark in here, keep close to the wall
-@who Socialite
 @needs at_camp
 nice to have neighbors, gets lonely out here
-@who NoLifer
 been at {camp} longer than i want to admit

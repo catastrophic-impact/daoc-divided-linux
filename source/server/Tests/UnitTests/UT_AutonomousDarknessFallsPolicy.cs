@@ -817,9 +817,6 @@ public class UT_AutonomousDarknessFallsPolicy
                 Has.All.InRange(AutonomousObjectiveAssignments.MinimumPveTenure, AutonomousObjectiveAssignments.MaximumPveTenure));
             Assert.That(AutonomousObjectiveAssignments.MinimumPveTenure, Is.EqualTo(TimeSpan.FromMinutes(45)));
             Assert.That(AutonomousObjectiveAssignments.MaximumPveTenure, Is.EqualTo(TimeSpan.FromMinutes(120)));
-            Assert.That(Enumerable.Range(0, 200).Select(seed => AutonomousObjectiveAssignments.RollSoloPveCompletionMode(new Random(seed))).Distinct().Count(),
-                Is.EqualTo(1));
-            Assert.That(AutonomousObjectiveAssignments.RollSoloPveCompletionMode(), Is.EqualTo(eAutonomousPveCompletionMode.Time));
         });
     }
 }

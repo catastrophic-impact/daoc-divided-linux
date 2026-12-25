@@ -128,9 +128,8 @@ public static class AutonomousBotChatCoordinator
     {
         if (bot == null)
             return false;
-        BotPersonalityType type = AutonomousBotPersonality.For(bot).Type;
-        return AutonomousChatRegulars.IsRegular(bot.DatabaseID, type, now, RealmBots(bot.Realm)) ||
-               bot.Guild != null && AutonomousChatRegulars.IsGuildRegular(bot.DatabaseID, type, now, bot.Guild.MemberOnlineCount);
+        return AutonomousChatRegulars.IsRegular(bot.DatabaseID, now, RealmBots(bot.Realm)) ||
+               bot.Guild != null && AutonomousChatRegulars.IsGuildRegular(bot.DatabaseID, now, bot.Guild.MemberOnlineCount);
     }
 
     private static bool TryStartBudgeted(GameBot starter, AutonomousBotChat.Context context)
@@ -138,7 +137,7 @@ public static class AutonomousBotChatCoordinator
         long now = GameLoop.GameLoopTime;
         int realmBots = RealmBots(starter.Realm);
         // Round 5: /faction is mostly the realm's regulars; anyone else takes a turn there now and then, or when it runs thin.
-        bool regular = AutonomousChatRegulars.IsRegular(starter.DatabaseID, AutonomousBotPersonality.For(starter).Type, now, realmBots);
+        bool regular = AutonomousChatRegulars.IsRegular(starter.DatabaseID, now, realmBots);
         var meter = AutonomousChatBudget.Meter;
         AmbientChoice[] options = _ambientOptions ??= new AmbientChoice[5];
         int count = 0;
@@ -406,9 +405,6 @@ public static class AutonomousBotChatCoordinator
                 if (!BroadcastFaction(starter.Name, starter.Realm, text))
                     return false;
                 Note(AutonomousChatThreads.Faction(starter.Realm), starter, text, null);
-                // 1.1.3: a group or camp asked for in /faction may be asked after later tonight (AutonomousChatRecall).
-                if (AutonomousChatRecall.AskedOf(said.Kind) is { } asked)
-                    AutonomousChatRecall.Of(starter.Realm).Add(new AutonomousChatRecall.Note(asked, starter.DatabaseID, starter.Name, said.Idea, GameLoop.GameLoopTime));
                 break;
             default:
                 if (!SayLine(starter, text))
@@ -568,7 +564,7 @@ public static class AutonomousBotChatCoordinator
                 !faction && (bot.CurrentRegion != starter.CurrentRegion || !bot.IsWithinRadius(starter, WorldMgr.SAY_DISTANCE)) ||
                 fits != null && !fits(bot))
                 continue;
-            if (regularFirst && regular == null && AutonomousChatRegulars.IsRegular(bot.DatabaseID, AutonomousBotPersonality.For(bot).Type, now, realmBots))
+            if (regularFirst && regular == null && AutonomousChatRegulars.IsRegular(bot.DatabaseID, now, realmBots))
                 regular = bot;
             else if (near == null && Math.Abs(bot.Level - starter.Level) <= 5)
                 near = bot;
@@ -620,9 +616,6 @@ public static class AutonomousBotChatCoordinator
                     if (!BroadcastFaction(bot.Name, bot.Realm, text, AsReply))
                         return false;
                     Note(AutonomousChatThreads.Faction(bot.Realm), bot, text, null);
-                    // The asker found what it asked for: tonight's follow-up doesn't ask after it.
-                    if (bot == starter && AutonomousChatRecall.SaysFound(line.Text))
-                        AutonomousChatRecall.Of(bot.Realm).Settle(bot.DatabaseID, AutonomousChatRecall.Kind.AskedGroup);
                 }
                 else if (!SayLine(bot, text, AsReply))
                     return false;
@@ -677,9 +670,6 @@ public static class AutonomousBotChatCoordinator
         if (kind == "death")
             LastDeathStory[teller.Realm] = now;
         LastStory[teller.Realm] = now + steps[^1].AtMs;
-        // 1.1.3: once its first line is heard, a death told is remembered for tonight's follow-ups ("staying away from X now?").
-        if (kind == "death")
-            AutonomousChatRecall.Of(teller.Realm).ExpectStory(teller.DatabaseID, AutonomousChatFieldTalk.Of(teller, random).Monster, now);
         // The teller says its first line even while still on the ground: a dead bot can type.
         var timed = steps.Select(step => step with { AtMs = step.AtMs + 2_000 + random.Next(2_000) }).ToList();
         PlayStory(timed, [teller, mate, third], kind);
@@ -901,21 +891,21 @@ public static class AutonomousBotChatCoordinator
     /// </summary>
     public static long FactionGapMs(int realmBotsOnline, int localHour, double rate, Random random) =>
         AutonomousChatBudget.GapMs(AutonomousChatBudget.Band(AutonomousChatBudget.Current, AutonomousChatBudget.Channel.Faction, realmBotsOnline,
-            localHour, false, rate).Target, random);
+            localHour, rate).Target, random);
 
     /// <summary>The gap between bot-started /say lines near a player the ambient budget gives. Pure but for the budget file.</summary>
     public static long LocalGapMs(int realmBotsOnline, int localHour, double rate, Random random) =>
         AutonomousChatBudget.GapMs(AutonomousChatBudget.Band(AutonomousChatBudget.Current, AutonomousChatBudget.Channel.Say, realmBotsOnline,
-            localHour, false, rate).Target, random);
+            localHour, rate).Target, random);
 
     /// <summary>How busy chat is by the hour (the budget's day curve, prime time 1).</summary>
-    public static double HourFactor(int hour) => AutonomousChatBudget.HourFactor(AutonomousChatBudget.Current, hour, false);
+    public static double HourFactor(int hour) => AutonomousChatBudget.HourFactor(AutonomousChatBudget.Current, hour);
 
     private static readonly Dictionary<eRealm, (int Count, long At)> RealmCounts = new();
 
-    /// <summary>A bot's typing speed, fixed from its id and personality (chat-budget.json wpm_min/wpm_max).</summary>
+    /// <summary>A bot's typing speed, fixed from its id (chat-budget.json wpm_min/wpm_max).</summary>
     internal static int Wpm(GameBot bot) =>
-        AutonomousChatBudget.TypingWpm(AutonomousChatBudget.Current, bot?.DatabaseID ?? 0, bot == null ? BotPersonalityType.Leveler : AutonomousBotPersonality.For(bot).Type);
+        AutonomousChatBudget.TypingWpm(AutonomousChatBudget.Current, bot?.DatabaseID ?? 0);
 
     /// <summary>The realm's gamebots online (cached 30 s).</summary>
     internal static int RealmBots(eRealm realm) => RealmBotsOnline(realm);
@@ -1351,7 +1341,7 @@ public static class AutonomousBotChatCoordinator
         AutonomousChatExchange.NoteLine(AutonomousChatExchange.FactionKey(player.Realm), player.Name, GameLoop.GameLoopTime);
         if (AutonomousLivingServer.SaysLookingForGroup(message))
             AutonomousLivingServer.TryInviteLookingPlayer(player);
-        AutonomousBotDebates.PlayerSpoke(player.Realm, player);
+        AutonomousBotDebates.PlayerSpoke(player.Realm);
         lock (Sync)
             LastPlayerFactionLine[player.Realm] = GameLoop.GameLoopTime;
         // Beta 1.1.2: nobody answers spam or a scam (blind round 2: "your account has been flagged" drew "ya?").
@@ -1542,8 +1532,6 @@ public static class AutonomousBotChatCoordinator
         if (AutonomousChatThreads.WithoutName(message, bot.Name) is { Length: > 0 } unnamed)
             message = unnamed;
         eAutonomousChatIntent intent = AutonomousChatIntentModel.Predict(message);
-        if (intent == eAutonomousChatIntent.Abuse)
-            AutonomousLivingServer.RecordAbuse([bot], player);
         long asked = GameLoop.GameLoopTime;
         // The talking update: the reply is worked out when it is sent, not when the tell arrived up to 30 s before (a bot that
         // walked on still answered "where are you?" with where it had been).
@@ -1562,7 +1550,7 @@ public static class AutonomousBotChatCoordinator
                 {
                     if (!AutonomousLivingServer.IsSpeaker(bot) || !bot.IsAlive || player.ObjectState != GameObject.eObjectState.Active)
                         return 0;
-                    AutonomousLivingServer.Tell(bot, player, reply.Text, reply.Route == FriendInviteRoute ? AutonomousLivingServer.AskGroupInvite : null);
+                    AutonomousLivingServer.Tell(bot, player, reply.Text);
                     if (player.Client != null && reply.Route == "knowledge")
                         AutonomousChatKnowledge.Places.Note(player, bot, reply.Place, bot.DatabaseID, player.Realm, GameLoop.GameLoopTime);
                     AutonomousChatWhy.Record(bot, "tell", "tell from " + player.Name, reply.Route.StartsWith("ack", StringComparison.Ordinal) ? "ack" : "said",
@@ -1664,14 +1652,11 @@ public static class AutonomousBotChatCoordinator
             return new ReplyChoice(AutonomousBotVoices.StyleFor(bot, WhereText(Clean(bot.CurrentZone?.Description, "the frontier"),
                 bot.CurrentZone != null && bot.CurrentZone == player.CurrentZone, bot.Level, bot.CharacterClass?.Name ?? "adventurer", Random.Shared)),
                 "live where");
-        // 1.1.3 (RC5 on the owner's PC): a friend answers small talk from what it is doing and where you grouped.
-        if (voices && AutonomousLivingServer.TryFriendChat(bot, player, message, out bool offers) is { } friendly)
-            return new ReplyChoice(AutonomousBotVoices.StyleFor(bot, friendly), offers ? FriendInviteRoute : "friend chat");
         if (voices && AutonomousChatLiveAnswers.AnswerQuestion(bot, message, true, Random.Shared) is { } fact)
             return new ReplyChoice(fact, "fact " + (AutonomousChatQuestions.SelfQuestion(message) ?? "world"));
         if (!direct && !shortTalk && AutonomousChatKnowledge.TryAnswer(player, message, out string knowledge, out var location))
             return new ReplyChoice(AutonomousBotVoices.StyleFor(bot, knowledge), "knowledge") { Place = location };
-        return KnownChoice(bot, player, message, () => VoicedChoice(bot, message, () => GenerateDirectedReply(message), player, addressed: true, channel: "tell"));
+        return VoicedChoice(bot, message, () => GenerateDirectedReply(message), player, addressed: true, channel: "tell");
     }
 
     /// <summary>"heading to vendo tonight", "anyone up for emain", "lets do df": a line that plans something. Pure.</summary>
@@ -2085,10 +2070,10 @@ public static class AutonomousBotChatCoordinator
     /// </summary>
     public static bool BroadcastFaction(string speakerName, eRealm realm, string message,
         AutonomousChatBudget.LineKind kind = AutonomousChatBudget.LineKind.Ambient) =>
-        BroadcastFactionAsWritten(speakerName, realm, AutonomousRoleplayers.VoiceByName(speakerName, realm, message), kind);
+        BroadcastFactionAsWritten(speakerName, realm, message, kind);
 
     /// <summary>
-    /// A bot's /faction line exactly as written (a roleplayer's own in-character line skips the speech pass). 1.1.3: every bot
+    /// A bot's /faction line exactly as written (no speech pass). 1.1.3: every bot
     /// line in /faction comes here, so here is where the realm's ceiling holds: a line that doesn't fit under it isn't said
     /// (false), whatever wrote it, but a tagged event or a line to the player (<see cref="AutonomousChatExchange.ExemptFromCeiling"/>).
     /// Callers that start more lines stop when their first one isn't said.
@@ -2133,10 +2118,6 @@ public static class AutonomousBotChatCoordinator
         // 1.1.3, after RC6: a bot's "brb" or "back" in /faction counts for its time away (AutonomousChatEngagement.WasAway).
         if (source?.Speaker != null)
             AutonomousChatEngagement.NoteGroupLine(source.Speaker.DatabaseID, safe, now);
-        // 1.1.3: what the channel really carried, for tonight's follow-ups (AutonomousChatRecall).
-        if (source?.Speaker != null)
-            AutonomousChatRecall.Of(realm).Heard(source.Feature, source.Exchange, source.Role, source.Speaker.DatabaseID, speakerName,
-                source.Feature == "debate" ? AutonomousBotDebates.RunningTopic(realm) : null, now);
         return true;
     }
 
@@ -2372,9 +2353,6 @@ public static class AutonomousBotChatCoordinator
         else if (voices && intent == eAutonomousChatIntent.Thanks && faction)
             // A realm-wide "ty" is answered by the groupmates it was for, not by strangers.
             eligible = eligible.Where(bot => bot.Group != null && bot.Group == player.Group).ToArray();
-        // Living Server memory: bots that heard an insult remember it (chat only).
-        if (intent == eAutonomousChatIntent.Abuse)
-            AutonomousLivingServer.RecordAbuse(directed ? mentioned : eligible.Where(bot => !faction).Take(1), player);
         // With voices off, today's counts: one reply when named, for knowledge, real-world talk or abuse; else one or two.
         int count = hasKnowledge ? Math.Min(1, eligible.Length)
             : voices ? PlayerReplyCount(intent, faction, directed, eligible.Length, Random.Shared)
@@ -2426,8 +2404,8 @@ public static class AutonomousBotChatCoordinator
                     : hasKnowledge
                     ? new ReplyChoice(AutonomousBotVoices.StyleFor(responder, knowledge), "knowledge")
                     : directed
-                        ? KnownChoice(responder, player, message, () => VoicedChoice(responder, message, () => GenerateDirectedReply(message), player, intent,
-                            addressed: true, channel: why))
+                        ? VoicedChoice(responder, message, () => GenerateDirectedReply(message), player, intent,
+                            addressed: true, channel: why)
                         // With voices on, a line no reply fits gets none: the old formal lines ("Things seem steady from where I am.")
                         // answered anything (chat audit 2026-10-21).
                         : VoicedChoice(responder, message, () => voices ? null : faction ? GenerateFactionReply(message) : GenerateLocalReply(responder, message),
@@ -2870,22 +2848,8 @@ public static class AutonomousBotChatCoordinator
             .Any(text.Contains);
     }
 
-    /// <summary>A reply by name from a bot that remembers the player (Living Server memory), else the fallback.</summary>
-    private static string KnownOr(GameBot responder, GamePlayer player, string incoming, Func<string> fallback) =>
-        KnownChoice(responder, player, incoming, () => new ReplyChoice(fallback(), "fallback")).Text;
-
-    /// <summary><see cref="KnownOr"/> with the route it took (C0).</summary>
-    private static ReplyChoice KnownChoice(GameBot responder, GamePlayer player, string incoming, Func<ReplyChoice> fallback) =>
-        // A question goes on to be answered, not replaced by a memory line (review 2026-10-26).
-        AutonomousLivingServer.MemoryOn && AutonomousChatShortTalk.QuestionShape(incoming) == null && !AutonomousChatQuestions.IsQuestion(incoming) &&
-        Random.Shared.NextDouble() < 0.6 &&
-        AutonomousLivingServer.TryKnownReply(responder, player,
-            AutonomousBotVoices.IntentName(AutonomousChatIntentModel.Predict(incoming)), out string known)
-            ? new ReplyChoice(known, "memory " + AutonomousBotVoices.IntentName(AutonomousChatIntentModel.Predict(incoming)))
-            : fallback();
-
     /// <summary>
-    /// A corpus reply for the line's intent in the responder's voice (by name when it remembers the player), else
+    /// A corpus reply for the line's intent in the responder's voice, else
     /// the old reply. Answering a player, a short reply heard 40+ minutes ago may be used again rather than falling
     /// back to the old formal lines, and an unknown line gets a short "unknown" reply ("hm?", "heh") (0.36-se.4).
     /// </summary>
@@ -2911,7 +2875,7 @@ public static class AutonomousBotChatCoordinator
     private static ReplyChoice VoicedChoiceCore(GameBot responder, string incoming, Func<string> fallback, GamePlayer player,
         eAutonomousChatIntent? knownIntent, bool addressed, string channel)
     {
-        if (!AutonomousBotVoices.Enabled && !AutonomousLivingServer.MemoryOn)
+        if (!AutonomousBotVoices.Enabled)
             return new ReplyChoice(fallback(), "legacy");
         eAutonomousChatIntent value = knownIntent ?? AutonomousChatIntentModel.Predict(incoming);
         string intent = AutonomousBotVoices.IntentName(value);
@@ -2930,11 +2894,6 @@ public static class AutonomousBotChatCoordinator
                 player == null ? null : new Dictionary<string, string>(StringComparer.Ordinal) { ["player"] = player.Name }, relax: true) &&
             wish.Line?.Needs?.Any(need => need.StartsWith("holiday_", StringComparison.Ordinal)) == true)
             return new ReplyChoice(wish.Text, "intent greeting", wish.Line);
-        // A bot that remembers this player answers by name, or coolly after abuse (Living Server memory). Not to a question
-        // with answers of its own: "where to next?" drew "Wrenfield?" (live test 2026-10-18).
-        if (player != null && AutonomousChatShortTalk.QuestionShape(incoming) == null && Random.Shared.NextDouble() < 0.6 &&
-            AutonomousLivingServer.TryKnownReply(responder, player, intent, out string known))
-            return new ReplyChoice(known, "memory " + intent);
         if (!AutonomousBotVoices.Enabled)
             return new ReplyChoice(fallback(), "legacy");
         var slots = player == null ? null : new Dictionary<string, string>(StringComparer.Ordinal) { ["player"] = player.Name };
@@ -3137,9 +3096,6 @@ public static class AutonomousBotChatCoordinator
         public AutonomousChatKnowledge.Spot Place { get; init; }
     }
 
-    /// <summary>A friend's small-talk answer that asks the player along ("want in?"): "sure" is then answered with how to group.</summary>
-    internal const string FriendInviteRoute = "friend chat invite";
-
     /// <summary>How many of a conversation's scheduled replies were actually said (they run on timers).</summary>
     private sealed class ReplyTally
     {
@@ -3217,7 +3173,7 @@ public static class AutonomousBotChatCoordinator
     private static string BuildAmbientOpening(GameBot starter, AutonomousBotChat.Context context, bool faction, out VC.Picked picked)
     {
         picked = null;
-        // Bot voices first (corpus lines by personality, situation and style); the old lines are the fallback.
+        // Bot voices first (corpus lines by situation and style); the old lines are the fallback.
         if (AutonomousBotVoices.Enabled)
             return AutonomousHolidays.On && Random.Shared.NextDouble() < AutonomousHolidays.AmbientShare(AutonomousHolidays.Now) &&
                    AutonomousBotVoices.TryLine(starter, "ambient", out picked, topic: "holiday") ||

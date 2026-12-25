@@ -28,7 +28,7 @@ PLACES_FILE = CHAT / 'places.json'
 KINDS = {'ambient', 'reply', 'lfg', 'trade', 'rvr', 'greet', 'thanks', 'grudge', 'gossip', 'ding', 'death',
          'camp', 'debate',
          # Living Server (docs/LIVING-SERVER.md)
-         'grats', 'rez_ask', 'rez_thanks', 'rez_offer', 'corpse', 'sickness', 'first', 'alarm', 'nemesis', 'revenge',
+         'grats', 'rez_ask', 'rez_thanks', 'rez_offer', 'corpse', 'sickness', 'first', 'alarm',
          'session', 'linkdead', 'combat',
          # 0.36-se.4: group talk (/group with you, /say near you), a starter's closing line, guild idle chat
          'group', 'closing', 'guild',
@@ -59,7 +59,6 @@ INVITES = {'none', 'chat', 'joke', 'boast', 'complaint', 'news', 'lfg', 'trade',
 # "player_<shape>" (the talking update audit): replies to a kind of player statement the reply path reads (good news,
 # an offer of help or items, a request to wait).
 INVITE_RE = re.compile(r'(none|chat|joke|boast|complaint|news(_[a-z0-9]+)*|lfg|trade|ask(_[a-z0-9]+)*|followup_[a-z]+|player_[a-z_]+|debate_[a-z]+)')
-TYPES = {'Leveler', 'Crafter', 'Socialite', 'Explorer', 'Daredevil', 'NoLifer'}
 REALMS = {'alb', 'mid', 'hib'}
 CLASSES = {
     'alb': {'Armsman', 'Paladin', 'Mercenary', 'Reaver', 'Scout', 'Infiltrator', 'Minstrel', 'Cleric', 'Friar',
@@ -222,7 +221,7 @@ def check_text(text, tags, where, problems):
         if slot not in SLOTS:
             problems.append(f'{where}: unknown slot {{{slot}}}')
         elif slot in MEMORY_SLOTS and 'knows_player' not in tags['needs'] and 'player_nearby' not in tags['needs'] and tags['kind'] not in (
-                'greet', 'thanks', 'grudge', 'gossip', 'alarm', 'nemesis', 'revenge') and not (
+                'greet', 'thanks', 'grudge', 'gossip', 'alarm') and not (
                 slot == 'player' and tags['kind'] in ('reply', 'closing')) and not (
                 tags['kind'] in ('beggar', 'deed', 'deed_reply', 'storyline', 'rumour', 'rumour_reply', 'bond', 'bond_reply')) and not (
                 tags['kind'] == 'debate' and str(tags.get('topic', '')).startswith('story_')):
@@ -260,9 +259,6 @@ def check_text(text, tags, where, problems):
 def check_tags(tags, where, problems):
     if tags['kind'] not in KINDS:
         problems.append(f'{where}: unknown @kind {tags["kind"]}')
-    for t in tags['who']:
-        if t not in TYPES:
-            problems.append(f'{where}: unknown type {t}')
     if tags['realm'] not in REALMS | {'*'}:
         problems.append(f'{where}: unknown @realm {tags["realm"]}')
     allowed = CLASSES.get(tags['realm'], ALL_CLASSES)
@@ -294,7 +290,7 @@ def check_tags(tags, where, problems):
 
 
 def fresh_tags():
-    return dict(kind='ambient', topic='general', who=[], realm='*', **{'class': []}, levels=[1, 50], needs=[],
+    return dict(kind='ambient', topic='general', realm='*', **{'class': []}, levels=[1, 50], needs=[],
                 intent='', mood='', weight=1.0, invites='', answers=[], about=False)
 
 
@@ -393,13 +389,10 @@ def parse_file(path, problems):
                     continue
                 role, _, spec = value.partition(' ')
                 req = dict(p.split('=', 1) for p in spec.split() if '=' in p)
-                for t in split_list(req.get('type', '')):
-                    if t not in TYPES:
-                        problems.append(f'{where}: unknown type {t}')
                 for c in split_list(req.get('class', '')):
                     if c not in ALL_CLASSES:
                         problems.append(f'{where}: unknown class {c}')
-                scene['roles'][role] = dict(type=split_list(req.get('type', '')), **{'class': split_list(req.get('class', ''))})
+                scene['roles'][role] = dict(**{'class': split_list(req.get('class', ''))})
                 # levels=35-49: a role whose lines only fit some levels ("i am not 50 yet"; live test 2026-10-18).
                 if 'levels' in req:
                     scene['roles'][role]['levels'] = parse_levels(req['levels'], where)
@@ -410,12 +403,6 @@ def parse_file(path, problems):
                         problems.append(f'{where}: unknown task {req["task"]} (rvr)')
                     else:
                         scene['roles'][role]['task'] = req['task']
-            elif key == 'exit':
-                # "@exit A": when the scene plays to its end, the bot cast as A logs off for a few hours (the rage quit).
-                if scene is None or not re.fullmatch(r'[A-H]', value):
-                    problems.append(f'{where}: @exit takes one role (A-H) inside a scene')
-                    continue
-                scene['exit'] = value
             elif key == 'end':
                 scene = None
             else:
@@ -425,8 +412,6 @@ def parse_file(path, problems):
                         tags = fresh_tags() | dict(kind=value)
                     elif key == 'topic':
                         tags['topic'] = value
-                    elif key == 'who':
-                        tags['who'] = split_list(value)
                     elif key == 'realm':
                         tags['realm'] = value
                     elif key == 'class':
@@ -513,8 +498,6 @@ def parse_file(path, problems):
             problems.append(f'{s["where"]}: scene {s["id"]} needs at least 3 beats')
         if len(roles_used) < 2:
             problems.append(f'{s["where"]}: scene {s["id"]} needs at least 2 speakers')
-        if s.get('exit') and s['exit'] not in roles_used:
-            problems.append(f'{s["where"]}: scene {s["id"]} exits role {s["exit"]}, which never speaks')
         for r in s['roles']:
             if r not in roles_used:
                 problems.append(f'{s["where"]}: scene {s["id"]} declares role {r} that never speaks')
@@ -661,7 +644,7 @@ def main():
         return sum(1 for x in lines if x['kind'] == kind and x['realm'] in ('*', realm)
                    and x['levels'][0] <= hi and x['levels'][1] >= lo)
     bands = [(1, 19), (20, 34), (35, 50)]
-    minimum = {'ambient': 60, 'lfg': 15, 'reply': 40, 'greet': 10, 'thanks': 10}
+    minimum = {'ambient': 60, 'lfg': 15, 'reply': 40, 'thanks': 10}
     # Every invite a bot's opener can carry has replies, and every family has closings (0.36-se.4).
     invited = collections.Counter(x['invites'] for x in lines if 'invites' in x)
     answered = collections.Counter(a for x in lines if x['kind'] == 'reply' for a in x.get('answers', []))
@@ -704,8 +687,6 @@ def main():
         x['invites'] for x in lines if 'invites' in x).items())))
     print(f'lore bible bot lines checked: {lore_lines}')
     print('by realm: ' + ', '.join(f'{k} {n}' for k, n in sorted(collections.Counter(x["realm"] for x in lines).items())))
-    print('by type (lines that name types): ' + ', '.join(
-        f'{t} {sum(1 for x in lines if t in x["who"])}' for t in sorted(TYPES)))
     if args.check:
         return
     out = dict(version=1, note='New lines written for Offline DAoC; see docs/bot-voices. Built by tools/bot-voices/build_corpus.py.',

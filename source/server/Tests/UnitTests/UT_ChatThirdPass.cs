@@ -124,7 +124,7 @@ public class UT_ChatThirdPass
         Assert.That(Field.Share("faction"), Is.GreaterThanOrEqualTo(0.85));
         Assert.That(Field.Share("lfg"), Is.GreaterThanOrEqualTo(0.85));
         Assert.That(AutonomousChatFiller.CraftedShare, Is.LessThanOrEqualTo(0.15));
-        VC.Line Line(string topic, string text, string invites = "chat") => new("x", "ambient", topic, [], "*", [], 1, 50, [], "", invites, 1, text);
+        VC.Line Line(string topic, string text, string invites = "chat") => new("x", "ambient", topic, "*", [], 1, 50, [], "", invites, 1, text);
         Assert.That(AutonomousChatFiller.IsCrafted(Line("banter", "the healer npc greets me by name now", "joke")), Is.True, "a crafted joke");
         Assert.That(AutonomousChatFiller.IsCrafted(Line("grouping", "you should always ask before you loot the named")), Is.True, "an unprompted tip");
         Assert.That(AutonomousChatFiller.IsCrafted(Line("grouping", "two levels this week, not bad for someone with a job")), Is.True, "life filler");
@@ -166,7 +166,7 @@ public class UT_ChatThirdPass
 
     // ---- 3. short tell replies carry content ---------------------------------------------------------------------------------
 
-    private static readonly AutonomousChatQuestions.BotFacts Thane = new(77, 30, "Thane", eRealm.Midgard, 12, BotPersonalityType.Leveler, false, 2,
+    private static readonly AutonomousChatQuestions.BotFacts Thane = new(77, 30, "Thane", eRealm.Midgard, 12, false, 2,
         null, 6, 1, Spec: "30 stormcalling, 20 hammer", Weapon: "Runed Great Hammer", WeaponQuality: 99);
 
     private static Budget.Moment Tell(string text, AutonomousChatQuestions.BotFacts self = null, bool heal = false, bool rez = false) =>

@@ -8,10 +8,10 @@
 @topic camp_etiquette
 @levels 15-40
 @scene soc_camp_dispute
-@role B type=Leveler
-@role C type=Socialite
-@role D type=Daredevil
-@role E type=*
+@role B
+@role C
+@role D
+@role E
 A: {q} is there a rule about camps or is it just whoever is fastest | so someone just walked into {camp} and started pulling our spawn
 B: if you were there first its your camp, everyone knows that | first come first served, always has been
 A: i told them that. they said they didnt see us
@@ -38,10 +38,10 @@ A: will do. pull is up, back later | gotta go, theyre pulling already
 @topic train
 @levels 10-45
 @scene soc_train_story
-@role B type=Leveler
-@role C type=Socialite
-@role D type=NoLifer
-@role E type=Explorer
+@role B
+@role C
+@role D
+@role E
 A: TRAIN to the zone line, sorry everyone | train coming out of {dungeon}, move!
 B: who is training at this hour | not again
 C: we had just sat to med, it went right through us | it ran straight through our camp, we picked up a pile of adds
@@ -69,11 +69,11 @@ D: you said that last time too | heh
 @topic boat_and_walks
 @levels 10-45
 @scene soc_boat_walk
-@role B type=Socialite
-@role C type=Leveler
-@role D type=Explorer
-@role E type=Crafter
-@role F type=Daredevil
+@role B
+@role C
+@role D
+@role E
+@role F
 A: on the boat again. this ride is so long | {q} anyone else on the boat right now
 B: boat rides are the best time to make a sandwich | perfect time to grab a snack
 C: or to read faction chat lol | thats when faction gets the most chatter
@@ -99,11 +99,11 @@ D: good luck everyone on the islands | see you on the other side
 @topic ninja_loot
 @levels 20-50
 @scene soc_ninja_loot
-@role B type=Socialite
-@role C type=Leveler
-@role D type=Daredevil
-@role E type=NoLifer
-@role F type=*
+@role B
+@role C
+@role D
+@role E
+@role F
 A: just had someone ninja a drop from our group and leave | someone grabbed the named's drop and disbanded right after
 B: what was it
 A: a {item} | the thing we had been camping all evening
@@ -134,11 +134,11 @@ B: see, send a tell first, post names second
 @topic pickup_groups
 @levels 15-45
 @scene soc_pug_vs_guild
-@role B type=Leveler
-@role C type=Socialite
-@role D type=Crafter
-@role E type=Explorer
-@role F type=*
+@role B
+@role C
+@role D
+@role E
+@role F
 A: do you all group with strangers or wait for guildmates | {q} pick up groups or guild groups, which do you prefer
 B: guild every time. i know who will stay and who will afk
 C: strangers. half my friends list started as a random invite
@@ -164,8 +164,8 @@ C: pst me if nobody bites
 @levels 20-50
 @needs night
 @scene soc_midnight_healer
-@role B type=NoLifer
-@role E type=Leveler
+@role B
+@role E
 A: lf healer, anyone, its late and we are stuck | any healer awake? we have a full camp and nobody to keep us up
 B: every healer in the realm went to bed an hour ago
 A: at this point i will take anything with a heal spell
@@ -192,11 +192,11 @@ A: you are a hero | best person in the realm
 @topic failed_crafts
 @levels 25-50
 @scene soc_craft_fails
-@role B type=Crafter
-@role C type=Crafter,Socialite
-@role D type=NoLifer
-@role E type=Leveler
-@role F type=Crafter
+@role B
+@role C
+@role D
+@role E
+@role F
 A: failed the same combine over and over tonight | so many fails in a row on one piece, is that normal
 B: welcome to crafting | thats a normal tuesday for a crafter
 C: what tier are you making, maybe its too high for you
@@ -222,11 +222,11 @@ A: back to the forge, still need the gloves | ok, gloves next. pray for me
 @topic legendary
 @levels 30-50
 @scene soc_legendary_chase
-@role B type=Socialite
-@role C type=Leveler
-@role D type=NoLifer
-@role E type=Daredevil
-@role F type=Crafter
+@role B
+@role C
+@role D
+@role E
+@role F
 A: ding legendary!!! | {q} i finally hit legendary on my crafter
 B: GZ!!! | gratz, that is a long road
 C: how long did that take you
@@ -254,11 +254,11 @@ A: lol no | not a chance
 @topic overcharge
 @levels 35-50
 @scene soc_overcharge_gamble
-@role B type=Crafter
-@role C type=Socialite
-@role D type=Daredevil
-@role E type=Leveler
-@role F type=Crafter,NoLifer
+@role B
+@role C
+@role D
+@role E
+@role F
 A: overcharging a piece, wish me luck | about to overcharge my chest piece. hold me
 B: how far over are you going | how greedy are we feeling tonight
 A: a little over. not crazy
@@ -287,9 +287,9 @@ A: next piece is the helm... | the helm is next. dont tell me the odds
 @topic dyes_alchemy
 @levels 15-50
 @scene soc_dye_colors
-@role B type=Socialite
-@role C type=Crafter
-@role D type=Daredevil
+@role B
+@role C
+@role D
 A: what color should i dye my armor | {q} need opinions. dyeing my whole set tonight
 B: black. always black | royal blue, its classy
 C: whatever matches your realm colors | something that looks good with the cloak at least
@@ -314,11 +314,11 @@ B: come stand in {capital} and pose | walk past the bindstone so we can admire y
 @topic exchange_prices
 @levels 20-50
 @scene soc_exchange_undercut
-@role B type=Socialite
-@role C type=Leveler
-@role D type=Crafter
-@role E type=NoLifer
-@role F type=Crafter,Explorer
+@role B
+@role C
+@role D
+@role E
+@role F
 A: someone undercut my listing on the exchange by one copper | listed something on the realm exchange, undercut within the hour lol
 B: welcome to the market | that is the market, it never sleeps
 C: just sell to a merchant, no stress
@@ -345,11 +345,11 @@ A: no thanks, i will relist tomorrow | not playing that game. relisting later
 @topic housing
 @levels 30-50
 @scene soc_house_neighbors
-@role B type=Socialite
-@role C type=Crafter
-@role D type=Daredevil
-@role E type=Explorer
-@role F type=*
+@role B
+@role C
+@role D
+@role E
+@role F
 A: finally bought a house, tiny one but its mine | {q} who else has a house? just got mine
 B: gz! which neighborhood | gz, which housing zone
 A: the quiet one near the water, i think | not sure of the name, there is a river
@@ -374,11 +374,11 @@ D: i will bring the statue | i will bring something tasteful. maybe
 @topic guild_name
 @levels 1-50
 @scene soc_guild_name
-@role B type=Socialite
-@role C type=NoLifer
-@role D type=Daredevil
-@role E type=Leveler
-@role F type=*
+@role B
+@role C
+@role D
+@role E
+@role F
 A: starting a guild, need a name that isnt terrible | {q} help me name my new guild
 B: something with knights in it | anything but "of the something"
 C: something with dragons. people love dragons | add dragon to it, instant members
@@ -406,11 +406,11 @@ A: invites going out tonight | welcome aboard, everyone
 @topic guild_leader_quits
 @levels 25-50
 @scene soc_gl_quit
-@role B type=Socialite
-@role C type=Daredevil
-@role D type=NoLifer
-@role E type=Leveler
-@role F type=*
+@role B
+@role C
+@role D
+@role E
+@role F
 A: our guild leader just quit the game. gave lead to whoever was online | {q} our gl quit tonight, no warning
 B: oof. who got it | ouch. who is in charge now
 A: me. i was the only officer online | me, apparently. i was online
@@ -436,9 +436,9 @@ B: you will be fine. you care, that is most of the job | you will do fine, the w
 @topic alts
 @levels 10-50
 @scene soc_altitis
-@role B type=Socialite
-@role C type=Leveler
-@role D type=Explorer
+@role B
+@role C
+@role D
 @role A levels=10-19
 A: made another alt. that makes six | rolled another alt tonight. i have a problem
 B: alt-itis is a real disease | there is no cure for alt-itis, sorry
@@ -464,10 +464,10 @@ A: maybe | no promises
 @topic mentoring
 @levels 1-25
 @scene soc_newbie_questions
-@role B type=Leveler
-@role C type=Socialite
-@role D type=NoLifer
-@role E type=Explorer
+@role B
+@role C
+@role D
+@role E
 @role A levels=1-9
 A: new player here, i died and lost xp? what do i do | {q} brand new, how do i get stuff back after dying
 B: go back to where you died and pray at your gravestone | find your grave and /pray at it, you get some xp back
@@ -495,11 +495,11 @@ E: pst me if you get stuck, i am around | send a tell anytime, happy to help
 @topic named_camp
 @levels 25-50
 @scene soc_named_vigil
-@role B type=Socialite
-@role C type=Leveler
-@role D type=NoLifer
-@role E type=Daredevil
-@role F type=Explorer
+@role B
+@role C
+@role D
+@role E
+@role F
 A: day three of camping the same named for one drop | {q} still sitting on this named. third night
 B: what are you after | what drop
 A: a {item} | a cloak. one specific cloak
@@ -529,11 +529,11 @@ A: my turn. i told them i will stay and help them get theirs | it was my turn. s
 @topic dragon_loot
 @levels 45-50
 @scene soc_dragon_points
-@role B type=NoLifer
-@role C type=Socialite
-@role D type=Daredevil
-@role E type=Leveler
-@role F type=*
+@role B
+@role C
+@role D
+@role E
+@role F
 A: our alliance switched to loot points for raids and people are mad | {q} anyone else hate raid point systems
 B: points are fair. you show up, you earn | points reward the people who come every week
 C: points reward the people with no lives lol
@@ -560,9 +560,9 @@ A: perfect, still no agreement. see you saturday | nothing decided. like every r
 @topic epic_armor
 @levels 40-50
 @scene soc_epic_looks
-@role B type=Socialite
-@role C type=Explorer
-@role D type=Crafter
+@role B
+@role C
+@role D
 @role A levels=48-50
 A: finally finished my epic quest | {q} done with the epic, armor is on
 B: gz! how does it look | gz!! describe it
@@ -591,11 +591,11 @@ A: lol. lamp to the frontier | they will see me from across the map
 @topic death_and_binds
 @levels 15-50
 @scene soc_runback
-@role B type=Socialite
-@role C type=Leveler
-@role D type=NoLifer
+@role B
+@role C
+@role D
 @role E class=Cleric,Friar,Healer,Shaman,Druid,Bard,Warden
-@role F type=Daredevil
+@role F
 A: died at the bottom of {dungeon}, my bind is in {capital} | {q} died deep in {dungeon}. the run back is going to take forever
 B: oof, that run | the longest run in the game
 C: why are you bound in {capital} | why bind so far away
@@ -620,11 +620,11 @@ A: heading to the nearest bindstone now | already on my way to rebind
 @topic leveling_memories
 @levels 20-50
 @scene soc_leveling_moments
-@role B type=Leveler
-@role C type=Daredevil
-@role D type=Crafter
-@role E type=NoLifer
-@role F type=Socialite
+@role B
+@role C
+@role D
+@role E
+@role F
 A: whats the best moment you have had leveling so far | {q} favorite leveling memory, go
 B: first ding in a full group, everyone spamming gz | my first group ding, the whole group typed gz at once
 C: first time i fought an orange and won | killing an orange solo with nothing left in the tank
@@ -651,11 +651,11 @@ E: i am in | count me in | sure, why not
 @levels 10-50
 @needs evening
 @scene soc_real_life
-@role B type=Socialite
-@role C type=Crafter
-@role D type=NoLifer
-@role E type=Leveler
-@role F type=Daredevil
+@role B
+@role C
+@role D
+@role E
+@role F
 A: brb, dinner | dinner time, afk a bit | parents calling me for dinner brb
 B: enjoy | eat well
 C: same, kid woke up, back soon | the baby is up. back in a bit
@@ -683,11 +683,11 @@ F: hours to go for me lol | marathon continues. see you all at breakfast
 @levels 10-50
 @needs night
 @scene soc_first_char
-@role B type=Daredevil
-@role C type=Crafter
-@role D type=Socialite
-@role E type=Leveler
-@role F type=Explorer
+@role B
+@role C
+@role D
+@role E
+@role F
 A: late night question. what was your very first character | {q} first character you ever made, go
 B: a tank. died to the first thing i hit | a fighter type with way too much strength
 C: a caster who put points into strength lol | caster with a terrible stat spread, didnt know any better
@@ -716,11 +716,11 @@ B: no, that is how it starts | that is how it gets to sunrise
 @topic leveling_pace
 @levels 20-50
 @scene soc_rush_or_stroll
-@role B type=Socialite
-@role C type=NoLifer
-@role D type=Explorer
-@role E type=Leveler
-@role F type=Daredevil
+@role B
+@role C
+@role D
+@role E
+@role F
 @role A levels=20-39
 A: my friend is already 50 and i am not even 40. we started the same day | how is my buddy 50 when we started together
 B: does your friend sleep | they no-lifed it, clearly
@@ -746,11 +746,11 @@ E: thats the best use of a 50 friend | lol, a 50 sitting at a camp of lowbies
 @topic lost_explorer
 @levels 15-45
 @scene soc_lost_explorer
-@role B type=Leveler
-@role C type=Socialite
-@role D type=Daredevil
-@role E type=Explorer
-@role F type=NoLifer
+@role B
+@role C
+@role D
+@role E
+@role F
 A: i am completely lost. trees everywhere | {q} anyone know {zone} well, im lost
 B: what can you see | describe it. landmarks?
 A: a big rock, a river, and something purple looking at me | river on my left, giant tree, and a red con watching me

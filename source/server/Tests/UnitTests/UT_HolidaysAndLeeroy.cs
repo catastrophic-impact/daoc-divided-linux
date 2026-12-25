@@ -34,7 +34,7 @@ namespace DOL.GS.Tests
         };
 
         private static VC.Speaker Speaker(eRealm realm, params string[] flags) =>
-            new(301, "Aldwin", realm, "Armsman", 30, BotPersonalityType.Socialite, new HashSet<string>(flags, StringComparer.Ordinal));
+            new(301, "Aldwin", realm, "Armsman", 30, new HashSet<string>(flags, StringComparer.Ordinal));
 
         [Test]
         public void MovableHolidaysFallOnTheRightDays()

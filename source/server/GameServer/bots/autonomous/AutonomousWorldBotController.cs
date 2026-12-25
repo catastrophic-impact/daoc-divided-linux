@@ -764,14 +764,6 @@ namespace DOL.GS
                 if (objectiveKind == eAutonomousObjectiveKind.Battleground && _groupDirective?.IsDynamic != true)
                     return ExecuteBattleground(brain, bot);
 
-                // Quests are solo work; a party's goal wins, and the quest waits for the bot to be alone again. Its
-                // kills still count for the quest, and a step that wants a group is done.
-                if (bot.Group != null)
-                    AutonomousBotQuests.OnGrouped(bot);
-                if (_groupDirective?.IsDynamic != true && bot.Group == null && objectiveKind is eAutonomousObjectiveKind.SoloPve or eAutonomousObjectiveKind.GroupPve &&
-                    HandleQuestWork(bot))
-                    return true;
-
                 if (_groupDirective?.IsDynamic == true && _groupDirective.Camp != null &&
                     (!string.Equals(_camp?.Id, _groupDirective.Camp.Id, StringComparison.Ordinal) ||
                      _camp?.TargetLevel != _groupDirective.Camp.TargetLevel ||
@@ -3279,7 +3271,7 @@ namespace DOL.GS
             // experience, so a solo bot fought on in place until the stuck watchdog
             // rescued it fifteen minutes later. Targets are sorted by con, so a grey
             // pick means nothing better is near: plan a camp for the new level.
-            if (target != null && bot.Group == null && !_camp.IsDungeon && !IsQuestCamp(_camp) &&
+            if (target != null && bot.Group == null && !_camp.IsDungeon &&
                 ConLevels.GetConColor(bot.GetConLevel(target)) == ConColor.GREY)
             {
                 if (BotDiagnostics.Enabled) Log.Info($"AUTONOMOUS_CAMP_OUTLEVELED bot={bot.Name} id={bot.DatabaseID} level={bot.Level} " +
@@ -3427,7 +3419,7 @@ namespace DOL.GS
                     .Where(npc => npc.IsAlive && IsExperienceMonster(npc) && npc.CurrentRegionID == _camp.RegionId &&
                         npc.CurrentZone == bot.CurrentZone && GameServer.ServerRules.IsAllowedToAttack(bot, npc, true) &&
                         string.Equals(npc.Name, _camp.MonsterName, StringComparison.OrdinalIgnoreCase) &&
-                        !AutonomousAuditedCampPolicy.IsBotExcludedNpc(npc, bot) &&
+                        !AutonomousAuditedCampPolicy.IsBotExcludedNpc(npc) &&
                         Vector3.DistanceSquared(currentAnchor, new(npc.X, npc.Y, npc.Z)) >= 300 * 300)
                     .OrderBy(npc => bot.GetDistanceTo(npc)).Take(16))
                 {
@@ -3671,7 +3663,6 @@ namespace DOL.GS
             int allowedAdds = AutonomousSoloPackPolicy.AllowedAdds(bot.Level, AutonomousRvrPetCap.IsPetClass(bot),
                 BotPartyRoles.IsHealingClass(searchClass));
             int pullDistance = canPullFromRange ? AutonomousSoloPackPolicy.RangedPullDistance : 0;
-            bool questCamp = IsQuestCamp(_camp);
             _soloPackDenseTargets = 0;
             _soloPackPullableTargets = 0;
             GameNPC FindWithin(ushort radius)
@@ -3701,12 +3692,9 @@ namespace DOL.GS
                                 AutonomousSoloPackPolicy.EngagePoint(here, at, pullDistance), others.ToArray());
                         }
                     }
-                    if (!questCamp)
-                        _soloPackDenseTargets += adds.Count(pair => pair.Value > allowedAdds);
+                    _soloPackDenseTargets += adds.Count(pair => pair.Value > allowedAdds);
                     _soloPackPullableTargets += adds.Count(pair => pair.Value <= allowedAdds);
-                    // A quest camp is the quest's own target: ordered by adds, never skipped or given up for them.
-                    if (!questCamp)
-                        pool = candidates.Where(npc => adds[npc] <= allowedAdds);
+                    pool = candidates.Where(npc => adds[npc] <= allowedAdds);
                 }
                 return pool
                 // a party pulls the monster standing apart first, then the highest level (AutonomousGroupPullOrder)
@@ -3717,7 +3705,7 @@ namespace DOL.GS
             }
             IEnumerable<GameNPC> FindCandidatesWithin(ushort radius) => bot.GetNPCsInRadius(radius)
                 .Where(npc => IsExperienceMonster(npc) && npc.IsAlive && npc.CurrentRegionID == _camp.RegionId &&
-                    !AutonomousAuditedCampPolicy.IsBotExcludedNpc(npc, bot) &&
+                    !AutonomousAuditedCampPolicy.IsBotExcludedNpc(npc) &&
                     !AutonomousPveTargetPolicy.IsUnreachableFlyer(npc.Flags, npc.Z, bot.Z) &&
                     !AutonomousPveTargetPolicy.FlyerOutOfRangedReach(npc.Flags, canPullFromRange, bot.GetDistanceTo(npc)))
                 .Where(npc => _camp.RegionId != AutonomousDarknessFallsPolicy.RegionId ||
@@ -3989,7 +3977,6 @@ namespace DOL.GS
                                         !AutonomousZoneSeamBlocks.IsBlocked(bot.Realm, cell.RegionId,
                                             cell.RegionId == bot.CurrentRegionID ? (ushort)(bot.CurrentZone?.ID ?? 0) : (ushort)0,
                                             (ushort)(cell.Zone?.ID ?? 0)) &&
-                                        (sharedGroup || !AutonomousCampDangerBench.IsBenched(cell.Id, cell.RegionId, cell.MonsterName)) &&
                                         IsZoneAccessible(bot.Realm, cell.Zone, bot.CurrentRegionID) &&
                                         AutonomousOrdinaryPveRealmPolicy.CanAssignCamp(bot.Realm, cell.RegionId,
                                             cell.Zone?.ID ?? 0, planningLevel, cell.NewbieShore) &&
@@ -4013,9 +4000,6 @@ namespace DOL.GS
                     !sharedGroup && cell.RegionId != AutonomousDarknessFallsPolicy.RegionId &&
                     !AutonomousSoloCampFloor.CampQualifies(bot.Level, validCount, cell.Levels.Length))
                     continue;
-                // A party stays away from a monster that keeps killing parties, whatever its level band.
-                if (sharedGroup && AutonomousMobLessons.IsDeadly(cell.MonsterName, true))
-                    continue;
                 // No camp beside a spot where a monster far above this bot killed one recently (stefanrows' boss danger).
                 if (AutonomousPveBossDanger.IsNear(cell.RegionId, cell.X, cell.Y, planningLevel, dangerUtc))
                     continue;
@@ -4038,7 +4022,7 @@ namespace DOL.GS
                         ConColor highestCon = soloDarknessFallsHunt && cell.RegionId == AutonomousDarknessFallsPolicy.RegionId
                             ? AutonomousDarknessFallsPolicy.SoloPvpMaximumCon : naturalMaximumTargetCon;
                         if (mayStretch && con > highestCon &&
-                            AutonomousCampConStretch.SoloMayTry(con, cell.MonsterName, bot.Level, stretchRoll))
+                            AutonomousCampConStretch.SoloMayTry(con, bot.Level, stretchRoll))
                         {
                             stretchedCamps.Add(cell.Id);
                             highestCon = con;
@@ -4187,8 +4171,7 @@ namespace DOL.GS
                 // every dungeon candidate before the preference was rolled.
                 AutonomousBotDecisionEngine.Camp[] categoryCandidates = legal.ToArray();
                 environment = AutonomousBotDecisionEngine.SelectPveEnvironment(
-                    categoryCandidates, groupSize, planningLevel, Random.Shared,
-                    AutonomousBotPersonality.DungeonPreferencePercent(_groupDirective.Leader ?? bot));
+                    categoryCandidates, groupSize, planningLevel, Random.Shared);
                 legal = categoryCandidates.Where(camp => environment == AutonomousBotDecisionEngine.PveEnvironment.Dungeon
                     ? camp.IsDungeon : !camp.IsDungeon);
                 GameBot groupLeader = _groupDirective.Leader ?? bot;
@@ -4221,8 +4204,7 @@ namespace DOL.GS
                     legal, _recentFailedSoloTargets, GameLoop.GameLoopTime);
                 AutonomousBotDecisionEngine.Camp[] categoryCandidates = legal.ToArray();
                 environment = AutonomousBotDecisionEngine.SelectPveEnvironment(
-                    categoryCandidates, groupSize, planningLevel, Random.Shared,
-                    AutonomousBotPersonality.DungeonPreferencePercent(bot));
+                    categoryCandidates, groupSize, planningLevel, Random.Shared);
                 legal = categoryCandidates.Where(camp => environment == AutonomousBotDecisionEngine.PveEnvironment.Dungeon
                     ? camp.IsDungeon : !camp.IsDungeon);
             }
@@ -4249,8 +4231,6 @@ namespace DOL.GS
                 legalCells = legalCells.Where(camp => camp.RegionId != AutonomousDarknessFallsPolicy.RegionId)
                     .Concat(df).ToArray();
             }
-            // spots that keep coming up empty are left out while other camps remain (AutonomousCampEmptyMemory, True 1.65)
-            legalCells = AvoidEmptySpots(legalCells, destinations);
             // True 1.65: busy siblings, then one con step up when every allowed camp is crowded (solo bots only)
             if (!sharedGroup && bot.Group == null)
                 legalCells = ApplySoloCrowdRules(bot, legalCells, camps, destinations, environment, minimumTargetCon,
@@ -4286,8 +4266,7 @@ namespace DOL.GS
             // This is the deployed selection point. Each distinct verified
             // location has one entry; outdoor draws are weighted by live spawns
             // (capped) with no distance or name preference.
-            // Solo bots add their personality's taste to the live-spawn weight; groups keep the shared draw.
-            Func<AutonomousBotDecisionEngine.Camp, int> taste = sharedGroup ? null : AutonomousBotPersonality.CampWeigher(bot);
+            Func<AutonomousBotDecisionEngine.Camp, int> taste = null;
             if (!sharedGroup && bot.Level < 50)
             {
                 // Damage casters lean to blue and yellow camps, melee to green and blue (RoleConWeightPercent).
@@ -4296,9 +4275,7 @@ namespace DOL.GS
                     cls is not (eCharacterClass.Cleric or eCharacterClass.Druid or eCharacterClass.Healer);
                 bool melee = bot.CharacterClass?.ClassType != eClassType.ListCaster &&
                     cls is not (eCharacterClass.Stormforged or eCharacterClass.PendragonSovereign or eCharacterClass.TuathaSovereign);
-                Func<AutonomousBotDecisionEngine.Camp, int> personal = taste;
-                taste = camp => Math.Max(1, (personal?.Invoke(camp) ?? 100) *
-                    AutonomousBotDecisionEngine.RoleConWeightPercent(damageCaster, melee, camp.TypicalCon) / 100);
+                taste = camp => Math.Max(1, AutonomousBotDecisionEngine.RoleConWeightPercent(damageCaster, melee, camp.TypicalCon));
             }
             Func<AutonomousBotDecisionEngine.Camp, int> weigher = !weighTravel ? taste
                 : camp => Math.Max(1, (taste?.Invoke(camp) ?? 100) * AutonomousBotDecisionEngine.TravelWeightPercent(camp.TravelMinutes) / 100);
@@ -4349,7 +4326,6 @@ namespace DOL.GS
             _pendingStableChoice = null;
             bot.PersistentRecord.CurrentCampId = selected.Id;
             AutonomousCampCompetition.NoteAssigned(selected.Id, sharedGroup ? groupSize : 1);
-            AutonomousBotPersonality.RememberZone(bot, selected.ZoneName);
             SetStatus(bot, $"Planning route to {selected.MonsterName}", GoalText(), decision.Reason,
                 selected.MonsterName, selected.ZoneName, true);
         }
@@ -4935,20 +4911,13 @@ namespace DOL.GS
                 TryRegroupStrandedExpeditionMember(bot);
                 return;
             }
-            if (IsQuestCamp(_camp))
-                AutonomousBotQuests.NoteStepFailure(bot, reason);
-            else if (_camp != null)
+            if (_camp != null)
             {
                 // Apply the existing bounded camp cooldown to outdoor failures
                 // too. Otherwise the coordinator immediately republishes the same
                 // failed shared camp and all members retry it every few seconds.
                 _rejectedDungeonCamps[_camp.Id] = GameLoop.GameLoopTime + 30 * 60_000;
                 AutonomousBotGroupCoordinator.RejectUnreachableCamp(bot, _camp.Id, reason);
-                // owner 2026-11-08: only "no live target" outcomes teach the empty-camp memory (never deaths or routes),
-                // and only after the full empty wait - leaving a crowded camp after 15 s says it is busy, not empty
-                if (!_camp.IsDungeon && reason.StartsWith("No live ", StringComparison.Ordinal) && _emptyCampSinceTick > 0 &&
-                    AutonomousCampEmptyMemory.CountsAsEmpty(GameLoop.GameLoopTime - _emptyCampSinceTick, EmptyCampReplanMilliseconds))
-                    AutonomousCampEmptyMemory.RecordEmpty(EmptyMemoryKey(_camp.Id, _camp), GameLoop.GameLoopTime);
             }
             AutonomousGoalDiagnostics.End(bot,
                 reason.StartsWith("No live ", StringComparison.Ordinal) ? GoalAttemptEnd.EmptyCamp :
@@ -5055,20 +5024,11 @@ namespace DOL.GS
             _lastEngagedCon = null;
 
             string failedTarget = _camp?.MonsterName ?? bot.PersistentRecord?.TargetName ?? "the previous target";
-            if (IsQuestCamp(_camp))
-                AutonomousBotQuests.NoteStepFailure(bot, $"Defeated on the way to {failedTarget}");
             AutonomousGoalDiagnostics.End(bot, GoalAttemptEnd.Defeated, "Solo defeat caused a safer camp replan");
             _lastFailedCampId = _camp?.Id ?? bot.PersistentRecord?.CurrentCampId ?? string.Empty;
             _lastFailedTargetName = failedTarget;
             if (!string.IsNullOrWhiteSpace(_lastFailedCampId))
                 _recentFailedSoloCamps[_lastFailedCampId] = nowTick + AutonomousDeathRecoveryPolicy.FailureMemoryMilliseconds;
-            if (AutonomousCampDangerBench.RecordDeath(_lastFailedCampId, bot.DatabaseID) is TimeSpan bench)
-                Log.Warn($"AUTONOMOUS_CAMP_DANGER_BENCH camp=\"{_lastFailedCampId}\" target=\"{failedTarget}\" " +
-                         $"bots={AutonomousCampDangerBench.DistinctBotsToBench} hours={bench.TotalHours:0}");
-            string species = _camp == null ? null : AutonomousCampDangerBench.SpeciesKey(_camp.RegionId, _camp.MonsterName);
-            if (AutonomousCampDangerBench.RecordDeath(species, bot.DatabaseID) is TimeSpan speciesBench)
-                Log.Warn($"AUTONOMOUS_SPECIES_DANGER_BENCH species=\"{species}\" " +
-                         $"bots={AutonomousCampDangerBench.DistinctBotsToBench} hours={speciesBench.TotalHours:0}");
             if (_recentSoloDeathsWithoutExperience >= 2 && _camp != null &&
                 !string.IsNullOrWhiteSpace(_camp.MonsterName))
                 _recentFailedSoloTargets[_camp.MonsterName] = nowTick + AutonomousDeathRecoveryPolicy.FailureMemoryMilliseconds;
@@ -7175,8 +7135,7 @@ namespace DOL.GS
         /// The camp draw weight (True 1.65, owner of that edition 2026-11-05 and 11-08: bots clumped in a few camps while
         /// others stood untouched, and one monster with many camps took most draws): the camp's capped spawns x nearness (4
         /// within 15,000 in the bot's region, 3 within 25,000, 2 within 40,000, 1 beyond or elsewhere), divided by one plus
-        /// the bots already there and by the square root of its monster's camps, and scaled down for a spot that keeps
-        /// coming up empty (AutonomousCampSpread, AutonomousCampEmptyMemory).
+        /// the bots already there and by the square root of its monster's camps (AutonomousCampSpread).
         /// </summary>
         private static int SpreadWeight(GameBot bot, AutonomousBotDecisionEngine.Camp camp, Dictionary<string, CampDestination> destinations,
             string own, int party, int campsOfThisMonster)
@@ -7187,9 +7146,8 @@ namespace DOL.GS
             bool known = destinations.TryGetValue(camp.Id, out CampDestination d);
             int near = !known || d.RegionId != bot.CurrentRegionID ? 1
                 : Distance(bot.X, bot.Y, d.X, d.Y) switch { <= 15_000 => 4, <= 25_000 => 3, <= 40_000 => 2, _ => 1 };
-            double empty = known ? AutonomousCampEmptyMemory.Factor(EmptyMemoryKey(camp.Id, d), GameLoop.GameLoopTime) : 1;
             return AutonomousCampSpread.Weight(AutonomousBotDecisionEngine.OutdoorSpawnWeight(camp), near, bots,
-                campsOfThisMonster, empty);
+                campsOfThisMonster);
         }
 
         /// <summary>True 1.65 (veteran review M11): the spread weight times the camp-trait factor for this bot or party.</summary>
@@ -7218,12 +7176,6 @@ namespace DOL.GS
             catch (InvalidOperationException) { } // spell list cleared mid-scan (respec): no preference this pass
             return false;
         }
-
-        /// <summary>The empty-memory key of a camp: its published spot (stable while the id is known), else the destination.</summary>
-        private static string EmptyMemoryKey(string campId, CampDestination destination) =>
-            AutonomousCampCompetition.TryGetSpot(campId, out AutonomousCampCompetition.CampSpot spot)
-                ? AutonomousCampEmptyMemory.Key(spot.Region, spot.Name, spot.X, spot.Y)
-                : AutonomousCampEmptyMemory.Key(destination.RegionId, destination.MonsterName, destination.X, destination.Y);
 
         /// <summary>
         /// True 1.65 (AutonomousCampCrowdWidening): a solo bot skips camps sharing spawns with ones it just left as crowded
@@ -7273,7 +7225,6 @@ namespace DOL.GS
                 camp.LowestCon >= minimumTargetCon && camp.TypicalCon > maximumTargetCon && camp.TypicalCon <= ceiling).ToArray();
             if (wider.Length > 0)
             {
-                wider = AvoidEmptySpots(wider, destinations);
                 wider = AutonomousDeathRecoveryPolicy.PreferFreshTargets(wider, _recentFailedSoloTargets, now).ToArray();
                 wider = AutonomousCampCrowdWidening.AvoidBusySiblings(wider, busy, camp => camp.Id,
                     AutonomousCampCompetition.SameSpawns);
@@ -7290,19 +7241,6 @@ namespace DOL.GS
                      $"from={maximumTargetCon} to={ceiling} natural={naturalMaximumTargetCon} died_to={(diedTo?.ToString() ?? "none")} " +
                      $"strict_crowded={legalCells.Length} wider_quiet={picked.Length}");
             return picked;
-        }
-
-        /// <summary>The camps whose spot has not kept coming up empty (all of them when every one has; True 1.65).</summary>
-        private static AutonomousBotDecisionEngine.Camp[] AvoidEmptySpots(AutonomousBotDecisionEngine.Camp[] camps,
-            Dictionary<string, CampDestination> destinations)
-        {
-            if (camps.Length <= 1)
-                return camps;
-            long now = GameLoop.GameLoopTime;
-            AutonomousBotDecisionEngine.Camp[] fresh = camps.Where(camp => camp.IsDungeon ||
-                !destinations.TryGetValue(camp.Id, out CampDestination d) ||
-                !AutonomousCampEmptyMemory.IsRetired(EmptyMemoryKey(camp.Id, d), now)).ToArray();
-            return fresh.Length > 0 ? fresh : camps;
         }
 
         public static bool IsRouteDestinationReached(Vector3 current, Vector3 destination, bool preciseArrival = false) =>

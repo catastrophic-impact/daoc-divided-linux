@@ -88,7 +88,6 @@ namespace DOL.GS.Tests
                 {
                     string cls = classes[random.Next(classes.Length)];
                     int level = random.NextDouble() < 0.2 ? 50 : 5 + random.Next(45);
-                    var type = (BotPersonalityType)random.Next(6);
                     var flags = new HashSet<string>(StringComparer.Ordinal) { VC.TimeFlag(20) };
                     string place = random.Next(6) switch { 0 => "in_town", 1 => "in_capital", 2 => "in_dungeon", 3 => level >= 20 ? "in_rvr" : "outdoors", 4 => "traveling", _ => "outdoors" };
                     flags.Add(place);
@@ -101,18 +100,18 @@ namespace DOL.GS.Tests
                     if (level < 15) flags.Add("newbie");
                     if (level >= 45) flags.Add("veteran");
                     if (random.Next(8) == 0) flags.Add("bag_full");
-                    return new VC.Speaker(id, "Bot" + id, realm, cls, level, type, flags);
+                    return new VC.Speaker(id, "Bot" + id, realm, cls, level, flags);
                 }
 
                 string OpenerKind(VC.Speaker speaker)
                 {
                     var options = new List<(string, double)> { ("ambient", 6) };
                     if (speaker.Flags.Contains("solo") && speaker.Level >= 5)
-                        options.Add(("lfg", speaker.Type is BotPersonalityType.Socialite or BotPersonalityType.Leveler ? 3 : 1.5));
-                    if (speaker.Type == BotPersonalityType.Crafter || speaker.Flags.Contains("bag_full"))
-                        options.Add(("trade", speaker.Type == BotPersonalityType.Crafter ? 3 : 1.5));
-                    if (speaker.Flags.Contains("in_rvr") || speaker.Level >= 40 && speaker.Type is BotPersonalityType.NoLifer or BotPersonalityType.Daredevil)
-                        options.Add(("rvr", speaker.Flags.Contains("in_rvr") ? 4 : 1));
+                        options.Add(("lfg", 2));
+                    if (speaker.Flags.Contains("bag_full"))
+                        options.Add(("trade", 1.5));
+                    if (speaker.Flags.Contains("in_rvr") || speaker.Level >= 40)
+                        options.Add(("rvr", speaker.Flags.Contains("in_rvr") ? 4 : 0.5));
                     double draw = random.NextDouble() * options.Sum(o => o.Item2);
                     foreach ((string kind, double weight) in options)
                     {

@@ -24,7 +24,6 @@ join a hosted game. The public repository is `rambodolphin13/DividedRealms`.
 | `source/server` | Game server, all bot AI, tests (`Tests/`). The solution is `Dawn of Light.sln`. |
 | `source/server/GameServer/bots` | Companion bots, class AI, bot brains |
 | `source/server/GameServer/bots/autonomous` | Autonomous gamebots: goals, camps, groups, travel, watchdog |
-| `source/tools/OfflineDaoc.Launcher` | Launcher (the in-game version label is `MainForm.DisplayVersion`) |
 | `source/tools/world_editor` | **World Workshop**: the browser world editor and `cli.py` (guarded, reversible world fixes). `pending-fixes/` holds edit files. |
 | `source/tools/build_modern_test_package.py` | Builds a Divided Realms release package (see its docstring) |
 | `source/tools/modern_world_updates.py` | The per-release world update steps; the chain is in `source/tools/release-baselines/modern/world-updates/` |

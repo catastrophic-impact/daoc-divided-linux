@@ -306,7 +306,6 @@ namespace DOL.GS
         /// <summary>A bot's /say, recorded in the chat transcript (CHAT_LINE) when a player is near enough to hear it.</summary>
         public override bool Say(string str)
         {
-            str = AutonomousRoleplayers.Voice(this, str);   // a roleplayer speaks in thee and thou
             bool said = base.Say(str);
             if (said && AutonomousLivingServer.PlayerHears(this))
                 BotChatTranscript.Bot("say", Name, Realm, str);
@@ -1096,7 +1095,7 @@ namespace DOL.GS
                 AutonomousBotStatusPersistence.Queue(this);
                 AutonomousBotGuildSocial.OnBotDeath(this);
                 AutonomousBotVoices.OnBotDeath(this, killer, attackers);
-                AutonomousLivingServer.OnBotDied(this, killer);
+                AutonomousLivingServer.OnBotDied(this);
             }
             StartDeathRecoveryTimer();
         }
@@ -1719,7 +1718,6 @@ namespace DOL.GS
         {
             if (string.IsNullOrWhiteSpace(text) || ReturnLineChannel(Group != null, AutonomousLivingServer.GroupHasPlayer(Group)) == null)
                 return;
-            text = AutonomousRoleplayers.Voice(this, text);
             Group.SendMessageToGroupMembers(this, text, eChatType.CT_Group, eChatLoc.CL_ChatWindow);
             BotChatTranscript.Bot("group", Name, Realm, text);
         }
@@ -2181,11 +2179,6 @@ namespace DOL.GS
         public override void EnemyKilled(GameLiving enemy)
         {
             base.EnemyKilled(enemy);
-            if (IsAutonomousWorldBot)
-            {
-                AutonomousLivingServer.OnBotKilled(this, enemy);
-                AutonomousBotQuests.OnKilled(this, enemy);
-            }
         }
 
         public override void GainExperience(GainedExperienceEventArgs arguments, bool notify = true)
@@ -3113,6 +3106,12 @@ namespace DOL.GS
             InitControlledBrainArray(1);
         }
 
+        /// <summary>Every slot this build fills (AutonomousStarterGear.RollLevelGear).</summary>
+        internal IReadOnlyList<AutonomousStarterGear.SlotWant> LevelGearSlots() =>
+            AutonomousStarterGear.PlanSlots(_ => false, PrimaryWeaponUsesTwoHands ? eInventorySlot.TwoHandWeapon : eInventorySlot.RightHandWeapon,
+                PreferredPrimaryWeaponType, RequiresMeleeOffhand ? PreferredOffhandWeaponType : 0, !RequiresMeleeOffhand && BestShieldLevel > 0,
+                CharacterClass?.ID == (int)eCharacterClass.Savage);
+
         /// <summary>
         /// Living Server 1.2 (owner 2026-11-15, "Arrive with starter gear"): a gamebot that arrives already trained above
         /// level 1, or a "+ Lv.20" bot saved before this rule that still wears no armour, gets the best plain merchant item
@@ -3690,10 +3689,24 @@ namespace DOL.GS
 
         private int _keepPetThroughMove;
 
+        /// <summary>A grouped bot that changes region: the group window is only told by a full update, else it keeps "another region".</summary>
+        private bool MoveAndRefreshGroup(ushort regionID, int x, int y, int z, ushort heading)
+        {
+            ushort from = CurrentRegionID;
+            if (!base.MoveTo(regionID, x, y, z, heading))
+                return false;
+            if (from != regionID && Group != null)
+            {
+                Group.UpdateGroupWindow();
+                Group.UpdateMember(this, true, true);
+            }
+            return true;
+        }
+
         private bool MoveToCore(ushort regionID, int x, int y, int z, ushort heading)
         {
             if (!IsAutonomousWorldBot)
-                return base.MoveTo(regionID, x, y, z, heading);
+                return MoveAndRefreshGroup(regionID, x, y, z, heading);
 
             if (regionID != CurrentRegionID)
             {
@@ -3705,7 +3718,7 @@ namespace DOL.GS
             BeginIntentionalWorldMove();
             try
             {
-                moved = base.MoveTo(regionID, x, y, z, heading);
+                moved = MoveAndRefreshGroup(regionID, x, y, z, heading);
                 return moved;
             }
             finally

@@ -10,8 +10,8 @@
 @scene mid_heal_trio
 @role B class=Healer
 @role C class=Shaman
-@role D type=Leveler,NoLifer
-@role E type=Socialite
+@role D
+@role E
 A: {q} putting together a spindel group tonight, healer plus shaman or two healers? | building an 8man for tonight, do i want a shaman or a second healer | real question for the realm: second healer or a shaman in a full group
 B: two healers. one pacs, one mends, nobody dies | double healer every time, the group heals stack and you never run dry | second healer. more power in the pool means longer pulls
 C: shaman. i cure the diseases and poisons and my debuffs make the pull die faster | you want a shaman, the debuffs alone save more health than a second heal would | a shaman turns a hard pull into an easy one, two healers just mop up
@@ -43,7 +43,7 @@ C: told you it would end up with both of us | see, healer and shaman together, a
 @scene mid_pac_mending
 @role B class=Healer
 @role C class=Healer
-@role D type=Daredevil,Leveler
+@role D
 @role A class=Healer
 A: respec question. is pac really worth it or should i go full mending | thinking about respeccing my healer, pac or mending | healer friends, sell me on pac or sell me on mending
 B: pac. a group without mez is a group that wipes on the first add | pac all day. one mez on the add and the fight stays clean | if you want to be invited to good groups, go pac
@@ -75,9 +75,9 @@ C: gl, come back and tell us which spec you picked | have fun, tell them you are
 @levels 20-45
 @scene mid_cave_shaman_night
 @role B class=Shaman
-@role C type=Leveler
+@role C
 @role D class=Warrior,Thane
-@role E type=Explorer
+@role E
 A: anyone actually leveled a cave shaman? subterranean all the way | {q} is full subterranean shaman a real thing or a joke | {q} any cave shamans out there, how is it going
 B: me. mostly solo, the dots do the work | yep, cave shaman here. i dot it, back off a bit, sit, repeat | im one. it is slow but it is a different game from heal duty
 C: why would you play a support class and not support | a shaman that wont heal is just a weird caster
@@ -106,10 +106,10 @@ E: welcome to the cave | the diseased life awaits you
 @levels 20-50
 @scene mid_skald_twist
 @role B class=Skald
-@role C type=NoLifer
+@role C
 @role D class=Berserker,Savage
-@role E type=Socialite
-@role F type=Leveler
+@role E
+@role F
 @role A class=Skald
 A: why does every group ask the skald to sit on speed the whole time | {q} skald here, am i allowed to do damage or am i just a horse | does anyone let their skald actually fight
 B: i ask myself that every night | same question, different skald lol
@@ -143,7 +143,7 @@ B: ...that is all we ever wanted
 @scene mid_thane_split
 @role B class=Thane
 @role C class=Warrior
-@role D type=NoLifer,Explorer
+@role D
 A: thane question. how much stormcalling is too much | {q} thanes, do you max stormcalling or your weapon | thinking of rolling a thane, lightning or hammer?
 B: weapon first, stormcalling enough for the good shocks | i run high storm, i love the lightning more than the hammer
 C: if you want to tank, put it in shields and weapon and let the casters cast | thane tanking is fine on small stuff, on hard pulls thats my job
@@ -173,7 +173,7 @@ B: lightning out, catch you all later | hammer up, see you
 @role B class=Warrior
 @role C class=Berserker
 @role D class=Healer,Shaman
-@role E type=Crafter
+@role E
 A: shout out to warriors, the most underrated class in midgard | can we talk about how nobody appreciates warriors | {q} why does everyone roll zerker when warriors are right there
 B: thank you. finally | someone finally said it
 C: warriors are great. someone has to stand there while i do the damage | love warriors, they hold the mob still so i can hit it
@@ -203,7 +203,7 @@ B: :)
 @scene mid_zerk_savage_feud
 @role B class=Berserker
 @role C class=Savage
-@role D type=NoLifer,Daredevil
+@role D
 A: zerkers vs savages, who wins a duel in the end | serious one, savage or berserker for rvr | {q} if you could only bring one, zerker or savage
 B: zerker. berserk style hits harder than anything a savage swings | berserker. two axes, berserk, done
 C: savage. hand to hand is fast and the self buffs make us a different class | savage, easy. the buffs make me faster than you and i hit just as hard
@@ -236,7 +236,7 @@ B: zerker. forever
 @scene mid_savage_newbie
 @role B class=Savage
 @role C class=Healer,Shaman
-@role D type=Socialite
+@role D
 @role A class=Savage
 A: new savage here, why do my buffs keep eating my health | {q} just started a savage and i keep dying before the fight even starts | savage question, are the buffs supposed to hurt this much
 B: welcome. the savagery buffs cost health, that is the price | savagery buffs are paid in health. yes really
@@ -266,9 +266,9 @@ B: gl out there!
 @levels 25-50
 @scene mid_hunter_range
 @role B class=Hunter
-@role C type=Daredevil
+@role C
 @role D class=Runemaster,Spiritmaster
-@role E type=NoLifer
+@role E
 A: got shot to death by an albion scout from somewhere i couldnt even see | {q} is it just me or are enemy archers hitting from across the zone | three arrows and im dead, never saw the guy
 B: welcome to how they feel about us | hunters do the same to them, for what it is worth
 C: their scouts sit on hills and shoot people who are just traveling | scouts on the hill outside every keep, every night
@@ -300,7 +300,7 @@ C: bring a friend next time | find a group, seriously
 @scene mid_sb_two_axes
 @role B class=Shadowblade
 @role C class=Shadowblade
-@role D type=Socialite,Leveler
+@role D
 A: shadowblades, left axe or a big two hander | {q} sb question, two hander or left axe | planning a shadowblade alt, two handed or dual axes
 B: left axe. more swings, more poison on the target | dual axes. envenom on two weapons is twice the fun
 C: two hander. the opener from stealth hits like a truck | two handed every time, the first hit from stealth decides the fight
@@ -332,8 +332,8 @@ C: deal | fair enough
 @role B class=Runemaster
 @role C class=Spiritmaster
 @role D class=Bonedancer
-@role E type=Leveler
-@role F type=Socialite
+@role E
+@role F
 A: rolling a caster, runemaster, spiritmaster or bonedancer? | {q} which of the three midgard casters should i roll | rm, sm or bd for a first caster
 B: runemaster. runecarving nukes, groups always want damage | rm, every group needs a nuker
 C: spiritmaster. the pet tanks while i cast, solo is easy | sm, my spirit pet does half my work
@@ -365,8 +365,8 @@ D: welcome to the army | told you so
 @levels 30-50
 @scene mid_bone_lag
 @role B class=Bonedancer
-@role C type=NoLifer
-@role D type=Daredevil
+@role C
+@role D
 A: is it just me or does every keep fight lag out lately | {q} anyone else freeze at keep fights lately | the last siege was a slideshow for me
 C: three bonedancers with full armies on the wall, that will do it | count the skeletons, that was the lag | every bd in the realm showed up with pets, of course it lagged
 B: hey, we bring damage | the army is the class, i cant leave it home
@@ -393,10 +393,10 @@ B: army up, lets go | bones, wake up, we are going in
 @topic route_mularn_up
 @levels 1-25
 @scene mid_route_mentor
-@role B type=NoLifer,Leveler
-@role C type=Explorer
-@role D type=Socialite
-@role E type=Leveler
+@role B
+@role C
+@role D
+@role E
 @role A levels=1-9
 A: first character ever, where do i go after the vale of mularn | {q} new to the game, what comes after mularn | still single digits, kind of lost, where next
 B: myrkwood forest next, then nisses lair once you have a group | head to myrkwood around 10, then nisses lair in your teens
@@ -425,10 +425,10 @@ A: ty everyone :) | thanks, really appreciate it
 @topic aegir_or_classic
 @levels 35-50
 @scene mid_aegir_vs_home
-@role B type=Explorer
-@role C type=Leveler
-@role D type=NoLifer
-@role E type=Crafter
+@role B
+@role C
+@role D
+@role E
 @role A levels=35-41
 A: late 30s here, aegir or stay home for the 40s | {q} is aegir worth it for the 40s or stick to the classic zones | trying aegir for the first time, good idea?
 B: aegir. gripklosa and delling crater are full of xp and nobody is there | go aegir, new zones, empty camps
@@ -457,9 +457,9 @@ B: say hi to the griffons | watch out for the griffon gliders
 @topic nisse_lair_group
 @levels 8-20
 @scene mid_nisse_lair
-@role B type=Leveler
-@role C type=Explorer
-@role D type=Daredevil
+@role B
+@role C
+@role D
 A: anyone at nisses lair? looking for a group | {q} lfg nisses lair, level {level} | heading to nisses lair, is anyone there
 B: we are at the entrance, 4 of us, need a healer more than anything | i have a group at nisses, we need heals
 A: im a {class}, will that work?
@@ -487,10 +487,10 @@ A: here. inv pls | at the door now
 @levels 1-50
 @needs !day
 @scene mid_town_life
-@role B type=Socialite
-@role C type=Crafter
-@role D type=Explorer
-@role E type=Leveler
+@role B
+@role C
+@role D
+@role E
 A: jordheim is so empty tonight | {q} anyone else in jordheim? feels like a ghost town | quiet night in jordheim
 B: everyone is in the frontier or asleep | half the realm is in the frontier, the other half in bed
 C: im here, standing at the forge like always | im in jordheim crafting, as usual
@@ -518,11 +518,11 @@ A: ill keep you company for a bit | im still here for a while
 @topic keep_defense_bledmeer
 @levels 35-50
 @scene mid_bledmeer_call
-@role B type=NoLifer
-@role C type=Daredevil
+@role B
+@role C
 @role D class=Healer
 @role E class=Skald
-@role F type=Leveler
+@role F
 A: {q} why does it always take us forever to answer a keep call | {q} when a keep starts flashing, do you actually drop what you are doing | {q} real question, who actually answers keep calls
 B: depends how many they bring | depends on the numbers, honestly
 A: say one group of hibs with a ram | eight hibs and a ram, the usual
@@ -554,10 +554,10 @@ D: hold. fix the doors first | hold, we need the doors repaired
 @topic relic_castles_watch
 @levels 40-50
 @scene mid_relic_watch
-@role B type=NoLifer
-@role C type=Socialite
-@role D type=Daredevil
-@role E type=Crafter
+@role B
+@role C
+@role D
+@role E
 A: who is watching mjollner faste tonight | {q} anyone guarding our relics or are we trusting the guards | quick check, is anyone at grallarhorn faste right now
 B: nobody, as usual. everyone thinks the guards will hold | nobody. the guards are on their own
 C: the guards wont hold against a real raid | if a forty man raid shows up, guards are a speed bump
@@ -585,11 +585,11 @@ B: well see how long this lasts | i give it a week
 @topic dragon_raid_planning
 @levels 45-50
 @scene mid_dragon_raid
-@role B type=Daredevil
+@role B
 @role C class=Healer,Shaman
-@role D type=NoLifer
-@role E type=Socialite
-@role F type=Leveler
+@role D
+@role E
+@role F
 A: dragon raid on gjalpinulva tonight, who is in | {q} we are doing gjalpinulva later, need bodies | raid on the dragon tonight, all 45+ welcome
 B: me. never killed her yet | im in, first time for me
 C: healers needed i assume | how many healers do you have
@@ -619,9 +619,9 @@ A: invites going out, see you all there | sending invites now
 @topic iarnvidiur_lair
 @levels 45-50
 @scene mid_iarn_lair
-@role B type=Explorer
-@role C type=Daredevil
-@role D type=Leveler
+@role B
+@role C
+@role D
 A: has anyone been deep in iarnvidiurs lair | {q} iarnvidiurs lair, worth it or a waste of a night | thinking of trying the lair in aegir, anyone done it
 B: been to the entrance. the redcaps nearly ended me | i saw the first rooms. redcap davin hit like a hammer
 C: we tried the big guy himself once | we pulled iarnvidiur once with two groups
@@ -648,10 +648,10 @@ D: fine. but if we wipe im going back to spindel | fine, but im bringing my spin
 @topic darkness_falls_open
 @levels 30-50
 @scene mid_df_access
-@role B type=NoLifer
-@role C type=Leveler
-@role D type=Daredevil
-@role E type=Crafter
+@role B
+@role C
+@role D
+@role E
 A: do we even have df right now? | {q} who has darkness falls tonight | is df open for us or did we lose it
 B: no idea, it changes hands with the keeps | depends on the keeps, they change all day
 C: and when we lose it, there goes my xp plan for the night | whenever it closes, there goes my leveling
@@ -679,10 +679,10 @@ E: ill repair whatever we take | i can patch doors after
 @topic midgard_zerg_jokes
 @levels 30-50
 @scene mid_zerg_pride
-@role B type=NoLifer
-@role C type=Daredevil
-@role D type=Socialite
-@role E type=Explorer
+@role B
+@role C
+@role D
+@role E
 A: an alb in emain just told me midgard only wins by zerging | {q} heard an alb say we are nothing but a zerg | apparently we are the zerg realm, according to the albs
 B: we win because we show up. thats not a zerg, thats attendance | showing up is a skill
 C: we zerg because the zerg works | i mean we do zerg. we zerg very well
@@ -708,10 +708,10 @@ A: ok next time an alb says zerg im just going to say thank you | next time i he
 @topic guild_recruit_talk
 @levels 15-50
 @scene mid_guild_hunt
-@role B type=Socialite
-@role C type=NoLifer
-@role D type=Leveler
-@role E type=Crafter
+@role B
+@role C
+@role D
+@role E
 @role A levels=15-36
 A: looking for a guild, casual, not too big | {q} any small guilds recruiting? i just want people to talk to | guildless and lonely, anyone recruiting
 B: were small, mostly adults with jobs, we level together on weekends | small family guild here, we group when people are on
@@ -737,9 +737,9 @@ A: sending now | tell sent
 @topic jordheim_crafting
 @levels 15-50
 @scene mid_jordheim_forge
-@role B type=Crafter
-@role C type=Crafter
-@role D type=Leveler
+@role B
+@role C
+@role D
 A: armorcraft or weaponcraft, which one makes more money in jordheim | {q} crafters, which craft pays best | thinking about crafting, which line actually makes money
 B: armorcraft. everyone needs a full suit, and every few levels | armor sells, five pieces every few levels
 C: weaponcraft. one weapon, but they pay more for a good one | weapons, people pay a lot for a masterpiece axe
@@ -767,11 +767,11 @@ C: and dont quit in the middle. everyone quits in the middle | dont stop halfway
 @levels 20-50
 @needs night
 @scene mid_late_tales
-@role B type=Explorer
-@role C type=Daredevil
-@role D type=Socialite
-@role E type=Leveler
-@role F type=*
+@role B
+@role C
+@role D
+@role E
+@role F
 A: 3am in midgard, story time. worst death you ever had | {q} anyone awake? tell me your best death story | late night, slow camp. best wipe story, go
 C: fell off a cliff in raumarik and landed in a mob camp | i once jumped off a ledge in malmohus to escape and landed in a drakulv camp
 B: i got lost in muspelheim and walked straight into a lava lizard | i followed a ghost light in myrkwood into a pond full of mobs once

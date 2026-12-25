@@ -4,7 +4,6 @@
 # ---------------- Any capital ----------------
 @kind ambient
 @topic capital
-@who *
 @needs in_capital
 {capital} is busy tonight
 trainer at last, three levels of points to spend
@@ -31,10 +30,8 @@ where is the armor merchant in here?
 how much do merchants pay for {item}?
 @invites ask_opinion
 bind here or out near the camp, what do you think?
-@who Crafter
 @invites chat
 back at the forge, my favorite part of the day
-@who Leveler
 @invites complaint
 every minute in town is a minute not leveling
 
@@ -42,7 +39,6 @@ every minute in town is a minute not leveling
 @kind ambient
 @topic capital
 @realm alb
-@who *
 @needs in_capital
 @needs in_capital, at:camelot
 camelot market is louder than a keep siege
@@ -58,7 +54,6 @@ camelot guards look at me like i stole something
 @kind ambient
 @topic capital
 @realm mid
-@who *
 @needs in_capital
 @needs in_capital, at:jordheim
 jordheim is cold even indoors, how do the trolls stand it
@@ -74,7 +69,6 @@ the kobold merchants in jordheim drive a hard bargain
 @kind ambient
 @topic capital
 @realm hib
-@who *
 @needs in_capital
 @needs in_capital, at:tir na nog
 tir na nog is so green i keep walking past the merchants

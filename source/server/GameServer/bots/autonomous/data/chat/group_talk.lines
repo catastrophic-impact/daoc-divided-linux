@@ -7,7 +7,6 @@
 # ---------------- In the player's group (/group) ----------------
 @kind group
 @topic group
-@who *
 # Hunting talk: not in a capital (live test 2026-10-18: "oom, give me a minute" in Camelot).
 @needs in_player_group,!in_capital
 nice pull, smooth as anything
@@ -87,7 +86,6 @@ i should be asleep but this group is too good
 # ---------------- A bot group talking among itself (/say) ----------------
 @kind group
 @topic group
-@who *
 @needs in_group,!in_player_group
 who wants to pull next?
 nice one, that went smooth

@@ -56,7 +56,7 @@ Find them with `grep -rn "daoc-divided-linux:" source`. Everything else we added
 | `AutonomousBotQuests.cs` | `bot_quests` defaults to OFF (bots do not quest; the code stays, gated) |
 | `ConsoleStart.cs`, `CoreServer.csproj`, `DOLLinux.sln` | admin host and Linux build |
 | `AutonomousBotGoalPolicy.cs` | exposes `FilePath` and adds `Apply()` for the admin goals editor |
-| `AutonomousBotSchedule.cs` | "no players, no bots" (`BotPresence`) and level-of-detail bots (`BotLod`: `Active`, `Pulse`, `WantsOnline`) |
+| `governor/BotOnline.cs` (was upstream `AutonomousBotSchedule.cs`; schedules, breaks and rage quits removed) | "no players, no bots" (`BotPresence`) and level-of-detail bots (`BotLod`: `Active`, `Pulse`, `WantsOnline`) |
 | `CharacterCreateRequestHandler.cs` | one call before the character is saved: `BotNameRelease.Release` retires and deletes a bot with that name |
 | `BotRecycle.cs` (new, ours) | level recycling of sleeping level 50 bots (`bot_recycle_*`), no upstream file touched |
 | `invite.cs` | a 5-line hook before the by-target branch: `BotLod.TryWakeForInvite` (wakes a sleeping bot beside the player, then invites) |
@@ -68,7 +68,7 @@ Find them with `grep -rn "daoc-divided-linux:" source`. Everything else we added
 Upstream's Windows launcher applies `runtime/client-patch.json` to a copy of the player's client (`ModernClientSetup.cs`). We ship the
 same JSON from the release zip (`tools/fetch-divided-release.py` caches it, `build-release.sh` copies it to `tools/`) and apply it in
 place with `tui/client_patch.py`. The JSON is the release's, so it follows every sync for free; what can break is the code that reads it:
-- after a sync, compare `source/tools/OfflineDaoc.Launcher/ModernClientSetup.cs` (upstream's, also `make_client_patch.py`) with
+- after a sync, compare `source/tools/OfflineDaoc.Launcher/ModernClientSetup.cs` (in upstream's repo only, not here; also `make_client_patch.py`) with
   `tui/client_patch.py`: new entry kinds, a new `Format`, or changes to the MPAK handling or `Adapt`. `client_patch.load` refuses a Format other than 1.
 - re-run `tui/test_client_patch.py <client folder>` and `tui/test_tui_client.py <client folder>` (read-only on the client).
 - the class-slot patch (`classslots/patch_class_slots.py`) is also inside the JSON now; the old two-file path is only a fallback.

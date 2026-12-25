@@ -14,7 +14,7 @@ namespace DOL.GS.Tests
     /// <summary>
     /// 1.2 polish of the playful features (owner, 2026-11-15): the jokes from after October 2003 are cut, Trials of Atlantis
     /// and Catacombs are rumours only, Caledonia's quests follow its 30-34 bracket, and the rough edges the inventory found
-    /// (a raid named for its boss, holidays, roleplayer words, the GM's Leeroy "now", /lstest list, "tonight" at any hour).
+    /// (a raid named for its boss, holidays, the GM's Leeroy "now", /lstest list, "tonight" at any hour).
     /// Tests only: none of this has been seen on the owner's PC.
     /// </summary>
     [TestFixture, NonParallelizable]
@@ -134,11 +134,10 @@ namespace DOL.GS.Tests
         public void RaidNewsNeverSaysTheBossTwice(string raid, string boss)
         {
             var slots = new Dictionary<string, string> { ["raid"] = raid, ["boss"] = boss };
-            var speaker = new VC.Speaker(11, "Teller", eRealm.Albion, "Cleric", 50, BotPersonalityType.Socialite,
-                new HashSet<string> { "raid_won_recent", "raid_wiped_recent", "knows_player" });
+            var speaker = new VC.Speaker(11, "Teller", eRealm.Albion, "Cleric", 50, new HashSet<string> { "raid_won_recent", "raid_wiped_recent", "knows_player" });
             var random = new Random(5);
             int said = 0;
-            foreach ((string kind, string topic) in new[] { ("news", "raid_won"), ("news", "raid_wiped"), ("tell", "news_tell") })
+            foreach ((string kind, string topic) in new[] { ("news", "raid_won"), ("news", "raid_wiped") })
                 for (int i = 0; i < 150; i++)
                 {
                     var request = new VC.Request(kind, speaker, new Dictionary<string, string> { ["player"] = "Friend" }, null, DateTime.UtcNow, random)
@@ -147,13 +146,13 @@ namespace DOL.GS.Tests
                         NeedSlots = new Dictionary<string, IReadOnlyDictionary<string, string>> { ["raid_won_recent"] = slots, ["raid_wiped_recent"] = slots },
                         Filter = line => line.Text.Contains("{boss}") || line.Text.Contains("{raid}"),
                     };
-                    request = request with { Slots = kind == "news" ? slots : request.Slots };
+                    request = request with { Slots = slots };
                     if (!Corpus.TryPick(request, out VC.Picked picked))
                         continue;
                     said++;
                     Assert.That(Regex.Matches(picked.Text, Regex.Escape(boss), RegexOptions.IgnoreCase).Count, Is.LessThanOrEqualTo(1), picked.Text);
                 }
-            Assert.That(said, Is.GreaterThan(300), "the lines that name one of them are still said");
+            Assert.That(said, Is.GreaterThan(150), "the lines that name one of them are still said");
         }
 
         // ---- holidays ----
@@ -202,31 +201,6 @@ namespace DOL.GS.Tests
             Assert.That(AutonomousHolidays.Flags(date), Is.EquivalentTo(new[] { "holiday", "holiday_aprilfools", "holiday_today" }));
         }
 
-        // ---- roleplayer words ----
-
-        [TestCase("see ya", "see thee")]
-        [TestCase("see you later", "see thee later")]
-        [TestCase("ur welcome", "thou art welcome")]
-        [TestCase("your welcome", "thou art welcome")]
-        [TestCase("ur right", "thou art right")]
-        [TestCase("can u heal", "canst thou heal")]
-        [TestCase("could you buff me", "couldst thou buff me")]
-        [TestCase("no one is here", "none is here")]
-        [TestCase("i have no gold", "i have no coin")]
-        [TestCase("no, not yet", "nay, not yet")]
-        [TestCase("no idea, sorry", "i know not, forgive me")]
-        [TestCase("no problem", "'tis no trouble")]
-        [TestCase("you go first", "thou go first")]
-        [TestCase("ya, sounds good", "aye, sounds good")]
-        [TestCase("nice, your armor is shiny", "nice, thine armor is shiny")]
-        [TestCase("ur sword is nice", "thy sword is nice")]
-        [TestCase("thank you, are you ok?", "my thanks, art thou very well?")]
-        [TestCase("lol no", "*chuckles* nay")]
-        [TestCase("thanks u", "my thanks thee")]
-        public void RoleplayerWordsAreReadByTheirPlace(string line, string olde) =>
-            Assert.That(AutonomousRoleplayers.Speak(line, new Random(1)).Split(new[] { ", forsooth", ", m'lord", " *bows*", ", huzzah!", ", by my troth", ", verily", " *tips hat*" },
-                StringSplitOptions.None)[0].TrimEnd('?', '.', '!', ' '), Is.EqualTo(olde.TrimEnd('?', '.', '!', ' ')));
-
         // ---- the GM's Leeroy "now" lapses ----
 
 
@@ -236,7 +210,7 @@ namespace DOL.GS.Tests
         public void LsTestListNamesEveryPart()
         {
             string all = string.Join("\n", LivingServerTestCommandHandler.ListLines());
-            foreach (string part in new[] { "voices", "debates", "tells", "memory", "roleplayers", "rumours",
+            foreach (string part in new[] { "voices", "debates", "tells", "rumours",
                          "tales", "tale raids", "atmosphere lines", "cosmetics", "holidays" })
                 Assert.That(all, Does.Contain(part + " "), part);
         }
@@ -244,13 +218,10 @@ namespace DOL.GS.Tests
         // ---- "tonight" at any hour ----
 
         [Test]
-        public void TheRaidRumourAndTheKeepTellFitAnyHour()
+        public void TheRaidRumourFitsAnyHour()
         {
             Assert.That(AutonomousTales.RaidRumours, Has.None.Contain("tonight"));
             Assert.That(AutonomousTales.RaidRumours, Has.All.Contain("{boss}"));
-            VC.Line[] keepFell = Corpus.Lines.Where(line => line.Kind == "tell" && line.Text.Contains("{keep} fell")).ToArray();
-            Assert.That(keepFell, Is.Not.Empty);
-            Assert.That(keepFell.Select(line => line.Text), Has.None.Contain("tonight"));
         }
     }
 }

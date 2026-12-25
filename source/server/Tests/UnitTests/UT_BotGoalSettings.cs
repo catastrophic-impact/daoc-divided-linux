@@ -48,11 +48,6 @@ public class UT_BotGoalSettings
             var record = new OfflineWorldBotRecord { Level = level, ObjectiveRvrEligibleUtc = AutonomousObjectiveAssignments.PveCompletionRequired };
             Assert.That(AutonomousObjectiveAssignments.IsRvrEligible(record, DateTime.UtcNow), Is.EqualTo(rvr > 0));
         }
-        foreach (bool fifty in new[] { false, true })
-        {
-            var allocation = AutonomousObjectiveAssignments.TargetForPopulation(101, fifty);
-            Assert.That(allocation, Is.EqualTo(new AutonomousObjectiveAssignments.Allocation(solo > 0 ? 101 : 0, group > 0 ? 101 : 0, rvr > 0 ? 101 : 0)));
-        }
     }
 
     [TestCase(0, 25, 75)] [TestCase(25, 0, 75)] [TestCase(25, 75, 0)]
@@ -112,13 +107,8 @@ public class UT_BotGoalSettings
         {
             (BotGoalSettings.Defaults with { Levels1To19 = weights }).Save(PathName, () => true);
             AutonomousBotGoalPolicy.Initialize(_directory);
-            for (int count = 1; count < 100; count++)
-            {
-                var target = AutonomousObjectiveAssignments.TargetForLowLevelPopulation(count);
-                Assert.That(target.RvR, Is.Zero);
-                Assert.That(target.SoloPve + target.GroupPve, Is.EqualTo(count));
-                Assert.That(AutonomousBotGoalPolicy.Choose(19), Is.Not.EqualTo(eAutonomousObjectiveKind.RvR));
-            }
+            for (int seed = 0; seed < 300; seed++)
+                Assert.That(AutonomousBotGoalPolicy.Choose(19, new Random(seed)), Is.Not.EqualTo(eAutonomousObjectiveKind.RvR));
         }
     }
 

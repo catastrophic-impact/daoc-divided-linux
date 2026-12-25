@@ -10,9 +10,9 @@
 @scene alb_cleric_three_ways
 @role B class=Cleric
 @role C class=Armsman,Paladin,Mercenary
-@role D type=Leveler
-@role E type=NoLifer
-@role F type=*
+@role D
+@role E
+@role F
 @role A class=Cleric
 A: {q} respecced my cleric to smite last night and my guild acts like i kicked a dog | {q} went smite on my cleric and now nobody in guild will group me | {q} my guild found out i went smite and the reaction was not kind
 B: smite cleric here, welcome to the club. we have jackets | smite is fine, ignore them. you can actually kill things now | as a fellow smite cleric, the looks never stop, you get used to it
@@ -46,8 +46,8 @@ A: omw, smite and all | sending a tell, be nice to me
 @scene alb_friar_stick_or_heals
 @role B class=Friar
 @role C class=Friar,Cleric
-@role D type=Socialite
-@role E type=Daredevil
+@role D
+@role E
 A: are friars healers that hit things or fighters that heal? | friar question, healer with a staff or fighter with heals? | so what is a friar actually for in a group
 B: staff friar here. i am a fighter in a robe and proud of it | i spec staff. i am the robed brawler, the heals are a bonus
 C: rejuv friar here, i am the healer and the staff is for decoration | i went rejuv and the staff mostly leans against a tree
@@ -80,7 +80,7 @@ D: a friar statue holding a staff and a heal potion | holding a staff in one han
 @scene alb_armsman_three_weapons
 @role B class=Armsman
 @role C class=Armsman
-@role D type=NoLifer
+@role D
 @role E class=Cleric,Friar
 A: armsmen, settle something for me. polearm, two hander or crossbow? | {q} rolling an armsman alt, which weapon line actually matters | polearm or two handed, and is crossbow worth any points at all
 B: polearm. the reach, the positional styles, it feels like what an armsman should be | polearm all day, nothing says albion like a halberd
@@ -113,8 +113,8 @@ A: ...i will think about it while i level | ok i will just flip a coin at the tr
 @scene alb_paladin_twisting
 @role B class=Paladin
 @role C class=Minstrel
-@role D type=Leveler
-@role E type=Socialite
+@role D
+@role E
 A: paladins, how many chants do you actually keep going at once | {q} how do paladins juggle chants without going crazy | is chant twisting on a paladin worth learning or just a show off thing
 B: one steady, and i twist more in between swings | depends on the fight. endurance always, then i weave in the heal and the damage
 C: minstrel here, welcome to the twisting club, we have headaches | twisting is a full time job, ask any minstrel
@@ -144,7 +144,7 @@ C: a very organized parade | the loudest parade in camelot
 @role B class=Mercenary
 @role C class=Reaver
 @role D class=Armsman
-@role E type=Explorer
+@role E
 A: rolling a new fighter tonight. merc, reaver or armsman, sell me | which melee should a new alb try, merc reaver or arms
 B: merc. two weapons, evade, everything happens fast | mercenary, dual wield is the most fun you will have hitting things
 C: reaver. a flail, soulrending, and enemies who never know what hit them | reaver, the shrouded isles class with the strangest tricks
@@ -176,7 +176,7 @@ B: still should have been merc
 @scene alb_scout_complaints
 @role B class=Scout
 @role C class=Armsman,Mercenary,Paladin
-@role D type=NoLifer
+@role D
 @role E class=Wizard,Sorcerer,Cabalist
 A: the mids on the boards are crying about scouts again | read another thread tonight, every hib on there wants scouts nerfed | {q} the other realms have a new favorite complaint and it is our scouts
 B: let them cry. the bow is the only thing i have | they cry because we are the only thing that hits them before they reach the wall
@@ -206,8 +206,8 @@ A: go on, i will catch up after this sit | heading out too, someone tell the mer
 @scene alb_infil_hunt
 @role B class=Infiltrator
 @role C class=Infiltrator,Scout
-@role D type=Leveler
-@role E type=Daredevil
+@role D
+@role E
 A: who is going infil hunting in the frontier tonight, any takers | {q} any infiltrators up for a stealth hunt in Forest Sauvage tonight
 B: i am in. last night in Snowdonia was a feast | count me in, i had a great run in Snowdonia last night
 C: careful, their shadowblades love hunting other stealthers | heads up, their nightshades go looking for infils on purpose
@@ -239,8 +239,8 @@ A: have fun out there, and stealth up before you leave the gate
 @scene alb_minstrel_horse
 @role B class=Minstrel
 @role C class=Sorcerer
-@role D type=Socialite
-@role E type=Leveler
+@role D
+@role E
 @role A class=Minstrel
 A: is it just me or does every group invite open with "u have speed?" | {q} anyone else play a minstrel and feel like a horse with a lute
 B: every single invite. speed first, everything else second | i got invited, then asked to sing, then asked to sing faster
@@ -273,7 +273,7 @@ B: and then ask for speed | you say that, but you would still ask for speed
 @role B class=Wizard
 @role C class=Wizard
 @role D class=Wizard,Theurgist
-@role E type=NoLifer
+@role E
 A: wizards, earth, cold or fire, which line are you running? | {q} rolling a wizard alt, which line do i dump points into | earth cold or fire, and dont tell me it does not matter
 B: fire. it is the biggest number on the screen and that is all i want | fire, because when it lands everyone notices
 C: cold. the steady choice, less flashy but i rarely regret it | cold. less noise, more consistency
@@ -306,7 +306,7 @@ A: ill sleep on it lol
 @scene alb_theurg_pets
 @role B class=Theurgist
 @role C class=Cleric,Friar
-@role D type=Leveler
+@role D
 @role E class=Armsman,Paladin
 A: theurg question, do your pets ever stop running off and pulling the whole room | {q} how do theurgists keep their pets from wandering into extra mobs
 B: they do not. that is part of the charm | short answer no. long answer also no
@@ -339,7 +339,7 @@ A: lol ok everyone get back to fighting
 @role C class=Wizard
 @role D class=Armsman,Mercenary,Reaver
 @role E class=Cleric
-@role F type=Socialite
+@role F
 A: who broke the mez in my group last night. i want names | {q} somebody tell me why my mez broke three times in one pull
 B: as the sorc in that group, i am also asking | i mezzed that pull. i would also like a name
 C: it was not me. probably | i used a single target spell, i think
@@ -373,8 +373,8 @@ B: i will believe that when a pull ends without fire
 @scene alb_cabalist_slow
 @role B class=Cabalist
 @role C class=Cabalist
-@role D type=Explorer
-@role E type=Crafter
+@role D
+@role E
 A: cabalists, why does everyone call you the slow class | {q} is cabalist as slow as people say
 B: because we are. dots tick, the simulacrum hits, and we wait | slow and steady. dot, dot, pet, wait
 C: slow is a feature, nothing gets away from a dot | slow kills are still kills. ask anything that ran from my dots
@@ -405,8 +405,8 @@ A: ok rolling one. ill name the copy after my cat
 @scene alb_necro_explained
 @role B class=Necromancer
 @role C class=Cleric
-@role D type=Socialite
-@role E type=Leveler
+@role D
+@role E
 A: grouped with a necro tonight and i still do not understand what happened | {q} can someone explain necromancers to me, our healer got so confused
 B: necro here, ask away, we are used to it | ask me, i am the pet. or the shade. depends when you ask
 A: our cleric tried to heal him and the heal went to the pet | the heals kept landing on the pet instead of the robe guy
@@ -437,10 +437,10 @@ D: necromancers, the only class with a user manual
 @topic alb_newbie_route
 @levels 1-24
 @scene alb_newbie_mentored
-@role B type=Leveler
-@role C type=Explorer
-@role D type=Socialite
-@role E type=NoLifer
+@role B
+@role C
+@role D
+@role E
 @role A levels=1-9
 A: first character ever, just left Cotswold. where should i go next | {q} brand new, finished the Cotswold quests, what comes after | hi all, first night playing, where do people level after Cotswold
 B: welcome! Camelot Hills first, the snakes and bandits are easy xp | grats on starting. Camelot Hills next, plenty of snakes and young boars
@@ -470,10 +470,10 @@ D: good luck! shout if you need help | holler if you get stuck, someone will com
 @topic alb_30s_route
 @levels 25-45
 @scene alb_after_cornwall
-@role B type=Leveler
-@role C type=Explorer
-@role D type=Daredevil
-@role E type=NoLifer
+@role B
+@role C
+@role D
+@role E
 @role A levels=28-34
 A: outleveled Cornwall tonight. where do people go in the 30s these days | {q} done with the moor wolves in Cornwall, what is next for the low 30s | outleveled cornwall, where to now
 B: gz! Llyn Barfog is decent if you can find a group | grats. Llyn Barfog has groups most evenings
@@ -503,10 +503,10 @@ E: and this is how every route conversation ends, in a group lol | the route tal
 @topic avalon_vs_classic
 @levels 20-45
 @scene alb_avalon_or_old_zones
-@role B type=Explorer
-@role C type=Leveler
-@role D type=Crafter
-@role E type=Socialite
+@role B
+@role C
+@role D
+@role E
 A: honest opinion, is the shrouded isles leveling better than the classic zones | {q} avalon or the old zones for leveling, which do you prefer
 B: avalon. the Isle of Glass alone is worth the box | Avalon, every corner looks new. the old zones feel tired to me
 C: classic. i know every pull in Cornwall, why would i relearn everything | classic zones. i know where every spawn is, that is speed
@@ -536,10 +536,10 @@ E: we will hold you to that
 @topic camelot_housing
 @levels 10-50
 @scene alb_housewarming
-@role B type=Socialite
-@role C type=Crafter
-@role D type=NoLifer
-@role E type=Explorer
+@role B
+@role C
+@role D
+@role E
 A: finally bought a lot in Caerwent. who wants a housewarming | {q} just got my first house plot, Caerwent, come visit
 B: gz! i will bring a potted plant | grats! what does it look like?
 A: right now it is a very small cottage on a very big lawn | tiny cottage, huge lawn, no furniture
@@ -567,10 +567,10 @@ B: see you all saturday :)
 @topic keep_defense
 @levels 35-50
 @scene alb_hold_berkstead
-@role B type=NoLifer
-@role C type=Daredevil
+@role B
+@role C
 @role D class=Cleric,Friar
-@role E type=Leveler levels=30-49
+@role E levels=30-49
 @role F class=Armsman,Paladin
 A: {q} why does it feel like every night one of our keeps gets hit and nobody is home | {q} anyone else notice our keeps fall while the whole realm is leveling
 B: keeps fall all the time and half the realm never even notices | a keep flips, the claim goes with it, and nobody blinks
@@ -601,10 +601,10 @@ B: here we go | about time someone said it
 @levels 40-50
 @needs day
 @scene alb_relic_at_dawn
-@role B type=NoLifer
-@role C type=Daredevil
-@role D type=Socialite
-@role E type=Leveler
+@role B
+@role C
+@role D
+@role E
 A: {q} why do relic raids always happen at five am, who is awake for that | {q} the mids love a dawn relic raid, have you noticed
 B: they come when nobody is online to stop them | dawn raids work because every defender is asleep
 C: classic. nobody defends at five | of course they came at dawn. they always come at dawn
@@ -636,11 +636,11 @@ A: see everyone out there | albion wakes up eventually
 @topic dragon_raid
 @levels 45-50
 @scene alb_golestandt_sunday
-@role B type=NoLifer
+@role B
 @role C class=Cleric
-@role D type=Daredevil
-@role E type=Socialite
-@role F type=Crafter
+@role D
+@role E
+@role F
 A: Golestandt raid sunday, how many are we so far | {q} head count for the dragon on sunday, who is in
 B: i count thirty-one confirmed, we need more healers | around thirty so far. short on clerics as always
 C: cleric, i am in. i will bring two more from my guild | count me and two rejuv clerics from my guild
@@ -673,10 +673,10 @@ B: sunday then. log in early, buffs at the gate | sunday, gather early, we leave
 @topic darkness_falls
 @levels 30-50
 @scene alb_df_open
-@role B type=Leveler
-@role C type=NoLifer
-@role D type=Explorer levels=30-38
-@role E type=Daredevil
+@role B
+@role C
+@role D levels=30-38
+@role E
 A: {q} how do you even tell if DF is open for us | {q} anyone know how albion keeps Darkness Falls open
 B: walk to the entrance and see if it lets you in, that is the test | it opens when we hold enough keeps, go while it lasts
 C: and when it is open, thank whoever held the keeps | it stays open because someone holds the keeps all day, thank them
@@ -706,10 +706,10 @@ B: good luck, watch out for the deamhaness
 @topic guild_recruiting
 @levels 10-50
 @scene alb_guild_pitch
-@role B type=Socialite
-@role C type=NoLifer
-@role D type=Leveler
-@role E type=Crafter
+@role B
+@role C
+@role D
+@role E
 A: small family guild looking for a few more, all levels welcome | {q} our guild is recruiting, small and relaxed, all classes
 B: we are big and active and we raid the frontier every night. pst | recruiting for a big rvr guild, nightly raids, everyone welcome
 C: big guilds are machines. small guilds are friends | i have done both. small guilds are where you remember names
@@ -739,10 +739,10 @@ C: and that is how recruiting actually works. one person at a time | this is why
 @topic crafting
 @levels 20-50
 @scene alb_legendary_armorcraft
-@role B type=Crafter
-@role C type=Crafter
-@role D type=NoLifer
-@role E type=Leveler levels=20-49
+@role B
+@role C
+@role D
+@role E levels=20-49
 A: hit legendary armorcraft tonight. took months | {q} finally legendary in armorcraft, my bank account is crying
 B: gz! that is a huge grind | congrats, i remember that feeling. and that empty purse
 C: welcome to the poor house, population all of us crafters | grats. now begins the part where you try to earn it back
@@ -775,10 +775,10 @@ E: one thing at a time lol
 @levels 20-50
 @needs night
 @scene alb_three_am
-@role B type=Explorer
-@role C type=Daredevil
-@role D type=Socialite
-@role E type=Leveler
+@role B
+@role C
+@role D
+@role E
 A: 3am and still on. anyone else awake | {q} who else is up this late
 B: here. sitting in the barrows waiting for a respawn | awake and on a slow camp
 C: here. ran from a red con for twenty minutes, too wired to sleep | still up. just survived something i should not have
@@ -811,8 +811,8 @@ D: night all :)
 @topic realm_pride
 @levels 20-50
 @scene alb_realm_jokes
-@role B type=Socialite
-@role C type=NoLifer
+@role B
+@role C
 @role D class=Wizard,Sorcerer,Theurgist,Cabalist
 @role E class=Armsman,Paladin
 A: why do the mids always roll in with twice our numbers | {q} serious question, where do the mids keep finding all these people

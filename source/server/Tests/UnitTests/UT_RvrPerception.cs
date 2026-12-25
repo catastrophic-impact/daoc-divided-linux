@@ -152,35 +152,24 @@ namespace DOL.GS.Tests
         [Test]
         public void Reaction_delays_stay_between_half_a_second_and_two_seconds_at_normal()
         {
-            var types = Enum.GetValues<BotPersonalityType>();
             foreach (int level in new[] { 1, 10, 25, 40, 50, 60 })
             foreach (double roll in new[] { 0.0, 0.5, 1.0 })
-            foreach (int risk in new[] { 0, 5, 9 })
-            foreach (BotPersonalityType type in types)
-            {
-                int delay = AutonomousRvrPerception.ReactionDelayMilliseconds(level,
-                    new BotPersonality(type, new BotPersonalityTraits(5, risk, 5, 5, 5)), roll, Normal);
-                Assert.That(delay, Is.InRange(AutonomousRvrPerception.ReactionMinMilliseconds, AutonomousRvrPerception.ReactionMaxMilliseconds));
-            }
-            Assert.That(AutonomousRvrPerception.ReactionDelayMilliseconds(1, null, 0, Normal), Is.InRange(500, 2_000));
-            Assert.That(AutonomousRvrPerception.ReactionDelayMilliseconds(50, Daredevil, 1, Normal), Is.EqualTo(500));
-            Assert.That(AutonomousRvrPerception.ReactionDelayMilliseconds(1, Timid, 0, Normal), Is.EqualTo(2_000));
+                Assert.That(AutonomousRvrPerception.ReactionDelayMilliseconds(level, roll, Normal),
+                    Is.InRange(AutonomousRvrPerception.ReactionMinMilliseconds, AutonomousRvrPerception.ReactionMaxMilliseconds));
+            Assert.That(AutonomousRvrPerception.ReactionDelayMilliseconds(50, 1, Normal), Is.EqualTo(500));
+            Assert.That(AutonomousRvrPerception.ReactionDelayMilliseconds(1, 0, Normal), Is.EqualTo(2_000));
         }
 
-        private static readonly BotPersonality Daredevil = new(BotPersonalityType.Daredevil, new BotPersonalityTraits(5, 8, 5, 5, 5));
-        private static readonly BotPersonality Timid = new(BotPersonalityType.Crafter, new BotPersonalityTraits(5, 0, 5, 5, 5));
-
         [Test]
-        public void Higher_level_and_bolder_bots_react_faster_and_difficulty_scales_the_delay()
+        public void Higher_level_bots_react_faster_and_difficulty_scales_the_delay()
         {
-            int Delay(int level, BotPersonality? personality, RvrAwarenessProfile profile) =>
-                AutonomousRvrPerception.ReactionDelayMilliseconds(level, personality, 0.5, profile);
-            Assert.That(Delay(50, Timid, Normal), Is.LessThan(Delay(10, Timid, Normal)));
-            Assert.That(Delay(30, Daredevil, Normal), Is.LessThan(Delay(30, Timid, Normal)));
-            Assert.That(Delay(30, null, Easy), Is.GreaterThan(Delay(30, null, Normal)));
-            Assert.That(Delay(30, null, Veteran), Is.LessThan(Delay(30, null, Normal)));
-            Assert.That(AutonomousRvrPerception.ReactionDelayMilliseconds(50, Daredevil, 1, Veteran), Is.EqualTo(350));
-            Assert.That(AutonomousRvrPerception.ReactionDelayMilliseconds(1, Timid, 0, Easy), Is.EqualTo(2_600));
+            int Delay(int level, RvrAwarenessProfile profile) =>
+                AutonomousRvrPerception.ReactionDelayMilliseconds(level, 0.5, profile);
+            Assert.That(Delay(50, Normal), Is.LessThan(Delay(10, Normal)));
+            Assert.That(Delay(30, Easy), Is.GreaterThan(Delay(30, Normal)));
+            Assert.That(Delay(30, Veteran), Is.LessThan(Delay(30, Normal)));
+            Assert.That(AutonomousRvrPerception.ReactionDelayMilliseconds(50, 1, Veteran), Is.EqualTo(350));
+            Assert.That(AutonomousRvrPerception.ReactionDelayMilliseconds(1, 0, Easy), Is.EqualTo(2_600));
         }
 
         [Test]

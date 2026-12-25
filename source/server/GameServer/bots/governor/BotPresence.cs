@@ -18,9 +18,8 @@ namespace DOL.GS
     }
 
     /// <summary>
-    /// Tracks whether any real player is in the world. Used by AutonomousBotSchedule (Living Server), which already knows how to
-    /// log bots out safely and keep the population controller from logging them back in. Hooks elsewhere: AutonomousBotSchedule
-    /// <c>Active</c>, <c>Pulse</c> and <c>WantsOnline</c> (see UPSTREAM.md).
+    /// Tracks whether any real player is in the world. Used by <see cref="BotOnline"/>, which logs bots out
+    /// safely and keeps the population controller from logging them back in.
     /// </summary>
     public static class BotPresence
     {

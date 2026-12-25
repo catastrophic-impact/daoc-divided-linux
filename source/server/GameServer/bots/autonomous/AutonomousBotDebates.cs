@@ -25,7 +25,7 @@ public sealed class OfflineBotSceneHeardRecord : DataObject
 
 /// <summary>
 /// Debates and long threads (docs/bot-voices/DESIGN.md 3.5, part of the Living Server): the
-/// corpus's scenes play in /faction, cast from online bots of the realm by personality and class,
+/// corpus's scenes play in /faction, cast from online bots of the realm by class,
 /// one scene at a time per realm, 30-45 minutes apart, only while a real player of the realm is
 /// online, cast from bots on a town break first. Lines arrive at typing pace. A speaker who is
 /// fighting or casting is waited for (up to 45 s); one who stays busy, dies or logs off is replaced
@@ -49,7 +49,7 @@ public static class AutonomousBotDebates
     #region Pure rules (tested)
 
     /// <summary>A bot that could speak. <paramref name="InTown"/>: on a town break, so least likely to be pulled into a fight.</summary>
-    public readonly record struct Candidate(long Id, BotPersonalityType Type, string ClassName, int Level, bool InTown = false, bool RvrTask = false);
+    public readonly record struct Candidate(long Id, string ClassName, int Level, bool InTown = false, bool RvrTask = false);
 
     /// <summary>Where a cast speaker is when its line is due.</summary>
     public enum SpeakerState { Free, Busy, Gone }
@@ -100,7 +100,7 @@ public static class AutonomousBotDebates
 
     /// <summary>
     /// The rule for a beat whose role already spoke in this scene (1.1.3, live check 2026-11-08: dunce_pause_game's dunce was
-    /// Iagoys for its first line and Yno, a stand-in, for the rest, and Yno rage quit). A role keeps its bot for the whole scene
+    /// Iagoys for its first line and Yno, a stand-in, for the rest, and Yno got the ending). A role keeps its bot for the whole scene
     /// once it has spoken; it is never recast. A free one speaks; a busy one (fighting, casting, or dead in the world) is waited
     /// for up to <see cref="MaxBusyWaitMs"/> and then speaks anyway, as players typed between pulls and from the floor (the
     /// same Iagoys came back 81 s later in the live log, in a fight); one that left (logged off, out of the realm) ends the
@@ -133,19 +133,12 @@ public static class AutonomousBotDebates
     public static long AfterPlayerSpoke(long nextAt, long now) => Math.Max(nextAt, now + PlayerPauseMs);
 
     /// <summary>A player of the realm spoke in /faction: the running scene, if any, waits a moment.</summary>
-    public static void PlayerSpoke(eRealm realm) => PlayerSpoke(realm, null);
-
-    /// <summary>The same, remembering who spoke: a dunce who rage quits sends that player a parting tell.</summary>
-    public static void PlayerSpoke(eRealm realm, GamePlayer player)
+    public static void PlayerSpoke(eRealm realm)
     {
         lock (Sync)
         {
             if (Scenes.TryGetValue(realm, out Running running))
-            {
                 running.NextAt = AfterPlayerSpoke(running.NextAt, GameLoop.GameLoopTime);
-                if (player != null)
-                    running.Players.Add(player.Name);
-            }
         }
     }
 
@@ -154,12 +147,11 @@ public static class AutonomousBotDebates
     public static bool LevelFits(VC.Scene scene, int level) => level >= scene.LevelLow - LevelSlack && level <= scene.LevelHigh + LevelSlack;
 
     public static bool Fits(VC.RoleSpec spec, Candidate candidate) =>
-        spec == null || VC.TypeFits(spec.Types, candidate.Type) && VC.ClassFits(spec.Classes, candidate.ClassName) && spec.LevelFits(candidate.Level) &&
+        spec == null || VC.ClassFits(spec.Classes, candidate.ClassName) && spec.LevelFits(candidate.Level) &&
         spec.TaskFits(candidate.RvrTask);
 
     /// <summary>
-    /// Casts a scene's speaking roles from distinct candidates. A role's class requirement is kept;
-    /// its personality wish is preferred, then relaxed. Null when fewer than two people would speak
+    /// Casts a scene's speaking roles from distinct candidates. A role's class requirement is kept. Null when fewer than two people would speak
     /// or a class-bound role can't be filled.
     /// </summary>
     public static Dictionary<string, long> Cast(VC.Scene scene, IReadOnlyList<Candidate> candidates, Random random) =>
@@ -182,13 +174,10 @@ public static class AutonomousBotDebates
             .ThenBy(_ => random.Next()).ToArray();
         // Roles with requirements first, so the open roles don't take the only fitting bot.
         foreach (string role in scene.SpeakingRoles.Where(r => !cast.ContainsKey(r)).OrderByDescending(r => scene.Roles.TryGetValue(r, out var s) ?
-                     s.Classes.Length * 2 + s.Types.Length + (s.LevelLow > 1 || s.LevelHigh < 50 ? 4 : 0) + (s.Task != null ? 8 : 0) : 0))
+                     s.Classes.Length * 2 + (s.LevelLow > 1 || s.LevelHigh < 50 ? 4 : 0) + (s.Task != null ? 8 : 0) : 0))
         {
             scene.Roles.TryGetValue(role, out VC.RoleSpec spec);
             Candidate chosen = pool.FirstOrDefault(c => !used.Contains(c.Id) && Fits(spec, c));
-            if (chosen.Id == 0 && spec != null && spec.Types.Length > 0)
-                chosen = pool.FirstOrDefault(c => !used.Contains(c.Id) && VC.ClassFits(spec.Classes, c.ClassName) && spec.LevelFits(c.Level) &&
-                                                  spec.TaskFits(c.RvrTask));
             if (chosen.Id == 0)
                 return null;
             cast[role] = chosen.Id;
@@ -280,8 +269,6 @@ public static class AutonomousBotDebates
         public readonly Queue<string> Pending = new();
         /// <summary>Players answered in this scene, so one player gets at most two in-debate answers.</summary>
         public int PlayerAnswers;
-        /// <summary>Players who spoke in /faction while the scene ran.</summary>
-        public readonly HashSet<string> Players = new(StringComparer.OrdinalIgnoreCase);
     }
 
     private static readonly object Sync = new();
@@ -373,8 +360,8 @@ public static class AutonomousBotDebates
     }
 
     /// <summary>
-    /// GM test (/lstest): the realm's next /faction scene starts on the next tick, of the given topic when one is named
-    /// ("dunce"), or the due storyline episode when <paramref name="topic"/> is null and one is due. False with the reason
+    /// GM test (/lstest): the realm's next /faction scene starts on the next tick, of the given topic when one is named,
+    /// or the due storyline episode when <paramref name="topic"/> is null and one is due. False with the reason
     /// when a scene is already running.
     /// </summary>
     public static bool StartSoon(eRealm realm, string topic, out string why)
@@ -399,13 +386,6 @@ public static class AutonomousBotDebates
     private static readonly ConcurrentDictionary<eRealm, HashSet<string>> Heard = new();
     private static Timer _timer;
     private static int _posted;
-
-    /// <summary>The topic of the debate playing in a realm's /faction now ("housing"), or null (AutonomousChatRecall).</summary>
-    public static string RunningTopic(eRealm realm)
-    {
-        lock (Sync)
-            return Scenes.TryGetValue(realm, out Running running) ? running.Scene?.Topic : null;
-    }
 
     public static bool IsRunning(eRealm realm)
     {
@@ -477,7 +457,7 @@ public static class AutonomousBotDebates
         bot.Realm == realm && bot.IsAlive && bot.ObjectState == GameObject.eObjectState.Active && bot.DatabaseID > 0;
 
     private static Candidate CandidateOf(GameBot bot) =>
-        new(bot.DatabaseID, AutonomousBotPersonality.For(bot).Type, bot.CharacterClass?.Name ?? bot.ClassName ?? string.Empty, bot.Level,
+        new(bot.DatabaseID, bot.CharacterClass?.Name ?? bot.ClassName ?? string.Empty, bot.Level,
             bot.PersistentRecord?.ObjectivePhase == AutonomousWorldBotController.TownIdlePhase,
             AutonomousObjectiveAssignments.Is(bot, eAutonomousObjectiveKind.RvR));
 
@@ -799,7 +779,7 @@ public static class AutonomousBotDebates
             string line = pieces[0];
             // 1.1.3: a beat waits for room under /faction's ceiling. The scene owns the channel while it plays (every other line
             // but an event or one to the player yields to it, BroadcastFactionAsWritten), so room comes within seconds; the cut
-            // after two minutes is a safety net, and a dunce who already spoke still rage quits then.
+            // after two minutes is a safety net.
             switch (DecideRoom(AutonomousBotChatCoordinator.FactionRoom(realm), running.RoomWaits))
             {
                 case RoomDecision.Wait:
@@ -809,8 +789,6 @@ public static class AutonomousBotDebates
                     running.NextAt = now + RoomRetryMs;
                     return;
                 case RoomDecision.Cut:
-                    if (ExitOnCut(running.Scene.Exit, running.Said.Select(said => said.Role)))
-                        PlayExit(realm, running);
                     End(realm, "no room in /faction");
                     return;
             }
@@ -832,7 +810,6 @@ public static class AutonomousBotDebates
             running.NextAt = now + (running.Pending.Count > 0 ? ContinuationDelayMs(running.Pending.Peek()) : BeatDelayMs(NextText(running)));
             return;
         }
-        PlayExit(realm, running);
         End(realm, "finished");
     }
 
@@ -841,33 +818,6 @@ public static class AutonomousBotDebates
 
     /// <summary>The room decision for a beat, pure: speak when there is room, wait up to <see cref="MaxRoomWaits"/> times, then cut.</summary>
     public static RoomDecision DecideRoom(bool room, int roomWaits) => room ? RoomDecision.Speak : roomWaits < MaxRoomWaits ? RoomDecision.Wait : RoomDecision.Cut;
-
-    /// <summary>Whether a scene cut short still plays its exit: it has one ("@exit A") and that role already spoke. Pure.</summary>
-    public static bool ExitOnCut(string exitRole, IEnumerable<string> rolesSaid) =>
-        !string.IsNullOrEmpty(exitRole) && rolesSaid != null && rolesSaid.Contains(exitRole, StringComparer.Ordinal);
-
-    /// <summary>The scene's exit: the dunce who rage quits ("@exit A") sends a player who joined in a parting tell and logs off.</summary>
-    private static void PlayExit(eRealm realm, Running running)
-    {
-        // The dunce who rage quits ("@exit A") logs off once the pile-on is over.
-        if (!string.IsNullOrEmpty(running.Scene.Exit) && running.Cast.TryGetValue(running.Scene.Exit, out long quitter) &&
-            AutonomousBotRegistry.TryGet(quitter, out GameBot dunce))
-        {
-            // A player who joined in (or laughed) gets the dunce's parting tell before it logs off.
-            GamePlayer witness = null;
-            lock (Sync)
-                foreach (string name in running.Players)
-                {
-                    witness = ClientService.Instance.GetPlayerByExactName(name);
-                    if (witness != null && witness.Realm == realm)
-                        break;
-                    witness = null;
-                }
-            if (witness != null && AutonomousBotVoices.TryEventLine(dunce, "session", out string parting, "ragequit_tell", noRepeat: false))
-                AutonomousLivingServer.Tell(dunce, witness, parting, "none");
-            AutonomousBotSchedule.RageQuit(dunce, Random.Shared);
-        }
-    }
 
     #region A player joins in
 

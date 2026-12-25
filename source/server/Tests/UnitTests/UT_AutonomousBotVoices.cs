@@ -22,7 +22,7 @@ namespace DOL.GS.Tests
         // unless the Living Server memory or rez code passes them in.
         private static readonly string[] MemorySlots = ["player", "place", "player_class"];
 
-        // Slots only the Living Server event that says the line fills (grats, firsts, alarms, nemesis).
+        // Slots only the Living Server event that says the line fills (grats, firsts, alarms).
         private static readonly string[] EventSlots = ["target", "what", "size", "classes", "killer", "killer_class",
             // Deeds, storylines and gold spammers (AutonomousPlayerDeeds, AutonomousBotStorylines, AutonomousGoldSpammers)
             "nickname", "name_a", "name_b", "site",
@@ -57,9 +57,9 @@ namespace DOL.GS.Tests
             ["camp"] = "Tomb of Mithra",
         };
 
-        private static VC.Speaker Speaker(eRealm realm = eRealm.Albion, int level = 20, BotPersonalityType type = BotPersonalityType.Leveler,
+        private static VC.Speaker Speaker(eRealm realm = eRealm.Albion, int level = 20,
             string className = "Armsman", long id = 101, params string[] flags) =>
-            new(id, "Aldwin", realm, className, level, type, new HashSet<string>(flags, StringComparer.Ordinal));
+            new(id, "Aldwin", realm, className, level, new HashSet<string>(flags, StringComparer.Ordinal));
 
         private static IEnumerable<string> AllTexts() =>
             Corpus.Lines.Select(line => line.Text).Concat(Corpus.Scenes.SelectMany(scene => scene.Beats.SelectMany(beat => beat.Variants)));
@@ -83,37 +83,12 @@ namespace DOL.GS.Tests
             // grinding in Avalon. The newcomer's role (task=rvr) goes only to a bot out for rvr.
             VC.Scene scene = Corpus.Scenes.Single(s => s.Id == "rvr_newbie_frontier");
             Assert.That(scene.Roles["A"].Task, Is.EqualTo("rvr"));
-            var types = new[] { BotPersonalityType.NoLifer, BotPersonalityType.Socialite, BotPersonalityType.Daredevil, BotPersonalityType.Leveler,
-                BotPersonalityType.Explorer, BotPersonalityType.Crafter };
-            var grinding = Enumerable.Range(1, 12).Select(i => new Debates.Candidate(i, types[i % types.Length], "Cleric", 45)).ToArray();
+            var grinding = Enumerable.Range(1, 12).Select(i => new Debates.Candidate(i, "Cleric", 45)).ToArray();
             for (int seed = 0; seed < 20; seed++)
                 Assert.That(Debates.Cast(scene, grinding, new Random(seed)), Is.Null, "no bot out for rvr to play the newcomer");
-            var withOne = grinding.Append(new Debates.Candidate(99, BotPersonalityType.Leveler, "Necromancer", 44, RvrTask: true)).ToArray();
+            var withOne = grinding.Append(new Debates.Candidate(99, "Necromancer", 44, RvrTask: true)).ToArray();
             for (int seed = 0; seed < 20; seed++)
                 Assert.That(Debates.Cast(scene, withOne, new Random(seed))["A"], Is.EqualTo(99));
-        }
-
-        [Test]
-        public void Gossip_NeverAsksWhetherTheOnlinePlayerIsOn()
-        {
-            // RC10 on the owner's PC: "anyone know if Manawatch is on today? want to group again" in /faction while the player was
-            // on. Gossip only runs while the player is online (AutonomousLivingServer.TryGossip).
-            VC.Line[] gossip = Corpus.Lines.Where(line => line.Kind == "gossip").ToArray();
-            Assert.That(gossip, Is.Not.Empty);
-            Assert.That(gossip.Where(line => Regex.IsMatch(line.Text, @"\b(is|are) (on|online|around)\b|know if \{player\}")).Select(line => line.Text),
-                Is.Empty);
-        }
-
-        [Test]
-        public void Tells_AboutLevelling_OnlyGoToPlayersUnderTheCap()
-        {
-            // In-game check 2026-10-27: a level 50 got "how close are you to your next level?" by tell.
-            VC.Line[] levelling = Corpus.Lines.Where(line => line.Kind == "tell" &&
-                System.Text.RegularExpressions.Regex.IsMatch(line.Text, @"\b(level|leveling|levelling|dinged|ding)\b", System.Text.RegularExpressions.RegexOptions.IgnoreCase) &&
-                line.Topic is "hello_friend" or "guildmate").ToArray();
-            Assert.That(levelling, Is.Not.Empty);
-            foreach (VC.Line line in levelling)
-                Assert.That(line.Needs, Does.Contain("player_leveling"), line.Text);
         }
 
         [Test]
@@ -136,16 +111,14 @@ namespace DOL.GS.Tests
         }
 
         [Test]
-        public void Tags_UseRealClassesAndPersonalityTypes()
+        public void Tags_UseRealClasses()
         {
             var classes = Enum.GetNames<eCharacterClass>().ToHashSet(StringComparer.OrdinalIgnoreCase);
-            var types = Enum.GetNames<BotPersonalityType>().ToHashSet(StringComparer.OrdinalIgnoreCase);
             Assert.Multiple(() =>
             {
                 foreach (VC.Line line in Corpus.Lines)
                 {
                     Assert.That(line.Classes.Where(c => !classes.Contains(c)), Is.Empty, line.Id);
-                    Assert.That(line.Who.Where(t => !types.Contains(t)), Is.Empty, line.Id);
                     Assert.That(line.Realm, Is.AnyOf("*", "alb", "mid", "hib"), line.Id);
                     Assert.That(line.LevelLow, Is.InRange(1, line.LevelHigh), line.Id);
                 }
@@ -153,7 +126,6 @@ namespace DOL.GS.Tests
                 foreach (VC.RoleSpec spec in scene.Roles.Values)
                 {
                     Assert.That(spec.Classes.Where(c => !classes.Contains(c)), Is.Empty, scene.Id);
-                    Assert.That(spec.Types.Where(t => !types.Contains(t)), Is.Empty, scene.Id);
                 }
             });
         }
@@ -323,7 +295,7 @@ namespace DOL.GS.Tests
         {
             var random = new Random(11);
             var byId = Corpus.Lines.ToDictionary(line => line.Id);
-            VC.Speaker speaker = Speaker(eRealm.Midgard, 12, BotPersonalityType.Explorer, "Healer", 55, "solo");
+            VC.Speaker speaker = Speaker(eRealm.Midgard, 12, "Healer", 55, "solo");
             Assert.Multiple(() =>
             {
                 for (int draw = 0; draw < 400; draw++)
@@ -348,42 +320,19 @@ namespace DOL.GS.Tests
         }
 
         [Test]
-        public void TryPick_LinesWrittenForOtherTypesAreNeverChosen()
-        {
-            var random = new Random(5);
-            var byId = Corpus.Lines.ToDictionary(line => line.Id);
-            foreach (BotPersonalityType type in Enum.GetValues<BotPersonalityType>())
-            {
-                VC.Speaker speaker = Speaker(eRealm.Hibernia, 30, type, "Druid", 77, "in_group", "in_town", "at_camp");
-                for (int draw = 0; draw < 200; draw++)
-                {
-                    if (!Corpus.TryPick("ambient", speaker, FullSlots(), null, DateTime.UtcNow, random, out _, out string id))
-                        continue;
-                    string[] who = byId[id].Who;
-                    Assert.That(who.Length == 0 || VC.TypeFits(who, type), Is.True, $"{type} said {id} written for {string.Join(",", who)}");
-                }
-            }
-            VC.Line tagged = Corpus.Lines.First(line => line.Who.Length > 0);
-            BotPersonalityType own = Enum.Parse<BotPersonalityType>(tagged.Who[0], true);
-            BotPersonalityType other = Enum.GetValues<BotPersonalityType>().First(t => !VC.TypeFits(tagged.Who, t));
-            Assert.That(VC.WeightFor(tagged, Speaker(type: own)), Is.EqualTo(Math.Max(0.01, tagged.Weight) * 3));
-            Assert.That(VC.WeightFor(tagged, Speaker(type: other)), Is.Zero);
-        }
-
-        [Test]
         public void TryPick_DoesNotRepeatInARealmWithinSixHours()
         {
             var random = new Random(9);
             var recent = new VC.RecentLines();
             DateTime now = new(2026, 10, 12, 20, 0, 0, DateTimeKind.Utc);
-            VC.Speaker speaker = Speaker(eRealm.Albion, 25, BotPersonalityType.Leveler, "Armsman", 9, "just_leveled");
+            VC.Speaker speaker = Speaker(eRealm.Albion, 25, "Armsman", 9, "just_leveled");
             var seen = new List<string>();
             while (seen.Count < 100 && Corpus.TryPick("ding", speaker, FullSlots(), recent, now, random, out _, out string id))
                 seen.Add(id);
             Assert.That(seen, Is.Not.Empty);
             Assert.That(seen.Distinct().Count(), Is.EqualTo(seen.Count), "Each ding line once, then nothing.");
             Assert.That(Corpus.TryPick("ding", speaker, FullSlots(), recent, now.AddHours(1), random, out _, out _), Is.False);
-            Assert.That(Corpus.TryPick("ding", Speaker(eRealm.Midgard, 25, BotPersonalityType.Leveler, "Warrior", 9, "just_leveled"),
+            Assert.That(Corpus.TryPick("ding", Speaker(eRealm.Midgard, 25, "Warrior", 9, "just_leveled"),
                 FullSlots(), recent, now.AddHours(1), random, out _, out _), Is.True, "Another realm has its own window.");
             Assert.That(Corpus.TryPick("ding", speaker, FullSlots(), recent, now.Add(VC.RecentLines.Window).AddMinutes(1), random, out _, out _),
                 Is.True, "Lines come back after the window.");
@@ -411,7 +360,7 @@ namespace DOL.GS.Tests
         public void TryPick_FiltersByTopicWhenAsked()
         {
             var random = new Random(5);
-            VC.Speaker speaker = Speaker(eRealm.Albion, 50, BotPersonalityType.Leveler, "Armsman", 9);
+            VC.Speaker speaker = Speaker(eRealm.Albion, 50, "Armsman", 9);
             var slots = FullSlots();
             slots["target"] = "Brannoc";
             for (int i = 0; i < 20; i++)
@@ -428,21 +377,17 @@ namespace DOL.GS.Tests
             var slots = FullSlots();
             foreach (string slot in EventSlots.Concat(MemorySlots))
                 slots[slot] = "x";
-            foreach (BotPersonalityType type in Enum.GetValues<BotPersonalityType>())
             foreach ((string kind, string topic, string[] flags) in new[]
             {
                 ("grats", null, new string[0]), ("grats", "fifty", new string[0]), ("rez_ask", null, new[] { "just_died" }),
                 ("rez_ask", "player", new[] { "just_died", "player_nearby" }), ("rez_thanks", null, new string[0]),
                 ("rez_offer", null, new string[0]), ("corpse", null, new[] { "just_died" }), ("sickness", null, new string[0]),
-                ("alarm", null, new[] { "in_rvr" }), ("nemesis", null, new string[0]),
-                ("revenge", null, new string[0]), ("session", "logon", new string[0]), ("session", "logoff", new string[0]),
-                ("session", "brb", new string[0]), ("session", "back", new string[0]),
-                ("greet", null, new[] { "knows_player", "player_nearby" }),
+                ("alarm", null, new[] { "in_rvr" }), ("session", "logon", new string[0]),
             })
             {
-                VC.Speaker speaker = Speaker(eRealm.Midgard, 30, type, "Healer", 77, flags);
+                VC.Speaker speaker = Speaker(eRealm.Midgard, 30, "Healer", 77, flags);
                 Assert.That(Corpus.TryPick(kind, speaker, slots, null, DateTime.UtcNow, random, out _, out _, topic: topic), Is.True,
-                    $"{type} has a {kind}/{topic} line");
+                    $"there is a {kind}/{topic} line");
             }
         }
 
@@ -451,7 +396,7 @@ namespace DOL.GS.Tests
         {
             var random = new Random(13);
             var byId = Corpus.Lines.ToDictionary(line => line.Id);
-            VC.Speaker speaker = Speaker(eRealm.Albion, 30, BotPersonalityType.Socialite, "Cleric", 21, "in_group", "knows_player", "in_town");
+            VC.Speaker speaker = Speaker(eRealm.Albion, 30, "Cleric", 21, "in_group", "knows_player", "in_town");
             foreach (string kind in Corpus.Lines.Select(line => line.Kind).Distinct())
             for (int draw = 0; draw < 60; draw++)
             {
@@ -468,11 +413,11 @@ namespace DOL.GS.Tests
         {
             var roles = new Dictionary<string, VC.RoleSpec>(StringComparer.Ordinal)
             {
-                ["talker"] = new(["Socialite"], []),
-                ["other"] = new([], []),
+                ["talker"] = new([]),
+                ["other"] = new([]),
             };
             if (healerRole)
-                roles["healer"] = new([], ["Healer"]);
+                roles["healer"] = new(["Healer"]);
             var beats = new List<VC.Beat>
             {
                 new("talker", ["pc on {item}?"], false, 0),
@@ -485,25 +430,21 @@ namespace DOL.GS.Tests
         }
 
         [Test]
-        public void Cast_KeepsClassRoles_RelaxesTypeWishes_AndNeedsTwoSpeakers()
+        public void Cast_KeepsClassRoles_AndNeedsTwoSpeakers()
         {
             var random = new Random(1);
             VC.Scene scene = TestScene();
-            var warrior = new Debates.Candidate(1, BotPersonalityType.Leveler, "Warrior", 15);
-            var healer = new Debates.Candidate(2, BotPersonalityType.Leveler, "Healer", 15);
-            var berserker = new Debates.Candidate(3, BotPersonalityType.Daredevil, "Berserker", 16);
+            var warrior = new Debates.Candidate(1, "Warrior", 15);
+            var healer = new Debates.Candidate(2, "Healer", 15);
+            var berserker = new Debates.Candidate(3, "Berserker", 16);
             Dictionary<string, long> cast = Debates.Cast(scene, [warrior, healer, berserker], random);
             Assert.That(cast, Is.Not.Null);
             Assert.That(cast["healer"], Is.EqualTo(2), "The class-bound role gets the healer.");
             Assert.That(cast.Values.Distinct().Count(), Is.EqualTo(3), "Nobody plays two roles.");
             Assert.That(Debates.Cast(scene, [warrior, berserker], random), Is.Null, "No healer, no scene.");
             Assert.That(Debates.Cast(TestScene(healerRole: false), [warrior], random), Is.Null, "One bot can't debate itself.");
-            var tooHigh = new Debates.Candidate(4, BotPersonalityType.Socialite, "Warrior", 40);
+            var tooHigh = new Debates.Candidate(4, "Warrior", 40);
             Assert.That(Debates.Cast(TestScene(healerRole: false), [warrior, tooHigh], random), Is.Null, "Levels must fit within five.");
-            var socialite = new Debates.Candidate(5, BotPersonalityType.Socialite, "Warrior", 20);
-            for (int draw = 0; draw < 20; draw++)
-                Assert.That(Debates.Cast(TestScene(healerRole: false), [warrior, socialite], random)["talker"], Is.EqualTo(5),
-                    "The type wish is preferred when someone fits it.");
         }
 
         [Test]
@@ -539,8 +480,8 @@ namespace DOL.GS.Tests
         public void Cast_PrefersBotsOnATownBreak()
         {
             VC.Scene scene = TestScene(healerRole: false);
-            var grinding = Enumerable.Range(1, 8).Select(id => new Debates.Candidate(id, BotPersonalityType.Leveler, "Warrior", 15)).ToList();
-            var inTown = new Debates.Candidate(100, BotPersonalityType.Leveler, "Warrior", 15, InTown: true);
+            var grinding = Enumerable.Range(1, 8).Select(id => new Debates.Candidate(id, "Warrior", 15)).ToList();
+            var inTown = new Debates.Candidate(100, "Warrior", 15, InTown: true);
             for (int seed = 0; seed < 20; seed++)
                 Assert.That(Debates.Cast(scene, [.. grinding, inTown], new Random(seed)).Values, Does.Contain(100L), $"seed {seed}");
         }

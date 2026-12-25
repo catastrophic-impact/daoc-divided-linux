@@ -283,8 +283,7 @@ namespace DOL.GS.Tests
             var said = new List<string>();
             for (int i = 0; i < Math.Min(size, 3); i++)
             {
-                var speaker = new VC.Speaker(5_000 + seed * 7 + i, "Simbot" + i, eRealm.Albion, "Cleric", 50, BotPersonalityType.Leveler,
-                    new HashSet<string>(StringComparer.Ordinal));
+                var speaker = new VC.Speaker(5_000 + seed * 7 + i, "Simbot" + i, eRealm.Albion, "Cleric", 50, new HashSet<string>(StringComparer.Ordinal));
                 string text = null;
                 foreach (string answers in new[] { "news_" + topic, "news" })
                     if (Corpus.TryPick(new VC.Request("reply", speaker, new Dictionary<string, string>(), recent, clock, random)
@@ -541,7 +540,7 @@ namespace DOL.GS.Tests
             long ex = 0, lastLine = -10_000;
             int sys = 0, repeats = 0;
             var lastReaction = new Dictionary<string, long>();
-            double ceiling = AutonomousChatBudget.Band(AutonomousChatBudget.Current, AutonomousChatBudget.Channel.Faction, 594, 20, false, 1.0).Ceiling;
+            double ceiling = AutonomousChatBudget.Band(AutonomousChatBudget.Current, AutonomousChatBudget.Channel.Faction, 594, 20, 1.0).Ceiling;
             var held = new List<long>();
             // Lines come at most one every three seconds (the simulated channel's spacing), and a line the ceiling holds (all but
             // an event's) waits for room, as a debate beat does.
@@ -590,7 +589,7 @@ namespace DOL.GS.Tests
                     // Keep news and its burst (at most three reactions).
                     string topic = newsTopics[k / 9 % newsTopics.Length];
                     var slots = new Dictionary<string, string> { ["keep"] = "Caer Benowyc", ["enemy"] = "Midgard", ["winner"] = "Midgard", ["loser"] = "Hibernia" };
-                    var speaker = new VC.Speaker(bot, Name(bot), eRealm.Albion, "Cleric", 50, BotPersonalityType.Leveler, new HashSet<string>(StringComparer.Ordinal));
+                    var speaker = new VC.Speaker(bot, Name(bot), eRealm.Albion, "Cleric", 50, new HashSet<string>(StringComparer.Ordinal));
                     if (!Corpus.TryPick(new VC.Request("news", speaker, fixedCode ? Spoken.ChatSlots(slots, random) : slots, recent, start.AddMilliseconds(now), random)
                             { Topic = topic, LocalHour = 20 }, out VC.Picked news))
                         continue;

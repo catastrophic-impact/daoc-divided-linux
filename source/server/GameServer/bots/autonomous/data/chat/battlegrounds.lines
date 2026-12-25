@@ -5,7 +5,6 @@
 # ---------------- Abermenai 15-19 ----------------
 @kind rvr
 @topic battlegrounds
-@who *
 @levels 15-19
 @needs in_battleground
 @needs in_battleground, at:abermenai
@@ -35,7 +34,6 @@ abermenai twinks in full crafted gear at 18, why
 # ---------------- Thidranki 20-24 ----------------
 @kind rvr
 @topic battlegrounds
-@who *
 @levels 20-24
 @needs in_battleground
 @needs in_battleground, at:thidranki
@@ -77,7 +75,6 @@ bards in thid, nobody can catch us
 # ---------------- Murdaigean 25-29 ----------------
 @kind rvr
 @topic battlegrounds
-@who *
 @levels 25-29
 @needs in_battleground
 @needs in_battleground, at:murdaigean
@@ -104,7 +101,6 @@ just hit 25, goodbye thid, hello murd
 # ---------------- Caledonia 30-35 ----------------
 @kind rvr
 @topic battlegrounds
-@who *
 @levels 30-35
 @needs in_battleground
 @needs in_battleground, at:caledonia
@@ -125,7 +121,6 @@ caledonia at 30, worth it or skip straight to leveling?
 # ---------------- Cathal Valley 45-49 ----------------
 @kind rvr
 @topic battlegrounds
-@who *
 @levels 45-49
 @needs in_battleground
 cathal valley is a real fight, everyone here knows their class
@@ -142,7 +137,6 @@ cathal is the best rvr nobody talks about
 # ---------------- Outgrowing a bracket ----------------
 @kind ambient
 @topic battlegrounds
-@who *
 @levels 25-26
 @invites complaint
 @about place

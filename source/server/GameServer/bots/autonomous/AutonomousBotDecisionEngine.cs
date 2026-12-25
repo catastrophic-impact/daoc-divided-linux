@@ -33,8 +33,7 @@ public enum eWorldServiceKind
 }
 
 /// <summary>
-/// Chooses the next live-world activity. It awards nothing; executors must travel,
-/// interact, fight, loot, craft, and pay through normal game systems.
+/// Camp draws: which of the level-fit, reachable camps a bot grinds at.
 /// </summary>
 public static class AutonomousBotDecisionEngine
 {
@@ -68,101 +67,11 @@ public static class AutonomousBotDecisionEngine
         int DungeonSoftCapacity = 0,
         int SpreadWeight = 0);
 
-    public sealed record Service(
-        eWorldServiceKind Kind,
-        string Name,
-        eRealm Realm,
-        ushort RegionId,
-        bool Reachable,
-        double TravelMinutes);
-
-    public sealed record State(
-        eRealm Realm,
-        int Level,
-        byte HealthPercent,
-        byte ManaPercent,
-        byte EndurancePercent,
-        int InventoryUsedPercent,
-        int RareItems,
-        int CraftingMaterialStacks,
-        int UnspentTrainingPoints,
-        int DeathsAtCurrentCamp,
-        int MinutesAtCurrentCamp,
-        string CurrentCampId,
-        int GroupSize,
-        bool InPlayerLedGroup,
-        bool CanCraft,
-        bool RvREligible,
-        bool InSafeTown = false);
-
     public sealed record Decision(eAutonomousActivity Activity, string TargetId, string Reason);
 
     /// <summary>A trained crafter with materials to work takes a craft break now and then (AutonomousBotCrafting).</summary>
     public static bool RollsCraft(bool canCraft, int materialStacks, double roll) =>
         canCraft && materialStacks >= 3 && roll < 0.16;
-
-    public static Decision Choose(
-        State state,
-        IReadOnlyCollection<Camp> camps,
-        IReadOnlyCollection<Service> services,
-        Random random = null)
-    {
-        random ??= Random.Shared;
-
-        if (state.InPlayerLedGroup)
-            return new(eAutonomousActivity.Travel, string.Empty, "Player-led mode owns movement and combat decisions.");
-
-        if (state.HealthPercent < 50 || state.ManaPercent < 22 || state.EndurancePercent < 20)
-            return new(eAutonomousActivity.Rest, string.Empty, "Recover actual health, power, or endurance before another pull.");
-
-        if (state.InventoryUsedPercent >= 88)
-        {
-            if (state.RareItems > 0 && Find(services, eWorldServiceKind.RealmExchange) is Service exchange)
-                return new(eAutonomousActivity.RealmExchange, exchange.Name, "Price or bank valuable real inventory before vendoring trash.");
-            if (Find(services, eWorldServiceKind.VaultKeeper) is Service bank)
-                return new(eAutonomousActivity.Bank, bank.Name, "Store retained loot and crafting materials.");
-            if (Find(services, eWorldServiceKind.Vendor) is Service vendor)
-                return new(eAutonomousActivity.Vendor, vendor.Name, "Sell ordinary real loot to clear backpack space.");
-        }
-
-        if (state.UnspentTrainingPoints > 0 && random.NextDouble() < 0.28 && Find(services, eWorldServiceKind.Trainer) is Service trainer)
-            return new(eAutonomousActivity.Trainer, trainer.Name, "Chose to visit the real class trainer; never field auto-trained.");
-
-        if (RollsCraft(state.CanCraft, state.CraftingMaterialStacks, random.NextDouble()) && Find(services, eWorldServiceKind.CraftStation) is Service craft)
-            return new(eAutonomousActivity.Craft, craft.Name, "Use owned materials at a reachable craft station.");
-
-        // Leisure is intentionally a very low-weight choice. Recovery, a nearly
-        // full backpack, training and crafting are all considered first, and the
-        // remaining 96.5% of ordinary decisions continue into grinding/RvR.
-        if (state.InSafeTown && random.NextDouble() < 0.035)
-            return new(eAutonomousActivity.TownDowntime, string.Empty, "Take a short optional break in a safe town before returning to progression.");
-
-        bool safer = state.DeathsAtCurrentCamp >= 2;
-
-        List<Camp> legal = camps.Where(camp =>
-                camp.Realm == state.Realm &&
-                camp.Reachable &&
-                camp.LiveMobCount > 0 &&
-                camp.LowestCon > ConColor.GREY &&
-                (camp.AverageMobLevel <= 0 || camp.AverageMobLevel <= state.Level + MaximumLevelAdvantage(state.GroupSize)))
-            .ToList();
-
-        IEnumerable<Camp> pve = legal;
-        if (safer)
-            pve = pve.Where(camp => camp.TypicalCon == ConColor.GREEN);
-
-        Camp selected = SelectBalancedPveCamp(pve, state.GroupSize, state.Level, random);
-        if (selected == null)
-            return new(eAutonomousActivity.Travel, string.Empty, "No same-realm, reachable, XP-bearing camp is currently valid.");
-
-        eAutonomousActivity activity = selected.IsDungeon
-            ? eAutonomousActivity.Dungeon
-            : state.GroupSize >= 2 ? eAutonomousActivity.GroupGrind : eAutonomousActivity.Grind;
-        string reason = safer
-            ? "Repeated deaths caused a move to a safer camp that still grants XP."
-            : "Uniformly selected a reachable level-appropriate XP camp.";
-        return new(activity, selected.Id, reason);
-    }
 
     /// <summary>
     /// Makes exactly one equiprobable draw after the live caller has applied its
@@ -197,7 +106,7 @@ public static class AutonomousBotDecisionEngine
     }
 
     public static PveEnvironment SelectPveEnvironment(IEnumerable<Camp> camps, int groupSize,
-        int level, Random random = null, int preferencePercent = 100)
+        int level, Random random = null)
     {
         Camp[] choices = camps?.Where(camp => camp != null).ToArray() ?? Array.Empty<Camp>();
         bool hasDungeon = choices.Any(camp => camp.IsDungeon);
@@ -214,8 +123,7 @@ public static class AutonomousBotDecisionEngine
             .Select(group => DungeonAvailability(group))
             .DefaultIfEmpty(0)
             .Max();
-        // preferencePercent: a personality's dungeon taste (100 = unchanged; AutonomousBotPersonality).
-        int effectivePreference = Math.Min(950, preference * Math.Max(0, preferencePercent) / 100) * availability / 1_000;
+        int effectivePreference = Math.Min(950, preference) * availability / 1_000;
         return random.Next(1_000) < effectivePreference ? PveEnvironment.Dungeon : PveEnvironment.Outdoor;
     }
 
@@ -291,7 +199,7 @@ public static class AutonomousBotDecisionEngine
 
     public static int OutdoorSpawnWeight(Camp camp) => Math.Clamp(camp.LiveMobCount, 1, OutdoorSpawnWeightCap);
 
-    /// <summary>A camp's draw weight: live spawns, times an optional personal taste (percent, AutonomousBotPersonality).</summary>
+    /// <summary>A camp's draw weight: live spawns, times an optional taste (percent).</summary>
     public static int OutdoorDrawWeight(Camp camp, Func<Camp, int> personalWeightPercent) =>
         personalWeightPercent == null ? SpreadOrSpawnWeight(camp)
             : Math.Max(1, SpreadOrSpawnWeight(camp) * Math.Max(1, personalWeightPercent(camp)));
@@ -359,21 +267,6 @@ public static class AutonomousBotDecisionEngine
         ConColor safestCon = pool.Min(camp => camp.TypicalCon);
         return SelectUniformGrindCamp(pool.Where(camp => camp.TypicalCon == safestCon), random);
     }
-
-    private static Service Find(IEnumerable<Service> services, eWorldServiceKind kind) =>
-        services.Where(service => service.Kind == kind && service.Reachable)
-            .OrderBy(service => service.TravelMinutes)
-            .FirstOrDefault();
-
-    private static int MaximumLevelAdvantage(int groupSize) => groupSize switch
-    {
-        >= 6 => 6,
-        5 => 5,
-        4 => 4,
-        3 => 3,
-        2 => 2,
-        _ => 1,
-    };
 }
 
 /// <summary>
@@ -397,28 +290,6 @@ public static class AutonomousTownDowntime
         double maximum = Math.Min(MaximumDuration.TotalMilliseconds, remaining.TotalMilliseconds);
         return TimeSpan.FromMilliseconds(MinimumDuration.TotalMilliseconds +
             random.NextDouble() * (maximum - MinimumDuration.TotalMilliseconds));
-    }
-
-    public static bool ShouldStart(
-        bool isAutonomousWorldBot,
-        bool isTemporaryHelper,
-        bool inPlayerLedGroup,
-        bool inSafeTown,
-        bool busy,
-        bool urgentRecovery,
-        bool urgentTownBusiness,
-        double roll)
-    {
-        return isAutonomousWorldBot && !isTemporaryHelper && !inPlayerLedGroup && inSafeTown &&
-               !busy && !urgentRecovery && !urgentTownBusiness &&
-               roll >= 0 && roll < StartChancePerEligibilityCheck;
-    }
-
-    public static TimeSpan RollDuration(Random random = null)
-    {
-        random ??= Random.Shared;
-        double spanSeconds = (MaximumDuration - MinimumDuration).TotalSeconds;
-        return MinimumDuration + TimeSpan.FromSeconds(random.NextDouble() * spanSeconds);
     }
 }
 
@@ -457,17 +328,6 @@ public static class AutonomousRestPolicy
         bool leaderMoving,
         bool ambientWanderMovement) =>
         leaderMoving || botMoving && !ambientWanderMovement;
-
-    public static bool CanSit(
-        bool atRestPoint,
-        bool isMoving,
-        bool inCombat,
-        byte healthPercent,
-        byte manaPercent,
-        byte endurancePercent,
-        bool usesPower) =>
-        atRestPoint && !isMoving && !inCombat &&
-        NeedsRecovery(healthPercent, manaPercent, endurancePercent, usesPower);
 
     // Starting recovery uses the existing low-resource thresholds; once seated,
     // finish recovering instead of standing as soon as those thresholds are crossed.
@@ -514,50 +374,3 @@ public static class AutonomousFormation
     }
 }
 
-public static class AutonomousGroupLifecycle
-{
-    public sealed record GroupState(
-        int MemberCount,
-        int MinutesTogether,
-        int MinutesIdle,
-        int ObjectiveKillsRemaining,
-        int RecentWipes,
-        bool InDungeon,
-        bool InCombat);
-
-    public static bool ShouldInvite(int currentSize, bool sameRealm, bool levelsCompatible, bool nearby, Random random = null)
-    {
-        if (!sameRealm || !levelsCompatible || !nearby || currentSize < 1 || currentSize >= 5)
-            return false;
-        random ??= Random.Shared;
-        return random.NextDouble() < 0.10;
-    }
-
-    public static bool AreLevelsCompatible(IEnumerable<int> levels)
-    {
-        int[] values = levels?.ToArray() ?? Array.Empty<int>();
-        if (values.Length == 0)
-            return false;
-        // Level 50 is its own matchmaking bracket.  Below 50 the existing
-        // five-level spread remains intact.
-        if (values.Any(level => level >= 50))
-            return values.All(level => level >= 50);
-        return values.Max() - values.Min() <= 5;
-    }
-
-    public static bool ShouldDisband(GroupState state, Random random = null)
-    {
-        if (state.MemberCount < 2)
-            return true;
-        if (state.InCombat)
-            return false;
-        if (state.RecentWipes >= 3 || state.MinutesIdle >= 12)
-            return true;
-
-        random ??= Random.Shared;
-        int softLifetime = state.InDungeon ? 70 : 38;
-        if (state.MinutesTogether >= softLifetime)
-            return random.NextDouble() < Math.Min(0.85, 0.18 + (state.MinutesTogether - softLifetime) / 50d);
-        return false;
-    }
-}

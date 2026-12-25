@@ -1928,7 +1928,7 @@ namespace DOL.AI.Brain
             bool regular = AutonomousBotVoices.Enabled && AutonomousBotChatCoordinator.IsRegular(bot, nowTick);
             if (!AutonomousBotChat.ShouldSpeak(now, _lastIdleRoleplayUtc,
                     bot.InCombat || bot.IsAttacking || bot.IsCasting || bot.IsOnStableMasterRoute,
-                    null, AutonomousBotPersonality.ChatRateFactor(bot), pressure, regular))
+                    null, AutonomousBotVoices.ChatRateFactor(bot), pressure, regular))
                 return;
 
             OfflineWorldBotRecord record = bot.PersistentRecord;

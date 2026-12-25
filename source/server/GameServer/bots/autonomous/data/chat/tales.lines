@@ -15,12 +15,12 @@
 @topic tale_golestandt
 @levels 1-50
 @scene tale_golestandt
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} you on? tell the stone dragon one again | hey {name_b}, do the golestandt story, half the realm never heard it
 C: oh yes. everyone hush, {name_b} is telling the dartmoor one | shh all, golestandt story incoming
 ?E: we have heard the dartmoor one a hundred times lol | here we go, the bed of granite again
@@ -47,12 +47,12 @@ A: thanks {name_b}. gets me every time | told it better than last time, {name_b}
 @topic tale_apocalypse
 @levels 1-50
 @scene tale_apocalypse
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b}, whats actually at the top of caer sidi? you know the story right | {name_b} tell them about the four riders of caer sidi
 C: quiet in faction for a minute, this one is worth it | hush everyone, caer sidi story
 D: yes please, i only know there are four horsemen up there | do tell {name_b}, i never got the riders explained
@@ -78,12 +78,12 @@ C: he asks everyone why they came early, they say. i would have no answer
 @topic tale_xanxicar
 @levels 1-50
 @scene tale_xanxicar
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} is it true theres a dragon under avalon? someone said two heads | {name_b}, tell the one about the crystal cave
 C: shh, let {name_b} talk. this is the xanxicar one | everybody quiet, avalon story
 D: go ahead {name_b}, i always wondered whats under that isle | yes tell it, i have only seen the cave mouth
@@ -110,12 +110,12 @@ A: nobody knows. thats the part i like | {name_b} always stops right there
 @topic tale_gjalpinulva
 @levels 1-50
 @scene tale_gjalpinulva
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} you there? tell the one about the dragon in malmohus | skald {name_b}! the gjalpinulva story, come on
 C: quiet in the hall, {name_b} is telling the frost dragon | shh, all of you. malmohus story
 ?E: oh good, the wolf's daughter again | i can recite this one by now
@@ -142,12 +142,12 @@ C: good telling {name_b}. the fire feels warmer now
 @topic tale_king-tuscar
 @levels 1-50
 @scene tale_king_tuscar
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b}, why does king tuscar shout for odin when hes losing? hes a giant | {name_b} tell the tuscar story, the one with the hammer
 C: listen up, this is a good one. the smith king | hush, {name_b} knows the tuscaran story
 D: yes! i always wondered about the odin thing | go on {name_b}, the glacier king
@@ -172,12 +172,12 @@ A: every time. thanks {name_b} | skal, {name_b}
 @topic tale_nosdoden
 @levels 1-50
 @scene tale_nosdoden
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} whats the thing at the bottom of trollheim? the valkyn wont talk about it | {name_b}, tell the nosdoden one
 C: quiet a moment, trollheim story | everyone hush, this one is grim
 D: please do, i got lost down there once and heard things | tell it {name_b}, i want to know what i ran from
@@ -205,12 +205,12 @@ C: the worm takes only what is left lying. i hate that line
 @topic tale_cuuldurach-the-glimmer-king
 @levels 1-50
 @scene tale_cuuldurach
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} are you about? tell the glimmer king story | {name_b}, the tale of cuuldurach, if you would
 C: hush now, all. {name_b} tells the sheeroe hills one | quiet, friends, this is the glimmer king
 ?E: the one where the grass goes grey. again | i know how this one ends, the door stays open
@@ -237,12 +237,12 @@ A: thank you {name_b}. lovely as ever | beautifully told, {name_b}
 @topic tale_olcasgean
 @levels 1-50
 @scene tale_olcasgean
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} what is actually at the bottom of galladoria? the sylvan go quiet when i ask | {name_b}, tell us of the root
 C: hush, everyone, {name_b} has the galladoria tale | quiet now, this is the old one. older than us
 D: yes, tell it. i have only seen the first rooms | please {name_b}, the whole of it
@@ -268,12 +268,12 @@ C: well told {name_b}. the wardens say he has grown hungrier since
 @topic tale_black-lady
 @levels 1-50
 @scene tale_black_lady
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b}, who was the black lady before marfach? someone said she was a singer | {name_b} tell the keener's tale, the sad one
 C: quiet a while, friends. the marfach story | hush, this one deserves the silence
 D: i would like to hear it {name_b} | tell it, i have only fought her, never understood her
@@ -302,12 +302,12 @@ A: thank you {name_b} | i always go quiet after that one
 @topic tale_legion
 @levels 1-50
 @scene tale_legion_alb
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} tell them why its called legion. the df one | {name_b}, the legion story, before the next raid goes down
 C: everyone shut up a second, this is the darkness falls one | hush. {name_b} tells legion properly
 D: go on {name_b}, i only know it eats bubbles | please, i have always wanted the real story of that thing
@@ -334,12 +334,12 @@ C: pray for the souls inside it, the priests say. pray later, i say
 @topic tale_legion
 @levels 1-50
 @scene tale_legion_mid
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b}! the glutton hall story. the young ones havent heard it | {name_b} tell them about legion before they go down there
 C: quiet at the benches. {name_b} has the legion saga | hush, the glutton hall
 D: tell it {name_b}, i want to know what waits under mularn | aye, go on, i have only heard the name
@@ -366,12 +366,12 @@ A: thats a whole saga right there. thanks {name_b}
 @topic tale_legion
 @levels 1-50
 @scene tale_legion_hib
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b}, is it true the bards refuse to sing legion? why? | {name_b} tell the tale the bards will not
 C: hush, all of you. the one beneath connacht | quiet, friends. {name_b} will tell what the bards leave out
 D: i would hear it {name_b} | go on, i have wondered about that door in connacht
@@ -398,12 +398,12 @@ C: lets give them something to sing, then
 @topic tale_grand-summoner-govannon
 @levels 1-50
 @scene tale_govannon_alb
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} who IS govannon anyway. the summoners hall boss | {name_b}, tell the one about the summoner and his debts
 C: shh, summoner's hall story, pay attention | quiet all. {name_b} knows this one from the camelot scholars
 D: go on {name_b}, i only know to kill the sacrifice first | tell it, i want to know why there is a sacrifice at all
@@ -430,12 +430,12 @@ A: thanks {name_b}. i will never look at the sacrifice the same way
 @topic tale_grand-summoner-govannon
 @levels 1-50
 @scene tale_govannon_mid
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b}, tell the young ones what was calling the dead in dodens gruva | {name_b}! the govannon story, with ormarr's miners in it
 C: quiet, this one is ours. dodens gruva | hush at the fire, {name_b} tells the summoner
 D: aye tell it. my uncle mined there | go on, i never knew the mine and the hall were one story
@@ -461,12 +461,12 @@ A: thats for ormarr's miners. well told {name_b}
 @topic tale_grand-summoner-govannon
 @levels 1-50
 @scene tale_govannon_hib
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b}, why do the druids spit when they say govannon | {name_b} tell of the false sidhe under the frontier
 C: quiet now, friends. the summoner's tale | hush. {name_b} tells the one that shames us
 D: please. i have seen his face and it troubled me | tell it {name_b}, why does he look like one of the good folk
@@ -494,8 +494,8 @@ C: the false sidhe. tir na nog will sing when he falls
 @topic fireside_golestandt
 @levels 1-50
 @scene fireside_golestandt
-@role A type=*
-@role B type=*
+@role A
+@role B
 A: you know why nothing hurts gole outside her hollow? | ever hear why the stone dragon only bleeds in her lair
 ?B: no? | go on then
 A: she and that hollow are one stone. the drovers call it the Bed. hit her anywhere else and the granite takes it
@@ -506,8 +506,8 @@ A: {name_b} tells it way better than me. ask in faction sometime
 @topic fireside_apocalypse
 @levels 1-50
 @scene fireside_apocalypse
-@role A type=*
-@role B type=*
+@role A
+@role B
 A: know what the four riders up top have to do before they fight you? | fun fact about caer sidi while we sit here
 ?B: what | ask for a toll?
 A: they have to ask. do you challenge fate. arawn's law. arthur said no and went home with six men
@@ -518,8 +518,8 @@ A: ask {name_b} for the full one sometime. the door shutting from the inside is 
 @topic fireside_xanxicar
 @levels 1-50
 @scene fireside_xanxicar
-@role A type=*
-@role B type=*
+@role A
+@role B
 A: they used to sing the thing under here to sleep. every year | did you know a whole college sang over this cave once
 ?B: sing what to sleep | who did
 A: the college of stars. three hundred years, longest night, a song called the Quieting. over xanxicar
@@ -532,8 +532,8 @@ A: {name_b} has the whole story if you catch them in faction
 @topic fireside_gjalpinulva
 @levels 1-50
 @scene fireside_gjalpinulva
-@role A type=*
-@role B type=*
+@role A
+@role B
 A: cold enough for you? thats her doing, you know | you feel that frost? it is not weather
 ?B: whose doing | then what is it
 A: gjalpinulva wears the frost like a cloak. outside her court no blow lands on her. skalds say shes the wolf's daughter
@@ -544,8 +544,8 @@ A: get {name_b} to tell it properly some night. the werewolf king's answer is th
 @topic fireside_king-tuscar
 @levels 1-50
 @scene fireside_king_tuscar
-@role A type=*
-@role B type=*
+@role A
+@role B
 A: the king up here made every weapon these giants carry. himself | you know tuscar is a smith, right? before anything else
 ?B: a giant blacksmith? | huh
 A: apprentice to the giant who built asgard's wall. the one the gods never paid
@@ -556,8 +556,8 @@ A: {name_b} tells the whole saga. ask about the oath word on his hammer
 @topic fireside_nosdoden
 @levels 1-50
 @scene fireside_nosdoden
-@role A type=*
-@role B type=*
+@role A
+@role B
 A: rule for down here. nobody stays dead on the floor. not for a minute | one thing while we rest. if i drop, rez me fast
 ?B: why the hurry | thats always the rule?
 A: the worm at the bottom swallows the dead. they stand back up with their own faces and fight for it
@@ -570,8 +570,8 @@ A: thats ketil grimsson's story. {name_b} tells all of it if you ask
 @topic fireside_cuuldurach-the-glimmer-king
 @levels 1-50
 @scene fireside_cuuldurach
-@role A type=*
-@role B type=*
+@role A
+@role B
 A: see how the grass is grey up here? it was green once | these hills were just summer pasture, you know. before him
 ?B: before who | what happened to it
 A: the glimmer king. one summer the sky tore and a pass opened that was not there the day before
@@ -582,8 +582,8 @@ A: {name_b} tells it far better. ask for the King's Law
 @topic fireside_olcasgean
 @levels 1-50
 @scene fireside_olcasgean
-@role A type=*
-@role B type=*
+@role A
+@role B
 A: dont drink the water in here, by the way | notice how every river on this isle bends toward this place
 ?B: why not | i did notice that
 A: everything that drank it changed. the root at the bottom made this hollow. like a mouth
@@ -594,8 +594,8 @@ A: {name_b} has the whole tale. the two trunks part is worth hearing
 @topic fireside_black-lady
 @levels 1-50
 @scene fireside_black_lady
-@role A type=*
-@role B type=*
+@role A
+@role B
 A: you know the lady in here was only hired to sing at a funeral | she was a keener once. the one deeper in
 ?B: a singer? her? | and what went wrong
 A: a keener never looks back at the grave. forty years she kept that. then they asked her to sing her own foster son
@@ -608,8 +608,8 @@ A: ask {name_b} for it some evening. bring something to drink
 @topic fireside_legion
 @levels 1-50
 @scene fireside_legion
-@role A type=*
-@role B type=*
+@role A
+@role B
 A: you know why its called legion? | while we catch our breath. know where the name comes from?
 ?B: because theres a lot of demons? | no idea
 A: two princes ran this place once. one ate the other and kept his voice. then ate everyone who challenged him
@@ -620,8 +620,8 @@ A: {name_b} tells the long version up top. worth asking
 @topic fireside_grand-summoner-govannon
 @levels 1-50
 @scene fireside_govannon
-@role A type=*
-@role B type=*
+@role A
+@role B
 A: the summoner at the bottom of this hall pays for everything he calls up | know what the sacrifice in the last room is for?
 ?B: pays who | i just kill it when told
 A: its a bargain. sacrifice and demon walk to his feet. if both get there, his creditor comes up through the floor to collect
@@ -636,12 +636,12 @@ A: {name_b} tells where the shape came from. depends which realm you ask
 @topic tale_aidon-the-archwizard
 @levels 1-50
 @scene tale_aidon-the-archwizard
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} who is the wizard on the stair in the hall of the corrupt | {name_b}, tell the aidon one
 C: hush all, academy story | quiet in faction, this ones about the archwizard
 D: go on {name_b}, my master wont say his name | please. the academy pretends he never existed
@@ -667,12 +667,12 @@ C: he still writes letters. that part gets me | promising to close the road. eve
 @topic tale_lord-gildas
 @levels 1-50
 @scene tale_lord-gildas
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} why does the lord at the bottom of the hall of the corrupt face us and not the summoners | {name_b}, the gildas one
 C: quiet, this is the penhallow story | hush. hall of the corrupt tale
 D: tell it {name_b}. my guild wiped to his poleaxe last week | please, i want to know who he was
@@ -699,12 +699,12 @@ C: every spring. gods | i always go quiet at the grand niece
 @topic tale_orylle
 @levels 1-50
 @scene tale_orylle
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} tell the one about the queen of krondon | {name_b} why does orylle throw people
 C: shh, krondon story | quiet all, the ogre queen
 D: yes please. i got thrown into a fire and nobody explained | go on {name_b}, the krondon one
@@ -730,12 +730,12 @@ C: they say she wants neither to serve nor to rule. only to keep | guest or enem
 @topic tale_duraek-the-empowered
 @levels 1-50
 @scene tale_duraek-the-empowered
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} whats wrong with the drakoran lord in avalon city. fire heals him?? | {name_b}, tell the one about dura'ek
 C: quiet please, avalon city story | hush, {name_b} is telling the empowered
 D: please. our wizard nuked him back to full last night | go on, i need to know what we did wrong
@@ -764,12 +764,12 @@ C: he forbids the name and they all say it. i like that bit | listening to the p
 @topic tale_aros-the-spiritmaster
 @levels 1-50
 @scene tale_aros-the-spiritmaster
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} why does the spiritmaster in dodens gruva shout his own name | {name_b} tell the aros one
 C: hush, mine story | quiet all. dodens gruva
 D: tell it. i heard him yelling through two walls | {name_b} please, the mine one
@@ -796,12 +796,12 @@ C: none would be forgotten. he kept the promise. thats the awful part | every mo
 @topic tale_iarnvidiur
 @levels 1-50
 @scene tale_iarnvidiur
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} who is the old woman in the iron wood really | {name_b}, the iarnvidiur one tonight?
 C: quiet, aegir story | hush all. the iron wood
 D: please. the dwarves spit when i ask | go on {name_b}, nobody on aegir will tell me
@@ -828,12 +828,12 @@ C: some grandmothers say gjalpinulva is her daughter. just saying | waiting for 
 @topic tale_queen-kula
 @levels 1-50
 @scene tale_queen-kula
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} tell the one about the queen in the glacier | {name_b}, kula tonight?
 C: hush, tuscaran story | quiet all, the ice queen
 D: yes. i only know to kill her and the king together | please {name_b}, the long one
@@ -862,12 +862,12 @@ C: when she dies the throne room cracks. the skalds say the ice remembers her na
 @topic tale_avartack-the-champion
 @levels 1-50
 @scene tale_avartack-the-champion
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} who is the champion before the hall in marfach | {name_b} tell avartack tonight
 C: hush, breifine story | quiet in faction, the ferrymans son
 D: please. he would not die and i want to know why | tell it {name_b}, the ford and all
@@ -895,12 +895,12 @@ C: he did not need to stand up. every time | they call it over the water. i like
 @topic tale_chieftain-caimheul
 @levels 1-50
 @scene tale_chieftain-caimheul
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} tell the one about the chieftain in marfach | {name_b}, caimheul?
 C: quiet, this ones ours | hush. the crooked mouth
 D: go on. my grandfather called him ours and wouldnt say more | the chieftain, {name_b}. please
@@ -929,12 +929,12 @@ C: the keeners added a verse. asking him to find mochta and the nine and say he 
 @topic tale_balor
 @levels 1-50
 @scene tale_balor
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} tell balor. the real one not the nursery one | {name_b} whats up in tur suil above the vale
 C: hush, the eye | quiet all, tur suil
 D: please. i know lugh and the stone. what came after | {name_b} tell the second verse
@@ -965,8 +965,8 @@ C: walls do not hold everything. thats how the book ends | and the vale glows re
 @topic fireside_aidon-the-archwizard
 @levels 1-50
 @scene fireside_aidon-the-archwizard
-@role A type=*
-@role B type=*
+@role A
+@role B
 A: when we get to the wizard on the stair, leave one of his copies alive | rule for the archwizard. never kill all four copies
 ?B: why, more loot? | isnt that backwards
 A: the four are him. he paid the summoners with four of himself, one for each element
@@ -977,8 +977,8 @@ A: {name_b} tells how he got that way. the academy doesnt like it told
 @topic fireside_lord-gildas
 @levels 1-50
 @scene fireside_lord-gildas
-@role A type=*
-@role B type=*
+@role A
+@role B
 A: the lord down here drops his shield for a poleaxe when hes half dead. hits much harder | heads up for gildas. at half health he changes weapons
 ?B: why would he drop a shield | noted. why though
 A: family saying. the poleaxe comes out when only honour is left to guard
@@ -989,8 +989,8 @@ A: {name_b} tells the whole of it. theres a grand niece in it
 @topic fireside_orylle
 @levels 1-50
 @scene fireside_orylle
-@role A type=*
-@role B type=*
+@role A
+@role B
 A: if the queen throws you down the hall, walk back. thats the whole test | krondon tip. she throws you, you get up and walk back
 ?B: test? | into the fire though
 A: old guest law of the place. a stranger who came in wrong was set back on the guest stone to start again
@@ -1001,8 +1001,8 @@ A: {name_b} tells how she took the hall in one night
 @topic fireside_duraek-the-empowered
 @levels 1-50
 @scene fireside_duraek-the-empowered
-@role A type=*
-@role B type=*
+@role A
+@role B
 A: before the lord of this city. no fire spells, no cold spells. they heal him | remember for dura'ek. heat and cold feed him
 ?B: heal him? | then what do casters do
 A: he went down to the dragon under the city one night and came up burning. two breaths in him since
@@ -1015,8 +1015,8 @@ A: {name_b} tells what he found down there. three versions of it
 @topic fireside_aros-the-spiritmaster
 @levels 1-50
 @scene fireside_aros-the-spiritmaster
-@role A type=*
-@role B type=*
+@role A
+@role B
 A: you will hear the one at the bottom shouting a name. its his own | the spiritmaster down here yells his name at everyone. know why?
 ?B: vain? | why would he
 A: the dead miners were walking down to something that called them. he made them say his name so his voice was louder
@@ -1027,8 +1027,8 @@ A: {name_b} tells it properly. bring a drink, its a sad one
 @topic fireside_iarnvidiur
 @levels 1-50
 @scene fireside_iarnvidiur
-@role A type=*
-@role B type=*
+@role A
+@role B
 A: pack cures before we go further in. her plague is the fight | cures out. the old one down here is all disease
 ?B: cant we just heal through it | how bad
 A: her plague is her blood. it eats us and closes her wounds. the first warband to kill her carried more cures than weapons
@@ -1039,8 +1039,8 @@ A: {name_b} tells who she might be. the skalds and the dwarves dont agree
 @topic fireside_queen-kula
 @levels 1-50
 @scene fireside_queen-kula
-@role A type=*
-@role B type=*
+@role A
+@role B
 A: the queen and the king up top are married. hurt one and it closes the others wounds | for the thrones. the two of them go down together
 ?B: really? | so we split damage
 A: he was a smith who came courting with an axe. she married him
@@ -1053,8 +1053,8 @@ A: {name_b} tells how she built this place on a dead dragon
 @topic fireside_avartack-the-champion
 @levels 1-50
 @scene fireside_avartack-the-champion
-@role A type=*
-@role B type=*
+@role A
+@role B
 A: the champion ahead. somebody faces him at all times. never turn your back | marfach rule. dont all step away from avartack at once
 ?B: or what | why
 A: he thinks that floor is a ford. law of the water. a turned back may be struck down
@@ -1065,8 +1065,8 @@ A: {name_b} tells about his oath. it had no ending in it
 @topic fireside_chieftain-caimheul
 @levels 1-50
 @scene fireside_chieftain-caimheul
-@role A type=*
-@role B type=*
+@role A
+@role B
 A: nobody stands at the chieftains side. he kills that one first | caimheul ahead. stay in front of him or well back
 ?B: why the side | first? why
 A: he taught his sons that in the dust of the yard. the man you cannot see dies first. long spear
@@ -1077,8 +1077,8 @@ A: {name_b} tells about the nine. ask on a quiet night
 @topic fireside_balor
 @levels 1-50
 @scene fireside_balor
-@role A type=*
-@role B type=*
+@role A
+@role B
 A: got a smooth stone on you? everyone who climbs tur suil carries one | tur suil custom. smooth stone in your pack
 ?B: a stone | for luck?
 A: for lugh. he put the eye out with one. the fomorians carried it here in seven hides and grew a king around it again

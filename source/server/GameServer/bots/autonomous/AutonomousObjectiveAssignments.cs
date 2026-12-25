@@ -45,7 +45,6 @@ public static class AutonomousObjectiveAssignments
     private static long _nextRebalanceTick;
     private static long _epoch;
 
-    public readonly record struct Allocation(int SoloPve, int GroupPve, int RvR, int Battlegrounds = 0);
     public readonly record struct BetweenTaskPlan(bool Train, bool Unload);
 
     public static BetweenTaskPlan RollBetweenTaskPlan(bool canSpendPoints, bool backpackFull, double trainRoll, double unloadRoll,
@@ -90,11 +89,6 @@ public static class AutonomousObjectiveAssignments
         return TimeSpan.FromMinutes(random.Next((int)MinimumPveTenure.TotalMinutes, (int)MaximumPveTenure.TotalMinutes + 1));
     }
 
-    public static eAutonomousPveCompletionMode RollSoloPveCompletionMode(Random random = null)
-    {
-        return eAutonomousPveCompletionMode.Time;
-    }
-
     public static bool HasActivePveAssignment(OfflineWorldBotRecord record, DateTime utcNow)
     {
         if (record == null || string.IsNullOrWhiteSpace(record.ObjectiveAssignmentId))
@@ -118,14 +112,6 @@ public static class AutonomousObjectiveAssignments
         // Diagnostic count only; cannot finish or shorten a task.
         record.ObjectivePveKills++;
         bot.MarkAutonomousStateDirty();
-        AutonomousCampDangerBench.RecordKill(record.CurrentCampId);
-        // TargetName is the camp's monster while the bot works a camp (a kill elsewhere has no camp and no effect).
-        if (!string.IsNullOrWhiteSpace(record.CurrentCampId))
-            AutonomousCampDangerBench.RecordKill(AutonomousCampDangerBench.SpeciesKey(bot.CurrentRegionID, record.TargetName));
-        // True 1.65: kills offset empty hunts in the camp memory
-        if (AutonomousCampCompetition.TryGetSpot(record.CurrentCampId, out AutonomousCampCompetition.CampSpot spot) && !spot.Dungeon)
-            AutonomousCampEmptyMemory.RecordKill(AutonomousCampEmptyMemory.Key(spot.Region, spot.Name, spot.X, spot.Y),
-                GameLoop.GameLoopTime);
     }
 
     public static bool HasActiveRvrTenure(OfflineWorldBotRecord record, DateTime utcNow)
@@ -176,87 +162,26 @@ public static class AutonomousObjectiveAssignments
                eligibleUtc.ToUniversalTime() <= utcNow.ToUniversalTime();
     }
 
-    /// <summary>Selects only PvE work, retaining the current bucket's solo/group balance.</summary>
-    public static eAutonomousObjectiveKind ChoosePveObjective(Allocation target, int assignedSolo, int assignedGroup, Random random = null)
-    {
-        random ??= Random.Shared;
-        int soloNeeded = Math.Max(0, target.SoloPve - assignedSolo);
-        int groupNeeded = Math.Max(0, target.GroupPve - assignedGroup);
-        if (soloNeeded + groupNeeded == 0)
-        {
-            if (target.SoloPve + target.GroupPve == 0) return eAutonomousObjectiveKind.RvR;
-            return random.Next(target.SoloPve + target.GroupPve) < target.SoloPve
-                ? eAutonomousObjectiveKind.SoloPve : eAutonomousObjectiveKind.GroupPve;
-        }
-        return random.Next(soloNeeded + groupNeeded) < soloNeeded ? eAutonomousObjectiveKind.SoloPve : eAutonomousObjectiveKind.GroupPve;
-    }
-
-    /// <summary>Returns exact integer targets from the startup goal policy.</summary>
-    public static Allocation TargetForPopulation(int count, bool levelFifty)
-    {
-        var weights = AutonomousBotGoalPolicy.Settings.ForLevel(levelFifty ? 50 : 20);
-        return Allocate(count, weights.SoloPve / 100d, weights.GroupPve / 100d, weights.RvR / 100d, weights.Battlegrounds / 100d);
-    }
-
     /// <summary>
-    /// The 20-49 band's targets from its members' own levels: each bot counts with its level's weights
-    /// (AutonomousBotGoalPolicy.WeightsFor), so the band's RvR share only comes from bots of level 40 and up.
+    /// One bot's own draw from the goal percentages for its level; nobody else's activity counts.
+    /// A bot that still owes a PvE task after a frontier tour grinds solo instead of RvR.
     /// </summary>
-    public static Allocation TargetForMidLevelPopulation(IReadOnlyList<int> levels)
+    public static eAutonomousObjectiveKind RollObjective(int level, bool rvrEligible, Random random = null,
+        bool excludeGroup = false, bool excludeBattlegrounds = false)
     {
-        if (levels == null || levels.Count == 0)
-            return new Allocation(0, 0, 0, 0);
-        double solo = 0, group = 0, rvr = 0, battlegrounds = 0;
-        foreach (int level in levels)
-        {
-            var weights = AutonomousBotGoalPolicy.WeightsFor(level);
-            solo += weights.SoloPve; group += weights.GroupPve; rvr += weights.RvR; battlegrounds += weights.Battlegrounds;
-        }
-        double total = levels.Count * 100d;
-        return Allocate(levels.Count, solo / total, group / total, rvr / total, battlegrounds / total);
+        eAutonomousObjectiveKind kind = AutonomousBotGoalPolicy.Choose(level, random, excludeGroup, excludeBattlegrounds);
+        return kind == eAutonomousObjectiveKind.RvR && !(rvrEligible && AutonomousBotGoalPolicy.LevelAllowsFrontierRvr(level))
+            ? eAutonomousObjectiveKind.SoloPve : kind;
     }
 
-    /// <summary>Below level 20 only the configured solo/group weights are used.</summary>
-    public static Allocation TargetForLowLevelPopulation(int count)
-    {
-        var weights = AutonomousBotGoalPolicy.Settings.Levels1To19;
-        return Allocate(count, weights.SoloPve / 100d, weights.GroupPve / 100d, 0, weights.Battlegrounds / 100d);
-    }
+    private static eAutonomousObjectiveKind RollFor(GameBot bot, bool excludeGroup = false, bool excludeBattlegrounds = false) =>
+        RollObjective(bot.Level, IsRvrEligible(bot.PersistentRecord, DateTime.UtcNow), null, excludeGroup, excludeBattlegrounds);
+
+    private static (eRealm Realm, int Band) BucketOf(GameBot bot) =>
+        (bot.Realm, bot.Level >= 50 ? 50 : bot.Level >= 20 ? 20 : 0);
 
     /// <summary>
-    /// Battleground slots can only go to bots whose level fits a bracket (levels 15-35);
-    /// the share the rest of the band can't use is handed back to solo/group PvE in their ratio.
-    /// </summary>
-    public static Allocation LimitBattlegrounds(Allocation target, int eligible)
-    {
-        int surplus = target.Battlegrounds - Math.Clamp(eligible, 0, target.Battlegrounds);
-        if (surplus <= 0) return target;
-        int pve = target.SoloPve + target.GroupPve;
-        int toSolo = pve == 0 ? surplus : (int)Math.Round(surplus * (double)target.SoloPve / pve);
-        return target with { SoloPve = target.SoloPve + toSolo, GroupPve = target.GroupPve + surplus - toSolo,
-            Battlegrounds = target.Battlegrounds - surplus };
-    }
-
-    public static bool CanTakeBattleground(GameBot bot) =>
-        bot != null && AutonomousBotGoalPolicy.Allows(bot.Level, eAutonomousObjectiveKind.Battleground);
-
-    private static Allocation Allocate(int count, double soloWeight, double groupWeight, double rvrWeight, double battlegroundWeight = 0)
-    {
-        count = Math.Max(0, count);
-        double[] desired = { count * soloWeight, count * groupWeight, count * rvrWeight, count * battlegroundWeight };
-        int[] target = desired.Select(value => (int)Math.Floor(value)).ToArray();
-        foreach (int index in Enumerable.Range(0, target.Length)
-                     .OrderByDescending(index => desired[index] - target[index])
-                     .ThenBy(index => index)
-                     .Take(count - target.Sum()))
-            target[index]++;
-        return new Allocation(target[0], target[1], target[2], target[3]);
-    }
-
-    /// <summary>
-    /// Rebalances by realm and level band. A stable allocation lives for one
-    /// minute (and is persisted), avoiding per-think thrash while distributing
-    /// all valid members without travel, density, or class preference.
+    /// Once a minute: closes finished tasks and overdue waits, then lets each free bot roll its own next activity.
     /// </summary>
     public static void ReconcileIfDue()
     {
@@ -325,49 +250,15 @@ public static class AutonomousObjectiveAssignments
             }
             _epoch++;
             Interlocked.Exchange(ref _nextRebalanceTick, nowTick + RebalanceIntervalMilliseconds);
-            foreach (IGrouping<(eRealm Realm, int Band), GameBot> bucket in roster.GroupBy(bot =>
-                         (bot.Realm, bot.Level >= 50 ? 50 : bot.Level >= 20 ? 20 : 0)))
+            foreach (GameBot bot in roster.Where(bot => !IsBetweenPveTasks(bot)))
             {
-                GameBot[] members = bucket.Where(bot => !IsBetweenPveTasks(bot)).ToArray();
-                // Fisher-Yates, rather than a scored ordering: among the legal
-                // realm/level bucket every bot has equal selection probability.
-                for (int index = members.Length - 1; index > 0; index--)
+                if (bot.Group == null && Is(bot, eAutonomousObjectiveKind.GroupPve) && GroupMatchmakingTimedOutOnline(bot))
                 {
-                    int other = Random.Shared.Next(index + 1);
-                    (members[index], members[other]) = (members[other], members[index]);
-                }
-
-                Allocation target = bucket.Key.Band == 0
-                    ? TargetForLowLevelPopulation(members.Length)
-                    : bucket.Key.Band == 20
-                        ? TargetForMidLevelPopulation(members.Select(member => (int)member.Level).ToArray())
-                        : TargetForPopulation(members.Length, true);
-                target = LimitBattlegrounds(target, members.Count(CanTakeBattleground));
-                int currentRvr = members.Count(bot => Is(bot, eAutonomousObjectiveKind.RvR));
-                foreach (GameBot bot in members.Where(bot => bot.Group == null &&
-                             Is(bot, eAutonomousObjectiveKind.GroupPve) &&
-                             GroupMatchmakingTimedOutOnline(bot)).ToArray())
-                {
-                    bool useRvr = IsRvrEligible(bot.PersistentRecord, utcNow) && currentRvr < target.RvR;
-                    eAutonomousObjectiveKind fallback = useRvr
-                        ? eAutonomousObjectiveKind.RvR : eAutonomousObjectiveKind.SoloPve;
-                    if (AutonomousBotGoalPolicy.IsConfigured)
-                    {
-                        var weights = AutonomousBotGoalPolicy.WeightsFor(bot.Level);
-                        if (!weights.Allows((int)fallback))
-                            fallback = AutonomousBotGoalPolicy.Choose(bot.Level, excludeGroup: true);
-                    }
-                    // No frontier tour below 40 (Assign enforces it too): the log and the RvR count say what is assigned.
-                    if (fallback == eAutonomousObjectiveKind.RvR && !AutonomousBotGoalPolicy.LevelAllowsFrontierRvr(bot.Level))
-                    {
-                        fallback = eAutonomousObjectiveKind.SoloPve;
-                        useRvr = false;
-                    }
-                    if (useRvr) currentRvr++;
+                    eAutonomousObjectiveKind fallback = RollFor(bot, excludeGroup: true);
                     DOL.Logging.LoggerManager.Create(typeof(AutonomousObjectiveAssignments)).Warn(
                         $"AUTONOMOUS_GROUP_MATCHMAKING_TIMEOUT bot=\"{bot.Name}\" id={bot.DatabaseID} " +
                         $"realm={GlobalConstants.RealmToName(bot.Realm)} level={bot.Level} waitedMinutes=20 fallback={fallback}");
-                    Assign(bot, fallback, bucket.Key, ++_epoch);
+                    Assign(bot, fallback, BucketOf(bot), ++_epoch);
                     bot.PersistentRecord.CurrentCampId = string.Empty;
                     bot.PersistentRecord.TargetName = string.Empty;
                     bot.PersistentRecord.TravelDestination = string.Empty;
@@ -378,84 +269,11 @@ public static class AutonomousObjectiveAssignments
                     bot.MarkAutonomousStateDirty();
                     AutonomousBotStatusPersistence.Queue(bot);
                 }
-                // A live RvR tour is per bot and is never disturbed by the
-                // shared seven-minute allocator. It continues through reloads
-                // because its expiry is held by the persistent record.
-                GameBot[] lockedRvr = members.Where(bot => HasActiveRvrTenure(bot.PersistentRecord, utcNow) ||
-                    groupOwned.Contains(bot) && Is(bot, eAutonomousObjectiveKind.RvR)).ToArray();
-                GameBot[] lockedPve = members.Where(bot => HasActivePveAssignment(bot.PersistentRecord, utcNow) ||
-                    groupOwned.Contains(bot) && !Is(bot, eAutonomousObjectiveKind.RvR)).ToArray();
-                int assignedSolo = lockedPve.Count(bot => Parse(bot.PersistentRecord.ObjectiveKind) == eAutonomousObjectiveKind.SoloPve);
-                int assignedGroup = lockedPve.Count(bot => Parse(bot.PersistentRecord.ObjectiveKind) == eAutonomousObjectiveKind.GroupPve);
-                int assignedBattleground = lockedPve.Count(bot => Parse(bot.PersistentRecord.ObjectiveKind) == eAutonomousObjectiveKind.Battleground);
-                int assignedRvr = lockedRvr.Length;
-                // A battleground slot is drawn with the same odds as the remaining solo/group need.
-                bool TakesBattleground(GameBot bot, int otherNeeded)
-                {
-                    int needed = Math.Max(0, target.Battlegrounds - assignedBattleground);
-                    return needed > 0 && CanTakeBattleground(bot) && Random.Shared.Next(needed + Math.Max(0, otherNeeded)) < needed;
-                }
-                // With personalities on, a pool's open slots are planned together so the type decides WHO takes
-                // each goal (No-lifers and Daredevils to RvR, Socialites to groups...); the mix still decides how
-                // many (AutonomousBotPersonality.PlanGoals, review of goals 2026-10-17). Off: the old draw, unchanged.
-                eAutonomousObjectiveKind?[] Plan(GameBot[] pool, bool withRvr) =>
-                    AutonomousBotPersonality.Enabled
-                        ? AutonomousBotPersonality.PlanGoals(pool.Select(AutonomousBotPersonality.PlannerType).ToArray(),
-                            pool.Select(CanTakeBattleground).ToArray(), target.SoloPve - assignedSolo, target.GroupPve - assignedGroup,
-                            withRvr ? target.RvR - assignedRvr : 0, target.Battlegrounds - assignedBattleground, Random.Shared)
-                        : new eAutonomousObjectiveKind?[pool.Length];
-
-                GameBot[] pvePool = members.Where(bot => !groupOwned.Contains(bot) && !HasActiveRvrTenure(bot.PersistentRecord, utcNow) &&
-                                                         !HasActivePveAssignment(bot.PersistentRecord, utcNow) &&
-                                                         !IsRvrEligible(bot.PersistentRecord, utcNow)).ToArray();
-                eAutonomousObjectiveKind?[] pvePlan = Plan(pvePool, false);
-                foreach (int i in AutonomousBotPersonality.PlannedFirst(pvePlan))
-                {
-                    GameBot bot = pvePool[i];
-                    eAutonomousObjectiveKind kind = pvePlan[i] ?? (TakesBattleground(bot,
-                        Math.Max(0, target.SoloPve - assignedSolo) + Math.Max(0, target.GroupPve - assignedGroup))
-                        ? eAutonomousObjectiveKind.Battleground
-                        : ChoosePveObjective(target, assignedSolo, assignedGroup));
-                    if (kind == eAutonomousObjectiveKind.Battleground)
-                        assignedBattleground++;
-                    else if (kind == eAutonomousObjectiveKind.SoloPve)
-                        assignedSolo++;
-                    else
-                        assignedGroup++;
-                    Assign(bot, kind, bucket.Key, _epoch);
-                }
-
-                GameBot[] rvrPool = members.Where(bot => !groupOwned.Contains(bot) && !HasActiveRvrTenure(bot.PersistentRecord, utcNow) &&
-                                                         !HasActivePveAssignment(bot.PersistentRecord, utcNow) &&
-                                                         IsRvrEligible(bot.PersistentRecord, utcNow)).ToArray();
-                eAutonomousObjectiveKind?[] rvrPlan = Plan(rvrPool, true);
-                foreach (int i in AutonomousBotPersonality.PlannedFirst(rvrPlan))
-                {
-                    GameBot bot = rvrPool[i];
-                    eAutonomousObjectiveKind kind;
-                    int rvrNeeded = Math.Max(0, target.RvR - assignedRvr);
-                    int soloNeeded = Math.Max(0, target.SoloPve - assignedSolo);
-                    int groupNeeded = Math.Max(0, target.GroupPve - assignedGroup);
-                    if (rvrPlan[i] is { } planned)
-                        kind = planned;
-                    else if (rvrNeeded > 0 && Random.Shared.Next(rvrNeeded + soloNeeded + groupNeeded) < rvrNeeded)
-                        kind = eAutonomousObjectiveKind.RvR;
-                    else if (TakesBattleground(bot, soloNeeded + groupNeeded))
-                        kind = eAutonomousObjectiveKind.Battleground;
-                    else if (AutonomousBotGoalPolicy.IsConfigured && rvrNeeded + soloNeeded + groupNeeded == 0)
-                        kind = AutonomousBotPersonality.ChooseGoal(bot, () => AutonomousBotGoalPolicy.Choose(bot.Level));
-                    else
-                        kind = ChoosePveObjective(target, assignedSolo, assignedGroup);
-
-                    switch (kind)
-                    {
-                        case eAutonomousObjectiveKind.SoloPve: assignedSolo++; break;
-                        case eAutonomousObjectiveKind.GroupPve: assignedGroup++; break;
-                        case eAutonomousObjectiveKind.RvR: assignedRvr++; break;
-                        case eAutonomousObjectiveKind.Battleground: assignedBattleground++; break;
-                    }
-                    Assign(bot, kind, bucket.Key, _epoch);
-                }
+                // A running tour or task, or one the group owns, is never disturbed. Both expiries are on the
+                // persistent record, so they continue through reloads.
+                if (!groupOwned.Contains(bot) && !HasActiveRvrTenure(bot.PersistentRecord, utcNow) &&
+                    !HasActivePveAssignment(bot.PersistentRecord, utcNow))
+                    Assign(bot, RollFor(bot), BucketOf(bot), _epoch);
             }
         }
     }
@@ -483,18 +301,15 @@ public static class AutonomousObjectiveAssignments
     {
         if (bot?.IsAutonomousWorldBot != true || bot.IsTemporaryGroupHelper || bot.Group != null || bot.PersistentRecord == null)
             return;
-        // Do not acquire the allocation lock from the group coordinator: the
-        // allocation pass itself can remove group members. A fresh independent
+        // Do not acquire the assignment lock from the group coordinator: the
+        // minute pass itself can remove group members. A fresh independent
         // task resets only work, never progress/items. Every level must finish
         // one PvE assignment after an RvR tour before becoming eligible again.
-        bool leavingRvr = Is(bot, eAutonomousObjectiveKind.RvR);
-        if (leavingRvr)
+        if (Is(bot, eAutonomousObjectiveKind.RvR))
             bot.PersistentRecord.ObjectiveRvrEligibleUtc = AutonomousBotGoalPolicy.IsConfigured ? string.Empty : PveCompletionRequired;
         if (TryBeginBetweenTaskServices(bot))
             return;
-        Assign(bot, AutonomousBotGoalPolicy.IsConfigured ? AutonomousBotPersonality.ChooseGoal(bot, () => AutonomousBotGoalPolicy.Choose(bot.Level)) :
-            bot.Level >= 50 && !leavingRvr ? RollLevelFiftyObjective() : eAutonomousObjectiveKind.SoloPve,
-            (bot.Realm, bot.Level >= 50 ? 50 : bot.Level >= 20 ? 20 : 0), GameLoop.GameLoopTime);
+        Assign(bot, RollFor(bot), BucketOf(bot), GameLoop.GameLoopTime);
         bot.PersistentRecord.CurrentCampId = string.Empty;
         bot.PersistentRecord.TargetName = string.Empty;
         bot.PersistentRecord.TravelDestination = string.Empty;
@@ -507,21 +322,12 @@ public static class AutonomousObjectiveAssignments
     public static void EndBattlegroundTour(GameBot bot, string reason)
     {
         if (bot?.PersistentRecord == null || !Is(bot, eAutonomousObjectiveKind.Battleground)) return;
-        eAutonomousObjectiveKind next = AutonomousBotGoalPolicy.IsConfigured
-            ? AutonomousBotGoalPolicy.Choose(bot.Level, excludeBattlegrounds: true)
-            : eAutonomousObjectiveKind.SoloPve;
-        Assign(bot, next, (bot.Realm, bot.Level >= 50 ? 50 : bot.Level >= 20 ? 20 : 0), GameLoop.GameLoopTime);
+        Assign(bot, RollFor(bot, excludeBattlegrounds: true), BucketOf(bot), GameLoop.GameLoopTime);
         bot.PersistentRecord.CurrentCampId = bot.PersistentRecord.TargetName = bot.PersistentRecord.TravelDestination = string.Empty;
         bot.PersistentRecord.ObjectivePhase = reason;
         bot.MarkAutonomousStateDirty();
         AutonomousBotStatusPersistence.Queue(bot);
     }
-
-    public static bool GroupMatchmakingTimedOut(OfflineWorldBotRecord record, DateTime utcNow) =>
-        record != null && Parse(record.ObjectiveKind) == eAutonomousObjectiveKind.GroupPve &&
-        DateTime.TryParse(record.ObjectiveAssignedUtc, null,
-            System.Globalization.DateTimeStyles.RoundtripKind, out DateTime assignedUtc) &&
-        utcNow.ToUniversalTime() - assignedUtc.ToUniversalTime() >= GroupMatchmakingTimeout;
 
     private static bool GroupMatchmakingTimedOutOnline(GameBot bot)
     {
@@ -557,9 +363,6 @@ public static class AutonomousObjectiveAssignments
     public static bool IsAwaitingGroupMatchmaking(GameBot bot) =>
         bot?.IsAutonomousWorldBot == true && !bot.IsTemporaryGroupHelper && bot.Group == null &&
         bot.PersistentRecord != null && Is(bot, eAutonomousObjectiveKind.GroupPve);
-
-    public static bool IsProtectedGroupMatchmakingState(eAutonomousObjectiveKind kind, bool hasGroup) =>
-        kind == eAutonomousObjectiveKind.GroupPve && !hasGroup;
 
     /// <summary>
     /// A capital relocation invalidates the controller's in-memory route and
@@ -659,7 +462,7 @@ public static class AutonomousObjectiveAssignments
     }
 
     /// <summary>
-    /// The allocator runs once a minute, so a bot that logs in (or finishes a task) first picks and walks
+    /// Activities are rolled once a minute, so a bot that logs in (or finishes a task) first picks and walks
     /// to a camp with no assignment, then loses that walk when its first assignment arrives (2026-10-18:
     /// 111 of 148 goal attempts by 120 new bots ended "Objective assignment changed" after 7-47 seconds).
     /// A first PvE assignment for an ungrouped bot keeps that camp; RvR, battleground and between-task
@@ -680,7 +483,7 @@ public static class AutonomousObjectiveAssignments
         hasCamp && !grouped && !betweenTasks &&
         (kind == eAutonomousObjectiveKind.SoloPve || kind == eAutonomousObjectiveKind.GroupPve && !campIsDungeon);
 
-    /// <summary>An allocator-made solo or party-queue id (<c>realm-band-epoch-Kind</c>); never a raid, RvR or between-task id.</summary>
+    /// <summary>A rolled solo or party-queue id (<c>realm-band-epoch-Kind</c>); never a raid, RvR or between-task id.</summary>
     public static bool IsOrdinaryPveAssignmentId(string assignmentId) =>
         !string.IsNullOrEmpty(assignmentId) && !assignmentId.StartsWith(BetweenTasksPrefix, StringComparison.Ordinal) &&
         !assignmentId.Contains("-raid-", StringComparison.Ordinal) &&
@@ -745,11 +548,6 @@ public static class AutonomousObjectiveAssignments
             now < end.ToUniversalTime();
     }
 
-    public static eAutonomousObjectiveKind RollLevelFiftyObjective(Random random = null)
-    {
-        return AutonomousBotGoalPolicy.Choose(50, random);
-    }
-
     public static void MarkPveTaskCompleted(GameBot bot)
     {
         if (bot?.PersistentRecord == null || Is(bot, eAutonomousObjectiveKind.RvR) || IsBetweenPveTasks(bot)) return;
@@ -772,7 +570,7 @@ public static class AutonomousObjectiveAssignments
         BetweenTaskPlan plan = RollBetweenTaskPlan(bot.HasSpendableAutonomousTrainingPoints,
             AutonomousBotEconomy.IsBackpackNearlyFull(bot), Random.Shared.NextDouble(), Random.Shared.NextDouble(),
             bot.IsAutonomousTrainingOverdue);
-        bool downtime = AutonomousBotPersonality.RollTownBreak(bot, Random.Shared.NextDouble());
+        bool downtime = AutonomousTownDowntime.RollAtTaskBoundary(Random.Shared.NextDouble());
         // A crafter with a paid order to make always goes.
         bool craft = AutonomousBotCrafting.WantsTrip(AutonomousBotCrafting.IsTrained(bot), bot.Level,
             AutonomousBotCrafting.MaterialStacks(bot), Random.Shared.NextDouble()) ||
@@ -816,9 +614,6 @@ public static class AutonomousObjectiveAssignments
                 $"region={bot.CurrentRegionID} x={bot.X} y={bot.Y} z={bot.Z} " +
                 $"goal=\"{bot.PersistentRecord.CurrentGoal}\" activity=\"{bot.PersistentRecord.Activity}\" " +
                 $"assignment=\"{bot.PersistentRecord.ObjectiveAssignmentId}\"");
-        bool pveRequired = bot.PersistentRecord.ObjectiveRvrEligibleUtc == PveCompletionRequired;
-        Assign(bot, AutonomousBotGoalPolicy.IsConfigured ? AutonomousBotPersonality.ChooseGoal(bot, () => AutonomousBotGoalPolicy.Choose(bot.Level)) :
-            bot.Level >= 50 && !pveRequired ? RollLevelFiftyObjective() : eAutonomousObjectiveKind.SoloPve,
-            (bot.Realm, bot.Level >= 50 ? 50 : bot.Level >= 20 ? 20 : 0), GameLoop.GameLoopTime);
+        Assign(bot, RollFor(bot), BucketOf(bot), GameLoop.GameLoopTime);
     }
 }

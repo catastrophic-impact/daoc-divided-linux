@@ -6,7 +6,6 @@
 # a toast with a toast; anything else gets an emote. Short, never a lecture.
 @kind reply
 @answers player_rp_greeting
-@who *
 well met, friend
 hail and well met
 aye, well met
@@ -16,20 +15,17 @@ and to you, friend
 *tips hat* hail
 hail, friend. fair travels
 *bows* well met
-@who Socialite
 well met {player}, sit and share the fire
 *bows* well met, {player}
 
 @kind reply
 @answers player_rp_challenge
-@who *
 peace, friend. i am of the realm
 *raises hands* no quarrel here
 easy, i am but a traveler
 i come in peace, friend
 *sheathes blade* a friend of the realm
 nay, no trouble from me
-@who Daredevil
 *grips sword* name the place and time
 @realm alb
 peace, i serve Albion as you do
@@ -40,7 +36,6 @@ peace, i am of Hibernia, same as thee
 
 @kind reply
 @answers player_rp_question
-@who *
 i know not, friend. ask at the guard post
 nay, i have not seen such a one
 alas, i cannot say
@@ -51,7 +46,6 @@ ask the townsfolk, they know more than i
 
 @kind reply
 @answers player_rp_mourn
-@who *
 *bows head*
 *kneels a moment*
 may they rest well
@@ -61,7 +55,6 @@ rest easy, friend
 
 @kind reply
 @answers player_rp_toast
-@who *
 *raises a mug*
 *raises a tankard* aye!
 *drinks*
@@ -76,7 +69,6 @@ to Hibernia!
 
 @kind reply
 @answers player_rp_emote
-@who *
 *nods*
 *bows*
 *smiles*
@@ -86,7 +78,6 @@ to Hibernia!
 
 @kind reply
 @answers player_rp_remark
-@who *
 aye
 aye, true enough
 *nods* aye
@@ -96,7 +87,6 @@ aye, that it is
 # ---- a mishap told for a laugh ("i fell off the bridge again", "1 shotted by a grey con") -------------------------------
 @kind reply
 @answers player_mishap
-@who *
 lol rip
 rip lol
 ouch lol
@@ -110,17 +100,13 @@ oof, rip
 we have all done that
 lol again?
 hah, smooth
-@who NoLifer
 did that once, never again
-@who Socialite
 aww lol, you ok?
-@who Daredevil
 lol thats how i do it too
 
 # ---- relief after a close fight ("that was close", "phew") ----------------------------------------------------------
 @kind reply
 @answers player_close
-@who *
 too close lol
 phew
 heart attack lol
@@ -129,13 +115,11 @@ yeah that was close
 lol my heart
 i thought we were dead
 close one heh
-@who Daredevil
 close? that was fun lol
 
 # ---- an apology from the player ("sorry, my fault", "my bad") ---------------------------------------------------------
 @kind reply
 @answers player_sorry
-@who *
 no worries at all
 its ok
 happens
@@ -143,7 +127,5 @@ all good
 dont worry about it
 np, happens to everyone
 nah its fine
-@who Socialite
 aw no worries {player}
-@who NoLifer
 np, just dont do it again lol

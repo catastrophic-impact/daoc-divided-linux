@@ -7,7 +7,7 @@ namespace DOL.GS;
 
 /// <summary>
 /// World-driven bursts (Beta 1.1.2, docs/bot-voices/CHAT-BUDGETS.md): a keep taken, a relic moved, a raid won or wiped, a
-/// server first or a nemesis paid back sets off a short burst of varied reactions in /faction ("again??", "omw", "gj all"),
+/// server first sets off a short burst of varied reactions in /faction ("again??", "omw", "gj all"),
 /// and for the realm's big moments a line or two in a capital's /broadcast where a player hears it, the way a 2003 alarm
 /// rippled through every channel. 3-6 lines (chat-budget.json), early ones close together and later ones spread out (a
 /// half-life of about two minutes in the research), each from a different bot, none a near-copy, and none once /faction is
@@ -52,23 +52,18 @@ public static class AutonomousChatBursts
     /// </summary>
     public static bool IsEvent(string trigger) => trigger == "first" || BurstsOn(trigger);
 
-    /// <summary>A bot's own moment (a nemesis, a revenge): one or two bots react, not a crowd.</summary>
-    public static bool Personal(string trigger) => trigger is "nemesis" or "revenge";
-
     /// <summary>
     /// How many reactions a burst may have (1.1.3, owner 2026-11-08: three congratulations within 13 s to one kill line, and a
-    /// fourth 40 s later): one or two for a bot's own moment, at most three for realm news (a keep, a relic, a raid). Pure.
+    /// fourth 40 s later): at most three for realm news (a keep, a relic, a raid). Pure.
     /// </summary>
     public static int CappedSize(string trigger, int size, int realmBots, Random random)
     {
-        if (Personal(trigger))
-            return random.NextDouble() < 0.4 ? 2 : 1;
         return Math.Clamp(size, 1, 3);
     }
 
-    /// <summary>How long after its trigger a burst's reactions may come: 20 s for a bot's own moment, 40 s for an event.</summary>
+    /// <summary>How long after its trigger a burst's reactions may come: at most 40 s.</summary>
     public static int SpreadMs(string trigger, AutonomousChatBudget.Settings settings) =>
-        Math.Min(Math.Max(5, settings.BurstSpreadS) * 1_000, Personal(trigger) ? 20_000 : 40_000);
+        Math.Min(Math.Max(5, settings.BurstSpreadS) * 1_000, 40_000);
 
     /// <summary>
     /// The longer reactions a channel heard over the evening (1.1.3, after RC5: "ugh, that one again", "oh well not my keep" and
@@ -158,11 +153,10 @@ public static class AutonomousChatBursts
             AutonomousChatWhy.CountHeld(AutonomousChatBudget.Channel.Faction, AutonomousChatWhy.Held.Ceiling);
             return;
         }
-        // Bots plausibly there to react: free to type, and for a bot's own frontier moment, ones in the same region first.
+        // Bots plausibly there to react: free to type.
         GameBot[] crowd = AutonomousBotRegistry.Snapshot()
             .Where(bot => bot != first && bot.Realm == realm && AutonomousLivingServer.CanTalk(bot) && !bot.IsTemporaryGroupHelper && !bot.InCombat)
-            .OrderByDescending(bot => Personal(trigger) && first != null && bot.CurrentRegion == first.CurrentRegion ? 1 : 0)
-            .ThenBy(_ => random.Next()).Take(size * 3).ToArray();
+            .OrderBy(_ => random.Next()).Take(size * 3).ToArray();
         if (crowd.Length == 0)
             return;
         string lane = AutonomousChatExchange.FactionKey(realm);

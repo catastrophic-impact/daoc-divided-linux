@@ -45,7 +45,9 @@ namespace DOL.GS
 
             AbstractGameKeep central = GameServer.KeepManager.GetKeepsOfRegion(bracket.RegionId)
                 .FirstOrDefault(keep => !keep.IsPortalKeep); // starts neutral (realm none); taken from any realm
-            bool assault = central != null && central.Realm != bot.Realm;
+            // daoc-divided-linux: the keep is only gone for when the realm's bots called it (else roam and hunt)
+            bool assault = central != null && central.Realm != bot.Realm &&
+                AutonomousBattlegroundKeepCall.Wants(bracket.RegionId, bot.Realm, central.InCombat);
             if (central != null)
             {
                 // Rebuilt only when the target changes (no per-turn allocation).
@@ -317,7 +319,7 @@ namespace DOL.GS
             }
             IssueVariedRvrPath(bot, _battlegroundRoamPoint.Value);
             SetBattlegroundStatus(bot, bracket, "Roaming the battleground",
-                central != null ? $"{central.Name} is held by our realm" : "Hunting enemy realms on the field");
+                central != null && central.Realm == bot.Realm ? $"{central.Name} is held by our realm" : "Hunting enemy realms on the field");
             return true;
         }
 

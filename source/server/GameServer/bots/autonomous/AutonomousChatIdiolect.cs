@@ -18,7 +18,7 @@ public static class AutonomousChatIdiolect
     /// <summary>A bot's habits, from its id (about a third of bots have one or more).</summary>
     public static Habit HabitsOf(long botId)
     {
-        ulong roll = AutonomousBotPersonality.Mix(botId, 61);
+        ulong roll = BotHash.Mix(botId, 61);
         Habit habits = Habit.None;
         if (roll % 100 < 14) habits |= Habit.ShortWords;
         if (roll / 100 % 100 < 8) habits |= Habit.DoubleQuestion;

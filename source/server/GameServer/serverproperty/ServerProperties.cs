@@ -2757,15 +2757,9 @@ namespace DOL.GS.ServerProperties
 		public static bool BOT_GUILD_ALLIANCES;
 
 		/// <summary>
-		/// Autonomous gamebots have personality types and traits that tilt how they spend their time.
-		/// </summary>
-		[ServerProperty("bots", "bot_personalities_enabled", "Autonomous gamebots get a personality (Leveler, Socialite, Daredevil, Explorer, Crafter, No-lifer) and traits, fixed from their id, that tilt town breaks, solo versus group goals, dungeon choice, camp choice and how often they talk (see docs/BOT-PERSONALITIES.md). Hard rules never change. False keeps today's behavior.", false)]
-		public static bool BOT_PERSONALITIES_ENABLED;
-
-		/// <summary>
 		/// Autonomous gamebots react to a player-shaped attacker like a player (stefanrows/OfflineDAoC 0.271).
 		/// </summary>
-		[ServerProperty("bots", "bot_incoming_fire_reaction", "Autonomous gamebots hit by a player, bot or pet react like a player: a 0.3-2.5 s reaction delay (healers heal meanwhile; shorter for tanks and bold personalities), an area spell from a distance doesn't make its caster the bot's target, and healers cure a dotted group with the group cure. Companions and bots in your group are not affected. False keeps the immediate reaction.", true)]
+		[ServerProperty("bots", "bot_incoming_fire_reaction", "Autonomous gamebots hit by a player, bot or pet react like a player: a 0.3-2.5 s reaction delay (healers heal meanwhile; shorter for tanks), an area spell from a distance doesn't make its caster the bot's target, and healers cure a dotted group with the group cure. Companions and bots in your group are not affected. False keeps the immediate reaction.", true)]
 		public static bool BOT_INCOMING_FIRE_REACTION;
 
 		[ServerProperty("bots", "bot_party_main_assist", "Autonomous PvE parties focus the first tank's monster. Bots leave controlled monsters alone and defend themselves below half health. Player groups, raids and battle zones keep their own targeting.", true)]
@@ -2777,7 +2771,7 @@ namespace DOL.GS.ServerProperties
 		/// <summary>
 		/// RvR perception (owner 2026-11-01): autonomous gamebots notice enemy players in RvR by chance, react after a moment and call it to their group.
 		/// </summary>
-		[ServerProperty("bots", "rvr_bot_perception", "In the frontier, battlegrounds and Darkness Falls, an autonomous gamebot notices an enemy player (or a player's companion or pet) by chance: always within 1,000 units, never beyond 3,500; one bot looking on its own takes about 1.5 s at 1,500 units, 6 s at 2,500 and 20 s at 3,400 (the median), less when the enemy is fighting, casting, in a group of 3 or more or in front of the bot, more when it stands still. At most 3 bots of a realm look for the same enemy each second; the others learn of it from their call. It engages 0.5-2 s later (faster at higher level and for bold personalities). Enemy gamebots, siege, guards, doors and monsters are unchanged, and a bot or group under attack fights back at once. False keeps the old instant sighting up to 5,000 units.", true)]
+		[ServerProperty("bots", "rvr_bot_perception", "In the frontier, battlegrounds and Darkness Falls, an autonomous gamebot notices an enemy player (or a player's companion or pet) by chance: always within 1,000 units, never beyond 3,500; one bot looking on its own takes about 1.5 s at 1,500 units, 6 s at 2,500 and 20 s at 3,400 (the median), less when the enemy is fighting, casting, in a group of 3 or more or in front of the bot, more when it stands still. At most 3 bots of a realm look for the same enemy each second; the others learn of it from their call. It engages 0.5-2 s later (faster at higher level). Enemy gamebots, siege, guards, doors and monsters are unchanged, and a bot or group under attack fights back at once. False keeps the old instant sighting up to 5,000 units.", true)]
 		public static bool RVR_BOT_PERCEPTION;
 
 		/// <summary>
@@ -2810,7 +2804,7 @@ namespace DOL.GS.ServerProperties
 		/// <summary>
 		/// Autonomous gamebots speak lines from the bot-voices corpus in their own writing style.
 		/// </summary>
-		[ServerProperty("bots", "bot_voices_enabled", "Autonomous gamebots say pre-written, period lines (docs/bot-voices/DESIGN.md) chosen by personality, level, realm, class and situation, each in its own writing style, without repeating a line in a realm within 6 hours. On by default since Beta 1.1 (the talking update). False keeps the old lines.", true)]
+		[ServerProperty("bots", "bot_voices_enabled", "Autonomous gamebots say pre-written, period lines (docs/bot-voices/DESIGN.md) chosen by level, realm, class and situation, each in its own writing style, without repeating a line in a realm within 6 hours. On by default since Beta 1.1 (the talking update). False keeps the old lines.", true)]
 		public static bool BOT_VOICES_ENABLED;
 
 		/// <summary>
@@ -2822,7 +2816,7 @@ namespace DOL.GS.ServerProperties
 		/// <summary>
 		/// Bots now and then start a private tell with the player (the talking update).
 		/// </summary>
-		[ServerProperty("bots", "bot_voices_tells", "When bot voices and bot memory are on: now and then (at most every 25-45 minutes) a bot sends you a tell: a friend saying hello or passing on news, a guildmate, or a solo bot of your level nearby asking to duo.", true)]
+		[ServerProperty("bots", "bot_voices_tells", "When bot voices are on: bots answer by tell when you look for a group in /lfg, or invite one that is busy or too far off.", true)]
 		public static bool BOT_VOICES_TELLS;
 
 		/// <summary>
@@ -2871,10 +2865,6 @@ namespace DOL.GS.ServerProperties
 
 		// ---- Server life (docs/LIVING-SERVER.md). Every part is off by default. ----
 
-		/// <summary>Bots remember the player: greetings by name, thanks for a rez or a group, gossip, grudges.</summary>
-		[ServerProperty("bots", "bot_living_memory", "Server life: autonomous gamebots of your realm remember grouping with you, your rezzes and rude words; they greet you by name, thank you for an old rez, answer you by name, mention you in /faction now and then, and stay cool after insults. Chat only. On by default since Beta 1.1. False keeps today's bots.", true)]
-		public static bool BOT_LIVING_MEMORY;
-
 		/// <summary>Grats from nearby, grouped and guilded bots when a character dings; /faction grats for a 50.</summary>
 		[ServerProperty("bots", "bot_living_grats", "Server life: when you or a bot gains a level, groupmates say grats in /group and bots nearby in /say, and a realm's bots cheer a new level 50 in /faction. On by default since Beta 1.1.", true)]
 		public static bool BOT_LIVING_GRATS;
@@ -2887,18 +2877,6 @@ namespace DOL.GS.ServerProperties
 		[ServerProperty("bots", "bot_living_alarms", "Server life: a bot in the frontier that sees 3 or more enemies calls it out in /faction (rough size, classes, place), at most one call per realm every 2 minutes.", true)]
 		public static bool BOT_LIVING_ALARMS;
 
-		/// <summary>Bots remember who killed them in RvR, call them out and celebrate revenge.</summary>
-		[ServerProperty("bots", "bot_living_nemesis", "Server life: a bot killed by an enemy remembers its killer, names it (by race and class) in /faction after the second kill, and celebrates when it kills that enemy back. Kills are recorded for the Camelot Herald's Most Wanted.", true)]
-		public static bool BOT_LIVING_NEMESIS;
-
-		/// <summary>When bots are online: the whole roster (off), shaped around your session, or by the real clock.</summary>
-		[ServerProperty("bots", "bot_schedule_mode", "Server life: when autonomous gamebots are online. off = the whole roster (today's behavior); session = each bot plays sessions of 1-4 hours with 20 minutes to 2 hours away, timed from server start; clock = your PC's time of day (busiest 7-11pm and weekends, quiet overnight).", "off")]
-		public static string BOT_SCHEDULE_MODE;
-
-		/// <summary>Bots take short breaks (brb) and now and then go linkdead and come back.</summary>
-		[ServerProperty("bots", "bot_living_breaks", "Server life: an idle bot now and then says brb and logs off for 5-25 minutes, and a bot grouped with you rarely goes linkdead for 30-90 seconds (the group hears about it) and comes back with an apology. Never during a fight, siege or relic march.", false)]
-		public static bool BOT_LIVING_BREAKS;
-
 		/// <summary>Idle bots look around, emote, shift their feet, wave at you and cheer a ding nearby.</summary>
 		[ServerProperty("bots", "bot_living_body_language", "Server life: autonomous gamebots standing around in town, waiting for their group or resting look around, emote now and then (ponder, shrug, laugh, stretch their legs with a step or two in town), turn and wave at you when you walk up, and cheer when someone dings nearby. Only where a real player can see it; never in a fight. Bots cannot jump or sit (the game sends no such state for them).", true)]
 		public static bool BOT_LIVING_BODY_LANGUAGE;
@@ -2906,6 +2884,10 @@ namespace DOL.GS.ServerProperties
 		/// <summary>Bot-led groups (docs/BOT-LED-GROUPS.md): the leader of a gamebot party may invite you, and you can just follow.</summary>
 		[ServerProperty("bots", "bot_group_invite_player", "Bot-led groups: the leader of a gamebot party of your realm and level hunting where you can walk or ride may send you a tell and the group invite box, at most once every 45 minutes unasked (never while you fight, ride, trade, are grouped, have /spawn companions out, are /afk or in the frontier). Say yes and you follow: the leader picks the camp (at most 6 levels above you), the meeting spot and the pulls, and waits for you. False stops unasked invites; /lfg still gets you one.", true)]
 		public static bool BOT_GROUP_INVITE_PLAYER;
+
+		/// <summary>Per slot, the chance of a merchant upgrade for a bot's level at login.</summary>
+		[ServerProperty("bots", "bot_level_gear_chance_percent", "When an autonomous gamebot below level 50 logs in, each equipment slot has this chance (rolled once per level) of getting the best merchant item for its level, if that beats what it wears. 0 = off.", 50)]
+		public static int BOT_LEVEL_GEAR_CHANCE_PERCENT;
 
 		/// <summary>How many members the real player counts as in the loot of a group with gamebots (owner 2026-11-04).</summary>
 		[ServerProperty("bots", "bot_group_player_loot_weight", "In a group with you and gamebots, whoever leads: you count as this many members in the coin split and the item rotation (2: with seven bots nearby you get 2 of every 9 items and 2/9 of the coin), and an item your class can use that beats what you wear comes to you first. 1 to 8.", 2)]
@@ -2934,10 +2916,6 @@ namespace DOL.GS.ServerProperties
 		/// <summary>Bot-led groups, B3: a realm raid's leader may invite a level-50 player.</summary>
 		[ServerProperty("bots", "bot_raid_invite_player", "Raid leaders: when a dragon or epic dungeon raid forms in your realm and you are level 50, its raid leader (an officer of a raiding guild) may send you a tell and a box, once per raid. Yes puts you in a party that needs your class (one gamebot of your role steps out); you travel to the muster town yourself. A no is final for that raid. /invites off stops these too.", true)]
 		public static bool BOT_RAID_INVITE_PLAYER;
-
-		/// <summary>Roleplayers (AutonomousRoleplayers).</summary>
-		[ServerProperty("bots", "bot_living_characters", "Server life: a few bots roleplay in thee-and-thou speech while the realm mocks them.", true)]
-		public static bool BOT_LIVING_CHARACTERS;
 
 		/// <summary>Tales: the realm's storyteller in /faction, fireside tales in a group (AutonomousTales).</summary>
 		[ServerProperty("bots", "bot_living_tales", "Server life: now and then a bot asks the realm's storyteller for the tale of a dragon or a boss in /faction, others hush the channel, and it is told in a dozen lines; you can ask for one too (\"tell the one about legion\"). Resting in a boss's place with a gamebot in your group, a groupmate tells the short version. Needs bot voices and debates.", true)]

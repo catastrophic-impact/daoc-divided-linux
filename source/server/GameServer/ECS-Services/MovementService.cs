@@ -53,9 +53,11 @@ namespace DOL.GS
 
                 long startTick = MonotonicTime.NowMs;
                 NavQueryProfile.Actor = movementComponent.Owner as GameNPC;
+                SlowTurnLog.Begin(SlowTurnLog.Limit); // daoc-divided-linux
                 movementComponent.Tick();
                 NavQueryProfile.Actor = null;
                 long stopTick = MonotonicTime.NowMs;
+                SlowTurnLog.EndTurn("movement", movementComponent.Owner as GameNPC, stopTick - startTick); // daoc-divided-linux
 
                 if (stopTick - startTick > Diagnostics.LongTickThreshold)
                     log.Warn($"Long {Instance.ServiceName}.{nameof(Tick)} for {movementComponent.Owner.Name}({movementComponent.Owner.ObjectID}) Time: {stopTick - startTick}ms");

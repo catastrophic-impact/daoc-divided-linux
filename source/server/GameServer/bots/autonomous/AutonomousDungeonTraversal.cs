@@ -396,7 +396,7 @@ namespace DOL.GS
                         new(other.X, other.Y, other.Z), nav.DefaultFilters);
             });
             bool grouped = (_groupDirective?.BotMemberCount ?? 1) > 1 || bot.Group?.MemberCount > 1;
-            if (AutonomousDungeonPolicy.SoloTurnsBackFrom(grouped, _camp != null && !IsQuestCamp(_camp), rejoiningLeader,
+            if (AutonomousDungeonPolicy.SoloTurnsBackFrom(grouped, _camp != null, rejoiningLeader,
                     string.Equals(_camp?.MonsterName, blocker.Name, StringComparison.OrdinalIgnoreCase), con, nearbyAdds))
             {
                 Log.Info($"AUTONOMOUS_DUNGEON_TURN_BACK bot={bot.Name} id={bot.DatabaseID} level={bot.Level} target=\"{blocker.Name}\" " +

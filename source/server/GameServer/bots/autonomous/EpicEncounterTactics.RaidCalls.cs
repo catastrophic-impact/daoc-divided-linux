@@ -333,20 +333,17 @@ namespace DOL.GS
                 first = !call.Reactions.TryGetValue(bot.DatabaseID, out reaction);
                 if (first)
                 {
-                    BotPersonalityTraits traits = AutonomousBotPersonality.Applies(bot) ? AutonomousBotPersonality.For(bot).Traits
-                        : RaidDiscipline.NeutralTraits;
                     reaction = holds ? new RaidDiscipline.Reaction(double.PositiveInfinity, RaidDiscipline.Lapse.Stays, "the party he fights holds him")
-                        : RaidDiscipline.ReactionFor(bot.DatabaseID, traits, RoleOf(bot), MechanicKey(boss), call.Threshold, call.Seed, call.Familiarity);
+                        : RaidDiscipline.ReactionFor(bot.DatabaseID, RoleOf(bot), MechanicKey(boss), call.Threshold, call.Seed, call.Familiarity);
                     call.Reactions[bot.DatabaseID] = reaction;
                 }
             }
             if (first && Log.IsInfoEnabled)
             {
-                BotPersonalityTraits tr = AutonomousBotPersonality.For(bot).Traits;
                 Log.Info($"EPIC_BLAST_REACT boss=\"{boss.Name}\" threshold={call.Threshold} bot={bot.Name} class={bot.CharacterClass?.Name} " +
                          $"role={RoleOf(bot)} " + (reaction.Leaves ? $"delay={reaction.DelaySeconds:0.0}s" : "stayed") +
-                         $" lapse={reaction.Lapse} reason=\"{reaction.Reason}\" dist={(int)bot.GetDistanceTo(boss)} risk={tr.Risk} " +
-                         $"patience={tr.Patience} sinceCall={(now - call.CalledAt) / 1000.0:0.0}s familiarity={call.Familiarity:0.00}");
+                         $" lapse={reaction.Lapse} reason=\"{reaction.Reason}\" dist={(int)bot.GetDistanceTo(boss)} " +
+                         $"sinceCall={(now - call.CalledAt) / 1000.0:0.0}s familiarity={call.Familiarity:0.00}");
             }
             return reaction.Leaves && now >= call.CalledAt + (long)(reaction.DelaySeconds * 1000);
         }

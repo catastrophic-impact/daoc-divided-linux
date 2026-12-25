@@ -99,13 +99,12 @@ namespace DOL.GS
     /// <summary>
     /// The camp draw weight (owner 2026-11-08): capped live spawns x nearness x 40, divided by one plus the bots already
     /// there, by the square root of how many legal camps the same monster has (so one monster with dozens of camps no
-    /// longer takes most draws), and scaled by the empty-camp memory factor (1 for a spot never found empty).
+    /// longer takes most draws).
     /// </summary>
     public static class AutonomousCampSpread
     {
-        public static int Weight(int spawnWeight, int nearness, int botsThere, int campsOfThisMonster, double emptyFactor) =>
+        public static int Weight(int spawnWeight, int nearness, int botsThere, int campsOfThisMonster) =>
             Math.Max(1, (int)Math.Round(Math.Max(1, spawnWeight) * Math.Max(1, nearness) * 40.0 /
-                                        (1 + Math.Max(0, botsThere)) / Math.Sqrt(Math.Max(1, campsOfThisMonster)) *
-                                        Math.Clamp(emptyFactor, 0, 1)));
+                                        (1 + Math.Max(0, botsThere)) / Math.Sqrt(Math.Max(1, campsOfThisMonster))));
     }
 }

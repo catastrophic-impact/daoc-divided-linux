@@ -2,7 +2,6 @@
 
 @kind ambient
 @topic night
-@who *
 @levels 1-50
 @needs night
 late night crew checking in
@@ -35,7 +34,6 @@ logged in to check my bags, staying for hours apparently
 
 @kind ambient
 @topic waiting
-@who *
 @levels 1-50
 @needs at_camp
 @invites ask_anyone
@@ -61,7 +59,6 @@ anyone else waiting on a group or just me?
 
 @kind ambient
 @topic rumor
-@who Explorer,Socialite
 @levels 1-50
 @needs outdoors
 @invites news
@@ -80,7 +77,6 @@ people say the old camps in {zone} still have the best spawns
 
 @kind reply
 @intent help
-@who *
 @levels 35-50
 spend your spec points on your main line first, it pays off
 the {dungeon} pulls are easier if you clear the pats first
@@ -94,7 +90,6 @@ someone usually answers, give it a minute
 
 @kind reply
 @intent grouping
-@who *
 @levels 1-19
 i am low level but can come along
 lets duo, i need the company
@@ -106,7 +101,6 @@ how many are you? i can fill a spot if you inv
 
 @kind reply
 @intent trading
-@who Crafter
 @levels 1-50
 i can make that, send me the details
 my prices are fair, ask anyone
@@ -114,7 +108,6 @@ got materials for that, give me an hour
 
 @kind lfg
 @topic lfg
-@who *
 @needs solo
 @levels 1-50
 @needs solo,outdoors
@@ -131,32 +124,9 @@ any guild running groups tonight? {class} {level} here
 
 @kind thanks
 @topic group
-@who *
 {player}, ty for the patience with my pulls at {place}
 still talk about that group at {place}, ty {player}
 @topic heal
-@who *
 {player} you kept me alive at {place}, owe you one
 @topic rez
-@who *
 {player} rezzed me in the worst spot at {place}, legend
-
-@kind greet
-@mood friendly
-@who *
-{player}! the best {player_class} i know
-there you are {player}, we were just talking about you
-@who Leveler
-{player}, still leveling? i am two ahead of you now :)
-@who Crafter
-{player}, need anything crafted? friend price for you
-@who Daredevil
-{player}! up for something stupid tonight?
-@who Explorer
-{player}, found a spot near {place} you would love
-
-@kind gossip
-@mood friendly
-@who *
-{player} is the kind of {player_class} you hope shows up when things go wrong
-{player}, [u around?|free?] want to group again

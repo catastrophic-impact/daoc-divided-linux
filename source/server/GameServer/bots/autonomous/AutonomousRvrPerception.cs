@@ -331,23 +331,13 @@ public static class AutonomousRvrPerception
     public static bool RelayReaches(double roll) => roll < WarbandRelayChance;
 
     /// <summary>
-    /// How bold the bot is, 0 to 1: Daredevils 1, others from their Risk trait; 0.5 with personalities off (null). Pure.
-    /// </summary>
-    public static double Boldness(BotPersonality? personality) => personality switch
-    {
-        null => 0.5,
-        { Type: BotPersonalityType.Daredevil } => 1.0,
-        { } p => Math.Clamp(p.Traits.Risk, 0, 9) / 9.0 * 0.8,
-    };
-
-    /// <summary>
-    /// The delay between noticing and engaging, 0.5-2.0 s at normal: higher level and bolder personalities are faster, and a
+    /// The delay between noticing and engaging, 0.5-2.0 s at normal: higher level is faster, and a
     /// roll (0 to 1) adds the rest. Easy is slower and veteran faster (the profile's reaction scale). Pure.
     /// </summary>
-    public static int ReactionDelayMilliseconds(int level, BotPersonality? personality, double roll, RvrAwarenessProfile profile)
+    public static int ReactionDelayMilliseconds(int level, double roll, RvrAwarenessProfile profile)
     {
         double levelFactor = (Math.Clamp(level, 1, 50) - 1) / 49.0;
-        double speed = 0.45 * levelFactor + 0.35 * Boldness(personality) + 0.20 * Math.Clamp(roll, 0, 1);
+        double speed = 0.45 * levelFactor + 0.55 * Math.Clamp(roll, 0, 1);
         double delay = ReactionMaxMilliseconds - (ReactionMaxMilliseconds - ReactionMinMilliseconds) * speed;
         return (int)Math.Round(delay * profile.ReactionScale);
     }

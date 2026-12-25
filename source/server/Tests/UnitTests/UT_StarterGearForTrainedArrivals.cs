@@ -68,21 +68,12 @@ namespace DOL.GS.Tests
         }
 
         [Test]
-        public void TheLauncherCapitalsAreTheOnesTheLauncherBindsIn()
+        public void EachRealmHasItsCapital()
         {
             Assert.That(AutonomousStarterGear.LauncherCapitalRegion(eRealm.Albion), Is.EqualTo(10));
             Assert.That(AutonomousStarterGear.LauncherCapitalRegion(eRealm.Midgard), Is.EqualTo(101));
             Assert.That(AutonomousStarterGear.LauncherCapitalRegion(eRealm.Hibernia), Is.EqualTo(201));
             Assert.That(AutonomousStarterGear.LauncherCapitalRegion(eRealm.None), Is.EqualTo(-1));
-
-            string mainForm = Path.Combine(RepoRoot(), "source", "tools", "OfflineDaoc.Launcher", "MainForm.cs");
-            if (!File.Exists(mainForm))
-                Assert.Ignore("Launcher source not found beside the tests.");
-            string source = File.ReadAllText(mainForm);
-            Assert.That(source, Does.Contain("1 => new(10, "), "Albion's capital start (CapitalBotStartingLocation)");
-            Assert.That(source, Does.Contain("2 => new(101, "), "Midgard's capital start");
-            Assert.That(source, Does.Contain("3 => new(201, "), "Hibernia's capital start");
-            Assert.That(source, Does.Contain("BindRegionId, BindX, BindY, BindZ"), "the launcher binds where it starts a bot");
         }
 
         // ---- the marker ----

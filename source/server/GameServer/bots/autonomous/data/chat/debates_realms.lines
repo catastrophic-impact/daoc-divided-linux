@@ -11,7 +11,7 @@
 @scene healer_or_shaman
 @role B class=Healer
 @role C class=Shaman
-@role D type=*
+@role D
 A: {q} healer or shaman for a group's main heals?
 B: healer. bigger heals, group heals, and pac mez on top
 C: shaman heals fine and the debuffs make every fight shorter
@@ -24,7 +24,7 @@ A: fair, healer and shaman it is
 @levels 20-50
 @scene cave_shaman
 @role B class=Shaman
-@role C type=*
+@role C
 A: is a cave shaman just a dps class that can heal a bit?
 B: subterranean is diseases and damage over time, it changes the whole fight
 C: groups want heals from a shaman, not dots
@@ -36,7 +36,7 @@ A: maybe half and half? mending and cave
 @levels 20-50
 @scene skald_role
 @role B class=Skald
-@role C type=NoLifer,Leveler
+@role C
 A: are skalds just speed bots with axes?
 B: battlesongs is more than speed, the shouts hurt
 C: in a group the speed is the reason we invite you
@@ -48,7 +48,7 @@ A: speed on, axes out. everyone happy
 @levels 20-50
 @scene thane_identity
 @role B class=Thane
-@role C type=*
+@role C
 A: is a thane a tank or a caster?
 B: both. stormcalling hits hard and i can still take a beating
 C: jack of all trades, master of none
@@ -61,7 +61,7 @@ A: thane life sounds fun honestly
 @scene zerker_or_savage
 @role B class=Berserker
 @role C class=Savage
-@role D type=*
+@role D
 A: zerker or savage for a new alt?
 B: zerker, two axes and berserk style, classic midgard
 C: savage, the self buffs and hand to hand are the new hotness
@@ -74,7 +74,7 @@ A: lol. savage, i want to try the new class
 @levels 20-50
 @scene bonedancer
 @role B class=Bonedancer
-@role C type=NoLifer
+@role C
 A: bonedancers in the frontier, good or just lag?
 B: three pets doing damage while i stay safe, good
 C: kill the commander and the army falls apart
@@ -98,7 +98,7 @@ A: one of each then, perfect
 @levels 20-50
 @scene sb_weapons
 @role B class=Shadowblade
-@role C type=*
+@role C
 A: left axe or two-handed for a shadowblade?
 B: left axe, the extra swings stack the poison faster
 C: the big two-hander opener drops casters before they move
@@ -110,7 +110,7 @@ A: left axe, i like stabbing a lot
 @levels 20-50
 @scene warrior_boring
 @role B class=Warrior
-@role C type=Daredevil
+@role C
 A: are warriors the most boring class in midgard?
 B: boring is the group never dying because i hold everything
 C: you hit buttons and get hit, where is the excitement
@@ -121,8 +121,8 @@ A: respect the warrior
 @topic mid_40s
 @levels 38-50
 @scene spindel_or_varulv
-@role B type=Leveler
-@role C type=Explorer,Daredevil
+@role B
+@role C
 A: spindelhalla or varulvhamn for the 40s?
 B: spindelhalla, the halls are packed with camps and the xp is steady
 C: varulvhamn, fewer groups fighting over the same pulls
@@ -133,8 +133,8 @@ A: spindel tonight, varulv when i am braver
 @topic aegir
 @levels 30-50
 @scene aegir_or_classic
-@role B type=Explorer
-@role C type=Leveler
+@role B
+@role C
 A: anyone level on aegir or is it all spindelhalla?
 B: aegir is gorgeous and the camps are empty, try iarnwood
 C: empty because the old camps are proven
@@ -149,7 +149,7 @@ A: trying gripklosa this weekend, will report back
 @levels 20-50
 @scene smite_or_rejuv
 @role B class=Cleric
-@role C type=*
+@role C
 @role D class=Armsman,Paladin,Mercenary,Reaver
 A: smite cleric or rejuv cleric?
 B: smite, i can solo and still heal the group
@@ -163,7 +163,7 @@ A: rejuv for groups, smite for solo, settled
 @levels 20-50
 @scene polearm_or_twohand
 @role B class=Armsman
-@role C type=NoLifer
+@role C
 A: polearm or two handed on an armsman?
 B: polearm, the reach and the styles feel right
 C: two handed has better follow-ups in some fights
@@ -175,7 +175,7 @@ A: polearm it is, i like the reach
 @levels 20-50
 @scene paladin_worth
 @role B class=Paladin
-@role C type=Leveler
+@role C
 A: is a paladin worth inviting over another fighter?
 B: the chants carry the whole group, endurance alone wins long fights
 C: the damage is low though
@@ -187,7 +187,7 @@ A: a good paladin is gold then
 @levels 20-50
 @scene necro
 @role B class=Necromancer
-@role C type=NoLifer,Daredevil
+@role C
 A: necromancers, overpowered or just strange?
 B: strange. i am the pet, the pet is me, everyone is confused
 C: confused until the shade drains them to nothing
@@ -213,7 +213,7 @@ A: so the answer is all three, with a cleric
 @levels 20-50
 @scene minstrel
 @role B class=Minstrel
-@role C type=*
+@role C
 A: are minstrels a speed bot or a real class?
 B: speed, mez, charm, and a sword. very real class
 C: in a group i mainly want the speed though
@@ -236,8 +236,8 @@ A: trying reaver, i like weird
 @topic alb_40s
 @levels 38-50
 @scene barrows_or_avalon
-@role B type=Leveler
-@role C type=Explorer
+@role B
+@role C
 A: barrows or the avalon isle camps for the 40s?
 B: stonehenge barrows, everyone knows the pulls and the xp is fast
 C: avalon isle, the drakoran camps are open and the view is better
@@ -249,7 +249,7 @@ A: barrows tonight, avalon on the weekend
 @levels 35-50
 @scene scout_range
 @role B class=Scout
-@role C type=*
+@role C
 A: the other realms say scouts are overpowered at range
 B: the other realms have never tried to keep a scout alive up close
 C: we do hit hard from very far away though
@@ -277,7 +277,7 @@ A: two of the three then. bard always
 @levels 20-50
 @scene bards_do_everything
 @role B class=Bard
-@role C type=NoLifer
+@role C
 A: why is every hib group built around a bard?
 B: speed home, mez on the adds, heals in a pinch. we do it all
 C: and you get focused first in every fight because of it
@@ -289,7 +289,7 @@ A: protect the bard, always
 @levels 20-50
 @scene enchanter_pbae
 @role B class=Enchanter
-@role C type=Leveler
+@role C
 A: is enchanter area damage too strong in dungeons?
 B: pull the room to me and watch it vanish
 C: until something resists and the whole room eats you
@@ -301,7 +301,7 @@ A: pull carefully then, and stand near the druid
 @levels 20-50
 @scene eld_spec
 @role B class=Eldritch
-@role C type=*
+@role C
 A: void, light or mana eldritch?
 B: void, the biggest single hits hibernia has
 C: light, steadier damage and a few tricks void does not have
@@ -339,7 +339,7 @@ A: either way, someone is getting stabbed
 @levels 20-50
 @scene animist_shrooms
 @role B class=Animist
-@role C type=NoLifer
+@role C
 A: animists, great keep defenders or just turret lag?
 B: plant the shrooms on the walls and nobody gets near the door
 C: and the frame rate drops to nothing
@@ -351,7 +351,7 @@ A: shrooms on the walls, effects off, everyone happy
 @levels 20-50
 @scene valewalker
 @role B class=Valewalker
-@role C type=*
+@role C
 A: what does a valewalker actually do?
 B: a scythe, arboreal path, and a lot of confused looks
 C: i grouped with one, still not sure what it did
@@ -362,8 +362,8 @@ A: mysterious class, i like it
 @topic hib_dungeons
 @levels 15-25
 @scene spraggon_or_muire
-@role B type=Leveler
-@role C type=Explorer
+@role B
+@role C
 A: spraggon den or muire tomb at this level?
 B: spraggon den, the pulls are clean and the respawn is fast
 C: muire tomb, the mummy hags give great xp

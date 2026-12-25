@@ -611,31 +611,6 @@ namespace DOL.GS.Tests
         #region Tells, channels and volume
 
         [Test]
-        public void BotTellsAreRare()
-        {
-            for (int i = 0; i < 50; i++)
-            {
-                long first = AutonomousLivingServer.NextTellGap(true, Random.Shared);
-                long later = AutonomousLivingServer.NextTellGap(false, Random.Shared);
-                Assert.That(first, Is.InRange(4 * 60_000, 10 * 60_000));
-                Assert.That(later, Is.InRange(25 * 60_000, 45 * 60_000));
-            }
-        }
-
-        [Test]
-        public void ADuoOfferIsForAPlayerOfAboutTheSameLevelAloneNearby()
-        {
-            Assert.That(AutonomousLivingServer.FitsGroupOffer(20, 21, false, true, 2_000), Is.True);
-            Assert.That(AutonomousLivingServer.FitsGroupOffer(20, 24, false, true, 2_000), Is.False);
-            Assert.That(AutonomousLivingServer.FitsGroupOffer(20, 20, true, true, 2_000), Is.False, "the player has a group");
-            Assert.That(AutonomousLivingServer.FitsGroupOffer(20, 20, false, false, 2_000), Is.False, "another zone");
-            Assert.That(AutonomousLivingServer.FitsGroupOffer(3, 3, false, true, 100), Is.False, "too new to be asked");
-            Assert.That(AutonomousLivingServer.FitsHelpOffer(30, 10, true, 1_000), Is.True);
-            Assert.That(AutonomousLivingServer.FitsHelpOffer(15, 10, true, 1_000), Is.False);
-            Assert.That(AutonomousLivingServer.FitsHelpOffer(40, 25, true, 1_000), Is.False);
-        }
-
-        [Test]
         public void AnOfferThatSaysHereIsOnlyMadeInTheSameZone()
         {
             Assert.That(AutonomousLivingServer.OfferFits("hey, want to duo here? im {level} {class}", false), Is.False);
@@ -752,7 +727,7 @@ namespace DOL.GS.Tests
         [Test]
         public void EveryTellTopicHasLinesAndOffersNeverPromiseAnInvite()
         {
-            foreach (string topic in new[] { "hello_friend", "after_group", "group_offer", "help_offer", "news_tell", "guildmate" })
+            foreach (string topic in new[] { "group_offer" })
                 Assert.That(Corpus.Lines.Count(l => l.Kind == "tell" && l.Topic == topic), Is.GreaterThanOrEqualTo(5), topic);
             Assert.That(Corpus.Lines.Where(l => l.Kind == "tell").Select(l => l.Text),
                 Has.None.Contains("sending an invite").And.None.Contains("ill invite").And.None.Contains("i'll invite"));

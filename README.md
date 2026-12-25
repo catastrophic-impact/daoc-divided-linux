@@ -81,10 +81,15 @@ properties (Options tab or `./daoc-admin options`).
 | Change | What you gain | What it costs |
 |---|---|---|
 | **Level spread and recycling** (`bot_recycle_enabled`, on): spare level 50 bots start again lower, with a new name and class | Bots at every level, with a usable class mix | A recycled bot is gone; only a few named level 50s per realm and bots in your guild are permanent |
+| **Short login ramp** with level-of-detail bots: at most 2 minutes after a server start instead of 15 | Bots around you are there sooner | More logins per minute right after a start; in one 61-bot test single bot turns still took up to 0.9 s |
+| **Battleground keep attempts are occasional** (`bot_battleground_keep_chance_percent`, 18): each realm decides together every 5-15 minutes, else its bots roam | Battlegrounds are not one endless siege | Keeps change hands much less often |
 | **Raids only when a player calls one** (`/raid`, or whisper your King) | Nothing runs without you | No raids happen on their own |
 | **Companions** (`/spawn`, `/companion`) need a GM or Admin account | No private army in the frontiers | Ordinary players lose them |
 | **Removed**: bot grudges, server firsts, linkdead freezes, storylines, Leeroy, gold spammers, beggars, player reputation | Less load and less noise | Less of DividedRealms' simulated server life |
-| **Bot quests** off by default (`bot_quests`) | Less load | Bots level by hunting only |
+| **Bot personalities** removed | Simpler bot planning and chat | Bots differ less: all choose goals, camps and town breaks the same way |
+| **Camp memory** removed (empty and deadly camps) | Simpler camp choice | Bots can keep returning to a camp that is often empty or deadly |
+| **Each bot picks its own next activity** from the goal percentages; no population balancing | Simpler and less code | The share of bots per activity follows the percentages only on average, and can drift with few bots |
+| **Bot quests** removed | Less code and load | Bots level by hunting only; player quests are unchanged |
 | **Higher level 50 gear and realm ranks** vary per bot | Some opponents are clearly stronger than others | Fights are less even |
 | Ordinary first names, guild bots that stay, small idle movements, horse speed for travelling bots (`bot_horse_enabled`, off) | A more natural world | Horses are speed only; no horse is drawn |
 
@@ -290,8 +295,7 @@ DividedRealms' own updater (`tools/world_update.py`).
 
 ## Known gaps
 
-- **New in DR-dev-0.1a to 0.1g, not separately tested here:** Catacombs and Darkness Rising (they may need client files the Client tab does not install yet), crafting, bot quests and crafting, fishing, and the new bot armor rules (`bot_quests`,
-  `bot_crafting` and `bot_craft_orders` switch the first three off). The bracket bots' behaviour in a full battleground is
+- **New in DR-dev-0.1a to 0.1g, not separately tested here:** Catacombs and Darkness Rising (they may need client files the Client tab does not install yet), bot crafting, fishing, and the new bot armor rules (`bot_crafting` and `bot_craft_orders` switch bot crafting off). The bracket bots' behaviour in a full battleground is
   upstream's: a realm with 8 or more bots in a battleground marches on the central keep, a smaller group roams.
 - **Not separately tested:** Master Levels, Champion Levels, the bot raids and sieges, mounts and Trials of Atlantis items are not
   independently verified here.

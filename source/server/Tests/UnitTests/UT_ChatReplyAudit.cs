@@ -39,7 +39,7 @@ namespace DOL.GS.Tests
         private static Random Rng;
         private static DateTime Now;
 
-        private static VC.Speaker Speaker(int i) => new(500 + i, "Brannoc", eRealm.Midgard, "Thane", 30, (BotPersonalityType)(i % 6),
+        private static VC.Speaker Speaker(int i) => new(500 + i, "Brannoc", eRealm.Midgard, "Thane", 30,
             new HashSet<string>(["solo", "outdoors", "evening", "at:myrkwood"], StringComparer.Ordinal));
 
         private static string Pick(int i, string intent = null, string answers = null, Func<VC.Line, bool> filter = null)
@@ -62,7 +62,7 @@ namespace DOL.GS.Tests
         }
 
         /// <summary>What VoicedReply would draw for the line, as (path, reply).</summary>
-        private static readonly AutonomousChatQuestions.BotFacts Me = new(501, 30, "Thane", eRealm.Midgard, 13, BotPersonalityType.Leveler, false, 2, null);
+        private static readonly AutonomousChatQuestions.BotFacts Me = new(501, 30, "Thane", eRealm.Midgard, 13, false, 2, null);
 
         private static AutonomousChatQuestions.WorldFacts World => new(eRealm.Hibernia,
             [("Hibernia's Relic of Lugh", eRealm.Hibernia, eRealm.Hibernia, true), ("Midgard's Relic of Thor", eRealm.Albion, eRealm.Midgard, true),

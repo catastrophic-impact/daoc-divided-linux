@@ -146,9 +146,6 @@ Send("grudge", "Bots remember you", Say("Brannoc", Line("grudge", mood: "cool", 
 Send("gossip", "Bots remember you", Faction("Ciaran", Line("gossip", mood: "friendly", flags: new[] { "knows_player" }, extra: known)), eChatType.CT_Broadcast, eChatLoc.CL_ChatWindow, "broadcast");
 // Schedules, breaks and linkdeads
 Send("logon-guild", "Schedules", GuildLine("Brannoc", Line("session", "logon")), eChatType.CT_Guild, eChatLoc.CL_ChatWindow, "guild");
-Send("logoff-say", "Schedules", Say("Brannoc", Line("session", "logoff")), eChatType.CT_Say, eChatLoc.CL_ChatWindow, "say");
-Send("brb-guild", "Breaks", GuildLine("Aoife", Line("session", "brb")), eChatType.CT_Guild, eChatLoc.CL_ChatWindow, "guild");
-Send("back-guild", "Breaks", GuildLine("Aoife", Line("session", "back")), eChatType.CT_Guild, eChatLoc.CL_ChatWindow, "guild");
 Send("ld-gone", "Linkdeads", Party("Brannoc", Line("linkdead", "gone", extra: ("target", "Aoife"))), eChatType.CT_Group, eChatLoc.CL_ChatWindow, "group");
 Send("ld-back", "Linkdeads", Party("Aoife", Line("linkdead", "back")), eChatType.CT_Group, eChatLoc.CL_ChatWindow, "group");
 // Existing Living Server paths the new features build on (bot guild join notice: Guild.SendMessageToGuildMembers)

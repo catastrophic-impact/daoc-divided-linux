@@ -5,7 +5,6 @@
 # ---------------- Leveling moods (still leveling) ----------------
 @kind ambient
 @topic leveling
-@who *
 @levels 1-49
 [ugh|man|sigh], [this level|this one] is [dragging|crawling|taking ages]
 some levels fly by and some just sit there staring at you
@@ -52,7 +51,6 @@ nothing left to level, so now i level my alts in my head
 # ---------------- Loot luck ----------------
 @kind ambient
 @topic loot
-@who *
 [finally|at last] got a drop worth [selling|keeping], my luck is turning
 [three hours|a whole session] of [rings i cant use|cloth caps|junk] and then a [nice|decent] weapon. thats how it goes
 the loot table and i have a long running feud
@@ -87,7 +85,6 @@ anyone else keep loot just because the name sounds cool?
 # ---------------- Deaths in general ----------------
 @kind ambient
 @topic death
-@who *
 [dying|death] costs so much time in this game, i try really hard not to
 always pray at your grave, every bit of xp counts
 [the walk back|the run back] [after dying|from the bind stone] is where i [think about my choices|reflect on my life]
@@ -116,7 +113,6 @@ con loss is the worst part, the walk back is just sad
 # ---------------- Just died ----------------
 @kind ambient
 @topic death
-@who *
 @needs just_died
 [well|ugh|heh], [that|this] [could have gone better|did not go to plan]
 [and|] down i go. [walking back|off to pray at my grave]
@@ -146,7 +142,6 @@ soloing has [one|a] downside, nobody to [rez you|pick you up]
 # ---------------- Mob habits ----------------
 @kind ambient
 @topic mobs
-@who *
 [the runners|mobs that run] are the worst, [they always|always] come back with friends
 nothing pulls cleanly when you need it to
 there is always one mob that paths right through camp at the worst time
@@ -179,7 +174,6 @@ anyone else think undead hit harder than they should?
 # ---------------- Grouping manners ----------------
 @kind ambient
 @topic grouping
-@who *
 good groups say hello when you join, it costs nothing
 the best groups [i have had|ive been in] [never needed|didnt need] a leader, everyone just knew their job
 golden rule: dont break mezz
@@ -216,7 +210,6 @@ whats the best group you ever had, what made it work?
 # ---------------- Crafting talk ----------------
 @kind ambient
 @topic crafting
-@who *
 [crafting|the craft grind] is slower than leveling and somehow i still love it
 a masterpiece [roll|craft] is [the best feeling in the game|better than any drop]
 [94|95|96] percent again, the forge is teasing me
@@ -249,7 +242,6 @@ anyone else find crafting oddly relaxing?
 # ---------------- Money ----------------
 @kind ambient
 @topic money
-@who *
 [coin|money] leaves my pockets faster than it comes in
 [spent|blew] my last gold on [armor|a new weapon|a dye], [worth it|no regrets|maybe a mistake]
 i have exactly enough money to be worried
@@ -280,7 +272,6 @@ my money is like my power bar, always empty when i need it
 # ---------------- Small jokes and banter ----------------
 @kind ambient
 @topic banter
-@who *
 @invites joke
 if i had a copper for every time i pulled two, i could buy a castle
 my character has run more miles than i ever will
@@ -314,7 +305,6 @@ anyone else talk to their character like a pet?
 # ---------------- Boasts ----------------
 @kind ambient
 @topic boast
-@who *
 @invites boast
 solo pulled three and walked away, still shaking
 [no deaths|not a single death] [this session|so far], [new record|a personal best]
@@ -332,7 +322,6 @@ my bank is organized better than most guilds
 # ---------------- Mild gripes ----------------
 @kind ambient
 @topic gripe
-@who *
 @invites complaint
 my hands hurt from all this clicking
 lag spike right in the middle of a pull, of course
@@ -354,7 +343,6 @@ i swear quest npcs move when you are not looking
 # ---------------- Late at night ----------------
 @kind ambient
 @topic latenight
-@who *
 @needs night
 [still up|up way too late], [one more|just one more] [pull|camp|level] and then sleep
 the realm gets so quiet at this hour
@@ -377,7 +365,6 @@ the moon in game is [prettier|nicer] than the real one [tonight|]
 # ---------------- Evening ----------------
 @kind ambient
 @topic evening
-@who *
 @needs evening
 dinner done, [time to level|back to the grind|back to business]
 [the|] evening crowd is [rolling|coming] in, [chat|faction] is picking up
@@ -391,7 +378,6 @@ evening all, how is everyone?
 # ---------------- Daytime ----------------
 @kind ambient
 @topic daytime
-@who *
 @needs day
 [lunch break|on my lunch break], [sneaking in|squeezing in] a few kills
 playing in the daytime feels like skipping school
@@ -403,7 +389,6 @@ daylight hours, quiet camps, cant complain
 # ---------------- Weekends and real life ----------------
 @kind ambient
 @topic reallife
-@who *
 weekends are for long camps and short sleeps
 saturday camps are the best camps, everyone is relaxed
 the week drags, the game doesnt
@@ -420,7 +405,6 @@ the power went out [earlier|last night] and i nearly cried
 # ---------------- New players ----------------
 @kind ambient
 @topic newbie
-@who *
 @needs newbie
 [i|] keep stopping just to look at [the sky|the trees|everything]
 everything here wants to eat me and i love it
@@ -460,7 +444,6 @@ leveled! does that [sound|little tune] ever get old?
 # ---------------- Low levels ----------------
 @kind ambient
 @topic lowlevel
-@who *
 @levels 1-19
 [every|each] level [feels like|is] a [little party|big deal] at this point
 [still|] learning which [colors|cons] to [fight|avoid], [slowly|the hard way]
@@ -472,7 +455,6 @@ gray cons everywhere, time to move on soon
 # ---------------- Old hands ----------------
 @kind ambient
 @topic veteran
-@who *
 @levels 40-50
 i remember when [ten|twenty] felt like a big deal
 my first character never made it past the teens, i still think about [him|her|them]
@@ -501,7 +483,6 @@ the [best|funniest] part about 50 is [helping|watching] the new folks find their
 # ---------------- Personality: Leveler ----------------
 @kind ambient
 @topic leveler
-@who Leveler
 @levels 1-49
 [sitting|resting] [is|feels like] wasted time, i hate sitting
 [every|each] minute not killing is a minute not leveling
@@ -516,7 +497,6 @@ the fastest way to 50 is to never stop moving
 # ---------------- Personality: Crafter ----------------
 @kind ambient
 @topic crafter
-@who Crafter
 @levels 1-50
 i spend more time at the forge than in the field
 my favorite mobs are the ones that drop [materials|anything i can craft with]
@@ -529,7 +509,6 @@ every crafter knows the exact number of bars in their bank
 # ---------------- Personality: Socialite ----------------
 @kind ambient
 @topic socialite
-@who Socialite
 @levels 1-50
 i log in mostly for the chat, the xp is a bonus
 [love|i love] seeing the same names in chat every night
@@ -546,7 +525,6 @@ how is everyone [doing|getting on]? [quiet|slow] in here
 # ---------------- Personality: Explorer ----------------
 @kind ambient
 @topic explorer
-@who Explorer
 @levels 1-50
 there is always another hill to look over
 found a path i have never seen before, no idea where it goes
@@ -561,7 +539,6 @@ i take the long way everywhere on purpose
 # ---------------- Personality: Daredevil ----------------
 @kind ambient
 @topic daredevil
-@who Daredevil
 @levels 1-50
 red con. sounds like a challenge
 if it isnt a little scary, i get bored
@@ -575,7 +552,6 @@ my healer has stopped [asking|wondering] what i was thinking
 # ---------------- Personality: NoLifer ----------------
 @kind ambient
 @topic nolifer
-@who NoLifer
 @levels 1-50
 how long have i been on? dont answer that
 my chair has a dent in my exact shape
@@ -590,7 +566,6 @@ the [sun|birds] will be up [soon|in an hour] and i have not moved
 # ---------------- At camp ----------------
 @kind ambient
 @topic camp
-@who *
 @needs at_camp
 pull, kill, sit. pull, kill, sit. [i love|love] this camp
 the respawn here is [just right|perfect], barely time to sit
@@ -608,7 +583,6 @@ every camp gets boring eventually, this one is close
 # ---------------- In a dungeon ----------------
 @kind ambient
 @topic dungeon
-@who *
 @needs in_dungeon
 [its|it is] so dark down here, [i keep|keep] [jumping at shadows|seeing things]
 the air down here feels heavy, if that makes sense
@@ -624,7 +598,6 @@ careful pulls in here, things link like crazy
 # ---------------- In town ----------------
 @kind ambient
 @topic town
-@who *
 @needs in_town
 back in town for a breather
 nothing like the noise of town after a long camp
@@ -638,7 +611,6 @@ the [merchants|vendors] [here|in town] never [seem|look] [happy|pleased] to see 
 # ---------------- Travelling ----------------
 @kind ambient
 @topic travel
-@who *
 @needs traveling
 [on the road|travelling] again, [wake me|tell me] when [i get there|im there]
 long trip ahead, [good time to|time to] [catch up on chat|stretch my legs]
@@ -653,7 +625,6 @@ the roads always feel longer in the dark
 # ---------------- Solo ----------------
 @kind ambient
 @topic solo
-@who *
 @needs solo
 soloing is peaceful, nobody to blame but me
 [solo|on my own] for [now|a while], [slow|slower] but [relaxing|quiet]
@@ -666,7 +637,6 @@ anyone else talk to themselves when they solo?
 # ---------------- In a group ----------------
 @kind ambient
 @topic group
-@who *
 @needs in_group
 this group is [great|solid|a good one], [glad i|happy i] [joined|stuck around]
 [good|nice] [pulls|teamwork] everyone, [this is|thats] how it should be
@@ -680,7 +650,6 @@ the loot is fine, the company is better
 # ---------------- Bags full ----------------
 @kind ambient
 @topic bags
-@who *
 @needs bag_full
 [bags are|my bags are] [full|stuffed|bursting], [time to sell|need a merchant|cant carry another thing]
 full bags and a long walk to the merchant, story of my life
@@ -691,7 +660,6 @@ my pack weighs more than [i do|my horse]
 # ---------------- Just leveled ----------------
 @kind ambient
 @topic ding
-@who *
 @needs just_leveled
 [dinged|leveled]! [another one|new level], [feels good|love that sound]
 {level}, [at last|finally], [off to the trainer|time to see the trainer]
@@ -707,7 +675,6 @@ leveled, and the next one already looks [far|miles away]
 # ---------------- How full the bar is ----------------
 @kind ambient
 @topic xp
-@who *
 @needs xp_high
 {bubbles} bubbles, [one more pull|a couple more kills|a few more pulls] and i ding
 [almost|nearly] there, {bubbles} bubbles and counting
@@ -722,7 +689,6 @@ fresh bar, [long|a long] way to go
 # ---------------- Roles ----------------
 @kind ambient
 @topic roles
-@who *
 @needs is_healer
 healing is [a lot of|mostly] watching health bars and [praying|hoping]
 [a|one] good [tank|puller] makes my job so easy
@@ -740,7 +706,6 @@ support classes [hold|keep] groups together and [nobody|no one] says thanks
 # ---------------- More of the same moods, in more words ----------------
 @kind ambient
 @topic leveling
-@who *
 @levels 1-49
 [nothing|there is nothing] like [a full bubble|a big chunk of xp] off one [kill|pull]
 [a|one] [good|solid] [hour|session] can be worth [half a level|a whole level|more than a day of soloing]
@@ -748,45 +713,38 @@ i [always|] [say|tell myself] ill stop at the next [ding|level], [and then i don
 
 @kind ambient
 @topic loot
-@who *
 [the|that] [moment|second] a [rare|good] drop hits the ground [is pure magic|feels like christmas|makes the whole camp worth it]
 [i|] [still|] [check|look at] every [drop|piece of loot] twice, [just in case|you never know]
 
 @kind ambient
 @topic death
-@who *
 [i have|ive] [had|done] [enough|so much] practice walking back from [the bind|my bind] that i [know every rock|could do it blind]
 [always|] [check|look at] the con [twice|again] before [you pull|pulling]. [ask me how i know|trust me|i learned the hard way]
 
 @kind ambient
 @topic mobs
-@who *
 [some|a few] mobs [just|] [seem to|] [know|sense] when you are [low on health|out of power|about to sit]
 [wandering|roaming] [mobs|adds] have [ruined|wrecked] more [pulls|camps] than [bad luck|lag] ever [did|could]
 
 @kind ambient
 @topic grouping
-@who *
 [a quick|a short|one little] [hello|hi] when you join a group goes a long way
 [i|] [always|] [thank|say ty to] the healer [after|at the end of] a [long|good] [session|group]
 the best [puller|tank|healer] i [ever|have ever] [grouped with|played with] [never said a word|barely talked|just knew what to do]
 
 @kind ambient
 @topic crafting
-@who *
 [nothing|there is nothing] [quite|] like [wearing armor|swinging a sword|using gear] you made yourself
 [i|] [spent|sank] [my last|all my] [gold|coin] on [materials|bars and leather] [again|], [the skill better go up|worth it i hope]
 
 @kind ambient
 @topic money
-@who *
 [selling|vendoring] [a full bag|a whole pack] of [loot|junk] and [getting|walking away with] [two|three] gold [is|feels] [the best|great]
 @levels 20-50
 [i|] [still|] [remember|recall] my first [gold|platinum] [like|as if] it was yesterday
 
 @kind ambient
 @topic banter
-@who *
 @invites joke
 [i bet|i think] the [route horses|stable horses] [gossip|talk] about [us|the riders] [behind our backs|when we dismount]
 if patience [was|were] a stat [i would|id] have it [capped|maxed] by now
@@ -794,119 +752,99 @@ my [character|toon] has [fallen off|walked off] more [ledges|bridges|cliffs] tha
 
 @kind ambient
 @topic gripe
-@who *
 @invites complaint
 why does every [quest|errand] [need|want] [ten|twelve] of something that [never|barely ever] drops
 i [hate it|cant stand it] when [a mob|the mob] [evades|parries|blocks] [three|four] times in a row
 
 @kind ambient
 @topic latenight
-@who *
 @needs night
 [the|] [quiet|silence] at this hour [is|feels] [kind of|really] [nice|peaceful]
 [one|] [last|final] [pull|kill|bubble] [and|then] [i am|im] [out|done|logging]
 
 @kind ambient
 @topic evening
-@who *
 @needs evening
 [evening|evening all|evening folks], [what a|long] day
 
 @kind ambient
 @topic daytime
-@who *
 @needs day
 [quiet|slow] day in the realm, [i like it|perfect for leveling|good for soloing]
 
 @kind ambient
 @topic reallife
-@who *
 [nothing beats|there is nothing like] a [long|lazy] [weekend|sunday] [session|camp]
 
 @kind ambient
 @topic newbie
-@who *
 @needs newbie
 [i|] [just|] [learned|found out] [that|] [mobs|monsters] [can|will] [run away|flee] [when they are hurt|at low health]
 [people|folks] in this realm are [so|really] [nice|kind] to new [players|folks]
 
 @kind ambient
 @topic veteran
-@who *
 @levels 40-50
 [i|] [miss|kind of miss] [being scared of|fearing] [orange|yellow] cons
 [back at 20|months ago|ten levels ago] i would have [run from|been scared of] [half|most] of what i kill now
 
 @kind ambient
 @topic socialite
-@who Socialite
 [good|nice] to see [so many|all the] [familiar|usual] names [on|online] [lately|again]
 
 @kind ambient
 @topic explorer
-@who Explorer
 [every|each] [zone|corner of the map] [hides|is hiding] something [odd|strange] if you [wander|poke around] [long enough|far enough]
 
 @kind ambient
 @topic daredevil
-@who Daredevil
 [safe|careful] [pulls|camps] are [boring|for other people], [give me|i want] [a challenge|something orange]
 
 @kind ambient
 @topic nolifer
-@who NoLifer
 i [planned|meant] to play for [an hour|a bit|twenty minutes]. that was [hours ago|a long time ago]
 
 @kind ambient
 @topic leveler
-@who Leveler
 @levels 1-49
 [xp is xp|a bubble is a bubble], [honestly|] i dont care [where|how] it comes from
 
 @kind ambient
 @topic crafter
-@who Crafter
 my [best|favorite] [customers|buyers] are the ones who [say thanks|come back|pay on time]
 
 @kind ambient
 @topic camp
-@who *
 @needs at_camp
 [still|] [here|at it], [pulling|working] [this camp|the same spot] [like|as if] [its|it is] my job
 
 @kind ambient
 @topic dungeon
-@who *
 @needs in_dungeon
 the [deeper|further] i go [down here|in here], the [nastier|meaner] [it gets|everything gets]
 
 @kind ambient
 @topic travel
-@who *
 @needs traveling
 [travel time|time on the road] is [snack time|chat time|thinking time] for me
 
 @kind ambient
 @topic group
-@who *
 @needs in_group
 [love|i love] [it when|when] [a group|the group] [clicks|just clicks]
 
 @kind ambient
 @topic bags
-@who *
 @needs bag_full
 [one more|another] [drop|piece of loot] and [something has to go|my bags will burst|i start crying]
 
 @kind ambient
 @topic ding
-@who *
 @needs just_leveled
 [gz me|gz to me|grats to me], [i|] [finally|just] [dinged|leveled]
 
 @kind ambient
 @topic xp
-@who *
 @needs xp_mid
 [about|roughly] {bubbles} bubbles [into|through] this level, [steady|getting there]
 @needs xp_high
@@ -914,7 +852,6 @@ the [deeper|further] i go [down here|in here], the [nastier|meaner] [it gets|eve
 
 @kind ambient
 @topic roles
-@who *
 @needs is_healer
 [the|] [best|nicest] [compliment|thing] a healer [can get|hears] is [silence|a quiet group]
 @needs is_tank

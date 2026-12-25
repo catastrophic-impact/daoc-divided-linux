@@ -91,10 +91,10 @@ public class UT_RepliesDontGiveBotsAway
         // The playtester's faction-rate runs (PR #72): 10 gamebots a realm at 5 pm, bot_voices_chat_rate 2. /faction's band was
         // about 0.17 / 0.34 / 0.85 a minute; it ran at 1.3-1.4.
         Budget.Settings settings = Budget.Current;
-        var band = Budget.Band(settings, Budget.Channel.Faction, 10, 17, false, 2.0);
+        var band = Budget.Band(settings, Budget.Channel.Faction, 10, 17, 2.0);
         Assert.That(band.Target, Is.InRange(0.3, 0.4));
         Assert.That(Budget.WindowMs(band.Target), Is.InRange(600_000, 900_000), "about 11 minutes: four lines at the target");
-        Assert.That(Budget.WindowMs(Budget.Band(settings, Budget.Channel.Faction, 1_000, 20, false, 2.0).Target), Is.EqualTo(Budget.MinWindowMs),
+        Assert.That(Budget.WindowMs(Budget.Band(settings, Budget.Channel.Faction, 1_000, 20, 2.0).Target), Is.EqualTo(Budget.MinWindowMs),
             "a full server keeps the two minutes");
         Assert.That(Budget.WindowMs(0.01), Is.EqualTo(Budget.MaxWindowMs));
         Assert.That(Budget.WindowMs(0), Is.EqualTo(Budget.MaxWindowMs));
@@ -135,12 +135,12 @@ public class UT_RepliesDontGiveBotsAway
         Assert.That(settings.Band(Budget.Channel.Faction).Target, Is.EqualTo(4.0), "the ambient /faction target is unchanged");
         Assert.That(settings.Band(Budget.Channel.Guild).BudgetsReplies, Is.False, "guild talk keeps one budget");
         // The reply band scales like the ambient one, and "0 = bots only answer" still answers.
-        var full = Budget.ReplyBand(settings, Budget.Channel.Faction, 1_000, 20, false, 1.0);
+        var full = Budget.ReplyBand(settings, Budget.Channel.Faction, 1_000, 20, 1.0);
         Assert.That(full.Target, Is.EqualTo(settings.Band(Budget.Channel.Faction).ReplyTarget).Within(1e-9));
-        Assert.That(Budget.ReplyBand(settings, Budget.Channel.Faction, 10, 20, false, 1.0).Target, Is.LessThan(full.Target));
-        Assert.That(Budget.ReplyBand(settings, Budget.Channel.Faction, 1_000, 20, false, 0).Target, Is.EqualTo(full.Target).Within(1e-9));
-        Assert.That(Budget.ReplyBand(settings, Budget.Channel.Faction, 1_000, 20, false, 2.0).Target, Is.EqualTo(2 * full.Target).Within(1e-9));
-        Assert.That(Budget.ReplyBand(settings, Budget.Channel.Lfg, 1_000, 20, false, 1.0), Is.EqualTo((0.0, 0.0)));
+        Assert.That(Budget.ReplyBand(settings, Budget.Channel.Faction, 10, 20, 1.0).Target, Is.LessThan(full.Target));
+        Assert.That(Budget.ReplyBand(settings, Budget.Channel.Faction, 1_000, 20, 0).Target, Is.EqualTo(full.Target).Within(1e-9));
+        Assert.That(Budget.ReplyBand(settings, Budget.Channel.Faction, 1_000, 20, 2.0).Target, Is.EqualTo(2 * full.Target).Within(1e-9));
+        Assert.That(Budget.ReplyBand(settings, Budget.Channel.Lfg, 1_000, 20, 1.0), Is.EqualTo((0.0, 0.0)));
     }
 
     [Test]
@@ -257,7 +257,7 @@ public class UT_RepliesDontGiveBotsAway
     #region Self-knowledge and context fits
 
     private static AutonomousChatQuestions.BotFacts Facts(string cls, int level, string zone = "Camelot Hills") =>
-        new(42, level, cls, eRealm.Albion, 0, BotPersonalityType.Leveler, false, 0, null, Zone: zone, Name: "Aldwin");
+        new(42, level, cls, eRealm.Albion, 0, false, 0, null, Zone: zone, Name: "Aldwin");
 
     [TestCase("im a cleric lol", "Thane", 30, true)]
     [TestCase("i am a healer, sec", "Wizard", 30, true)]

@@ -36,7 +36,7 @@ namespace DOL.GS
     }
 
     /// <summary>
-    /// Which bots need to be in the world: only those near a player. Hooked into AutonomousBotSchedule (<c>Active</c>,
+    /// Which bots need to be in the world: only those near a player. Hooked into BotOnline (<c>Active</c>,
     /// <c>Pulse</c>, <c>WantsOnline</c>; see UPSTREAM.md), which already logs bots out safely (only idle, ungrouped bots, never
     /// mid-siege or mid-trip) and keeps the population controller from logging them back in. A logged-out bot is just its saved
     /// record, so it costs no pathfinding and no navmesh tiles.
@@ -251,6 +251,7 @@ namespace DOL.GS
                 r.X = x;
                 r.Y = y;
                 r.Z = z;
+                BotSim.MoveForWake(botId, region, x, y, z); // else the simulated spot replaces the player's when it logs in
             });
             if (!queued)
             {

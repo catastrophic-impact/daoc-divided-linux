@@ -196,7 +196,7 @@ namespace DOL.GS
         private static void Shed(int count, double tpsPercent, long freeMb)
         {
             GameBot[] leaving = AutonomousBotRegistry.Snapshot()
-                .Where(AutonomousBotSchedule.CanLogOut)
+                .Where(BotOnline.CanLogOut)
                 .OrderBy(_ => Random.Shared.Next())
                 .Take(count)
                 .ToArray();
@@ -206,7 +206,7 @@ namespace DOL.GS
                 {
                     try
                     {
-                        if (AutonomousBotSchedule.CanLogOut(bot))
+                        if (BotOnline.CanLogOut(bot))
                         {
                             Log.Warn($"LOAD_GOVERNOR_LOGOUT bot=\"{bot.Name}\" id={bot.DatabaseID} tps={tpsPercent:F1}% freeMb={freeMb}");
                             bot.Delete();

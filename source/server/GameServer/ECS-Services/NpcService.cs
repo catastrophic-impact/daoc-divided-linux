@@ -91,6 +91,7 @@ namespace DOL.GS
                     long startTick = MonotonicTime.NowMs;
                     NavQueryProfile.Reset();
                     NavQueryProfile.Actor = npc;
+                    SlowTurnLog.Begin(SlowTurnLog.Limit); // daoc-divided-linux
                     // AI_PROFILE: every turn is charged to the kind of its body (gamebot, companion, pet or NPC).
                     using (AiProfile.Enabled ? AiProfile.Scope(AiProfile.ThinkKind(brain, npc)) : default)
                         brain.Think();
@@ -98,6 +99,7 @@ namespace DOL.GS
                     long stopTick = MonotonicTime.NowMs;
 
                     long elapsed = stopTick - startTick;
+                    SlowTurnLog.EndTurn("brain", npc, elapsed); // daoc-divided-linux
                     if (elapsed > Diagnostics.LongTickThreshold)
                     {
                         // Every slow turn feeds the once-a-minute SERVER_STALL summary;

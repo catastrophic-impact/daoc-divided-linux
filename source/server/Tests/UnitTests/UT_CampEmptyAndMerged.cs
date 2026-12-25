@@ -5,41 +5,11 @@ using NUnit.Framework;
 
 namespace DOL.UnitTests
 {
-    /// <summary>Empty camps, merged camps and dangerous camps, from Offline DAoC True 1.65 (shadowofze, its owner 2026-11-08).</summary>
+    /// <summary>Merged, crowded and dangerous camps, from Offline DAoC True 1.65 (shadowofze, its owner 2026-11-08).</summary>
     [NonParallelizable]
     [TestFixture]
     public class UT_CampEmptyAndMerged
     {
-        [Test]
-        public void EmptyCampMemoryRetiresASpotThenForgetsIt()
-        {
-            AutonomousCampEmptyMemory.Clear();
-            try
-            {
-                string toads = AutonomousCampEmptyMemory.Key(200, "Hill Toad", 334_406, 589_584);
-                Assert.That(AutonomousCampEmptyMemory.Key(200, "hill toad", 334_900, 589_100), Is.EqualTo(toads), "same cell, any id");
-                for (int i = 0; i < 4; i++)
-                    AutonomousCampEmptyMemory.RecordEmpty(toads, 0);
-                Assert.That(AutonomousCampEmptyMemory.IsRetired(toads, 0), Is.True);
-                Assert.That(AutonomousCampEmptyMemory.Factor(toads, 0), Is.EqualTo(0.2).Within(1e-9));
-                long halfLife = (long)(AutonomousCampEmptyMemory.HalfLifeMinutes * 60_000);
-                Assert.That(AutonomousCampEmptyMemory.CurrentScore(toads, halfLife), Is.EqualTo(2).Within(1e-9), "halves every half-life");
-                Assert.That(AutonomousCampEmptyMemory.IsRetired(toads, halfLife), Is.False);
-
-                string beetles = AutonomousCampEmptyMemory.Key(200, "water beetle", 100_000, 100_000);
-                for (int i = 0; i < 4; i++)
-                    AutonomousCampEmptyMemory.RecordEmpty(beetles, 0);
-                for (int i = 0; i < 8; i++)
-                    AutonomousCampEmptyMemory.RecordKill(beetles, 0);
-                Assert.That(AutonomousCampEmptyMemory.CurrentScore(beetles, 0), Is.EqualTo(2).Within(1e-9), "kills offset empty hunts");
-                Assert.That(AutonomousCampEmptyMemory.Factor(AutonomousCampEmptyMemory.Key(1, "adder", 0, 0), 0), Is.EqualTo(1));
-            }
-            finally
-            {
-                AutonomousCampEmptyMemory.Clear();
-            }
-        }
-
         [Test]
         public void OverlappingCampsOfOneMonsterMergeIntoTheBestSeed()
         {
@@ -82,15 +52,14 @@ namespace DOL.UnitTests
         }
 
         [Test]
-        public void TheDrawSharesAMonstersWeightOverItsCampsAndShunsEmptyAndCrowdedSpots()
+        public void TheDrawSharesAMonstersWeightOverItsCampsAndShunsCrowdedSpots()
         {
-            int alone = AutonomousCampSpread.Weight(6, 4, 0, 1, 1);
+            int alone = AutonomousCampSpread.Weight(6, 4, 0, 1);
             Assert.Multiple(() =>
             {
-                Assert.That(AutonomousCampSpread.Weight(6, 4, 0, 16, 1), Is.EqualTo(alone / 4), "16 camps of one monster share");
-                Assert.That(AutonomousCampSpread.Weight(6, 4, 3, 1, 1), Is.EqualTo(alone / 4), "three bots already there");
-                Assert.That(AutonomousCampSpread.Weight(6, 4, 0, 1, 0.2), Is.EqualTo(alone / 5), "a spot found empty");
-                Assert.That(AutonomousCampSpread.Weight(1, 1, 50, 100, 0), Is.EqualTo(1), "never zero");
+                Assert.That(AutonomousCampSpread.Weight(6, 4, 0, 16), Is.EqualTo(alone / 4), "16 camps of one monster share");
+                Assert.That(AutonomousCampSpread.Weight(6, 4, 3, 1), Is.EqualTo(alone / 4), "three bots already there");
+                Assert.That(AutonomousCampSpread.Weight(1, 1, 50, 100), Is.EqualTo(1), "never zero");
             });
         }
 
@@ -125,27 +94,6 @@ namespace DOL.UnitTests
             finally
             {
                 AutonomousCampCompetition.PublishCatalog([]);
-            }
-        }
-
-        [Test]
-        public void LeavingACrowdedCampEarlyIsNotAnEmptyHunt()
-        {
-            Assert.Multiple(() =>
-            {
-                Assert.That(AutonomousCampEmptyMemory.CountsAsEmpty(15_000, 75_000), Is.False, "the crowded 15 s abandon");
-                Assert.That(AutonomousCampEmptyMemory.CountsAsEmpty(75_000, 75_000), Is.True);
-            });
-            AutonomousCampEmptyMemory.Clear();
-            try
-            {
-                string spot = AutonomousCampEmptyMemory.Key(1, "adder", 10, 10);
-                AutonomousCampEmptyMemory.RecordKill(spot, 0);
-                Assert.That(AutonomousCampEmptyMemory.CurrentScore(spot, 0), Is.Zero, "kills alone keep no entry");
-            }
-            finally
-            {
-                AutonomousCampEmptyMemory.Clear();
             }
         }
 

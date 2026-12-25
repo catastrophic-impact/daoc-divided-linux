@@ -55,21 +55,12 @@ namespace DOL.UnitTests
         [TestCase(ConColor.RED, 6, false)]
         [TestCase(ConColor.PURPLE, 1, true)]
         [TestCase(ConColor.PURPLE, 2, false)]
-        public void HarderConsAreRarer(ConColor felt, int roll, bool allowed) =>
-            Assert.That(AutonomousCampConStretch.SoloMayTry(felt, false, 20, roll), Is.EqualTo(allowed));
-
-        [Test]
-        public void AnOrangeBotsKeepBeatingFeelsYellowAndIsAlwaysFair() =>
-            Assert.That(AutonomousCampConStretch.SoloMayTry(
-                AutonomousMobLessons.Felt(ConColor.ORANGE, 20, 0, false), false, 20, 99), Is.True);
-
-        [Test]
-        public void AMonsterThatKeepsKillingBotsIsNeverTried() =>
-            Assert.That(AutonomousCampConStretch.SoloMayTry(ConColor.ORANGE, true, 20, 0), Is.False);
+        public void HarderConsAreRarer(ConColor con, int roll, bool allowed) =>
+            Assert.That(AutonomousCampConStretch.SoloMayTry(con, 20, roll), Is.EqualTo(allowed));
 
         [Test]
         public void AVeryNewBotStaysAtYellowOrEasier() =>
-            Assert.That(AutonomousCampConStretch.SoloMayTry(ConColor.ORANGE, false, 4, 0), Is.False);
+            Assert.That(AutonomousCampConStretch.SoloMayTry(ConColor.ORANGE, 4, 0), Is.False);
 
         [Test]
         public void MostPartyPicksKeepThePlusThreeBand() =>

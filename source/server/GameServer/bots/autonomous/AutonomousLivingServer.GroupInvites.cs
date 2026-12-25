@@ -116,11 +116,7 @@ public static partial class AutonomousLivingServer
             InvitingParty(bot).Length == 0)
             return false;
         lock (Invites)
-        {
-            if (LastInvitePair.TryGetValue((bot.DatabaseID, player.Name), out long asked) && now - asked < InvitePairCooldownMs)
-                return false;
-        }
-        return !TryRecall(bot, player, out OfflineBotMemoryRecord row) || MoodOf(row) != "cool";
+            return !LastInvitePair.TryGetValue((bot.DatabaseID, player.Name), out long asked) || now - asked >= InvitePairCooldownMs;
     }
 
     /// <summary>

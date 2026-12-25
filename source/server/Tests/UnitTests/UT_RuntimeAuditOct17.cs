@@ -90,56 +90,5 @@ namespace DOL.GS.Tests
 
         #endregion
 
-        #region Living Server pruning
-
-        private static LivingServerTable<(long BotId, string Killer), OfflineBotNemesisRecord> Nemeses(
-            params (long Bot, string Killer, int Kills, string LastUtc)[] rows)
-        {
-            var table = new LivingServerTable<(long BotId, string Killer), OfflineBotNemesisRecord>("test", r => (r.BotId, r.KillerName));
-            table.Load(rows.Select(row => new OfflineBotNemesisRecord
-            {
-                BotId = row.Bot, KillerName = row.Killer, Kills = row.Kills, LastUtc = row.LastUtc,
-            }));
-            return table;
-        }
-
-        [Test]
-        public void RowsOfDeletedCharactersArePruned()
-        {
-            string now = DateTime.UtcNow.ToString("O");
-            var nemeses = Nemeses((1, "Troll", 3, now), (2, "Kobold", 5, now), (3, "Bear", 1, now), (2, "Wolf", 1, now));
-            Assert.That(Living.PruneOrphans(nemeses, row => row.BotId, new HashSet<long> { 1, 3 }), Is.EqualTo(2));
-            Assert.That(nemeses.Count, Is.EqualTo(2));
-            Assert.That(nemeses.TryGet((1, "Troll"), out _) && nemeses.TryGet((3, "Bear"), out _), Is.True);
-
-            var memories = new LivingServerTable<(long BotId, string Player), OfflineBotMemoryRecord>("test", r => (r.BotId, r.PlayerName));
-            memories.Load(new[] { new OfflineBotMemoryRecord { BotId = 9, PlayerName = "Chris" }, new OfflineBotMemoryRecord { BotId = 1, PlayerName = "Chris" } });
-            Assert.That(Living.PruneOrphans(memories, row => row.BotId, new HashSet<long> { 1 }), Is.EqualTo(1));
-            Assert.That(memories.TryGet((1, "Chris"), out _), Is.True);
-        }
-
-        [Test]
-        public void AnEmptyOrMissingRosterPrunesNothing()
-        {
-            string now = DateTime.UtcNow.ToString("O");
-            var nemeses = Nemeses((1, "Troll", 3, now), (2, "Kobold", 5, now));
-            Assert.That(Living.PruneOrphans(nemeses, row => row.BotId, new HashSet<long>()), Is.Zero);
-            Assert.That(Living.PruneOrphans(nemeses, row => row.BotId, null), Is.Zero);
-            Assert.That(nemeses.Count, Is.EqualTo(2));
-        }
-
-        [Test]
-        public void OldNemesesAreForgottenWhateverTheirKills()
-        {
-            string old = DateTime.UtcNow.AddHours(-4).ToString("O");
-            string recent = DateTime.UtcNow.AddHours(-1).ToString("O");
-            var nemeses = Nemeses((1, "OldOnce", 1, old), (1, "OldTwice", 2, old), (1, "RecentOnce", 1, recent), (1, "Unreadable", 1, "?"));
-            Assert.That(Living.PruneOldNemeses(nemeses), Is.EqualTo(2));
-            Assert.That(nemeses.TryGet((1, "OldOnce"), out _), Is.False);
-            Assert.That(nemeses.Count, Is.EqualTo(2));
-            Assert.That(Living.NemesisPruneIntervalMs, Is.GreaterThanOrEqualTo(10 * 60_000L), "never a per-death or per-tick scan");
-        }
-
-        #endregion
     }
 }

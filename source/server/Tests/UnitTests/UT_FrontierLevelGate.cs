@@ -55,16 +55,6 @@ public sealed class UT_FrontierLevelGate
     }
 
     [Test]
-    public void TheMidBandRvrTargetComesOnlyFromLevelFortyAndUp()
-    {
-        var low = AutonomousObjectiveAssignments.TargetForMidLevelPopulation([22, 24, 26, 28, 30, 32, 34, 36, 38, 39]);
-        Assert.That(low.RvR, Is.Zero);
-        Assert.That(low.SoloPve + low.GroupPve + low.Battlegrounds, Is.EqualTo(10));
-        var high = AutonomousObjectiveAssignments.TargetForMidLevelPopulation([49, 49, 49, 49, 49, 49, 49, 49, 49, 49]);
-        Assert.That(high.RvR, Is.EqualTo(2));
-    }
-
-    [Test]
     public void ASavedFrontierTourBelowFortyEnds()
     {
         var record = new OfflineWorldBotRecord { Level = 25, ObjectiveKind = eAutonomousObjectiveKind.RvR.ToString(), ObjectiveAssignmentId = "x" };

@@ -212,5 +212,5 @@ public sealed class UT_AutonomousGroupRecoveryState
     [TestCase(.60, eAutonomousObjectiveKind.RvR)]
     [TestCase(.999999, eAutonomousObjectiveKind.RvR)]
     public void LevelFiftyRollUsesTwentyFortyForty(double roll, eAutonomousObjectiveKind expected) =>
-        Assert.That(AutonomousObjectiveAssignments.RollLevelFiftyObjective(new FixedRoll(roll)), Is.EqualTo(expected));
+        Assert.That(AutonomousBotGoalPolicy.Choose(50, new FixedRoll(roll)), Is.EqualTo(expected));
 }

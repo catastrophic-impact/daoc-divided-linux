@@ -12,6 +12,11 @@ namespace DOL.GS.Commands
             GamePlayer player = client?.Player;
             if (player == null || IsSpammingCommand(player, "buffme"))
                 return;
+            if (!BuffMe.BUFFME_ENABLED) // daoc-divided-linux
+            {
+                DisplayMessage(client, "/buffme is turned off on this server.");
+                return;
+            }
             bool group = args.Length > 1 && args[1].Equals("group", StringComparison.OrdinalIgnoreCase);
             if (args.Length > 1 && !group)
             {

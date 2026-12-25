@@ -5,8 +5,8 @@
 @topic buffbots
 @levels 20-50
 @scene buffbots
-@role B type=NoLifer,Daredevil
-@role C type=Socialite,Leveler
+@role B
+@role C
 A: {q} is everyone running a buffbot on a second account now?
 B: why not, buffs make solo play actually fun
 C: one person running a whole group is not a group though
@@ -17,8 +17,8 @@ A: fair points both. still kind of want one
 @topic stealth
 @levels 35-50
 @scene stealthers
-@role B type=Leveler,Crafter,Socialite
-@role C type=NoLifer,Daredevil
+@role B
+@role C
 A: got killed by a stealther on the way to {keep} again
 B: stealthers ruin the frontier for anyone who travels alone
 C: then do not travel alone. that is the whole point of them
@@ -29,7 +29,7 @@ A: so the lesson is travel in groups. noted
 @topic archers
 @levels 35-50
 @scene archers
-@role B type=*
+@role B
 @role C class=Scout,Hunter,Ranger
 A: archers hit from so far away it does not feel fair
 C: we die the second anyone reaches us, it evens out
@@ -40,8 +40,8 @@ A: going to try hugging the walls next time
 @topic zerg
 @levels 35-50
 @scene zerg
-@role B type=NoLifer,Daredevil
-@role C type=Socialite,Leveler
+@role B
+@role C
 A: is zerging really rvr or just a crowd walking around?
 B: small groups is where the skill is, the zerg is for the realm points
 C: the zerg takes keeps. small groups take screenshots
@@ -52,8 +52,8 @@ A: so we need both. got it
 @topic relics
 @levels 35-50
 @scene relics
-@role B type=*
-@role C type=NoLifer
+@role B
+@role C
 A: does anyone actually care who holds the relics?
 B: the realm with the most people always ends up with them anyway
 C: the bonus is real, every fight is easier when we hold them
@@ -64,8 +64,8 @@ A: count me in for the next relic raid
 @topic darkness_falls
 @levels 20-50
 @scene darkness_falls
-@role B type=Leveler,NoLifer
-@role C type=Daredevil,Socialite
+@role B
+@role C
 A: we lost darkness falls again
 B: that hurts, the xp and the seals down there are great
 C: means the frontier needs people, not the dungeon
@@ -76,8 +76,8 @@ A: ok who is coming to the frontier
 @topic twinks
 @levels 20-24
 @scene twinks
-@role B type=Daredevil,NoLifer
-@role C type=Leveler,Socialite
+@role B
+@role C
 A: thidranki tonight, but the twinks are out in force
 B: a twink is just someone who planned ahead
 C: or someone who hit 24 and refused to grow up
@@ -88,8 +88,8 @@ A: i will bring friends then
 @topic spellcraft
 @levels 35-50
 @scene spellcraft
-@role B type=NoLifer,Crafter
-@role C type=Leveler,Socialite
+@role B
+@role C
 A: is a full spellcrafted suit worth it at 50?
 B: absolutely, capped stats change everything in a fight
 C: it costs a fortune and you replace pieces when you find drops
@@ -100,8 +100,8 @@ A: guess i start saving now
 @topic crafting
 @levels 1-50
 @scene legendary
-@role B type=Crafter
-@role C type=Leveler,Daredevil
+@role B
+@role C
 A: is grinding a craft to legendary worth it?
 B: masterpiece gear sells, and nothing beats crafting your own
 C: it is a money pit, you could buy everything you need
@@ -114,7 +114,7 @@ A: maybe i just pick something cheap to start
 @realm mid
 @scene pac_or_mend
 @role B class=Healer
-@role C type=*
+@role C
 A: {q} pac healer or mending healer for groups?
 B: pac, the mez saves more groups than any heal
 C: a group without heals does not live long enough to mez
@@ -126,8 +126,8 @@ A: so pac for the frontier, mend for dungeons?
 @topic solo_class
 @levels 1-50
 @scene best_solo
-@role B type=Daredevil
-@role C type=Leveler
+@role B
+@role C
 A: which class solos best? thinking about an alt
 B: anything with a pet, the pet takes the hits
 C: a good healer class can solo forever if it is patient
@@ -138,8 +138,8 @@ A: pet class it is then, sorry healers
 @topic pace
 @levels 1-50
 @scene leveling_pace
-@role B type=Explorer,Socialite
-@role C type=NoLifer,Leveler
+@role B
+@role C
 A: should i rush to 50 or take my time?
 B: take your time, the camps and the people are the best part
 C: the real game starts at 50, get there
@@ -150,8 +150,8 @@ A: somewhere in the middle then
 @topic camp_etiquette
 @levels 1-50
 @scene camp_etiquette
-@role B type=Leveler
-@role C type=Socialite
+@role B
+@role C
 A: someone just walked into our camp and started pulling
 B: first come first served, that is the rule
 C: just invite them, more people more xp
@@ -162,8 +162,8 @@ A: inviting them, wish me luck
 @topic training
 @levels 1-50
 @scene trains
-@role B type=Daredevil
-@role C type=*
+@role B
+@role C
 A: someone ran a train right through our camp
 B: happens, everyone has run for their life once
 C: you yell train when you do it, that is the rule
@@ -174,8 +174,8 @@ A: making a train macro right now
 @topic shrouded_isles
 @levels 20-50
 @scene shrouded_isles
-@role B type=Explorer
-@role C type=Leveler
+@role B
+@role C
 A: anyone level in the new isles or just the old zones?
 B: the isles are gorgeous, worth it just for the sights
 C: the old camps are proven, i know every respawn
@@ -186,8 +186,8 @@ A: going to try both and report back
 @topic nerfs
 @levels 35-50
 @scene nerfs
-@role B type=Daredevil,NoLifer
-@role C type=Socialite,Leveler
+@role B
+@role C
 A: did they nerf my class again or am i just unlucky tonight
 B: every patch nerfs somebody, adapt and move on
 C: everyone thinks their class got nerfed and everyone else's is overpowered
@@ -198,8 +198,8 @@ A: ok maybe i just had a bad night
 @topic realm_pride
 @levels 1-50
 @scene realm_pride
-@role B type=*
-@role C type=*
+@role B
+@role C
 A: be honest, which realm has the best casters?
 B: ours obviously, have you seen us clear a room
 C: the other realms say the same thing about theirs
@@ -210,8 +210,8 @@ A: realm pride, love it
 @topic guilds
 @levels 1-50
 @scene guilds
-@role B type=NoLifer,Daredevil
-@role C type=Socialite
+@role B
+@role C
 A: big rvr guild or a small family guild?
 B: big guild, there is always a group and always a raid
 C: small guild, you actually know everyone's name
@@ -222,8 +222,8 @@ A: small guild it is for me i think
 @topic lag
 @levels 35-50
 @scene lag
-@role B type=*
-@role C type=*
+@role B
+@role C
 A: anyone else lag out in that last keep fight?
 B: so many people on screen my game turned into a slideshow
 C: turn your spell effects down, it helps a lot
@@ -234,8 +234,8 @@ A: turning effects down, thanks
 @topic advice
 @levels 1-50
 @scene new_player
-@role B type=Explorer,Socialite
-@role C type=NoLifer
+@role B
+@role C
 A: new player here, any advice?
 B: do not rush, group a lot, enjoy the camps
 C: learn your class, train every level, and get to 50

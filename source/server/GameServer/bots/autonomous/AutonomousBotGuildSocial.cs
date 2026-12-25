@@ -589,9 +589,8 @@ public static class AutonomousBotGuildSocial
         if (AutonomousBotVoices.Enabled && !allianceLine)
         {
             long now = GameLoop.GameLoopTime;
-            BotPersonalityType type = AutonomousBotPersonality.For(bot).Type;
-            bool regular = AutonomousChatRegulars.IsGuildRegular(bot.DatabaseID, type, now, online.Length) ||
-                           AutonomousChatRegulars.IsRegular(bot.DatabaseID, type, now, AutonomousBotChatCoordinator.RealmBots(bot.Realm));
+            bool regular = AutonomousChatRegulars.IsGuildRegular(bot.DatabaseID, now, online.Length) ||
+                           AutonomousChatRegulars.IsRegular(bot.DatabaseID, now, AutonomousBotChatCoordinator.RealmBots(bot.Realm));
             if (!regular && Random.Shared.NextDouble() >= AutonomousChatRegulars.OthersShare &&
                 AutonomousChatBudget.Meter.PerMinute(AutonomousChatBudget.Channel.Guild, KeyOf(guild), now) >=
                 AutonomousChatBudget.LiveBand(AutonomousChatBudget.Channel.Guild, online.Length + 1).Floor)

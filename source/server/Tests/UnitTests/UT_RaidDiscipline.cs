@@ -131,9 +131,8 @@ namespace DOL.UnitTests
             var learned = new List<double>();
             for (long id = 1; id <= 3000; id++)
             {
-                var traits = AutonomousBotPersonality.For(id).Traits;
-                var u = RaidDiscipline.ReactionFor(id, traits, RaidDiscipline.Role.Melee, Mechanic, 80, 0, 0);
-                var l = RaidDiscipline.ReactionFor(id, traits, RaidDiscipline.Role.Melee, Mechanic, 80, 0, 1);
+                var u = RaidDiscipline.ReactionFor(id, RaidDiscipline.Role.Melee, Mechanic, 80, 0, 0);
+                var l = RaidDiscipline.ReactionFor(id, RaidDiscipline.Role.Melee, Mechanic, 80, 0, 1);
                 if (u.Lapse == RaidDiscipline.Lapse.None) unlearned.Add(u.DelaySeconds);
                 if (l.Lapse == RaidDiscipline.Lapse.None) learned.Add(l.DelaySeconds);
             }
@@ -149,31 +148,24 @@ namespace DOL.UnitTests
         }
 
         [Test]
-        public void RiskTakersAndTheImpatientAreSlowerAndRiskTakersAndHealersLapseMore()
+        public void HealersLapseMoreAndReactionsAreDeterministic()
         {
-            double Delay(int risk, int patience) => Enumerable.Range(1, 2000).Select(id =>
-                RaidDiscipline.ReactionFor(id, new(5, risk, 5, patience, 5), RaidDiscipline.Role.Melee, Mechanic, 60, 1, 0))
-                .Where(r => r.Lapse == RaidDiscipline.Lapse.None).Average(r => r.DelaySeconds);
-            double Lapses(int risk, RaidDiscipline.Role role) => Enumerable.Range(1, 6000).Count(id =>
-                RaidDiscipline.ReactionFor(id, new(5, risk, 5, 5, 5), role, Mechanic, 60, 1, 0).Lapse != RaidDiscipline.Lapse.None) / 6000.0;
+            double Lapses(RaidDiscipline.Role role) => Enumerable.Range(1, 6000).Count(id =>
+                RaidDiscipline.ReactionFor(id, role, Mechanic, 60, 1, 0).Lapse != RaidDiscipline.Lapse.None) / 6000.0;
             Assert.Multiple(() =>
             {
-                Assert.That(Delay(9, 0), Is.GreaterThan(Delay(0, 9) + 1.4), "a daredevil versus a careful, patient raider");
-                Assert.That(Delay(9, 9), Is.GreaterThan(Delay(0, 9)));
-                Assert.That(Delay(0, 0), Is.GreaterThan(Delay(0, 9)));
-                Assert.That(Lapses(9, RaidDiscipline.Role.Melee), Is.GreaterThan(Lapses(0, RaidDiscipline.Role.Melee) * 1.8));
-                Assert.That(Lapses(5, RaidDiscipline.Role.Healer), Is.GreaterThan(Lapses(5, RaidDiscipline.Role.Melee) * 1.3));
-                Assert.That(Lapses(5, RaidDiscipline.Role.Melee), Is.InRange(0.12, 0.20), "unlearned: about one in six");
-                var r = Enumerable.Range(1, 3000).Select(id => RaidDiscipline.ReactionFor(id, new(5, 9, 5, 5, 5), RaidDiscipline.Role.Healer, Mechanic, 60, 1, 0))
+                Assert.That(Lapses(RaidDiscipline.Role.Healer), Is.GreaterThan(Lapses(RaidDiscipline.Role.Melee) * 1.3));
+                Assert.That(Lapses(RaidDiscipline.Role.Melee), Is.InRange(0.12, 0.20), "unlearned: about one in six");
+                var r = Enumerable.Range(1, 3000).Select(id => RaidDiscipline.ReactionFor(id, RaidDiscipline.Role.Healer, Mechanic, 60, 1, 0))
                     .Where(x => x.Lapse != RaidDiscipline.Lapse.None).ToArray();
                 Assert.That(r.Count(x => x.Lapse == RaidDiscipline.Lapse.Stays) / (double)r.Length, Is.InRange(0.3, 0.5));
                 Assert.That(r.Select(x => x.Reason), Is.All.StartsWith("finishing a heal on the tank"));
                 Assert.That(r.Where(x => x.Lapse == RaidDiscipline.Lapse.Stays).Select(x => x.Leaves), Is.All.False);
                 // Deterministic per (raider, stomp, seed); another stomp or raid rolls again.
-                Assert.That(RaidDiscipline.ReactionFor(42, new(5, 5, 5, 5, 5), RaidDiscipline.Role.Caster, Mechanic, 40, 2, 0.3),
-                    Is.EqualTo(RaidDiscipline.ReactionFor(42, new(5, 5, 5, 5, 5), RaidDiscipline.Role.Caster, Mechanic, 40, 2, 0.3)));
-                Assert.That(RaidDiscipline.ReactionFor(42, new(5, 5, 5, 5, 5), RaidDiscipline.Role.Caster, Mechanic, 40, 2, 0.3).DelaySeconds,
-                    Is.Not.EqualTo(RaidDiscipline.ReactionFor(42, new(5, 5, 5, 5, 5), RaidDiscipline.Role.Caster, Mechanic, 20, 2, 0.3).DelaySeconds));
+                Assert.That(RaidDiscipline.ReactionFor(42, RaidDiscipline.Role.Caster, Mechanic, 40, 2, 0.3),
+                    Is.EqualTo(RaidDiscipline.ReactionFor(42, RaidDiscipline.Role.Caster, Mechanic, 40, 2, 0.3)));
+                Assert.That(RaidDiscipline.ReactionFor(42, RaidDiscipline.Role.Caster, Mechanic, 40, 2, 0.3).DelaySeconds,
+                    Is.Not.EqualTo(RaidDiscipline.ReactionFor(42, RaidDiscipline.Role.Caster, Mechanic, 20, 2, 0.3).DelaySeconds));
             });
         }
 
@@ -208,7 +200,7 @@ namespace DOL.UnitTests
                 var role = pick < 0.33 ? RaidDiscipline.Role.Melee : pick < 0.67 ? RaidDiscipline.Role.Caster : RaidDiscipline.Role.Healer;
                 double where = rng.NextDouble();
                 double start = where < 0.35 ? 40 + rng.NextDouble() * 120 : where < 0.55 ? 160 + rng.NextDouble() * 740 : 900 + rng.NextDouble() * 1100;
-                var reaction = RaidDiscipline.ReactionFor(id, AutonomousBotPersonality.For(id).Traits, role, Mechanic, stomp, seed, familiarity);
+                var reaction = RaidDiscipline.ReactionFor(id, role, Mechanic, stomp, seed, familiarity);
                 double moving = reaction.Leaves ? Math.Max(0, call.LeadSeconds - reaction.DelaySeconds - TurnSeconds) : 0;
                 double at = start + RunSpeed * moving;
                 if (at < 2500) within++;

@@ -3,7 +3,6 @@
 
 @kind ambient
 @topic leveling
-@who *
 @levels 1-19
 anyone know where the good xp is for {level}s these days?
 @invites ask_findgroup
@@ -54,7 +53,6 @@ should i sell my old armor or keep it for later
 @invites ask_merchant
 anyone know which merchant buys {item}?
 @invites
-@who Explorer
 @needs outdoors
 went wandering past {zone} and found a whole camp nobody uses
 @needs
@@ -66,9 +64,7 @@ saw something huge walking the road near {zone}, ran the other way
 @invites ask_anyone
 anyone ever been all the way to the edge of the map? what is out there
 @invites
-@who Socialite
 hello everyone, new here, be nice :)
-@who Socialite
 @class Cleric,Friar,Healer,Shaman,Druid,Bard
 @needs solo
 @invites lfg
@@ -76,14 +72,12 @@ anyone want to duo? i talk a lot but i heal ok
 @needs
 @invites
 @class *
-@who Daredevil
 @invites boast
 pulled a yellow and an orange at once, somehow lived
 @needs solo
 who says you cant solo oranges at {level}
 @needs
 @invites
-@who Leveler
 @needs xp_high
 almost there, staying up till i ding
 @needs
@@ -91,7 +85,6 @@ sticking to {monsters} till {count} more levels, xp is steady
 
 @kind ambient
 @topic leveling
-@who *
 @levels 20-34
 the 20s feel slow, anyone else hit the wall around here?
 thinking of trying {dungeon}, anyone been at this level?
@@ -125,7 +118,6 @@ got two levels at {camp} tonight, best session in a week
 @invites
 how do people level a {class} past 30 without losing their mind
 is it better to quest or grind in the 20s?
-@who Explorer
 @needs outdoors
 finally made it to {zone}, the view from the ridge is something
 @invites news
@@ -134,26 +126,21 @@ there is a cave near {zone} that nobody seems to camp
 @invites boast
 found a quiet spot with {monsters} and no competition, not telling where :)
 @invites
-@who Daredevil
 @invites boast
 pulled {count} at once and lived. healer may hate me
 {dungeon} was full of reds today. we went in anyway
 @invites
-@who Leveler
 logged in early to beat the crowd to {camp}
 {count} more levels and i can finally train what i need
-@who NoLifer
 @invites boast
 already mapped out my spec to 50, starting to plan the suit
 @invites
-@who Socialite
 @needs solo
 @invites ask_anyone
 anyone want company at {camp}? i bring snacks and bad jokes
 
 @kind ambient
 @topic leveling
-@who *
 @levels 35-50
 @invites complaint
 the push from 40 to 50 is a real grind
@@ -186,44 +173,36 @@ got a level from a single run of {dungeon}, nice group
 @invites lfg
 anybody up for a few hours at {camp}? need pull help
 @invites
-@who Explorer
 @needs outdoors
 went to {zone} just to look around, ended up staying for the xp
 @needs
 heard there is a named that wanders near {camp}, anyone seen it?
-@who Daredevil
 @invites boast
 three purples in {dungeon} and we did not wipe. legendary night
 @invites
-@who NoLifer
 mapping out which realm abilities to buy first at 50
-@who Leveler
 @invites joke
 @levels 48-48
 2 levels to go, nobody talk to me until i ding
 @levels 35-50
 @invites
-@who Crafter
 taking a break from leveling to work on crafting, my bags thank me
 
 # Answers to the specific questions above (0.36-se.4).
 @kind reply
 @answers ask_findgroup
-@who *
 say lfg in faction with your level and class, someone usually bites
 ask at a busy camp, groups often need one more
 lfg in faction, and check the dungeon entrance for your level
 just ask around, most groups at your level want more people
 @kind reply
 @answers ask_power
-@who *
 yes, at low levels everyone goes oom fast
 sit between fights, power comes back a lot faster sitting
 use your lower spells on easy pulls, they cost less
 it gets better as you level, sit and med between pulls
 @kind reply
 @answers ask_con
-@who *
 grey means too low, no xp at all
 grey is no xp, green is a little, blue and yellow are the good stuff
 blue is a bit under you, yellow is even, orange is a fight
@@ -231,7 +210,6 @@ grey, green, blue, yellow, orange, red, purple. easy to hard
 anything red or purple will kill you, grey is a waste of time
 @kind reply
 @answers ask_pulling
-@who *
 pull with a bow or a spell so it comes to you alone
 back way off first, some monsters bring their friends
 pull from the edge of the camp, never the middle
@@ -239,7 +217,6 @@ if two come anyway, mez or root one and kill the other
 watch which ones stand close together, those come as a pack
 @kind reply
 @answers ask_merchant
-@who *
 any merchant buys it, they all pay the same
 every merchant takes everything, just sell it to the closest one
 try the exchange first, merchants pay less
@@ -248,7 +225,6 @@ the nearest merchant will take it, price is the same everywhere
 # The talking update audit: not said by a 50
 @kind ambient
 @topic leveling
-@who NoLifer
 @realm *
 @levels 35-49
 @invites chat

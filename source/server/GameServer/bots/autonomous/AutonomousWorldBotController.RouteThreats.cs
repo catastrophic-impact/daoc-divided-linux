@@ -221,8 +221,7 @@ namespace DOL.GS
                 other == blocker || Math.Abs(other.Z - blocker.Z) <= 160 && other.Brain is StandardMobBrain otherBrain &&
                 other.GetDistanceTo(blocker) < Math.Max(320, blockerBrain.AggroRange + otherBrain.AggroRange + 80)).ToArray();
             int pack = packMembers.Length;
-            ConColor seen = ConLevels.GetConColor(bot.GetConLevel(blocker));
-            ConColor con = AutonomousMobLessons.Felt(seen, blocker.Name, grouped);
+            ConColor con = ConLevels.GetConColor(bot.GetConLevel(blocker));
             bool bossLike = blocker is IGameEpicNpc ||
                             AutonomousPveTargetPolicy.IsUnreachableFlyer(blocker.Flags, blocker.Z, bot.Z) && !ranged;
 
@@ -252,7 +251,7 @@ namespace DOL.GS
                 strongParty: strongParty,
                 highLevelSolo: !grouped && bot.Level >= AutonomousRouteThreatPolicy.HighLevelSoloMinimum,
                 denseWorld: AutonomousAtlantisPolicy.IsAtlantisRegion(bot.CurrentRegionID),
-                hardestLevelsAbove: hardestAbove, provenDeadly: AutonomousMobLessons.IsDeadly(blocker.Name, grouped));
+                hardestLevelsAbove: hardestAbove);
             if (blocker.InCombat)
                 action = AutonomousRouteThreatPolicy.ForBusyMonster(action,
                     detour.HasValue && detours < AutonomousRouteThreatPolicy.MaxDetoursPerThreat, alone || _camp != null);
@@ -264,7 +263,7 @@ namespace DOL.GS
 
             if (BotDiagnostics.Enabled) Log.Info($"AUTONOMOUS_ROUTE_THREAT bot={bot.Name} id={bot.DatabaseID} class=\"{bot.ClassName}\" level={bot.Level} " +
                      $"group={(grouped ? _groupDirective.GroupId : alone ? "alone" : "solo")} action={action} target=\"{blocker.Name}\" " +
-                     $"targetLevel={blocker.Level} con={con} seen={seen} pack={pack} aggro={blockerBrain.AggroRange} along={first:0} " +
+                     $"targetLevel={blocker.Level} con={con} pack={pack} aggro={blockerBrain.AggroRange} along={first:0} " +
                      $"detours={detours} levelsAbove={levelsAbove} strong={strongParty} busy={blocker.InCombat} " +
                      $"dist={bot.GetDistanceTo(blocker)} scanGap={(previousScanTick == 0 ? -1 : now - previousScanTick)} moved={Vector2.Distance(previousScanAt, new(bot.X, bot.Y)):0} " +
                      $"lastScanned={previousScanLength:0} scanned={_lastRouteScanLength:0} points={count} path={pathSource} detouring={detouring} " +

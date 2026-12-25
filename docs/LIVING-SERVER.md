@@ -22,14 +22,10 @@ stopped; they are used at the next start. The server keys (category `bots`) are:
 
 | Switch | Key | Default |
 |---|---|---|
-| Bots remember you | `bot_living_memory` | True (since Beta 1.1) |
 | Grats | `bot_living_grats` | True (since Beta 1.1) |
 | Server firsts | `bot_living_firsts` | False |
 | Rezzes and corpse runs | `bot_living_death` | False |
 | Frontier alarms | `bot_living_alarms` | False |
-| Nemeses | `bot_living_nemesis` | False |
-| Bot schedule | `bot_schedule_mode` | `off` (also `session`, `clock`) |
-| Breaks and linkdeads | `bot_living_breaks` | False |
 | Body language | `bot_living_body_language` | False |
 | Beggars | `bot_living_beggars` | True |
 | Deeds and reputation | `bot_living_deeds` | True |
@@ -44,24 +40,6 @@ stopped; they are used at the next start. The server keys (category `bots`) are:
 **ALL OFF** in the tab switches every part off, along with the other Living Server features.
 
 ## What each part does
-
-### Bots remember you (`bot_living_memory`)
-- A bot of your realm remembers:
-  - grouping with you (noted at most once per 30 minutes per bot);
-  - you rezzing it;
-  - you insulting it in chat (the chat model's "abuse" intent).
-- Its mood toward you follows from that: friendly, neutral, or cool after insults.
-- What it does with the memory:
-  - **Greets you** when you pass within about 400 units: at most one greeting every 3 minutes, and
-    the same bot at most every 45 minutes. Groupmates don't greet.
-  - Sometimes **thanks you for an old rez or a good group**, naming the place.
-  - **Answers you by name** (most of the time) when you talk near it, in `/faction`, or by its
-    name. A cool bot gives you a short brush-off. Insults and out-of-game talk keep the old replies.
-  - Now and then (every 30–60 minutes per realm) a bot that likes you **mentions you in
-    `/faction`**, never one standing next to you.
-- Memory is chat only. It never changes who groups with whom, and it never refuses you.
-- Kept in the table `offline_bot_memory`.
-- Not built: memory of heals and trades. Lines for them exist but are never chosen.
 
 ### Grats (`bot_living_grats`)
 When you or a bot gains a level:
@@ -133,54 +111,12 @@ Each character gets at most one grats chain every 20 seconds. This is separate f
 - **Limits:** at most one alarm per realm every 2 minutes, and one per place every 5 minutes. None
   while a `/faction` debate is running.
 
-### Nemeses (`bot_living_nemesis`)
-- **Recording:** a bot killed by an enemy player or enemy gamebot records the killer (pets count
-  for their owner) in `offline_bot_nemesis`.
-- **Complaining:** from the second kill by the same enemy, the bot may complain in `/faction`,
-  once per 20 minutes at most.
-  - Enemy names are hidden in the frontier, so it names the killer by race and class: "that troll
-    berserker is camping Caer Benowyc".
-- **Revenge:** when the bot later kills that enemy, it may gloat in `/faction`.
-- **Herald:** the Camelot Herald's **Most Wanted** lists the enemies with the most recorded kills.
-- **Size:** each bot remembers at most 8 killers (a new one replaces its least-deadly one), and
-  with this switch on, one-kill rows older than a week are forgotten at server start.
 
-### Bot schedule (`bot_schedule_mode`)
-- `off` (default): every bot stays online, as before.
-- `session`: each bot plays sessions of 1–4 hours, with 20 minutes to 2 hours away. Timing is
-  counted from server start. About two-thirds of the roster is online at any time.
-  - No-lifers play longer and are away less; Socialites play a little longer.
-- `clock`: follows your PC's clock like a 2002 North American server.
-  - About 95% of the roster is online from 8 to 10 p.m.
-  - About 20% at 4–5 a.m.
-  - Weekends (from Friday 6 p.m.) are busier in the daytime.
-  - The same bots stay on as the evening fills up; no-lifers stay up late.
-
-**How logging out works:**
-- Only bots that can leave without breaking anything log out: ungrouped, alive, out of combat, not
-  casting, not on a stable route, not walking back after a release, not carrying a relic, not on a
-  siege job and not in an RvR event force. A scheduled-off bot that is busy stays until it's free.
-- At most 3 bots log out every 5 seconds.
-- A bot may say goodnight first: in guild chat when a guild member can hear, otherwise in `/say`
-  near you.
-- Scheduled-off bots aren't logged back in until their schedule says so. When they return, some
-  say hello. Nobody greets during the first 10 minutes after the server starts.
-- Busy scheduled-off bots (often in a bot group) stay online until they're free. For their first
-  15 minutes they count against the schedule, so logins wait for them (with 10% slack); after that
-  they no longer hold back the bots whose turn it is, so the total can run above the schedule's
-  number for a while, but never more than a quarter above it.
-
-### Breaks and linkdeads (`bot_living_breaks`)
-- **Breaks:** an idle bot (the same rules as logging out) now and then says "brb" and logs off for
-  5–25 minutes, about once per 4 hours online. When it comes back it says "back".
-- **Linkdeads:** a bot in a group with you rarely goes linkdead.
-  - How often: at most once per group every 45 minutes; on average about once every hour and a
-    half of grouping.
-  - What happens: it stands still and does nothing for 30–90 seconds. Another bot in the group may
-    say "X went ld", and the bot comes back with "sry ld".
-  - Never during a fight: it wakes at once if anyone in the group fights, if it's attacked, or if
-    the group breaks up. Bots on a stable route, a siege job, a relic or an RvR event force never
-    go linkdead.
+### Which bots are online
+With `bots_only_with_players` (on by default) the bots log out when no player is in the world;
+with level-of-detail bots, only those near a player are in it. Only bots that can leave without
+breaking anything log out (ungrouped, alive, out of combat, not travelling, at a siege, carrying a
+relic or in a realm event). Some say hello when they return.
 
 ### Body language (`bot_living_body_language`)
 Bots standing around stop standing like statues. Only autonomous gamebots do this, only where a
@@ -353,7 +289,7 @@ a bot is busy with is read from its own state instead (see **Duty**).
   audit's spread-out crowd (50 bots in groups of 8 between 1,000 and 3,500 units) about a third have engaged after
   5 s and two thirds after 10 s, against 90% after 5 s without the cap; someone still notices you within 5 s 94% of
   the time.
-- **Reacting:** a bot that notices you engages 0.5-2 seconds later. Higher level bots and bold personalities
+- **Reacting:** a bot that notices you engages 0.5-2 seconds later. Higher level bots
   (Daredevils, then high Risk) are faster.
 - **Spotters (`rvr_bot_spotters`):** the bot that notices you tells its group mates within 2,500 units, and each of them
   engages after its own reaction delay. Each other group of its warband (the groups marching to the same keep or
@@ -498,7 +434,6 @@ opens it in your browser. It reads only and is safe while the server runs.
 New tables, all empty in a release and carried by the progress transfer when both databases have
 them:
 - `offline_bot_memory`
-- `offline_bot_nemesis`
 - `offline_server_firsts`
 - `offline_bot_bonds` (2026-10-27)
 
@@ -515,12 +450,8 @@ through the part's own code, lines and logging, in your realm and around you.
 | Command | What happens |
 |---|---|
 | `/lstest list` | Every part, on or off |
-| `/lstest storyline`, `debate`, `dunce` | The next /faction scene starts within seconds: a storyline episode, any debate, or a dunce rage quit. When every storyline is waiting for bots that are out of the game, `storyline` drops the one that has waited longest so a new one starts |
+| `/lstest storyline`, `debate` | The next /faction scene starts within seconds: a storyline episode, or any debate. When every storyline is waiting for bots that are out of the game, `storyline` drops the one that has waited longest so a new one starts |
 | `/lstest spammer`, `roleplayer`, `rumour` | A gold spammer starts; a roleplayer speaks; a bot tells the realm about a rare named up in your region |
-| `/lstest tell` | A bot that fits starts a tell to you now, or you're told why none fits |
-| `/lstest memory` | What every bot remembers about you |
-| `/lstest remember` | Your target (or the nearest gamebot) remembers two good groups with you; walk away and back to be greeted |
-| `/lstest greet`, `gossip` | A remembered bot near you greets you; a bot that likes you mentions you in /faction. Each happens now, or tells you why not |
 | `/lstest deed <solo, group, streak, ganked, silly, fell>` | A bot near you tells /faction it saw you do that (your reputation counts don't change) |
 | `/lstest holiday <name, off>` | Bots treat today as that holiday until `off` or a restart |
 | `/lstest leeroy` | The next realm raid has a Leeroy (start one with `/lstest raid dragon`) |
@@ -545,7 +476,7 @@ Automated (no running world):
   - the clock curve and that clock mode keeps the same bots online;
   - mood rules, alarm head counts, race and realm words, first claims;
   - tables save changes and deletions to a real SQLite file and load them back;
-  - nemesis and alarm lines fill every slot; greetings follow mood;
+  - nemesis and alarm lines fill every slot; 
   - this document lists every key.
 - **Server, `UT_AutonomousBotVoices`:**
   - every server life kind has lines for every personality;
@@ -583,7 +514,7 @@ on, schedule `session`, 50 bots made with the launcher. About two hours, an Albi
 **Bugs found and fixed after this check:**
 - A bot that knew you answered by name only about one time in five: its known-player replies were
   mixed with the general replies. They now have their own topic, and there are known-player
-  replies for every ordinary intent (test `ARememberedPlayerIsAnsweredByNameForEveryOrdinaryIntent`).
+  
 - Every server start re-seeded the "reached before records began" titles, so bots made at level 50
   with the launcher took "first to level 50" and all the class titles. Seeding now happens once
   (test `FirstsAreSeededOnceSoBotsMadeAtFiftyLaterDontTakeThem`).

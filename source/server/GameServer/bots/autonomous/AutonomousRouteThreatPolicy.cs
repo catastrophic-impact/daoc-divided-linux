@@ -59,7 +59,7 @@ namespace DOL.GS
         // were strong, so that was never the gate. A way around also came first, which took 9 of the 11. Yet a Hero and three bots
         // killed a level 63 pair in 46 seconds with no deaths, and a party of five beat a 64 and 60 pair, while a dense 62 and 65
         // camp wiped that same party. So a strong party pulls one or two purples up to 14 above, rather than walking around them,
-        // and three or more stay off limits. The mob lessons have the last word (provenDeadly).
+        // and three or more stay off limits.
         public const int StrongPartyPurplePack = 2;
         public const int StrongPartyPurpleLevelsAbove = 15;
         /// <summary>How far around a purple a party counts its camp: the 1,800-unit scan around the leader stops short of a monster far down the route.</summary>
@@ -73,11 +73,11 @@ namespace DOL.GS
             members >= StrongPartyMinimumMembers && hasHealer && averageLevel >= StrongPartyMinimumLevel;
 
         /// <summary>
-        /// A purple a strong party takes on: one or two, none far above it, and not one the party's lessons say keeps killing
-        /// parties. <paramref name="hardestLevelsAbove"/> is the highest of the pack, not the one on the route. Pure.
+        /// A purple a strong party takes on: one or two, none far above it.
+        /// <paramref name="hardestLevelsAbove"/> is the highest of the pack, not the one on the route. Pure.
         /// </summary>
-        public static bool IsStrongPartyPurple(ConColor con, bool strongParty, int packSize, int hardestLevelsAbove, bool provenDeadly) =>
-            strongParty && !provenDeadly && con == ConColor.PURPLE && packSize <= StrongPartyPurplePack &&
+        public static bool IsStrongPartyPurple(ConColor con, bool strongParty, int packSize, int hardestLevelsAbove) =>
+            strongParty && con == ConColor.PURPLE && packSize <= StrongPartyPurplePack &&
             hardestLevelsAbove < StrongPartyPurpleLevelsAbove;
 
         /// <summary>
@@ -112,7 +112,7 @@ namespace DOL.GS
         public static RouteThreatAction Decide(ConColor con, bool grouped, int packSize, bool bossLike,
             bool detourAvailable, int detoursSoFar, bool mayRetarget, bool cautious = false, bool mayAbandonHopeless = false,
             int levelsAboveReference = 0, bool mayForceRetarget = false, bool strongParty = false, bool highLevelSolo = false,
-            bool denseWorld = false, int hardestLevelsAbove = int.MinValue, bool provenDeadly = false)
+            bool denseWorld = false, int hardestLevelsAbove = int.MinValue)
         {
             // A grey monster is no threat (and in DAoC rarely aggroes); lower cons are fought in
             // bigger packs. Run 7 (2026-10-06): 14% of give-ups were greys 6+ levels below the
@@ -133,7 +133,7 @@ namespace DOL.GS
                 if (canDetour)
                     return RouteThreatAction.Detour;
                 // A yellow pair with no way around too: on 2026-10-31 solo give-ups took 37% of bot time for no kills, and 337 of
-                // the 1,223 were yellow packs, while a single yellow killed only 7%. The mob lessons turn back a pair that kills.
+                // the 1,223 were yellow packs, while a single yellow killed only 7%.
                 if (felt == ConColor.YELLOW && packSize <= 2)
                     return RouteThreatAction.Pull;
                 if (felt == ConColor.ORANGE && highLevelSolo && packSize <= 1)
@@ -151,7 +151,7 @@ namespace DOL.GS
                 : con <= ConColor.GREEN ? 5 : con <= ConColor.BLUE ? 3 : 2;
             bool easy = !bossLike && (grouped
                 ? con <= ConColor.ORANGE && packSize <= easyPack || strongParty && con == ConColor.RED && packSize <= StrongPartyEasyRedPack ||
-                  IsStrongPartyPurple(con, strongParty, packSize, Math.Max(levelsAboveReference, hardestLevelsAbove), provenDeadly)
+                  IsStrongPartyPurple(con, strongParty, packSize, Math.Max(levelsAboveReference, hardestLevelsAbove))
                 : con <= ConColor.YELLOW && packSize <= easyPack);
             if (easy)
                 return RouteThreatAction.Pull;

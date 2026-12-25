@@ -692,7 +692,6 @@ namespace DOL.GS;
                            item.OwnerLot == 0 && item.SlotPosition >= (int)eInventorySlot.FirstBackpack &&
                            item.SlotPosition <= (int)eInventorySlot.LastBackpack &&
                            !operationalLoadout.Contains(item) &&
-                           !AutonomousBotQuests.IsHeldForQuest(bot, item) &&
                            !AutonomousBotCraftOrders.IsHeldForOrder(item) &&
                            (space || AutonomousBotCrafting.IsOwnWork(bot, item)) &&
                            !TryUpgradeInScan(bot, item, out _, ref profile))
@@ -741,8 +740,6 @@ namespace DOL.GS;
             if (TryUpgradeInScan(bot, item, out _, ref profile))
                 return true;
             if (item.Count > 0 && AutonomousBotCrafting.IsMaterialFor(bot, item))
-                return true;
-            if (AutonomousBotQuests.IsHeldForQuest(bot, item))
                 return true;
             if (AutonomousBotCraftOrders.IsHeldForOrder(item))
                 return true;

@@ -183,16 +183,15 @@ public static class AutonomousTales
         PickTeller((candidates ?? []).Where(c => c.Level >= 35), tellers);
 
     /// <summary>A bot that could be a realm's storyteller.</summary>
-    public readonly record struct TellerCandidate(long Id, string Name, BotPersonalityType Type, int Level);
+    public readonly record struct TellerCandidate(long Id, string Name, int Level);
 
     /// <summary>
-    /// Who becomes a storyteller: a talker or a wanderer before anyone else (Socialite, then Explorer), the higher level
+    /// Who becomes a storyteller: the higher level
     /// first (a veteran has the stories), then by id so the choice doesn't depend on who happened to be listed first.
     /// </summary>
     public static TellerCandidate? PickTeller(IEnumerable<TellerCandidate> candidates, ISet<long> taken = null) =>
         (candidates ?? []).Where(c => c.Id > 0 && !string.IsNullOrWhiteSpace(c.Name) && taken?.Contains(c.Id) != true)
-        .OrderBy(c => c.Type == BotPersonalityType.Socialite ? 0 : c.Type == BotPersonalityType.Explorer ? 1 : 2)
-        .ThenByDescending(c => c.Level).ThenBy(c => c.Id)
+        .OrderByDescending(c => c.Level).ThenBy(c => c.Id)
         .Select(c => (TellerCandidate?)c).FirstOrDefault();
 
     /// <summary>
@@ -499,12 +498,12 @@ public static class AutonomousTales
                 if (Recall(TellerKey(realm, slot)) is { Length: > 0 })
                     continue;
                 TellerCandidate? pick = PickTeller(online.Where(bot => bot.Level >= 35)
-                    .Select(bot => new TellerCandidate(bot.DatabaseID, bot.Name, AutonomousBotPersonality.For(bot).Type, bot.Level)), taken);
+                    .Select(bot => new TellerCandidate(bot.DatabaseID, bot.Name, bot.Level)), taken);
                 if (pick is not TellerCandidate chosen)
                     break;
                 Remember(TellerKey(realm, slot), $"{chosen.Id}|{chosen.Name}");
                 taken.Add(chosen.Id);
-                Log.Info($"TALE_TELLER realm={GlobalConstants.RealmToName(realm)} slot={slot} bot=\"{chosen.Name}\" type={chosen.Type} level={chosen.Level}");
+                Log.Info($"TALE_TELLER realm={GlobalConstants.RealmToName(realm)} slot={slot} bot=\"{chosen.Name}\" level={chosen.Level}");
             }
             known = Tellers(realm);
         }
@@ -517,7 +516,7 @@ public static class AutonomousTales
         // Thotavyn and Merootek were both offline, and Golestandt's raid was called with no tale). Another veteran of the
         // realm tells it this once; the realm's storytellers stay who they are.
         TellerCandidate? standInPick = PickStandIn(online.Where(bot => !bot.InCombat && !bot.IsCasting)
-            .Select(bot => new TellerCandidate(bot.DatabaseID, bot.Name, AutonomousBotPersonality.For(bot).Type, bot.Level)), ids);
+            .Select(bot => new TellerCandidate(bot.DatabaseID, bot.Name, bot.Level)), ids);
         if (standInPick is not TellerCandidate stand)
             return null;
         Log.Info($"TALE_STANDIN realm={GlobalConstants.RealmToName(realm)} bot=\"{stand.Name}\" level={stand.Level} " +
@@ -917,8 +916,7 @@ public static class AutonomousTales
 
     private static void StartFireside(GamePlayer player, Group group, GameBot[] mates, VC.Scene scene, long now, string day)
     {
-        GameBot teller = mates.OrderBy(bot => AutonomousBotPersonality.For(bot).Type == BotPersonalityType.Socialite ? 0 : 1)
-            .ThenBy(_ => Random.Shared.Next()).First();
+        GameBot teller = mates.OrderBy(_ => Random.Shared.Next()).First();
         GameBot listener = mates.FirstOrDefault(bot => bot != teller);
         (long Id, string Name)[] tellers = Tellers(player.Realm);
         var slots = new Dictionary<string, string>(StringComparer.Ordinal);

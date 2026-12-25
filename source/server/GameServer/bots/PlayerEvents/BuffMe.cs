@@ -21,6 +21,10 @@ namespace DOL.GS
     /// </summary>
     public static class BuffMe
     {
+        // daoc-divided-linux: off (owner 2026-12-25): free buffs break immersion; buff NPCs will replace the command.
+        [DOL.GS.ServerProperties.ServerProperty("bots", "buffme_enabled", "Whether players may use /buffme (free full buffs).", false)]
+        public static bool BUFFME_ENABLED;
+
         public const int DurationMinutes = 60;
         public const int MaxSpellLevel = 50;
 

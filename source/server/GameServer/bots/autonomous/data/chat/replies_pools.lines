@@ -4,7 +4,6 @@
 # ---- chat: an observation, light reactions ------------------------------------------------
 @kind reply
 @answers chat
-@who *
 huh, yeah
 fair point
 thats about right
@@ -35,24 +34,17 @@ lol yes
 sounds familiar
 ha, couldnt have said it better
 thats the game for you
-@who Socialite
 aw, i love that
 ha, you always notice the good stuff
-@who NoLifer
 yep. seen it a hundred times
-@who Explorer
 same, its the little things out here
-@who Crafter
 heh, reminds me of the forge, same deal
-@who Leveler
 yep, now back to the grind
-@who Daredevil
 ha, sounds like a fun night
 
 # ---- joke ---------------------------------------------------------------------------------
 @kind reply
 @answers joke
-@who *
 oh no lol
 heh, good one
 ha, that got me
@@ -74,21 +66,15 @@ ha, someone had too much ale
 lol ok you get one more
 that deserved a rimshot
 lol told it better than me
-@who Socialite
 lol ok that one was great
-@who NoLifer
 heard it, still funny
-@who Explorer
 lol, ill think of that next time im lost
-@who Leveler
 heh, back to work now
-@who Daredevil
 lol thats exactly my luck
 
 # ---- boast --------------------------------------------------------------------------------
 @kind reply
 @answers boast
-@who *
 nice score
 grats, thats awesome
 oh sweet, gz
@@ -112,21 +98,15 @@ now do it again
 nice, i still need that
 lucky! gz
 ha nice, enjoy it
-@who Socialite
 yay, that is so great
-@who NoLifer
 gz. now the next one
-@who Leveler
 nice, keep that pace
-@who Crafter
 nice, the work pays off
-@who Daredevil
 ha, nice, now find something meaner
 
 # ---- complaint ----------------------------------------------------------------------------
 @kind reply
 @answers complaint
-@who *
 oof, sorry
 ugh, that sucks
 yeah thats the worst
@@ -154,23 +134,16 @@ you deserved better
 that would make me log
 cant win them all i guess
 grr, i know that one
-@who Socialite
 aww no, hugs
-@who NoLifer
 happens. shake it off
-@who Leveler
 ugh, lost time is the worst
-@who Explorer
 at least you saw something new on the way
-@who Crafter
 sounds like my last batch at the forge
-@who Daredevil
 heh, still beats a quiet night
 
 # ---- lfg: someone looking for a group (never claim to invite) -----------------------------
 @kind reply
 @answers lfg
-@who *
 gl finding one
 gl, someone should bite
 what are you, what lvl?
@@ -189,16 +162,12 @@ im solo too, will say if i see one
 @needs in_group
 we are full right now, sorry
 @needs
-@who Socialite
 gl! you will find one in no time
-@who NoLifer
 groups form after the hour, keep asking
-@who Leveler
 gl, or solo blues while you wait
 
 # ---- the player's real-life remarks --------------------------------------------------------
 @kind reply
-@who *
 @answers player_rl_late
 ha, same, i should be asleep too
 one more pull, famous last words
@@ -245,7 +214,6 @@ go grab some water, it helps
 
 # ---- answers to the newbie questions -------------------------------------------------------
 @kind reply
-@who *
 @answers ask_xpneeded
 fill the bar ten bubbles and you ding
 each bubble is a tenth, watch them fill

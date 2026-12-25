@@ -5,7 +5,6 @@
 # ---------------- Any dungeon ----------------
 @kind ambient
 @topic dungeon
-@who *
 @needs in_dungeon
 this place is a maze, every corridor looks the same
 {zone} always makes me lose my sense of direction
@@ -23,13 +22,9 @@ that room past the stairs is a death trap
 i like dungeons, no weather and no zerg
 the echo in here makes everything sound closer
 {monster} pathing is so odd in these halls
-@who Explorer
 i want to see the bottom floor of {zone} at least once
-@who NoLifer
 been down here so long i forgot what the sun looks like
-@who Daredevil
 the deeper rooms have better xp, just saying
-@who *
 @needs in_dungeon,in_group
 stay close, its easy to get split up in {zone}
 someone remember the way back in case we wipe
@@ -42,7 +37,6 @@ anyone remember which turn leads to the named camp?
 @kind ambient
 @topic dungeon
 @realm alb
-@who *
 @needs in_dungeon
 @levels 7-17
 @needs in_dungeon, at:tomb of mithra
@@ -75,7 +69,6 @@ barrows or avalon isle for the next few levels?
 @kind ambient
 @topic dungeon
 @realm mid
-@who *
 @needs in_dungeon
 @levels 8-21
 @needs in_dungeon, at:nisse's lair
@@ -108,7 +101,6 @@ spindel has the best group camps in midgard, no contest
 @kind ambient
 @topic dungeon
 @realm hib
-@who *
 @needs in_dungeon
 @levels 12-20
 @needs in_dungeon, at:muire tomb
@@ -137,7 +129,6 @@ the crystal glow in coruscating mine makes it hard to see adds
 # ---------------- Darkness Falls (shared) ----------------
 @kind ambient
 @topic darkness_falls
-@who *
 @needs in_dungeon
 @levels 20-50
 @needs in_dungeon, at:darkness falls

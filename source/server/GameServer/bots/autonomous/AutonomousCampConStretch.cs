@@ -4,9 +4,8 @@ namespace DOL.GS;
 
 /// <summary>
 /// How far past the everyday cons a bot reaches when it picks a camp. Owner 2026-11-01: only greys are ignored; green, blue
-/// and yellow are fair game; orange, red and purple are tried sometimes, going by how those fights have gone. A lone bot
-/// draws its everyday camps up to yellow and now and then adds harder ones, by what the realm's bots have learned about
-/// that monster (<see cref="AutonomousMobLessons"/>). A party keeps its +3 and up camps on most picks, and otherwise takes
+/// and yellow are fair game; orange, red and purple are tried sometimes. A lone bot
+/// draws its everyday camps up to yellow and now and then adds harder ones. A party keeps its +3 and up camps on most picks, and otherwise takes
 /// a yellow or blue one, as it always does after a wipe.
 /// </summary>
 public static class AutonomousCampConStretch
@@ -23,8 +22,8 @@ public static class AutonomousCampConStretch
 
     private const int AnyLowerLevel = -50;
 
-    /// <summary>The percent of camp picks that may include a monster felt at this con.</summary>
-    public static int SoloChancePercent(ConColor felt) => felt switch
+    /// <summary>The percent of camp picks that may include a monster at this con.</summary>
+    public static int SoloChancePercent(ConColor con) => con switch
     {
         <= ConColor.YELLOW => 100,
         ConColor.ORANGE => SoloOrangePercent,
@@ -33,12 +32,8 @@ public static class AutonomousCampConStretch
     };
 
     /// <summary>Pure. <paramref name="roll"/> is 0-99, one roll per camp pick, so a pick that reaches red also reaches orange.</summary>
-    public static bool SoloMayTry(ConColor felt, bool provenDeadly, int botLevel, int roll) =>
-        !provenDeadly && botLevel >= MinimumSoloLevel && roll < SoloChancePercent(felt);
-
-    public static bool SoloMayTry(ConColor con, string monster, int botLevel, int roll) =>
-        botLevel >= MinimumSoloLevel && SoloMayTry(AutonomousMobLessons.Felt(con, monster, false),
-            AutonomousMobLessons.IsDeadly(monster, false), botLevel, roll);
+    public static bool SoloMayTry(ConColor con, int botLevel, int roll) =>
+        botLevel >= MinimumSoloLevel && roll < SoloChancePercent(con);
 
     /// <summary>
     /// The levels above the party's average a party may camp at this pick. Pure. <paramref name="roll"/> is 0-99.

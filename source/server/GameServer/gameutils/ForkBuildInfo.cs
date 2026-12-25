@@ -56,9 +56,9 @@ public static class ForkBuildInfo
         }.Where(part => part.Item2).Select(part => part.Item1));
         string livingParts = string.Join(",", new[]
         {
-            ("memory", Properties.BOT_LIVING_MEMORY), ("grats", Properties.BOT_LIVING_GRATS),
-            ("death", Properties.BOT_LIVING_DEATH), ("alarms", Properties.BOT_LIVING_ALARMS), ("nemesis", Properties.BOT_LIVING_NEMESIS),
-            ("breaks", Properties.BOT_LIVING_BREAKS), ("body", Properties.BOT_LIVING_BODY_LANGUAGE),
+            ("grats", Properties.BOT_LIVING_GRATS),
+            ("death", Properties.BOT_LIVING_DEATH), ("alarms", Properties.BOT_LIVING_ALARMS),
+            ("body", Properties.BOT_LIVING_BODY_LANGUAGE),
             ("holidays", Properties.BOT_LIVING_HOLIDAYS),
         }.Where(part => part.Item2).Select(part => part.Item1));
         string Range(string spec) => string.IsNullOrWhiteSpace(spec) ? "off" : $"\"{spec.Trim()}\"";
@@ -74,9 +74,9 @@ public static class ForkBuildInfo
                $" mana_halved_below_50={On(Properties.MANA_REGEN_AMOUNT_HALVED_BELOW_50_PERCENT)}" +
                $" xp_rate_by_level={Range(Properties.XP_RATE_BY_LEVEL)} bot_xp_rate_by_level={Range(Properties.BOT_XP_RATE_BY_LEVEL)}" +
                $" quest_xp_by_level={On(Properties.QUEST_XP_BY_LEVEL)}" +
-               $" bot_personalities={On(Properties.BOT_PERSONALITIES_ENABLED)} bot_voices={On(Properties.BOT_VOICES_ENABLED)}" +
+               $" bot_voices={On(Properties.BOT_VOICES_ENABLED)}" +
                (Properties.BOT_VOICES_ENABLED ? $" bot_debates={On(Properties.BOT_VOICES_DEBATES)}" : string.Empty) +
-               $" living={(livingParts.Length == 0 ? "off" : livingParts)} bot_schedule={AutonomousBotSchedule.CurrentMode.ToString().ToLowerInvariant()}";
+               $" living={(livingParts.Length == 0 ? "off" : livingParts)}";
     }
 
     [GameServerStartedEvent]

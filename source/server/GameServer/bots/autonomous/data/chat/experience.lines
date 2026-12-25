@@ -4,7 +4,6 @@
 # ---------------- New players ----------------
 @kind ambient
 @topic newbie
-@who *
 @needs newbie
 how do i get my new spells?
 do i have to visit my trainer every level?
@@ -34,13 +33,9 @@ how high can quality go on armor?
 what level can i go to the frontier?
 is it normal that {monsters} hit this hard?
 does constitution matter for a {class}?
-@who Explorer
 how far does the road go? been walking for ages
-@who Socialite
 anyone want to show a new player around?
-@who Daredevil
 yellow cons are fine right? right?
-@who *
 @needs newbie,in_dungeon
 my first dungeon ever, this place is creepy
 how do people find their way around down here?
@@ -69,7 +64,6 @@ how do i get to tir na nog from mag mell?
 # ---------------- Veterans ----------------
 @kind ambient
 @topic veteran
-@who *
 @needs veteran
 templates are a second job
 anyone else spend more time on their template than playing?
@@ -101,18 +95,12 @@ the trick to leveling is good company, the xp follows
 still have my first sword, cant bring myself to sell it
 nothing beats the first time you take a keep
 miss being new sometimes, everything was a surprise
-@who NoLifer
 running numbers on resists again, dont mind me
 spent the whole evening on spellcraft math, worth it
-@who Socialite
 half my friends list is people i met in pickup groups
-@who Daredevil
 been ganked so many times i dont even flinch now
-@who Crafter
 legendary in one craft and still broke
-@who Explorer
 still find corners of the world i have never seen
-@who *
 @needs veteran,in_frontier
 nothing like the frontier on a busy night
 @needs veteran,in_group

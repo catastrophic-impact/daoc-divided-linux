@@ -18,12 +18,12 @@
 @topic tale_abermenai
 @levels 1-50
 @scene tale_abermenai
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} you on? tell the abermenai one, the mother at the teleporter | {name_b}, do the one about the woman who waited
 C: oh, the abermenai one. hush everyone | quiet in faction for a bit, {name_b} is telling abermenai
 ?E: is this the sad one | here we go, the mum story
@@ -54,12 +54,12 @@ A: ty {name_b}. that one gets me every time | thanks {name_b}, i needed that one
 @topic tale_thidranki
 @levels 1-50
 @scene tale_thidranki
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} you on? tell thidrand, the farm under the faste | {name_b}, do the winter nights one for the new ones
 C: hush in faction, {name_b} is telling thidrand | everyone quiet, this one is old
 ?E: the farm story again lol | here we go, nine ladies on horses
@@ -89,12 +89,12 @@ E: ok, that one is good | fine. that one i like
 @topic tale_murdaigean
 @levels 1-50
 @scene tale_murdaigean
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} are you on? tell the murdaigean one, the knots | {name_b}, do the run through murd for the new ones
 C: whisht everyone, {name_b} is telling the wood | quiet in faction please, the murdaigean one
 ?E: the knots story? go on then | here we go, braid your hair everyone
@@ -123,12 +123,12 @@ A: ty {name_b}, lovely telling | thanks {name_b}, i never knew that one
 @topic tale_caledon
 @levels 1-50
 @scene tale_caledon
-@role A type=*
-@role B type=*
-@role C type=Socialite,Explorer
-@role D type=*
-@role E type=NoLifer,Daredevil
-@role F type=Leveler,Crafter,Explorer
+@role A
+@role B
+@role C
+@role D
+@role E
+@role F
 A: {name_b} you on? tell the battle of the trees for the new ones | {name_b}, tell them why the trees in cale stand in ranks
 C: hush in faction, {name_b} is telling the trees | quiet everyone, this one is very old
 ?E: the walking trees again lol | here we go, the grovewood
@@ -156,7 +156,6 @@ A: ty {name_b}. i will be nicer to the trees | thanks {name_b}, nobody does the 
 # ---------------------------------------------------------------- the rumours after each legend (also /faction musings)
 @kind ambient
 @topic rumour_abermenai
-@who *
 @levels 15-50
 @about place
 @invites chat
@@ -166,7 +165,6 @@ my guildie says a kings daughter sailed from abermenai once with thirteen ships,
 
 @kind ambient
 @topic rumour_thidranki
-@who *
 @levels 20-50
 @about place
 @invites chat
@@ -175,7 +173,6 @@ my guildie says a kings daughter sailed from abermenai once with thirteen ships,
 
 @kind ambient
 @topic rumour_murdaigean
-@who *
 @levels 25-50
 @about place
 @invites chat
@@ -184,7 +181,6 @@ my guildie says a kings daughter sailed from abermenai once with thirteen ships,
 
 @kind ambient
 @topic rumour_caledon
-@who *
 @levels 30-50
 @about place
 @invites chat
@@ -194,7 +190,6 @@ my guildie says a kings daughter sailed from abermenai once with thirteen ships,
 # ---------------------------------------------------------------- said in the field itself
 @kind rvr
 @topic battlegrounds
-@who *
 @levels 15-19
 @needs in_battleground, at:abermenai
 @invites chat
@@ -203,7 +198,6 @@ the salt line on the keep walls here is higher than my head. how
 
 @kind rvr
 @topic battlegrounds
-@who *
 @levels 20-24
 @needs in_battleground, at:thidranki
 @invites joke
@@ -213,7 +207,6 @@ haluka is sitting in his corner again, still waiting on that cream
 
 @kind rvr
 @topic battlegrounds
-@who *
 @levels 25-29
 @needs in_battleground, at:murdaigean
 @invites chat
@@ -223,7 +216,6 @@ braided my hair before coming in. everyone does, dont ask me why
 
 @kind rvr
 @topic battlegrounds
-@who *
 @levels 30-35
 @needs in_battleground, at:caledonia
 @invites chat

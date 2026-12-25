@@ -93,8 +93,6 @@ public static class BotChatTranscript
             "SayNews" or "TellNews" or "TrySayEventNews" => "news",
             "PlayBeat" => "debate",
             "TryAdvertiseExchangeItem" => "exchange_ad",
-            "RecordKill" => "nemesis",
-            "OnBotKilled" => "revenge",
             "ObserveEnemies" => "alarm",
             "StartTell" => "tell",
             "SchedulePlayerReplies" or "TryThreadReply" or "OnPlayerTell" or "OnPlayerFactionChat" or "OnPlayerLocalChat" => "player_reply",

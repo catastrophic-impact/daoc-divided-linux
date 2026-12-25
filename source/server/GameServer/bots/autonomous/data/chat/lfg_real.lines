@@ -6,7 +6,6 @@
 # ---- lfg_self ------------------------------------------------------------------------------
 @kind lfg
 @topic lfg_self
-@who *
 @needs solo
 @invites lfg
 lfg {level} {class}, anything
@@ -34,13 +33,9 @@ lfg {level} {class}, solo xp is killing me
 lfg in {zone}, {level} {class}
 {level} {class} lfg, already at {zone}
 @needs solo
-@who Socialite
 {level} {class} lfg, good company guaranteed
-@who Leveler
 lfg {level} {class}, fast pulls preferred
-@who Daredevil
 {level} {class} lfg, orange cons or better
-@who *
 @class Cleric,Friar,Healer,Shaman,Druid,Bard,Warden,Mentalist
 {level} {class} lfg, heals and buffs, pst
 @class Armsman,Paladin,Warrior,Hero
@@ -60,7 +55,6 @@ lfg {level} {class}, can heal and rez
 # ---- lfm: the bot's group is really recruiting ---------------------------------------------
 @kind lfg
 @topic lfm
-@who *
 @needs recruiting,in_group
 @invites lfg
 lfm {need}, {camp}, pst
@@ -96,20 +90,13 @@ one spot open for {need} at {camp}
 lf {need} to finish the group at {camp}
 need {need} at {camp}, been short all night
 lfm {need}, {camp}, nice and chill
-@who Socialite
 lf {need} at {camp}, we are a fun bunch
-@who Leveler
 lf {need} at {camp}, xp is flowing
 need {need} for {camp}, chain pulling all night
-@who Daredevil
 {camp}, lf {need}, we pull big
-@who NoLifer
 lf {need} at {camp}, long session, pst
-@who Explorer
 lf {need} for {camp}, then maybe somewhere new
-@who Crafter
 lf {need} at {camp}, need coin for materials
-@who *
 @needs recruiting,in_group,in_dungeon
 lf {need}, we are down in {camp}
 @needs recruiting,in_group,at_camp
@@ -118,7 +105,6 @@ at {camp} now, need {need}, pst
 # ---- join: said in /group when the bot joins the player's group ----------------------------
 @kind lfg
 @topic join
-@who *
 @needs in_group,in_player_group
 @invites none
 hi all, ty for the inv
@@ -134,15 +120,11 @@ hello hello
 hi all, what are we killing?
 hey, who is main assist?
 ty for the inv, where are you all?
-@who Socialite
 @invites none
 hi everyone, nice to meet you all
-@who Daredevil
 hey, lets pull something big
-@who *
 @needs in_group,in_player_group,evening
 evening all, ty for the inv
-@who *
 @needs in_group,in_player_group,is_healer
 @invites none
 hi all, healer here, try not to die

@@ -48,7 +48,7 @@ public static class LoreChat
                 if (said.Length == 0 || said.Length > VC.MaxLength)
                     continue;
                 string id = "lore-" + LoreText.StableHash(source + "|" + said).ToString("x8");
-                lines.Add(new VC.Line(id, "ambient", "lore", [], RealmCode(realm), [], 1, 50, [], string.Empty, string.Empty, 1.0, said)
+                lines.Add(new VC.Line(id, "ambient", "lore", RealmCode(realm), [], 1, 50, [], string.Empty, string.Empty, 1.0, said)
                 {
                     About = true,
                     Family = family,

@@ -3,7 +3,6 @@
 
 @kind reply
 @intent greeting
-@who *
 hey :)
 hail
 hi there
@@ -18,13 +17,11 @@ yo
 @needs !day
 hello! nice night for it
 @needs
-@who Socialite
 hey!! how is everyone doing tonight
 hi hi, welcome back
 
 @kind reply
 @intent farewell
-@who *
 @needs !day
 night!
 @needs
@@ -42,7 +39,6 @@ bye :)
 
 @kind reply
 @intent banter
-@who *
 lol
 heh
 ha, fair
@@ -52,14 +48,11 @@ cant argue with that
 same here honestly
 you and me both
 lol yeah
-@who Daredevil
 bet you cant solo it
-@who Socialite
 haha love it
 
 @kind reply
 @intent abuse
-@who *
 easy there
 ok then
 noted
@@ -72,7 +65,6 @@ not worth arguing about
 
 @kind reply
 @intent grouping
-@who *
 how many do you have?
 what level and class?
 i can help if you are near {zone}
@@ -94,7 +86,6 @@ try {camp}, there were people looking earlier
 
 @kind reply
 @intent grinding
-@who *
 {camp} has been good for me lately
 how is the xp where you are?
 i just came from {camp}, it was busy
@@ -106,7 +97,6 @@ grind is a grind, keep going
 
 @kind reply
 @intent travel
-@who *
 the stable master saves a lot of walking
 follow the road and avoid the hills at night
 it is a long walk, bring a friend
@@ -117,7 +107,6 @@ i think there is a horse route close to there
 
 @kind reply
 @intent dungeon
-@who *
 dungeons need a puller who knows the layout
 i would bring a healer and a mezzer for that one
 {dungeon} is good xp if your group is solid
@@ -128,7 +117,6 @@ the deeper rooms are worth it if you can hold the adds
 
 @kind reply
 @intent rvr
-@who *
 the frontier was busy earlier
 @needs keep_news
 i heard there was fighting near {keep}
@@ -141,7 +129,6 @@ if you see the zerg coming, call it out
 
 @kind reply
 @intent trading
-@who *
 check the exchange first, prices are better than the merchant
 a crafter can probably make that for you
 sell it on the exchange, someone will want it
@@ -152,7 +139,6 @@ merchants pay half, the exchange pays more if you can wait
 
 @kind reply
 @intent help
-@who *
 what do you need?
 ask away
 i can try to help, what is it?
@@ -166,7 +152,6 @@ spend your realm points from rvr on realm abilities, they add up
 
 @kind reply
 @intent ignoreoutofworld
-@who *
 lets keep it about the realm :)
 not touching that one, back to the camp
 we have enough wars in game, heh
@@ -174,7 +159,6 @@ that is a conversation for another channel
 
 @kind reply
 @intent unknown
-@who *
 hm
 not sure what you mean
 yeah?
@@ -184,7 +168,5 @@ fair enough
 maybe, maybe not
 i will think about it
 huh
-@who Socialite
 tell me more
-@who Explorer
 is that near {zone}?

@@ -6,7 +6,6 @@
 # ---- lead_invite: the tell before the group invite box (unasked) ----
 @kind tell
 @topic lead_invite
-@who *
 @needs lead_call
 @invites ask
 lf 1 more for {monsters} in {destination}, want in?
@@ -31,7 +30,6 @@ we went on without you, [send me a tell|tell me] when you are back and we can [r
 
 # ---- In the group (/group) ----
 @kind group
-@who *
 @needs in_player_group,bot_leads,lead_call
 @invites none
 @topic lead_welcome
@@ -148,7 +146,6 @@ need {need} at {camp}, [send a tell|pst]
 # lead_raid_invite: the raid leader's one tell to a level-50 player before the box. {raid} is the encounter's name.
 @kind tell
 @topic lead_raid_invite
-@who *
 @needs lead_call
 @invites none
 forming for {raid} at {destination}. want a spot?

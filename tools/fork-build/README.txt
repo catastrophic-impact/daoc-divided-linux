@@ -28,8 +28,8 @@ ALWAYS ON (the bots' own game, nothing to switch):
 
 OFF UNTIL YOU SWITCH THEM ON (launcher -> Living Server tab):
   - Bot guilds .................... docs\BOT-GUILDS.md
-  - Bot personalities, voices
-    and /faction debates .......... docs\BOT-PERSONALITIES.md
+  - Bot voices and
+    /faction debates .............. docs\bot-voices\DESIGN.md
   - Server life: bots remember
     you, grats, server firsts,
     rezzes, frontier alarms,

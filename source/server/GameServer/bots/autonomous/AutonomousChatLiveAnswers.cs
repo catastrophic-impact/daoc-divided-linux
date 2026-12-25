@@ -352,7 +352,7 @@ public static class AutonomousChatLiveAnswers
         }
         bool speed = bot.Spells?.Any(spell => spell?.SpellType == eSpellType.SpeedEnhancement && spell.Level <= bot.Level) == true;
         return new AutonomousChatQuestions.BotFacts(bot.DatabaseID, bot.Level, bot.CharacterClass?.Name ?? bot.ClassName, bot.Realm,
-            bot.RealmLevel, AutonomousBotPersonality.For(bot).Type, speed, potions, bot.Guild?.Name, equipped, crafted,
+            bot.RealmLevel, speed, potions, bot.Guild?.Name, equipped, crafted,
             bot.InCombat || BotGroupInvite.DutyOf(bot) != BotGroupInvite.Duty.None, bot.Name, bot.CurrentZone?.Description,
             (int)(bot.Group?.MemberCount ?? 1), bot.PersistentRecord?.TargetName, SpecText(bot), weapon, weaponQuality);
     }

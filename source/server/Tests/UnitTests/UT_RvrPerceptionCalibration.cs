@@ -138,7 +138,7 @@ namespace DOL.GS.Tests
                     double distance = Math.Sqrt((double)bot.X * bot.X + (double)bot.Y * bot.Y);
                     RvrScanOutcome outcome = AutonomousRvrPerception.Scan(memory, budget, bot.Id, 1, 77, now,
                         Plain(distance, random.NextDouble() < 1 / 3.0), profile, bot.Interval, random.NextDouble(),
-                        () => AutonomousRvrPerception.ReactionDelayMilliseconds(50, null, random.NextDouble(), profile), true);
+                        () => AutonomousRvrPerception.ReactionDelayMilliseconds(50, random.NextDouble(), profile), true);
                     if (outcome.Result == RvrScanResult.Engage)
                         bot.EngagedAt = at;
                     if (outcome.Result != RvrScanResult.Noticed)
@@ -153,7 +153,7 @@ namespace DOL.GS.Tests
                     foreach (RvrCallee callee in AutonomousRvrPerception.CallRecipients(bot.Id, bot.X, bot.Y, 0, mates, others,
                                  profile.SpotterRadius, random.NextDouble, out _))
                         memory.Alert(callee.Id, 77, now, callee.ExtraDelayMilliseconds +
-                            AutonomousRvrPerception.ReactionDelayMilliseconds(50, null, random.NextDouble(), profile));
+                            AutonomousRvrPerception.ReactionDelayMilliseconds(50, random.NextDouble(), profile));
                 }
                 if (first <= 5_000) firstBy5++;
                 for (int i = 0; i < marks.Length; i++)

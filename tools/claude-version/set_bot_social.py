@@ -1,12 +1,11 @@
-"""Turn the Living Server's bot personalities, voices and debates on or off. Default is a read-only dry run.
+"""Turn the Living Server's bot voices and debates on or off. Default is a read-only dry run.
 
   python tools\\claude-version\\set_bot_social.py                          (show the current settings)
-  python tools\\claude-version\\set_bot_social.py --all on --apply         (personalities, voices and debates on)
+  python tools\\claude-version\\set_bot_social.py --all on --apply         (voices and debates on)
   python tools\\claude-version\\set_bot_social.py --debates off --apply    (one part off)
   python tools\\claude-version\\set_bot_social.py --all off --apply        (back to today's bots)
 
-Parts (docs/BOT-PERSONALITIES.md, docs/bot-voices/DESIGN.md):
-  --personalities  types and traits that tilt town breaks, goals, dungeons, camps and chattiness
+Parts (docs/bot-voices/DESIGN.md):
   --voices         pre-written period lines in each bot's own writing style
   --debates        debates and long threads in /faction (needs --voices)
 
@@ -23,17 +22,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]  # <playable>/tools/claude-version/
 DB = ROOT / 'runtime/data/opendaoc.sqlite3.db'
 DESCRIPTIONS = {
-    'bot_personalities_enabled': 'Autonomous gamebots get a personality (Leveler, Socialite, Daredevil, Explorer, Crafter, No-lifer) '
-                                 'and traits, fixed from their id, that tilt town breaks, solo versus group goals, dungeon choice, '
-                                 'camp choice and how often they talk (see docs/BOT-PERSONALITIES.md). Hard rules never change. '
-                                 'False keeps today\'s behavior.',
-    'bot_voices_enabled': 'Autonomous gamebots say pre-written, period lines (docs/bot-voices/DESIGN.md) chosen by personality, '
+    'bot_voices_enabled': 'Autonomous gamebots say pre-written, period lines (docs/bot-voices/DESIGN.md) chosen by '
                           'level, realm, class and situation, each in its own writing style, without repeating a line in a realm '
                           'within 6 hours. False keeps today\'s lines.',
     'bot_voices_debates': 'When bot voices are on: bots of a realm play the corpus\'s debates and long threads in /faction while '
                           'you are online, one at a time, 30-45 minutes apart, never repeating a scene until all have played.',
 }
-PARTS = {'personalities': 'bot_personalities_enabled', 'voices': 'bot_voices_enabled', 'debates': 'bot_voices_debates'}
+PARTS = {'voices': 'bot_voices_enabled', 'debates': 'bot_voices_debates'}
 
 
 def current(db):
@@ -52,7 +47,7 @@ def write(db, values):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument('--all', choices=['on', 'off'], help='turn personalities, voices and debates on or off together')
+    parser.add_argument('--all', choices=['on', 'off'], help='turn voices and debates on or off together')
     for part in PARTS:
         parser.add_argument(f'--{part}', choices=['on', 'off'], help=f'turn the {part} part on or off')
     parser.add_argument('--apply', action='store_true', help='write the change (server, launcher and game closed)')
@@ -73,7 +68,7 @@ def main():
     for key, value in before.items():
         print(f'{key:26s} now: {value if value not in (None, "") else "(not set: server default)"}')
     if not values:
-        print('Nothing to change. Use --all on|off or a part (--personalities, --voices, --debates).')
+        print('Nothing to change. Use --all on|off or a part (--voices, --debates).')
         return
     for key, value in values.items():
         print(f'{key:26s} new: {value}')

@@ -2,7 +2,6 @@
 # New writing (see docs/bot-voices).
 
 @kind closing
-@who *
 
 # ---- ask (and every ask_<topic>) ----------------------------------------------------------
 @answers ask

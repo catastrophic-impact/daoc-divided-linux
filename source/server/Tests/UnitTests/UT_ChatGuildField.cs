@@ -90,14 +90,14 @@ public class UT_ChatGuildField
     [TestCase("long day at work, glad to be on...")]
     public void SentimentalAndLifeFillerGuildLinesAreCrafted(string text)
     {
-        var line = new VC.Line("g", "guild", "general", [], "*", [], 1, 50, [], "", "chat", 1, text);
+        var line = new VC.Line("g", "guild", "general", "*", [], 1, 50, [], "", "chat", 1, text);
         Assert.That(AutonomousChatFiller.IsCrafted(line), Is.True, text);
     }
 
     [TestCase("anyone up for keltoi")]
     [TestCase("who needs a rez")]
     public void ShortPlainGuildLinesMayStay(string text) =>
-        Assert.That(AutonomousChatFiller.IsCrafted(new VC.Line("g", "guild", "leveling", [], "*", [], 1, 50, [], "", "chat", 1, text)), Is.False);
+        Assert.That(AutonomousChatFiller.IsCrafted(new VC.Line("g", "guild", "leveling", "*", [], 1, 50, [], "", "chat", 1, text)), Is.False);
 
     [Test]
     public void ShortRepliesVaryAndSpeakForTheAnswerer()

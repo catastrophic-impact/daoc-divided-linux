@@ -11,7 +11,7 @@ namespace DOL.GS
     /// <item><b>The call.</b> The raid's caller shouts the mechanic a variable time before it lands, sometimes late
     /// (<see cref="CallFor"/>). Raiders react to the call, not to the boss's health.</item>
     /// <item><b>Each raider is a little imperfect</b> (<see cref="ReactionFor"/>): a reaction delay after the call from its
-    /// personality, and now and then a lapse: a risk-taker finishes its cast or swing, a healer finishes a heal on the tank,
+    /// own timing, and now and then a lapse: a raider finishes its cast or swing, a healer finishes a heal on the tank,
     /// and leaves late or not at all.</item>
     /// <item><b>The realm learns the boss</b> (<see cref="Familiarity(int, int)"/>): every counted attempt at the encounter, and
     /// every win more, makes the calls earlier, the reactions quicker and the lapses rarer. A fresh world is unlearned.</item>
@@ -142,15 +142,12 @@ namespace DOL.GS
         /// <summary>Of the lapses, this share never leaves; the rest leave 2-4 s late.</summary>
         public const double LapseStaysShare = 0.4, LapseLateMinSeconds = 2, LapseLateMaxSeconds = 4;
 
-        /// <summary>A neutral raider (personalities off): middling risk and patience.</summary>
-        public static readonly BotPersonalityTraits NeutralTraits = new(5, 5, 5, 5, 5);
-
         /// <summary>How this raider answers this call (pure, deterministic).</summary>
-        public static Reaction ReactionFor(long raiderId, BotPersonalityTraits traits, Role role, string mechanic, int occurrence,
+        public static Reaction ReactionFor(long raiderId, Role role, string mechanic, int occurrence,
             int seed, double familiarity)
         {
             ulong key = Key(raiderId, mechanic, occurrence, seed);
-            double risk = Math.Clamp(traits.Risk, 0, 9) / 9.0, impatience = 1 - Math.Clamp(traits.Patience, 0, 9) / 9.0;
+            double risk = Roll(key, 15), impatience = Roll(key, 16);
             double mix = ReactionRollWeight * Roll(key, 11) + ReactionRiskWeight * risk + ReactionImpatienceWeight * impatience;
             double delay = ReactionMinimumSeconds + Lerp(ReactionSpanUnlearned, ReactionSpanLearned, familiarity) * mix;
             double lapse = Lerp(LapseUnlearned, LapseLearned, familiarity) * (0.6 + 0.8 * risk) * (role == Role.Healer ? HealerLapseFactor : 1);
@@ -206,7 +203,7 @@ namespace DOL.GS
 
         // ---- deterministic rolls ----------------------------------------------------------------------------------------
 
-        private static string Pick(string[] lines, ulong key, ulong salt) => lines[(int)(AutonomousBotPersonality.Mix((long)key, salt) % (ulong)lines.Length)];
+        private static string Pick(string[] lines, ulong key, ulong salt) => lines[(int)(BotHash.Mix((long)key, salt) % (ulong)lines.Length)];
 
         /// <summary>One key per (raider, mechanic, occurrence, seed).</summary>
         public static ulong Key(long id, string mechanic, int occurrence, int seed)
@@ -217,12 +214,12 @@ namespace DOL.GS
                 foreach (char c in mechanic ?? string.Empty) { h ^= c; h *= 1099511628211UL; }
                 h ^= (ulong)(uint)occurrence; h *= 1099511628211UL;
                 h ^= (ulong)(uint)seed; h *= 1099511628211UL;
-                return AutonomousBotPersonality.Mix(id, h);
+                return BotHash.Mix(id, h);
             }
         }
 
         /// <summary>A roll in [0, 1) from a key and a salt.</summary>
         public static double Roll(ulong key, ulong salt) =>
-            (AutonomousBotPersonality.Mix((long)key, salt) >> 11) * (1.0 / (1UL << 53));
+            (BotHash.Mix((long)key, salt) >> 11) * (1.0 / (1UL << 53));
     }
 }
