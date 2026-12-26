@@ -2278,6 +2278,8 @@ namespace DOL.GS
                     Endurance = MaxEndurance;
                 }
                 AutonomousBotStatusPersistence.Queue(this, true);
+                ShowBotLevelUp(); // daoc-divided-linux: nameplate, group window and sparkle
+                _levelGearPending = true;
                 if (IsAutonomousWorldBot)
                 {
                     AutonomousBotGuildEconomy.OnBotLevelsGained(this, previousLevel);
@@ -4139,6 +4141,35 @@ namespace DOL.GS
                 trainer.TrainedClass != eCharacterClass.Unknown && trainer.TrainedClass != (eCharacterClass)CharacterClass.ID)
                 return false;
 
+            return ApplyPendingTraining(trainer.Name);
+        }
+
+        /// <summary>
+        /// daoc-divided-linux: a bot grouped with a real player does not leave for its trainer, so it trains
+        /// where it stands, as soon as it is behind.
+        /// </summary>
+        public void TrainBesidePlayer()
+        {
+            if (!HasPendingAutonomousTraining || IsTemporaryGroupHelper || !IsAlive ||
+                !AutonomousStuckWatchdog.HasHumanCompany(this) || Group == null)
+                return;
+            lock (_experienceLock)
+                ApplyPendingTraining("group");
+        }
+
+        private bool _levelGearPending;
+
+        /// <summary>daoc-divided-linux: the gear re-roll of a new level, on the first turn out of combat.</summary>
+        public void RollPendingLevelGear()
+        {
+            if (!_levelGearPending || !IsAlive || InCombat)
+                return;
+            _levelGearPending = false;
+            AutonomousStarterGear.RollLevelGear(this);
+        }
+
+        private bool ApplyPendingTraining(string trainerName)
+        {
             // Realm abilities are bought at the same visit (the class trainer, as a player would).
             string realmAbilities = AutonomousBotRealmAbilities.Train(this);
             if (!HasPendingAutonomousTraining)
@@ -4186,7 +4217,7 @@ namespace DOL.GS
                 }));
             if (AutonomousDiagnosticsProperties.Training && BotDiagnostics.Enabled)
                 log.Info($"AUTONOMOUS_TRAINING bot=\"{Name}\" id={DatabaseID} class=\"{ClassName}\" level={Level} " +
-                     $"trainer=\"{trainer.Name}\" trainedFrom={previous} trainedThrough={_lastAutonomousTrainedLevel} " +
+                     $"trainer=\"{trainerName}\" trainedFrom={previous} trainedThrough={_lastAutonomousTrainedLevel} " +
                      $"specializations=\"{changes}\" abilities={abilitiesBefore}->{GetAllAbilities().Count} unspent={m_leftOverSpecPoints}");
             return true;
         }

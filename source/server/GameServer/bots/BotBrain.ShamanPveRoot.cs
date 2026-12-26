@@ -70,7 +70,8 @@ namespace DOL.AI.Brain
 
             foreach (GameNPC add in shaman.GetNPCsInRadius(1800)
                          .Where(npc => npc?.IsAlive == true && npc.Realm == eRealm.None &&
-                             !BotPvpCrowdControl.PlayerLike(npc) && CanDefendAgainst(npc))
+                             !BotPvpCrowdControl.PlayerLike(npc) && CanDefendAgainst(npc) &&
+                             !PlayerLedPullCoordinator.IsPullTarget(shaman.Group, npc))
                          .OrderBy(shaman.GetDistanceTo).Take(24))
             {
                 GameLiving victim = add.TargetObject as GameLiving;

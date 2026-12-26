@@ -1354,6 +1354,8 @@ public static class AutonomousBotChatCoordinator
         BotChatTranscript.Player("faction", player, message);
         SendFaction(player.Name, player.Realm, message);
         AutonomousChatExchange.NoteLine(AutonomousChatExchange.FactionKey(player.Realm), player.Name, GameLoop.GameLoopTime);
+        if (AutonomousLivingServer.TryAnswerWhoIsLfg(player, message))
+            return;
         if (AutonomousLivingServer.SaysLookingForGroup(message))
             AutonomousLivingServer.TryInviteLookingPlayer(player);
         AutonomousBotDebates.PlayerSpoke(player.Realm);
@@ -1389,6 +1391,8 @@ public static class AutonomousBotChatCoordinator
         BotChatTranscript.Player("say", player, message);
         // The screen first: a scam draws nothing, not even from a beggar (round 3).
         if (Screened(player, message, "say"))
+            return;
+        if (AutonomousLivingServer.TryAnswerWhoIsLfg(player, message))
             return;
         if (AutonomousLivingServer.SaysLookingForGroup(message))
             AutonomousLivingServer.TryInviteLookingPlayer(player);

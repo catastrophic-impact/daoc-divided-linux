@@ -1488,7 +1488,7 @@ namespace DOL.GS.PacketHandler
 			}
 		}
 
-		public virtual void SendFindGroupWindowUpdate(GamePlayer[] list)
+		public virtual void SendFindGroupWindowUpdate(GameLiving[] list)
 		{
 			if (m_gameClient.Player == null)
 				return;
@@ -1499,7 +1499,7 @@ namespace DOL.GS.PacketHandler
 					pak.WriteByte((byte) list.Length);
 					byte nbleader = 0;
 					byte nbsolo = 0x1E;
-					foreach (GamePlayer player in list)
+					foreach (GameLiving player in list)   // daoc-divided-linux: players and gamebots
 					{
 						if (player.Group != null)
 						{
@@ -1511,7 +1511,7 @@ namespace DOL.GS.PacketHandler
 						}
 						pak.WriteByte(player.Level);
 						pak.WritePascalString(player.Name);
-						pak.WriteString(player.CharacterClass.Name, 4);
+						pak.WriteString(((IGamePlayer) player).CharacterClass.Name, 4);
 						//Dinberg:Instances - have to write zoneskinID, it uses this to display the text 'x is in y'.
 						if (player.CurrentZone != null)
 							pak.WriteByte((byte) player.CurrentZone.ZoneSkinID);

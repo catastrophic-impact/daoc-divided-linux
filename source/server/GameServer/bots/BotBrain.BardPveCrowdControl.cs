@@ -65,7 +65,8 @@ namespace DOL.AI.Brain
 
             foreach (GameNPC add in bard.GetNPCsInRadius(1800)
                          .Where(npc => npc?.IsAlive == true && npc.Realm == eRealm.None &&
-                             !BotPvpCrowdControl.PlayerLike(npc) && CanDefendAgainst(npc))
+                             !BotPvpCrowdControl.PlayerLike(npc) && CanDefendAgainst(npc) &&
+                             !PlayerLedPullCoordinator.IsPullTarget(bard.Group, npc))
                          .OrderBy(bard.GetDistanceTo).Take(24))
             {
                 bool attacksMember = add.TargetObject is GameLiving victim && members.Contains(victim);

@@ -54,6 +54,12 @@ namespace DOL.AI.Brain
         private bool TryHoldRetreat()
         {
             GameBot bot = BotBody;
+            // daoc-divided-linux: the player's "run" comes first and needs no server setting.
+            if (bot != null && PlayerRunOrder.Running(bot, out GamePlayer runner) is { } run)
+            {
+                KeepRunningWith(bot, runner, run.Id);
+                return true;
+            }
             if (bot == null || !BotGroupRetreat.Enabled || !bot.IsAlive)
             {
                 EndRetreat();
@@ -254,6 +260,29 @@ namespace DOL.AI.Brain
             _nextRetreatMoveTick = GameLoop.GameLoopTime + 3_000;
             bot.StopFollowing();
             bot.PathTo(point, bot.MaxSpeed);
+        }
+
+        private void KeepRunningWith(GameBot bot, GamePlayer player, long id)
+        {
+            if (id != _activeRetreatId)
+                BeginRetreat(bot, id, new Vector3(player.X, player.Y, player.Z), "run");
+            // Not DropTheFight: that would also break off a heal cast while standing beside the player.
+            if (bot.IsAttacking)
+                bot.StopAttack();
+            if (bot.IsCasting && bot.castingComponent?.SpellHandler?.Spell is { IsHarmful: true })
+                bot.StopCurrentSpellcast();
+            if (HasAggro)
+                ClearAggroList();
+            if (bot.TargetObject is GameLiving target && target.Realm != bot.Realm)
+                bot.TargetObject = null;
+            if (!bot.IsSprinting && bot.EndurancePercent > 10 && bot.Sprint(true))
+                bot.StartEnduranceRegeneration();
+            long now = GameLoop.GameLoopTime;
+            TryRetreatSpeed(bot, now);
+            if (bot.FollowTarget != player)
+                bot.Follow(player, 120, 10_000);
+            if (!bot.IsMoving && !bot.IsCasting && bot.IsWithinRadius(player, 350))
+                CheckHeals();
         }
 
         private void DropTheFight(GameBot bot)

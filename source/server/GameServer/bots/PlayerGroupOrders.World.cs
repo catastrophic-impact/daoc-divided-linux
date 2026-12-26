@@ -85,6 +85,7 @@ namespace DOL.GS
 
             // All refusals above leave both the current order and the player's tank pull intact.
             if (player.Group != group) return "Your group changed. Give the order again.";
+            PlayerRunOrder.Cancel(player);
             PlayerLedPullCoordinator.CancelPendingFor(player);
             PartyCamp.OrderPull(player, null);
             if (order == GroupOrder.Regroup)

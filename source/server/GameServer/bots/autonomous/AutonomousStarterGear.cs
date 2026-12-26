@@ -239,7 +239,7 @@ namespace DOL.GS
             BotHash.Mix(botId, (ulong)((int)slot * 100 + level)) % 100 < (ulong)Math.Clamp(chancePercent, 0, 100);
 
         /// <summary>
-        /// At login (daoc-divided-linux): bots level with little fighting while nobody is near, so their loot falls behind. Each
+        /// At login and after a level-up (daoc-divided-linux): bots level with little fighting while nobody is near, so their loot falls behind. Each
         /// slot that wins its roll is offered the best merchant item for the bot's level; the usual upgrade rule decides whether it
         /// beats what is worn, so better earned items stay. Replaced merchant gear is destroyed, replaced loot goes to the backpack.
         /// </summary>

@@ -466,7 +466,7 @@ namespace DOL.GS
             Health = MaxHealth;
             Mana = MaxMana;
             Endurance = MaxEndurance;
-            ShowCompanionLevelUp();
+            ShowBotLevelUp();
             RemindCompanionUnspentPoints();
             SaveAccountCompanion("level");
         }
@@ -552,7 +552,7 @@ namespace DOL.GS
         /// What a player's level-up shows: the new level on the nameplate and group window, the
         /// level-up sparkle for everyone nearby, the chime and the screen-center message.
         /// </summary>
-        private void ShowCompanionLevelUp()
+        private void ShowBotLevelUp()
         {
             if (ObjectState is eObjectState.Active)
             {

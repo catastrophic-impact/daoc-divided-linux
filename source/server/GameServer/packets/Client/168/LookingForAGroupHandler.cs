@@ -36,7 +36,10 @@ namespace DOL.GS.PacketHandler.Client.v168
 				}
 			}
 
-			client.Out.SendFindGroupWindowUpdate((GamePlayer[])list.ToArray(typeof(GamePlayer)));
+			// daoc-divided-linux: free gamebots you could invite right now are looking too.
+			list.AddRange(AutonomousLivingServer.BotsLookingForGroup(client.Player));
+
+			client.Out.SendFindGroupWindowUpdate((GameLiving[])list.ToArray(typeof(GameLiving)));
 		}
 	}
 }

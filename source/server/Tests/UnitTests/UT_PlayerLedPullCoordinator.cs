@@ -997,15 +997,72 @@ namespace DOL.UnitTests
             Assert.That(CompanionPvpEngagement.SelectNearby(damage, new GameNPC[] { enemy }, (_, _) => true), Is.Null);
         }
 
-        private (Player, Bot, Bot, Bot, Enemy) Party()
+        // raid: the tank-contact pull, which these older tests are about; ordinary groups use the smart pull below.
+        private (Player, Bot, Bot, Bot, Enemy) Party(bool raid = true)
         {
             Player player = Actor<Player>();
             var group = new Group(player);
             Add(group, player);
+            if (raid) Field(typeof(Group), group, "<CompanionRaidOwner>k__BackingField", player);
             Bot tank = MakeBot(new ClassPaladin()), damage = MakeBot(new ClassCabalist()), healer = MakeBot(new ClassCleric());
             foreach (Bot bot in new[] { tank, damage, healer }) { Add(group, bot); bot.EnterPlayerLedGroup(player); }
             return (player, tank, damage, healer, Actor<Enemy>());
         }
+        [Test] public void SmartPull_ShooterShootsAndMeleeWaitUntilItIsClose()
+        {
+            var (player, tank, caster, healer, enemy) = Party(raid: false);
+            enemy.TestX = 1000;
+            Assert.That(PlayerLedPullCoordinator.Begin(player, enemy), Does.Contain("shoot it in"));
+            Assert.That(B(caster).Pulls, Is.EqualTo(1));
+            Assert.That(B(tank).Pulls, Is.Zero);
+            Assert.That(PlayerLedPullCoordinator.IsWaiting(tank), Is.True);
+            Assert.That(PlayerLedPullCoordinator.IsWaiting(healer), Is.True);
+            Assert.That(PlayerLedPullCoordinator.Holds(tank, enemy), Is.True);
+            Assert.That(PlayerLedPullCoordinator.Holds(caster, enemy), Is.False);
+            Assert.That(PlayerLedPullCoordinator.IsPullTarget(player.Group, enemy), Is.True);
+            PlayerLedPullCoordinator.OnGroupThreat(tank, attacked: true);
+            Assert.That(PlayerLedPullCoordinator.IsWaiting(tank), Is.True, "being shot at is part of a pull");
+            enemy.TestX = PlayerLedPullCoordinator.ArrivedRange - 50;
+            Assert.That(PlayerLedPullCoordinator.IsWaiting(tank), Is.False);
+            Assert.That(B(tank).Pulls, Is.EqualTo(1));
+        }
+
+        [Test] public void SmartPull_WithoutShootersOneMeleeBodyPulls()
+        {
+            var (player, tank, caster, healer, enemy) = Party(raid: false);
+            caster.TestClass = new ClassCleric();
+            enemy.TestX = 1000;
+            Assert.That(PlayerLedPullCoordinator.Begin(player, enemy), Does.Contain("body pulls"));
+            Assert.That(B(tank).Pulls, Is.EqualTo(1));
+            Assert.That(PlayerLedPullCoordinator.IsWaiting(tank), Is.False);
+            Assert.That(PlayerLedPullCoordinator.IsWaiting(healer), Is.True);
+        }
+
+        [Test] public void SmartPull_APlayerWhoShootsFirstIsThePuller()
+        {
+            var (player, tank, caster, _, enemy) = Party(raid: false);
+            enemy.TestX = 1000;
+            PlayerLedPullCoordinator.LeaderEngaged(player, enemy);
+            PlayerLedPullCoordinator.LeaderEngaged(player, enemy);
+            Assert.That(B(caster).Pulls, Is.EqualTo(1));
+            Assert.That(B(tank).Pulls, Is.Zero);
+            Assert.That(PlayerLedPullCoordinator.IsWaiting(tank), Is.True);
+        }
+
+        [Test] public void SmartPull_ASecondPullJoinsTheFirstAndEitherArrivingReleases()
+        {
+            var (player, tank, caster, _, first) = Party(raid: false);
+            Enemy second = Actor<Enemy>();
+            first.TestX = second.TestX = 1000;
+            PlayerLedPullCoordinator.Begin(player, first);
+            Assert.That(PlayerLedPullCoordinator.Begin(player, second), Does.Contain("shoot it in"));
+            Assert.That(B(caster).LastTarget, Is.SameAs(second));
+            Assert.That(PlayerLedPullCoordinator.IsWaiting(tank), Is.True);
+            first.TestX = 250;
+            Assert.That(PlayerLedPullCoordinator.IsWaiting(tank), Is.False);
+            Assert.That(B(tank).LastTarget, Is.SameAs(first));
+        }
+
         private Bot MakeBot(ICharacterClass characterClass)
         {
             Bot bot = Actor<Bot>();

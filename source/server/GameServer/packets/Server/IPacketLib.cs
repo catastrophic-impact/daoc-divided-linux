@@ -668,7 +668,7 @@ namespace DOL.GS.PacketHandler
                                       bool noSound, byte success);
 
         void SendRiding(GameObject rider, GameObject steed, bool dismount);
-        void SendFindGroupWindowUpdate(GamePlayer[] list);
+        void SendFindGroupWindowUpdate(GameLiving[] list);
         void SendGroupInviteCommand(GamePlayer invitingPlayer, string inviteMessage);
 
         void SendDialogBox(eDialogCode code, ushort data1, ushort data2, ushort data3, ushort data4, eDialogType type,

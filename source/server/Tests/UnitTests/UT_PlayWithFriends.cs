@@ -322,10 +322,14 @@ namespace DOL.UnitTests
 
         #region 2. /pull and attacks
 
+        private static void Raid(Group group, GamePlayer owner) => typeof(Group)
+            .GetField("<CompanionRaidOwner>k__BackingField", BindingFlags.Instance | BindingFlags.NonPublic).SetValue(group, owner);
+
         [Test]
         public void APullByTheOtherHumanOrdersOnlyTheirOwnCompanions()
         {
             var (chris, alys, chrisTank, chrisCaster, alysCaster, gamebot, _, enemy) = TwoHumans();
+            Raid(chris.Group, chris);   // the tank-contact pull: raids only now
             string answer = PlayerLedPullCoordinator.Begin(alys, enemy);
             Assert.Multiple(() =>
             {
@@ -344,6 +348,7 @@ namespace DOL.UnitTests
         public void TheLeadersTankGatedPullWaitsOnlyForTheirOwnBotsAndTheOtherHumanStillFights()
         {
             var (chris, alys, chrisTank, chrisCaster, alysCaster, gamebot, _, enemy) = TwoHumans();
+            Raid(chris.Group, chris);   // the tank-contact pull: raids only now
             Assert.That(PlayerLedPullCoordinator.Begin(chris, enemy), Does.Contain("leads the pull"));
             Assert.Multiple(() =>
             {
@@ -387,6 +392,7 @@ namespace DOL.UnitTests
             GroupLedBy(chris, caster, gamebot);
             Join(caster, chris);
             Join(gamebot, chris);
+            Raid(chris.Group, chris);   // the tank-contact pull: raids only now
             PlayerLedPullCoordinator.Begin(chris, Actor<Enemy>());
             Assert.That(B(caster).Pulls, Is.EqualTo(1));
             Assert.That(B(gamebot).Pulls, Is.EqualTo(1));

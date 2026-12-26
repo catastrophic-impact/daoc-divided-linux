@@ -450,6 +450,16 @@ namespace DOL.GS.Styles
 			else
 				animationId = style.Icon;
 
+			// daoc-divided-linux probe (owner 2026-12-25: a troll bot swung a two-handed hammer with one-hand animations).
+			if (living is GameBot styler && weapon != null && (eObjectType) weapon.Object_Type == eObjectType.Hammer &&
+			    styler.TempProperties.GetProperty<int>("StyleAnimProbe") != weapon.Model)
+			{
+				styler.TempProperties.SetProperty("StyleAnimProbe", weapon.Model);
+				DOL.Logging.LoggerManager.Create(typeof(StyleProcessor)).Info($"SIM_STYLE_ANIM bot=\"{styler.Name}\" class={styler.CharacterClass?.Name} level={styler.Level} weapon=\"{weapon.Name}\" " +
+				         $"model={weapon.Model} hand={weapon.Hand} itemType={weapon.Item_Type} slot={weapon.SlotPosition} " +
+				         $"active={styler.ActiveWeaponSlot} visible={styler.VisibleActiveWeaponSlots} style=\"{style.Name}\" anim={animationId}");
+			}
+
 			BotTesterLog.StyleExecuted(living, style, perfect, styleDamage);
 			return perfect;
 		}

@@ -216,6 +216,16 @@ public static class AutonomousBotGroupChatter
     {
         if (player?.Group != null && !string.IsNullOrWhiteSpace(message))
             BotChatTranscript.Player("group", player, message);
+        if (player?.Group != null && PlayerGroupOrders.IsPullCall(message) && player.Group.GetMembersInTheGroup().OfType<GameBot>().Any())
+        {
+            Commands.PullGroupCommandHandler.Pull(player);
+            return;
+        }
+        if (player?.Group != null && PlayerRunOrder.IsRunCall(message) && player.Group.GetMembersInTheGroup().OfType<GameBot>().Any())
+        {
+            ChatUtil.SendSystemMessage(player, PlayerRunOrder.Give(player));
+            return;
+        }
         if (!AutonomousBotVoices.Enabled || player?.Group is not Group group || string.IsNullOrWhiteSpace(message))
             return;
         // Beta 1.1.2: the screen runs before every route, the thread follow-ups too (round 3).

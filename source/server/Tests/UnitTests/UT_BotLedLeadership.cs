@@ -50,14 +50,14 @@ namespace DOL.UnitTests
             Assert.That(BotLedGroups.ParseJoinMode(value), Is.EqualTo(mode));
 
         [Test]
-        public void TheJoinModeSettingDefaultsToFollow()
+        public void TheJoinModeSettingDefaultsToLead()
         {
             FieldInfo field = typeof(DOL.GS.ServerProperties.Properties).GetField(nameof(DOL.GS.ServerProperties.Properties.BOT_LED_GROUP_JOIN_MODE))!;
             var attribute = field.GetCustomAttribute<DOL.GS.ServerProperties.ServerPropertyAttribute>()!;
             Assert.Multiple(() =>
             {
                 Assert.That(attribute.Key, Is.EqualTo("bot_led_group_join_mode"));
-                Assert.That(attribute.DefaultValue, Is.EqualTo("follow"));
+                Assert.That(attribute.DefaultValue, Is.EqualTo("lead"));
             });
         }
 

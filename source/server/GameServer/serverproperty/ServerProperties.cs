@@ -2886,7 +2886,7 @@ namespace DOL.GS.ServerProperties
 		public static bool BOT_GROUP_INVITE_PLAYER;
 
 		/// <summary>Per slot, the chance of a merchant upgrade for a bot's level at login.</summary>
-		[ServerProperty("bots", "bot_level_gear_chance_percent", "When an autonomous gamebot below level 50 logs in, each equipment slot has this chance (rolled once per level) of getting the best merchant item for its level, if that beats what it wears. 0 = off.", 50)]
+		[ServerProperty("bots", "bot_level_gear_chance_percent", "When an autonomous gamebot below level 50 logs in or levels up, each equipment slot has this chance (rolled once per level) of getting the best merchant item for its level, if that beats what it wears. 0 = off.", 50)]
 		public static int BOT_LEVEL_GEAR_CHANCE_PERCENT;
 
 		/// <summary>How many members the real player counts as in the loot of a group with gamebots (owner 2026-11-04).</summary>
@@ -2902,7 +2902,7 @@ namespace DOL.GS.ServerProperties
 		public static int BOT_COSMETICS_PRICE_PERCENT;
 
 		/// <summary>Bot-led groups, B2: what saying yes to a gamebot leader's invite does (follow or lead).</summary>
-		[ServerProperty("bots", "bot_led_group_join_mode", "Bot-led groups: when you say yes to a gamebot leader's invite. follow = the leader runs the group and you follow (/lead takes over at any time); lead = you become the leader at once and the bots follow you, as bots you /invite do (/lead bot hands it back).", "follow")]
+		[ServerProperty("bots", "bot_led_group_join_mode", "Bot-led groups: when you say yes to a gamebot leader's invite. follow = the leader runs the group and you follow (/lead takes over at any time); lead = you become the leader at once and the bots follow you, as bots you /invite do (/lead bot hands it back).", "lead")]
 		public static string BOT_LED_GROUP_JOIN_MODE;
 
 		/// <summary>Play with friends (1.2, CompanionBudget): /spawn and /raid companions on the whole server while more than one real player is online.</summary>

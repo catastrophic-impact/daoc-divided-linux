@@ -42,6 +42,11 @@ public static class AutonomousChatFieldTalk
         bool InTown, bool InGroup, int GroupSize, bool JustLeveled, bool JustDied, bool BagFull, bool AtCamp, string Monster, string Item,
         int ItemQuality, bool ItemIsGear, string Destination, int Bubbles, int LocalHour, bool IsHealer, WorldView World)
     {
+        /// <summary>daoc-divided-linux: the speaker's own state, so it only says what is true of it.</summary>
+        public bool LowPower { get; init; }
+        public bool LowHealth { get; init; }
+        public bool Sitting { get; init; }
+
         /// <summary>The guild's claimed keep, if any (guild lines).</summary>
         public string GuildKeep { get; init; }
 
@@ -325,6 +330,7 @@ public static class AutonomousChatFieldTalk
     /// </summary>
     private static Said Make(Random random, string kind, string subject, string[] unanswered, string[] thanks, params V[] ways)
     {
+        ways = Array.FindAll(ways, w => w.Text != null);   // a line the speaker's state rules out is passed as default
         V way = ways[random.Next(ways.Length)];
         return new Said(way.Text, kind, way.Answers)
         {
@@ -1074,7 +1080,8 @@ public static class AutonomousChatFieldTalk
     {
         string cls = ShortClass(f.ClassName, random);
         string[] pots = Pool("the merchant has em", "try the merchant", $"alchemists in {CapitalWord(f.Realm)}", "nope sry");
-        if (f.InTown)
+        // Camp lines ("careful adds", "this camp taken?") are for a bot at its camp or in a fight; on the road it talks as in town.
+        if (f.InTown || !f.InGroup && !f.AtCamp && !f.InCombat)
         {
             if (f.Item != null && random.NextDouble() < 0.4)
                 return Trade(f, random);
@@ -1105,15 +1112,22 @@ public static class AutonomousChatFieldTalk
         if (f.InGroup && (f.InPlayerGroup || !f.AtCamp && !f.InCombat))
             return new Said(Pick(random, "brb", "rdy", "1 sec"), "social", null);
         if (f.InGroup)
-            return new Said(Pick(random,
-                "pulling", "inc", "oom", "sitting", "need pow", "brb", "rdy", "1 sec", "wait for heals",
-                monster != null ? $"{monster} inc" : "adds", monster != null ? $"careful {monsters} link" : "careful"), "social", null);
+        {
+            var calls = new List<string>
+            {
+                "pulling", "inc", "brb", "rdy", "1 sec", "wait for heals",
+                monster != null ? $"{monster} inc" : "adds", monster != null ? $"careful {monsters} link" : "careful",
+            };
+            if (f.LowPower) { calls.Add("oom"); calls.Add("need pow"); }
+            if (f.Sitting) calls.Add("sitting");
+            return new Said(Pick(random, calls.ToArray()), "social", null);
+        }
         return Make(random, "camp", monster, null, null,
             new V("this camp taken?", "say_taken", Pool("go ahead", "its free", "ya sry", "were leaving soon")),
             new V("anyone grouping here?", "say_grouping", Joins), new V($"lf grp here {f.Level} {cls}", null, Joins), new V("sry ks", null),
             new V("camp free if u want it", "say_free", Pool("ty", "ty!", "thx")), new V("anyone camping this?", "say_taken", Pool("ya", "me sry", "go ahead")),
             new V(monster != null ? $"{monster} up?" : "anything up?", "say_up", Pool("not yet", "dunno, just got here", "was a min ago")),
-            new V("anyone wanna duo?", "say_duo", Joins), new V("oom brb", "oom"), new V("careful adds", "adds"),
+            new V("anyone wanna duo?", "say_duo", Joins), f.LowPower ? new V("oom brb", "oom") : default(V), new V("careful adds", "adds"),
             new V(f.IsHealer ? "need heals?" : "any healers here?", f.IsHealer ? "say_offerheal" : "say_healers",
                 f.IsHealer ? Pool("ya pls", "nah im ok", "ty") : Pool("{healer}me", "{healer}me, sec")));
     }
@@ -1389,7 +1403,10 @@ public static class AutonomousChatFieldTalk
             _ => new V("50 and still grinding lol", "status_grind"),
         });
         ways.Add(new V($"back in {zone}", "status_zone"));
-        ways.Add(new V(f.IsHealer ? "sitting for pow" : "sitting, need hp", "status_sit"));
+        if (f.Sitting && (f.LowPower || f.LowHealth))
+            ways.Add(new V(f.LowPower ? "sitting for pow" : "sitting, need hp", "status_sit"));
+        else
+            ways.Add(new V($"out and about in {zone}", "status_out"));
         return Make(random, "social", (f.Monster ?? f.Destination ?? zone)?.ToLowerInvariant() + ":" + f.Level / 5, null, null, ways.ToArray());
     }
 
@@ -2616,14 +2633,29 @@ public static class AutonomousChatFieldTalk
                 // No world (tests): keep the record's answer.
             }
         }
+        bool inTown = flags.Contains("in_town") || flags.Contains("in_capital");
+        if (!inTown)
+        {
+            try
+            {
+                inTown = AutonomousBotGroupCoordinator.IsInTownArea(bot);
+            }
+            catch
+            {
+                // No world (tests): keep the record's answer.
+            }
+        }
         return new Facts(bot.DatabaseID, bot.Realm, bot.CharacterClass?.Name ?? bot.ClassName, bot.Level, zone,
             dungeon, flags.Contains("in_rvr"), inDungeon,
-            flags.Contains("in_town") || flags.Contains("in_capital"), groupSize > 1, groupSize, flags.Contains("just_leveled"),
+            inTown, groupSize > 1, groupSize, flags.Contains("just_leveled"),
             flags.Contains("just_died"), flags.Contains("bag_full"), atCamp, monster, item, quality, gear,
             AutonomousBotVoices.TravelingTo(bot), AutonomousBotVoices.Bubbles(bot) ?? 0, DateTime.Now.Hour, flags.Contains("is_healer"),
             World(bot.Realm))
         {
             Live = true,
+            LowPower = bot.MaxMana > 0 && bot.ManaPercent < 40,
+            LowHealth = bot.HealthPercent < 60,
+            Sitting = bot.IsSitting,
             SeeksGroup = bot.Group == null ? seeksGroup : null,
             RvrTask = AutonomousObjectiveAssignments.Is(bot, eAutonomousObjectiveKind.RvR),
             Recruit = recruit,

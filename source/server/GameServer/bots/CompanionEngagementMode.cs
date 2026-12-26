@@ -41,6 +41,7 @@ namespace DOL.GS
 
         public static bool Allows(GameLiving actor, GameLiving target)
         {
+            if (PlayerRunOrder.Running(actor, out _) != null || PlayerLedPullCoordinator.Holds(actor, target)) return false;
             CompanionStance stance = StanceOf(actor, out GamePlayer leader);
             if (leader != null)
             {

@@ -55,6 +55,10 @@ namespace DOL.GS.GameEvents
 			// Init Startup Collection.
 			foreach (var equipclass in GameServer.Database.SelectAllObjects<StarterEquipment>())
 			{
+				// daoc-divided-linux: archers shoot without arrows, so new characters get none.
+				if (equipclass.Template != null && (eObjectType)equipclass.Template.Object_Type == eObjectType.Arrow)
+					continue;
+
 				if (equipclass.Template != null)
 				{
 					foreach(var classID in Util.SplitCSV(equipclass.Class, true))

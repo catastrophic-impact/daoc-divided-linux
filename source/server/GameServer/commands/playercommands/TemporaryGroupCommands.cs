@@ -389,16 +389,20 @@ namespace DOL.GS.Commands
     {
         public void OnCommand(GameClient client, string[] args)
         {
-            GamePlayer player = client.Player;
+            Pull(client.Player);
+        }
+
+        internal static void Pull(GamePlayer player)
+        {
             if (player.TargetObject is not GameLiving target || !target.IsAlive)
             {
-                DisplayMessage(client, "Select a living enemy first, then type /pull.");
+                ChatUtil.SendSystemMessage(player, "Select a living enemy first, then say pull.");
                 return;
             }
             if (!GameServer.ServerRules.IsAllowedToAttack(player, target, false))
                 return;
 
-            DisplayMessage(client, PlayerLedPullCoordinator.Begin(player, target));
+            ChatUtil.SendSystemMessage(player, PlayerLedPullCoordinator.Begin(player, target));
         }
     }
 }

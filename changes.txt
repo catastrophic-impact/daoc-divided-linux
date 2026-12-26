@@ -1,6 +1,19 @@
 CHANGES (short tldr, newest first)
 
 2026-12-25
+- Bots check for better gear as soon as they level, not only at their next login.
+- Bots in your group train as soon as they level, so they learn their new spells and songs without leaving.
+- A bot's level-up now shows: new level on its nameplate and in the group window, with the level-up animation.
+- Melee and ranged critical hits on bots are capped like those on players (up to 50% extra, was 100%).
+- The Group Search window lists free bots near you and about your level.
+- Bots no longer say they are about to log off or go to bed when they aren't.
+- Accepting a bot's group invite now makes you the leader and the bots follow you (/lead bot hands it back).
+- Say "run" in group chat: your bots break off, sprint to you and stay with you until you attack or give an order, or nothing has hit the group for 10 seconds.
+- Say "pull" (or /pull) with a monster selected: your archers and casters shoot it in while the melee wait until it is close; with no ranged damage one melee runs in and brings it back. Shooting it yourself makes you the puller. Pulling another before the first arrives makes it one pull. Raids pull as before.
+- Asking "any lfg?" now gets a free bot within two levels asking for an invite, instead of being read as you looking for a group.
+- The map shows only bots in your group, battlegroup or raid, not every bot of your realm in the zone.
+- Bots say "oom", "sitting" or "need pow" only when true, and camp lines ("careful adds") only at their camp, not in towns or on the road.
+- Scouts, Hunters and Rangers no longer start with arrows, and can fire a plain bow shot without them.
 - The merchants outside Castle Sauvage, Svasud Faste and Druim Ligen stand in four small camps (war, supply, artisans, hunters) with tents, banners and campfires instead of in rows.
 - Competing proc buffs are ranked by the strength of what they trigger, not by spell ID number (an 11% haste proc could switch off a 25% one). Same fix as OpenDAoC.
 - From DividedRealms (development branch): bots get half-level spec points above 40; resting bots show as sitting; companion mez, stun and root order fixes; Battlemaster Throw Weapon hit roll; Market Explorer house realm and labels.

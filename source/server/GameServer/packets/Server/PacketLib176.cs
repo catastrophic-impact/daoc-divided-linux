@@ -23,7 +23,7 @@ namespace DOL.GS.PacketHandler
 		{
 		}
 
-		public override void SendFindGroupWindowUpdate(GamePlayer[] list)
+		public override void SendFindGroupWindowUpdate(GameLiving[] list)
 		{
 			if (m_gameClient.Player == null)
 				return;
@@ -35,7 +35,7 @@ namespace DOL.GS.PacketHandler
 					pak.WriteByte((byte)list.Length);
 					byte nbleader = 0;
 					byte nbsolo = 0x1E;
-					foreach (GamePlayer player in list)
+					foreach (GameLiving player in list)   // daoc-divided-linux: players and gamebots
 					{
 						if (player.Group != null)
 						{
@@ -47,7 +47,7 @@ namespace DOL.GS.PacketHandler
 						}
 						pak.WriteByte(player.Level);
 						pak.WritePascalString(player.Name);
-						pak.WriteString(player.CharacterClass.Name, 4);
+						pak.WriteString(((IGamePlayer) player).CharacterClass.Name, 4);
 						//Dinberg:Instances - We use ZoneSkinID to bluff our way to victory and
 						//trick the client for positioning objects (as IDs are hard coded).
 						if (player.CurrentZone != null)

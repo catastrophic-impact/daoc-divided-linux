@@ -73,7 +73,7 @@ public static class AutonomousBotMapMarkers
         if (player?.ObjectState != GameObject.eObjectState.Active ||
             bot?.ObjectState != GameObject.eObjectState.Active ||
             !bot.IsAutonomousWorldBot || bot.IsTemporaryGroupHelper ||
-            player.Realm != bot.Realm)
+            player.Realm != bot.Realm || !InPlayersParty(player, bot))
         {
             return false;
         }
@@ -86,6 +86,22 @@ public static class AutonomousBotMapMarkers
 
         return player.CurrentZone != null && bot.CurrentZone != null &&
                player.CurrentZone.ID == bot.CurrentZone.ID;
+    }
+
+    /// <summary>daoc-divided-linux: only the player's group, battlegroup and realm raid parties are on the map.</summary>
+    private static bool InPlayersParty(GamePlayer player, GameBot bot)
+    {
+        Group mine = player.Group, theirs = bot.Group;
+        if (theirs == null)
+            return false;
+        if (theirs == mine)
+            return true;
+        BattleGroup battle = player.TempProperties.GetProperty<BattleGroup>(BattleGroup.BATTLEGROUP_PROPERTY);
+        if (battle != null && theirs.GetPlayersInTheGroup().Any(mate =>
+                mate.TempProperties.GetProperty<BattleGroup>(BattleGroup.BATTLEGROUP_PROPERTY) == battle))
+            return true;
+        return mine != null && AutonomousRealmRaid.RaidsOfRealm(player.Realm)
+            .Any(raid => raid.Parties.Contains(mine) && raid.Parties.Contains(theirs));
     }
 
     private static bool IsInteriorMap(GameLiving living) =>

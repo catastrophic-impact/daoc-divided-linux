@@ -8,21 +8,32 @@ folder that runs on Linux (including SteamOS / Steam Deck), with a terminal admi
 You play with the **original retail 1.130 client**. No game files are included in this project.
 
 > **Status: development. Based on DividedRealms DR-dev-0.1p (2026-12-18), with parts of 0.1q ported by hand.** The server builds
-> and runs on Linux and its ~10,000 unit tests pass. In-game testing of this project's changes is limited: bot movement was checked
-> in one Midgard zone (smooth, no lag); most of the bot changes below have only unit tests or runs without a player. The six expansion
-> classes and the battleground bracket bots were played with the earlier DR-dev-0.1a build. See [Known gaps](#known-gaps).
+> and runs on Linux, with unit tests. In-game testing of this project's changes is still limited: much of the bot work below has
+> only unit tests or runs without a player. The six expansion classes and the battleground bracket bots were played with the
+> earlier DR-dev-0.1a build. See [Known gaps](#known-gaps).
+
+## Highlights
+
+Bots are where this project differs most from DividedRealms:
+
+- **Group like you mean it:** you lead, `pull` brings a monster to the group, `run` gets everyone out, and bots train and check their gear as they level.
+- **A big world on small hardware:** far-away bots are simulated instead of played, and still show in `/who`, chat and invite you.
+- **Battlegrounds and frontiers that move:** parties from solo to eight, occasional keep attempts, third-realm ambushes, and keeps that change hands while you are elsewhere.
+- **Raids on your terms:** they start only when a player calls one.
+- **Less noise:** many of the simulated-personality features are gone.
+
+Details, with what each change costs, are in [Our changes to bots and server load](#our-changes-to-bots-and-server-load).
 
 ## What is in this version
 
-DividedRealms DR-dev-0.1p, plus the Linux layer and our [bot and server load changes](#our-changes-to-bots-and-server-load):
+DividedRealms DR-dev-0.1p, plus the Linux layer and our own changes:
 
-- **From DividedRealms (see their [changelog](CHANGELOG.md)):** fishing (own rod model, camps, cooking, `/fish`); gamebots that can do
-  classic quests (off by default here), craft, and trade crafted gear; guild merit and dues for bots you invite; faster power regeneration; bots with
-  player-like armor; safer world-database saving with daily backups; relic carriers that keep the relic across regions; many bot AI
-  and loot-table fixes.
+- **From DividedRealms (see their [changelog](CHANGELOG.md)):** fishing (own rod model, camps, cooking, `/fish`); gamebots that
+  craft and trade crafted gear; guild merit and dues for bots you invite; faster power regeneration; bots with player-like armor;
+  safer world-database saving with daily backups; relic carriers that keep the relic across regions; many bot AI and loot-table fixes.
 - **Added here:** the terminal admin screen, portable Linux packaging, world updates on start, the client patch toggle and
-  `launcher.bat`, and the [battleground bracket bots](#battleground-bracket-bots-new-in-this-project) with their gear kit, the
-  "no players, no bots" rule and the load governor.
+  `launcher.bat`, the [battleground bracket bots](#battleground-bracket-bots-new-in-this-project), the "no players, no bots" rule,
+  the load governor, merchant camps outside Castle Sauvage, Svasud Faste and Druim Ligen, and the bot changes below.
 
 ## What is different from DividedRealms on Windows
 
@@ -44,14 +55,46 @@ Our edits to their files are marked `daoc-divided-linux` in the source where pra
 **Our goal is a world that still feels reasonably alive, runs much lighter and carries less bloat.** DividedRealms aims for very
 lifelike player bots. We give up some of that realism on purpose: far-away bots are approximated, several simulated-personality
 features are gone, and bots share travel routes. We think the gains outweigh it, and the social side that matters when you play
-is still there:
-
-- Bots show in `/who` and your friends list, answer tells and use `/region` and guild chat, even while they are far away.
-- They invite you to groups and accept your invites, form guilds, and can join yours (and then stay for good).
-- Near you they are full bots: they group, fight, siege and raid with you.
+is still there. Near you they are full bots: they group, fight, siege and raid with you.
 
 The numbers below come from short test runs on one machine (a Steam Deck), mostly without a player. Switches are server
-properties (Options tab or `./daoc-admin options`).
+properties (Options tab or `./daoc-admin options`). **†** marks changes not yet tried in game.
+
+### Playing with your bots
+
+| Change | What you gain | What it costs |
+|---|---|---|
+| **You lead**: accepting a bot's group invite makes you the leader and the bots follow (`/lead bot` hands it back) † | you decide where to go | the bots no longer pick the camp for you |
+| **"pull"** (or `/pull`): ranged members shoot the monster in while melee wait; with none, one melee body pulls † | a pull brings the monster to the group | ordinary groups only; raids pull as before |
+| **"run"** in group chat: bots break off, sprint to you and stay with you † | get out of a bad fight together | they do not fight back for at least 10 seconds unless you attack or give an order |
+| **Group Search window** lists free bots near you and about your level † | find a group without guessing names | only nearby bots are listed |
+| "any lfg?" is answered by a bot within two levels † | you can recruit from chat | none known |
+| Bots in your group **train as soon as they level**, and their level-up shows on screen † | new spells and songs at once | they skip the trip to the trainer |
+| Bots below 50 get a chance of **better merchant gear** at login and on level-up † (`bot_level_gear_chance_percent`, 50) | they keep up without hunting for loot | gear is partly given, not earned |
+| Melee and ranged **critical hits on bots** are capped as on players † | bots are no longer easier to crit than you | crits against bots hit less hard |
+| Lines about power, sitting and camps need the bot to be in that state † | no "oom" at full power | a slightly smaller pool of lines |
+| The map shows only your group, battlegroup and raid † | a readable map | you no longer see where other bots are |
+
+### Battlegrounds, frontiers and raids
+
+| Change | What you gain | What it costs |
+|---|---|---|
+| **Battleground parties** (solo to eight): grind or roam; keep attempts, defence and third-realm strikes use random shares | In a 5-minute Thidranki run with 120 bots: parties formed, monsters were fought, one attack of 21 reached the keep, TPS 100% at the end | Small shares can be under the 8 needed, and those bots roam instead |
+| **Keep attempts are occasional** (`bot_battleground_keep_chance_percent`, 18): each realm decides every 5-15 minutes, else its bots roam | Battlegrounds are not one endless siege | Keeps change hands much less often |
+| Stealthers alone or with other stealthers stay hidden in battlegrounds and frontiers † | they travel unseen | you find fewer of them |
+| **Sleeping bots take frontier keeps** (`bot_sim_keeps_enabled`) when one realm clearly outnumbers the others there | the frontier changes while you are away | a simple count, not a real siege |
+| **Raids only when a player calls one** (`/raid`, or whisper "raid" to your King for 200 gold, refunded if it never forms) † | nothing runs without you | no raids happen on their own |
+| **Raid loot**: players get 25% of the drops and gold each, up to 100% for four or more † | a predictable share | a lone player can get nothing from a small drop |
+| A realm holding **every relic** gets a one-time realm point bonus † (`all_relics_bonus_percent`, 25) | a reason to take them all | only players online at that moment |
+
+### A world that keeps moving
+
+| Change | What you gain | What it costs |
+|---|---|---|
+| **Level spread and recycling** (`bot_recycle_enabled`, on): spare level 50 bots start again lower, with a new name and class | bots at every level, with a usable class mix | a recycled bot is gone; only a few named level 50s per realm and bots in your guild are permanent |
+| **Level 50 gear and realm ranks** vary per bot | some opponents are clearly stronger than others | fights are less even |
+| Bots recruited into your **guild stay for good** (up to 25) | a roster you can rely on | they are never recycled or renamed |
+| Ordinary first names, small idle movements, horse speed for travelling bots (`bot_horse_enabled`, off) | a more natural world | horses are speed only; no horse is drawn |
 
 ### Fewer bots and monsters in memory
 
@@ -70,7 +113,6 @@ properties (Options tab or `./daoc-admin options`).
 | **Travel network** (built in): walks follow prepared paths joining teleporters, stables, borders, keeps and hunting camps | Cheap long walks; checked on the real map files, 21,823 of 21,826 hunting camps can be reached from teleporters and zone entrances (23 camp spots moved up to 700 units to walkable ground, 37 camps dropped) | Bots walk the same lines; the data file grew from 27,000 to 50,000 waypoints (a route lookup takes 0.11 ms instead of 0.09) |
 | **No long searches by bots** (`navmesh_bot_long_search_distance`, 6000; 0 = off): in a zone with a network a bot never searches a long way, it follows the network | In a 210-bot siege, 25 of 2,909 bot searches were expensive (6,000 units, 500 map tiles or 20 ms) | A place the network does not reach is out of bounds for a long walk |
 | **Approach spots searched over several turns**: picking where to stand at a gate, trainer or merchant no longer happens in one go | In a 61-bot login run the worst bot turn was 0.47 s (0.66-0.94 s in earlier traced runs) | A bot may stand still for a moment before walking |
-| **Battleground parties** (solo to eight): grind or roam; keep attempts, defence and third-realm strikes use random shares | In a 5-minute Thidranki run with 120 bots: parties formed, monsters were fought, one attack of 21 reached the keep, TPS 100% at the end | Small shares can be under the 8 needed, and those bots roam instead |
 | **Roads first** (`route_roads_first_distance`, 6000) and reuse of each road leg | Fewer wide map searches | Routes can be a little longer than the shortest one |
 | **Bot search cap** (`navmesh_bot_search_pad`, 8; 0 = off): a bot's failed route check stops loading more of the map | Without a server, the worst 500-unit check fell from 879 to 94 ms in one zone and from 1,013 to 121 ms in another. | A few long routes that only a much wider load would find now count as unreachable (2 of 20 in one zone tested, none in five others) |
 | **Saved camp points** (`data/camp-points.txt`): the walkable spot of each hunting camp is kept between starts | In a test with 15 bots, path searches in the first 4.5 minutes fell from 184,000 to 20,000 and the first camp list was ready in about 60-70 s instead of 113 s | The first start still does the full work. Delete the file after changing navmeshes by hand |
@@ -78,22 +120,18 @@ properties (Options tab or `./daoc-admin options`).
 | **Fewer wasted searches at zone crossings**: once one spot by a crossing is out of reach, the spots next to it are not searched | No bot turn over 1 second in the last siege test (there were turns of 1-1.4 s just before) | None known |
 | **New Frontiers closed** | No bot or player ends up in zones without navmeshes | New Frontiers cannot be visited (GMs excepted) until meshes exist |
 
-### How bots behave
+### Simpler brains, and what we removed
 
 | Change | What you gain | What it costs |
 |---|---|---|
-| **Level spread and recycling** (`bot_recycle_enabled`, on): spare level 50 bots start again lower, with a new name and class | Bots at every level, with a usable class mix | A recycled bot is gone; only a few named level 50s per realm and bots in your guild are permanent |
-| **Short login ramp** with level-of-detail bots: at most 2 minutes after a server start instead of 15 | Bots around you are there sooner | More logins per minute right after a start; in one 61-bot test single bot turns still took up to 0.9 s |
-| **Battleground keep attempts are occasional** (`bot_battleground_keep_chance_percent`, 18): each realm decides together every 5-15 minutes, else its bots roam | Battlegrounds are not one endless siege | Keeps change hands much less often |
-| **Raids only when a player calls one** (`/raid`, or whisper your King) | Nothing runs without you | No raids happen on their own |
-| **Companions** (`/spawn`, `/companion`) need a GM or Admin account | No private army in the frontiers | Ordinary players lose them |
-| **Removed**: bot grudges, server firsts, linkdead freezes, storylines, Leeroy, gold spammers, beggars, player reputation | Less load and less noise | Less of DividedRealms' simulated server life |
-| **Bot personalities** removed | Simpler bot planning and chat | Bots differ less: all choose goals, camps and town breaks the same way |
-| **Camp memory** removed (empty and deadly camps) | Simpler camp choice | Bots can keep returning to a camp that is often empty or deadly |
-| **Each bot picks its own next activity** from the goal percentages; no population balancing | Simpler and less code | The share of bots per activity follows the percentages only on average, and can drift with few bots |
-| **Bot quests** removed | Less code and load | Bots level by hunting only; player quests are unchanged |
-| **Higher level 50 gear and realm ranks** vary per bot | Some opponents are clearly stronger than others | Fights are less even |
-| Ordinary first names, guild bots that stay, small idle movements, horse speed for travelling bots (`bot_horse_enabled`, off) | A more natural world | Horses are speed only; no horse is drawn |
+| **Short login ramp** with level-of-detail bots: at most 2 minutes after a server start instead of 15 | bots around you are there sooner | more logins per minute right after a start; in one 61-bot test single bot turns still took up to 0.9 s |
+| **Each bot picks its own next activity** from the goal percentages; no population balancing | simpler and less code | the share of bots per activity follows the percentages only on average, and can drift with few bots |
+| **Camp memory and monster lessons** removed | simpler camp choice | bots can keep returning to a camp that is often empty or deadly |
+| **Bot personalities** removed | simpler planning and chat | bots differ less |
+| **Bot quests** removed | less code and load | bots level by hunting only; player quests are unchanged |
+| **Removed**: login schedule, breaks and linkdeads, rage quits, goodbyes, bonds and grudges, nemeses, memory of you, follow-up messages, server firsts, player reputation, storylines, Leeroy, roleplayers, gold spammers, beggars | less load and less noise | much less of DividedRealms' simulated server life |
+| **Companions** (`/spawn`, `/companion`) need a GM or Admin account | no private army in the frontiers | ordinary players lose them |
+| `/buffme` (free full buffs) is off (`buffme_enabled`) | buffs are not free | you have to get them in the world |
 
 ### Server protection
 
@@ -277,7 +315,7 @@ bundled Python, which carries Pillow and NumPy for the previews (about 90 MB; bu
 5. Writes `dist/daoc-divided/` and the tarball.
 
 Building directly with .NET also works: `cd source/server && dotnet build DOLLinux.sln -c Release` then
-`dotnet test Tests/Tests.csproj -c Release --no-build` (about 10,000 tests).
+`dotnet test Tests/Tests.csproj -c Release --no-build` .
 
 ## Upgrading
 
@@ -297,8 +335,8 @@ DividedRealms' own updater (`tools/world_update.py`).
 
 ## Known gaps
 
-- **New in DR-dev-0.1a to 0.1g, not separately tested here:** Catacombs and Darkness Rising (they may need client files the Client tab does not install yet), bot crafting, fishing, and the new bot armor rules (`bot_crafting` and `bot_craft_orders` switch bot crafting off). The bracket bots' behaviour in a full battleground is
-  upstream's: a realm with 8 or more bots in a battleground marches on the central keep, a smaller group roams.
+- **New in DR-dev-0.1a to 0.1g, not separately tested here:** Catacombs and Darkness Rising (they may need client files the Client tab does not install yet), bot crafting, fishing, and the new bot armor rules (`bot_crafting` and `bot_craft_orders` switch bot crafting off). Battleground bot behaviour is ours
+  (parties and occasional keep attempts, above) and has had few runs with a player.
 - **Not separately tested:** Master Levels, Champion Levels, the bot raids and sieges, mounts and Trials of Atlantis items are not
   independently verified here.
 - **No navmeshes:** New Frontiers (closed), housing and many Catacombs zones; bots cannot find their way there.

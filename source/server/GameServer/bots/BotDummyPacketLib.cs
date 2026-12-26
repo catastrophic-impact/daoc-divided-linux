@@ -183,7 +183,7 @@ namespace DOL.GS
         {
         }
 
-        public void SendFindGroupWindowUpdate(GamePlayer[] list)
+        public void SendFindGroupWindowUpdate(GameLiving[] list)
         {
         }
 

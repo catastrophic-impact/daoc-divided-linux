@@ -26,7 +26,7 @@ namespace DOL.GS.ServerProperties
 		private static readonly Logging.Logger log = Logging.LoggerManager.Create(MethodBase.GetCurrentMethod().DeclaringType);
 
 		/// <summary>The newest build with a changed default (the highest <see cref="Change.Since"/>).</summary>
-		public const string Version = "1.2";
+		public const string Version = "1.2.1";
 
 		/// <summary>One changed default: since which build, the setting, and its old and new default as the server stores them.</summary>
 		public sealed record Change(string Since, string Key, string OldDefault, string NewDefault);
@@ -50,6 +50,8 @@ namespace DOL.GS.ServerProperties
 			new("1.1.2.1", "realm_raid_smallest_size_percent", "60", "70"),
 			// 1.2 (owner 2026-11-12): every raid has its tale and its call, so a realm's raids come every four hours, not 2.5.
 			new("1.2", "realm_raid_schedule_minutes", "150", "240"),
+			// daoc-divided-linux (owner 2026-12-25): the player always leads, whoever invited.
+			new("1.2.1", "bot_led_group_join_mode", "follow", "lead"),
 		];
 
 		/// <summary>The 1.1 keys (switched on), kept for callers of the first version.</summary>

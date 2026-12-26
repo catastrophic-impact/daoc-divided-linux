@@ -86,6 +86,7 @@ namespace DOL.AI.Brain
                     !IsUntargetable(npc) && CanDefendAgainst(npc) &&
                     npc.TargetObject is GameLiving victim && members.Contains(victim) &&
                     !selectedTargets.Contains(npc) && npc != Body.TargetObject &&
+                    !PlayerLedPullCoordinator.IsPullTarget(group, npc) &&
                     !npc.IsMezzed && !npc.IsStunned && now >= _pveAddControlRetryUntil.GetValueOrDefault(npc))
                 .OrderBy(bot.GetDistanceTo).Take(16).ToList();
             if (adds.Count == 0)

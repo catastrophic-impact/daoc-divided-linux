@@ -78,9 +78,65 @@ public static partial class AutonomousLivingServer
     {
         if (string.IsNullOrWhiteSpace(message))
             return false;
+        if (AsksWhoIsLfg(message))
+            return false;
         string text = AutonomousChatQuestions.Normalize(message);
         return Regex.IsMatch(text, @"\b(lfg|looking for (a )?(group|grp|party)|lf (a )?(group|grp))\b") &&
                !Regex.IsMatch(text, @"\b(not|no|still no|hours|never) (lfg|looking)\b");
+    }
+
+    /// <summary>daoc-divided-linux: "any lfg?", "anyone level 2 lfg": the player wants to know who is looking. Pure.</summary>
+    public static bool AsksWhoIsLfg(string message) => !string.IsNullOrWhiteSpace(message) &&
+        Regex.IsMatch(AutonomousChatQuestions.Normalize(message),
+            @"\b(any|anyone|anybody|any1|who|whos)( (s|is|else|one|here|still|level|lvl|\d{1,2}s?|healers?|tanks?))* lfg\b");
+
+    /// <summary>Who answers "any lfg?": within two levels of the level asked for. Pure.</summary>
+    public static bool FitsLfgCall(int botLevel, int level) => Math.Abs(botLevel - level) <= 2;
+
+    /// <summary>The window's list is one byte long and solo rows are numbered from 30.</summary>
+    private const int MaximumListedBots = 30;
+
+    /// <summary>
+    /// daoc-divided-linux: the gamebots the client's Group Search window lists: free, about the player's level ("any
+    /// lfg?"'s two levels) and near enough for /invite by name to reach them.
+    /// </summary>
+    public static GameBot[] BotsLookingForGroup(GamePlayer player) =>
+        player == null ? [] : AutonomousBotRegistry.Snapshot()
+            .Where(bot => CanTalk(bot) && bot.Group == null && bot.PlayerGroupLeader == null && !bot.IsOnStableMasterRoute &&
+                          FitsLfgCall(bot.Level, player.Level) && BotGroupInvite.CloseEnoughToInviteByName(player, bot) &&
+                          ServerRules.HybridCoopRules.CanGroup(player, bot) && BotGroupInvite.DutyOf(bot) == BotGroupInvite.Duty.None)
+            .OrderBy(bot => bot.GetDistanceTo(player)).Take(MaximumListedBots).ToArray();
+
+    private static readonly Dictionary<string, long> NextLfgAnswer = new(StringComparer.OrdinalIgnoreCase);
+
+    /// <summary>
+    /// The player asked who is looking: a free bot of the region and about that level asks for an invite by tell. False when
+    /// the line asks no such thing, the player can't invite, or no bot fits.
+    /// </summary>
+    public static bool TryAnswerWhoIsLfg(GamePlayer player, string message)
+    {
+        if (!AsksWhoIsLfg(message) || player?.Client?.ClientState != GameClient.eClientState.Playing ||
+            player.Group != null && (player.Group.LivingLeader != player || player.Group.MemberCount >= Properties.GROUP_MAX_MEMBER))
+            return false;
+        long now = GameLoop.GameLoopTime;
+        lock (Invites)
+            if (NextLfgAnswer.TryGetValue(player.Name, out long next) && now < next)
+                return false;
+        int level = AutonomousChatLiveAnswers.LevelAsked(message, player.Level);
+        GameBot bot = AutonomousBotRegistry.Snapshot()
+            .Where(candidate => candidate.CurrentRegion == player.CurrentRegion && CanTalk(candidate) && candidate.Group == null &&
+                                candidate.PlayerGroupLeader == null && !candidate.IsOnStableMasterRoute &&
+                                FitsLfgCall(candidate.Level, level) && ServerRules.HybridCoopRules.CanGroup(player, candidate) &&
+                                BotGroupInvite.DutyOf(candidate) == BotGroupInvite.Duty.None)
+            .OrderBy(candidate => candidate.GetDistanceTo(player) + Random.Shared.Next(2_000)).FirstOrDefault();
+        if (bot == null)
+            return false;
+        lock (Invites)
+            NextLfgAnswer[player.Name] = now + 30_000;
+        string[] lines = ["inv pls", "me, inv pls", "i am, inv?", "inv me pls"];
+        Later(bot, 3_000 + Random.Shared.Next(6_000), () => CanTalk(bot) && bot.Group == null,
+            () => Tell(bot, player, AutonomousBotVoices.StyleFor(bot, lines[Random.Shared.Next(lines.Length)])));
+        return true;
     }
 
     /// <summary>A bot asks only a player of about its level. Pure.</summary>

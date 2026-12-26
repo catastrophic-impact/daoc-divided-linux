@@ -38,6 +38,10 @@ namespace DOL.GS
             return string.Join(" ", text.Split((char[])null, StringSplitOptions.RemoveEmptyEntries));
         }
 
+        /// <summary>daoc-divided-linux: "pull" typed in group chat does what /pull does.</summary>
+        public static bool IsPullCall(string line) => Normalize(line) is
+            "pull" or "pull it" or "pull that" or "pull this" or "pull target" or "pull my target" or "pull now" or "pull pls" or "pls pull";
+
         public static GroupOrder Parse(string line) => Normalize(line) switch
         {
             "attack" or "atk" or "attack my target" or "kill my target" => GroupOrder.Attack,

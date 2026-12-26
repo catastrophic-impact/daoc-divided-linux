@@ -640,7 +640,7 @@ namespace DOL.AI.Brain
                 case eAttackResult.HitUnstyled:
                 case eAttackResult.Missed:
                 case eAttackResult.Parried:
-                    PlayerLedPullCoordinator.OnGroupThreat(groupMember);
+                    PlayerLedPullCoordinator.OnGroupThreat(groupMember, attacked: true);
                     AutonomousDefensivePull.OnThreat(groupMember, attacker);
                     if (sisterParty) AutonomousDefensivePull.OnThreat(BotBody, attacker);
                     AddToAggroList(attacker, attacker.EffectiveLevel + ad.Damage + ad.CriticalDamage);
@@ -1493,6 +1493,8 @@ namespace DOL.AI.Brain
             AutonomousSummonActivity.RecoverOwner(BotBody);
             BotAnimistPolicy.RestoreEncounterTarget(BotBody);
             ObserveLeaderActivity();
+            BotBody.TrainBesidePlayer(); // daoc-divided-linux
+            BotBody.RollPendingLevelGear(); // daoc-divided-linux
             CompanionStealth.Maintain(BotBody);
             WatchPetFocusShield();
             // The talking update: in the real player's group a gamebot calls the fight in /group (pull, adds, oom, wipe);
@@ -1588,6 +1590,16 @@ namespace DOL.AI.Brain
                 (BotBody.TryReturnTemporaryCompanionToLeader() || TryResurrectCompanionOwner()))
                 { Gate("return-to-leader"); return; }
 
+            // daoc-divided-linux smart pull: the body puller runs back to its player, fighting nothing on the way.
+            if (PlayerLedPullCoordinator.ReturningTo(BotBody) is { } pullHome)
+            {
+                if (Body.IsAttacking) Body.StopAttack();
+                if (HasAggro) ClearAggroList();
+                Body.TargetObject = null;
+                if (Body.FollowTarget != pullHome) Body.Follow(pullHome, 100, 10_000);
+                { Gate("returning-from-pull"); return; }
+            }
+
             if (PlayerLedPullCoordinator.IsWaiting(BotBody))
             {
                 // The tank alone owns the approach. Waiting allies may heal or
@@ -1596,7 +1608,9 @@ namespace DOL.AI.Brain
                 // immediately; it must never retain the sitting pose in combat.
                 if (BotBody.IsRecoveryResting)
                     BotBody.WakeTemporaryCompanionRest();
-                if (!CheckHeals()) CheckSpells(eCheckSpellType.Defensive);
+                // Extras that came with the pull are crowd controlled while the rest wait.
+                if (!CheckHeals() && !(!Body.IsCasting && (TryBardPveAddMez() || TryPveAddControl() || TryShamanPveAddRoot())))
+                    CheckSpells(eCheckSpellType.Defensive);
                 { Gate("waiting-for-pull"); return; }
             }
 
@@ -4173,6 +4187,10 @@ namespace DOL.AI.Brain
         }
 
         /// <summary><paramref name="damageOnly"/>: only its damage spells count (a cheap debuff it can pay for is no nuke, DR-394).</summary>
+        /// <summary>Whether a smart pull can count on this shooter.</summary>
+        internal bool CanStillShoot => BotRangedCombat.IsDedicatedArcher((eCharacterClass)BotBody.CharacterClass.ID) ||
+            !OutOfPowerForOffense(true) && !Body.IsSilenced;
+
         private bool OutOfPowerForOffense(bool damageOnly = false)
         {
             if (Body.Spells == null || BotBody == null)

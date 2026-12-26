@@ -2236,10 +2236,10 @@ namespace DOL.GS
                     max = Math.Min(1.0, level * 0.25);
                 }
                 else
-                    max = ad.Target is GamePlayer ? 0.5 : 1.0;
+                    max = ad.Target is GamePlayer or GameBot ? 0.5 : 1.0; // daoc-divided-linux: bots take the player cap
             }
             else
-                max = ad.Target is GamePlayer ? 0.5 : 1.0;
+                max = ad.Target is GamePlayer or GameBot ? 0.5 : 1.0; // daoc-divided-linux: bots take the player cap
 
             double criticalMod = min + owner.GetPseudoDoubleIncl(RandomDeckEvent.CriticalVariance) * (max - min);
             return (int) (ad.Damage * criticalMod);

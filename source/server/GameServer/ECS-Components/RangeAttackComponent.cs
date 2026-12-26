@@ -30,6 +30,19 @@ namespace DOL.GS
         public DbInventoryItem Ammo { get; private set; }
         public bool IsAmmoCompatible { get; private set; }
 
+        // Neutral damage/range/accuracy. Never inserted into an inventory or database; cached until weapon type changes.
+        private DbInventoryItem StandardAmmo(eObjectType type, DbInventoryItem weapon)
+        {
+            if (_botAmmo == null || _botAmmo.Object_Type != (int)type || _botAmmo.Type_Damage != weapon.Type_Damage)
+                _botAmmo = GameInventoryItem.Create(new DbItemTemplate
+                {
+                    Name = "bot standard ammunition", Object_Type = (int)type,
+                    Type_Damage = weapon.Type_Damage, SPD_ABS = 0x15,
+                    IsDropable = false, IsTradable = false, MaxCount = 1,
+                });
+            return _botAmmo;
+        }
+
         public DbInventoryItem UpdateAmmo(DbInventoryItem weapon)
         {
             Ammo = null;
@@ -40,17 +53,8 @@ namespace DOL.GS
                 if ((eObjectType)weapon.Object_Type == eObjectType.Thrown)
                     return Ammo = weapon; // Reusable weapon; never consume its stack.
                 eObjectType type = (eObjectType)weapon.Object_Type == eObjectType.Crossbow ? eObjectType.Bolt : eObjectType.Arrow;
-                if (_botAmmo == null || _botAmmo.Object_Type != (int)type || _botAmmo.Type_Damage != weapon.Type_Damage)
-                    _botAmmo = GameInventoryItem.Create(new DbItemTemplate
-                    {
-                        Name = "bot standard ammunition", Object_Type = (int)type,
-                        Type_Damage = weapon.Type_Damage, SPD_ABS = 0x15,
-                        // Neutral damage/range/accuracy. Never inserted into an
-                        // inventory or database; cached until weapon type changes.
-                        IsDropable = false, IsTradable = false, MaxCount = 1,
-                    });
-                return Ammo = _botAmmo;
-            }
+                return Ammo = StandardAmmo(type, weapon);
+           }
 
             if (_owner is not GamePlayer || weapon == null)
                 return null;
@@ -77,6 +81,16 @@ namespace DOL.GS
                     IsAmmoCompatible = Ammo?.Object_Type == (int) eObjectType.Arrow;
                     break;
                 }
+            }
+
+            // daoc-divided-linux: a Scout, Hunter or Ranger with no arrows still shoots; arrows they carry are used first.
+            if (Ammo == null && (eObjectType)weapon.Object_Type is eObjectType.Longbow or eObjectType.CompositeBow or
+                    eObjectType.RecurvedBow or eObjectType.Fired &&
+                _owner is GamePlayer archer && (eCharacterClass)archer.CharacterClass.ID is
+                    eCharacterClass.Scout or eCharacterClass.Hunter or eCharacterClass.Ranger)
+            {
+                IsAmmoCompatible = true;
+                Ammo = StandardAmmo(eObjectType.Arrow, weapon);
             }
 
             return Ammo;
@@ -205,7 +219,7 @@ namespace DOL.GS
         {
             int arrowRecoveryChance = _owner.GetModified(eProperty.ArrowRecovery);
 
-            if (_owner is not GameBot && (arrowRecoveryChance == 0 || Util.Chance(100 - arrowRecoveryChance)))
+            if (_owner is not GameBot && Ammo != _botAmmo && (arrowRecoveryChance == 0 || Util.Chance(100 - arrowRecoveryChance)))
                 _owner.Inventory.RemoveCountFromStack(Ammo, 1);
 
             _owner.Endurance -= ShotEnduranceCost;
