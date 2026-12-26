@@ -26,12 +26,15 @@ namespace DOL.GS
         [ServerProperty("bots", "bot_recycle_role_quotas", "A recycled bot may become another class (and a race that class can be) so every realm and level band keeps healers, tanks, speed classes and the rest in the mix a group needs. Off = it keeps its class.", true)]
         public static bool ROLE_QUOTAS;
 
+        [ServerProperty("bots", "bot_recycle_near_player_percent", "About this share of each realm's bots is kept within 5 levels of every online player of that realm, by resetting sleeping bots furthest from their level first, one per check (needs bot_lod_enabled). Friends and player guild members are left alone. 0 = off.", 25)]
+        public static int NEAR_PLAYER_PERCENT;
+
         [ServerProperty("bots", "bot_recycle_core_per_realm", "A fixed named core: the level 50 bots with the lowest ids in each realm (this many per realm) are never recycled, so the world always has familiar max level names.", 4)]
         public static int CORE_PER_REALM;
     }
 
     /// <summary>
-    /// Level recycling. Only bots that are logged out by level-of-detail are touched, so nobody sees a rename. The record is reset to a
+    /// Level recycling, both ways: bots are brought near the players' levels, and surplus level 50s are spread out. Only bots that are logged out by level-of-detail are touched, so nobody sees a rename. The record is reset to a
     /// fresh character of the same class and race: level, experience, specs, build plan, abilities (also clears the starter-gear marker),
     /// realm points, gold and position are reset, the inventory is deleted, and the bot gets a new name. On its next login the
     /// constructor trains it (NeedsTrainingOnArrival) and gives it starter gear, as for any bot created above level 1.
@@ -189,6 +192,55 @@ namespace DOL.GS
             return core;
         }
 
+        public const int NearPlayerGap = 5;
+
+        private static int NearCount(IReadOnlyCollection<OfflineWorldBotRecord> roster, int realm, int level) =>
+            roster.Count(r => r.Realm == realm && Math.Abs(r.Level - level) <= NearPlayerGap);
+
+        private static int NearWanted(IReadOnlyCollection<OfflineWorldBotRecord> roster, int realm, int percent) =>
+            (int)Math.Ceiling(roster.Count(r => r.Realm == realm) * Math.Clamp(percent, 0, 100) / 100.0);
+
+        /// <summary>True when resetting this bot would leave a player of its realm short of bots near their level. Pure.</summary>
+        public static bool NeededNearPlayer(IReadOnlyCollection<OfflineWorldBotRecord> roster, IReadOnlyCollection<(int Realm, int Level)> players,
+            OfflineWorldBotRecord bot, int percent) =>
+            players.Any(p => p.Realm == bot.Realm && Math.Abs(bot.Level - p.Level) <= NearPlayerGap &&
+                             NearCount(roster, p.Realm, p.Level) <= NearWanted(roster, p.Realm, percent));
+
+        /// <summary>
+        /// The next bot to bring near a player, and its new level (owner 2026-12-25): for the first player short of bots within 5 levels,
+        /// the eligible bot of their realm furthest from their level (not one near another player), sent to the level of that window with
+        /// the fewest bots. Null when every player has enough. Pure apart from the random tie-break.
+        /// </summary>
+        public static (OfflineWorldBotRecord Bot, int Level)? PickForPlayers(IReadOnlyCollection<OfflineWorldBotRecord> roster,
+            IReadOnlyCollection<(int Realm, int Level)> players, int percent, Func<OfflineWorldBotRecord, bool> eligible, Random random)
+        {
+            foreach ((int realm, int level) in players)
+            {
+                if (NearCount(roster, realm, level) >= NearWanted(roster, realm, percent))
+                    continue;
+                OfflineWorldBotRecord bot = roster
+                    .Where(r => r.Realm == realm && eligible(r) &&
+                                !players.Any(p => p.Realm == realm && Math.Abs(r.Level - p.Level) <= NearPlayerGap))
+                    .OrderByDescending(r => Math.Abs(r.Level - level))
+                    .ThenBy(r => r.LastSavedUtc, StringComparer.Ordinal)
+                    .FirstOrDefault();
+                if (bot == null)
+                    continue;
+                int target = Enumerable.Range(Math.Max(1, level - NearPlayerGap), Math.Min(50, level + NearPlayerGap) - Math.Max(1, level - NearPlayerGap) + 1)
+                    .OrderBy(at => roster.Count(r => r.Realm == realm && r.Level == at))
+                    .ThenBy(_ => random.Next())
+                    .First();
+                return (bot, target);
+            }
+            return null;
+        }
+
+        /// <summary>The names on any character's friend list: those bots are never renamed or re-levelled.</summary>
+        private static HashSet<string> FriendNames() =>
+            DOLDB<DbCoreCharacter>.SelectAllObjects()
+                .SelectMany(c => (c.SerializedFriendsList ?? string.Empty).Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries))
+                .ToHashSet(StringComparer.OrdinalIgnoreCase);
+
         private static void Tick(object state)
         {
             if (!BotRecycleProperties.ENABLED || !BotLod.Enabled || Interlocked.Exchange(ref _busy, 1) == 1)
@@ -202,6 +254,21 @@ namespace DOL.GS
                     return;
                 _lastRun = DateTime.UtcNow;
                 OfflineWorldBotRecord[] roster = AutonomousPopulationController.CachedRoster.Where(r => r != null && !r.IsRetired).ToArray();
+                var players = ClientService.Instance.GetPlayers()
+                    .Where(p => p.ObjectState == GameObject.eObjectState.Active && p.Client?.Account?.PrivLevel <= 1)
+                    .Select(p => (Realm: (int)p.Realm, Level: (int)p.Level)).ToList();
+                HashSet<string> friends = FriendNames();
+                HashSet<long> core = CoreIds(roster, BotRecycleProperties.CORE_PER_REALM);
+                bool Free(OfflineWorldBotRecord r) => !core.Contains(r.BotId) && !BotRecruits.IsPersistent(r.BotId) && !friends.Contains(r.Name) &&
+                    !r.IsOnline && r.IsAlive && !AutonomousBotRegistry.Contains(r.BotId);
+
+                // Bots near the players first: the level spread below only shapes the rest.
+                if (PickForPlayers(roster, players, BotRecycleProperties.NEAR_PLAYER_PERCENT, Free, Random.Shared) is { } near)
+                {
+                    Post(near.Bot, near.Level);
+                    return;
+                }
+
                 BotLevelSpread spread = AutonomousBotGoalPolicy.Settings.LevelSpread;
                 int level50 = roster.Count(r => r.Level >= 50);
                 if (!OverQuota(level50, roster.Length, spread))
@@ -209,11 +276,8 @@ namespace DOL.GS
                 int[] counts = new int[51];
                 foreach (OfflineWorldBotRecord r in roster)
                     counts[Math.Clamp(r.Level, 0, 50)]++;
-                var playerLevels = new List<int>();
-                foreach (GamePlayer player in ClientService.Instance.GetPlayers())
-                    if (player.ObjectState == GameObject.eObjectState.Active && player.Client?.Account?.PrivLevel <= 1)
-                        playerLevels.Add(player.Level);
-                int target = PickTargetLevel(counts, roster.Length, spread, playerLevels, BotRecycleProperties.PLAYER_WEIGHT_PERCENT, Random.Shared);
+                int target = PickTargetLevel(counts, roster.Length, spread, players.Select(p => p.Level).ToList(),
+                    BotRecycleProperties.PLAYER_WEIGHT_PERCENT, Random.Shared);
                 if (target < 1)
                     return;
                 // The realm with the most level 50 bots goes first, so the realms shrink together.
@@ -221,16 +285,13 @@ namespace DOL.GS
                 foreach (OfflineWorldBotRecord r in roster)
                     if (r.Level >= 50 && r.Realm is >= 1 and <= 3)
                         fifties[r.Realm]++;
-                HashSet<long> core = CoreIds(roster, BotRecycleProperties.CORE_PER_REALM);
                 OfflineWorldBotRecord pick = roster
-                    .Where(r => r.Level >= 50 && !core.Contains(r.BotId) && !BotRecruits.IsPersistent(r.BotId) && !r.IsOnline && r.IsAlive && !AutonomousBotRegistry.Contains(r.BotId))
+                    .Where(r => r.Level >= 50 && Free(r) && !NeededNearPlayer(roster, players, r, BotRecycleProperties.NEAR_PLAYER_PERCENT))
                     .OrderByDescending(r => r.Realm is >= 1 and <= 3 ? fifties[r.Realm] : 0)
                     .ThenBy(r => r.LastSavedUtc, StringComparer.Ordinal)
                     .FirstOrDefault();
-                if (pick == null)
-                    return;
-                long botId = pick.BotId;
-                NpcService.Instance.Post(_ => Recycle(botId, target), 0);
+                if (pick != null)
+                    Post(pick, target);
             }
             catch (Exception exception)
             {
@@ -242,18 +303,25 @@ namespace DOL.GS
             }
         }
 
+        private static void Post(OfflineWorldBotRecord pick, int level)
+        {
+            long botId = pick.BotId;
+            int from = pick.Level;
+            NpcService.Instance.Post(_ => Recycle(botId, from, level), 0);
+        }
+
         private static eCharacterClass? PickClassSafe(eRealm realm, Dictionary<eCharacterClass, int> inBand) =>
             BotRoleQuota.PickClass(AutonomousBotIdentityGenerator.GetEraClasses(realm), inBand, Random.Shared);
 
         private static DateTime _lastRun = DateTime.MinValue;
 
         /// <summary>On the game loop (like the population controller's Delete command): checks again that the bot is still asleep, then resets it.</summary>
-        private static void Recycle(long botId, int level)
+        private static void Recycle(long botId, int from, int level)
         {
             try
             {
                 OfflineWorldBotRecord record = AutonomousPopulationController.CachedRoster.FirstOrDefault(r => r.BotId == botId);
-                if (record == null || record.IsRetired || record.IsOnline || AutonomousBotRegistry.Contains(botId) || record.Level < 50 || BotRecruits.IsPersistent(botId))
+                if (record == null || record.IsRetired || record.IsOnline || AutonomousBotRegistry.Contains(botId) || record.Level != from || BotRecruits.IsPersistent(botId))
                     return;
                 string oldName = record.Name;
                 var reserved = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
@@ -262,7 +330,7 @@ namespace DOL.GS
                 foreach (DbCoreCharacter character in DOLDB<DbCoreCharacter>.SelectAllObjects())
                     reserved.Add(character.Name);
                 eCharacterClass newClass = (eCharacterClass)record.ClassId;
-                if (BotRecycleProperties.ROLE_QUOTAS)
+                if (BotRecycleProperties.ROLE_QUOTAS && level < 50) // the level bands stop at 49
                 {
                     (int low, int high) = BotLevelSpread.Ranges.FirstOrDefault(r => level >= r.Low && level <= r.High);
                     var inBand = new Dictionary<eCharacterClass, int>();
@@ -277,7 +345,6 @@ namespace DOL.GS
 
                 lock (AutonomousBotStatusPersistence.DatabaseWriteLock)
                 {
-                    AutonomousBotGuilds.Remove(botId, null);
                     string ownerId = AutonomousBotEconomy.GetOwnerId(botId);
                     DbInventoryItem[] items = DOLDB<DbInventoryItem>.SelectObjects(DB.Column("OwnerID").IsEqualTo(ownerId)).ToArray();
                     foreach (DbInventoryItem item in items)
@@ -292,6 +359,7 @@ namespace DOL.GS
                     }
                     ResetRecord(record, level, name, newClass, identity.Race);
                     GameServer.Database.SaveObject(record);
+                    AutonomousBotGuilds.Rename(botId, record);
                 }
                 Log.Info($"LOD_RECYCLED bot={botId} {oldName} -> {name} level={level} class={newClass}");
             }

@@ -36,31 +36,26 @@ namespace DOL.GS.Commands
             if (args.Length >= 2 && ClientService.Instance.GetPlayerByPartialName(targetName, out _) == null &&
                 SearchRealms(client.Player).Any(realm => AutonomousBotRegistry.TryGetOnline(targetName, realm, out worldBot)))
             {
-                // Busy first: a bot riding a stable route moves out of range within seconds of /tele, and "too far away" hid
-                // why (play test 2026-10-28).
+                // Busy first: it says why, and the bot answers by tell as a player would ("sry, on the raid in Krondon atm").
                 BotGroupInvite.Duty duty = BotGroupInvite.DutyOf(worldBot);
                 string busy = BotGroupInvite.BusyMessage(worldBot.Name, duty);
                 if (busy != null)
                 {
                     client.Out.SendMessage(busy, eChatType.CT_System, eChatLoc.CL_SystemWindow);
-                    // 1.1.3: the bot answers by tell too, as a player would ("sry, on the raid in Krondon atm").
                     AutonomousLivingServer.OnInviteDeclined(client.Player, worldBot, duty, false);
                     return;
                 }
-                if (!BotGroupInvite.CloseEnoughToInviteByName(client.Player, worldBot))
-                {
-                    client.Out.SendMessage($"{worldBot.Name} is too far away to join you. Meet up first.", eChatType.CT_System, eChatLoc.CL_SystemWindow);
-                    // RC6 on the owner's PC: the bot that offered to group answers too, with where it is.
-                    AutonomousLivingServer.OnInviteTooFar(client.Player, worldBot);
-                    return;
-                }
-                BotGroupInvite.TryInvite(client.Player, worldBot);
+                // daoc-divided-linux: a bot further off comes over (BotSummons) instead of refusing.
+                if (BotGroupInvite.CloseEnoughToInviteByName(client.Player, worldBot))
+                    BotGroupInvite.TryInvite(client.Player, worldBot);
+                else
+                    BotSummons.Summon(client.Player, worldBot.DatabaseID, worldBot.Name);
                 return;
             }
 
-            // daoc-divided-linux: a bot that level-of-detail keeps logged out wakes beside the player, then is invited.
+            // daoc-divided-linux: a bot that level-of-detail keeps logged out comes over the same way.
             if (args.Length >= 2 && ClientService.Instance.GetPlayerByPartialName(targetName, out _) == null &&
-                BotLod.TryWakeForInvite(client.Player, targetName, SearchRealms(client.Player)))
+                BotLod.TrySummonForInvite(client.Player, targetName, SearchRealms(client.Player)))
                 return;
 
             if (args.Length < 2)

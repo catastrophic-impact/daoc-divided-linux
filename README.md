@@ -68,6 +68,8 @@ properties (Options tab or `./daoc-admin options`). **†** marks changes not ye
 | **"pull"** (or `/pull`): ranged members shoot the monster in while melee wait; with none, one melee body pulls † | a pull brings the monster to the group | ordinary groups only; raids pull as before |
 | **"run"** in group chat: bots break off, sprint to you and stay with you † | get out of a bad fight together | they do not fight back for at least 10 seconds unless you attack or give an order |
 | **Group Search window** lists free bots near you and about your level † | find a group without guessing names | only nearby bots are listed |
+| **"lf <class or role>"** (`lf healer`, `lf cursing warlock`; say, group, `/lfg` or realm chat): a free bot within five levels offers to join, and switches spec if the call needs it † | the group member you need, asleep or awake | bots respec for free |
+| **`/invite` reaches any free bot of your realm**: after about 10 seconds it appears at a bind stone or teleporter in your zone and walks over, or beside you if there is no way † | no meeting up first | distance no longer matters |
 | "any lfg?" is answered by a bot within two levels † | you can recruit from chat | none known |
 | Bots in your group **train as soon as they level**, and their level-up shows on screen † | new spells and songs at once | they skip the trip to the trainer |
 | Bots below 50 get a chance of **better merchant gear** at login and on level-up † (`bot_level_gear_chance_percent`, 50) | they keep up without hunting for loot | gear is partly given, not earned |
@@ -91,7 +93,8 @@ properties (Options tab or `./daoc-admin options`). **†** marks changes not ye
 
 | Change | What you gain | What it costs |
 |---|---|---|
-| **Level spread and recycling** (`bot_recycle_enabled`, on): spare level 50 bots start again lower, with a new name and class | bots at every level, with a usable class mix | a recycled bot is gone; only a few named level 50s per realm and bots in your guild are permanent |
+| **Level spread and recycling** (`bot_recycle_enabled`, on): spare level 50 bots start again lower, with a new name and class | bots at every level, with a usable class mix | a recycled bot is gone; only a few named level 50s per realm, your friends and bots in your guild are permanent |
+| **Bots gather at your level** (`bot_recycle_near_player_percent`, 25): sleeping bots are reset, one a minute, until about a quarter of your realm is within five levels of you † | there is someone to group with | the level spread bends towards you; those bots are new characters |
 | **Level 50 gear and realm ranks** vary per bot | some opponents are clearly stronger than others | fights are less even |
 | Bots recruited into your **guild stay for good** (up to 25) | a roster you can rely on | they are never recycled or renamed |
 | Ordinary first names, small idle movements, horse speed for travelling bots (`bot_horse_enabled`, off) | a more natural world | horses are speed only; no horse is drawn |

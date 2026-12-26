@@ -1,6 +1,9 @@
 CHANGES (short tldr, newest first)
 
 2026-12-25
+- Type "lf healer", "lf tank", "lf speed", "lf dps" or "lf <class>" (also "lf cursing warlock") in say, group, /lfg or realm chat: a free bot within 5 levels offers to join and takes the spec you asked for.
+- /invite reaches any free bot of your realm: after about 10 seconds it appears at a bind stone or teleporter in your zone and walks over (beside you if there is no way). Bots no longer say "meet up and inv me".
+- About a quarter of each realm's bots is kept within 5 levels of you: sleeping bots are reset one at a time. Your friends and your guild's bots are never renamed or re-levelled, and a renamed bot stays in its bot guild.
 - Bots check for better gear as soon as they level, not only at their next login.
 - Bots in your group train as soon as they level, so they learn their new spells and songs without leaving.
 - A bot's level-up now shows: new level on its nameplate and in the group window, with the level-up animation.

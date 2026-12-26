@@ -1354,7 +1354,7 @@ public static class AutonomousBotChatCoordinator
         BotChatTranscript.Player("faction", player, message);
         SendFaction(player.Name, player.Realm, message);
         AutonomousChatExchange.NoteLine(AutonomousChatExchange.FactionKey(player.Realm), player.Name, GameLoop.GameLoopTime);
-        if (AutonomousLivingServer.TryAnswerWhoIsLfg(player, message))
+        if (AutonomousLivingServer.TryAnswerCall(player, message) || AutonomousLivingServer.TryAnswerWhoIsLfg(player, message))
             return;
         if (AutonomousLivingServer.SaysLookingForGroup(message))
             AutonomousLivingServer.TryInviteLookingPlayer(player);
@@ -1392,7 +1392,7 @@ public static class AutonomousBotChatCoordinator
         // The screen first: a scam draws nothing, not even from a beggar (round 3).
         if (Screened(player, message, "say"))
             return;
-        if (AutonomousLivingServer.TryAnswerWhoIsLfg(player, message))
+        if (AutonomousLivingServer.TryAnswerCall(player, message) || AutonomousLivingServer.TryAnswerWhoIsLfg(player, message))
             return;
         if (AutonomousLivingServer.SaysLookingForGroup(message))
             AutonomousLivingServer.TryInviteLookingPlayer(player);
@@ -1862,13 +1862,6 @@ public static class AutonomousBotChatCoordinator
         // The audit (2026-10-26): a 48 said "sure, send me an invite" to a 10. A player would mention the gap first.
         if (LevelGapReply(bot.Level, player.Level, random) is { } gap)
             return gap;
-        if (!BotGroupInvite.CloseEnoughToInviteByName(player, bot))
-        {
-            string where = Clean(bot.CurrentZone?.Description, "the other side of the realm");
-            if (bot.CurrentZone != null && bot.CurrentZone == player.CurrentZone)   // in-game check 2026-10-17: "im in Snowdonia" to a player in Snowdonia
-                return random.Next(2) == 0 ? $"im a ways off, other side of {where}. come find me and inv" : "sure, but im not close. meet up and inv me";
-            return random.Next(2) == 0 ? $"im out in {where}, invite me when you are closer" : $"sure, but im in {where}. meet up and inv me";
-        }
         return random.Next(3) switch
         {
             0 => "sure, send me an invite",

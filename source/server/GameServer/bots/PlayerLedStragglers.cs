@@ -30,7 +30,7 @@ namespace DOL.GS
             private long _since;
 
             /// <returns>True once the bot counts as stranded.</returns>
-            public bool Observe(bool sameRegion, float distance, long now)
+            public bool Observe(bool sameRegion, float distance, long now, float walkable = WalkableDistance)
             {
                 if (sameRegion && distance <= FollowRadius)
                 {
@@ -43,7 +43,7 @@ namespace DOL.GS
                     _since = now;
                     _closest = float.MaxValue;
                 }
-                if (sameRegion && distance <= WalkableDistance && distance < _closest - ProgressStep)
+                if (sameRegion && distance <= walkable && distance < _closest - ProgressStep)
                 {
                     _closest = distance;
                     _since = now;
@@ -60,9 +60,12 @@ namespace DOL.GS
         {
             if (!Applies(bot, leader) || PlayerBotStay.IsHeld(bot))     // /bots stay: far from the leader on purpose
                 return false;
+            if (IsWith(bot, leader)) // daoc-divided-linux: a summoned bot has arrived
+                BotSummons.Arrived(bot);
             bool sameRegion = bot.CurrentRegion == leader.CurrentRegion;
             float distance = sameRegion ? bot.GetDistanceTo(leader) : float.MaxValue;
-            if (!Separations.GetOrCreateValue(bot).Observe(sameRegion, distance, GameLoop.GameLoopTime) || bot.InCombat)
+            if (!Separations.GetOrCreateValue(bot).Observe(sameRegion, distance, GameLoop.GameLoopTime,
+                    BotSummons.IsWalkingOver(bot) ? float.MaxValue : WalkableDistance) || bot.InCombat)
                 return false;
             Separations.Remove(bot);
             return AutonomousStuckWatchdog.TryRecoverToPlayerLeader(bot, DateTime.UtcNow, "left behind by its leader", "BOT_LEADER_REGROUP");

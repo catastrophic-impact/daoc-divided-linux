@@ -704,26 +704,6 @@ namespace DOL.GS.Tests
             Assert.That(AutonomousChatFieldTalk.GoesSomewhere("ty, inv"), Is.True, "RC8: 'not that i know' then 'ty, inv'");
         }
 
-        /// <summary>RC6 on the owner's PC: "want to team up for a bit?" from another zone, then "too far away to join you".</summary>
-        [Test]
-        public void AnOfferFromTooFarSaysWhereTheBotIs()
-        {
-            for (int seed = 0; seed < 40; seed++)
-            {
-                string far = AutonomousLivingServer.WithWhere("50 wizard here, want to team up for a bit?", "Avalon Marsh", false, new Random(seed));
-                Assert.That(far, Does.StartWith("50 wizard here, want to team up for a bit?"), far);
-                Assert.That(far, Does.Contain("avalon marsh"), far);
-                Assert.That(far, Does.Not.Contain("??"), far);
-                string named = AutonomousLivingServer.WithWhere("hi im 50 scout want to duo in Pennine Mountains?", "Pennine Mountains", true, new Random(seed));
-                Assert.That(named.ToLowerInvariant().Split("pennine").Length - 1, Is.EqualTo(1), named);
-                string across = AutonomousLivingServer.WithWhere("want to duo?", "Pennine Mountains", true, new Random(seed));
-                Assert.That(across, Does.Contain("pennine"), across);
-                string reply = AutonomousLivingServer.TooFarReply("Avalon Marsh", false, new Random(seed));
-                Assert.That(reply, Does.Contain("avalon marsh"), reply);
-                Assert.That(AutonomousLivingServer.TooFarReply(null, false, new Random(seed)), Is.Not.Empty);
-            }
-        }
-
         [Test]
         public void EveryTellTopicHasLinesAndOffersNeverPromiseAnInvite()
         {

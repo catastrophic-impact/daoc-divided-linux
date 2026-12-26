@@ -223,9 +223,8 @@ namespace DOL.GS
             return partials == 1 ? partial : null;
         }
 
-        /// <summary>/invite &lt;name&gt; for a bot that is logged out by level-of-detail: logs it in beside the player, then invites it once it is in
-        /// the world. False when no sleeping bot of the player's realm (or any realm with co-op) has that name, so the command goes on.</summary>
-        public static bool TryWakeForInvite(GamePlayer player, string name, System.Collections.Generic.IEnumerable<eRealm> realms)
+        /// <summary>/invite &lt;name&gt; for a bot that is logged out by level-of-detail: it comes over (BotSummons). False when no sleeping bot of the player's realm (or any realm with co-op) has that name, so the command goes on.</summary>
+        public static bool TrySummonForInvite(GamePlayer player, string name, System.Collections.Generic.IEnumerable<eRealm> realms)
         {
             if (!Enabled || player == null)
                 return false;
@@ -235,10 +234,11 @@ namespace DOL.GS
                     break;
             if (record == null || !record.IsAlive)
                 return false;
-            return WakeBeside(player, record);
+            BotSummons.Summon(player, record.BotId, record.Name);
+            return true;
         }
 
-        /// <summary>Logs a sleeping bot in beside the player and invites it into the player's group once it is in the world (used by /invite and by the sleeper's own invite box).</summary>
+        /// <summary>Logs a sleeping bot in beside the player and invites it into the player's group once it is in the world (used by the sleeper's own invite box).</summary>
         public static bool WakeBeside(GamePlayer player, OfflineWorldBotRecord record)
         {
             long botId = record.BotId;

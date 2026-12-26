@@ -198,6 +198,19 @@ namespace DOL.GS
         }
 
         /// <summary>Removes a gamebot from its guild (booted, roster deletion, retirement, guild disbanded).</summary>
+        /// <summary>daoc-divided-linux: a recycled bot keeps its guild under its new name.</summary>
+        public static void Rename(long botId, OfflineWorldBotRecord bot)
+        {
+            if (!Members.TryGetValue(botId, out var record)) return;
+            record.BotName = bot.Name;
+            record.Dirty = true;
+            GameServer.Database.SaveObject(record);
+            Guild guild = GuildMgr.GetGuildByGuildID(record.GuildID);
+            if (guild == null) return;
+            GuildMgr.RemoveBotFromGuildMemberViews(guild, ViewId(botId));
+            GuildMgr.AddBotToGuildMemberViews(guild, ViewFor(record, bot, null));
+        }
+
         public static bool Remove(long botId, string by, bool announce = true)
         {
             if (!Members.TryRemove(botId, out var record)) return false;
