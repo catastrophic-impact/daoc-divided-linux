@@ -92,7 +92,6 @@ namespace DOL.UnitTests
                 f => new Vector3(float.Parse(f[4]), float.Parse(f[5]), float.Parse(f[6])));
             string previous = Environment.CurrentDirectory;
             Environment.CurrentDirectory = root;
-            NavmeshProperties.NAVMESH_TILE_STREAMING = false;
             var nav = PathfindingProvider.LocalPathfindingMgr;
             var network = JsonNode.Parse(File.ReadAllText(file));
             var fixes = network["campFixes"]?.AsObject() ?? new JsonObject();

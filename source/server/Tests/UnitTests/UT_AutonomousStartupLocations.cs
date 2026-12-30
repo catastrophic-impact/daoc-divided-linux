@@ -33,6 +33,23 @@ namespace DOL.GS.Tests
         }
 
         [Test]
+        public void FilterStartupLocationsForCharacter_ClassWithoutRowsStartsWithItsRace()
+        {
+            var source = new List<StartupLocation>
+            {
+                Location(eRealm.Albion, 13, 13, 51, 1, 1, 1),
+                Location(eRealm.Albion, 1, 2, 1, 2, 2, 2),
+                Location(eRealm.Hibernia, 9, 43, 200, 3, 3, 3),
+            };
+
+            var newClass = StartupLocations.FilterStartupLocationsForCharacter(source, 1127, 66, 13, 1, 0);
+            var ownRows = StartupLocations.FilterStartupLocationsForCharacter(source, 1127, 13, 13, 1, 0);
+
+            Assert.That(newClass.Select(location => location.Region), Is.EqualTo(new[] { 51 }));
+            Assert.That(ownRows.Select(location => location.Region), Is.EqualTo(new[] { 51 }));
+        }
+
+        [Test]
         public void FilterClassicSiLocationsForAutonomous_DeduplicatesClassAndRaceRowsBeforeRandomSelection()
         {
             var source = new List<StartupLocation>

@@ -66,6 +66,8 @@ properties (Options tab or `./daoc-admin options`). **†** marks changes not ye
 |---|---|---|
 | **You lead**: accepting a bot's group invite makes you the leader and the bots follow (`/lead bot` hands it back) † | you decide where to go | the bots no longer pick the camp for you |
 | **"pull"** (or `/pull`): ranged members shoot the monster in while melee wait; with none, one melee body pulls † | a pull brings the monster to the group | ordinary groups only; raids pull as before |
+| **Loose following**: group bots stay put until you move a few steps away, each with its own short reaction time, and turn smoothly to watch you | they stop mirroring every step you take | they trail you a little |
+| **Group finder** (`/cgf`): tick your roles and press Search; free bots within five levels fill your group, one every 10 seconds † | a balanced group without asking around | needs the game files set up again; you wait while it fills |
 | **"run"** in group chat: bots break off, sprint to you and stay with you † | get out of a bad fight together | they do not fight back for at least 10 seconds unless you attack or give an order |
 | **Group Search window** lists free bots near you and about your level † | find a group without guessing names | only nearby bots are listed |
 | **"lf <class or role>"** (`lf healer`, `lf cursing warlock`; say, group, `/lfg` or realm chat): a free bot within five levels offers to join, and switches spec if the call needs it † | the group member you need, asleep or awake | bots respec for free |
@@ -106,8 +108,8 @@ properties (Options tab or `./daoc-admin options`). **†** marks changes not ye
 | **Level of detail** (`bot_lod_enabled`, on): a bot far from every player logs out and lives on as a saved record | Large bot rosters cost little: no thinking or pathfinding for far bots | A far bot's life is approximated, not played |
 | **Far-bot simulation** (`bot_sim_enabled`, on): records walk the travel network to camps and fronts, fight, rest, die, skirmish, roam battlegrounds and take keeps | The world keeps moving; a bot logs in where it would be | Simple rules; walking is by speed and distance along the network (straight where there is none), with no teleporters, horses or dungeons |
 | **Sleeping bots stay social**: `/who`, friends, tells, invites, `/region` and guild chat | The world does not look empty | Short prepared lines, not the full bot chat |
-| **Lazy monsters** (`lazy_region_mobs`, on): plain monsters exist only near a player or bot | 143,000 monsters at start became 24,000; idle memory 2.6 GB instead of 4.5 GB in a test with 18 bots | Monsters are recreated when someone approaches; quests and keeps with it are not play-tested |
-| **Navmesh tile streaming** (`navmesh_tile_streaming`, on): only the map tiles near a route are loaded | Idle memory 4.5 GB instead of 7.6 GB | Long route searches get slower; in a 210-bot siege the game loop ran at 75-90% of its rate, 94-100% with streaming off (measured before the travel changes below) |
+| **Lazy monsters** (always): plain monsters exist only near a player or bot | 143,000 monsters at start became 24,000; idle memory 2.6 GB instead of 4.5 GB in a test with 18 bots | Monsters are recreated when someone approaches; quests and keeps with it are not play-tested |
+| **Navmesh tile streaming** (always): only the map tiles near a route are loaded | Idle memory 4.5 GB instead of 7.6 GB | Long route searches get slower; in a 210-bot siege the game loop ran at 75-90% of its rate (measured before the travel changes below) |
 
 ### Bot travel
 

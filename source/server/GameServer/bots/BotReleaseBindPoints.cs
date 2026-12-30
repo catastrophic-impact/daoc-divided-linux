@@ -35,53 +35,9 @@ namespace DOL.GS
             // instead of repeatedly releasing bots onto the same bad bind.
             DbBindPoint[] list = points.ToArray();
 
-            if (!LocalPathfindingMgr.LazyLoading)
-            {
-                Regions[region.ID] = new Lazy<Bind[]>(list.Select(p => new Bind(Resolve(nav, region.GetZone(p.X, p.Y),
-                        new(p.X, p.Y, p.Z)), Owner(region.ID, (eRealm)p.Realm)))
-                    .Where(p => p.Point != null).ToArray());
-                return;
-            }
-
-            // navmesh_lazy_load: resolving every bind here would read the mesh of every zone that has one, all at once.
-            // Do it in the background, one zone at a time, and free a mesh again when this was the only thing that loaded it.
-            var resolved = new Lazy<Bind[]>(() => ResolveLazily(region, list, nav), System.Threading.LazyThreadSafetyMode.ExecutionAndPublication);
-            Regions[region.ID] = resolved;
-            System.Threading.Tasks.Task.Run(() =>
-            {
-                try
-                {
-                    _ = resolved.Value;
-                }
-                catch (Exception e)
-                {
-                    Log.Error($"Resolving bind points for region {region.ID} failed", e);
-                }
-            });
-        }
-
-        private static readonly DOL.Logging.Logger Log = DOL.Logging.LoggerManager.Create(System.Reflection.MethodBase.GetCurrentMethod().DeclaringType);
-
-        private static Bind[] ResolveLazily(Region region, DbBindPoint[] points, IPathfindingMgr nav)
-        {
-            Point3D[] resolved = new Point3D[points.Length];
-
-            foreach (var group in points.Select((p, i) => (p, i, zone: region.GetZone(p.X, p.Y))).GroupBy(x => x.zone))
-            {
-                Zone zone = group.Key;
-                bool wasLoaded = LocalPathfindingMgr.IsLoaded(zone);
-
-                foreach (var item in group)
-                    resolved[item.i] = Resolve(nav, zone, new(item.p.X, item.p.Y, item.p.Z));
-
-                if (!wasLoaded)
-                    LocalPathfindingMgr.ReleaseIfIdle(zone);
-            }
-
-            return points.Select((p, i) => (p, point: resolved[i]))
-                .Where(x => x.point != null)
-                .Select(x => new Bind(x.point, Owner(region.ID, (eRealm)x.p.Realm)))
-                .ToArray();
+            Regions[region.ID] = new Lazy<Bind[]>(list.Select(p => new Bind(Resolve(nav, region.GetZone(p.X, p.Y),
+                    new(p.X, p.Y, p.Z)), Owner(region.ID, (eRealm)p.Realm)))
+                .Where(p => p.Point != null).ToArray());
         }
 
         // Frontier access is not permission to bind at the host realm's border

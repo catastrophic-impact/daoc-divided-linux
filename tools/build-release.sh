@@ -91,7 +91,8 @@ cp "$REPO"/deploy/world-updates/* "$OUT/world-updates/"   # our own steps (ours.
 cp "$REPO/tools/world_update.py" "$OUT/tools/"
 cp "$SRC/../tools/classslots/patch_class_slots.py" "$OUT/tui/classslots/"
 cp "$DATA/tools/connect-local1130.exe" "$OUT/tools/"
-cp "$DATA/client-patch.json" "$OUT/tools/"   # DividedRealms' client patch (about 19 MB, no retail file in it); the Client tab applies it
+# DividedRealms' client patch (about 19 MB, no retail file in it) with our /cgf Tank box; the Client tab applies it
+"$OUT/python/bin/python3" -I "$REPO/tools/cgf-patch/cgf_patch.py" "$DATA/client-patch.json" "$OUT/tools/client-patch.json"
 cp "$REPO/deploy/zones-classic.mpk" "$OUT/tools/"   # the classic zone table the Battleground fix puts in the client
 
 echo "== World Workshop editor (runs on the bundled Python)"

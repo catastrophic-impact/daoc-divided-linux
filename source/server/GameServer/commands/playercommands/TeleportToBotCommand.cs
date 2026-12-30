@@ -37,7 +37,8 @@ namespace DOL.GS.Commands
         }
     }
 
-    [CmdAttribute("&tele", ePrivLevel.Player, "Teleport to a playerbot or monster camp", "/tele <playerbot name>", "/tele mob <monster name>")]
+    // daoc-divided-linux: GM only, players do not teleport by command.
+    [CmdAttribute("&tele", ePrivLevel.GM, "Teleport to a playerbot or monster camp", "/tele <playerbot name>", "/tele mob <monster name>")]
     public sealed class TeleportToBotCommandHandler : AbstractCommandHandler, ICommandHandler
     {
         public void OnCommand(GameClient client, string[] args)

@@ -3,7 +3,8 @@ using System.Linq;
 
 namespace DOL.GS.Commands
 {
-    [CmdAttribute("&tc", ePrivLevel.Player, "Teleport to your capital's Realm Exchange", "/tc")]
+    // daoc-divided-linux: GM only, players do not teleport by command.
+    [CmdAttribute("&tc", ePrivLevel.GM, "Teleport to your capital's Realm Exchange", "/tc")]
     public sealed class TeleportToExchangeCommandHandler : AbstractCommandHandler, ICommandHandler
     {
         public static ushort CapitalRegion(eRealm realm) => realm switch

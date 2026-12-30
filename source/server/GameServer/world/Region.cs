@@ -707,8 +707,8 @@ namespace DOL.GS
             IList<DbWorldObject> staticObjs = _materializing ? new List<DbWorldObject>() : DOLDB<DbWorldObject>.SelectObjects(DB.Column("Region").IsEqualTo(ID)); // daoc-divided-linux: lazy mobs
             IList<DbBindPoint> bindPoints = _materializing ? new List<DbBindPoint>() : DOLDB<DbBindPoint>.SelectObjects(DB.Column("Region").IsEqualTo(ID));
             if (!_materializing) BotReleaseBindPoints.Replace(this, bindPoints, PathfindingProvider.Instance);
-            // daoc-divided-linux: a region listed in lazy_region_mobs keeps most of its mob rows and creates the NPCs of an area only while a player or bot is near.
-            if (!_materializing && mobObjs != null && mobObjs.Length > 0 && LazyRegionMobs.Wants(ID))
+            // daoc-divided-linux: a region keeps most of its mob rows and creates the NPCs of an area only while a player or bot is near.
+            if (!_materializing && mobObjs != null && mobObjs.Length > 0 )
             {
                 var eager = new List<DbMob>();
                 _lazyCells ??= new LazyMobCells(this);
@@ -904,7 +904,7 @@ namespace DOL.GS
 
         public LazyMobCells LazyCells => _lazyCells;
 
-        /// <summary>daoc-divided-linux: creates the mobs of these rows now and returns them (lazy_region_mobs).</summary>
+        /// <summary>daoc-divided-linux: creates the mobs of these rows now and returns them (see LazyMobCells).</summary>
         internal List<GameNPC> CreateMobs(DbMob[] rows)
         {
             lock (_materializeLock)

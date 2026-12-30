@@ -199,6 +199,22 @@ namespace DOL.GS
             PendingSmart(bot?.Group) is { BodyPull: true, Returning: true, Back: false } order && order.Tank == bot &&
             Advance(order) && !order.Back ? order.Leader : null;
 
+        /// <summary>In a fight now. InCombat lasts seconds past one, which would send the melee in on the next pull.</summary>
+        private static bool Fighting(GameBot bot) => bot.IsAttacking || InOwnFight(bot);
+
+        /// <summary>
+        /// Before anything lands (owner 2026-12-28: melee ran in while the player cast or the pet was on its way): the
+        /// pull starts as soon as the player or the player's pet goes for a monster. Called at the start of a bot's turn.
+        /// </summary>
+        public static void LeaderAims(GamePlayer player)
+        {
+            if (player?.Group is not Group group || !group.IsInTheGroup(player) || FindLeaderTarget(player) is not { } target ||
+                CompanionPvpEngagement.Enemy(player, target)) return;
+            GroupState state = States.GetOrCreateValue(group);
+            lock (state) // bots take their turns in parallel: one pull, not one each
+                PlayerOpens(player, target, state);
+        }
+
         /// <summary>The player attacked during or ahead of a smart pull. True when the pull handles it.</summary>
         private static bool PlayerOpens(GamePlayer player, GameLiving target, GroupState state)
         {
@@ -219,7 +235,7 @@ namespace DOL.GS
                 return false;
             GameBot[] helpers = Helpers(player, target);
             // In combat only because of what is still being pulled is not a fight yet.
-            if (helpers.Length == 0 || !waiting && helpers.Any(bot => bot.InCombat || bot.IsAttacking) ||
+            if (helpers.Length == 0 || !waiting && helpers.Any(Fighting) ||
                 player.Group.GetMembersInTheGroup().Any(member => member.IsAlive && member.IsWithinRadius(target, ArrivedRange)))
                 return false;
             foreach (GameBot bot in helpers) bot.EnterPlayerLedGroup(player);

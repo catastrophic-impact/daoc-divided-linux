@@ -128,7 +128,8 @@ try:
     # the two parts are independent: patch one, the other stays as it was
     cp.restore(work, real)
     cls, wld = cp.select(real, "classes"), cp.select(real, "world")
-    assert [e["Path"] for e in cls["Files"]] == list(cp.CLASS_FILES) and len(wld["Files"]) == len(real["Files"]) - 2
+    assert {e["Path"] for e in cls["Files"]} <= set(cp.CLASS_FILES) and len(cls["Files"]) + len(wld["Files"]) == len(real["Files"])
+    assert cls["Files"][0]["Path"] == "game.dll"
     cp.apply(work, cls)
     assert cp.status(work, cls)["state"] == "patched" and cp.status(work, wld)["state"] in ("ready", "partial")
     assert not (work / "zones/zone253/ter253.mpk").exists()

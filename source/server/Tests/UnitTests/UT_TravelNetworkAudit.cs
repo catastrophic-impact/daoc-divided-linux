@@ -40,7 +40,6 @@ namespace DOL.UnitTests
 
             string previous = Environment.CurrentDirectory;
             Environment.CurrentDirectory = root;
-            NavmeshProperties.NAVMESH_TILE_STREAMING = false;
             var nav = PathfindingProvider.LocalPathfindingMgr;
             using JsonDocument network = JsonDocument.Parse(File.ReadAllText(AutonomousTravelNetwork.FilePath));
             var graphs = AutonomousTravelNetwork.Load(AutonomousTravelNetwork.FilePath);

@@ -242,12 +242,6 @@ namespace DOL.GS.ServerProperties
 		[ServerProperty("system", "player_class", "What class should the server use for players", "DOL.GS.GamePlayer")]
 		public static string PLAYER_CLASS;
 
-		/// <summary>
-		/// A serialised list of RegionIDs that will load objects
-		/// </summary>
-		[ServerProperty("system", "lazy_region_mobs", "Serialized list of region IDs, separated by semi-colon (or * for every region), whose plain monsters are only created while a player or bot is near (see lazy_mob_wake_distance) and removed again when nobody has been near for a while (saves about 10 KB of memory per monster). Guards, merchants, patrols, pets and other special NPCs always load at start. Leave blank to create every mob at start. Needs a restart. Experimental.", "*")]
-		public static string LAZY_REGION_MOBS;
-
 		[ServerProperty("system", "lazy_mob_wake_distance", "Lazy regions: monsters within this distance (game units) of a player or bot are created. Mobs the player can see are far closer than this.", 12000)]
 		public static int LAZY_MOB_WAKE_DISTANCE;
 

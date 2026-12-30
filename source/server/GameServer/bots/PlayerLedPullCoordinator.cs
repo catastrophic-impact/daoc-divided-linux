@@ -87,7 +87,7 @@ namespace DOL.GS
             {
                 // Already in a fight (or the player is meleeing): no waiting.
                 // A second pull before the first arrives joins it: being shot by what is coming is not a fight yet.
-                if (!stillPulling && helpers.Any(bot => bot.InCombat || bot.IsAttacking) ||
+                if (!stillPulling && helpers.Any(Fighting) ||
                     FindLeaderTarget(player) != null && !Shooting(player))
                 {
                     Engage(player, target, true);

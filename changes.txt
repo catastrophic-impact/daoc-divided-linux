@@ -1,5 +1,18 @@
 CHANGES (short tldr, newest first)
 
+2026-12-28
+- Rewritten in-game help covering bots and this server's commands; tools/help/build_help.py builds and installs it.
+- Say "<name> spec heal", "dps" or "tank" in group chat to switch a bot's build, weapons and job.
+- Bots in your group follow loosely, like a pet: they stay put until you are a few steps away, then set off one after another. A standing bot turns to watch you only when you move well off to its side or behind it, after its own moment and in a smooth turn. They still run at once when you sprint or are far ahead, and in fights.
+- Melee bots now wait for a pull as soon as you start a spell or send your pet, not only once it lands, including right after a fight.
+- The /cgf window has Tank, Healer, Buffer, Speed, Crowd Control and DPS boxes (only those your class can do, and every tick is saved), Search and Stop buttons and a status line. Set up your game files again to get it, then tick your roles again. Search also looks for a mezzer before extra damage. Search now brings bots to fill your group, one every 10 seconds. Valkyries can tank. The window also lists your group's bots with a CHANGE button for their build.
+- The in-game help lists every class, what its bots can be set to and the builds to call for.
+- /tele and /tc are now for GMs only and are gone from the help.
+
+2026-12-26
+- Removed the settings lazy_region_mobs, navmesh_tile_streaming, navmesh_whole_zones_near_players, navmesh_lazy_load and navmesh_idle_unload_minutes: the memory savings are now always on, and the old loading code is gone.
+- New Death Knights now start in Albion with their race; before, they were saved with no start location.
+
 2026-12-25
 - Type "lf healer", "lf tank", "lf speed", "lf dps" or "lf <class>" (also "lf cursing warlock") in say, group, /lfg or realm chat: a free bot within 5 levels offers to join and takes the spec you asked for.
 - /invite reaches any free bot of your realm: after about 10 seconds it appears at a bind stone or teleporter in your zone and walks over (beside you if there is no way). Bots no longer say "meet up and inv me".

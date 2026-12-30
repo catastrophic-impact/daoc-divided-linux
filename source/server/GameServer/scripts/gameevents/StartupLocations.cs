@@ -139,18 +139,24 @@ namespace DOL.GS.GameEvents
 			}
 		}
 		
-		public static IList<StartupLocation> GetAllStartupLocationForCharacter(DbCoreCharacter ch, GameClient.eClientVersion cli)
+		public static IList<StartupLocation> GetAllStartupLocationForCharacter(DbCoreCharacter ch, GameClient.eClientVersion cli) =>
+			FilterStartupLocationsForCharacter(m_cachedLocations, (int)cli, ch.Class, ch.Race, ch.Realm, ch.Region);
+
+		// daoc-divided-linux: a class with no start rows of its own (Death Knight) was saved at region 0 with no position;
+		// it now starts where its race and realm do.
+		public static IList<StartupLocation> FilterStartupLocationsForCharacter(IEnumerable<StartupLocation> all,
+			int version, int classId, int raceId, int realmId, int region)
 		{
-			var locations = m_cachedLocations.Where(sl => sl.MinVersion <= (int)cli)
-				.Where(sl => sl.ClassID == 0 || sl.ClassID == ch.Class)
-				.Where(sl => sl.RaceID == 0 || sl.RaceID == ch.Race)
-				.Where(sl => sl.RealmID == 0 || sl.RealmID == ch.Realm)
-				.Where(sl => sl.ClientRegionID == 0 || sl.ClientRegionID == ch.Region)
+			var locations = all.Where(sl => sl.MinVersion <= version)
+				.Where(sl => sl.RaceID == 0 || sl.RaceID == raceId)
+				.Where(sl => sl.RealmID == 0 || sl.RealmID == realmId)
+				.Where(sl => sl.ClientRegionID == 0 || sl.ClientRegionID == region)
 				.OrderByDescending(sl => sl.MinVersion).ThenByDescending(sl => sl.ClientRegionID)
 				.ThenByDescending(sl => sl.RealmID).ThenByDescending(sl => sl.ClassID)
 				.ThenByDescending(sl => sl.RaceID).ToList();
 
-			return locations;
+			var own = locations.Where(sl => sl.ClassID == 0 || sl.ClassID == classId).ToList();
+			return own.Count > 0 ? own : locations;
 		}
 
 		/// <summary>

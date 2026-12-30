@@ -9,36 +9,13 @@ using DOL.Logging;
 
 namespace DOL.GS
 {
-    /// <summary>The regions that create their mobs lazily (ServerProperty lazy_region_mobs).</summary>
+    /// <summary>Every region creates its plain monsters only while a player or bot is near.</summary>
     public static class LazyRegionMobs
     {
-        private static HashSet<int> _regions;
-        private static bool _all;
         private static readonly List<Region> Active = new();
         private static Timer _timer;
         private static Logger _log;
         private static Logger Log => _log ??= LoggerManager.Create(typeof(LazyRegionMobs));
-
-        /// <summary>The region IDs in a semi-colon list; blanks and junk are ignored. Pure.</summary>
-        public static HashSet<int> Parse(string list)
-        {
-            var set = new HashSet<int>();
-            foreach (string part in (list ?? string.Empty).Split(new[] { ';', ',', ' ' }, StringSplitOptions.RemoveEmptyEntries))
-                if (int.TryParse(part.Trim(), out int id))
-                    set.Add(id);
-            return set;
-        }
-
-        public static bool Wants(int regionId)
-        {
-            if (_regions == null)
-            {
-                string list = Properties.LAZY_REGION_MOBS ?? string.Empty;
-                _all = list.Trim() == "*";
-                _regions = Parse(list);
-            }
-            return _all || _regions.Contains(regionId);
-        }
 
         /// <summary>A plain monster that may wait as a row: default class, no realm (guards and town NPCs have one), no flags, path, owner, guild or house (the package id is only a loot tag, 90% of mobs have one), default or no brain. Pure.</summary>
         public static bool IsEligible(string classType, int realm, uint flags, string pathId, string ownerId, string guild, int house, string brain)

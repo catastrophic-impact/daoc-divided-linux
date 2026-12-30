@@ -216,6 +216,8 @@ public static class AutonomousBotGroupChatter
     {
         if (player?.Group != null && !string.IsNullOrWhiteSpace(message))
             BotChatTranscript.Player("group", player, message);
+        if (BotSpecCall.TryHandle(player, message))
+            return;
         if (player?.Group != null && PlayerGroupOrders.IsPullCall(message) && player.Group.GetMembersInTheGroup().OfType<GameBot>().Any())
         {
             Commands.PullGroupCommandHandler.Pull(player);

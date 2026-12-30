@@ -896,10 +896,9 @@ public sealed class MobsCommandHandler : AbstractCommandHandler, ICommandHandler
             return;
         }
         client.Out.SendCustomTextWindow($"Level {level} monsters — {page}/{pages.Count}", new[]
-            { "Use /tele mob <exact monster name>.", "Dungeon targets place you outside the entrance.", $"Page {page}/{pages.Count}. Use /mobs {level} <page>.", "" }
+            { $"Page {page}/{pages.Count}. Use /mobs {level} <page>.", "" }
             .Concat(pages[page - 1]).ToList());
         if (page < pages.Count) DisplayMessage(client, $"More names: /mobs {level} {page + 1} (page {page + 1}/{pages.Count}).");
-        DisplayMessage(client, "Use /tele mob <exact name>. Dungeon targets place you outside the entrance.");
     }
 
     public static bool TryReadLevel(string[] args, byte currentLevel, out byte level)

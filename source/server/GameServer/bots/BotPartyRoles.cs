@@ -23,7 +23,7 @@ namespace DOL.GS
         /// <summary>Heavy melee that can hold a party's pulls when no real tank is available (AutonomousBotGroupCoordinator.UseOffTanks).</summary>
         public static bool CanOffTank(eCharacterClass characterClass) => characterClass is
             eCharacterClass.Mercenary or eCharacterClass.Berserker or eCharacterClass.Savage or
-            eCharacterClass.Blademaster or eCharacterClass.Valewalker;
+            eCharacterClass.Blademaster or eCharacterClass.Valewalker or eCharacterClass.Valkyrie;
 
         public static bool IsHealingClass(eCharacterClass characterClass) => characterClass is
             eCharacterClass.Cleric or eCharacterClass.Friar or eCharacterClass.Druid or
@@ -61,7 +61,7 @@ namespace DOL.GS
         /// defensive upkeep with no one to fight for it.
         /// </summary>
         public static bool IsSupport(GameBot bot) => bot?.Group?.MemberCount > 1 &&
-            bot.CharacterClass != null && For((eCharacterClass)bot.CharacterClass.ID) == BotPartyRole.Support &&
+            bot.CharacterClass != null && For(bot) == BotPartyRole.Support &&
             HasCombatPartner(bot);
 
         private static bool HasCombatPartner(GameBot bot)
@@ -105,8 +105,10 @@ namespace DOL.GS
         public static bool HealsBeforeFighting(eCharacterClass characterClass, bool playerLedParty, int partySize, int lowestMemberHealthPercent) =>
             !IsHybridTank(characterClass) || !playerLedParty || partySize < 2 || lowestMemberHealthPercent < HybridTankHealPercent;
 
-        public static bool IsTank(GameBot bot) => bot?.CharacterClass != null &&
-            For((eCharacterClass)bot.CharacterClass.ID) == BotPartyRole.Tank;
+        public static bool IsTank(GameBot bot) => bot?.CharacterClass != null && For(bot) == BotPartyRole.Tank;
+
+        /// <summary>daoc-divided-linux: the job the bot was asked to do in this group, else its class's.</summary>
+        public static BotPartyRole For(GameBot bot) => bot.AskedRole ?? For((eCharacterClass)bot.CharacterClass.ID);
 
         public static string Label(eCharacterClass characterClass) => IsHybridSupport(characterClass)
             ? (For(characterClass) == BotPartyRole.Tank ? "Tank/Healer/Buffer"

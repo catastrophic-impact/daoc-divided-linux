@@ -42,7 +42,9 @@ class PatchError(Exception):
 
 
 # The patch has two independent parts, offered as two switches on the Client tab:
-CLASS_FILES = ("game.dll", "pregame/character_creation.xml")  # the extra classes: class slots and the creation buttons
+# The extra classes: class slots and the creation buttons. The /cgf window goes with game.dll, which holds its role boxes
+# (tools/cgf-patch).
+CLASS_FILES = ("game.dll", "pregame/character_creation.xml", "ui/atlantis/casual_group_finder_window.xml")
 GROUPS = ("classes", "world")  # world = everything else: zone table, zones, doors, gamedata rows, art, splash
 
 

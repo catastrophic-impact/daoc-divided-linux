@@ -1049,6 +1049,18 @@ namespace DOL.UnitTests
             Assert.That(PlayerLedPullCoordinator.IsWaiting(tank), Is.True);
         }
 
+        [Test] public void SmartPull_MeleeWaitAsSoonAsThePetIsSentIn()
+        {
+            var (player, tank, caster, _, enemy) = Party(raid: false);
+            enemy.TestX = 1000;
+            AttachPet(player).Attack(enemy);
+            PlayerLedPullCoordinator.LeaderAims(player);
+            PlayerLedPullCoordinator.LeaderAims(player);
+            Assert.That(PlayerLedPullCoordinator.IsWaiting(tank), Is.True);
+            Assert.That(B(tank).Pulls, Is.Zero);
+            Assert.That(B(caster).Pulls, Is.EqualTo(1));
+        }
+
         [Test] public void SmartPull_ASecondPullJoinsTheFirstAndEitherArrivingReleases()
         {
             var (player, tank, caster, _, first) = Party(raid: false);

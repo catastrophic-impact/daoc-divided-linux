@@ -45,7 +45,8 @@ public static class BotSummons
         return player.Group.MemberCount >= ServerProperties.Properties.GROUP_MAX_MEMBER ? "The group is full." : null;
     }
 
-    public static void Summon(GamePlayer player, long botId, string name, eSpecType spec = eSpecType.None)
+    public static void Summon(GamePlayer player, long botId, string name, eSpecType spec = eSpecType.None,
+        Func<bool> stillWanted = null, Action<GameBot> joined = null)
     {
         if (PlayerBlocks(player) is { } blocked)
         {
@@ -57,7 +58,13 @@ public static class BotSummons
             return;
         Pending[botId] = now + DelayMs + 45_000;
         ChatUtil.SendSystemMessage(player, $"{name} is on the way.");
-        After(DelayMs, () => Arrive(player, botId, name, spec));
+        After(DelayMs, () =>
+        {
+            if (stillWanted?.Invoke() == false)
+                Pending.TryRemove(botId, out _);
+            else
+                Arrive(player, botId, name, spec, joined);
+        });
     }
 
     private static void After(int delayMs, Action action)
@@ -80,7 +87,7 @@ public static class BotSummons
         }, null, delayMs, Timeout.Infinite);
     }
 
-    private static void Arrive(GamePlayer player, long botId, string name, eSpecType spec)
+    private static void Arrive(GamePlayer player, long botId, string name, eSpecType spec, Action<GameBot> joined)
     {
         if (player?.Client == null || player.ObjectState != GameObject.eObjectState.Active)
         {
@@ -96,7 +103,7 @@ public static class BotSummons
                 (int x, int y, int z) = ArrivalSpot(player);
                 bot.MoveTo(player.CurrentRegionID, x, y, z, bot.Heading);
             }
-            Join(player, bot, spec);
+            Join(player, bot, spec, joined);
             return;
         }
         (int sx, int sy, int sz) = ArrivalSpot(player);
@@ -115,18 +122,18 @@ public static class BotSummons
             ChatUtil.SendSystemMessage(player, $"{name} is not available right now. Try again in a moment.");
             return;
         }
-        WaitForLogin(player, botId, name, spec, 40);
+        WaitForLogin(player, botId, name, spec, joined, 40);
     }
 
-    private static void WaitForLogin(GamePlayer player, long botId, string name, eSpecType spec, int tries)
+    private static void WaitForLogin(GamePlayer player, long botId, string name, eSpecType spec, Action<GameBot> joined, int tries)
     {
         After(1_000, () =>
         {
             if (AutonomousBotRegistry.TryGet(botId, out GameBot bot) && bot != null && bot.ObjectState == GameObject.eObjectState.Active &&
                 player.ObjectState == GameObject.eObjectState.Active)
-                Join(player, bot, spec);
+                Join(player, bot, spec, joined);
             else if (tries > 0)
-                WaitForLogin(player, botId, name, spec, tries - 1);
+                WaitForLogin(player, botId, name, spec, joined, tries - 1);
             else
             {
                 Pending.TryRemove(botId, out _);
@@ -135,12 +142,16 @@ public static class BotSummons
         });
     }
 
-    private static void Join(GamePlayer player, GameBot bot, eSpecType spec)
+    private static void Join(GamePlayer player, GameBot bot, eSpecType spec, Action<GameBot> joined)
     {
         Pending.TryRemove(bot.DatabaseID, out _);
         Walking[bot.DatabaseID] = GameLoop.GameLoopTime + WalkWindowMs;
         if (BotGroupInvite.TryInvite(player, bot))
-            bot.RespecTo(spec);
+        {
+            if (spec != eSpecType.None)
+                bot.RespecTo(spec);
+            joined?.Invoke(bot);
+        }
         else
             Walking.TryRemove(bot.DatabaseID, out _);
     }

@@ -1361,6 +1361,13 @@ namespace DOL.AI.Brain
                 }
                 return;
             }
+            // daoc-divided-linux: out of a fight a group bot lets the player move about before it follows (PlayerFollowSlack)
+            if (!ambientWander && BotBody.IsPlayerLedGroup && !leader.InCombat && !Body.InCombat &&
+                !PlayerFollowSlack.Walks(BotBody, leader, GameLoop.GameLoopTime))
+            {
+                PlayerFollowSlack.Watch(BotBody, leader);
+                return;
+            }
             AutonomousFormation.Offset formation = ambientWander
                 ? AutonomousFormation.ForIdleWander(BotBody.Name, tightInterior, (int)(GameLoop.GameLoopTime / IDLE_WANDER_CYCLE_MS))
                 : AutonomousFormation.For(BotBody.Name, tightInterior);
@@ -1589,6 +1596,8 @@ namespace DOL.AI.Brain
             if (BotBody?.IsTemporaryGroupHelper == true &&
                 (BotBody.TryReturnTemporaryCompanionToLeader() || TryResurrectCompanionOwner()))
                 { Gate("return-to-leader"); return; }
+
+            PlayerLedPullCoordinator.LeaderAims(AssistedPlayer);
 
             // daoc-divided-linux smart pull: the body puller runs back to its player, fighting nothing on the way.
             if (PlayerLedPullCoordinator.ReturningTo(BotBody) is { } pullHome)
@@ -4763,7 +4772,7 @@ namespace DOL.AI.Brain
             Group group = Body.Group;
             bool use = ab.KeyName switch
             {
-                Abilities.TauntingShout => BotPartyRoles.For((eCharacterClass)BotBody.CharacterClass.ID) == BotPartyRole.Tank &&
+                Abilities.TauntingShout => BotPartyRoles.IsTank(BotBody) &&
                                            Body.IsWithinRadius(target, spell.Range) && Body.IsObjectInFront(target, spell.Radius) &&
                                            !TauntWouldBreakControl(spell, target),
                 Abilities.MetalGuard => group != null && TankShoutTargets.GroupAround(Body, spell)

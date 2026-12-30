@@ -53,7 +53,7 @@ Find them with `grep -rn "daoc-divided-linux:" source`. Everything else we added
 | `AutonomousPopulationController.cs` | load governor holds logins; bracket bots are not ramped in; `QueueLogin` |
 | `LoginRequestHandler.cs` | `NewAccountPrivLevelProvider` (admin roles from `config/admins.json`) |
 | `LoginRequestHandler.cs` (2nd edit) | login takeover: a new login for an account ends its old session at once (`GameClient.LinkDeathQuit()`) instead of denying with "already logged in" / "in logout procedure" for up to 60 s.|
-| `LocalPathfindingMgr.cs`, `BotReleaseBindPoints.cs`, `DetourInterface.cpp/.hpp` | navmesh tile streaming (off by default; `navmesh_tile_streaming`): `LocalPathfindingMgr.ReadMesh` picks the streaming loader, every native query export takes a `NavStreamGuard` first, `BotReleaseBindPoints` resolves binds lazily. New files: `NavStream.cpp/.hpp`, `NavmeshProperties.cs`. Large edits in `LocalPathfindingMgr.cs`: after a sync re-apply from branch `feature/navmesh-streaming` (3-way diff) and keep the CRLF/LF mix of `DetourInterface.cpp` |
+| `LocalPathfindingMgr.cs`, `BotReleaseBindPoints.cs`, `DetourInterface.cpp/.hpp` | navmesh tile streaming (always; the whole-zone loader `LoadNavMesh` and `navmesh_lazy_load` are removed): `LocalPathfindingMgr.ReadMesh` uses the streaming loader, every native query export takes a `NavStreamGuard` first, New files: `NavStream.cpp/.hpp`, `NavmeshProperties.cs`. Large edits in `LocalPathfindingMgr.cs`: after a sync re-apply from branch `feature/navmesh-streaming` (3-way diff) and keep the CRLF/LF mix of `DetourInterface.cpp` |
 | `AutonomousBotQuests.cs` | `bot_quests` defaults to OFF (bots do not quest; the code stays, gated) |
 | `ConsoleStart.cs`, `CoreServer.csproj`, `DOLLinux.sln` | admin host and Linux build |
 | `AutonomousBotGoalPolicy.cs` | exposes `FilePath` and adds `Apply()` for the admin goals editor |
@@ -87,6 +87,9 @@ place with `tui/client_patch.py`. The JSON is the release's, so it follows every
 | `GameBot.cs` | the XP cap line is `Level >= ExperienceStopLevel \|\| BracketBotService.IsAtCap(this)` (upstream's stop level plus our bracket cap). `EquipBracketKit()` stays; upstream's comment on the next method wins. |
 | `AutonomousBotGoalPolicy.cs` | keep both: our `Apply()` and upstream's level scaling (`ScaleForLevel`, `WeightsFor`). |
 | `ConsoleStart.cs` | ours (`HandleConsoleLine`); take upstream's `ConsoleCommandClient.Create()` where it builds the command client. The file has CRLF line endings. |
+| `StartupLocations.cs` | keep the fallback for classes with no start rows (marked `daoc-divided-linux:`). |
+| `GroupFinderHandlers.cs` | keep the role bit mask (six roles) and GroupFinderSearch (Search / Stop, status text); if DividedRealms changes its game.dll patch, `tools/cgf-patch` stops the build: re-check its hooks. |
+| `TeleportToBotCommand.cs`, `TeleportToExchangeCommand.cs`, `MobNavigationCommands.cs` | keep `/tele` and `/tc` GM-only and `/mobs` not mentioning `/tele`. |
 | `.gitignore` | keep both sets of lines. |
 | `README.md` | ours always (upstream's README is their Windows one, kept as `README-DividedRealms.md`). |
 | `GameServer.csproj`, `Tests.csproj` | not synced (they link Passport and TestClient): hand-merge upstream's new `EmbeddedResource` lines each time. |

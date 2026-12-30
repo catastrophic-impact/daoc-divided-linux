@@ -1,0 +1,645 @@
+{help}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+This server has player bots you can group, lead and fight beside. Click a [highlighted] word to open its page. Type /help to come back here.
+
+[Start Here] - moving, fighting, dying
+[Bots] - finding a group and giving orders
+[Commands] - slash commands by subject
+[Emotes]
+[Stuck or Lost]
+
+
+{Start Here}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+[Movement and Keys]
+[Fighting]
+[Magic]
+[Death and Binding]
+[Money and Items]
+[Levelling]
+[Stuck or Lost]
+
+
+{Movement and Keys}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+Type /keyboard to see and change what every key does. Those settings are the true list if a key below does not match.
+
+M turns the mouse pointer on and off.
+The 1 to 0 keys use the slots of your first quickbar.
+/sit rests, /stand gets up, /sprint toggles sprinting.
+Shift-drag moves a window.
+
+
+{Fighting}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+Click a monster, or target it with F8, then press F6 to start attacking. You keep attacking until one of you dies or you stop.
+
+Drag styles, spells and abilities onto the quickbar to use them.
+/assist <name> takes that player's target.
+The colour of a monster's name shows how hard it is for your level.
+
+See [Group Orders] to have your bots fight with you.
+
+
+{Magic}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+Get new spells and songs by training at your class trainer. Drag them from your spell list onto the quickbar, then target and press the slot.
+
+Moving or being hit can interrupt a cast.
+/buff help lists the buffs you can ask for, /buffme gives you your realm's full set and /buffme group includes your group.
+
+
+{Death and Binding}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+When you die, wait for a resurrection or type /release to return to your bind point.
+
+/bind at a bind stone sets that point.
+/pray at your gravestone returns some lost experience.
+A bot healer can raise you or the group: say rez in group chat.
+
+
+{Money and Items}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+100 copper make 1 silver, 100 silver make 1 gold and 1000 gold make 1 platinum.
+
+/autoloot on picks up drops near you.
+/autosplit sets how a group shares loot and coin.
+Target a merchant to buy, or to sell with /sell.
+/bank opens your vault from anywhere; /bank account, /bank house and /bank guild open the others.
+Crafters can use /repair, /salvage and /craftmacro.
+
+
+{Levelling}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+Visit your class trainer to train. /respec shows your respecs.
+
+/mobs lists monsters at your level.
+Target a named guard and type /task for a kill task, or a townsperson for a delivery. /task status shows it, /task abort drops it.
+/quest lists your quests and /questguide reads a walkthrough.
+/train <line> <level> trains a line to that level.
+/xp off stops experience gain, /rp off stops realm points.
+/level raises a new character to 20 once you have a level 50.
+
+
+{Stuck or Lost}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+/stuck moves you back to the last safe spot.
+/release returns a dead character to the bind point.
+/where <name>, with a guard targeted, asks where someone is.
+/gloc shows your coordinates.
+/cmdhelp lists every command, and /cmdhelp <command> explains one.
+/report <message> writes a bug report on this server.
+
+
+{Bots}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+Bots are computer players. They show in /who, chat, invite you and fight as group members.
+
+[Finding a Group]
+[Leading]
+[Group Orders]
+[Bot Commands]
+[Classes and Specs]
+[Companions]
+[Temporary Helpers]
+[Raids and Battles]
+
+
+{Finding a Group}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+Call for what you need: type lf healer, lf tank, lf buffer, lf speed or lf dps in say, group, /lfg or realm chat. A free bot within five levels offers to join, changing its spec if the call needs it.
+
+You can name a class or spec: lf cleric, lf merc, lf cursing warlock.
+
+/invite <name> reaches any free bot of your realm. It arrives in your zone after about ten seconds and walks to you.
+The group search window lists free bots near you and about your level.
+/invites off stops bots from inviting you unasked.
+/who <class> or /who <level> <level> shows who is on.
+
+
+{Leading}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+When you accept a bot's invite you lead the group and the bots follow you.
+
+/lead takes the lead back.
+/lead bot [name] hands it to a bot, which then picks where to go.
+/makeleader <name> passes the lead to anyone.
+/disband leaves the group.
+
+
+{Group Orders}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+Type these in group chat:
+
+attack - attack my target
+assist - follow my attacks and switch with me
+hold - defend yourselves and keep healing
+regroup - break off and return to me
+cc - one caster holds my target; leave it alone
+rez - raise fallen members, healers first
+pull - bring my target to the group
+run - stop fighting, sprint to me and stay close
+
+<name> spec heal, <name> spec dps or <name> spec tank - that bot changes its build, weapons and job, if its class can. Not during a fight.
+
+/order does the same as a command. /pull orders the pull.
+More choices are in [Bot Commands].
+
+
+{Bot Commands}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+/bots hunt - tanks and attackers find their own fights nearby
+/bots attack - attack your target now
+/bots camp [off] - gather here, or end the camp
+/bots follow [name] - come back to you
+/bots stay [name] - hold the spot
+/bots stance aggressive|defensive|passive [name]
+/bots assist <member|me> [name] - whose target to take
+/bots role heal|fight|auto [name] - how a healer behaves
+/bots adds on|off|auto [name] - kill extra monsters first
+/bots status - who follows you
+/bots orders - each bot's current settings
+/bots why [name] - what a bot is doing and why
+/bots report [name] - what each bot did last fight
+/lswhy [name] - why a bot said what it said
+
+
+{Companions}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+Companions are other characters from your own account brought into your group. They keep what they earn.
+
+/companion - menu of your characters
+/companion <name> - summon or send home
+/companion <name> <class> - choose a class for a new one
+/companion build <name> - choose its training build
+/companion spec <name> - spend its points by hand
+/companion respec <name> <line|all> - free respec
+/companion list
+/companion dismiss <name|all>
+
+/aggressive and /defensive set how companions engage.
+
+
+{Temporary Helpers}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+/spawn opens a menu of classes and creates a temporary helper.
+/spawn <class> <spec> creates one directly.
+/spawn specs lists the choices.
+/classes lists your realm's classes and their group roles.
+/grind has temporary companions pull while you stay put; /grind stop ends it.
+
+
+{Raids and Battles}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+Raids happen only when you ask.
+/raid 40 or /raid 80 opens a level 50 companion raid.
+
+/wavestart [waves] - hold your spot against waves of enemy bots; /wavestop ends it
+/defstart [realm] [keep] - call a large attack on a keep your realm holds; /defstop ends it
+/battlegroup (/bg) - battle group options
+/relics and /realm show the state of the war.
+
+
+{Commands}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+[Chat Commands]
+[Grouping Commands]
+[Guild Commands]
+[Character Commands]
+[Travel Commands]
+[House Commands]
+[Games and Pastimes]
+[Bot Commands]
+[Emotes]
+
+/cmdhelp lists everything the server accepts.
+
+
+{Chat Commands}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+/say (/s) - people near you
+/yell (/y) - a wider area
+/whisper - your target, close by
+/send <name> (/tell, /t) - a private message
+/group (/g) - your group
+/guild (/gu) - your guild; /o officers, /as alliance
+/broadcast (/b) - your zone
+/region - your region
+/faction - your realm, players and bots
+/trade and /lfg - region trade and group calls
+/chat (/c), /chatgroup (/cg) - chat groups
+/advice, /advisor - help channel
+/friend <name>, /ignore <name>
+/afk, /anonymous, /roleplay on|off
+
+
+{Grouping Commands}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+/invite <name>
+/disband
+/makeleader <name> (/m)
+/lead and /lead bot [name]
+/autosplit
+/groupsort switch <#> <#> - reorder the group
+/allrelease - your dead bots release and come back
+/assist <name>
+/groundassist, /target <name>
+
+See [Finding a Group].
+
+
+{Guild Commands}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+/guild (/gu) <message> - guild chat
+/o - officer chat
+/as - alliance chat
+/gc - guild management commands; /cmdhelp gc lists them
+
+
+{Character Commands}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+/stats, /statsanon
+/played, /rested, /xpstats on|off
+/lastname <name>
+/settitle <number> - choose your title
+/switch 1h|2h|offhand|range <slot> - swap a weapon from your backpack
+/password <old> <new> - change your account password
+/hardcore on - if you die afterwards the character is deleted
+/setwho class|trade
+/helm, /hood, /cloak - show or hide
+/combatstats on|off - detailed combat log
+/cancelstyle
+/backupstyle set|clear
+/range, /checkconcolor - about your target
+/lore - places and bosses of your realm
+/ml - Master Levels
+/mithril - Mithril balance and store
+
+
+{Travel Commands}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+/stables - horse routes of your realm
+/summon and /dismount - your mount
+/boat <option> - boat commands
+/flight - take off or land on a flying mount
+/faceloc x y - turn toward a spot
+
+
+{House Commands}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+/house - information about your house
+/housefriend - invite players to it
+/houseface - point toward a house
+/boot <name> - remove a visitor
+/bank house [1-4] - house vaults
+/rent personal|guild <gold> - pay rent
+/bountyrent - pay rent with bounty points
+/knock
+
+
+{Games and Pastimes}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+/fish - fish facing open water; /fish pole gives a pole, /fish stop ends, /fish spots and /fish go <number> travel
+/duel - duel another player
+/random <number>, /roll
+/shuffle, /deal, /held, /show, /discard - cards
+/vote
+
+
+{Emotes}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+Type the word with a slash, for example /wave.
+
+/angry /bang /beckon /beg /blush /bow /charge /cheer /clap /confuse /cry /curtsey /dance /dismiss /doh /drink /flex /hug /induct /kiss /laugh /lookfar /mememe /military /no /point /ponder /present /raise /rofl /rude /salute /shiver /shrug /slap /slit /smile /stagger /stench /surrender /sweat /taunt /victory /wave /worship /yawn /yes
+/howl /diabolical /brandish /startled /talk /monty /loco /cower
+
+/emote <text> (/em) writes your own.
+/horse <emote> makes your mount act.
+
+
+{Guild Help Interface}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+See [Guild Commands].
+
+
+{Tip 1}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+Welcome. Type /keyboard to see your keys and /help for the help pages. Start with [Start Here].
+
+
+{Tip 2}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+Need company? Type lf healer or lf tank in chat, or see [Finding a Group].
+
+
+{Tip 3}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+If you die, type /release, or wait for a resurrection. See [Death and Binding].
+
+
+{Housing01}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+See [House Commands]. Speak to the housing merchants in your realm's housing zone.
+
+
+{Housing02}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+See [House Commands]. Speak to the housing merchants in your realm's housing zone.
+
+
+{Housing03}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+See [House Commands]. Speak to the housing merchants in your realm's housing zone.
+
+
+{Housing04}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+See [House Commands]. Speak to the housing merchants in your realm's housing zone.
+
+
+{Housing05}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+See [House Commands]. Speak to the housing merchants in your realm's housing zone.
+
+
+{Housing06}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+See [House Commands]. Speak to the housing merchants in your realm's housing zone.
+
+
+{Housing07}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+See [House Commands]. Speak to the housing merchants in your realm's housing zone.
+
+
+{Housing08}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+See [House Commands]. Speak to the housing merchants in your realm's housing zone.
+
+
+{Housing09}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+See [House Commands]. Speak to the housing merchants in your realm's housing zone.
+
+
+{Housing10}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+See [House Commands]. Speak to the housing merchants in your realm's housing zone.
+
+
+{Housing11}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+See [House Commands]. Speak to the housing merchants in your realm's housing zone.
+
+
+{Housing12}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+See [House Commands]. Speak to the housing merchants in your realm's housing zone.
+
+
+{Housing13}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+See [House Commands]. Speak to the housing merchants in your realm's housing zone.
+
+
+{Housing14}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+See [House Commands]. Speak to the housing merchants in your realm's housing zone.
+
+
+{Housing15}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+See [House Commands]. Speak to the housing merchants in your realm's housing zone.
+
+
+{Housing16}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+See [House Commands]. Speak to the housing merchants in your realm's housing zone.
+
+
+{Classes and Specs}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+Two ways to choose what a bot does.
+
+In your group, say <name> spec heal, <name> spec tank or <name> spec dps. The bot changes its build, weapons and job while out of combat.
+
+To call a free bot with a certain build, say lf <build> <class>, such as lf smite cleric or lf supp spiritmaster.
+
+[Albion Classes]
+[Midgard Classes]
+[Hibernia Classes]
+
+
+{Albion Classes}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+Armsman - in group: spec tank, dps. To call one: lf shield armsman, lf two armsman.
+Cabalist - in group: spec dps. To call one: lf matter cabalist, lf body cabalist, lf spirit cabalist.
+Cleric - in group: spec heal, dps. To call one: lf rejuv cleric, lf enhance cleric, lf smite cleric.
+Friar - in group: spec heal, dps. To call one: lf rejuv friar, lf enhance friar, lf staff friar.
+Heretic - in group: spec heal, dps. To call one: lf enhance heretic, lf rejuv heretic.
+Infiltrator - in group: spec dps.
+Mercenary - in group: spec tank, dps. To call one: lf dual mercenary, lf shield mercenary.
+Minstrel - in group: spec dps.
+Necromancer - in group: spec dps. To call one: lf deathsight necromancer, lf painworking necromancer, lf servant necromancer.
+Paladin - in group: spec tank, dps. To call one: lf shield paladin, lf two paladin.
+Reaver - in group: spec tank, dps. To call one: lf soulrending reaver.
+Scout - in group: spec dps.
+Sorcerer - in group: spec dps. To call one: lf matter sorcerer, lf body sorcerer, lf mind sorcerer.
+Theurgist - in group: spec dps. To call one: lf earth theurgist, lf ice theurgist, lf air theurgist.
+Wizard - in group: spec dps. To call one: lf earth wizard, lf ice wizard, lf fire wizard.
+Mauler - in group: spec dps. To call one: lf two mauler, lf dual mauler.
+Death Knight - in group: spec dps. To call one: lf deathsight death knight, lf painworking death knight, lf servant death knight.
+Sovereign - in group: spec tank, dps. To call one: lf shield sovereign, lf two sovereign.
+
+
+{Midgard Classes}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+Berserker - in group: spec tank, dps.
+Bonedancer - in group: spec dps. To call one: lf dark bonedancer, lf supp bonedancer, lf army bonedancer.
+Healer - in group: spec heal. To call one: lf mend healer, lf aug healer, lf pac healer.
+Hunter - in group: spec dps. To call one: lf spear hunter.
+Runemaster - in group: spec dps. To call one: lf dark runemaster, lf supp runemaster, lf rune runemaster.
+Savage - in group: spec tank, dps. To call one: lf two savage, lf dual savage.
+Shadowblade - in group: spec dps. To call one: lf left shadowblade, lf two shadowblade.
+Shaman - in group: spec heal, dps. To call one: lf mend shaman, lf aug shaman, lf subt shaman.
+Skald - in group: spec dps. To call one: lf shield skald, lf two skald.
+Spiritmaster - in group: spec dps. To call one: lf dark spiritmaster, lf supp spiritmaster, lf summ spiritmaster.
+Thane - in group: spec tank, dps. To call one: lf shield thane, lf two thane.
+Valkyrie - in group: spec tank, dps. To call one: lf shield valkyrie, lf two valkyrie.
+Warlock - in group: spec dps. To call one: lf cursing warlock, lf hexing warlock, lf witchcraft warlock.
+Warrior - in group: spec tank, dps. To call one: lf shield warrior, lf two warrior.
+Mauler - in group: spec dps. To call one: lf two mauler, lf dual mauler.
+Stormforged - in group: spec tank, dps. To call one: lf shield stormforged, lf two stormforged.
+
+
+{Hibernia Classes}
+
+[Start Here]    [Bots]    [Commands]    [Emotes]    [Help]
+
+
+Animist - in group: spec dps. To call one: lf arboreal animist, lf creeping animist, lf verdant animist.
+Bainshee - in group: spec dps. To call one: lf shriek bainshee, lf wail bainshee, lf guard bainshee.
+Bard - in group: spec heal, dps. To call one: lf regrowth bard.
+Blademaster - in group: spec tank, dps. To call one: lf dual blademaster, lf shield blademaster.
+Champion - in group: spec tank, dps. To call one: lf shield champion, lf two champion.
+Druid - in group: spec heal, dps. To call one: lf regrowth druid, lf nurture druid, lf nature druid.
+Eldritch - in group: spec dps. To call one: lf light eldritch, lf mana eldritch, lf void eldritch.
+Enchanter - in group: spec dps. To call one: lf light enchanter, lf mana enchanter, lf enchantment enchanter.
+Hero - in group: spec tank, dps. To call one: lf shield hero, lf two hero.
+Mentalist - in group: spec dps. To call one: lf light mentalist, lf mana mentalist, lf mentalist menta.
+Nightshade - in group: spec dps.
+Ranger - in group: spec dps.
+Valewalker - in group: spec tank, dps.
+Vampiir - in group: spec dps.
+Warden - in group: spec heal, dps. To call one: lf regrowth warden, lf nurture warden, lf battle warden.
+Mauler - in group: spec dps. To call one: lf two mauler, lf dual mauler.
+Sovereign - in group: spec tank, dps. To call one: lf shield sovereign, lf two sovereign.
+
+

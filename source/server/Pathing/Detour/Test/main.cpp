@@ -84,7 +84,7 @@ int main(int ac, char const *const *av)
     }
 
     std::cout << "Load nav mesh zone078.nav: ";
-    if (!LoadNavMesh("zone078.nav", &navMesh))
+    if (!LoadNavMeshStreaming("zone078.nav", &navMesh))
     {
         std::cout << "KO" << std::endl;
         return 1;

@@ -244,7 +244,7 @@ namespace DOL.GS
                     if (actor is GameNPC npc)
                         AddCampMonster(npc, region, monsters, aggressors);
                 }
-                // daoc-divided-linux: monsters of lazy_region_mobs areas that nobody is near are not in the world: each such area is created once for a moment,
+                // daoc-divided-linux: monsters of sleeping areas that nobody is near are not in the world: each such area is created once for a moment,
                 // read the same way, and its result kept (a few hundred bytes a monster instead of 10 KB), so camps in sleeping areas still exist for bots.
                 if (region.LazyCells is { } lazy)
                     foreach (object captured in lazy.CaptureSleeping(CampMonstersOf(region), 0))

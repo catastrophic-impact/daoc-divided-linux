@@ -34,68 +34,6 @@ static inline void BoxAround(const float* c, const float* ext, float* mn, float*
 }
 #define NAV_STREAM_GUARD(query, mn, mx, pad) NavStreamGuard _navGuard((query)->getAttachedNavMesh(), (mn), (mx), (pad))
 
-// missing from Detour?
-struct dtNavMeshSetHeader
-{
-	std::int32_t magic;
-	std::int32_t version;
-	std::int32_t numTiles;
-	dtNavMeshParams params;
-};
-
-struct dtNavMeshTileHeader
-{
-	dtTileRef ref;
-	std::int32_t size;
-};
-
-DLLEXPORT bool LoadNavMesh(char const *file, dtNavMesh **const mesh)
-{
-	// load the file
-	auto fp = std::fopen(file, "rb");
-	if (!fp)
-		return false;
-
-	// scope for fp closing
-	{
-		auto _fpRAII = RAII([=]
-							{ std::fclose(fp); });
-
-		dtNavMeshSetHeader header;
-		fread(&header, sizeof(header), 1, fp);
-
-		if (header.magic != 0x4d534554 || header.version != 1)
-			return false;
-
-		// init mesh and query
-		*mesh = dtAllocNavMesh();
-		auto status = (*mesh)->init(&header.params);
-		if (dtStatusFailed(status))
-		{
-			dtFreeNavMesh(*mesh);
-			*mesh = nullptr;
-			return false;
-		}
-		if (header.numTiles > 0)
-		{
-			auto tileIdx = 0;
-			while (tileIdx < header.numTiles)
-			{
-				dtNavMeshTileHeader tileHeader;
-				fread(&tileHeader, sizeof(tileHeader), 1, fp);
-				void *data;
-				if (tileHeader.ref == 0 || tileHeader.size == 0 || (data = dtAlloc(tileHeader.size, DT_ALLOC_PERM)) == 0)
-					break;
-				memset(data, 0, tileHeader.size);
-				fread(data, tileHeader.size, 1, fp);
-				(*mesh)->addTile((unsigned char *)data, tileHeader.size, 1, tileHeader.ref, nullptr);
-				tileIdx += 1;
-			}
-		}
-	}
-	return true;
-}
-
 DLLEXPORT bool FreeNavMesh(dtNavMesh *meshPtr)
 {
 	if (meshPtr)

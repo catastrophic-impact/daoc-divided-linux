@@ -4,7 +4,7 @@ using System.IO;
 namespace DOL.GS
 {
     /// <summary>
-    /// Structural check of a Detour MSET navmesh file before the native loader (DetourInterface.cpp LoadNavMesh) reads it.
+    /// Structural check of a Detour MSET navmesh file before the native loader (NavStream.cpp LoadNavMeshStreaming) reads it.
     /// That loader ignores short reads and addTile failures, so a truncated or damaged file becomes tiles of zeroed data
     /// that crash Detour (0xC0000005) only when a path search reaches them (DR-376: one sandbox died 26 s after boot in
     /// PathStraight). Layout: header {int magic 'MSET', int version 1, int numTiles, dtNavMeshParams 28 bytes} = 40 bytes;

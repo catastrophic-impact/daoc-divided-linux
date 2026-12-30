@@ -7,14 +7,6 @@ namespace DOL.UnitTests.Gameserver
     public class UT_LazyRegionMobs
     {
         [Test]
-        public void Parse_ReadsRegionIdsAndIgnoresJunk()
-        {
-            var set = LazyRegionMobs.Parse(" 73;30, x ;;130 ");
-            Assert.That(set, Is.EquivalentTo(new[] { 73, 30, 130 }));
-            Assert.That(LazyRegionMobs.Parse(null), Is.Empty);
-        }
-
-        [Test]
         public void IsEligible_OnlyPlainMonsters()
         {
             const string plain = "DOL.GS.GameNPC";
