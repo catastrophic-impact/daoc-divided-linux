@@ -26,6 +26,7 @@ namespace DOL.GS.Spells
 			//Nearsight Immunity check
 			if (target.HasAbility(Abilities.NSImmunity) || RealmAbilities.ModernRr5.IsNearsightImmune(target))
 			{
+				BotCcMemory.Refused(Caster, target, Spell); // daoc-divided-linux
 				MessageToCaster("Your target can't be nearsighted!", eChatType.CT_SpellResisted);
 				SendEffectAnimation(target, 0, false, 0);
 				return;
@@ -39,6 +40,7 @@ namespace DOL.GS.Spells
 			}
 			if (EffectListService.GetEffectOnTarget(target, eEffect.NearsightImmunity) != null)
 			{
+				BotCcMemory.Refused(Caster, target, Spell); // daoc-divided-linux
 				MessageToCaster("Your target is immune to this effect!", eChatType.CT_SpellResisted);
 				SendEffectAnimation(target, 0, false, 0);
 				

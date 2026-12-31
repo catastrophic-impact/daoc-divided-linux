@@ -69,7 +69,7 @@ namespace DOL.GS
 
         public static bool MayHide(GameBot bot)
         {
-            if (!bot.IsAlive || InOwnFight(bot) || bot.IsCasting || bot.castingComponent?.HasPendingSkillRequests == true ||
+            if (!bot.IsAlive || InOwnFight(bot) || bot.IsCasting || bot.HasCastWaiting() ||
                 GameRelic.IsPlayerCarryingRelic(bot) ||
                 bot.IsMezzed || bot.IsStunned)
                 return false;

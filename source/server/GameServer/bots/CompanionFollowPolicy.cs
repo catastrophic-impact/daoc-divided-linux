@@ -206,7 +206,7 @@ namespace DOL.GS
                 GameRelic.IsPlayerCarryingRelic(bot) || GameRelic.IsPlayerCarryingRelic(bot.PlayerGroupLeader) ||
                 bot.effectListComponent?.ContainsEffectForEffectType(eEffect.MovementSpeedDebuff) == true ||
                 bot.BuffBonusMultCategory1.Get((int)eProperty.MaxSpeed) < 1 ||
-                (bot.IsCasting || bot.castingComponent?.HasPendingSkillRequests == true) && !BotSongTwistPolicy.HasMobileSongCast(bot))
+                (bot.IsCasting || bot.HasCastWaiting()) && !BotSongTwistPolicy.HasMobileSongCast(bot))
                 return normal;
             return (short)CalculateSpeed(normal, bot.PlayerGroupLeader.MaxSpeed,
                 Vector3.Distance(new(bot.X, bot.Y, bot.Z), state.FormationPoint));

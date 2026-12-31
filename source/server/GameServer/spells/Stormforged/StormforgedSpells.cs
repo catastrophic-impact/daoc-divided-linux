@@ -31,7 +31,8 @@ namespace DOL.GS.Spells
             int dealt = Math.Min(healthBefore, Math.Max(0, attack.Damage + attack.CriticalDamage));
             if (dealt > 0 && Caster.IsAlive)
             {
-                Caster.ChangeHealth(Caster, eHealthChangeType.Spell, StormforgedRules.RestorePerHit(dealt, Spell.LifeDrainReturn));
+                Caster.ChangeHealth(Caster, eHealthChangeType.Spell, StormforgedRules.RestorePerHit(dealt,
+                    LifetapRules.ReturnPercent(Caster, target, SpellLine, Spell.LifeDrainReturn)));
                 Caster.ChangeMana(Caster, eManaChangeType.Spell, StormforgedRules.RestorePerHit(dealt, (int)Spell.Value));
                 Caster.ChangeEndurance(Caster, eEnduranceChangeType.Spell, StormforgedRules.RestorePerHit(dealt, (int)Spell.Value));
             }

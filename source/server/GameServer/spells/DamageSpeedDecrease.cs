@@ -41,7 +41,7 @@ namespace DOL.GS.Spells
 			if(ad == null) return;
 			if(!m_caster.IsAlive) return;
 
-			int heal = (ad.Damage + ad.CriticalDamage) * m_spell.LifeDrainReturn/100;
+			int heal = (ad.Damage + ad.CriticalDamage) * LifetapRules.ReturnPercent(m_caster, ad.Target, m_spellLine, m_spell.LifeDrainReturn)/100;
 			if (m_caster.IsDiseased)
 			{
 				MessageToCaster("You are diseased!", eChatType.CT_SpellResisted);

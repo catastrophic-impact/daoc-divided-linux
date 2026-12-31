@@ -3383,6 +3383,10 @@ namespace DOL.GS
                 return false;
             }
 
+            // daoc-divided-linux: one thing at a time; asking again for the spell being hesitated over is already accepted.
+            if (CurrentHesitation is { } waiting)
+                return waiting.Spell.ID == spell?.ID && waiting.Target == TargetObject;
+
             if (spell == null || !CanAffordConcentration(spell) || Mana < BotSpellPower.Cost(this, spell, line) ||
                 castingComponent.HasPendingSkillRequests ||
                 BotSpellPower.IsOffensiveCaster(this) && castingComponent.IsCasting && !castingComponent.IsFocusChanneling)
@@ -3415,6 +3419,13 @@ namespace DOL.GS
             // a seated bot stands to cast, as a player does (a song keeps the rest; it sits again after)
             if (_seatedForClients)
                 SetSeatedForClients(false);
+            if (spellCastingAbilityHandler == null && TryHesitate(spell, line, checkLos))
+                return true;
+            return StartCast(spell, line, spellCastingAbilityHandler, checkLos);
+        }
+
+        private bool StartCast(Spell spell, SpellLine line, ISpellCastingAbilityHandler spellCastingAbilityHandler, bool checkLos)
+        {
             bool started = base.CastSpell(spell, line, spellCastingAbilityHandler, checkLos);
             CabalistRestDiagnostics.Attempt(this, spell, started);
             if (started)

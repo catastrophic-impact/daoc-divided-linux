@@ -45,10 +45,11 @@ namespace DOL.GS.RealmAbilities
 		public override void Execute(GameLiving living)
 		{
 			if (CheckPreconditions(living, DEAD | SITTING | MEZZED | STUNNED)) return;
-			GamePlayer caster = living as GamePlayer;
-
-			if (caster == null)
+			// Gamebots press it too (BotRealmAbilities).
+			if (living is not (GamePlayer or GameBot))
 				return;
+
+			GameLiving caster = living;
 
 			EffectListService.TryCancelFirstEffectOfTypeOnTarget(caster, eEffect.MasteryOfConcentration);
 

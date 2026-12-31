@@ -25,7 +25,7 @@ namespace DOL.AI.Brain
                 !BardBotCrowdControlPolicy.HasGroupForPveAdd(group?.MemberCount) ||
                 shaman.CanCastCrowdControlSpells != true ||
                 shaman.IsIncapacitated || shaman.IsCasting ||
-                shaman.castingComponent?.HasPendingSkillRequests == true)
+                shaman.HasCastWaiting())
                 return false;
 
             GameLiving[] members = group.GetMembersInTheGroup()

@@ -22,7 +22,7 @@ public partial class BotBrain
     private bool PartyMezTarget(GameLiving target, GameLiving focus, long now) =>
         target is IGamePlayer && target != focus && !target.IsStealthed && !PlayerGroupOrders.HeldNow(target) &&
         RvrPartyTactics.HasSeen(BotBody, target, now) && BotSiegeRuntime.LegalEnemy(Body, target) &&
-        !BotCasterSurvival.Immune(target, BotCasterSurvival.ControlKind.Mez) &&
+        !BotCasterSurvival.Immune(Body, target, BotCasterSurvival.ControlKind.Mez) &&
         !target.HasAbility(Abilities.CCImmunity) && !target.HasAbility(Abilities.MezzImmunity) &&
         // The native MesmerizeSpellHandler rejects an enraged NPC, which includes GameBot.
         (target is not GameNPC || target.HealthPercent >= 75) &&

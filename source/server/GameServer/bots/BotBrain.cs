@@ -1107,7 +1107,7 @@ namespace DOL.AI.Brain
             bool companionActing = bot?.IsTemporaryGroupHelper == true &&
                 ((bot.IsMoving && !CanSettleForCompanionRest(bot, leader)) || bot.InCombat || bot.IsAttacking || HasAggro ||
                  ActiveOrderedPullTarget != null ||
-                 (bot.IsCasting || bot.castingComponent?.HasPendingSkillRequests == true) &&
+                 (bot.IsCasting || bot.HasCastWaiting()) &&
                  !BotSongTwistPolicy.HasMobileSongCast(bot));
             if (companionActing)
                 _temporaryCompanionLastActionTick = GameLoop.GameLoopTime;
@@ -2284,7 +2284,7 @@ namespace DOL.AI.Brain
                 return false;
             if (bot == null || !bot.IsAlive || bot.IsOnStableMasterRoute || bot.InCombat || HasAggro ||
                 bot.IsAttacking || bot.IsCasting || bot.IsStunned || bot.IsMezzed || bot.IsSilenced ||
-                bot.castingComponent?.HasPendingSkillRequests == true ||
+                bot.HasCastWaiting() ||
                 GameLoop.GameLoopTime < _nextMaintenanceBuffTick)
                 return false;
 
@@ -2472,7 +2472,7 @@ namespace DOL.AI.Brain
             if (now < _nextSelfBladeturnTick || bot.IsOnStableMasterRoute ||
                 CompanionFollowPolicy.WaitingForLeaderToStop(bot) || EpicEncounterTactics.NoBladeturnHere(bot) ||
                 !SelfBladeturnSafe(true, HasAggro, bot.IsAttacking,
-                    bot.IsCasting || bot.castingComponent?.HasPendingSkillRequests == true,
+                    bot.IsCasting || bot.HasCastWaiting(),
                     bot.IsStunned || bot.IsMezzed || bot.IsSilenced,
                     now - bot.LastAttackedByEnemyTick))
                 return false;
@@ -3849,7 +3849,7 @@ namespace DOL.AI.Brain
                 {
                     // An instant taunt (a Paladin's Provoke) keeps the swing going, like any instant (issue #126).
                     if (!BotHybridMeleePolicy.ContinueMeleeAfterInstant(!PrefersCurrentSpellRange(), true, Body.IsCasting,
-                            Body.castingComponent?.SpellHandler?.Spell, Body.castingComponent?.HasPendingSkillRequests == true,
+                            Body.castingComponent?.SpellHandler?.Spell, Body.HasCastWaiting(),
                             PendingSpellOrNull()))
                     {
                         Body.StopAttack();
@@ -3870,10 +3870,10 @@ namespace DOL.AI.Brain
                         Body.ActiveWeaponSlot,
                         Body.rangeAttackComponent.RangedAttackState);
                 bool spellAction = !bowCycleOwnsAction && CheckSpells(eCheckSpellType.Offensive);
-                bool hasPendingSpell = Body.castingComponent?.HasPendingSkillRequests == true;
+                bool hasPendingSpell = Body.HasCastWaiting();
                 Spell pendingSpell = null;
                 if (hasPendingSpell)
-                    Body.castingComponent.TryPeekPendingSpell(out pendingSpell);
+                    pendingSpell = PendingSpellOrNull();
                 bool continueSavageMelee = SavageBotCombatPolicy.ContinueMeleeAfterSpell(
                     (eCharacterClass)BotBody.CharacterClass.ID,
                     spellAction,
@@ -3884,7 +3884,7 @@ namespace DOL.AI.Brain
                 bool preserveRangedDraw = BotRangedCombat.PreserveDrawAfterInstantSpell(
                     spellAction,
                     Body.IsCasting,
-                    Body.castingComponent?.HasPendingSkillRequests == true,
+                    Body.HasCastWaiting(),
                     Body.ActiveWeaponSlot,
                     Body.rangeAttackComponent?.RangedAttackState ?? eRangedAttackState.None);
                 bool continueMinstrelMelee = MinstrelBotCombatPolicy.ContinueAfterInstantDamage(
@@ -4485,11 +4485,11 @@ namespace DOL.AI.Brain
             if (CompanionFollowPolicy.SendsDruidPet(BotBody))
                 TryCommandCompanionDruidPet(CalculateNextAttackTarget());
             HoldSupportCombat();
-            if (!CheckHeals() && !TryPvpCrowdControl() && !TryPveAddControl() && !TryGroupCelerity())
+            if (!CheckHeals() && !TryPvpCrowdControl() && !TryPvpNearsight() && !TryPveAddControl() && !TryGroupCelerity())
                 CheckSpells(eCheckSpellType.Defensive);
             if (BotBody.IsPlayerLedGroup)
             {
-                if (!Body.IsCasting && Body.castingComponent?.HasPendingSkillRequests != true)
+                if (!Body.IsCasting && !Body.HasCastWaiting())
                     FollowFormation();
                 else
                     FollowDuringMobileSong();
@@ -4535,7 +4535,7 @@ namespace DOL.AI.Brain
                 FSM.GetCurrentState()?.StateType != eFSMStateType.FOLLOW ||
                 AssistedPlayer is not { IsAlive: true, IsMoving: true } leader ||
                 leader.CurrentRegion != bot.CurrentRegion ||
-                (bot.IsCasting || bot.castingComponent?.HasPendingSkillRequests == true) &&
+                (bot.IsCasting || bot.HasCastWaiting()) &&
                     !BotSongTwistPolicy.HasMobileSongCast(bot))
                 return;
 
@@ -4630,9 +4630,9 @@ namespace DOL.AI.Brain
         private Spell PendingSpellOrNull()
         {
             Spell pending = null;
-            if (Body.castingComponent?.HasPendingSkillRequests == true)
+            if (Body.HasCastWaiting())
                 Body.castingComponent.TryPeekPendingSpell(out pending);
-            return pending;
+            return pending ?? (Body as GameBot)?.HesitatingCast;
         }
 
         private bool TryPriorityTaunt(GameLiving target)
@@ -4707,7 +4707,7 @@ namespace DOL.AI.Brain
                     {
                         case Abilities.Berserk:
                         {
-                            if (Body.TargetObject is GameLiving target)
+                            if (Body.TargetObject is GameLiving target && BotBody.ReadyToUse(ab.KeyName))
                             {
                                 if (Body.IsWithinRadius(Body.TargetObject, Body.MeleeAttackRange) &&
                                     GameServer.ServerRules.IsAllowedToAttack(Body, target, true))
@@ -4727,7 +4727,7 @@ namespace DOL.AI.Brain
 
                         case Abilities.Stag:
                         {
-                            if (Body.TargetObject is GameLiving target &&
+                            if (Body.TargetObject is GameLiving target && BotBody.ReadyToUse(ab.KeyName) &&
                                 EffectListService.GetAbilityEffectOnTarget(Body, eEffect.Stag) == null)
                             {
                                 if (Body.IsWithinRadius(Body.TargetObject, Body.MeleeAttackRange) &&
@@ -4823,7 +4823,7 @@ namespace DOL.AI.Brain
             // select/interrupt their own spell. Treat an active cast as the
             // completed decision for this pulse and wait for the native cast
             // pipeline to finish.
-            if (Body.IsCasting || Body.castingComponent?.HasPendingSkillRequests == true)
+            if (Body.IsCasting || Body.HasCastWaiting())
                 return true;
 
             // Necromancer commands finish on the shade first, then the servant
@@ -4860,6 +4860,7 @@ namespace DOL.AI.Brain
                 // df-bosses L2 (True 1.65): from where the target takes no damage, no attack spell: the caller walks in to range
                 if (BeyondTargetDamageRange()) return false;
                 if (TryPvpCrowdControl()) return true;
+                if (TryPvpNearsight()) return true;
                 if (TryBardPveAddMez()) return true;
                 if (TryPveAddControl()) return true;
                 if (TryGroupCelerity()) return true;
@@ -5963,7 +5964,7 @@ namespace DOL.AI.Brain
 
             bool HasImmunityEffect(eEffect immunityEffect)
             {
-                return immunityEffect is not eEffect.Unknown && EffectListService.GetEffectOnTarget(target, immunityEffect) != null;
+                return BotCcMemory.Immune(Body, target, immunityEffect); // daoc-divided-linux
             }
         }
 
@@ -6270,6 +6271,8 @@ namespace DOL.AI.Brain
 
             if (AlreadyCheckedHeals || Body.IsStunned || Body.IsMezzed || Body.IsSilenced)
                 return false;
+            if (BotBody.HesitatingCast != null)
+                return true;
 
             // SortSpells stores CureMezz separately. A player-led Minstrel can cure without knowing a health heal.
             bool canHealOrCure = Body.CanCastHealSpells ||

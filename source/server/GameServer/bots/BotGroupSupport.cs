@@ -419,7 +419,8 @@ namespace DOL.GS
                 long now = GameLoop.GameLoopTime;
                 foreach (var entry in state.Heals.ToArray())
                     if (entry.Value.Expires <= now || !entry.Key.IsAlive || !ReferenceEquals(AutonomousRealmRaid.SupportScope(entry.Key), scope) ||
-                        now - entry.Value.Started > 500 && entry.Key.castingComponent.SpellHandler?.Spell != entry.Value.Spell)
+                        now - entry.Value.Started > 500 && entry.Key.castingComponent.SpellHandler?.Spell != entry.Value.Spell &&
+                        entry.Key.HesitatingCast != entry.Value.Spell)
                         state.Heals.Remove(entry.Key);
                 state.Heals.Remove(bot);
                 GameLiving best = null;

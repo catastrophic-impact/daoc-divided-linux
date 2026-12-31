@@ -113,7 +113,7 @@ namespace DOL.AI.Brain
             // Settled: hitting this target, standing at its stick distance, neither of them walking.
             if (bot == null || target is not GameNPC monster || !bot.IsAutonomousWorldBot || bot.IsTemporaryGroupHelper ||
                 bot.IsPlayerLedGroup || !bot.IsAttacking || bot.TargetObject != target || bot.IsMoving || monster.IsMoving ||
-                bot.IsCasting || bot.castingComponent?.HasPendingSkillRequests == true || bot.IsCrowdControlled ||
+                bot.IsCasting || bot.HasCastWaiting() || bot.IsCrowdControlled ||
                 bot.MaxSpeed <= 0 || bot.IsStealthed || bot.ActiveWeaponSlot == eActiveWeaponSlot.Distance ||
                 _flankTarget != null || bot.IsTurningDisabled ||
                 !bot.IsWithinRadius(target, bot.movementComponent.MinFollowDistance + BotCombatMovement.SettledSlack))
@@ -194,7 +194,7 @@ namespace DOL.AI.Brain
             using var aiProfile = AiProfile.Scope(AiSystem.CombatMovement); // AI_PROFILE: measures only
             bool pressure = RecentDirectAttacker() is GameLiving attacker && bot.IsWithinRadius(attacker, bot.MeleeAttackRange + 50);
             bool allowed = BotCombatMovement.CasterStepAllowed(CombatMovementAllowed(bot, target), PrefersCurrentSpellRange(),
-                bot.IsCasting, bot.castingComponent?.HasPendingSkillRequests == true, monster.TargetObject == bot, pressure);
+                bot.IsCasting, bot.HasCastWaiting(), monster.TargetObject == bot, pressure);
             _nextCasterStepTick = now + BotCombatMovement.NextCasterStepDelay(Random.Shared.NextDouble());
             _castEndedAt = 0;
             if (!allowed)

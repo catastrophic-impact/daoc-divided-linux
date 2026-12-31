@@ -83,7 +83,7 @@ namespace DOL.GS
         {
             if (bot == null || !bot.IsAlive || bot.IsCrowdControlled || bot.IsAttacking ||
                 bot.Brain is BotBrain { HasAggro: true } ||
-                (bot.IsCasting || bot.castingComponent?.HasPendingSkillRequests == true) &&
+                (bot.IsCasting || bot.HasCastWaiting()) &&
                     !BotSongTwistPolicy.HasMobileSongCast(bot) ||
                 bot.IsOnStableMasterRoute || HasCombat(bot, GameLoop.GameLoopTime)) return true;
             if (bot.Group == null) return false;

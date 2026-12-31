@@ -42,6 +42,9 @@ namespace DOL.GS.ServerProperties
         [ServerProperty("server", "coop_war_zones", "With hybrid_coop_pvp on: where realms fight realm against realm. Comma list of regions (163), region ranges (234-242) and single zones (region:zone, e.g. 1:11 for an Old Frontiers zone); everywhere else is co-op. Default: New Frontiers, battlegrounds, Summoner's Hall 233, Passage of Conflict, Labyrinth, Darkness Falls.", DOL.GS.ServerRules.HybridCoopRules.DefaultWarZones)]
         public static string COOP_WAR_ZONES = DOL.GS.ServerRules.HybridCoopRules.DefaultWarZones;
 
+        [ServerProperty("spells", "pvp_lifetap_return_cap", "Most health, in percent of damage, a lifetap spell returns between players, gamebots and their pets. Necromancers and casters under Mastery of Concentration are not capped. 1000 = no cap.", 25)]
+        public static int PVP_LIFETAP_RETURN_CAP = 25;
+
         [ServerProperty("spells", "spell_damage_pushback", "Damage delays player/gamebot casts instead of interrupting or imposing a casting lockout.", true)]
         public static bool SPELL_DAMAGE_PUSHBACK = true;
 

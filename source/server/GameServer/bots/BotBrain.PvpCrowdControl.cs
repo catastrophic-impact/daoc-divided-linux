@@ -15,7 +15,7 @@ namespace DOL.AI.Brain
         private bool TryPvpCrowdControl()
         {
             if (BotBody?.CanCastCrowdControlSpells != true || Body.IsCasting || Body.IsIncapacitated ||
-                Body.castingComponent?.HasPendingSkillRequests == true || GameLoop.GameLoopTime < _nextPvpControl) return false;
+                Body.HasCastWaiting() || GameLoop.GameLoopTime < _nextPvpControl) return false;
             _nextPvpControl = GameLoop.GameLoopTime + 2000;
             // A live party plan owns the opening turn even when only another caster has a target.
             // Falling through to the independent scan here could mez the party's focus.
@@ -42,7 +42,7 @@ namespace DOL.AI.Brain
                 BotCasterSurvival.ControlKind kind = BotCasterSurvival.KindOf(spell);
                 bool breaksOnDamage = BotPvpCrowdControlPolicy.BreaksOnDamage(kind);
                 // #152: never aim CC at an enemy that is immune to it, and never mez or root an enemy groupmates are hitting.
-                bool Free(GameLiving t) => (kind == BotCasterSurvival.ControlKind.None || !BotCasterSurvival.Immune(t, kind)) &&
+                bool Free(GameLiving t) => (kind == BotCasterSurvival.ControlKind.None || !BotCasterSurvival.Immune(Body, t, kind)) &&
                     !(breaksOnDamage && GroupIsHitting(t));
                 int range = spell.Target==eSpellTarget.SELF || spell.Range<=0 ? spell.Radius : spell.CalculateEffectiveRange(Body);
                 GameLiving[] free = enemies.Where(Free).ToArray();
@@ -87,7 +87,7 @@ namespace DOL.AI.Brain
         // the caster's timer, or casting another visibility ray. Area spells need a separate cluster check.
         internal static bool CanSuggestOpeningMez(GameBot bot, GameLiving target, long now) =>
             bot.CanCastCrowdControlSpells && bot.Brain is BotBrain brain && now >= brain._nextPvpControl &&
-            !bot.IsIncapacitated && !bot.IsSilenced && !bot.IsCasting && bot.castingComponent?.HasPendingSkillRequests != true &&
+            !bot.IsIncapacitated && !bot.IsSilenced && !bot.IsCasting && !bot.HasCastWaiting() &&
             SpellReady(bot, bot.CrowdControlSpells, null, spell =>
                 spell.Target == eSpellTarget.ENEMY && spell.SpellType == eSpellType.Mesmerize && spell.Radius == 0 &&
                 spell.Range > 0 && (spell.CastTime <= 0 || spell.Uninterruptible || !bot.IsBeingInterrupted) &&

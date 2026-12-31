@@ -150,7 +150,7 @@ namespace DOL.AI.Brain
             double toSpot = Vector2.Distance(new(Body.X, Body.Y), new(point.X, point.Y));
             int spellRange = attackTarget != null && PrefersCurrentSpellRange() ? OffensiveApproachRange(attackTarget) : 0;
             double spotToTarget = attackTarget != null ? Vector2.Distance(new(point.X, point.Y), new(attackTarget.X, attackTarget.Y)) : 0;
-            bool casting = Body.IsCasting || Body.castingComponent?.HasPendingSkillRequests == true;
+            bool casting = Body.IsCasting || Body.HasCastWaiting();
             if (!TrialStandOff.WalksToSpot(casting, toSpot, spotToTarget, spellRange))
                 return false;
             // Its target must be in view from the spot too (the boss may have moved since the ring was laid out).

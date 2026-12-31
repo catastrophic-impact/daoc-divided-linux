@@ -25,8 +25,18 @@ namespace DOL.GS
                 _ => ControlKind.None,
             };
         }
-        public static bool Immune(GameLiving target, ControlKind kind)
+        public static bool Immune(GameLiving observer, GameLiving target, ControlKind kind)
         {
+            // daoc-divided-linux: a bot remembers a player's or bot's immunity instead of reading it (BotCcMemory).
+            if (observer is GameBot bot && BotPvpCrowdControl.PlayerLike(target) && target.Realm != bot.Realm)
+                return kind switch
+                {
+                    ControlKind.Stun => BotCcMemory.Remembers(bot, target, eEffect.StunImmunity),
+                    ControlKind.Mez => BotCcMemory.Remembers(bot, target, eEffect.MezImmunity),
+                    ControlKind.Root or ControlKind.Snare => BotCcMemory.Remembers(bot, target, eEffect.SnareImmunity),
+                    _ => true,
+                };
+
             EffectListComponent effects = target?.effectListComponent;
             if (effects == null)
                 return false;

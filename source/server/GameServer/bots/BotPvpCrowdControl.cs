@@ -44,7 +44,7 @@ namespace DOL.GS
                     (claim.OpeningParty == null ? caster == bot : caster == attacker)) return false;
                 // #151: a claim that cannot land no longer freezes the group. It ends when the target is
                 // immune to that control, or when the claiming cast is no longer running.
-                if (claim.Kind != BotCasterSurvival.ControlKind.None && BotCasterSurvival.Immune(target, claim.Kind) ||
+                if (claim.Kind != BotCasterSurvival.ControlKind.None && BotCasterSurvival.Immune(attacker, target, claim.Kind) ||
                     !ClaimCastAlive(claim, caster))
                 {
                     claim.Until = 0;
@@ -65,7 +65,8 @@ namespace DOL.GS
         {
             long now = GameLoop.GameLoopTime;
             if (now - claim.Start < ClaimStartGraceMilliseconds) return true;
-            int? casting = caster.castingComponent is { IsCasting: true } component ? component.SpellHandler?.Spell?.ID : null;
+            int? casting = caster.HesitatingCast?.ID ??
+                (caster.castingComponent is { IsCasting: true } component ? component.SpellHandler?.Spell?.ID : null);
             return ClaimCastAlive(claim.Start, claim.SpellId, now, casting);
         }
 

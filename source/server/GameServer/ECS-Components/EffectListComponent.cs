@@ -515,7 +515,10 @@ namespace DOL.GS
                         try
                         {
                             if (start)
+                            {
                                 effect.OnStartEffect();
+                                BotCcMemory.Landed(effect); // daoc-divided-linux
+                            }
 
                             // An effect ended before this callback ran was already taken out of the store, and its stop callback is
                             // queued behind this one. Adding it here left it ticking forever: 30 million such effects (mostly
@@ -937,6 +940,7 @@ namespace DOL.GS
                     if (stop && !effect.IsBeingReplaced)
                     {
                         effect.TryApplyImmunity();
+                        BotCcMemory.Ended(effect); // daoc-divided-linux
                         component.TryEnableBestEffectOfSameType(effect);
                     }
                 }

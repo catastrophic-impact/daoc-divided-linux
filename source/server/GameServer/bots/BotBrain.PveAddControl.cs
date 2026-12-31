@@ -41,7 +41,7 @@ namespace DOL.AI.Brain
             long now = GameLoop.GameLoopTime;
             if (bot?.CharacterClass == null || bot.CharacterClass.ID == (int)eCharacterClass.Bard || group == null ||
                 group.MemberCount < 2 || bot.IsIncapacitated || bot.IsCasting && !IsChannellingPetShield ||
-                bot.castingComponent?.HasPendingSkillRequests == true || now < _nextPveAddControlLook ||
+                bot.HasCastWaiting() || now < _nextPveAddControlLook ||
                 BotPartyRoles.IsHealingClass((eCharacterClass)bot.CharacterClass.ID) && bot.ManaPercent < HealerControlPowerPercent)
                 return false;
             _nextPveAddControlLook = now + 1_000;
@@ -163,7 +163,7 @@ namespace DOL.AI.Brain
         {
             GameBot bot = BotBody;
             if (bot == null || target is not { IsAlive: true } || EpicEncounterTactics.HoldRank(spell) < 0 || spell.Level > bot.Level ||
-                bot.IsIncapacitated || bot.IsCasting || bot.castingComponent?.HasPendingSkillRequests == true ||
+                bot.IsIncapacitated || bot.IsCasting || bot.HasCastWaiting() ||
                 bot.GetSkillDisabledDuration(spell) > 0 || bot.Mana < bot.PowerCost(spell) ||
                 spell.CastTime > 0 && !spell.Uninterruptible && bot.IsBeingInterrupted)
                 return false;
@@ -207,7 +207,7 @@ namespace DOL.AI.Brain
             GameBot bot = BotBody;
             long now = GameLoop.GameLoopTime;
             if (bot?.Group == null || bot.IsIncapacitated || bot.IsCasting || bot.IsBeingInterrupted ||
-                bot.castingComponent?.HasPendingSkillRequests == true || now < _nextCelerityLook ||
+                bot.HasCastWaiting() || now < _nextCelerityLook ||
                 bot.ManaPercent < HealerCelerityPowerPercent)
                 return false;
             _nextCelerityLook = now + 1_000;

@@ -68,7 +68,7 @@ namespace DOL.AI.Brain
         private bool TryStartPetFocusShield(bool nothingElseToCast)
         {
             ObservePetShieldChannel();
-            if (BotBody?.CharacterClass == null || Body.IsCasting || Body.castingComponent?.HasPendingSkillRequests == true)
+            if (BotBody?.CharacterClass == null || Body.IsCasting || Body.HasCastWaiting())
                 return false;
             Spell shield = BestPetFocusShield();
             if (shield == null || !PetTanking(out GameNPC pet, out GameLiving target))

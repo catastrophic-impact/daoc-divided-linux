@@ -64,6 +64,10 @@ properties (Options tab or `./daoc-admin options`). **†** marks changes not ye
 
 | Change | What you gain | What it costs |
 |---|---|---|
+| Lifetaps and Stormforged strikes capped at 25% health return in PvP † (`pvp_lifetap_return_cap`) | Lifetap casters can be worn down | Their spell descriptions still show the full percentage |
+| Bots sometimes **hesitate in PvP** before a spell or ability (20%, up to 1 s; 40%, 0.5-1.5 s under attack) † | time to react, and no instant answer to everything | enemy and friendly bots alike heal and cure later at times |
+| Bots **remember crowd control** instead of knowing immunity, and aim Nearsight at casters and archers † | they can be caught out as players are | a wasted cast now and then, on both sides |
+| Tanks defend against enemy players and bots † | Guard and Intercept work against a melee train, not only monsters | Kills on a guarded target are slower |
 | **You lead**: accepting a bot's group invite makes you the leader and the bots follow (`/lead bot` hands it back) † | you decide where to go | the bots no longer pick the camp for you |
 | **"pull"** (or `/pull`): ranged members shoot the monster in while melee wait; with none, one melee body pulls † | a pull brings the monster to the group | ordinary groups only; raids pull as before |
 | **Pets as on live**: Bonedancer commanders hold up to three minions (two from 30, three from 45; 82% of level); healing pets heal the group's pets too, from 75% health † | fuller pet groups that keep each other up | a third minion per Bonedancer is more for the server to run (not measured) |

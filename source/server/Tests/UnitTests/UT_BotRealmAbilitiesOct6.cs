@@ -117,7 +117,7 @@ namespace DOL.UnitTests
 
         [Test]
         public void OnlyActivesBotsCanUseAreBought() =>
-            Assert.That(UsableActives, Is.EquivalentTo(new[] { Purge, PurgeReduced, IgnorePainTank, IgnorePain, SecondWind, FirstAid }));
+            Assert.That(UsableActives, Is.EquivalentTo(new[] { Purge, PurgeReduced, Concentration, IgnorePainTank, IgnorePain, SecondWind, FirstAid }));
 
         // Live access gives every class Mastery of Pain and no class Mastery of Archery, so base classes are named.
         [TestCase(eCharacterClass.Wizard, Archetype.Caster)]

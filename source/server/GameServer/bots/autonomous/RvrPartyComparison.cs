@@ -87,11 +87,12 @@ public static class RvrPartyComparison
             {
                 ref Candidate choice = ref choices[i];
                 if (i == focus || choice.Key == 0 || (choice.Flags & (Traits.Held | Traits.UnderFire)) != 0 ||
-                    eligible[i] is not IGamePlayer || BotCasterSurvival.Immune(eligible[i], BotCasterSurvival.ControlKind.Mez))
+                    eligible[i] is not IGamePlayer)
                     continue;
                 foreach (GameBot ally in allies)
                 {
-                    if (!BotBrain.CanSuggestOpeningMez(ally, eligible[i], now)) continue;
+                    if (BotCasterSurvival.Immune(ally, eligible[i], BotCasterSurvival.ControlKind.Mez) ||
+                        !BotBrain.CanSuggestOpeningMez(ally, eligible[i], now)) continue;
                     choice = choice with { Flags = choice.Flags | Traits.CanControl };
                     break;
                 }

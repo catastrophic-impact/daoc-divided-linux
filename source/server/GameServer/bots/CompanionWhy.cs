@@ -45,6 +45,7 @@ namespace DOL.GS
             ["defensive-pull-hold"] = "is holding still for a defensive pull",
             ["necro-servant-buff"] = "is waiting for its servant to finish a buff",
             ["return-to-leader"] = "is coming back to you (or raising you)",
+            ["returning-from-pull"] = "is running back to you with its pull",
             ["waiting-for-pull"] = "is waiting for the tank to pull before it joins in",
             ["endgame-upgrade"] = "is putting on its endgame gear",
             ["follow-leader-transfer"] = "is catching up with you after you changed zone",

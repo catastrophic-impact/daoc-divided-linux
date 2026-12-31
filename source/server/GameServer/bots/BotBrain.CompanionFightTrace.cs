@@ -26,7 +26,7 @@ namespace DOL.AI.Brain
                       $"target=\"{target?.Name}\" targetDist={(target != null ? Body.GetDistanceTo(target) : -1)} " +
                       $"leaderTarget=\"{leaderTarget?.Name}\" leaderTargetDist={(leaderTarget != null ? Body.GetDistanceTo(leaderTarget) : -1)} " +
                       $"leaderDist={Body.GetDistanceTo(leader)} casting=\"{(Body.IsCasting ? Body.castingComponent?.SpellHandler?.Spell?.Name : null)}\" " +
-                      $"pending={Body.castingComponent?.HasPendingSkillRequests == true} hitBy={Body.IsBeingInterruptedByOther} ownSwing={Body.IsBeingSelfInterrupted} " +
+                      $"pending={Body.HasCastWaiting()} hitBy={Body.IsBeingInterruptedByOther} ownSwing={Body.IsBeingSelfInterrupted} " +
                       $"attacking={Body.attackComponent?.AttackState == true} moving={Body.IsMoving} resting={bot.IsRecoveryResting} " +
                       $"aggro={HasAggro} ordered=\"{ActiveOrderedPullTarget?.Name}\" hp={Body.HealthPercent} power={Body.ManaPercent} " +
                       $"gate={_lastGate}");

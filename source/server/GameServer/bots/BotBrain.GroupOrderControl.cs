@@ -25,8 +25,8 @@ namespace DOL.AI.Brain
                 .FirstOrDefault();
         }
 
-        private static bool HoldImmune(GameLiving target, Spell spell) =>
-            BotCasterSurvival.Immune(target, BotCasterSurvival.KindOf(spell));
+        private bool HoldImmune(GameLiving target, Spell spell) =>
+            BotCasterSurvival.Immune(Body, target, BotCasterSurvival.KindOf(spell));
 
         // Runs from Think even if the party has no current damage target. Only the designated caster diverts.
         private bool TryGroupOrderControl()

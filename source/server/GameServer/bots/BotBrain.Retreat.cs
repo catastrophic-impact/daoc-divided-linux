@@ -317,7 +317,7 @@ namespace DOL.AI.Brain
         /// <summary>A performer keeps its speed song up while running.</summary>
         private void TryRetreatSpeed(GameBot bot, long now)
         {
-            if (now < _nextRetreatSpeedTick || bot.IsCasting || bot.castingComponent?.HasPendingSkillRequests == true)
+            if (now < _nextRetreatSpeedTick || bot.IsCasting || bot.HasCastWaiting())
                 return;
             _nextRetreatSpeedTick = now + 2_000;
             Spell speed = null;

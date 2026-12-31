@@ -2708,6 +2708,8 @@ namespace DOL.GS.Spells
 
 		protected virtual void OnSpellNegated(GameLiving target, SpellNegatedReason reason)
 		{
+			if (reason == SpellNegatedReason.Immune)
+				BotCcMemory.Refused(Caster, target, Spell); // daoc-divided-linux
 			BotTesterLog.SpellNegated(this, target, reason.ToString());
 			if (reason is SpellNegatedReason.Resisted)
 				SendSpellResistMessages(target);

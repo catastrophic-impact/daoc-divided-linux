@@ -26,7 +26,8 @@ public static class AutonomousBotRealmAbilities
     public const string AugStr = "AtlasOF_AugStr", AugCon = "AtlasOF_AugCon", AugDex = "AtlasOF_AugDex",
         AugQui = "AtlasOF_AugQui", AugAcuity = "AtlasOF_AugAcuity", FirstAid = "AtlasOF_FirstAid",
         IgnorePain = "AtlasOF_IgnorePain", IgnorePainTank = "AtlasOF_IgnorePainTank", SecondWind = "AtlasOF_SecondWind",
-        Purge = "AtlasOF_Purge", PurgeReduced = "AtlasOF_PurgeReduced";
+        Purge = "AtlasOF_Purge", PurgeReduced = "AtlasOF_PurgeReduced",
+        Concentration = "AtlasOF_MasteryOfConcentration";
 
     // Stormforged trains its own uncut copies of some RAs (owner rule: never nerfed); a build step naming the shared
     // key buys the class's copy at the same point. Static Tempest has no build step (bots never buy that active).
@@ -55,7 +56,7 @@ public static class AutonomousBotRealmAbilities
     };
 
     /// <summary>The actives a bot knows how to use; every other active is never bought.</summary>
-    public static readonly string[] UsableActives = { Purge, PurgeReduced, IgnorePainTank, IgnorePain, SecondWind, FirstAid };
+    public static readonly string[] UsableActives = { Purge, PurgeReduced, Concentration, IgnorePainTank, IgnorePain, SecondWind, FirstAid };
 
     // Passives with little use to a bot; bought only after everything else.
     private static readonly HashSet<string> LowValue = new(StringComparer.OrdinalIgnoreCase)
@@ -73,7 +74,7 @@ public static class AutonomousBotRealmAbilities
 
     private static readonly Step[] CasterBuild = Build(("AugAcuity", 2), ("MasteryOfMagery", 1), ("AugCon", 1),
         ("WildPower", 1), ("Serenity", 1), ("AugDex", 1), ("MasteryOfTheArcane", 1), (PurgeReduced, 1), (Purge, 1),
-        ("AugAcuity", 3), ("MasteryOfMagery", 2), ("Toughness", 1), ("EtherealBond", 1), ("WildMinion", 1),
+        ("AugAcuity", 3), ("MasteryOfMagery", 2), (Concentration, 1), ("Toughness", 1), ("EtherealBond", 1), ("WildMinion", 1),
         ("AvoidanceOfMagic", 1), (FirstAid, 1), ("Determination", 1), ("AugCon", 2), ("MasteryOfMagery", 3),
         ("WildPower", 2), ("AugAcuity", 4), ("MasteryOfTheArcane", 2), ("WildArcana", 1));
 
@@ -314,6 +315,7 @@ public static class AutonomousBotRealmAbilities
         foreach (TimedRealmAbility ability in state.Actives)
         {
             if (bot.GetSkillDisabledDuration(ability) > 0 || !Wanted(bot, ability.KeyName)) continue;
+            if (!bot.ReadyToUse(ability.KeyName)) { state.NextUse = now + 100; return; }
             ability.Execute(bot);
             // A purge that removed nothing only blocks itself for 5 ms; log real uses (long reuse timers).
             if (bot.GetSkillDisabledDuration(ability) > 1_000 && ability.KeyName != FirstAid)
@@ -344,6 +346,18 @@ public static class AutonomousBotRealmAbilities
         return Math.Max(stun, mez);
     }
 
+    /// <summary>Pure: Mastery of Concentration, on a 30 minute reuse, waits for an enemy player or gamebot to hurt the bot.</summary>
+    public static bool ConcentrationWanted(bool inCombat, int health, bool attackedByPlayerLike) =>
+        inCombat && attackedByPlayerLike && health < 75;
+
+    private static bool AttackedByPlayerLike(GameBot bot)
+    {
+        foreach (GameLiving attacker in bot.attackComponent.AttackerTracker.Attackers)
+            if (attacker.IsAlive && BotPvpCrowdControl.PlayerLike(attacker))
+                return true;
+        return false;
+    }
+
     private static bool Wanted(GameBot bot, string key) => key switch
     {
         // Crowd control in a fight against other realms (or when it is going badly), or a healer held by a long stun or
@@ -353,6 +367,8 @@ public static class AutonomousBotRealmAbilities
         IgnorePain or IgnorePainTank => bot.InCombat && bot.HealthPercent < 30 && !bot.IsMezzed && !bot.IsStunned,
         SecondWind => bot.InCombat && bot.EndurancePercent < 10 && !bot.IsMezzed && !bot.IsStunned,
         FirstAid => !bot.InCombat && bot.HealthPercent < 50 && !bot.IsSitting,
+        Concentration => !bot.IsMezzed && !bot.IsStunned && !bot.IsSilenced &&
+            ConcentrationWanted(bot.InCombat, bot.HealthPercent, AttackedByPlayerLike(bot)),
         _ => false,
     };
 }

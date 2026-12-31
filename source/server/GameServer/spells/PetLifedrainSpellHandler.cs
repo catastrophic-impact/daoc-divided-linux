@@ -45,7 +45,7 @@ namespace DOL.spells
             IControlledBrain brain = (IControlledBrain)((GameSummonedPet)Caster).Brain;
             GameLiving player = brain.Owner is GameBot bot ? bot : brain.GetPlayerOwner();
             if(player == null || !player.IsAlive) return;
-            int heal = ((ad.Damage + ad.CriticalDamage)*m_spell.LifeDrainReturn)/100;
+            int heal = ((ad.Damage + ad.CriticalDamage)*GS.Spells.LifetapRules.ReturnPercent(Caster, ad.Target, m_spellLine, m_spell.LifeDrainReturn))/100;
             if(player.IsDiseased)
             {
                 MessageToLiving(player, "You are diseased !", eChatType.CT_SpellResisted);

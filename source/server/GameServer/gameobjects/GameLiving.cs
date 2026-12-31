@@ -2120,6 +2120,7 @@ namespace DOL.GS
 		public virtual void ProcessDeath(GameObject killer)
 		{
 			attackComponent.StopAttack();
+			BotCcMemory.Forget(this); // daoc-divided-linux
 			// Who the kill credits: QuestKillCredit.PlayersCredited (moved there in 1.2 so the quest harness walks the same
 			// code): player attackers, pet and companion owners, the leader of an autonomous gamebot's player-led group
 			// (owner 2026-10-30), and their groups in range. XP and loot keep their own rules.
