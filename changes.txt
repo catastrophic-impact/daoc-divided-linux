@@ -4,6 +4,8 @@ CHANGES (short tldr, newest first)
 - In fights against players or bots, bots sometimes hesitate before a spell or ability: 1 time in 5 (up to 1 s), or 2 in 5 (0.5-1.5 s) while under attack. Heals, cures and Purge included; songs and styles not.
 - Bots no longer know a player's or bot's crowd control immunity: they remember what they saw land for about a minute, share it in their group, and learn when a cast bounces off. Monsters are unchanged.
 - Bots that know Nearsight now aim it at enemy casters and archers.
+- Bot healers weigh who a player or bot is attacking: that member counts 15 health points lower and is healed from 85%. Someone under 40% still comes first.
+- Bot casters and healers make short moves away from attackers (70% of the time when the attacker is stunned, mezzed, rooted or snared, else 20%), staying within 1500 of their group.
 - Lifetap spells and Stormforged lightning strikes return at most 25% of their damage as health between players, bots and their pets. Not capped: monsters, Necromancers, Mastery of Concentration, and item or style effects.
 - Bot casters can buy Mastery of Concentration and press it when an enemy player or bot is hurting them.
 - Bot tanks use Guard and Intercept against enemy players and bots, not only monsters; Guard goes to someone close enough to cover, and two tanks no longer guard the same person.

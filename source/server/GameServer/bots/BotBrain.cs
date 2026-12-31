@@ -3617,6 +3617,10 @@ namespace DOL.AI.Brain
                     return;
                 }
 
+                // daoc-divided-linux: casters and healers back off from players and bots on them.
+                if (_brain.TryPvpStepAway())
+                    return;
+
                 if (_brain.HoldsExclusiveSupportRole())
                 {
                     _brain.PerformGroupSupport();
@@ -4490,7 +4494,10 @@ namespace DOL.AI.Brain
             if (BotBody.IsPlayerLedGroup)
             {
                 if (!Body.IsCasting && !Body.HasCastWaiting())
-                    FollowFormation();
+                {
+                    if (!HoldsAfterPvpStep)
+                        FollowFormation();
+                }
                 else
                     FollowDuringMobileSong();
             }
@@ -6325,6 +6332,9 @@ namespace DOL.AI.Brain
                     if (deficit > 0)
                     {
                         amountToHeal += deficit;
+                        // daoc-divided-linux: one a player or bot is on is healed sooner (BotPvpSupport).
+                        bool attacked = BotHesitation.Pressed(member);
+                        int score = BotPvpSupport.HealScore(member.HealthPercent, attacked);
 
                         if (member.HealthPercent < 65)
                         {
@@ -6334,16 +6344,16 @@ namespace DOL.AI.Brain
                                 numEmergency++;
 
                             if (!BotBody.IsTemporaryGroupHelper
-                                    ? spellTarget == null || member.HealthPercent < spellTarget.HealthPercent
+                                    ? spellTarget == null || score < BotPvpSupport.HealScore(spellTarget)
                                     : TemporaryCompanionPetHealing.PreferHealingTarget(BotBody, member, spellTarget))
                                 spellTarget = member;
                         }
-                        else if (IsHealer && member.HealthPercent < 80)
+                        else if (IsHealer && member.HealthPercent < 80 || attacked && member.HealthPercent < BotPvpSupport.AttackedHealBelow)
                         {
                             numNeedHealing++;
 
                             if (!BotBody.IsTemporaryGroupHelper
-                                    ? spellTarget == null || member.HealthPercent < spellTarget.HealthPercent
+                                    ? spellTarget == null || score < BotPvpSupport.HealScore(spellTarget)
                                     : TemporaryCompanionPetHealing.PreferHealingTarget(BotBody, member, spellTarget))
                                 spellTarget = member;
                         }
@@ -6397,7 +6407,8 @@ namespace DOL.AI.Brain
                 if (BotBody.IsPlayerLedGroup && assistedPlayer?.IsAlive == true && Body.Group.IsInTheGroup(assistedPlayer) &&
                     InSupportReach(assistedPlayer))
                 {
-                    bool playerNeedsHealing = assistedPlayer.HealthPercent < 65 || (IsHealer && assistedPlayer.HealthPercent < 80);
+                    bool playerNeedsHealing = assistedPlayer.HealthPercent < 65 || (IsHealer && assistedPlayer.HealthPercent < 80) ||
+                        assistedPlayer.HealthPercent < BotPvpSupport.AttackedHealBelow && BotHesitation.Pressed(assistedPlayer);
                     if (playerNeedsHealing)
                         spellTarget = assistedPlayer;
                 }

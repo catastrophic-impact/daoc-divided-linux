@@ -31,6 +31,27 @@ namespace DOL.GS.Tests
         }
 
         [Test]
+        public void An_attacked_member_is_healed_first_but_not_before_an_emergency()
+        {
+            Assert.That(BotPvpSupport.HealScore(70, true), Is.LessThan(BotPvpSupport.HealScore(60, false)));
+            Assert.That(BotPvpSupport.HealScore(80, true), Is.GreaterThan(BotPvpSupport.HealScore(60, false)));
+            Assert.That(BotPvpSupport.HealScore(35, false), Is.LessThan(BotPvpSupport.HealScore(45, true)));
+        }
+
+        [Test]
+        public void Only_casters_and_healers_move_away_and_mostly_from_held_attackers()
+        {
+            Assert.That(BotPvpSupport.KeepsDistance(eCharacterClass.Wizard), Is.True);
+            Assert.That(BotPvpSupport.KeepsDistance(eCharacterClass.Cleric), Is.True);
+            Assert.That(BotPvpSupport.KeepsDistance(eCharacterClass.Armsman), Is.False);
+            Assert.That(BotPvpSupport.KeepsDistance(eCharacterClass.Friar), Is.False);
+            Assert.That(BotPvpSupport.StepsAway(true, 0.69), Is.True);
+            Assert.That(BotPvpSupport.StepsAway(false, 0.21), Is.False);
+            Assert.That(BotPvpSupport.StaysWithGroup(1_600, 1_200), Is.False);
+            Assert.That(BotPvpSupport.StaysWithGroup(1_800, 2_000), Is.True);
+        }
+
+        [Test]
         public void Nearsight_is_for_casters_and_archers()
         {
             Assert.That(DOL.AI.Brain.BotBrain.WorthNearsighting(eCharacterClass.Wizard), Is.True);

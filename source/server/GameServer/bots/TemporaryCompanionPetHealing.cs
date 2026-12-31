@@ -104,7 +104,7 @@ namespace DOL.GS
             int candidatePriority = HealingPriority(healer, candidate);
             int currentPriority = HealingPriority(healer, current);
             return candidatePriority < currentPriority ||
-                   candidatePriority == currentPriority && candidate.HealthPercent < current.HealthPercent;
+                   candidatePriority == currentPriority && BotPvpSupport.HealScore(candidate) < BotPvpSupport.HealScore(current);
         }
 
         public static IReadOnlyList<GameNPC> TriageTargets(GameBot companion, int fieldPetSearchRadius)
