@@ -6,7 +6,8 @@ namespace DOL.GS.Spells
     /// How much health a lifetap spell returns (owner 2026-12-31). Cast speed at high level made lifetaps too strong in
     /// PvP, so between players, gamebots and their pets the return is capped (pvp_lifetap_return_cap). Not capped: fights
     /// with monsters, Necromancers (their pet casts and can still be interrupted), a caster under Mastery of
-    /// Concentration, and item, combat style and poison effects.
+    /// Concentration, and item, combat style and poison effects. A sovereign's Siphon from spells and damage over time is
+    /// capped too; its melee Siphon is not.
     /// </summary>
     public static class LifetapRules
     {

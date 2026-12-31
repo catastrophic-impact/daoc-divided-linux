@@ -71,6 +71,9 @@ Find them with `grep -rn "daoc-divided-linux:" source`. Everything else we added
 | `GameServiceUtils.cs` | a client that hit a service error stays in the store; disconnected if not in the world |
 | `GameKeepDoor.cs` (`LoadFromDatabase`) | keep doors load at full health, as walls do; a door saved broken is repaired and saved |
 | `guildchat.cs`, `AutonomousBotChatCoordinator.cs` (`FollowUpReply`) | sleeping guild bots answer `/gu`; "why?" picks a line about what was said (`about_*` topics in `followups.lines`) |
+| `ECSGameEffect.cs`, `CCSpellHandler.cs`, `ImmunityEffectSpellHandler.cs`, `SpellHandler.cs` | gamebots follow player crowd control rules: full immunity timers, no "enraged" mez resist, resists shorten durations, area falloff |
+| `GameBot.cs` (`DealDamage`), `StormSovereignAbilities.cs` | sovereign bots siphon like players; spell and DoT siphon is under `pvp_lifetap_return_cap`, melee is not |
+| `region.cs`, `BotSleepRegionChat.cs`, chat coordinator and `data/chat` | bots answer /region; group questions have their own answers; hunting lines are tagged `grp_hunted` (keyword filter `IsHuntTalk` removed); common tells; lines for the newer classes |
 
 ## The client patch (our own port, not an upstream file)
 

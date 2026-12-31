@@ -1,0 +1,244 @@
+# daoc-divided-linux: each group question has its own answers (@invites ask_grp_*), so a reply fits what was asked.
+
+@kind reply
+@class 
+@needs 
+@answers ask_grp_stay
+stay a bit, its going well
+lets move on, im up for a change
+stay for a few more, then move
+either works for me
+stay, no point walking if its good
+move on if you like, im ready
+
+@kind reply
+@class 
+@needs 
+@answers ask_grp_push
+sure, carefully
+yes, but slow
+lets do it, stay close
+maybe after a breather
+id stay here, but your call
+go on then, im behind you
+
+@kind reply
+@class 
+@needs 
+@answers ask_grp_vendor
+nope, all stocked
+im good, ty for asking
+just sold, ready to go
+one sec to sell, then im good
+nothing for me
+all set, lets head out
+
+@kind reply
+@class 
+@needs 
+@answers ask_grp_pull
+yeah go ahead
+yep, bring it
+ready, pull away
+sure, one at a time
+give me a sec then yes
+do it
+
+@kind reply
+@class 
+@needs 
+@answers ask_grp_roll
+sure, /random it
+go ahead and roll
+take it if you can use it
+roll, highest wins
+i pass, you lot roll
+no objection from me
+
+@kind reply
+@class 
+@needs 
+@answers ask_grp_coin
+sure, even split
+works for me
+keep it, im here for xp
+even shares sounds fair
+yep, fine by me
+whatever the group wants
+
+@kind reply
+@class 
+@needs 
+@answers ask_grp_assist
+assist whoever is leading
+stick on the pullers target
+ill follow the tank
+just hit what the leader hits
+assist the lead, keep it simple
+whoever pulls, call it out
+
+@kind reply
+@class 
+@needs 
+@answers ask_grp_touch
+sure, send me a tell sometime
+yeah, this group works
+id group again
+count me in
+would be nice, yeah
+always happy to, send a tell
+
+@kind reply
+@class 
+@needs 
+@answers ask_grp_room
+more of the same, i think
+not sure, lets peek carefully
+no idea, stay close
+something bigger, probably
+never been that far
+trouble, most likely. go slow
+
+@kind reply
+@class 
+@needs 
+@answers ask_grp_power
+im fine for now
+could use a little, ty
+all good here
+a top up wouldnt hurt
+nope, plenty left
+not yet, ty for asking
+
+@kind reply
+@class 
+@needs 
+@answers ask_grp_whopull
+ill take a turn
+not me, you do it
+i can, give me a sec
+whoever has range
+let the tank do it
+sure, ill grab the next one
+
+@kind reply
+@class 
+@needs 
+@answers ask_grp_here
+still with you
+yep, awake
+yep, here
+right behind you
+right here
+yes, carry on
+
+@kind reply
+@class 
+@needs 
+@answers ask_grp_again
+id be up for that
+if im on, sure
+yeah, this went well
+send me a tell when youre on
+count me in if i can
+sounds good to me
+
+@kind reply
+@class 
+@needs 
+@answers ask_grp_after
+somewhere a notch tougher
+town to sell, then see
+lets see how far this one takes us
+deeper in, maybe
+wherever the xp is
+happy to follow
+
+@kind reply
+@class 
+@needs 
+@answers ask_grp_potions
+im running low too
+still got a few
+ran out ages ago
+plenty here
+could use a town trip
+fine for now
+
+@kind reply
+@class 
+@needs 
+@answers player_sorry
+nah you are fine
+all good, honestly
+no harm done
+forget it, its nothing
+its fine :)
+we all do it
+
+@kind reply
+@class 
+@needs 
+@answers player_come
+send me an invite and ill head over
+sure, /invite me and ill come
+invite me and ill make my way
+can do, shoot me an invite
+
+@kind reply
+@class 
+@needs 
+@answers ask_selling
+nothing on me right now
+not me, try the Realm Exchange
+nothing worth your coin
+check the Realm Exchange, more choice there
+
+@kind reply
+@class 
+@needs 
+@answers ask_money
+saving up, sorry
+barely enough for repairs
+not much, gear ate it all
+im broke, honestly
+
+@kind reply
+@class 
+@needs 
+@answers ask_likeclass
+yeah, love it
+most days, yes
+it grows on you
+wouldnt swap it
+its fun once it clicks
+ask me after the next death
+
+@kind reply
+@class 
+@needs 
+@answers ask_tips
+group up whenever you can
+visit your trainer each level
+bind near where you hunt
+rest before a pull, not during
+kill blue and yellow, leave the purple
+carry a horse ticket, save your legs
+
+@kind reply
+@class 
+@needs 
+@answers ask_xpthere
+pretty decent so far
+steady, if nobody wipes
+better with a group
+good enough to stay a while
+
+@kind reply
+@class 
+@needs 
+@answers ask_buffs
+nothing to spare right now, sorry
+group up and whatever i have is yours
+not out here, sorry
+nothing that reaches from here

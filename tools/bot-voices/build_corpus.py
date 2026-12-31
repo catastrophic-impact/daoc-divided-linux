@@ -68,6 +68,11 @@ CLASSES = {
     'hib': {'Hero', 'Champion', 'Blademaster', 'Warden', 'Druid', 'Bard', 'Ranger', 'Nightshade', 'Eldritch',
             'Enchanter', 'Mentalist', 'Animist', 'Valewalker'},
 }
+# daoc-divided-linux: the newer classes can have lines of their own (the text still never names them).
+for _realm, _names in (('alb', {'Heretic', 'Mauler', 'Death Knight', 'Pendragon Sovereign'}),
+                       ('mid', {'Valkyrie', 'Warlock', 'Mauler', 'Storm Sovereign'}),
+                       ('hib', {'Vampiir', 'Bainshee', 'Mauler', 'Tuatha Sovereign'})):
+    CLASSES[_realm] |= _names
 ALL_CLASSES = set().union(*CLASSES.values())
 FLAGS = {'in_group', 'solo', 'in_town', 'in_dungeon', 'in_rvr', 'at_camp', 'traveling', 'just_leveled',
          'just_died', 'bag_full', 'has_listing', 'knows_player', 'player_nearby', 'player_guildless',

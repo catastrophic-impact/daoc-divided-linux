@@ -125,6 +125,29 @@ public static class AutonomousChatShortTalk
 
     /// <summary>The question type a player's line asks, answered from that reply set before replies by topic: "ask_howareyou",
     /// "ask_on", or null.</summary>
+    private static string CommonShape(string[] said)
+    {
+        if (said.Length is 0 or > 9)
+            return null;
+        if (said.Length <= 3 && (said[0] is "sorry" or "sry" || HasPhrase(said, "my bad")))
+            return "player_sorry";
+        if (HasPhrase(said, "come here", "come to my camp", "come to our camp", "come to me", "come over here", "come join us"))
+            return "player_come";
+        if (HasPhrase(said, "selling anything", "you selling", "u selling", "got anything for sale", "anything to sell"))
+            return "ask_selling";
+        if (HasPhrase(said, "got any money", "got any coin", "got any gold", "got any plat", "got money"))
+            return "ask_money";
+        if (HasPhrase(said, "like your class", "enjoy your class", "is your class fun", "how is your class", "hows your class"))
+            return "ask_likeclass";
+        if (HasPhrase(said, "any tips", "any advice for", "tips for a new", "got any tips"))
+            return "ask_tips";
+        if (HasPhrase(said, "how is the xp", "hows the xp", "hows xp", "how is xp", "good xp there", "is the xp good"))
+            return "ask_xpthere";
+        if (HasPhrase(said, "got any buffs", "got buffs", "you got buffs", "u got buffs"))
+            return "ask_buffs";
+        return null;
+    }
+
     public static string QuestionShape(string text)
     {
         // "ok", "sure", "nice", "me too": an acknowledgement, which nobody answers (chat audit 2026-10-21: "yes" drew
@@ -132,6 +155,9 @@ public static class AutonomousChatShortTalk
         if (IsAcknowledgement(text))
             return "ack";
         string[] said = AutonomousChatIntentModel.Words(text).Select(word => word.Replace("'", string.Empty)).ToArray();
+        // daoc-divided-linux: common messages to a bot that drew "no clue" (chat audit, tells).
+        if (CommonShape(said) is { } common)
+            return common;
         // "re all, isp died again", "re, crashed to desktop": a hello back first, read as one (Beta 1.1.2).
         if (said.Length is > 0 and <= 8 && said[0] is "re" or "rehi" && !text.Contains('?'))
             return null;

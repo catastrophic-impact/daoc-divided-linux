@@ -250,9 +250,14 @@ public sealed class AutonomousBotVoiceCorpus
     {
         if (string.IsNullOrEmpty(invites) || invites == "none")
             return [];
+        if (HasOwnAnswers(invites))
+            return [invites]; // daoc-divided-linux
         int cut = invites.IndexOf('_');
         return cut > 0 ? [invites, invites[..cut]] : [invites];
     }
+
+    /// <summary>daoc-divided-linux: a group question (ask_grp_*) with its own answers; no general "ask" reply stands in. Pure.</summary>
+    public static bool HasOwnAnswers(string invites) => invites?.StartsWith("ask_grp_", StringComparison.Ordinal) == true;
 
     /// <summary>The family of an invitation ("ask_where" -> "ask"), used for closings and reply counts.</summary>
     public static string InviteFamily(string invites)

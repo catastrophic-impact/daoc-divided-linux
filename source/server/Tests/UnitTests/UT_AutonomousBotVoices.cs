@@ -114,6 +114,7 @@ namespace DOL.GS.Tests
         public void Tags_UseRealClasses()
         {
             var classes = Enum.GetNames<eCharacterClass>().ToHashSet(StringComparer.OrdinalIgnoreCase);
+            classes.UnionWith(["Mauler", "Death Knight", "Pendragon Sovereign", "Storm Sovereign", "Tuatha Sovereign"]); // daoc-divided-linux: display names
             Assert.Multiple(() =>
             {
                 foreach (VC.Line line in Corpus.Lines)

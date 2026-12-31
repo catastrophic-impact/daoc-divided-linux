@@ -75,19 +75,6 @@ public static class AutonomousBotCombatCalls
     public static bool HuntedTogether(GroupState state, long now) =>
         state != null && (state.WasFighting && state.PlayerInFight || now - state.LastSharedKill <= HuntTalkWindowMs);
 
-    /// <summary>
-    /// Hunting talk: a line about pulls, kills, the camp, xp or drops. Play test 2026-10-27: "you have the patience of a saint with
-    /// these pulls" and "loot is yours, I don't need it" in a group that had not fought at all. Pure.
-    /// </summary>
-    public static bool IsHuntTalk(string line)
-    {
-        if (string.IsNullOrEmpty(line))
-            return false;
-        string text = " " + new string(line.ToLowerInvariant().Select(c => char.IsLetterOrDigit(c) ? c : ' ').ToArray()) + " ";
-        return new[] { " pull", " camp", " xp ", " drop", " loot", " kill", " bubble", " med ", " mob", " adds ", " this spot",
-            " the spot", " these ", " sit ", " oom", " endurance", " power ", " buff" }.Any(text.Contains);
-    }
-
     /// <summary>"oom, give me a minute", "need a quick med", "low on end", "one more pull then i need a break": a line that says the
     /// speaker is out of power, endurance or health, or needs a rest. Pure.</summary>
     public static bool ClaimsLow(string line)

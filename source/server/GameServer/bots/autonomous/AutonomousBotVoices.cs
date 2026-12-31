@@ -147,6 +147,8 @@ public static class AutonomousBotVoices
         if (!flags.Contains("in_dungeon") && !flags.Contains("in_capital")) flags.Add("outdoors");
         flags.Add(VC.TimeFlag(DateTime.Now.Hour));
         if (bot.IsPlayerLedGroup || AutonomousLivingServer.GroupHasPlayer(bot.Group)) flags.Add("in_player_group");
+        // daoc-divided-linux: a bot group of its own has hunted once it is at its camp (a player\'s group uses GroupMoments).
+        else if (bot.Group != null && flags.Contains("at_camp")) flags.Add(GroupMoments.Hunted);
         // Bot-led groups: the gamebots lead the party the player is in, so "you pull great" and "lead the way" don't fit.
         if (BotLedGroups.IsHostedGroup(bot.Group)) flags.Add("bot_leads");
         if (bot.ResurrectionSpell != null && bot.ResurrectionSpell.Level <= bot.Level) flags.Add("can_rez");

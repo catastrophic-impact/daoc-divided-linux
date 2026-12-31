@@ -113,7 +113,6 @@ public static class AutonomousBotGroupChatter
         // daoc-divided-linux: the line fits the moment (GroupMoments); the most particular moment's own lines come first.
         GamePlayer player = members.OfType<GamePlayer>().FirstOrDefault();
         List<string> moments = GroupMoments.Now(group, player);
-        bool hunted = moments.Contains(GroupMoments.Hunted);
         // 1.1.3: a line that fits the group's real size and the bot's state ("who is main assist?" not in a duo).
         int size = members.Length;
         bool away = AutonomousChatEngagement.WasAway(bot.DatabaseID, now, bot.IsReturningAfterRelease);
@@ -122,8 +121,6 @@ public static class AutonomousBotGroupChatter
         bool low = bot.MaxMana > 0 && bot.ManaPercent < 40 || bot.EndurancePercent < 30 || bot.HealthPercent < 50;
         var slots = new Dictionary<string, string>(StringComparer.Ordinal) { ["player"] = player?.Name ?? "" };
         bool Fits(VC.Line line) =>
-            // A line with no moment of its own that talks of the hunt still waits for one.
-            (hunted || line.Needs.Any(need => need.StartsWith("grp_", StringComparison.Ordinal)) || !AutonomousBotCombatCalls.IsHuntTalk(line.Text)) &&
             (low || !AutonomousBotCombatCalls.ClaimsLow(line.Text)) && AutonomousChatEngagement.FitsGroup(line.Text, size, away);
         VC.Picked picked = null;
         if (moments.Count > 0 && (moments[0] == GroupMoments.Afk || Random.Shared.NextDouble() < 0.75))
@@ -215,7 +212,7 @@ public static class AutonomousBotGroupChatter
             int size = group.MemberCount;
             bool away = AutonomousChatEngagement.WasAway(mate.DatabaseID, GameLoop.GameLoopTime, mate.IsReturningAfterRelease);
             if (!AutonomousBotVoices.TryLine(mate, "reply", out VC.Picked reply, answers: answers, slots: slots,
-                    filter: line => AutonomousChatShortTalk.ReplyFits(opener.Text, line.Text) && AutonomousChatEngagement.FitsGroup(line.Text, size, away)))
+                    filter: line => (VC.HasOwnAnswers(answers) || AutonomousChatShortTalk.ReplyFits(opener.Text, line.Text)) && AutonomousChatEngagement.FitsGroup(line.Text, size, away)))
                 continue;
             int delay = AutonomousBotChatCoordinator.ReplyDelayMs(reply.Text, 0, Random.Shared);
             AutonomousLivingServer.Later(mate, delay, () => mate.Group == group && mate.IsAlive && !mate.InCombat, () => Send(mate, reply.Text));

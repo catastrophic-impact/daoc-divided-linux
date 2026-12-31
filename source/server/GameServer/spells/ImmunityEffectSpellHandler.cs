@@ -34,7 +34,7 @@ namespace DOL.GS.Spells
 			// work against monsters, only realm enemies (i.e. enemy players and enemy realm guards).
 			double duration = base.CalculateEffectDuration(target);
 
-			if (!(target is GamePlayer) && !(target is Keeps.GameKeepGuard))
+			if (target is not (GamePlayer or GameBot or Keeps.GameKeepGuard)) // daoc-divided-linux: bots follow player crowd control rules
 				return (int)duration;
 
 			duration -= duration * target.GetResistBase(Spell.DamageType) * 0.01;

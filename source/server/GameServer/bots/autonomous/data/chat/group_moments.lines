@@ -34,8 +34,12 @@ first one's always the awkward one, lets get it done
 @class 
 @needs in_player_group,grp_fresh
 @invites ask_next
+@invites ask_next
 so where are we heading?
+@invites ask_next
+@invites ask_next
 where to first?
+@invites ask_next
 
 @kind group
 @topic group
@@ -547,3 +551,185 @@ what do you mean?
 sorry, i didnt catch that
 you what now?
 not sure what you're asking
+
+# daoc-divided-linux: class lines for the newer classes.
+
+@kind group
+@topic group
+@realm mid
+@class Valkyrie
+@needs in_player_group,grp_fresh
+@invites none
+shield up, spear ready, lets find something to hit
+nothing like blade and spell together
+
+@kind group
+@topic group
+@realm mid
+@class Valkyrie
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+that felt good, shield and all
+holding the line and calling lightning, love it
+
+@kind group
+@topic group
+@realm hib
+@class Vampiir
+@needs in_player_group,grp_fresh
+@invites none
+getting thirsty, lets find something
+no staff, no plate, just claws and speed
+
+@kind group
+@topic group
+@realm hib
+@class Vampiir
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+the fight feeds me, keep them coming
+quick, quiet and drained, just how i like it
+
+@kind group
+@topic group
+@realm hib
+@class Bainshee
+@needs in_player_group,grp_fresh
+@invites none
+my voice is warmed up, stand behind me
+careful, i get loud
+
+@kind group
+@topic group
+@realm hib
+@class Bainshee
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+did you hear that one? of course you did
+a good scream solves so much
+
+@kind group
+@topic group
+@realm mid
+@class Warlock
+@needs in_player_group,grp_fresh
+@invites none
+give me a moment to load up my chambers
+chambers ready, bring me something
+
+@kind group
+@topic group
+@realm mid
+@class Warlock
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+all that waiting pays off when it goes
+nothing beats letting a full chamber loose
+
+@kind group
+@topic group
+@realm alb
+@class Heretic
+@needs in_player_group,grp_fresh
+@invites none
+the church can frown all it likes
+flail in hand, lets go to work
+
+@kind group
+@topic group
+@realm alb
+@class Heretic
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+watching it burn a little longer each second, lovely
+the longer they stand there the worse it gets
+
+@kind group
+@topic group
+@realm *
+@class Mauler
+@needs in_player_group,grp_fresh
+@invites none
+fists are loose, ready when you are
+no blade needed, trust me
+
+@kind group
+@topic group
+@realm *
+@class Mauler
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+nothing beats landing a clean strike
+my knuckles are having a great day
+
+@kind group
+@topic group
+@realm alb
+@class Death Knight
+@needs in_player_group,grp_fresh
+@invites none
+the armor is heavy but it suits the mood
+point me at them
+
+@kind group
+@topic group
+@realm alb
+@class Death Knight
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+dark work, well done
+they hit me, i take something back
+
+@kind group
+@topic group
+@realm alb
+@class Pendragon Sovereign
+@needs in_player_group,grp_fresh
+@invites none
+for the crown, whenever you are ready
+a sovereign should lead from the front, but after you
+
+@kind group
+@topic group
+@realm alb
+@class Pendragon Sovereign
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+a royal showing, that
+a worthy fight, the crown approves
+
+@kind group
+@topic group
+@realm mid
+@class Storm Sovereign
+@needs in_player_group,grp_fresh
+@invites none
+can you smell the storm coming?
+hammer is humming, lets go
+
+@kind group
+@topic group
+@realm mid
+@class Storm Sovereign
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+thunder does the talking
+lightning every swing, i will never tire of it
+
+@kind group
+@topic group
+@realm hib
+@class Tuatha Sovereign
+@needs in_player_group,grp_fresh
+@invites none
+the old blood is restless, lets move
+whenever you are ready, the grove is watching
+
+@kind group
+@topic group
+@realm hib
+@class Tuatha Sovereign
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+the ancestors would have liked that one
+old magic still bites

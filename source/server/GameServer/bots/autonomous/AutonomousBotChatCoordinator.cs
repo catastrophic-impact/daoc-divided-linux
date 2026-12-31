@@ -12,7 +12,7 @@ namespace DOL.GS;
 /// Coordinates scarce, short bot conversations. Faction text stays broad;
 /// local text is allowed to mention the speaker's live task and surroundings.
 /// </summary>
-public static class AutonomousBotChatCoordinator
+public static partial class AutonomousBotChatCoordinator
 {
     private static readonly object Sync = new();
     private static readonly Dictionary<eRealm, long> LastFactionAmbient = new();
@@ -2739,7 +2739,7 @@ public static class AutonomousBotChatCoordinator
         // "ram on the door at Caer Benowyc!" (set "chat") drew "cant disagree". An either-or question takes the choice
         // answers first; an alarm takes the alarm replies.
         string openingShape = AutonomousChatShortTalk.QuestionShape(opening);
-        if (openingShape == "ask_choice" && VC.InviteFamily(invites) == "ask" && !chain.Contains("ask_choice"))
+        if (openingShape == "ask_choice" && VC.InviteFamily(invites) == "ask" && !VC.HasOwnAnswers(invites) && !chain.Contains("ask_choice"))
             chain = ["ask_choice", .. chain];
         // "anyone else level their infil solo or am i doing it wrong?" (set ask_anyone) drew "count me out this time": only an
         // invitation ("anyone want to...", "who wants to...") takes the yes-or-no-to-coming answers; the rest asks an opinion.
@@ -2797,7 +2797,7 @@ public static class AutonomousBotChatCoordinator
                 foreach (string answers in chain)
                 {
                     if (AutonomousBotVoices.TryLine(responder, "reply", out VC.Picked picked, answers: answers, slots: slots,
-                            filter: line => AutonomousBotVoices.ShapedFits(answers, opening, line.Text)))
+                            filter: line => VC.HasOwnAnswers(answers) || AutonomousBotVoices.ShapedFits(answers, opening, line.Text)))
                     {
                         (response, replyLine) = (picked.Text, picked.Line);
                         break;

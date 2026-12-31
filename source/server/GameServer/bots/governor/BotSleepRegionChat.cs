@@ -59,6 +59,25 @@ namespace DOL.GS
             return options[Math.Min(options.Length - 1, (int)(Math.Clamp(roll, 0, 0.9999) * options.Length))];
         }
 
+        /// <summary>A sleeping bot of the player's region answers a greeting in /region, a few seconds later.</summary>
+        public static void Greet(GamePlayer player)
+        {
+            if (!BotSleepChatProperties.ENABLED || !BotLod.Enabled || player?.CurrentRegion == null)
+                return;
+            OfflineWorldBotRecord speaker = BotLod.Sleeping((int)player.Realm)
+                .Where(r => r.IsAlive && r.RegionId == player.CurrentRegionID && !(BotSim.TryGetState(r.BotId, out BotSim.State s) && s.Dead))
+                .OrderBy(_ => Random.Shared.Next()).FirstOrDefault();
+            if (speaker == null)
+                return;
+            string[] hellos = ["hey {0}", "hi {0}", "heya", "hello :)", "o/", "hey there"];
+            string text = string.Format(hellos[Random.Shared.Next(hellos.Length)], player.Name);
+            _ = new ECSGameTimer(player, _ =>
+            {
+                AutonomousBotChatCoordinator.SendRegion(player.CurrentRegion, player.Realm, speaker.Name, text);
+                return 0;
+            }, 3_000 + Random.Shared.Next(4_000));
+        }
+
         private static void Tick(object unused)
         {
             try

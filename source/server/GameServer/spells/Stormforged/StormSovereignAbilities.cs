@@ -59,6 +59,8 @@ namespace DOL.GS.Spells
             double crown = StormforgedHeroicRules.HasAvatar(owner) ? CrownStealMultiplier : 1.0;
             int health = (int)((melee ? MeleeHealthSteal : SpellHealthSteal) * crown);
             int resource = (int)((melee ? MeleeResourceSteal : SpellResourceSteal) * crown);
+            if (!melee) // daoc-divided-linux: spell siphon is under the PvP lifetap cap, melee is not (owner 2026-12-31)
+                health = LifetapRules.ReturnPercent(owner, ad.Target, null, health);
             int before = owner.Health;
             owner.ChangeHealth(owner, eHealthChangeType.Spell, StormforgedRules.RestorePerHit(dealt, health));
             owner.ChangeMana(owner, eManaChangeType.Spell, StormforgedRules.RestorePerHit(dealt, resource));

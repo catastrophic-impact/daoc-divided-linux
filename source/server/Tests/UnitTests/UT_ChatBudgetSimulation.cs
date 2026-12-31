@@ -544,7 +544,7 @@ public class UT_ChatBudgetSimulation
                             is Budget.Verdict.Speak or Budget.Verdict.SpeakUnderFloor;
                     else if (turn = now >= nextGroup)
                         nextGroup = now + AutonomousBotGroupChatter.NextGapMs(false, random);
-                    if (turn && Pick(recent, clock, random, "group", SpeakerOf(bot, "in_player_group"), out VC.Picked g))
+                    if (turn && Pick(recent, clock, random, "group", SpeakerOf(bot, "in_player_group", GroupMoments.Hunted), out VC.Picked g))
                         Say(now, "group", g.Text, bot.Id);
                     continue;
                 }

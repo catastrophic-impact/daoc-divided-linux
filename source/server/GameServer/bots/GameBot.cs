@@ -3860,6 +3860,15 @@ namespace DOL.GS
             return true;
         }
 
+        // daoc-divided-linux: sovereign bots siphon health like sovereign players (GamePlayer.DealDamage).
+        public override void DealDamage(AttackData ad)
+        {
+            int healthBefore = ad.Target?.Health ?? 0;
+            base.DealDamage(ad);
+            if (CharacterClass != null && PendragonRules.IsSovereign(CharacterClass.ID))
+                DOL.GS.Spells.StormSovereignAbilities.Siphon(this, ad, healthBefore);
+        }
+
         public override void OnAttackedByEnemy(AttackData ad)
         {
             // Notify BotBrain of the attack so it can add aggro and transition to combat state

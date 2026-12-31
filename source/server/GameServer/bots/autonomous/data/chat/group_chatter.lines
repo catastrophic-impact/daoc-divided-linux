@@ -6,57 +6,129 @@
 @topic group
 @needs in_group,!in_capital
 @invites ask
+@needs in_group,!in_capital
+@invites ask_grp_pull
 pull?
+@needs in_group,!in_capital
+@invites ask
 @invites
 @invites none
+@needs in_group,!in_capital,grp_hunted
+@invites none
 need a sec, sitting for power
+@needs in_group,!in_capital
+@invites none
+@needs in_group,!in_capital,grp_hunted
+@invites none
 med break
 @needs in_group,!in_capital
+@invites none
+@needs in_group,!in_capital
+@needs in_group,!in_capital,grp_hunted
+@invites none
 buffs dropping soon
+@needs in_group,!in_capital
+@invites none
+@invites
+@needs in_group,!in_capital,grp_hunted
 @invites
 clean pull, ty
+@needs in_group,!in_capital
+@invites
+@needs in_group,!in_capital,grp_hunted
+@invites
 sorry, my fault
+@needs in_group,!in_capital
+@invites
 @invites none
 brb, door
 back
 @invites
 @invites ask
+@needs in_group,!in_capital,grp_hunted
+@invites ask_grp_roll
 roll for it?
+@needs in_group,!in_capital
+@invites ask
 @invites
+@invites none
+@needs in_group,!in_capital,grp_hunted
 @invites none
 one more pull then i need a break
+@needs in_group,!in_capital
+@invites none
 @needs in_group,at_camp
 @invites
+@needs in_group,at_camp,grp_hunted
+@invites
 half a bubble per kill, love it
+@needs in_group,at_camp
+@invites
 @needs in_group,!in_capital
+@needs in_group,!in_capital
+@invites ask_grp_assist
 who is main assist?
+@needs in_group,!in_capital
+@invites
 @needs in_group,in_dungeon
 @invites none
+@needs in_group,in_dungeon,grp_hunted
+@invites none
 stick on me, moving to the next room
+@needs in_group,in_dungeon
+@invites none
 regroup at the entrance
 @needs in_group,!in_capital
 everyone here? pulling in 5
 @invites
 @needs in_group,in_player_group
+@needs in_player_group,grp_long
+@invites ask_grp_touch
 anyone want to stay in touch after this?
+@needs in_group,in_player_group
+@invites
 @needs in_group,!in_capital
 @invites boast
+@needs in_group,!in_capital,grp_hunted
+@invites boast
 pull two, we can take it
+@needs in_group,!in_capital
+@invites boast
 @needs in_group,in_dungeon
+@invites
+@needs in_group,in_dungeon,grp_hunted
 @invites
 lets try the room past the corner, i think we can do it
+@needs in_group,in_dungeon
+@invites
 @needs in_group,!in_capital
 @needs in_group,at_camp
+@needs in_group,at_camp,grp_hunted
+@invites
 keep the pulls coming, xp is great
+@needs in_group,at_camp
+@invites
 @needs in_group,!in_capital
+@needs in_group,!in_capital,grp_hunted
+@invites
 no breaks, we are on a roll
+@needs in_group,!in_capital
+@invites
 @needs in_group,at_camp
 @invites joke
+@needs in_group,at_camp,grp_hunted
+@invites joke
 pull faster, the respawn is waiting for us
+@needs in_group,at_camp
+@invites joke
 @needs in_group,!in_capital
 @invites
 @needs in_group,in_dungeon
+@needs in_group,in_dungeon
+@invites ask_grp_room
 anyone know what is past this room?
+@needs in_group,in_dungeon
+@invites
 
 # Said in the middle of a fight, by a bot in the player's group, at the moment its topic names (the talking update:
 # AutonomousBotGroupChatter.TryCombatCall picks the topic from what is happening in the fight).
@@ -121,7 +193,11 @@ group heal coming
 @levels 1-50
 @needs in_group,!in_capital
 @invites none
+@needs in_group,!in_capital,grp_hunted
+@invites none
 oom, give me a minute
+@needs in_group,!in_capital
+@invites none
 
 # The talking update audit: a bot offering power is one that can give it
 @kind group
@@ -131,4 +207,8 @@ oom, give me a minute
 @levels 1-50
 @needs in_group,!in_capital
 @invites ask_anyone
+@needs in_group,!in_capital
+@invites ask_grp_power
 anyone need power?
+@needs in_group,!in_capital
+@invites ask_anyone

@@ -9,27 +9,59 @@
 @topic group
 # Hunting talk: not in a capital (live test 2026-10-18: "oom, give me a minute" in Camelot).
 @needs in_player_group,!in_capital
+@needs in_player_group,!in_capital,grp_hunted
+@invites
 almost half a bubble a kill, not bad at all
+@needs in_player_group,!in_capital
+@invites
+@needs in_player_group,!in_capital,grp_hunted
+@invites
 need a quick med before the next one
+@needs in_player_group,!in_capital
+@invites
+@needs in_player_group,!in_capital,grp_hunted
+@invites
 endurance is low, give me a moment
+@needs in_player_group,!in_capital
+@invites
 i can stay about an hour more
+@needs in_player_group,!in_capital,grp_hunted
+@invites
 the drop rate on {monsters} is awful, but the xp makes up for it
+@needs in_player_group,!in_capital
+@invites
 # The player leads (they invited the bot): not in a gamebot party that hosts the player (bot_leads, docs/BOT-LED-GROUPS.md).
 @needs in_player_group,!in_capital,!bot_leads
+@needs in_player_group,!in_capital,!bot_leads,grp_hunted
+@invites
 xp is flying, good call on this camp
+@needs in_player_group,!in_capital,!bot_leads
+@invites
 @needs in_player_group,!bot_leads
 @invites joke
 you lead, i follow, we level. simple plan
 @invites ask_next
+@needs in_player_group,!bot_leads
+@invites ask_next
 where to next?
+@needs in_player_group,!bot_leads
+@invites ask_next
 @needs in_player_group
 @invites ask
 how close are you to a level?
 @needs in_player_group,!in_capital,!bot_leads
 @invites ask_opinion
+@needs in_player_group,!in_capital,!bot_leads,grp_hunted
+@invites ask_grp_stay
 your call, stay here or move on?
+@needs in_player_group,!in_capital,!bot_leads
+@invites ask_opinion
 @needs in_player_group,!in_capital
+@needs in_player_group,!in_capital,grp_hunted
+@invites ask_grp_stay
 should we push on or stay here a bit?
+@needs in_player_group,!in_capital
+@invites ask_opinion
 @needs in_player_group,!bot_leads
 @invites chat
 lead the way, i will follow
@@ -48,7 +80,11 @@ lets get out of the city, xp is waiting
 grabbing potions, then ready
 @invites ask_next
 @invites ask
+@needs in_player_group,in_capital
+@invites ask_grp_vendor
 anything you need from the vendors before we go?
+@needs in_player_group,in_capital
+@invites ask
 @invites chat
 @needs in_player_group,bag_full
 my bags are full, might need town soon
@@ -57,40 +93,136 @@ stay near the entrance, the back rooms get busy
 {zone} is all ours, nobody else down here
 if we wipe in here i know the way out, mostly
 @invites ask_opinion
+@needs in_player_group,in_dungeon,grp_hunted
+@invites ask_grp_push
 want to push one room further?
+@needs in_player_group,in_dungeon
+@invites ask_opinion
 @invites chat
 @needs in_player_group,evening
+@needs in_player_group,evening,grp_hunted
+@invites chat
 dinner soon here, but i can do a few more
+@needs in_player_group,evening
+@invites chat
 @needs in_player_group,night
+@needs in_player_group,night,grp_hunted
+@invites chat
 getting late, but a couple more pulls wont hurt
+@needs in_player_group,night
+@invites chat
+@needs in_player_group,night,grp_hunted
+@invites chat
 late night xp with a good group, my favorite kind
+@needs in_player_group,night
+@invites chat
+@needs in_player_group,night,grp_hunted
+@invites chat
 i should be asleep but this group is too good
+@needs in_player_group,night
+@invites chat
 
 # ---------------- A bot group talking among itself (/say) ----------------
 @kind group
 @topic group
 @needs in_group,!in_player_group
+@needs in_group,!in_player_group
+@invites ask_grp_whopull
 who wants to pull next?
+@needs in_group,!in_player_group
+@invites
+@needs in_group,!in_player_group,grp_hunted
+@invites
 nice one, that went smooth
+@needs in_group,!in_player_group
+@invites
+@needs in_group,!in_player_group,grp_hunted
+@invites
 med up, then we go again
+@needs in_group,!in_player_group
+@invites
+@needs in_group,!in_player_group,grp_hunted
+@invites
 loot to whoever needs it, i am set
+@needs in_group,!in_player_group
+@invites
+@needs in_group,!in_player_group,grp_hunted
+@invites
 that last pull was close, lets slow down
+@needs in_group,!in_player_group
+@invites
+@needs in_group,!in_player_group,grp_hunted
+@invites
 {monsters} respawn fast here, love it
+@needs in_group,!in_player_group
+@invites
+@needs in_group,!in_player_group,grp_hunted
+@invites
 heals were great that round, ty
+@needs in_group,!in_player_group
+@invites
+@needs in_group,!in_player_group,grp_hunted
+@invites
 lets move a bit closer to the spawn
+@needs in_group,!in_player_group
+@invites
 slow and steady, nobody dies
+@needs in_group,!in_player_group,grp_hunted
+@invites
 good xp, lets stay till the camp gets old
+@needs in_group,!in_player_group
+@invites
+@needs in_group,!in_player_group,grp_hunted
+@invites
 i need a few minutes, sitting for power
+@needs in_group,!in_player_group
+@invites
+@needs in_group,!in_player_group
+@invites ask_grp_here
 camp check, everyone still here?
+@needs in_group,!in_player_group
+@invites
+@needs in_group,!in_player_group,grp_hunted
+@invites ask_grp_again
 same group tomorrow? this works
+@needs in_group,!in_player_group
+@invites
 @invites ask_where
+@needs in_group,!in_player_group,grp_hunted
+@invites ask_grp_after
 where do we go after this camp?
+@needs in_group,!in_player_group
+@invites ask_where
 @invites ask_anyone
+@needs in_group,!in_player_group
+@invites ask_grp_potions
 anyone else almost out of potions?
+@needs in_group,!in_player_group
+@invites ask_anyone
 @invites ask
+@needs in_group,!in_player_group,grp_hunted
+@invites ask_grp_coin
 split the coin at the end?
+@needs in_group,!in_player_group
+@invites ask
+@invites joke
+@needs in_group,!in_player_group,grp_hunted
 @invites joke
 who broke the mez? be honest
+@needs in_group,!in_player_group
+@invites joke
+@needs in_group,!in_player_group,grp_hunted
+@invites joke
 stop pulling yellows, we are not that good
+@needs in_group,!in_player_group
+@invites joke
+@needs in_group,!in_player_group,grp_hunted
+@invites joke
 i call the next drop, kidding
+@needs in_group,!in_player_group
+@invites joke
+@needs in_group,!in_player_group,grp_hunted
+@invites joke
 we need a better puller or a better healer, not sure which
+@needs in_group,!in_player_group
+@invites joke

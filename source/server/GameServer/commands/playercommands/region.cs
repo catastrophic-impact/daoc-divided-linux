@@ -45,6 +45,7 @@ namespace DOL.GS.Commands
             }
 
             Broadcast(client.Player, message);
+            AutonomousBotChatCoordinator.OnPlayerRegionChat(client.Player, message); // daoc-divided-linux: bots answer
             client.Player.TempProperties.SetProperty(BROAD_TICK, client.Player.CurrentRegion.Time);
         }
 

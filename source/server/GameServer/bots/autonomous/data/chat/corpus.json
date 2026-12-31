@@ -260296,6 +260296,2438 @@
    "id": "b8dad5a41c24"
   },
   {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_stay"
+   ],
+   "text": "stay a bit, its going well",
+   "id": "b6d845ae7922"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_stay"
+   ],
+   "text": "lets move on, im up for a change",
+   "id": "1ee02a3e00a3"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_stay"
+   ],
+   "text": "stay for a few more, then move",
+   "id": "7795167418bb"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_stay"
+   ],
+   "text": "either works for me",
+   "id": "a5299417c398"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_stay"
+   ],
+   "text": "stay, no point walking if its good",
+   "id": "288cf5bc34d0"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_stay"
+   ],
+   "text": "move on if you like, im ready",
+   "id": "428619f46c6c"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_push"
+   ],
+   "text": "sure, carefully",
+   "id": "02e7d3d906d4"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_push"
+   ],
+   "text": "yes, but slow",
+   "id": "2fddaf90a51f"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_push"
+   ],
+   "text": "lets do it, stay close",
+   "id": "4265c27d85b4"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_push"
+   ],
+   "text": "maybe after a breather",
+   "id": "101a2f867041"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_push"
+   ],
+   "text": "id stay here, but your call",
+   "id": "89fbf70003f7"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_push"
+   ],
+   "text": "go on then, im behind you",
+   "id": "237676fa8257"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_vendor"
+   ],
+   "text": "nope, all stocked",
+   "id": "0961c91e899d"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_vendor"
+   ],
+   "text": "im good, ty for asking",
+   "id": "4dd06d8b0dec"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_vendor"
+   ],
+   "text": "just sold, ready to go",
+   "id": "ec729ddf776b"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_vendor"
+   ],
+   "text": "one sec to sell, then im good",
+   "id": "15c190c142d2"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_vendor"
+   ],
+   "text": "nothing for me",
+   "id": "1ad71ebc4709"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_vendor"
+   ],
+   "text": "all set, lets head out",
+   "id": "ed386d88ea1e"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_pull"
+   ],
+   "text": "yeah go ahead",
+   "id": "bca99384ed34"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_pull"
+   ],
+   "text": "yep, bring it",
+   "id": "e1e014d6563f"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_pull"
+   ],
+   "text": "ready, pull away",
+   "id": "33c163ecf725"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_pull"
+   ],
+   "text": "sure, one at a time",
+   "id": "ad444e88504b"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_pull"
+   ],
+   "text": "give me a sec then yes",
+   "id": "1dad7faaf1b1"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_pull"
+   ],
+   "text": "do it",
+   "id": "52f59b00bbb1"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_roll"
+   ],
+   "text": "sure, /random it",
+   "id": "8ca28af5079d"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_roll"
+   ],
+   "text": "go ahead and roll",
+   "id": "f30ded77847f"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_roll"
+   ],
+   "text": "take it if you can use it",
+   "id": "08e3d54c647b"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_roll"
+   ],
+   "text": "roll, highest wins",
+   "id": "b6e7b31fe878"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_roll"
+   ],
+   "text": "i pass, you lot roll",
+   "id": "8d38652b93c4"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_roll"
+   ],
+   "text": "no objection from me",
+   "id": "1534427a9db4"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_coin"
+   ],
+   "text": "sure, even split",
+   "id": "bbf560cbea06"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_coin"
+   ],
+   "text": "works for me",
+   "id": "c7820963eceb"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_coin"
+   ],
+   "text": "keep it, im here for xp",
+   "id": "edb7dd64599f"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_coin"
+   ],
+   "text": "even shares sounds fair",
+   "id": "aa24b0846c3f"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_coin"
+   ],
+   "text": "yep, fine by me",
+   "id": "cd076122b6cd"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_coin"
+   ],
+   "text": "whatever the group wants",
+   "id": "e8251e2a3485"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_assist"
+   ],
+   "text": "assist whoever is leading",
+   "id": "596e22271f4d"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_assist"
+   ],
+   "text": "stick on the pullers target",
+   "id": "3e261d9e814a"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_assist"
+   ],
+   "text": "ill follow the tank",
+   "id": "25131da64d53"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_assist"
+   ],
+   "text": "just hit what the leader hits",
+   "id": "243459997fc6"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_assist"
+   ],
+   "text": "assist the lead, keep it simple",
+   "id": "9ded27a51111"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_assist"
+   ],
+   "text": "whoever pulls, call it out",
+   "id": "b8070e19b3a1"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_touch"
+   ],
+   "text": "sure, send me a tell sometime",
+   "id": "b4f83f64d0e8"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_touch"
+   ],
+   "text": "yeah, this group works",
+   "id": "54e3587ded69"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_touch"
+   ],
+   "text": "id group again",
+   "id": "819678f87052"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_touch"
+   ],
+   "text": "count me in",
+   "id": "d0a65d85b956"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_touch"
+   ],
+   "text": "would be nice, yeah",
+   "id": "a98018191c9d"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_touch"
+   ],
+   "text": "always happy to, send a tell",
+   "id": "1dbfc20cc493"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_room"
+   ],
+   "text": "more of the same, i think",
+   "id": "4ae0b499b5c8"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_room"
+   ],
+   "text": "not sure, lets peek carefully",
+   "id": "2e9d37dc621c"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_room"
+   ],
+   "text": "no idea, stay close",
+   "id": "6ed951100c0b"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_room"
+   ],
+   "text": "something bigger, probably",
+   "id": "80fc1e89a11f"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_room"
+   ],
+   "text": "never been that far",
+   "id": "080e1d3108b0"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_room"
+   ],
+   "text": "trouble, most likely. go slow",
+   "id": "5dfce5a3deec"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_power"
+   ],
+   "text": "im fine for now",
+   "id": "157f31fdde70"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_power"
+   ],
+   "text": "could use a little, ty",
+   "id": "dc235473cdb3"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_power"
+   ],
+   "text": "all good here",
+   "id": "5aaa0ffc3abd"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_power"
+   ],
+   "text": "a top up wouldnt hurt",
+   "id": "f1cc1022a094"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_power"
+   ],
+   "text": "nope, plenty left",
+   "id": "7e2c85cb9c5b"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_power"
+   ],
+   "text": "not yet, ty for asking",
+   "id": "7250ba05885f"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_whopull"
+   ],
+   "text": "ill take a turn",
+   "id": "daf94b67bc92"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_whopull"
+   ],
+   "text": "not me, you do it",
+   "id": "0ffeebf82d80"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_whopull"
+   ],
+   "text": "i can, give me a sec",
+   "id": "9f05eafbc561"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_whopull"
+   ],
+   "text": "whoever has range",
+   "id": "e59beb53a39d"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_whopull"
+   ],
+   "text": "let the tank do it",
+   "id": "51e5baad96bb"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_whopull"
+   ],
+   "text": "sure, ill grab the next one",
+   "id": "87d399254b1a"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_here"
+   ],
+   "text": "still with you",
+   "id": "c90efc82d50e"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_here"
+   ],
+   "text": "yep, awake",
+   "id": "8d825e7f8396"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_here"
+   ],
+   "text": "yep, here",
+   "id": "589c19198622"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_here"
+   ],
+   "text": "right behind you",
+   "id": "b2e747390488"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_here"
+   ],
+   "text": "right here",
+   "id": "173ef0f09904"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_here"
+   ],
+   "text": "yes, carry on",
+   "id": "2debd69b425d"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_again"
+   ],
+   "text": "id be up for that",
+   "id": "411f4e1d823c"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_again"
+   ],
+   "text": "if im on, sure",
+   "id": "c1ccf4f3b1fb"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_again"
+   ],
+   "text": "yeah, this went well",
+   "id": "e1951090fe31"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_again"
+   ],
+   "text": "send me a tell when youre on",
+   "id": "f77627b8f1d2"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_again"
+   ],
+   "text": "count me in if i can",
+   "id": "5569a758a9d8"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_again"
+   ],
+   "text": "sounds good to me",
+   "id": "2853a642a439"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_after"
+   ],
+   "text": "somewhere a notch tougher",
+   "id": "fa02b543048a"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_after"
+   ],
+   "text": "town to sell, then see",
+   "id": "50fae98c6891"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_after"
+   ],
+   "text": "lets see how far this one takes us",
+   "id": "f1a13b25a4ad"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_after"
+   ],
+   "text": "deeper in, maybe",
+   "id": "57d7afa11874"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_after"
+   ],
+   "text": "wherever the xp is",
+   "id": "99d5eb76f9c5"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_after"
+   ],
+   "text": "happy to follow",
+   "id": "74752d341566"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_potions"
+   ],
+   "text": "im running low too",
+   "id": "46f0dad725b1"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_potions"
+   ],
+   "text": "still got a few",
+   "id": "116c4e38cfb5"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_potions"
+   ],
+   "text": "ran out ages ago",
+   "id": "a6a4644f235e"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_potions"
+   ],
+   "text": "plenty here",
+   "id": "fb29a6e264f9"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_potions"
+   ],
+   "text": "could use a town trip",
+   "id": "31c15678fd39"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_grp_potions"
+   ],
+   "text": "fine for now",
+   "id": "f11efa8df710"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_sorry"
+   ],
+   "text": "nah you are fine",
+   "id": "9f94e7623bc7"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_sorry"
+   ],
+   "text": "all good, honestly",
+   "id": "9fafe6df6239"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_sorry"
+   ],
+   "text": "no harm done",
+   "id": "39dbf0490ccf"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_sorry"
+   ],
+   "text": "forget it, its nothing",
+   "id": "5eb0928b1092"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_sorry"
+   ],
+   "text": "its fine :)",
+   "id": "dfc4d9f520f9"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_sorry"
+   ],
+   "text": "we all do it",
+   "id": "adc28a81ec92"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_come"
+   ],
+   "text": "send me an invite and ill head over",
+   "id": "8e46ace8d9f2"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_come"
+   ],
+   "text": "sure, /invite me and ill come",
+   "id": "2621ce0cb810"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_come"
+   ],
+   "text": "invite me and ill make my way",
+   "id": "2af1fb44e53b"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_come"
+   ],
+   "text": "can do, shoot me an invite",
+   "id": "dbbb65fa267b"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_selling"
+   ],
+   "text": "nothing on me right now",
+   "id": "9f26f359622a"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_selling"
+   ],
+   "text": "not me, try the Realm Exchange",
+   "id": "e2328d2530f8"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_selling"
+   ],
+   "text": "nothing worth your coin",
+   "id": "288d406d834e"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_selling"
+   ],
+   "text": "check the Realm Exchange, more choice there",
+   "id": "8d739e858c4a"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_money"
+   ],
+   "text": "saving up, sorry",
+   "id": "5051150b1f87"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_money"
+   ],
+   "text": "barely enough for repairs",
+   "id": "9c4c016780a8"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_money"
+   ],
+   "text": "not much, gear ate it all",
+   "id": "4fca798f7b58"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_money"
+   ],
+   "text": "im broke, honestly",
+   "id": "0b2e935cf298"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_likeclass"
+   ],
+   "text": "yeah, love it",
+   "id": "5a17e2480a5d"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_likeclass"
+   ],
+   "text": "most days, yes",
+   "id": "5600fc7ac1e6"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_likeclass"
+   ],
+   "text": "it grows on you",
+   "id": "de58ab910d4a"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_likeclass"
+   ],
+   "text": "wouldnt swap it",
+   "id": "90976e884147"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_likeclass"
+   ],
+   "text": "its fun once it clicks",
+   "id": "c22f25e1ce63"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_likeclass"
+   ],
+   "text": "ask me after the next death",
+   "id": "a1770186103d"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_tips"
+   ],
+   "text": "group up whenever you can",
+   "id": "fc50aea6a5c1"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_tips"
+   ],
+   "text": "visit your trainer each level",
+   "id": "bf9b4df2aa72"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_tips"
+   ],
+   "text": "bind near where you hunt",
+   "id": "1143672007c6"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_tips"
+   ],
+   "text": "rest before a pull, not during",
+   "id": "8bd9fe20dfe6"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_tips"
+   ],
+   "text": "kill blue and yellow, leave the purple",
+   "id": "847c0402afd1"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_tips"
+   ],
+   "text": "carry a horse ticket, save your legs",
+   "id": "3cec254d1bef"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_xpthere"
+   ],
+   "text": "pretty decent so far",
+   "id": "30f6abe4e2fb"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_xpthere"
+   ],
+   "text": "steady, if nobody wipes",
+   "id": "aa75b6f04888"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_xpthere"
+   ],
+   "text": "better with a group",
+   "id": "15e035e3521b"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_xpthere"
+   ],
+   "text": "good enough to stay a while",
+   "id": "fda908e42c6c"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_buffs"
+   ],
+   "text": "nothing to spare right now, sorry",
+   "id": "cda7142432df"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_buffs"
+   ],
+   "text": "group up and whatever i have is yours",
+   "id": "f6d01ed1ef67"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_buffs"
+   ],
+   "text": "not out here, sorry",
+   "id": "d7220ebc5c45"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_buffs"
+   ],
+   "text": "nothing that reaches from here",
+   "id": "cc7fad48f7c2"
+  },
+  {
    "kind": "group",
    "topic": "group",
    "realm": "*",
@@ -260311,7 +262743,7 @@
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "ask",
+   "invites": "ask_grp_pull",
    "text": "pull?",
    "id": "541349466817"
   },
@@ -260326,7 +262758,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_capital"
+    "!in_capital",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -260346,7 +262779,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_capital"
+    "!in_capital",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -260366,7 +262800,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_capital"
+    "!in_capital",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -260386,7 +262821,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_capital"
+    "!in_capital",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -260406,7 +262842,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_capital"
+    "!in_capital",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -260466,12 +262903,13 @@
    ],
    "needs": [
     "in_group",
-    "!in_capital"
+    "!in_capital",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "ask",
+   "invites": "ask_grp_roll",
    "text": "roll for it?",
    "id": "781d44fac59b"
   },
@@ -260486,7 +262924,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_capital"
+    "!in_capital",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -260506,7 +262945,8 @@
    ],
    "needs": [
     "in_group",
-    "at_camp"
+    "at_camp",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -260531,7 +262971,7 @@
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "ask_anyone",
+   "invites": "ask_grp_assist",
    "text": "who is main assist?",
    "id": "5957a6f8df4b"
   },
@@ -260546,7 +262986,8 @@
    ],
    "needs": [
     "in_group",
-    "in_dungeon"
+    "in_dungeon",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -260605,13 +263046,13 @@
     50
    ],
    "needs": [
-    "in_group",
-    "in_player_group"
+    "in_player_group",
+    "grp_long"
    ],
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "ask_anyone",
+   "invites": "ask_grp_touch",
    "text": "anyone want to stay in touch after this?",
    "id": "a31fcc71cbd2"
   },
@@ -260626,7 +263067,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_capital"
+    "!in_capital",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -260646,7 +263088,8 @@
    ],
    "needs": [
     "in_group",
-    "in_dungeon"
+    "in_dungeon",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -260666,7 +263109,8 @@
    ],
    "needs": [
     "in_group",
-    "at_camp"
+    "at_camp",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -260686,7 +263130,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_capital"
+    "!in_capital",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -260706,7 +263151,8 @@
    ],
    "needs": [
     "in_group",
-    "at_camp"
+    "at_camp",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -260731,7 +263177,7 @@
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "ask_know",
+   "invites": "ask_grp_room",
    "text": "anyone know what is past this room?",
    "id": "5e7bb1de510a"
   },
@@ -261260,7 +263706,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_capital"
+    "!in_capital",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -261292,7 +263739,7 @@
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "ask_anyone",
+   "invites": "ask_grp_power",
    "text": "anyone need power?",
    "id": "cfb3361d0ce0"
   },
@@ -266306,6 +268753,906 @@
   {
    "kind": "group",
    "topic": "group",
+   "realm": "mid",
+   "class": [
+    "Valkyrie"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "shield up, spear ready, lets find something to hit",
+   "id": "8a828602a74b"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "mid",
+   "class": [
+    "Valkyrie"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "nothing like blade and spell together",
+   "id": "bae903a3c557"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "mid",
+   "class": [
+    "Valkyrie"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "that felt good, shield and all",
+   "id": "d2ac55e3359a"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "mid",
+   "class": [
+    "Valkyrie"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "holding the line and calling lightning, love it",
+   "id": "a9ebb217ef5e"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "hib",
+   "class": [
+    "Vampiir"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "getting thirsty, lets find something",
+   "id": "0e5c3ee679ba"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "hib",
+   "class": [
+    "Vampiir"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "no staff, no plate, just claws and speed",
+   "id": "c0f8e499c95b"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "hib",
+   "class": [
+    "Vampiir"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "the fight feeds me, keep them coming",
+   "id": "9b8f85b77d0f"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "hib",
+   "class": [
+    "Vampiir"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "quick, quiet and drained, just how i like it",
+   "id": "4a1de61525c3"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "hib",
+   "class": [
+    "Bainshee"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "my voice is warmed up, stand behind me",
+   "id": "44c0826178e9"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "hib",
+   "class": [
+    "Bainshee"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "careful, i get loud",
+   "id": "38263c32991c"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "hib",
+   "class": [
+    "Bainshee"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "did you hear that one? of course you did",
+   "id": "c795df7f7501"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "hib",
+   "class": [
+    "Bainshee"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "a good scream solves so much",
+   "id": "73cf1978bab2"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "mid",
+   "class": [
+    "Warlock"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "give me a moment to load up my chambers",
+   "id": "9626931ae37e"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "mid",
+   "class": [
+    "Warlock"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "chambers ready, bring me something",
+   "id": "9b670c864c1c"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "mid",
+   "class": [
+    "Warlock"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "all that waiting pays off when it goes",
+   "id": "9cf9a1e91204"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "mid",
+   "class": [
+    "Warlock"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "nothing beats letting a full chamber loose",
+   "id": "8886ac2c562a"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "alb",
+   "class": [
+    "Heretic"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "the church can frown all it likes",
+   "id": "4b2b5a61d5d0"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "alb",
+   "class": [
+    "Heretic"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "flail in hand, lets go to work",
+   "id": "62dd9e10ae7a"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "alb",
+   "class": [
+    "Heretic"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "watching it burn a little longer each second, lovely",
+   "id": "bcc4a876c078"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "alb",
+   "class": [
+    "Heretic"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "the longer they stand there the worse it gets",
+   "id": "1d35bca53b9a"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Mauler"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "fists are loose, ready when you are",
+   "id": "ea1201034120"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Mauler"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "no blade needed, trust me",
+   "id": "989aca4ed37c"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Mauler"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "nothing beats landing a clean strike",
+   "id": "0a1434b92975"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Mauler"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "my knuckles are having a great day",
+   "id": "11d4a19cbc04"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "alb",
+   "class": [
+    "Death Knight"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "the armor is heavy but it suits the mood",
+   "id": "5de5723d8bbd"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "alb",
+   "class": [
+    "Death Knight"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "point me at them",
+   "id": "4a95194cd611"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "alb",
+   "class": [
+    "Death Knight"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "dark work, well done",
+   "id": "e7af5ad728ea"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "alb",
+   "class": [
+    "Death Knight"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "they hit me, i take something back",
+   "id": "14854cb232f0"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "alb",
+   "class": [
+    "Pendragon Sovereign"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "for the crown, whenever you are ready",
+   "id": "66d76bce64a6"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "alb",
+   "class": [
+    "Pendragon Sovereign"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "a sovereign should lead from the front, but after you",
+   "id": "bb5a7950317a"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "alb",
+   "class": [
+    "Pendragon Sovereign"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "a royal showing, that",
+   "id": "e73597d089d4"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "alb",
+   "class": [
+    "Pendragon Sovereign"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "a worthy fight, the crown approves",
+   "id": "5fc32b07a9f2"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "mid",
+   "class": [
+    "Storm Sovereign"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "can you smell the storm coming?",
+   "id": "784651db092e"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "mid",
+   "class": [
+    "Storm Sovereign"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "hammer is humming, lets go",
+   "id": "1c41b6e5e4ff"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "mid",
+   "class": [
+    "Storm Sovereign"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "thunder does the talking",
+   "id": "3e2fe9a7154d"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "mid",
+   "class": [
+    "Storm Sovereign"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "lightning every swing, i will never tire of it",
+   "id": "9693aacf25ec"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "hib",
+   "class": [
+    "Tuatha Sovereign"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "the old blood is restless, lets move",
+   "id": "e172676d57b9"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "hib",
+   "class": [
+    "Tuatha Sovereign"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "whenever you are ready, the grove is watching",
+   "id": "0ffc706dc2f6"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "hib",
+   "class": [
+    "Tuatha Sovereign"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "the ancestors would have liked that one",
+   "id": "a5aac116f414"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "hib",
+   "class": [
+    "Tuatha Sovereign"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "old magic still bites",
+   "id": "fc26ffcf6f27"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
    "realm": "*",
    "class": [],
    "levels": [
@@ -266314,7 +269661,8 @@
    ],
    "needs": [
     "in_player_group",
-    "!in_capital"
+    "!in_capital",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -266334,7 +269682,8 @@
    ],
    "needs": [
     "in_player_group",
-    "!in_capital"
+    "!in_capital",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -266354,7 +269703,8 @@
    ],
    "needs": [
     "in_player_group",
-    "!in_capital"
+    "!in_capital",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -266394,7 +269744,8 @@
    ],
    "needs": [
     "in_player_group",
-    "!in_capital"
+    "!in_capital",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -266415,7 +269766,8 @@
    "needs": [
     "in_player_group",
     "!in_capital",
-    "!bot_leads"
+    "!bot_leads",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -266495,12 +269847,13 @@
    "needs": [
     "in_player_group",
     "!in_capital",
-    "!bot_leads"
+    "!bot_leads",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "ask_opinion",
+   "invites": "ask_grp_stay",
    "text": "your call, stay here or move on?",
    "id": "98ebbebe7081"
   },
@@ -266515,12 +269868,13 @@
    ],
    "needs": [
     "in_player_group",
-    "!in_capital"
+    "!in_capital",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "ask_opinion",
+   "invites": "ask_grp_stay",
    "text": "should we push on or stay here a bit?",
    "id": "7d6b2d39e4c9"
   },
@@ -266716,7 +270070,7 @@
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "ask",
+   "invites": "ask_grp_vendor",
    "text": "anything you need from the vendors before we go?",
    "id": "2d09bcd59d27"
   },
@@ -266811,12 +270165,13 @@
    ],
    "needs": [
     "in_player_group",
-    "in_dungeon"
+    "in_dungeon",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "ask_opinion",
+   "invites": "ask_grp_push",
    "text": "want to push one room further?",
    "id": "8200dc7e1afe"
   },
@@ -266831,7 +270186,8 @@
    ],
    "needs": [
     "in_player_group",
-    "evening"
+    "evening",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -266851,7 +270207,8 @@
    ],
    "needs": [
     "in_player_group",
-    "night"
+    "night",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -266871,7 +270228,8 @@
    ],
    "needs": [
     "in_player_group",
-    "night"
+    "night",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -266891,7 +270249,8 @@
    ],
    "needs": [
     "in_player_group",
-    "night"
+    "night",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -266916,7 +270275,7 @@
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "ask_anyone",
+   "invites": "ask_grp_whopull",
    "text": "who wants to pull next?",
    "id": "3b1f224c7c58"
   },
@@ -266931,7 +270290,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_player_group"
+    "!in_player_group",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -266951,7 +270311,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_player_group"
+    "!in_player_group",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -266971,7 +270332,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_player_group"
+    "!in_player_group",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -266991,7 +270353,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_player_group"
+    "!in_player_group",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -267011,7 +270374,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_player_group"
+    "!in_player_group",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -267031,7 +270395,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_player_group"
+    "!in_player_group",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -267051,7 +270416,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_player_group"
+    "!in_player_group",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -267091,7 +270457,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_player_group"
+    "!in_player_group",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -267111,7 +270478,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_player_group"
+    "!in_player_group",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -267136,7 +270504,7 @@
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "ask",
+   "invites": "ask_grp_here",
    "text": "camp check, everyone still here?",
    "id": "68cb7689553b"
   },
@@ -267151,12 +270519,13 @@
    ],
    "needs": [
     "in_group",
-    "!in_player_group"
+    "!in_player_group",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "ask",
+   "invites": "ask_grp_again",
    "text": "same group tomorrow? this works",
    "id": "2ad31ea7404c"
   },
@@ -267171,12 +270540,13 @@
    ],
    "needs": [
     "in_group",
-    "!in_player_group"
+    "!in_player_group",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "ask_where",
+   "invites": "ask_grp_after",
    "text": "where do we go after this camp?",
    "id": "37c3d4758515"
   },
@@ -267196,7 +270566,7 @@
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "ask_anyone",
+   "invites": "ask_grp_potions",
    "text": "anyone else almost out of potions?",
    "id": "0ffc762f5111"
   },
@@ -267211,12 +270581,13 @@
    ],
    "needs": [
     "in_group",
-    "!in_player_group"
+    "!in_player_group",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "ask",
+   "invites": "ask_grp_coin",
    "text": "split the coin at the end?",
    "id": "4e00654c5928"
   },
@@ -267231,7 +270602,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_player_group"
+    "!in_player_group",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -267251,7 +270623,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_player_group"
+    "!in_player_group",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -267271,7 +270644,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_player_group"
+    "!in_player_group",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
@@ -267291,7 +270665,8 @@
    ],
    "needs": [
     "in_group",
-    "!in_player_group"
+    "!in_player_group",
+    "grp_hunted"
    ],
    "intent": "",
    "mood": "",
