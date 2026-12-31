@@ -78,8 +78,27 @@ for n in range(7):
 k = new.index('<ButtonDef>'); new = new[:k] + rows + new[k:]
 assert new.count('CHANGE') == 7 and 'cgf_bot6' in new
 out = new.encode('latin-1')
-edits = [dict(At=i1, Remove=i2 - i1, Insert=base64.b64encode(out[j1:j2]).decode())
-         for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, stock, out, autojunk=False).get_opcodes() if tag != "equal"]
+
+
+def diff(before, after):
+    return [dict(At=i1, Remove=i2 - i1, Insert=base64.b64encode(after[j1:j2]).decode())
+            for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, before, after, autojunk=False).get_opcodes() if tag != "equal"]
+
+
+edits = diff(stock, out)
+
+# Group Search results: CONTACT -> MSG, INVITE beside it, the note line moves right.
+results_stock = stock_file(c.RESULTS_XML)
+assert sha(results_stock).startswith("9e60853f"), "not the stock results window"
+t = results_stock.decode('latin-1'); nl = '\r\n' if '\r\n' in t else '\n'
+i, j = block(t, 'ButtonDef', '<ControlId>1001</ControlId>'); contact = t[i:j]
+assert '<Label>CONTACT</Label>' in contact and '<X>25</X>' in contact
+invite = contact.replace('CONTACT', 'INVITE').replace('<X>25</X>', '<X>84</X>').replace('1001', str(c.INVITE_CONTROL))
+new = t[:i] + contact.replace('CONTACT', 'MSG') + nl + invite + t[j:]
+i, j = block(new, 'LabelDef', '<ControlId>1002</ControlId>'); note = new[i:j]
+assert '<Width>365</Width>' in note and '<X>84</X>' in note
+new = new[:i] + note.replace('<Width>365</Width>', '<Width>303</Width>').replace('<X>84</X>', '<X>146</X>') + new[j:]
+results_out = new.encode('latin-1')
 
 entry = next(e for e in upstream["Files"] if e["Path"] == c.DLL)
 dll = bytearray(client_patch.apply_entry(stock_file(c.DLL), entry))
@@ -87,14 +106,18 @@ assert sha(dll) == c.UPSTREAM_DLL, "the upstream game.dll patch changed: check t
 for at, before, after in c.dll_changes():
     assert before is None or dll[at:at + len(before)] == before, hex(at)
     assert at != c.SECTION_RAW + c.CAVE or not any(dll[at:c.SECTION_RAW + c.SECTION_END]), "the spare space is in use"
+    assert at != c.INVITE_CAVE - 0x400000 or not any(dll[at:c.INVITE_CAVE_END - 0x400000]), "the .text tail is in use"
     dll[at:at + len(after)] = after
 
 tool = HERE / "cgf_patch.py"
 text = tool.read_text()
-for name, value in (("OUTPUT_DLL", sha(dll)), ("XML_STOCK", sha(stock)), ("XML_OUTPUT", sha(out))):
+for name, value in (("OUTPUT_DLL", sha(dll)), ("XML_STOCK", sha(stock)), ("XML_OUTPUT", sha(out)),
+                    ("RESULTS_STOCK", sha(results_stock)), ("RESULTS_OUTPUT", sha(results_out))):
     text = re.sub(name + r" = '[^']*'", f"{name} = '{value}'", text)
-text = re.sub(r"XML_SIZE = .*", f"XML_SIZE = {len(out)}", text)
-listing = "XML_EDITS = [\n" + "".join(f"    {e!r},\n" for e in edits) + "]\n"
-text = re.sub(r"XML_EDITS = \[.*?\n?\]\n", lambda match: listing, text, flags=re.S)
+for name, size, table, entries in (("XML_SIZE", len(out), "XML_EDITS", edits),
+                                   ("RESULTS_SIZE", len(results_out), "RESULTS_EDITS", diff(results_stock, results_out))):
+    text = re.sub(rf"^{name} = .*", f"{name} = {size}", text, flags=re.M)
+    listing = f"{table} = [\n" + "".join(f"    {e!r},\n" for e in entries) + "]\n"
+    text = re.sub(rf"^{table} = \[.*?\n?\]\n", lambda match: listing, text, flags=re.S | re.M)
 tool.write_text(text)
 print(f"cgf_patch.py refilled: game.dll {sha(dll)[:8]}, window {sha(out)[:8]}, {len(edits)} edits")

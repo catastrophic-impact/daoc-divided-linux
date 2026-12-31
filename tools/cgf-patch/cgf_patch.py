@@ -15,6 +15,10 @@ game.dll (on top of the class-slot patch, no retail bytes needed to merge):
     reply is 4 settings bytes, then 0xC6 and the text (NUL ended), so the wording needs no client change.
 The window layout (ui/atlantis/casual_group_finder_window.xml) gets the checkbox, buttons and label. The merged patch is applied and
 restored by tui/client_patch.py and the launcher like any other.
+
+Group Search results window (ui/atlantis/group_results_window.xml): CONTACT is relabelled MSG (it already starts a
+/send to the selected name) and gets an INVITE button beside it. A stub in .text's unused tail sends "&invite <name>"
+through the client's own command-line sender.
 """
 import base64
 import json
@@ -23,7 +27,7 @@ import sys
 
 DLL, XML = 'game.dll', 'ui/atlantis/casual_group_finder_window.xml'
 UPSTREAM_DLL = 'f6660890b738a6b98a5d88543dfa10ba7a7ebf9ebb7224eea311031038f5f73a'
-OUTPUT_DLL = '85e9878b45d2c80e604bc9088e4d96c0e7cda2ddec18ec82a554b16f8f402ced'
+OUTPUT_DLL = 'c4175ff5f04d84e05303d33580ad9247c3a3d0e60d15a3448303615cc2873cdb'
 XML_STOCK = 'fe5fa664d284bb434d35ccfeb2a229c92ce960f09f5be2f30e8499e3637a4f6f'
 XML_OUTPUT = '098a3c7afb69b52f9edc38594e110d9e81212edd4fd0e1951bf7baa9ec2b69ec'
 XML_SIZE = 15625
@@ -50,6 +54,28 @@ XML_EDITS = [
     {'At': 6222, 'Remove': 2, 'Insert': 'OTI='},
     {'At': 6421, 'Remove': 6, 'Insert': 'U1RPUA=='},
 ]
+
+RESULTS_XML = 'ui/atlantis/group_results_window.xml'
+RESULTS_STOCK = '9e60853f6e55a41d63faabc5b95549791a51be119e6b8f0e81d8876d6214bc18'
+RESULTS_OUTPUT = '70fabccba6efaeee246f3c5a771c1e533c2c67917564f045d31705e46367148c'
+RESULTS_SIZE = 6705
+RESULTS_EDITS = [
+    {'At': 2230, 'Remove': 7, 'Insert': 'TVNH'},
+    {'At': 2398, 'Remove': 0, 'Insert': 'PC9Db250cm9sSWQ+DQoJCTwvQnV0dG9uRGVmPg0KPEJ1dHRvbkRlZj4NCgkJCTxUZW1wbGF0ZU5hbWU+YnV0dG9uX2xhcmdlPC9UZW1wbGF0ZU5hbWU+DQoJCQk8TGFiZWw+SU5WSVRFPC9MYWJlbD4NCgkJCTxQb3NpdGlvbj4NCgkJCQk8WD44NDwvWD4NCgkJCQk8WT4xMDwvWT4NCgkJCTwvUG9zaXRpb24+DQoJCQk8QWxpZ25tZW50Pg0KCQkJCTxPZmZzZXRCb3R0b20+dHJ1ZTwvT2Zmc2V0Qm90dG9tPg0KCQkJPC9BbGlnbm1lbnQ+DQoJCQk8Q29udHJvbElkPjEwMDM='},
+    {'At': 2607, 'Remove': 2, 'Insert': 'MDM='},
+    {'At': 2704, 'Remove': 1, 'Insert': 'MQ=='},
+    {'At': 2706, 'Remove': 0, 'Insert': 'Ng=='},
+]
+
+# INVITE: control id, the zero tail of .text it lives in (up to the next page), and what it calls.
+INVITE_CONTROL = 1003
+INVITE_CAVE, INVITE_CAVE_END = 0x79BA40, 0x79C000
+TEXT_SIZE_AT = 0x250 + 8       # the .text section header's VirtualSize: extended over the cave
+RESULTS_CLICK = 0x52B214      # in the results window's click handler: edx = control id, esi = window
+RESULTS_DONE = 0x52B2C8       # its epilogue (pops edi, esi, ebx)
+SELECTED_NAME = 0x48052E      # cdecl (row) -> name or 0
+SPRINTF = 0x771597            # cdecl (buffer, format, ...)
+SEND_COMMAND = 0x42B680       # cdecl (text starting '&'): what typing a command sends
 
 # Settings byte 2, also read by the server (GroupFinderSettings).
 TANK, HEALER, BUFFER, SPEED, CROWD, DPS = 1, 2, 4, 8, 16, 32
@@ -215,6 +241,38 @@ def cave():
     return data + a.done(), hooks
 
 
+def invite_stub():
+    """The INVITE click. Nothing is writable here, so the command is built on the stack."""
+    a = Asm(INVITE_CAVE)
+    command = b'&invite %s\0'
+    a.raw('81fa' + struct.pack('<I', INVITE_CONTROL).hex())
+    a.jump('74', 'invite')
+    a.raw('b8e9030000')                                             # the replaced mov eax, 1001
+    a.rel('e9', RESULTS_CLICK + 5)
+    a.label('invite')
+    a.raw('57 8b86bc000000 85c0')                                   # push edi (the epilogue pops it); the list box
+    a.jump('74', 'done')
+    a.raw('ff707c')                                                 # selected row
+    a.rel('e8', SELECTED_NAME)
+    a.raw('59 85c0')
+    a.jump('74', 'done')
+    a.raw('803800')
+    a.jump('74', 'done')
+    a.raw('83ec60 50')                                              # 96-byte buffer; the name
+    format_at = len(a.code) + 1
+    a.raw('6800000000 8d442408 50')
+    a.rel('e8', SPRINTF)
+    a.raw('83c40c 54')                                              # esp = buffer
+    a.rel('e8', SEND_COMMAND)
+    a.raw('83c464')
+    a.label('done')
+    a.rel('e9', RESULTS_DONE)
+    a.code[format_at:format_at + 4] = struct.pack('<I', a.here)
+    code = a.done() + command
+    assert INVITE_CAVE + len(code) <= INVITE_CAVE_END
+    return code
+
+
 def dll_changes():
     """[(file offset in the patched game.dll, expected bytes or None, new bytes)]"""
     code, hooks = cave()
@@ -230,6 +288,10 @@ def dll_changes():
     changes.append((0x526B56 - 0x400000, bytes.fromhex('0f842b010000'),
                     b'\x0f\x84' + struct.pack('<i', 0x526BB0 - (0x526B56 + 6))))
     changes.append((0x526C87 - 0x400000, bytes.fromhex('8bc5'), bytes.fromhex('eb07')))   # no closing after sending
+    changes.append((TEXT_SIZE_AT, bytes.fromhex('32aa3900'), struct.pack('<I', INVITE_CAVE_END - 0x401000)))
+    changes.append((INVITE_CAVE - 0x400000, None, invite_stub()))
+    changes.append((RESULTS_CLICK - 0x400000, bytes.fromhex('b8e9030000'),
+                    b'\xe9' + struct.pack('<i', INVITE_CAVE - (RESULTS_CLICK + 5))))
     return changes
 
 
@@ -266,7 +328,7 @@ def compose(edits, changes):
 
 
 def merge(patch):
-    files = [e for e in patch['Files'] if e['Path'] != XML]
+    files = [e for e in patch['Files'] if e['Path'] not in (XML, RESULTS_XML)]
     dll = next(e for e in files if e['Path'] == DLL)
     if dll['OutputSha256'] != UPSTREAM_DLL:
         raise ValueError('The upstream game.dll patch changed: check the hooks in cgf_patch.py against it.')
@@ -274,6 +336,8 @@ def merge(patch):
     dll['OutputSha256'] = OUTPUT_DLL
     at = files.index(dll) + 1
     files.insert(at, dict(Path=XML, InputSha256=XML_STOCK, OutputSha256=XML_OUTPUT, OutputSize=XML_SIZE, Edits=XML_EDITS))
+    files.insert(at + 1, dict(Path=RESULTS_XML, InputSha256=RESULTS_STOCK, OutputSha256=RESULTS_OUTPUT,
+                              OutputSize=RESULTS_SIZE, Edits=RESULTS_EDITS))
     return {**patch, 'Files': files}
 
 
@@ -285,4 +349,4 @@ if __name__ == '__main__':
     result = merge(source)
     with open(sys.argv[2], 'w', encoding='utf-8') as stream:
         json.dump(result, stream)
-    print('Client patch with our /cgf window: ' + sys.argv[2])
+    print('Client patch with our windows: ' + sys.argv[2])

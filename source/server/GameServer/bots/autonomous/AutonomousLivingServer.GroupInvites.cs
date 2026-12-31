@@ -93,20 +93,6 @@ public static partial class AutonomousLivingServer
     /// <summary>Who answers "any lfg?": within two levels of the level asked for. Pure.</summary>
     public static bool FitsLfgCall(int botLevel, int level) => Math.Abs(botLevel - level) <= 2;
 
-    /// <summary>The window's list is one byte long and solo rows are numbered from 30.</summary>
-    private const int MaximumListedBots = 30;
-
-    /// <summary>
-    /// daoc-divided-linux: the gamebots the client's Group Search window lists: free, about the player's level ("any
-    /// lfg?"'s two levels) and near enough for /invite by name to reach them.
-    /// </summary>
-    public static GameBot[] BotsLookingForGroup(GamePlayer player) =>
-        player == null ? [] : AutonomousBotRegistry.Snapshot()
-            .Where(bot => CanTalk(bot) && bot.Group == null && bot.PlayerGroupLeader == null && !bot.IsOnStableMasterRoute &&
-                          FitsLfgCall(bot.Level, player.Level) && BotGroupInvite.CloseEnoughToInviteByName(player, bot) &&
-                          ServerRules.HybridCoopRules.CanGroup(player, bot) && BotGroupInvite.DutyOf(bot) == BotGroupInvite.Duty.None)
-            .OrderBy(bot => bot.GetDistanceTo(player)).Take(MaximumListedBots).ToArray();
-
     private static readonly Dictionary<string, long> NextLfgAnswer = new(StringComparer.OrdinalIgnoreCase);
 
     /// <summary>

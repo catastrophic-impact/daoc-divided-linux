@@ -1,6 +1,8 @@
 CHANGES (short tldr, newest first)
 
 2026-12-31
+- Group Search results: CONTACT is now MSG (starts a tell), and a new INVITE button invites the selected name. Needs the game files set up again.
+- The Group Search window lists every ungrouped player and bot of your realm within 5 levels, wherever they are. /invite brings a far bot to you.
 - In fights against players or bots, bots sometimes hesitate before a spell or ability: 1 time in 5 (up to 1 s), or 2 in 5 (0.5-1.5 s) while under attack. Heals, cures and Purge included; songs and styles not.
 - Bots no longer know a player's or bot's crowd control immunity: they remember what they saw land for about a minute, share it in their group, and learn when a cast bounces off. Monsters are unchanged.
 - Bots that know Nearsight now aim it at enemy casters and archers.

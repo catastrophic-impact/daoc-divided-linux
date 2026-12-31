@@ -102,7 +102,7 @@ Target a named guard and type /task for a kill task, or a townsperson for a deli
 You can name a class or spec: lf cleric, lf merc, lf cursing warlock.
 
 /invite <name> reaches any free bot of your realm. It arrives in your zone after about ten seconds and walks to you.
-The group search window lists free bots near you and about your level.
+The group search window lists ungrouped players and bots of your realm within 5 levels of you, anywhere.
 /invites off stops bots from inviting you unasked.
 /who <class> or /who <level> <level> shows who is on.""",
 

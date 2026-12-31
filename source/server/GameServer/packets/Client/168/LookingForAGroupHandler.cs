@@ -1,4 +1,4 @@
-using System.Collections;
+using System.Collections.Generic;
 
 namespace DOL.GS.PacketHandler.Client.v168
 {
@@ -9,7 +9,7 @@ namespace DOL.GS.PacketHandler.Client.v168
 		protected override void HandlePacketInternal(GameClient client, GSPacketIn packet)
 		{
 			byte grouped = (byte)packet.ReadByte();
-			ArrayList list = new ArrayList();
+			var list = new List<GroupSearchRow>();
 			if (grouped != 0x00)
 			{
 				var groups = GroupMgr.ListGroupByStatus(0x00);
@@ -18,28 +18,17 @@ namespace DOL.GS.PacketHandler.Client.v168
 					foreach (Group group in groups)
 						if (GameServer.ServerRules.IsAllowedToGroup(group.Leader, client.Player, true))
 						{
-							list.Add(group.Leader);
+							list.Add(GroupSearchList.Row(group.Leader));
 						}
 				}
 			}
 
-			var Lfg = GroupMgr.LookingForGroupPlayers();
+			// daoc-divided-linux: every ungrouped player and gamebot of the realm near the player's level.
+			list.AddRange(GroupSearchList.SoloRows(client.Player));
+			if (list.Count > GroupSearchList.MaximumRows)
+				list.RemoveRange(GroupSearchList.MaximumRows, list.Count - GroupSearchList.MaximumRows);
 
-			if (Lfg != null)
-			{
-				foreach (GamePlayer player in Lfg)
-				{
-					if (player != client.Player && GameServer.ServerRules.IsAllowedToGroup(client.Player, player, true))
-					{
-						list.Add(player);
-					}
-				}
-			}
-
-			// daoc-divided-linux: free gamebots you could invite right now are looking too.
-			list.AddRange(AutonomousLivingServer.BotsLookingForGroup(client.Player));
-
-			client.Out.SendFindGroupWindowUpdate((GameLiving[])list.ToArray(typeof(GameLiving)));
+			client.Out.SendFindGroupWindowUpdate(list);
 		}
 	}
 }

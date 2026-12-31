@@ -77,7 +77,7 @@ properties (Options tab or `./daoc-admin options`). **†** marks changes not ye
 | **Loose following**: group bots stay put until you move a few steps away, each with its own short reaction time, and turn smoothly to watch you | they stop mirroring every step you take | they trail you a little |
 | **Group finder** (`/cgf`): tick your roles and press Search; free bots within five levels fill your group, one every 10 seconds † | a balanced group without asking around | needs the game files set up again; you wait while it fills |
 | **"run"** in group chat: bots break off, sprint to you and stay with you † | get out of a bad fight together | they do not fight back for at least 10 seconds unless you attack or give an order |
-| **Group Search window** lists free bots near you and about your level † | find a group without guessing names | only nearby bots are listed |
+| **Group Search window** lists every ungrouped player and bot of your realm within 5 levels, wherever they are, with MSG and INVITE buttons (needs the game files set up again) | find a group without guessing names | a longer list, and a far bot takes a while to reach you |
 | **"lf <class or role>"** (`lf healer`, `lf cursing warlock`; say, group, `/lfg` or realm chat): a free bot within five levels offers to join, and switches spec if the call needs it † | the group member you need, asleep or awake | bots respec for free |
 | **`/invite` reaches any free bot of your realm**: after about 10 seconds it appears at a bind stone or teleporter in your zone and walks over, or beside you if there is no way † | no meeting up first | distance no longer matters |
 | "any lfg?" is answered by a bot within two levels † | you can recruit from chat | none known |
