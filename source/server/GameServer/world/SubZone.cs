@@ -83,6 +83,9 @@ namespace DOL.GS
         private bool _isInitiatingTransition; // Guard. Only true for the duration of the `InitiateSubZoneTransition` method execution.
         private bool _isTransitionQueued;     // Persistent state flag indicating that the object will be processed by `ZoneService`.
 
+        // daoc-divided-linux: for Zone.GetObjectsInRadius (OpenDAoC aeeb337).
+        public bool IsRelocationPending => _isTransitionQueued;
+
         public LinkedListNode<GameObject> Node { get; }
         public SubZone CurrentSubZone { get; set; }
         public Zone DestinationZone { get; private set; }

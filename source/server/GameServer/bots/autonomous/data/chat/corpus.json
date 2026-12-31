@@ -260331,26 +260331,6 @@
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "chat",
-   "text": "ready when you are",
-   "id": "149a33e1d07b"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_group",
-    "!in_capital"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
    "invites": "none",
    "text": "need a sec, sitting for power",
    "id": "71e5e948b029"
@@ -260451,46 +260431,6 @@
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "chat",
-   "text": "gj all",
-   "id": "0846708c693f"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_group",
-    "!in_capital"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
-   "invites": "chat",
-   "text": "good group tonight",
-   "id": "a02489656849"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_group",
-    "!in_capital"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
    "invites": "none",
    "text": "brb, door",
    "id": "aa7235725bab"
@@ -260531,46 +260471,6 @@
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "chat",
-   "text": "loot is yours, i dont need it",
-   "id": "08f9e4e948f9"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_group",
-    "!in_capital"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
-   "invites": "ask_anyone",
-   "text": "anyone need this drop?",
-   "id": "1149fdb3a481"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_group",
-    "!in_capital"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
    "invites": "ask",
    "text": "roll for it?",
    "id": "781d44fac59b"
@@ -260591,69 +260491,9 @@
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "chat",
-   "text": "grats on the drop",
-   "id": "87b841fe7cd2"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_group",
-    "!in_capital"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
    "invites": "none",
    "text": "one more pull then i need a break",
    "id": "92c09f9c7275"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_group",
-    "at_camp"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
-   "invites": "chat",
-   "text": "camp bonus is nice here",
-   "id": "1fe23cbf7331"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_group",
-    "at_camp"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
-   "invites": "chat",
-   "text": "xp is great tonight",
-   "id": "502226edc060"
   },
   {
    "kind": "group",
@@ -260754,26 +260594,6 @@
    "invites": "none",
    "text": "everyone here? pulling in 5",
    "id": "7601a921fe50"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_group",
-    "in_player_group"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
-   "invites": "chat",
-   "text": "best group i have had all week honestly",
-   "id": "2a2ee9d477b6"
   },
   {
    "kind": "group",
@@ -261487,12 +261307,592 @@
    ],
    "needs": [
     "in_player_group",
-    "!in_capital"
+    "grp_fresh"
    ],
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "chat",
+   "invites": "none",
+   "text": "evening all, what are we hunting?",
+   "id": "f4d34c31f547"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "hey all, ready when you are",
+   "id": "13709bf5fbc4"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "glad to be here, lead the way",
+   "id": "6dc4bc5fb664"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "give me a sec to get my bags sorted",
+   "id": "db5936c7cc06"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "hi, first fight of the day for me",
+   "id": "35b12679a7f1"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "this looks like a solid group",
+   "id": "45d8354f63c5"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "anyone need anything before we start?",
+   "id": "eb75979d55d1"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "ok im set, point me at something",
+   "id": "7ac4a6ad4a1b"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "been waiting for a group, ty for having me",
+   "id": "3dd97f120fdc"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "what's the plan?",
+   "id": "7f8138d4e94a"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "buffs first, then trouble",
+   "id": "6f099af44cbd"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "i'm good for an hour or so",
+   "id": "5d1e9e0d43bf"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "hope you all like long fights",
+   "id": "e30494f60269"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "nice to have company for once",
+   "id": "d1fc6bb29c89"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "let's see what this group can do",
+   "id": "6fc56931599d"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "ty for the invite, was getting bored solo",
+   "id": "77d34eab4df5"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "where do you want me?",
+   "id": "d1d0823b4679"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "i'll follow, just don't lose me",
+   "id": "7a391a8cd3b3"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "warmed up and ready",
+   "id": "b8bdc386ef25"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "right, who are we annoying first?",
+   "id": "be0ff0af6137"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "fresh group, fresh start",
+   "id": "86001bb66857"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "first one's always the awkward one, lets get it done",
+   "id": "37f96975db89"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "ask_next",
+   "text": "so where are we heading?",
+   "id": "3a8a4015e68a"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_fresh"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "ask_next",
+   "text": "where to first?",
+   "id": "63ebbda3174c"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "that one hit like a cart",
+   "id": "f15390123ddd"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "clean one",
+   "id": "781c50b8fc68"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "that went better than i expected",
+   "id": "b6948d7e7b4b"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "nice work everyone",
+   "id": "5d0c7761b31a"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "gj all",
+   "id": "0846708c693f"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
    "text": "nice pull, smooth as anything",
    "id": "1d24b1ae04ad"
   },
@@ -261507,12 +261907,333 @@
    ],
    "needs": [
     "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "good timing on that",
+   "id": "9cf0e32bfa99"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "that {monsters} never stood a chance",
+   "id": "0fc4eff6db12"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "ok that was fun",
+   "id": "5a159b371fe8"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "neat and tidy",
+   "id": "5d04e45c31ab"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "we make that look easy",
+   "id": "2f251ac4008e"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "phew, ok",
+   "id": "5d33ff555c03"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "little close for comfort, but we got it",
+   "id": "53c89007991b"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "everyone in one piece? good",
+   "id": "18606dfe2548"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "i could do that all day",
+   "id": "3d973f663bd5"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "that went well",
+   "id": "c231f3a9503c"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "textbook",
+   "id": "165d1e551899"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "no complaints from me",
+   "id": "9ff2ffd083f7"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "next one when you're ready",
+   "id": "358f208f867c"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "ha, didn't even get to warm up",
+   "id": "8f309cdd4bcd"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "sorry about that last one, my bad",
+   "id": "dec09e4c59fd"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_after_fight"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "i nearly pulled the whole room there, oops",
+   "id": "ab1163c2e648"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
     "!in_capital"
    ],
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "chat",
+   "invites": "none",
    "text": "good spot, this camp suits us",
    "id": "9a46cfa29050"
   },
@@ -261527,14 +262248,4060 @@
    ],
    "needs": [
     "in_player_group",
+    "grp_hunted",
     "!in_capital"
    ],
    "intent": "",
    "mood": "",
    "weight": 1.0,
-   "invites": "chat",
+   "invites": "none",
    "text": "these {monsters} are good xp for us",
    "id": "d0f61b754471"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "this camp has my vote, lets stay a while",
+   "id": "492cf45458a6"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "no deaths yet, lets keep it that way",
+   "id": "685514534bcd"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "good timing on the pulls, i barely have to sit",
+   "id": "5f27e6c34fb1"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "if anything drops for your class, take it",
+   "id": "1e844009f11d"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "ty for the drop, really appreciate it",
+   "id": "60ed914c8509"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "loot is yours, i dont need it",
+   "id": "08f9e4e948f9"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "anyone need this drop?",
+   "id": "1149fdb3a481"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "grats on the drop",
+   "id": "87b841fe7cd2"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "camp bonus is nice here",
+   "id": "1fe23cbf7331"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "xp is great tonight",
+   "id": "502226edc060"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "this is going nicely",
+   "id": "5af2b5655fe0"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "we're getting a feel for each other now",
+   "id": "d0c3dbd0dfe8"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "happy to keep going if you are",
+   "id": "3c43df4e69dc"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "i like how this group moves",
+   "id": "4e007b2e05cf"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital",
+    "!bot_leads"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "good group tonight",
+   "id": "a02489656849"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital",
+    "!bot_leads"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "good group and a good leader, cant ask for more",
+   "id": "c243e38fa948"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital",
+    "!bot_leads"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "you pull great, makes this easy",
+   "id": "dc53c4981ae9"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital",
+    "!bot_leads"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "ty for the invite by the way, this is great",
+   "id": "48799db700cf"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital",
+    "!bot_leads"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "you have the patience of a saint with these pulls",
+   "id": "508377a07c3b"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital",
+    "!bot_leads"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "glad i grouped with you, honestly",
+   "id": "7be2b6359315"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_long"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "didnt plan on staying this long, glad i did",
+   "id": "b251d54f9eb9"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_long"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "we've got a proper rhythm going now",
+   "id": "5a51bc72dc96"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_long"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "one more, then one more after that",
+   "id": "995d6664e903"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_long"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "this is the most fun i have had all week",
+   "id": "db947e4394cc"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_long"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "best group i have had all week honestly",
+   "id": "2a2ee9d477b6"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_long"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "we should do this again some time",
+   "id": "32f87f7ab7eb"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_long"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "i keep saying last one and i keep lying",
+   "id": "18624516987e"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_long"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "my legs have gone numb, worth it",
+   "id": "c04d4f66848f"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_long"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "i forgot what solo even feels like",
+   "id": "81440fab7225"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_long"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "you lot are spoiling me for other groups",
+   "id": "f586bc89890c"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_long"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "we've put a real dent in the {monsters} population",
+   "id": "4b357f233af7"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_long"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "somewhere there's a {monsters} telling stories about us",
+   "id": "b65b8bd03989"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_long"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "still no sign of slowing down, love it",
+   "id": "aad4c35786c2"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_long"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "i could name half these {monsters} by now",
+   "id": "8e847809d50f"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_long"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "good crew. really good crew",
+   "id": "27920e5de19e"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_long"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "when did it get this late into the run? feels like five minutes",
+   "id": "07f659c52573"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_long"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "i'm learning your habits now, it helps",
+   "id": "95e78bd63496"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_long"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "we hardly need to talk anymore, it just works",
+   "id": "70a1d7848980"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_long"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "honestly the best part is nobody rushes",
+   "id": "d44ef958f101"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_long"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "put me down for next time",
+   "id": "d7f260d237f9"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_idle"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "ask_ready",
+   "text": "everyone here and ready?",
+   "id": "f79bb51f2aa2"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_idle"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "ask_ready",
+   "text": "we good to go?",
+   "id": "5957e2833080"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_idle"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "ask_ready",
+   "text": "all set whenever you are",
+   "id": "02ee146f3629"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_idle"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "ask_ready",
+   "text": "are we waiting on anyone?",
+   "id": "bd4d8f6e6b9c"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_idle"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "ask_ready",
+   "text": "ready check?",
+   "id": "0e2c14b5d290"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_idle"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "ask_ready",
+   "text": "still with us, everyone?",
+   "id": "e1eea42321f6"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_idle"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "i'm getting stiff just standing here",
+   "id": "54c3fba5d197"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_idle"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "so... anyone got a story?",
+   "id": "4fba3b6da11d"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_idle"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "quiet one, eh",
+   "id": "107d0d111fda"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_idle"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "i'll practise my heroic pose while we wait",
+   "id": "ed8e94f16074"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_idle"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "just say the word",
+   "id": "6842f306f3e0"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_idle"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "taking in the scenery. it's alright, as scenery goes",
+   "id": "f9a54fffe1cf"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_idle"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "i've counted every blade of grass here",
+   "id": "17f02d5dc5e9"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_idle"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "my weapon is getting lonely",
+   "id": "92a5631b4646"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_idle"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "this is the calm before something, i can tell",
+   "id": "d11e15fa4787"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_idle"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "no rush, just say when",
+   "id": "4b11b02ac3f3"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_idle"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "anyone else hungry or is that just me",
+   "id": "ed894cd32bc1"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_idle"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "i'll keep watch. nothing to report",
+   "id": "791f88c22822"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_idle"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "if we stand here any longer we'll count as furniture",
+   "id": "1170f6053f18"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_idle"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "rested, repaired, restless",
+   "id": "86dd1d1e643c"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_idle"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "i wonder what's over that way",
+   "id": "a02ce39dc04e"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_afk"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "{player} you afk?",
+   "id": "6dee60557be4"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_afk"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "think {player} is afk, hold up a moment",
+   "id": "b2b46795f64f"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_afk"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "{player}? you still with us?",
+   "id": "01e59c3f547e"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_afk"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "looks like {player} stepped away, i'll keep watch",
+   "id": "76790c35bf34"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_afk"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "pretty sure {player} fell asleep on us",
+   "id": "309a578e52eb"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_afk"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "we'll wait for {player}, no hurry",
+   "id": "491b8d0aa248"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_afk"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "{player} gone for a snack, i reckon",
+   "id": "32846a2c5d8a"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_afk"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "earth to {player}",
+   "id": "b262754a52a6"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_healed"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "ty for the heal, that was close",
+   "id": "b1bfa41c19ae"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_healed"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "nice heals {healer}",
+   "id": "0669e5be7ac0"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_healed"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "thought i was done for, ty {healer}",
+   "id": "f4a4dfaf48fc"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_healed"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "you just saved me a long walk",
+   "id": "dd9bd693d5fc"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_healed"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "ty {healer}, keeping you around",
+   "id": "72a5081d1b7e"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_healed"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "great heals that fight",
+   "id": "8f7e5adb7751"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_healed"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "i saw my whole life there. ty {healer}",
+   "id": "a602d48cf3a0"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_healed"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "{healer} you are a treasure",
+   "id": "cb2420dafdb7"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_healed"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "that heal had perfect timing",
+   "id": "1d377b01d511"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_healed"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "i owe you one {healer}",
+   "id": "08a7210e945f"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_healed"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "appreciate the patch up",
+   "id": "845bc1ea6cce"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_healed"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "whew, ty for keeping me on my feet",
+   "id": "bb1cfb65b5c1"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_healed"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "good catch {healer}",
+   "id": "d685a6e6210f"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_healed"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "heals were spot on",
+   "id": "ba37a617c96a"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_healed"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "ty, i pushed my luck there",
+   "id": "4fb4ce87c79e"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_healed"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "{healer} carrying me, not ashamed",
+   "id": "d6a71d81c924"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_healed"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "never doubted you. ok, briefly",
+   "id": "922242f21884"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_healed"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "that was all you {healer}, ty",
+   "id": "98cff31929b7"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_healed"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "my armour thanks you too",
+   "id": "0b47f79c6ca0"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_healed"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "quick hands {healer}, nice",
+   "id": "92935a6620d0"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Armsman"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "nothing like a good polearm swing landing",
+   "id": "5aba4541f869"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Armsman"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "all this plate is heavy until something hits it, then its lovely",
+   "id": "a8a7d78baa08"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Paladin"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "keeping the chants going is weirdly relaxing",
+   "id": "585f7e60f484"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Paladin"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "i like being the one who keeps everyone standing and still gets to hit things",
+   "id": "43e124768ebc"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Mercenary"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "two weapons, twice the fun",
+   "id": "0071b732fcee"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Mercenary"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "when both hands connect it just feels right",
+   "id": "0dbcfdcbeea4"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Reaver"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "flexible weapons confuse them every time, love it",
+   "id": "61752a304a27"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Reaver"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "draining them while i swing never gets old",
+   "id": "be70e94f3332"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Scout"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "landing a long shot before they even see us is the best part",
+   "id": "0991ddffa3e2"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Scout"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "shield on the arm, bow in hand, best of both",
+   "id": "9c1f0f9cd756"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Infiltrator"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "i love the moment just before they know im there",
+   "id": "5aa164914498"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Infiltrator"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "sneaking about is half the fun of this class",
+   "id": "aa0bde8747dc"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Minstrel"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "singing for the whole group is weirdly satisfying",
+   "id": "05feab73b32c"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Minstrel"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "speed, songs and stabbing, what more could you want",
+   "id": "ff31a5348f74"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Cleric"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "keeping everyone topped up is a puzzle i never tire of",
+   "id": "ded8f4af19ce"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Cleric"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "a well timed stun from a healer surprises them every time",
+   "id": "8da7d5e31a10"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Friar"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "heals and a staff, they never expect the staff",
+   "id": "f8f7e20aa78d"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Friar"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "twirling this staff is the highlight of my day",
+   "id": "2489b8dc9f08"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Wizard"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "watching a big nuke land is why i rolled this",
+   "id": "c15fbfbe5aa4"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Wizard"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "everything goes better on fire or ice",
+   "id": "a9c1d571d1d7"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Theurgist"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "my little elementals are doing their best and im proud of them",
+   "id": "4a28bb43e86b"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Theurgist"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "nothing like sending a swarm at something",
+   "id": "9ed829018727"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Sorcerer"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "a good mez right as it all goes wrong is pure joy",
+   "id": "8bec36eb0e4d"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Sorcerer"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "borrowing a monster to hit its friends never gets old",
+   "id": "260962d6dc10"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Cabalist"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "me and the pet make a good team",
+   "id": "073604f27b60"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Cabalist"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "watching things rot while i stand back is oddly calming",
+   "id": "68a6c97bf035"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Necromancer"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "letting the servant do the walking is the life",
+   "id": "dc9e9c81018f"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Necromancer"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "being a shade takes getting used to, but i love it",
+   "id": "97639bfed899"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Warrior"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "shield slam never gets old",
+   "id": "ccc0d92fe819"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Warrior"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "there is nothing subtle about this class and thats why i like it",
+   "id": "1865f99a3abe"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Thane"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "calling down lightning mid swing is the best feeling",
+   "id": "d64c8bc32cd3"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Thane"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "hammer and thunder, sorted",
+   "id": "b3910719a345"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Skald"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "shouting at things and hitting them is very therapeutic",
+   "id": "b343b61504e1"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Skald"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "keeping the songs going keeps me happy",
+   "id": "92d995ed0cc3"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Berserker"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "when the rage kicks in i forget my own name",
+   "id": "7245c05ce567"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Berserker"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "two axes, no plan, great time",
+   "id": "b9e10dfadfe0"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Savage"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "hitting fast enough to lose count is the whole appeal",
+   "id": "fe38692a741e"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Savage"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "you feel every one of these swings",
+   "id": "d318311d303a"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Hunter"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "me, the bow and the pet, happy little family",
+   "id": "590bb1f88979"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Hunter"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "a clean opening shot sets up the whole fight",
+   "id": "d04f0a568a2f"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Shadowblade"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "one big opening hit, thats what i live for",
+   "id": "215c2d45457f"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Shadowblade"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "nobody ever checks behind them",
+   "id": "2f4e8e188707"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Healer"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "landing a mez on the whole pile is so satisfying",
+   "id": "a31d003ea6a9"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Healer"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "i like the quiet panic of keeping you all alive",
+   "id": "d14b5d0bb24e"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Shaman"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "dropping a disease and watching them struggle is fun",
+   "id": "a8f0760fff64"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Shaman"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "buffs, dots, heals, never a dull moment",
+   "id": "310ae9093580"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Runemaster"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "big runes, big numbers",
+   "id": "0fbfca4c19ff"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Runemaster"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "i like finishing it before it reaches us",
+   "id": "bcd2bc7e8f36"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Spiritmaster"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "my spirit and i have an understanding",
+   "id": "c4202907851f"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Spiritmaster"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "a mez and a pet, what a comfortable life",
+   "id": "7eb7c2dda7f7"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Bonedancer"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "a whole skeleton crew at my back, love it",
+   "id": "e16b0be99c25"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Bonedancer"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "ordering bones about is strangely rewarding",
+   "id": "88171cf7f0e1"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Hero"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "holding the line is the job and i enjoy the job",
+   "id": "d2b3dbf845e6"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Hero"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "when the shield catches a big one you feel it in your boots",
+   "id": "c96fddde4bae"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Champion"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "a big weapon and a few tricks, suits me fine",
+   "id": "7c7f4c490f7a"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Champion"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "slowing them down then swinging hard never fails",
+   "id": "8bf9fc9f5df1"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Blademaster"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "two blades moving at once is a lovely thing",
+   "id": "3b36f8125287"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Blademaster"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "quick hands are the best part of this class",
+   "id": "1e7d0d4a8210"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Warden"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "a bit of everything, and i like it that way",
+   "id": "d9a996318269"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Warden"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "keeping the group safe while getting my hits in is just right",
+   "id": "eb0c9241bfe7"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Druid"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "nature does the heavy lifting, i just ask nicely",
+   "id": "4f162a46b675"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Druid"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "rooting one in place while we deal with the rest, lovely",
+   "id": "c7cb87b48fe9"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Bard"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "a lullaby at the right moment saves the day",
+   "id": "8d21914f39a1"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Bard"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "running the songs for everyone is a nice kind of busy",
+   "id": "98f58370d890"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Ranger"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "nothing beats an arrow finding its mark",
+   "id": "f4556955f5b7"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Ranger"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "bow first, blades if they insist",
+   "id": "ae7c7241c7ed"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Nightshade"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "a little stealth, a little magic, a lot of fun",
+   "id": "8f575470d970"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Nightshade"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "vanishing and reappearing behind them is never dull",
+   "id": "b394b7c771e5"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Eldritch"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "flinging void and light about is a fine way to spend a day",
+   "id": "74fe6afd0cee"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Eldritch"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "when the nuke goes off just right, chills",
+   "id": "1f6a173fcf12"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Enchanter"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "my pet does the hard work, i supply the sparkle",
+   "id": "c170343cab27"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Enchanter"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "buffing everyone and watching them hit harder is very nice",
+   "id": "f65db01deeb0"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Mentalist"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "getting inside their heads is as fun as it sounds",
+   "id": "626c9c837500"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Mentalist"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "a bit of healing, a bit of mind games, suits me",
+   "id": "6ca9d4c3adf4"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Animist"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "planting a little forest and watching them walk into it is the best",
+   "id": "53fc5a2837ca"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Animist"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "my mushrooms are very brave",
+   "id": "abb9752e119d"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Valewalker"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "a scythe is just the most satisfying thing to swing",
+   "id": "fae15f6ecd16"
+  },
+  {
+   "kind": "group",
+   "topic": "group",
+   "realm": "*",
+   "class": [
+    "Valewalker"
+   ],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [
+    "in_player_group",
+    "grp_hunted",
+    "!in_capital"
+   ],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "invites": "none",
+   "text": "reaping and casting at once, love this class",
+   "id": "fd7324a471a5"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_ready",
+    "player_ready"
+   ],
+   "text": "yep, ready",
+   "id": "363638e0775b"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_ready",
+    "player_ready"
+   ],
+   "text": "ready when you are",
+   "id": "e447847340d1"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_ready",
+    "player_ready"
+   ],
+   "text": "all set",
+   "id": "00d3e5b87176"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_ready",
+    "player_ready"
+   ],
+   "text": "good to go",
+   "id": "a233bde6803b"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_ready",
+    "player_ready"
+   ],
+   "text": "born ready",
+   "id": "074e49a08879"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_ready",
+    "player_ready"
+   ],
+   "text": "yeah lets do it",
+   "id": "d59e2e6c8c29"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_ready",
+    "player_ready"
+   ],
+   "text": "set here",
+   "id": "17706d49f477"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "ask_ready",
+    "player_ready"
+   ],
+   "text": "whenever you like",
+   "id": "714e5a7f6aea"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_ready_wait"
+   ],
+   "text": "one sec, need to recover",
+   "id": "98da01bb5c11"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_ready_wait"
+   ],
+   "text": "give me a moment, running low",
+   "id": "28ad09bb858f"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_ready_wait"
+   ],
+   "text": "almost, let me sit a second",
+   "id": "af0106aca11c"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_ready_wait"
+   ],
+   "text": "not quite, need a breather",
+   "id": "62f85626df7a"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_ready_wait"
+   ],
+   "text": "hang on, catching my breath",
+   "id": "571205e18bc9"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_ready_wait"
+   ],
+   "text": "nearly, one more tick",
+   "id": "3b9eabaa3fca"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_unclear"
+   ],
+   "text": "sorry, what was that?",
+   "id": "5f2b8420b025"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_unclear"
+   ],
+   "text": "not sure i follow",
+   "id": "bc1ccd284420"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_unclear"
+   ],
+   "text": "come again?",
+   "id": "4230002029a3"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_unclear"
+   ],
+   "text": "huh? say that again",
+   "id": "77655bcf054a"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_unclear"
+   ],
+   "text": "lost me there, sorry",
+   "id": "80cf8fc986d0"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_unclear"
+   ],
+   "text": "what do you mean?",
+   "id": "2307addae967"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_unclear"
+   ],
+   "text": "sorry, i didnt catch that",
+   "id": "4cf057dbda4b"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_unclear"
+   ],
+   "text": "you what now?",
+   "id": "49cd4fc858f3"
+  },
+  {
+   "kind": "reply",
+   "topic": "general",
+   "realm": "*",
+   "class": [],
+   "levels": [
+    1,
+    50
+   ],
+   "needs": [],
+   "intent": "",
+   "mood": "",
+   "weight": 1.0,
+   "answers": [
+    "player_unclear"
+   ],
+   "text": "not sure what you're asking",
+   "id": "98a25814252a"
   },
   {
    "kind": "group",
@@ -261613,186 +266380,6 @@
    "mood": "",
    "weight": 1.0,
    "invites": "chat",
-   "text": "ty for the drop, really appreciate it",
-   "id": "60ed914c8509"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_player_group",
-    "!in_capital"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
-   "invites": "chat",
-   "text": "if anything drops for your class, take it",
-   "id": "1e844009f11d"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_player_group",
-    "!in_capital"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
-   "invites": "chat",
-   "text": "sorry about that last one, my bad",
-   "id": "dec09e4c59fd"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_player_group",
-    "!in_capital"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
-   "invites": "chat",
-   "text": "i nearly pulled the whole room there, oops",
-   "id": "ab1163c2e648"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_player_group",
-    "!in_capital"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
-   "invites": "chat",
-   "text": "no deaths yet, lets keep it that way",
-   "id": "685514534bcd"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_player_group",
-    "!in_capital"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
-   "invites": "chat",
-   "text": "good timing on the pulls, i barely have to sit",
-   "id": "5f27e6c34fb1"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_player_group",
-    "!in_capital"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
-   "invites": "chat",
-   "text": "this camp has my vote, lets stay a while",
-   "id": "492cf45458a6"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_player_group",
-    "!in_capital"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
-   "invites": "chat",
-   "text": "this is the most fun i have had all week",
-   "id": "db947e4394cc"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_player_group",
-    "!in_capital"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
-   "invites": "chat",
-   "text": "glad i grouped with you, honestly",
-   "id": "7be2b6359315"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_player_group",
-    "!in_capital"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
-   "invites": "chat",
    "text": "i can stay about an hour more",
    "id": "8971c466f11a"
   },
@@ -261836,90 +266423,6 @@
    "invites": "chat",
    "text": "xp is flying, good call on this camp",
    "id": "3f35a50faa49"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_player_group",
-    "!in_capital",
-    "!bot_leads"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
-   "invites": "chat",
-   "text": "you pull great, makes this easy",
-   "id": "dc53c4981ae9"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_player_group",
-    "!in_capital",
-    "!bot_leads"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
-   "invites": "chat",
-   "text": "good group and a good leader, cant ask for more",
-   "id": "c243e38fa948"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_player_group",
-    "!in_capital",
-    "!bot_leads"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
-   "invites": "chat",
-   "text": "you have the patience of a saint with these pulls",
-   "id": "508377a07c3b"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_player_group",
-    "!in_capital",
-    "!bot_leads"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
-   "invites": "chat",
-   "text": "ty for the invite by the way, this is great",
-   "id": "48799db700cf"
   },
   {
    "kind": "group",
@@ -262196,26 +266699,6 @@
    "invites": "chat",
    "text": "grabbing potions, then ready",
    "id": "f67203195154"
-  },
-  {
-   "kind": "group",
-   "topic": "group",
-   "realm": "*",
-   "class": [],
-   "levels": [
-    1,
-    50
-   ],
-   "needs": [
-    "in_player_group",
-    "in_capital"
-   ],
-   "intent": "",
-   "mood": "",
-   "weight": 1.0,
-   "invites": "ask_next",
-   "text": "so where are we heading?",
-   "id": "3a8a4015e68a"
   },
   {
    "kind": "group",

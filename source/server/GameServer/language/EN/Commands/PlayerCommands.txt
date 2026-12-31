@@ -249,6 +249,7 @@ Scripts.Players.Chatgroup.LeaderCommand:		You must be a leader of the chat group
 Scripts.Players.Chatgroup.LeaderInvite:			You must be the leader to invite a player to join the chat group.
 Scripts.Players.Chatgroup.ListenMode:			The listen mode of chatgroup is switch 
 Scripts.Players.Chatgroup.Moderator:			{0} becomes a moderator.
+Scripts.Players.Chatgroup.NoChatGroup:			That chat group no longer exists.
 Scripts.Players.Chatgroup.NoPlayer:			There is no player with this name.
 Scripts.Players.Chatgroup.NotChatGroupLeader:		This player is not a leader of a chatgroup.	
 Scripts.Players.Chatgroup.NotChatGroupMember:		This player is not a member of a chatgroup.	

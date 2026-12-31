@@ -923,8 +923,8 @@ namespace DOL.GS
 
             static bool TeleportPetToFloorBeneathOwner(NpcMovementComponent component, ControlledMobBrain petBrain)
             {
-                const int MAX_TELEPORT_TRIGGER_RANGE = 1024;
-                const int MAX_FLOOR_SEARCH_DEPTH = 1024;
+                // daoc-divided-linux: OpenDAoC 658afe6 - no trigger range, so a pet left far below (stairs) still comes.
+                const int MAX_FLOOR_SEARCH_DEPTH = 2048;
                 const int MIN_TELEPORT_DISTANCE = 128;
 
                 GamePlayer playerOwner = petBrain.GetPlayerOwner();
@@ -932,7 +932,8 @@ namespace DOL.GS
                 if (DragonCombatGeometry.IsRecoveringFromThrow(playerOwner))
                     return false;
 
-                if (!component.Owner.IsWithinRadius(playerOwner, MAX_TELEPORT_TRIGGER_RANGE))
+                // A gamebot's pet has no player owner.
+                if (playerOwner == null)
                     return false;
 
                 Vector3 playerOwnerPos = new(playerOwner.X, playerOwner.Y, playerOwner.Z);

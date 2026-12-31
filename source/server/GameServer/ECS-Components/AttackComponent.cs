@@ -1946,7 +1946,9 @@ namespace DOL.GS
             if (owner == bladeturn.SpellHandler.Caster)
                 return 0.0;
 
-            return 0.25 + attacker.GetAbilityLevel(Abilities.PenetratingArrow) * 0.25;
+            // daoc-divided-linux: OpenDAoC 1dca6ce - without the ability an arrow does not penetrate.
+            int penetratingArrowLevel = attacker.GetAbilityLevel(Abilities.PenetratingArrow);
+            return penetratingArrowLevel == 0 ? 0.0 : 0.25 + penetratingArrowLevel * 0.25;
         }
 
         private static readonly IReadOnlyDictionary<eAttackResult, string> _simpleAttackMessageKeys = new Dictionary<eAttackResult, string>

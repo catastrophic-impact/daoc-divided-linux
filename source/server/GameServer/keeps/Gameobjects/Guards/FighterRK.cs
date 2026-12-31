@@ -24,13 +24,11 @@ namespace DOL.GS.Keeps
         /// When Relic Guard Die and it isnt a keep reset (this killer) we call GuardRelicSpam function
         /// </summary>
         /// <param name="killer"></param>
-        public override void Die(GameObject killer)
+        public override void ProcessDeath(GameObject killer)
         {
             if (killer != this)
                 GuardRelicSpam(this);
-            base.Die(killer);
-            if (RespawnInterval == -1)
-                Delete();
+            base.ProcessDeath(killer);
         }
 
         #region Guard Spam

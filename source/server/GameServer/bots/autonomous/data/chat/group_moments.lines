@@ -1,0 +1,549 @@
+# daoc-divided-linux: group talk that fits the moment (GroupMoments.cs). A line tagged @needs grp_* is only said while
+# that is true in the player's group. {player} only in grp_afk lines, {healer} only in grp_healed lines.
+
+@kind group
+@topic group
+@class 
+@needs in_player_group,grp_fresh
+@invites none
+evening all, what are we hunting?
+hey all, ready when you are
+glad to be here, lead the way
+give me a sec to get my bags sorted
+hi, first fight of the day for me
+this looks like a solid group
+anyone need anything before we start?
+ok im set, point me at something
+been waiting for a group, ty for having me
+what's the plan?
+buffs first, then trouble
+i'm good for an hour or so
+hope you all like long fights
+nice to have company for once
+let's see what this group can do
+ty for the invite, was getting bored solo
+where do you want me?
+i'll follow, just don't lose me
+warmed up and ready
+right, who are we annoying first?
+fresh group, fresh start
+first one's always the awkward one, lets get it done
+
+@kind group
+@topic group
+@class 
+@needs in_player_group,grp_fresh
+@invites ask_next
+so where are we heading?
+where to first?
+
+@kind group
+@topic group
+@class 
+@needs in_player_group,grp_after_fight
+@invites none
+that one hit like a cart
+clean one
+that went better than i expected
+nice work everyone
+gj all
+nice pull, smooth as anything
+good timing on that
+that {monsters} never stood a chance
+ok that was fun
+neat and tidy
+we make that look easy
+phew, ok
+little close for comfort, but we got it
+everyone in one piece? good
+i could do that all day
+that went well
+textbook
+no complaints from me
+next one when you're ready
+ha, didn't even get to warm up
+sorry about that last one, my bad
+i nearly pulled the whole room there, oops
+
+@kind group
+@topic group
+@class 
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+good spot, this camp suits us
+these {monsters} are good xp for us
+this camp has my vote, lets stay a while
+no deaths yet, lets keep it that way
+good timing on the pulls, i barely have to sit
+if anything drops for your class, take it
+ty for the drop, really appreciate it
+loot is yours, i dont need it
+anyone need this drop?
+grats on the drop
+camp bonus is nice here
+xp is great tonight
+this is going nicely
+we're getting a feel for each other now
+happy to keep going if you are
+i like how this group moves
+
+@kind group
+@topic group
+@class 
+@needs in_player_group,grp_hunted,!in_capital,!bot_leads
+@invites none
+good group tonight
+good group and a good leader, cant ask for more
+you pull great, makes this easy
+ty for the invite by the way, this is great
+you have the patience of a saint with these pulls
+glad i grouped with you, honestly
+
+@kind group
+@topic group
+@class 
+@needs in_player_group,grp_long
+@invites none
+didnt plan on staying this long, glad i did
+we've got a proper rhythm going now
+one more, then one more after that
+this is the most fun i have had all week
+best group i have had all week honestly
+we should do this again some time
+i keep saying last one and i keep lying
+my legs have gone numb, worth it
+i forgot what solo even feels like
+you lot are spoiling me for other groups
+we've put a real dent in the {monsters} population
+somewhere there's a {monsters} telling stories about us
+still no sign of slowing down, love it
+i could name half these {monsters} by now
+good crew. really good crew
+when did it get this late into the run? feels like five minutes
+i'm learning your habits now, it helps
+we hardly need to talk anymore, it just works
+honestly the best part is nobody rushes
+put me down for next time
+
+@kind group
+@topic group
+@class 
+@needs in_player_group,grp_idle
+@invites ask_ready
+everyone here and ready?
+we good to go?
+all set whenever you are
+are we waiting on anyone?
+ready check?
+still with us, everyone?
+
+@kind group
+@topic group
+@class 
+@needs in_player_group,grp_idle
+@invites none
+i'm getting stiff just standing here
+so... anyone got a story?
+quiet one, eh
+i'll practise my heroic pose while we wait
+just say the word
+taking in the scenery. it's alright, as scenery goes
+i've counted every blade of grass here
+my weapon is getting lonely
+this is the calm before something, i can tell
+no rush, just say when
+anyone else hungry or is that just me
+i'll keep watch. nothing to report
+if we stand here any longer we'll count as furniture
+rested, repaired, restless
+i wonder what's over that way
+
+@kind group
+@topic group
+@class 
+@needs in_player_group,grp_afk
+@invites none
+{player} you afk?
+think {player} is afk, hold up a moment
+{player}? you still with us?
+looks like {player} stepped away, i'll keep watch
+pretty sure {player} fell asleep on us
+we'll wait for {player}, no hurry
+{player} gone for a snack, i reckon
+earth to {player}
+
+@kind group
+@topic group
+@class 
+@needs in_player_group,grp_healed
+@invites none
+ty for the heal, that was close
+nice heals {healer}
+thought i was done for, ty {healer}
+you just saved me a long walk
+ty {healer}, keeping you around
+great heals that fight
+i saw my whole life there. ty {healer}
+{healer} you are a treasure
+that heal had perfect timing
+i owe you one {healer}
+appreciate the patch up
+whew, ty for keeping me on my feet
+good catch {healer}
+heals were spot on
+ty, i pushed my luck there
+{healer} carrying me, not ashamed
+never doubted you. ok, briefly
+that was all you {healer}, ty
+my armour thanks you too
+quick hands {healer}, nice
+
+@kind group
+@topic group
+@class Armsman
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+nothing like a good polearm swing landing
+all this plate is heavy until something hits it, then its lovely
+
+@kind group
+@topic group
+@class Paladin
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+keeping the chants going is weirdly relaxing
+i like being the one who keeps everyone standing and still gets to hit things
+
+@kind group
+@topic group
+@class Mercenary
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+two weapons, twice the fun
+when both hands connect it just feels right
+
+@kind group
+@topic group
+@class Reaver
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+flexible weapons confuse them every time, love it
+draining them while i swing never gets old
+
+@kind group
+@topic group
+@class Scout
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+landing a long shot before they even see us is the best part
+shield on the arm, bow in hand, best of both
+
+@kind group
+@topic group
+@class Infiltrator
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+i love the moment just before they know im there
+sneaking about is half the fun of this class
+
+@kind group
+@topic group
+@class Minstrel
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+singing for the whole group is weirdly satisfying
+speed, songs and stabbing, what more could you want
+
+@kind group
+@topic group
+@class Cleric
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+keeping everyone topped up is a puzzle i never tire of
+a well timed stun from a healer surprises them every time
+
+@kind group
+@topic group
+@class Friar
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+heals and a staff, they never expect the staff
+twirling this staff is the highlight of my day
+
+@kind group
+@topic group
+@class Wizard
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+watching a big nuke land is why i rolled this
+everything goes better on fire or ice
+
+@kind group
+@topic group
+@class Theurgist
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+my little elementals are doing their best and im proud of them
+nothing like sending a swarm at something
+
+@kind group
+@topic group
+@class Sorcerer
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+a good mez right as it all goes wrong is pure joy
+borrowing a monster to hit its friends never gets old
+
+@kind group
+@topic group
+@class Cabalist
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+me and the pet make a good team
+watching things rot while i stand back is oddly calming
+
+@kind group
+@topic group
+@class Necromancer
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+letting the servant do the walking is the life
+being a shade takes getting used to, but i love it
+
+@kind group
+@topic group
+@class Warrior
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+shield slam never gets old
+there is nothing subtle about this class and thats why i like it
+
+@kind group
+@topic group
+@class Thane
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+calling down lightning mid swing is the best feeling
+hammer and thunder, sorted
+
+@kind group
+@topic group
+@class Skald
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+shouting at things and hitting them is very therapeutic
+keeping the songs going keeps me happy
+
+@kind group
+@topic group
+@class Berserker
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+when the rage kicks in i forget my own name
+two axes, no plan, great time
+
+@kind group
+@topic group
+@class Savage
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+hitting fast enough to lose count is the whole appeal
+you feel every one of these swings
+
+@kind group
+@topic group
+@class Hunter
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+me, the bow and the pet, happy little family
+a clean opening shot sets up the whole fight
+
+@kind group
+@topic group
+@class Shadowblade
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+one big opening hit, thats what i live for
+nobody ever checks behind them
+
+@kind group
+@topic group
+@class Healer
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+landing a mez on the whole pile is so satisfying
+i like the quiet panic of keeping you all alive
+
+@kind group
+@topic group
+@class Shaman
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+dropping a disease and watching them struggle is fun
+buffs, dots, heals, never a dull moment
+
+@kind group
+@topic group
+@class Runemaster
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+big runes, big numbers
+i like finishing it before it reaches us
+
+@kind group
+@topic group
+@class Spiritmaster
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+my spirit and i have an understanding
+a mez and a pet, what a comfortable life
+
+@kind group
+@topic group
+@class Bonedancer
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+a whole skeleton crew at my back, love it
+ordering bones about is strangely rewarding
+
+@kind group
+@topic group
+@class Hero
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+holding the line is the job and i enjoy the job
+when the shield catches a big one you feel it in your boots
+
+@kind group
+@topic group
+@class Champion
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+a big weapon and a few tricks, suits me fine
+slowing them down then swinging hard never fails
+
+@kind group
+@topic group
+@class Blademaster
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+two blades moving at once is a lovely thing
+quick hands are the best part of this class
+
+@kind group
+@topic group
+@class Warden
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+a bit of everything, and i like it that way
+keeping the group safe while getting my hits in is just right
+
+@kind group
+@topic group
+@class Druid
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+nature does the heavy lifting, i just ask nicely
+rooting one in place while we deal with the rest, lovely
+
+@kind group
+@topic group
+@class Bard
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+a lullaby at the right moment saves the day
+running the songs for everyone is a nice kind of busy
+
+@kind group
+@topic group
+@class Ranger
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+nothing beats an arrow finding its mark
+bow first, blades if they insist
+
+@kind group
+@topic group
+@class Nightshade
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+a little stealth, a little magic, a lot of fun
+vanishing and reappearing behind them is never dull
+
+@kind group
+@topic group
+@class Eldritch
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+flinging void and light about is a fine way to spend a day
+when the nuke goes off just right, chills
+
+@kind group
+@topic group
+@class Enchanter
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+my pet does the hard work, i supply the sparkle
+buffing everyone and watching them hit harder is very nice
+
+@kind group
+@topic group
+@class Mentalist
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+getting inside their heads is as fun as it sounds
+a bit of healing, a bit of mind games, suits me
+
+@kind group
+@topic group
+@class Animist
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+planting a little forest and watching them walk into it is the best
+my mushrooms are very brave
+
+@kind group
+@topic group
+@class Valewalker
+@needs in_player_group,grp_hunted,!in_capital
+@invites none
+a scythe is just the most satisfying thing to swing
+reaping and casting at once, love this class
+
+@kind reply
+@class 
+@needs 
+@answers ask_ready,player_ready
+yep, ready
+ready when you are
+all set
+good to go
+born ready
+yeah lets do it
+set here
+whenever you like
+
+@kind reply
+@class 
+@needs 
+@answers player_ready_wait
+one sec, need to recover
+give me a moment, running low
+almost, let me sit a second
+not quite, need a breather
+hang on, catching my breath
+nearly, one more tick
+
+@kind reply
+@class 
+@needs 
+@answers player_unclear
+sorry, what was that?
+not sure i follow
+come again?
+huh? say that again
+lost me there, sorry
+what do you mean?
+sorry, i didnt catch that
+you what now?
+not sure what you're asking

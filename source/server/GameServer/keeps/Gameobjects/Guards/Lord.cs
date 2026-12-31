@@ -180,7 +180,7 @@ namespace DOL.GS.Keeps
         /// And update the player stats
         /// </summary>
         /// <param name="killer">The killer object</param>
-        public override void Die(GameObject killer)
+        protected override void OnProcessDeathBeforeBase(GameObject killer)
         {
             m_lastRealm = eRealm.None;
 
@@ -209,7 +209,7 @@ namespace DOL.GS.Keeps
                             keeplog.CombatTime = (int)((Component.Keep.CurrentRegion.Time - Component.Keep.StartCombatTick) / 1000 / 60);
                         }
 
-                        keeplog.CapturedBy = GlobalConstants.RealmToName(killer.Realm);
+                        keeplog.CapturedBy = GlobalConstants.RealmToName(killer?.Realm ?? eRealm.None);
 
                         string listRPGainers = string.Empty;
 
@@ -234,7 +234,7 @@ namespace DOL.GS.Keeps
                 }
             }
 
-            base.Die(killer);
+            // ResetKeep reads XPGainers, so it runs before base.ProcessDeath clears them.
 
             if (Component != null )
             {

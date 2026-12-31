@@ -1,6 +1,16 @@
 CHANGES (short tldr, newest first)
 
 2026-12-30
+- Group chat fits the moment: no cheering the xp before you have fought, "everyone ready?" when you stand around, a nudge if you go AFK, long-session remarks.
+- Group bots can thank their healer, talk about what they enjoy about their class, answer "ready?", and ask "what was that?" instead of staying silent.
+- "How far to level?" is understood in many more wordings.
+- Arrows from archers without Penetrating Arrow no longer pass through bladeturn. (From OpenDAoC.)
+- A dropped connection is noticed after about 30 seconds. (From OpenDAoC.)
+- Your pet teleports to you however far below you are, such as down long stairs. (From OpenDAoC.)
+- Keep guard and lord deaths are handled in one place, so a keep is not reset twice. (From OpenDAoC.)
+- Nearby searches no longer miss or wrongly include things crossing between map sections. (From OpenDAoC.)
+- The portal keep vault keepers can be reached, and Svasud Faste and Druim Ligen get an account vault keeper. (From DividedRealms.)
+- Accepting an invite to a disbanded chat group shows a message, not a raw code. (From DividedRealms.)
 - The walking Animist pets no longer get left behind after a fight or stand still when their target is out of range.
 - Teleporters show short headed lists, one link per line, instead of paragraphs.
 - No monsters stand within 1500 of where you arrive in the Halls of Helgardh, Cave of Cruachan and Brimstone champion dungeons.

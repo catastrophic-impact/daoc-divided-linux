@@ -76,6 +76,8 @@ FLAGS = {'in_group', 'solo', 'in_town', 'in_dungeon', 'in_rvr', 'at_camp', 'trav
          'will_rez',   # will_rez: set only when answering a rez ask the bot will really come to
          'player_rezzed_me',   # gossip: the player really rezzed this bot (bot memory)
          'player_leveling',    # tells: the player is under the level cap (lines about levelling; in-game check 2026-10-27)
+         # daoc-divided-linux: the moment in the player's group (GroupMoments)
+         'grp_fresh', 'grp_after_fight', 'grp_hunted', 'grp_idle', 'grp_long', 'grp_afk', 'grp_healed',
          'bot_leads',          # bot-led groups: a gamebot leads the party the player is in (the player follows)
          'lead_call',          # bot-led groups: the leader's own calls (BotLedGroups.Announce passes it; no bot has it alone)
          # The talking update: what is true in the world right now (AutonomousChatNews and the RvR event layer).
@@ -130,7 +132,7 @@ MOODS = {'friendly', 'neutral', 'cool', 'rival'}
 SLOTS = {'me', 'class', 'level', 'realm', 'zone', 'monster', 'npc', 'item', 'count', 'camp', 'dungeon',
          'capital', 'enemy', 'keep', 'frontier', 'player', 'player_class', 'place', 'q',
          # Living Server
-         'target', 'what', 'size', 'classes', 'killer', 'killer_class',
+         'target', 'what', 'healer', 'size', 'classes', 'killer', 'killer_class',
          # 0.36-se.4: the plural of {monster} ("2 hill cats"), and where a travelling bot is going
          'monsters', 'destination',
          # The talking update: what a piece of news is about
@@ -224,6 +226,7 @@ def check_text(text, tags, where, problems):
                 'greet', 'thanks', 'grudge', 'gossip', 'alarm') and not (
                 slot == 'player' and tags['kind'] in ('reply', 'closing')) and not (
                 tags['kind'] in ('beggar', 'deed', 'deed_reply', 'storyline', 'rumour', 'rumour_reply', 'bond', 'bond_reply')) and not (
+                slot == 'player' and 'grp_afk' in tags['needs']) and not (
                 tags['kind'] == 'debate' and str(tags.get('topic', '')).startswith('story_')):
                 # in a reply, {player} is whoever is answered; a beggar's, whoever it begs or chases; a deed's, who did it;
                 # a storyline's, the player who took a side

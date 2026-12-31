@@ -104,7 +104,7 @@ namespace DOL.GS.Tests
         [Test]
         public void Slots_AreOnlyOnesTheServerFillsOrMemorySlots()
         {
-            var allowed = KnownSlots.Concat(MemorySlots).Concat(EventSlots).ToHashSet();
+            var allowed = KnownSlots.Concat(MemorySlots).Concat(EventSlots).Append("healer").ToHashSet(); // healer: GroupMoments
             var used = AllTexts().SelectMany(text => Regex.Matches(text, @"\{(\w+)\}").Select(match => match.Groups[1].Value)).ToHashSet();
             Assert.That(used.Except(allowed), Is.Empty, "Every slot is filled by the server or skipped as a memory slot.");
             Assert.That(AllTexts().Where(text => text.Contains('{') != text.Contains('}')), Is.Empty, "No broken braces.");

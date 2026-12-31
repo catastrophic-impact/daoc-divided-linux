@@ -62,6 +62,7 @@ namespace DOL.Network
             if (socket != null)
             {
                 socket.NoDelay = true;
+                ConfigureTcpKeepAlive(socket);
                 Socket = socket;
                 try
                 {
@@ -84,6 +85,23 @@ namespace DOL.Network
             {
                 // Processing packets should be done by the game loop.
                 ReceivingAsyncCompleted = true;
+            }
+        }
+
+        // daoc-divided-linux: OpenDAoC dda859f - a dead connection is aborted after about 15 + 5 * 3 = 30 seconds.
+        private static void ConfigureTcpKeepAlive(Socket socket)
+        {
+            try
+            {
+                socket.SetSocketOption(SocketOptionLevel.Socket, SocketOptionName.KeepAlive, true);
+                socket.SetSocketOption(SocketOptionLevel.Tcp, SocketOptionName.TcpKeepAliveTime, 15);
+                socket.SetSocketOption(SocketOptionLevel.Tcp, SocketOptionName.TcpKeepAliveInterval, 5);
+                socket.SetSocketOption(SocketOptionLevel.Tcp, SocketOptionName.TcpKeepAliveRetryCount, 3);
+            }
+            catch (Exception e) when (e is SocketException or PlatformNotSupportedException)
+            {
+                if (log.IsWarnEnabled)
+                    log.Warn($"Failed to configure TCP keepalive, using OS defaults. (Error: {e.Message})");
             }
         }
 

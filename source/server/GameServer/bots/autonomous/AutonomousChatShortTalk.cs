@@ -202,7 +202,12 @@ public static class AutonomousChatShortTalk
         if (HasPhrase(words, "what level are you", "what lvl are you", "what level r u", "what lvl r u", "whats your level", "whats ur level",
                 "what level is everyone", "what lvl is everyone", "what level are you all", "how high are you"))
             return "ask_level";
-        if (HasPhrase(words, "how close are you to", "how close r u to", "how close is everyone to", "how far to your next level"))
+        if (HasPhrase(words, "how close are you to", "how close r u to", "how close is everyone to", "how far to your next level",
+                // daoc-divided-linux: more ways to ask it (owner 2026-12-30).
+                "how far to level", "how far to lvl", "how far to ding", "how far till level", "how far til level", "how far till you", "how far til you",
+                "how far from level", "how far from leveling", "how far from dinging", "how far are you from", "how far into your level", "how far into the level",
+                "how close to level", "how close to lvl", "how close to ding", "close to ding", "close to leveling", "close to a level",
+                "how many bubbles", "how much xp to", "how much more xp", "how long till you ding", "how long until you ding", "when do you ding"))
             return "ask_xp";
         // "where to next?" in a group: the next hunt, not directions (live test 2026-10-18).
         if (HasPhrase(words, "where to next", "where now", "where next", "where are we heading", "where are we going", "where should we go",

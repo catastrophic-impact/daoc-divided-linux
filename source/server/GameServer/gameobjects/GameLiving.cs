@@ -2049,6 +2049,8 @@ namespace DOL.GS
 				if (healthChanged > 0 && healthChangeType != eHealthChangeType.Regenerate)
 				{
 					CombatNumbers.Heal(this, changeSource, healthChanged);
+					if (this is GameBot healed && healthChangeType == eHealthChangeType.Spell) // daoc-divided-linux
+						GroupMoments.NoteHeal(healed, changeSource, healthChanged);
 					EnemyHealedEventArgs args = new(this, changeSource, healthChangeType, healthChanged);
 
 					foreach (GameLiving attacker in attackComponent.AttackerTracker.Attackers)

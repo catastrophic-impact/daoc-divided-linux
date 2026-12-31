@@ -110,16 +110,31 @@ public static class AutonomousBotGroupChatter
                 verdict == AutonomousChatBudget.Verdict.HoldCeiling ? AutonomousChatWhy.Held.Ceiling : AutonomousChatWhy.Held.Gap);
             return false;
         }
-        bool hunted = AutonomousBotCombatCalls.FoughtRecently(group, GameLoop.GameLoopTime);
+        // daoc-divided-linux: the line fits the moment (GroupMoments); the most particular moment's own lines come first.
+        GamePlayer player = members.OfType<GamePlayer>().FirstOrDefault();
+        List<string> moments = GroupMoments.Now(group, player);
+        bool hunted = moments.Contains(GroupMoments.Hunted);
         // 1.1.3: a line that fits the group's real size and the bot's state ("who is main assist?" not in a duo).
         int size = members.Length;
         bool away = AutonomousChatEngagement.WasAway(bot.DatabaseID, now, bot.IsReturningAfterRelease);
         // RC6 on the owner's PC: "oom, give me a minute" and "need a quick med" from a wizard at full power. A line about the bot's
         // own power or a rest fits only when it is low.
         bool low = bot.MaxMana > 0 && bot.ManaPercent < 40 || bot.EndurancePercent < 30 || bot.HealthPercent < 50;
-        if (!AutonomousBotVoices.TryLine(bot, "group", out VC.Picked picked,
-                filter: line => (hunted || !AutonomousBotCombatCalls.IsHuntTalk(line.Text)) && (low || !AutonomousBotCombatCalls.ClaimsLow(line.Text)) &&
-                                AutonomousChatEngagement.FitsGroup(line.Text, size, away)))
+        var slots = new Dictionary<string, string>(StringComparer.Ordinal) { ["player"] = player?.Name ?? "" };
+        bool Fits(VC.Line line) =>
+            // A line with no moment of its own that talks of the hunt still waits for one.
+            (hunted || line.Needs.Any(need => need.StartsWith("grp_", StringComparison.Ordinal)) || !AutonomousBotCombatCalls.IsHuntTalk(line.Text)) &&
+            (low || !AutonomousBotCombatCalls.ClaimsLow(line.Text)) && AutonomousChatEngagement.FitsGroup(line.Text, size, away);
+        VC.Picked picked = null;
+        if (moments.Count > 0 && (moments[0] == GroupMoments.Afk || Random.Shared.NextDouble() < 0.75))
+        {
+            string moment = moments[0] == GroupMoments.Afk ? moments[0] : moments[Random.Shared.Next(moments.Count)];
+            AutonomousBotVoices.TryLine(bot, "group", out picked, slots: slots, flags: moments, filter: line => line.Needs.Contains(moment) && Fits(line));
+            if (picked != null && moment == GroupMoments.Afk)
+                GroupMoments.SaidAfk(group);
+        }
+        if (picked == null && !AutonomousBotVoices.TryLine(bot, "group", out picked, slots: slots, flags: moments,
+                filter: line => !line.Needs.Contains(GroupMoments.Afk) && Fits(line)))
             return false;
         Send(bot, picked.Text, picked.Line?.Invites ?? "");
         AutonomousChatWhy.Record(bot, "group", "ambient", "said", AutonomousBotChatCoordinator.RuleOf(picked.Line, "group"), VC.Specificity(picked.Line),
@@ -216,6 +231,7 @@ public static class AutonomousBotGroupChatter
     {
         if (player?.Group != null && !string.IsNullOrWhiteSpace(message))
             BotChatTranscript.Player("group", player, message);
+        GroupMoments.Active(player?.Group); // daoc-divided-linux
         if (BotSpecCall.TryHandle(player, message))
             return;
         if (player?.Group != null && PlayerGroupOrders.IsPullCall(message) && player.Group.GetMembersInTheGroup().OfType<GameBot>().Any())
@@ -328,6 +344,18 @@ public static class AutonomousBotGroupChatter
                 () => asked.Group == group && asked.IsAlive, () => Send(asked, AutonomousBotVoices.StyleFor(asked, answer), "", player.Name));
             return;
         }
+        // daoc-divided-linux: "ready?" is answered from the bot's own state.
+        if (GroupMoments.AsksIfReady(message))
+        {
+            GameBot worn = pool.FirstOrDefault(mate => mate.HealthPercent < 70 || mate.MaxMana > 0 && mate.ManaPercent < 50);
+            GameBot mate = worn ?? pool[0];
+            if (AutonomousBotVoices.TryLine(mate, "reply", out VC.Picked state, answers: worn == null ? "player_ready" : "player_ready_wait", relax: true))
+            {
+                AutonomousLivingServer.Later(mate, AutonomousBotChatCoordinator.ReplyDelayMs(state.Text, 0, Random.Shared),
+                    () => mate.Group == group && mate.IsAlive, () => Send(mate, state.Text, "none", player.Name));
+                return;
+            }
+        }
         // A group is small: one answer, two for a hello or a ding.
         int count = Math.Min(AutonomousBotChatCoordinator.PlayerReplyCount(intent, false, named.Length > 0, pool.Length, Random.Shared),
             intent is eAutonomousChatIntent.Greeting or eAutonomousChatIntent.Ding ? 2 : 1);
@@ -349,6 +377,15 @@ public static class AutonomousBotGroupChatter
                 AutonomousChatWhy.Record(mate, "group", "player " + player.Name, "said", choice.Route, AutonomousChatReplyFit.Of(choice.Route, message),
                     named.Length > 0 ? "named in the line" : "a groupmate answers", text, choice.Line?.Id, player.Name);
             });
+        }
+        // daoc-divided-linux: a line meant to be answered that nothing fits gets "what was that?" rather than silence.
+        if (used.Count == 0 && count > 0 && intent is not eAutonomousChatIntent.Abuse &&
+            AutonomousBotVoices.TryLine(pool[0], "reply", out VC.Picked unclear, answers: "player_unclear", relax: true))
+        {
+            GameBot puzzled = pool[0];
+            AutonomousLivingServer.Later(puzzled, AutonomousBotChatCoordinator.ReplyDelayMs(unclear.Text, 0, Random.Shared),
+                () => puzzled.Group == group && puzzled.IsAlive && !puzzled.InCombat, () => Send(puzzled, unclear.Text, "none", player.Name));
+            return;
         }
         if (used.Count == 0)
             AutonomousChatWhy.RecordSilence(player.Realm, "group", "player " + player.Name, lastRoute ?? "none", AutonomousChatReplyFit.Of(lastRoute, message),

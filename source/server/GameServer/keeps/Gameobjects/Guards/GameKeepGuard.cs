@@ -253,14 +253,18 @@ namespace DOL.GS.Keeps
 		/// When guards Die and it isnt a keep reset (this killer) we call GuardSpam function
 		/// </summary>
 		/// <param name="killer"></param>
-		public override void Die(GameObject killer)
+		// daoc-divided-linux: OpenDAoC 6449cb2 - on the reaper's turn, not the attacker's, so a keep is reset once.
+		public override void ProcessDeath(GameObject killer)
 		{
 			if (killer != this)
 				GuardSpam(this);
-			base.Die(killer);
+			OnProcessDeathBeforeBase(killer);
+			base.ProcessDeath(killer);
 			if (RespawnInterval == -1)
 				Delete();
 		}
+
+		protected virtual void OnProcessDeathBeforeBase(GameObject killer) { }
 
 		#region Guard Spam
 		/// <summary>

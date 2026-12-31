@@ -54,6 +54,7 @@ public static class AutonomousBotCombatCalls
         /// <summary>Whether a player of the group has fought in the current fight.</summary>
         public bool PlayerInFight;
         /// <summary>When the group last ended a fight the player took part in, with nobody dead (game time).</summary>
+        public int SharedKills; // daoc-divided-linux
         public long LastSharedKill = long.MinValue / 2;
     }
 
@@ -67,6 +68,8 @@ public static class AutonomousBotCombatCalls
     /// </summary>
     public static bool FoughtRecently(Group group, long now) =>
         group != null && Groups.TryGetValue(group, out GroupState state) && HuntedTogether(state, now);
+
+    internal static GroupState StateOf(Group group) => group != null && Groups.TryGetValue(group, out GroupState state) ? state : null;
 
     /// <summary>The rule of <see cref="FoughtRecently"/> on a group's state. Pure.</summary>
     public static bool HuntedTogether(GroupState state, long now) =>
@@ -152,7 +155,10 @@ public static class AutonomousBotCombatCalls
             state.WasFighting = false;
             state.LastFightEnded = now;
             if (state.PlayerInFight && !state.WipeCalled && view.Alive > 0 && !view.PlayerDown && view.Members - view.Alive <= state.DeadAtStart)
+            {
                 state.LastSharedKill = now;
+                state.SharedKills++; // daoc-divided-linux: GroupMoments
+            }
             // Play test 2026-10-27: "Gj." in /group just after the player died to a myrkcat.
             if (state.WipeCalled || view.Alive <= 0 || view.PlayerDown)
                 return null;
@@ -318,7 +324,11 @@ public static class AutonomousBotCombatCalls
                         members.Any(m => m is GamePlayer && !m.IsAlive), members.Any(m => m is GamePlayer && m.IsAlive && m.InCombat));
                     // B4: in a party a gamebot leads (not a raid party), the leader calls the pull.
                     bool botsLead = BotLedGroups.ViewOf(group) is { RaidGuest: false };
+                    bool wasFighting = state.WasFighting;
                     string topic = GroupEvent(state, view, now, Random.Shared, botsLead);
+                    // daoc-divided-linux: after a won fight a bot that was healed may thank the healer instead.
+                    if (wasFighting && !view.Fighting && state.LastSharedKill == now && GroupMoments.TryThankHealer(members))
+                        topic = null;
                     if (topic != null)
                         CallForGroup(members, state, topic, now, enemies, botsLead ? group.LivingLeader as GameBot : null);
                 }
