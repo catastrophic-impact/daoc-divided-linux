@@ -399,17 +399,6 @@ public sealed class UT_AutonomousPetCombatPolicy
         Assert.That(AutonomousPetSupport.IsPreferredBonedancerSubPet(eSpecType.SuppBone, caster), Is.False);
     }
 
-    [TestCase(0, 0.10, 0)]
-    [TestCase(1, 0.10, 1)]
-    [TestCase(2, 0.90, 2)]
-    [TestCase(3, 0.10, 2)]
-    [TestCase(3, 0.90, 3)]
-    [TestCase(5, 0.90, 3)]
-    public void BonedancerCommanderUsesClassicSlotPlan(int capacity, double roll, int expected)
-    {
-        Assert.That(AutonomousPetSupport.BonedancerDesiredMinionCount(capacity, roll), Is.EqualTo(expected));
-    }
-
     [TestCase(19, 15, 14)]
     [TestCase(30, 45, 22)]
     [TestCase(45, 45, 33)]

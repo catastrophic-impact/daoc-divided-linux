@@ -19,7 +19,6 @@ public static class AutonomousPetSupport
 {
     public const string SyntheticCharmPetProperty = "autonomous.synthetic.charm.pet";
     internal const string BonedancerSpellRefreshProperty = "autonomous.bonedancer.minion.refresh.level";
-    private const string BonedancerDesiredMinionCountProperty = "autonomous.bonedancer.minion.desired.count";
     private static readonly SpellLine MobSpellLine = SkillBase.GetSpellLine(GlobalSpellsLines.Mob_Spells);
     private static readonly ConcurrentDictionary<(int Level, ushort CharmType, eCharacterClass Class), DbMob[]> CharmTemplates = new();
     private static readonly ConcurrentDictionary<(int Level, ushort CharmType, eCharacterClass Class), DbMob[]> PlayerCharmTemplates = new();
@@ -1090,16 +1089,10 @@ public static class AutonomousPetSupport
             combatTarget?.Y ?? owner.Y,
             combatTarget?.Z ?? owner.Z));
 
-    /// <summary>The server's own turret caps (per owner, and per area around the ground target).</summary>
+    /// <summary>The server's own area turret cap (the per-owner cap replaces the oldest turret instead).</summary>
     internal static bool CanDeployFieldTurretAt(GameLiving owner, Point3D center)
     {
         if (owner == null)
-            return false;
-
-        int ownedCount = FieldTurrets.TryGetValue(owner, out var owned)
-            ? owned.Count(entry => entry.Key?.ObjectState is GameObject.eObjectState.Active)
-            : 0;
-        if (Properties.TURRET_PLAYER_CAP_COUNT > 0 && ownedCount >= Properties.TURRET_PLAYER_CAP_COUNT)
             return false;
 
         if (Properties.TURRET_AREA_CAP_COUNT <= 0 || owner.CurrentRegion == null)
@@ -1218,6 +1211,38 @@ public static class AutonomousPetSupport
         foreach (TurretPet gone in turrets.Select(entry => entry.Key).Where(t => t?.ObjectState is not GameObject.eObjectState.Active).ToArray())
             turrets.TryRemove(gone, out _);
         turrets[turret] = GameLoop.GameLoopTime + Math.Max(1_000, lifetimeMilliseconds);
+        EndOldestOverCap(turrets);
+    }
+
+    /// <summary>Turrets living longer than this are the permanent ones that count against the cap (owner 2026-12-30).</summary>
+    public const long PermanentTurretMilliseconds = 600_000;
+
+    /// <summary>
+    /// daoc-divided-linux: an Animist keeps turret_player_cap_count permanent turrets; one more ends the oldest. Short
+    /// ones (Shroom of Life) and Stormforged storms (their own cap) do not count.
+    /// </summary>
+    private static void EndOldestOverCap(ConcurrentDictionary<TurretPet, long> turrets)
+    {
+        int cap = Properties.TURRET_PLAYER_CAP_COUNT;
+        if (cap <= 0)
+            return;
+        long permanentFrom = GameLoop.GameLoopTime + PermanentTurretMilliseconds;
+        foreach (TurretPet oldest in turrets
+                     .Where(entry => entry.Value > permanentFrom && !StormforgedTurretRules.IsStorm(entry.Key))
+                     .OrderByDescending(entry => entry.Value).Skip(cap).Select(entry => entry.Key).ToArray())
+        {
+            turrets.TryRemove(oldest, out _);
+            EndFieldTurret(oldest);
+        }
+    }
+
+    /// <summary>Removes a planted turret, ending its summon effect so the owner's pet count follows.</summary>
+    private static void EndFieldTurret(TurretPet turret)
+    {
+        if (turret?.ObjectState is not GameObject.eObjectState.Active)
+            return;
+        if (turret.effectListComponent.GetEffects().OfType<PetECSGameEffect>().FirstOrDefault()?.End() != true)
+            turret.Delete();
     }
 
     /// <summary>This owner's live field turrets and when each one expires.</summary>
@@ -1244,10 +1269,7 @@ public static class AutonomousPetSupport
         if (owner == null || !FieldTurrets.TryRemove(owner, out var turrets))
             return;
         foreach (TurretPet turret in turrets.Keys)
-        {
-            if (turret?.ObjectState is GameObject.eObjectState.Active)
-                turret.Delete();
-        }
+            EndFieldTurret(turret);
     }
 
     private static void PruneDistantFieldTurrets(GameLiving owner)
@@ -1262,8 +1284,7 @@ public static class AutonomousPetSupport
             if (!stale)
                 continue;
             turrets.TryRemove(turret, out _);
-            if (turret?.ObjectState is GameObject.eObjectState.Active)
-                turret.Delete();
+            EndFieldTurret(turret);
         }
         if (turrets.IsEmpty)
             FieldTurrets.TryRemove(owner, out _);
@@ -1819,11 +1840,13 @@ public static class AutonomousPetSupport
     }
 
     /// <summary>
-    /// The total of subpet levels a commander controls. Upstream's 75 fit two subpets at 75% of a level 50 caster; the
-    /// owner's 2026-11-01 decision made subpets 100% (Value 50, Damage -100), so 75 left a level 50 Bonedancer one subpet
-    /// where live runs a commander and two (DR-097). Two full-level subpets always fit; 75 stays the floor below level 38.
+    /// The total of subpet levels a commander controls: three subpets at 82% of the caster's level (owner 2026-12-30, as
+    /// live; the levels themselves are spell data, world update DDL-pets-1). 75 stays the floor at low levels.
     /// </summary>
-    public static int BonedancerMinionLevelBudget(int ownerLevel) => Math.Max(75, 2 * Math.Max(0, ownerLevel));
+    public static int BonedancerMinionLevelBudget(int ownerLevel) => Math.Max(75, 3 * (Math.Max(0, ownerLevel) * 82 / 100));
+
+    /// <summary>Minions a commander of this level can hold (owner 2026-12-30): 1, then 2 from level 30, 3 from 45.</summary>
+    public static int BonedancerSubPetSlots(int commanderLevel) => commanderLevel >= 45 ? 3 : commanderLevel >= 30 ? 2 : 1;
 
     public static int BonedancerSubPetLevel(int ownerLevel, Spell spell)
     {
@@ -1838,25 +1861,8 @@ public static class AutonomousPetSupport
         return Math.Min(byte.MaxValue, level);
     }
 
-    public static int BonedancerDesiredMinionCount(int capacity, double roll) => Math.Clamp(capacity, 0, 3) switch
-    {
-        3 => roll < 0.5 ? 2 : 3,
-        int count => count,
-    };
-
-    private static int DesiredBonedancerMinionCount(CommanderPet commander)
-    {
-        int capacity = Math.Min(3, commander?.SubPetCapacity ?? 0);
-        if (capacity < 3)
-            return capacity;
-
-        int desired = commander.TempProperties.GetProperty<int>(BonedancerDesiredMinionCountProperty);
-        if (desired is 2 or 3)
-            return desired;
-        desired = BonedancerDesiredMinionCount(capacity, Random.Shared.NextDouble());
-        commander.TempProperties.SetProperty(BonedancerDesiredMinionCountProperty, desired);
-        return desired;
-    }
+    private static int DesiredBonedancerMinionCount(CommanderPet commander) =>
+        Math.Min(commander?.SubPetCapacity ?? 0, BonedancerSubPetSlots(commander?.Level ?? 0));
 
     public static bool IsPreferredBonedancerSubPet(eSpecType spec, Spell spell)
     {

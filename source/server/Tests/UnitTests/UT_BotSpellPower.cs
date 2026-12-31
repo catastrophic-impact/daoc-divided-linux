@@ -226,12 +226,12 @@ namespace DOL.UnitTests
         }
 
         [Test]
-        public void PowerRegen_TheLivingServerDefaultsAreFasterAndUnhalved()
+        public void PowerRegen_TheDefaultsAreTheClassicRateAndUnhalved()
         {
             var fields = typeof(GS.ServerProperties.Properties);
             object Default(string field) => ((GS.ServerProperties.ServerPropertyAttribute)fields.GetField(field)
                 .GetCustomAttributes(typeof(GS.ServerProperties.ServerPropertyAttribute), false)[0]).DefaultValue;
-            Assert.That(Default(nameof(GS.ServerProperties.Properties.MANA_REGEN_AMOUNT_MODIFIER)), Is.EqualTo(1.5));
+            Assert.That(Default(nameof(GS.ServerProperties.Properties.MANA_REGEN_AMOUNT_MODIFIER)), Is.EqualTo(1.0));
             Assert.That(Default(nameof(GS.ServerProperties.Properties.MANA_REGEN_AMOUNT_HALVED_BELOW_50_PERCENT)), Is.EqualTo(false));
         }
 

@@ -427,6 +427,8 @@ namespace DOL.AI.Brain
 		/// </summary>
 		public override void CheckAbilities()
 		{
+			CheckJadeRescue();
+
 			if (Body.AbilityCount <= 0)
 				return;
 
@@ -545,6 +547,7 @@ namespace DOL.AI.Brain
                 case eSpellType.ConstitutionBuff:
                 case eSpellType.CourageBuff:
                 case eSpellType.CrushSlashTrustBuff:
+                case eSpellType.CrushSlashThrustBuff:
                 case eSpellType.DexterityBuff:
                 case eSpellType.DexterityQuicknessBuff:
                 case eSpellType.EffectivenessBuff:
@@ -591,56 +594,9 @@ namespace DOL.AI.Brain
                         break;
                     }
 
+                    // daoc-divided-linux: group buffs reach group bots and every pet, as heals do
                     if (spell.Target is eSpellTarget.REALM or eSpellTarget.GROUP)
-                    {
-                        GameLiving owner = (this as IControlledBrain).Owner;
-
-                        // Buff owner.
-                        if (!LivingHasEffect(owner, spell) && Body.IsWithinRadius(owner, spell.CalculateEffectiveRange(Body)))
-                        {
-                            target = owner;
-                            break;
-                        }
-
-                        if (owner is GameNPC npc)
-                        {
-                            //Buff other minions
-                            foreach (IControlledBrain brain in npc.ControlledNpcList)
-                            {
-                                if (brain?.Body != null &&
-                                    !LivingHasEffect(brain.Body, spell) &&
-                                    Body.IsWithinRadius(brain.Body, spell.CalculateEffectiveRange(Body)))
-                                {
-                                    target = brain.Body;
-                                    break;
-                                }
-                            }
-                        }
-
-                        GamePlayer player = GetPlayerOwner();
-
-                        // Buff group members.
-                        if (player != null)
-                        {
-                            if (!LivingHasEffect(player, spell))
-                            {
-                                target = player;
-                                break;
-                            }
-
-                            if (player.Group != null)
-                            {
-                                foreach (GamePlayer member in player.Group.GetPlayersInTheGroup())
-                                {
-                                    if (!LivingHasEffect(member, spell) && Body.IsWithinRadius(member, spell.CalculateEffectiveRange(Body)))
-                                    {
-                                        target = member;
-                                        break;
-                                    }
-                                }
-                            }
-                        }
-                    }
+                        target = HealCandidates(spell, false).FirstOrDefault(living => !LivingHasEffect(living, spell));
 
                     break;
                 }
@@ -771,12 +727,67 @@ namespace DOL.AI.Brain
             return target;
         }
 
+        private long _nextJadeRescue;
+
+        /// <summary>daoc-divided-linux: the Jade Simulacrum gives its own health to a master near death (as live).</summary>
+        private void CheckJadeRescue()
+        {
+            if (Body.NPCTemplate?.TemplateId != 10 || GameLoop.GameLoopTime < _nextJadeRescue || Body.HealthPercent <= 30 ||
+                Owner is not { IsAlive: true } owner || owner.HealthPercent >= 30 || !Body.IsWithinRadius(owner, 1500))
+                return;
+
+            int amount = Math.Min(owner.MaxHealth - owner.Health, Body.MaxHealth / 5);
+            int given = owner.ChangeHealth(Body, eHealthChangeType.Spell, amount);
+            Body.ChangeHealth(Body, eHealthChangeType.Spell, -given);
+            _nextJadeRescue = GameLoop.GameLoopTime + 10_000;
+        }
+
+        /// <summary>
+        /// daoc-divided-linux: a healing pet leaves its melee to heal (owner 2026-12-30). Stock pets only healed with no target.
+        /// </summary>
+        public bool HealBeforeFighting()
+        {
+            if (!Body.CanCastHealSpells)
+                return false;
+
+            bool wantsToCast = !Body.IsCasting && CheckDefensiveSpells(Body.HealSpells) && !Body.IsBeingInterrupted;
+
+            if (!wantsToCast && !Body.IsCasting)
+                return false;
+
+            Body.StopAttack();
+            return true;
+        }
+
+        /// <summary>daoc-divided-linux: a master's controlled pet, that pet's own pets and any planted turrets.</summary>
+        public static IEnumerable<GameLiving> PetsOf(GameLiving master)
+        {
+            GameNPC main = master?.ControlledBrain?.Body;
+
+            if (main != null)
+            {
+                yield return main;
+
+                if (main.ControlledNpcList != null)
+                {
+                    foreach (IControlledBrain child in main.ControlledNpcList)
+                    {
+                        if (child?.Body != null)
+                            yield return child.Body;
+                    }
+                }
+            }
+
+            foreach (var (turret, _) in AutonomousPetSupport.OwnedFieldTurrets(master))
+                yield return turret;
+        }
+
         /// <summary>
         /// Living allies this pet may heal with the spell, each once: the owner
         /// and the pet itself, plus (for realm/group heals) every member of the
-        /// owner's group, companion bots included. All must be alive and in range.
+        /// owner's group, companion bots included, and all their pets. All must be alive and in range.
         /// </summary>
-        private IEnumerable<GameLiving> HealCandidates(Spell spell, bool excludeSelf)
+        protected IEnumerable<GameLiving> HealCandidates(Spell spell, bool excludeSelf)
         {
             int range = spell.CalculateEffectiveRange(Body);
             HashSet<GameLiving> seen = [];
@@ -791,15 +802,17 @@ namespace DOL.AI.Brain
                 yield break;
 
             Group group = Owner?.Group ?? GetPlayerOwner()?.Group;
+            IEnumerable<GameLiving> members = group?.GetMembersInTheGroup() ?? Enumerable.Repeat(GetPlayerOwner() ?? Owner, 1);
 
-            if (group == null)
-                yield break;
-
-            foreach (GameLiving member in group.GetMembersInTheGroup())
+            foreach (GameLiving member in members)
             {
-                if (member != null && seen.Add(member) && IsHealable(member) &&
-                    member.CurrentRegion == Body.CurrentRegion && Body.IsWithinRadius(member, range))
-                    yield return member;
+                // daoc-divided-linux: healing pets also heal the group's pets (owner 2026-12-30)
+                foreach (GameLiving ally in PetsOf(member).Prepend(member))
+                {
+                    if (ally != null && seen.Add(ally) && IsHealable(ally) &&
+                        ally.CurrentRegion == Body.CurrentRegion && Body.IsWithinRadius(ally, range))
+                        yield return ally;
+                }
             }
 
             static bool IsHealable(GameLiving living) =>
@@ -1064,7 +1077,14 @@ namespace DOL.AI.Brain
 			}
 		}
 
-		public virtual int ModifyDamageWithTaunt(int damage) { return damage; }
+		public virtual int ModifyDamageWithTaunt(int damage)
+		{
+			// daoc-divided-linux: the Verdant Path fighting pets are tanks and taunt like a Bonedancer commander (owner 2026-12-30).
+			if (Body?.NPCTemplate?.TemplateId is >= 92 and <= 98 or 77912 && Properties.PET_BD_COMMANDER_TAUNT_VALUE > 100)
+				return damage * Properties.PET_BD_COMMANDER_TAUNT_VALUE / 100;
+
+			return damage;
+		}
 
 		protected override void BringFriends(GameLiving trigger) { }
 

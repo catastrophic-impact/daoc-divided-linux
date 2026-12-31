@@ -50,13 +50,29 @@ public sealed class UT_BonedancerCommanderUpgrade
         }
     }
 
-    // DR-097: subpets are 100% of the caster's level (owner 2026-11-01), so the old 75 total left a level 50 Bonedancer one.
-    [Test]
-    public void ALevel50BonedancerControlsTwoFullLevelSubpets()
+    // Owner 2026-12-30: three subpets at 82% of the caster's level (cap 45), as live.
+    [TestCase(30, 75)]
+    [TestCase(45, 108)]
+    [TestCase(50, 123)]
+    [TestCase(0, 75)]
+    public void TheBudgetHoldsThreeSubpets(int level, int budget)
     {
-        Assert.That(AutonomousPetSupport.BonedancerMinionLevelBudget(50), Is.EqualTo(100));
-        Assert.That(AutonomousPetSupport.BonedancerMinionLevelBudget(45), Is.GreaterThanOrEqualTo(2 * 45));
-        Assert.That(AutonomousPetSupport.BonedancerMinionLevelBudget(30), Is.EqualTo(75));
-        Assert.That(AutonomousPetSupport.BonedancerMinionLevelBudget(0), Is.EqualTo(75));
+        Assert.That(AutonomousPetSupport.BonedancerMinionLevelBudget(level), Is.EqualTo(budget));
+        Assert.That(budget, Is.GreaterThanOrEqualTo(3 * System.Math.Min(45, level * 82 / 100)));
     }
+
+    [TestCase(5, "5c")]
+    [TestCase(8_000, "80s")]
+    [TestCase(125_000, "12g 50s")]
+    [TestCase(12_000_000, "1p 200g")]
+    public void ListingPricesReadAsPlayersTypeThem(long copper, string text) =>
+        Assert.That(AutonomousBotChatCoordinator.ShortPrice(copper), Is.EqualTo(text));
+
+    [TestCase(1, 1)]
+    [TestCase(29, 1)]
+    [TestCase(30, 2)]
+    [TestCase(44, 2)]
+    [TestCase(45, 3)]
+    public void SubpetSlotsOpenWithTheCommandersLevel(int level, int slots) =>
+        Assert.That(AutonomousPetSupport.BonedancerSubPetSlots(level), Is.EqualTo(slots));
 }

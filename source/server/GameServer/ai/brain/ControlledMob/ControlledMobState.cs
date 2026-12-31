@@ -144,6 +144,10 @@ namespace DOL.AI.Brain
                 }
             }
 
+            // daoc-divided-linux: a healing pet heals in a fight too
+            if (hasTarget && brain.HealBeforeFighting())
+                return;
+
             brain.AttackMostWanted();
             brain.CheckAbilities();
         }

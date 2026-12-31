@@ -238,6 +238,10 @@ namespace DOL.GS
                     crowded ? AnimistShroomPlanner.CrowdedCampDamageCap : 10),
                 bot.Mana, bot.MaxMana);
             bool extras = AnimistShroomPlanner.AffordsExtraShrooms(bot.Mana, bot.MaxMana);
+            // At the turret cap another would only replace one already in this fight (those left elsewhere are older).
+            bool full = DOL.GS.ServerProperties.Properties.TURRET_PLAYER_CAP_COUNT > 0 &&
+                ownedShrooms.Count(entry => entry.Turret.IsWithinRadius(encounterTarget, 1200)) >=
+                DOL.GS.ServerProperties.Properties.TURRET_PLAYER_CAP_COUNT;
 
             (Spell Spell, SpellLine Line) vent = default;
             if (fight.FightWorthBuffing && extras)
@@ -288,11 +292,11 @@ namespace DOL.GS
                 FightWorthBuffing: fight.FightWorthBuffing,
                 DamageShroomsNearFight: damageNear,
                 DesiredDamageShrooms: desired,
-                CanPlantDamage: kit.DamageField.Spell != null && Affordable(bot, kit.DamageField.Spell) && CanPlantAt(bot, damageSpot),
-                VentNeeded: vent.Spell != null,
-                AblativeNeeded: ablativeNeeded,
+                CanPlantDamage: !full && kit.DamageField.Spell != null && Affordable(bot, kit.DamageField.Spell) && CanPlantAt(bot, damageSpot),
+                VentNeeded: !full && vent.Spell != null,
+                AblativeNeeded: !full && ablativeNeeded,
                 BurstReady: burstReady,
-                SporeNeeded: sporeNeeded);
+                SporeNeeded: !full && sporeNeeded);
 
             AnimistShroomAction action = AnimistShroomPlanner.Next(situation);
             LogPeriodically(bot, state, now, kit, ownedShrooms.Select(entry => entry.Kind), desired, crowded, action);

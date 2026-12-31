@@ -66,6 +66,9 @@ properties (Options tab or `./daoc-admin options`). **†** marks changes not ye
 |---|---|---|
 | **You lead**: accepting a bot's group invite makes you the leader and the bots follow (`/lead bot` hands it back) † | you decide where to go | the bots no longer pick the camp for you |
 | **"pull"** (or `/pull`): ranged members shoot the monster in while melee wait; with none, one melee body pulls † | a pull brings the monster to the group | ordinary groups only; raids pull as before |
+| **Pets as on live**: Bonedancer commanders hold up to three minions (two from 30, three from 45; 82% of level); healing pets heal the group's pets too, from 75% health † | fuller pet groups that keep each other up | a third minion per Bonedancer is more for the server to run (not measured) |
+| **Lasting mushrooms**: an Animist keeps four turrets (plus the main pet) until leaving the area; a fifth replaces the oldest † | no more replanting every two minutes | fewer at once than before; turrets left behind stay active |
+| **Honest trade channel**: bots only advertise what they have listed on the Realm Exchange, with its price † | what you read in /trade can be bought | a much quieter trade channel |
 | **Loose following**: group bots stay put until you move a few steps away, each with its own short reaction time, and turn smoothly to watch you | they stop mirroring every step you take | they trail you a little |
 | **Group finder** (`/cgf`): tick your roles and press Search; free bots within five levels fill your group, one every 10 seconds † | a balanced group without asking around | needs the game files set up again; you wait while it fills |
 | **"run"** in group chat: bots break off, sprint to you and stay with you † | get out of a bad fight together | they do not fight back for at least 10 seconds unless you attack or give an order |

@@ -115,14 +115,8 @@ namespace DOL.AI.Brain
 
             void AddPetTree(GameLiving living)
             {
-                IControlledBrain main = living?.ControlledBrain;
-                if (main?.Body == null)
-                    return;
-                Add(main.Body);
-                if (main.Body.ControlledNpcList == null)
-                    return;
-                foreach (IControlledBrain child in main.Body.ControlledNpcList)
-                    Add(child?.Body);
+                foreach (GameLiving pet in PetsOf(living))
+                    Add(pet);
             }
 
             GameLiving bonedancer = BonedancerOwner;

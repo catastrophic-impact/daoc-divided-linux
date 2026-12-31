@@ -960,6 +960,8 @@ namespace DOL.GS
             if (ControlledBrain != null)
                 CommandNpcRelease();
 
+            AutonomousPetSupport.ReleaseFieldTurrets(this); // daoc-divided-linux: planted turrets are permanent
+
             SiegeWeapon?.ReleaseControl();
 
             if (InHouse)
@@ -6325,6 +6327,8 @@ namespace DOL.GS
             if (this.ControlledBrain != null)
                 CommandNpcRelease();
 
+            AutonomousPetSupport.ReleaseFieldTurrets(this);
+
             if (this.SiegeWeapon != null)
                 SiegeWeapon.ReleaseControl();
 
@@ -8176,6 +8180,8 @@ namespace DOL.GS
 
                 if (ControlledBrain != null)
                     CommandNpcRelease();
+
+                AutonomousPetSupport.ReleaseFieldTurrets(this);
             }
             else
             {

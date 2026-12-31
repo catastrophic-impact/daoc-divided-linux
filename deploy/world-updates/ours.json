@@ -15,6 +15,51 @@
    "Version": "DDL-camp-druim-1",
    "File": "camp-druim-1.json",
    "Sha256": "639934B11B1EFFA77B2CDAF28DDD5D8A3C83AAFDC393CE2CA61F8F15F17097CC"
+  },
+  {
+   "Version": "DDL-pets-1",
+   "File": "pets-1.json",
+   "Sha256": "F8FE7F7613E626C5E217A43BE57DB05F1B710CA1211C99D550206F6FCF59CD2F"
+  },
+  {
+   "Version": "DDL-pets-2",
+   "File": "pets-2.json",
+   "Sha256": "4D0F2E9867487A886956B1941CC34E5BD84DBA42541BC5EEB826607101A3EAB9"
+  },
+  {
+   "Version": "DDL-pets-3",
+   "File": "pets-3.json",
+   "Sha256": "F7D725AF013C2D093F1EEE8DA65CE413E16E6810BF4BE0C89EDB6A5B48CD3E2C"
+  },
+  {
+   "Version": "DDL-pets-4",
+   "File": "pets-4.json",
+   "Sha256": "D520B5560BA0B2439CE48964B6D14343CAAB3CCEBCEDF33ABCD644EF90E122A9"
+  },
+  {
+   "Version": "DDL-regen-1",
+   "File": "regen-1.json",
+   "Sha256": "860ADD137DF0F5602EECAF01AD0AD64FC739CA1B261A3244E084F9A9A82BC4F6"
+  },
+  {
+   "Version": "DDL-regen-2",
+   "File": "regen-2.json",
+   "Sha256": "4851C77EDF42BDAA12D66808E9E667B37456764F6667B31CA34260C66AB4BBBF"
+  },
+  {
+   "Version": "DDL-fixes-1",
+   "File": "fixes-1.json",
+   "Sha256": "E948626AEE4C597E55C9CBCC64B16171239BA6E6722F893B7E9225F26757142B"
+  },
+  {
+   "Version": "DDL-fixes-2",
+   "File": "fixes-2.json",
+   "Sha256": "8F524024F25310C39CDF81772152018FF2DA9A4AEBE025482E80521B6F58F635"
+  },
+  {
+   "Version": "DDL-fixes-3",
+   "File": "fixes-3.json",
+   "Sha256": "E2BA2E0F5D8BEF20F261C40F3506993FA49BF74851F1FCA5150DE99D8887EBA3"
   }
  ]
 }

@@ -1,5 +1,20 @@
 CHANGES (short tldr, newest first)
 
+2026-12-30
+- The walking Animist pets no longer get left behind after a fight or stand still when their target is out of range.
+- Teleporters show short headed lists, one link per line, instead of paragraphs.
+- No monsters stand within 1500 of where you arrive in the Halls of Helgardh, Cave of Cruachan and Brimstone champion dungeons.
+- Power regeneration is back to the classic rate (1.0, was 1.5). A rate you chose yourself is kept.
+- Farbjodr waits further inside the Halls of Helgardh.
+- The Grove healers' heals (Grove Augur and the other ranks) show a healing effect instead of the summoning one.
+- Armsmen, Warriors and Heroes get Battle Vigor, a 20 minute group endurance buff; Runemasters get Runic Wellspring, a group power buff. Ruby Simulacrum, Underhill Companion and Spirit Runemaster pets give power too, and the Sapphire Simulacrum no longer gives endurance.
+- Bonedancer commanders hold one minion, two from level 30 and three from 45; minions are 82% of your level (up to 45).
+- Spirit Shaman, Spirit Valkyrie and Sapphire Simulacrum now heal and use their own support or combat spells. Healing pets heal in a fight too, not only when idle, and the healing mushroom heals whoever is hurt most.
+- Animist mushrooms stay until you change area or die: you keep four, and a fifth replaces the oldest. Your main pet does not count. Verdant main pets taunt and intercept like a tank.
+- The other Spiritmaster spirit pets, the Jade Simulacrum and the Underhill Ally now have their own abilities (tank, archer, nuker, protector).
+- Bots no longer make up trade talk: in /trade they only advertise what they really have on the Realm Exchange, with the price.
+- Healing pets also heal the group's pets, and start healing at 75% health instead of 50%.
+
 2026-12-28
 - Rewritten in-game help covering bots and this server's commands; tools/help/build_help.py builds and installs it.
 - Say "<name> spec heal", "dps" or "tank" in group chat to switch a bot's build, weapons and job.

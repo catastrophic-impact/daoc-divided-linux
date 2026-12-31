@@ -77,14 +77,6 @@ namespace DOL.GS.Spells
                 }
             }
 
-            if (!stormSummon && Properties.TURRET_PLAYER_CAP_COUNT > 0 && Caster.PetCount >= Properties.TURRET_PLAYER_CAP_COUNT)
-            {
-                if (playerCaster != null)
-                    MessageToCaster(LanguageMgr.GetTranslation(playerCaster.Client, "SummonAnimistFnF.CheckBeginCast.TurretPlayerCap"), eChatType.CT_SpellResisted);
-
-                return false;
-            }
-
             return true;
         }
 

@@ -1,3 +1,5 @@
+using DOL.GS.ServerProperties;
+using System.Linq;
 using System.Collections.Generic;
 using DOL.GS;
 
@@ -111,6 +113,14 @@ namespace DOL.AI.Brain
 
         protected override GameLiving FindTargetForDefensiveSpell(Spell spell)
         {
+            // daoc-divided-linux: a healing turret heals the most hurt of its group and their pets (owner 2026-12-30);
+            // stock picked its owner whatever their health
+            if (spell.SpellType is eSpellType.Heal or eSpellType.HealOverTime)
+                return HealCandidates(spell, false)
+                    .Where(living => living.HealthPercent < Properties.PET_HEAL_THRESHOLD && !LivingHasEffect(living, spell))
+                    .OrderBy(living => living.HealthPercent)
+                    .FirstOrDefault();
+
             int spellRange = spell.CalculateEffectiveRange(Body);
 
             // Clear the current list of invalid or already buffed targets before checking nearby players and NPCs.

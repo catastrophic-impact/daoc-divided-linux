@@ -1,3 +1,4 @@
+using System.Collections.Concurrent;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -239,10 +240,12 @@ public static class AutonomousBotChatCoordinator
                         $" ({choice.Measured:0.#}/min, target {choice.Band.Target:0.#}, ceiling {choice.Band.Ceiling:0.#})";
         switch (choice.Channel)
         {
-            case AutonomousChatBudget.Channel.Lfg:
             case AutonomousChatBudget.Channel.Trade:
+                // daoc-divided-linux: no made-up trade talk, only real Exchange listings.
+                return TryAdvertiseListing(starter);
+            case AutonomousChatBudget.Channel.Lfg:
             {
-                string kind = choice.Channel == AutonomousChatBudget.Channel.Lfg ? "lfg" : "trade";
+                const string kind = "lfg";
                 // Beta 1.1.2, round 3: mostly a field line from the bot's real level, class, camp and bags.
                 if (TryField(starter, kind, choice, reason))
                     return true;
@@ -266,10 +269,10 @@ public static class AutonomousBotChatCoordinator
                 if (TryField(starter, "broadcast", choice, reason, listeners))
                     return true;
                 double roll = Random.Shared.NextDouble();
-                string kind = roll < 0.5 ? "trade" : roll < 0.75 ? "lfg" : "ambient";
+                string kind = roll < 0.65 ? "lfg" : "ambient";
                 if (!AutonomousBotVoices.TryLine(starter, kind, out VC.Picked picked, flags: ["in_town"],
                         filter: KeepsStory(starter, "broadcast", AmbientLineFits(false, starter.Realm))) &&
-                    !AutonomousBotVoices.TryLine(starter, kind == "ambient" ? "trade" : "ambient", out picked, flags: ["in_town"],
+                    !AutonomousBotVoices.TryLine(starter, "ambient", out picked, flags: ["in_town"],
                         filter: KeepsStory(starter, "broadcast", AmbientLineFits(false, starter.Realm))))
                     return false;
                 if (picked.Line?.Kind == "ambient")
@@ -372,7 +375,8 @@ public static class AutonomousBotChatCoordinator
             return false;
         AutonomousChatFieldTalk.Said said = AutonomousChatFieldTalk.Line(channel, AutonomousChatFieldTalk.Of(starter, random),
             AutonomousChatFieldTalk.MemoryOf(starter.Realm), random, GameLoop.GameLoopTime, AutonomousChatStance.Shared);
-        if (said == null)
+        // daoc-divided-linux: trade talk comes from real listings only (TryAdvertiseListing).
+        if (said == null || said.Kind is "wts" or "wtb")
             return false;
         // 1.1.3 (owner's PC, RC3 and RC5 2026-11-09: most bot questions in /faction drew nothing): a question is asked only when
         // the channel has room for its answer too, under the ceiling and with fewer than three threads running.
@@ -1913,46 +1917,47 @@ public static class AutonomousBotChatCoordinator
     public static bool IsAdvertisableItemName(string name) =>
         !string.IsNullOrWhiteSpace(name) && !name.TrimStart().StartsWith("Offline level ", StringComparison.OrdinalIgnoreCase);
 
-    public static bool TryAdvertiseExchangeItem(GameBot seller, string exactItemName)
+    public static bool TryAdvertiseExchangeItem(GameBot seller, string exactItemName) => TryAdvertiseListing(seller, exactItemName);
+
+    private static readonly ConcurrentDictionary<eRealm, long> LastListingAdvert = new();
+    private const long ListingAdvertRestMs = 180_000;
+
+    /// <summary>
+    /// daoc-divided-linux: the only bot trade talk (owner 2026-12-30): a /trade line for something the bot really has listed
+    /// on the Realm Exchange, with its price, at most one a realm in three minutes.
+    /// </summary>
+    public static bool TryAdvertiseListing(GameBot seller, string preferredName = null)
     {
-        // A running scene owns /faction (in-game check 2026-10-27: an exchange advert landed in a storyline's second line).
-        if (!Eligible(seller) || !IsAdvertisableItemName(exactItemName) || !HasFactionAudience(seller.Realm) ||
-            AutonomousBotDebates.IsRunning(seller.Realm))
+        if (!Eligible(seller))
             return false;
         long now = GameLoop.GameLoopTime;
-        var band = AutonomousChatBudget.LiveBand(AutonomousChatBudget.Channel.Faction, RealmBots(seller.Realm));
-        lock (Sync)
-        {
-            if (LastFactionAmbient.TryGetValue(seller.Realm, out long last) && now - last < 180_000)
-                return false;
-            // 1.1.3: an advert is an unprompted /faction line: only below the channel's target, and one a realm in 15 minutes.
-            if (LastExchangeAdvert.TryGetValue(seller.Realm, out long advertised) && now - advertised < ExchangeAdvertRestMs ||
-                AutonomousChatBudget.Meter.PerMinute(AutonomousChatBudget.Channel.Faction, (long)seller.Realm, now) >= band.Target)
-                return false;
-            LastFactionAmbient[seller.Realm] = now;
-            LastExchangeAdvert[seller.Realm] = now;
-        }
-
-        string item = exactItemName.Trim();
-        // With voices on, the seller says a corpus trade line about the listing (0.36-se.4: these lines were
-        // written but never used, while every advert was one of two fixed sentences).
-        VC.Picked picked = null;
-        string opening = AutonomousBotVoices.TryLine(seller, "trade", out picked, flags: ["has_listing"], requireNeed: "has_listing",
-                slots: new Dictionary<string, string>(StringComparer.Ordinal) { ["item"] = item })
-            ? picked.Text
-            : Random.Shared.Next(2) == 0
-                ? $"anyone want {item.ToLowerInvariant()}? make me an offer"
-                : $"pc {item.ToLowerInvariant()}?";
-        using var adTag = AutonomousChatExchange.Tag("exchange_ad", AutonomousChatExchange.NewId(), 0, "seller", seller);
-        if (!BroadcastFaction(seller.Name, seller.Realm, opening))
+        if (LastListingAdvert.TryGetValue(seller.Realm, out long last) && now - last < ListingAdvertRestMs)
             return false;
-        // 1.2: with bot voices on, the replies are period trade answers, never the old formal ones ("A merchant price can
-        // provide a reasonable minimum value.", then "Fair enough. Safe travels." in the overnight soak).
-        if (picked?.Line == null && AutonomousBotVoices.Enabled)
-            ScheduleVoicedBotReplies(seller, opening, true, "trade");
-        else
-            ScheduleBotReplies(seller, opening, true, false, picked?.Line);
+
+        var listings = MarketCache.SearchItems(new ItemQuery { Owner = AutonomousBotEconomy.GetOwnerId(seller.DatabaseID) })
+            .Where(item => item.SellPrice > 0 && RealmExchangeBroker.IsExchangeOwnerLot(item.OwnerLot) &&
+                           !RealmExchangeExpiry.IsExpired(item, DateTime.UtcNow) && IsAdvertisableItemName(item.Name))
+            .ToList();
+        if (listings.Count == 0)
+            return false;
+        var listed = listings.FirstOrDefault(item => item.Name == preferredName) ?? listings[Random.Shared.Next(listings.Count)];
+
+        LastListingAdvert[seller.Realm] = now;
+        SendRealmChannel(seller, "trade", ListingAdvert(listed.Name, listed.SellPrice));
         return true;
+    }
+
+    public static string ListingAdvert(string item, long copper) => $"wts {item.Trim()}, {ShortPrice(copper)} on the exchange";
+
+    /// <summary>A price as players type it: 1p 20g, 12g 50s, 80s, 5c (the two largest parts).</summary>
+    public static string ShortPrice(long copper)
+    {
+        (long Amount, string Unit)[] parts =
+        [
+            (copper / 10_000_000, "p"), (copper / 10_000 % 1_000, "g"), (copper / 100 % 100, "s"), (copper % 100, "c")
+        ];
+        string text = string.Join(" ", parts.Where(part => part.Amount > 0).Take(2).Select(part => part.Amount + part.Unit));
+        return text.Length > 0 ? text : "0c";
     }
 
     public static string GenerateFactionReply(string incoming, Random random = null)

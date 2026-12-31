@@ -653,8 +653,6 @@ public static class AutonomousBotVoices
         var options = new List<(string Kind, double Weight)> { ("ambient", 6) };
         if (speaker.Flags.Contains("solo") && bot.Level >= 5)
             options.Add(("lfg", 2));
-        if (speaker.Flags.Contains("bag_full"))
-            options.Add(("trade", 1.5));
         if (speaker.Flags.Contains("in_rvr") || bot.Level >= 40)
             options.Add(("rvr", speaker.Flags.Contains("in_rvr") ? 4 : 0.5));
         if (!faction && speaker.Flags.Contains("at_camp"))

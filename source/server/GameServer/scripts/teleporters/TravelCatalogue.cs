@@ -25,7 +25,7 @@ namespace DOL.GS.Scripts
         public const string OwnType = "Travel";
         public const string CoopType = "TravelCoop";
         public const string MenuWord = "anywhere else";
-        public const string MenuLine = "\n\nOr I can open the way to [anywhere else] in the realms.";
+        public const string MenuLine = "\n\n[anywhere else]";
         public const int NewFrontiersRegion = 163;
 
         private static readonly string[] Families =
@@ -136,11 +136,11 @@ namespace DOL.GS.Scripts
 
             if (said.Equals(MenuWord, StringComparison.OrdinalIgnoreCase) || said.Equals("travel", StringComparison.OrdinalIgnoreCase))
             {
-                var menu = new StringBuilder("Name a land and I will tell you where in it I can send you:\n");
+                var menu = new StringBuilder("Lands\n");
                 foreach (string family in Families)
                 {
                     int count = Listed(teleporter, stops, family).Count();
-                    if (count > 0) menu.Append($"\n  [{family}] ({count})");
+                    if (count > 0) menu.Append($"\n[{family}] ({count})");
                 }
                 Speak(teleporter, player, menu.ToString());
                 return true;
@@ -155,12 +155,10 @@ namespace DOL.GS.Scripts
                     teleporter.SayTo(player, $"There is nowhere in {heading} I can send you.");
                     return true;
                 }
-                var list = new StringBuilder($"{heading}: name a place and I will send you.\n");
+                var list = new StringBuilder(heading);
                 foreach (Stop stop in places)
-                    list.Append($"\n  [{stop.Destination.TeleportID}]");
-                if (heading == "New Frontiers")
-                    list.Append("\n\nI can reach the frontier keeps your realm holds, unless they are under attack.");
-                list.Append($"\n\n  [{MenuWord}]");
+                    list.Append($"\n[{stop.Destination.TeleportID}]");
+                list.Append($"\n\n[{MenuWord}]");
                 Speak(teleporter, player, list.ToString());
                 return true;
             }

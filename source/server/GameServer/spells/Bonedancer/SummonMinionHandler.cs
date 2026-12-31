@@ -51,7 +51,7 @@ namespace DOL.GS.Spells
                 GameNPC controlledBody = controlledBrain.Body;
                 IControlledBrain[] controlledBodyControlledBrainList = controlledBody.ControlledNpcList;
 
-                if (controlledBodyControlledBrainList == null || controlledBody.PetCount >= controlledBodyControlledBrainList.Length)
+                if (controlledBodyControlledBrainList == null || controlledBody.PetCount >= Math.Min(controlledBodyControlledBrainList.Length, AutonomousPetSupport.BonedancerSubPetSlots(controlledBody.Level)))
                 {
                     if (playerCaster != null)
                         MessageToCaster(LanguageMgr.GetTranslation(playerCaster.Client, "SummonMinionHandler.CheckBeginCast.Text2"), eChatType.CT_SpellResisted);

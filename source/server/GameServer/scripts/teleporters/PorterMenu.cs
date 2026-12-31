@@ -7,12 +7,9 @@ using DOL.Database;
 namespace DOL.GS.Scripts
 {
     /// <summary>
-    /// The realm porter's greeting, laid out like the co-op server porter the owner showed on 2026-11-15: one flowing
-    /// paragraph that names the main choices ([Border Keeps], [Battlegrounds], [Frontier Regions], the capital, the
-    /// Shrouded Isles harbour, the realm's wild lands, Oceanus, the catacombs, [towns] and [housing]) and a closing line
-    /// for the Labyrinth and the full [anywhere else] list. While the co-op world is on (the porter welcomes visitors)
-    /// each choice lists all three realms' places, own realm first; otherwise only the porter's own realm.
-    /// A place is named only when a teleport row answers it, so the menu never offers a dead link.
+    /// The realm porter's menus: short headed lists, one [link] per line, no prose (owner 2026-12-30). While the co-op
+    /// world is on (the porter welcomes visitors) each list holds all three realms' places, own realm first; otherwise
+    /// only the porter's own realm. A place is named only when a teleport row answers it, so no link is dead.
     /// </summary>
     public static class PorterMenu
     {
@@ -39,17 +36,11 @@ namespace DOL.GS.Scripts
         public static IEnumerable<RealmPlaces> Shown(eRealm porterRealm, bool coop) =>
             Realms.Where(r => r.Realm == porterRealm).Concat(coop ? Realms.Where(r => r.Realm != porterRealm) : []);
 
-        /// <summary>"[A]", "[A] or [B]", "[A], [B], or [C]".</summary>
-        public static string Links(IEnumerable<string> names)
+        /// <summary>A heading and its links, one per line; empty when there is nothing to list.</summary>
+        public static string Section(string heading, IEnumerable<string> names)
         {
-            var list = names.Where(n => !string.IsNullOrEmpty(n)).Select(n => $"[{n}]").ToList();
-            return list.Count switch
-            {
-                0 => string.Empty,
-                1 => list[0],
-                2 => $"{list[0]} or {list[1]}",
-                _ => string.Join(", ", list.Take(list.Count - 1)) + ", or " + list[^1],
-            };
+            var list = names.Where(n => !string.IsNullOrEmpty(n)).ToList();
+            return list.Count == 0 ? string.Empty : $"\n\n{heading}" + string.Concat(list.Select(n => $"\n[{n}]"));
         }
 
         /// <summary>
@@ -61,46 +52,25 @@ namespace DOL.GS.Scripts
             IEnumerable<string> Pick(Func<RealmPlaces, string> field) =>
                 shown.Select(field).Where(name => name != null && resolves(name));
 
-            var text = new StringBuilder();
-            text.Append("Greetings. I can channel the energies of this place to send you to far away lands. ");
-            text.Append($"Do you wish to go to any of the [{BorderKeepsWord}], [Battlegrounds] or [{FrontierRegionsWord}]? ");
-
-            var capitals = Pick(r => r.Capital).ToList();
-            if (capitals.Count > 1)
-                text.Append($"Perhaps the great cities are more to your interest; simply choose between {Links(capitals)} and I shall send you on your way. ");
-            else if (capitals.Count == 1)
-                text.Append($"Perhaps our great city of [{capitals[0]}] is more to your interest. ");
-
             var harbours = Pick(r => r.Harbour).ToList();
-            var wilds = Pick(r => r.Wilds).ToList();
             if (harbours.Count > 0)
-            {
-                text.Append($"You could explore the area around {Links(harbours)} and discover the majesty of the [Shrouded Isles]");
-                text.Append(wilds.Count > 0 ? $", or head out to the distant lands of {TheLinks(wilds)}. " : ". ");
-            }
-            else if (wilds.Count > 0)
-                text.Append($"You could head out to the distant lands of {TheLinks(wilds)}. ");
+                harbours.Add("Shrouded Isles");
 
-            bool oceanus = resolves("Oceanus");
-            var crypts = Pick(r => r.Catacombs).ToList();
-            if (oceanus || crypts.Count > 0)
-            {
-                string trials = oceanus ? "The trials of Atlantis within [Oceanus]" : string.Empty;
-                string catacombs = crypts.Count > 0 ? $"the catacombs of {TheLinks(crypts)}" : string.Empty;
-                string both = oceanus && crypts.Count > 0 ? $"{trials} or {catacombs}" : oceanus ? trials : Capitalise(catacombs);
-                text.Append($"{both} seek to test your mettle if you are interested in a challenge. ");
-            }
+            var challenges = new List<string>();
+            if (resolves("Oceanus")) challenges.Add("Oceanus");
+            challenges.AddRange(Pick(r => r.Catacombs));
+            challenges.Add("Epic Dungeon");
+            if (resolves("Labyrinth")) challenges.Add("Labyrinth");
 
+            var text = new StringBuilder("Where to?");
+            text.Append(Section("Frontier", new[] { BorderKeepsWord, "Battlegrounds", FrontierRegionsWord }));
+            text.Append(Section("Cities", Pick(r => r.Capital)));
+            text.Append(Section("Shrouded Isles", harbours));
+            text.Append(Section("Wilds", Pick(r => r.Wilds)));
+            text.Append(Section("Challenges", challenges));
             // The housing market towns (owner 2026-11-15); housing is a co-op area, so in co-op every realm's market is offered.
-            var markets = Pick(r => r.Market).ToList();
-            text.Append("You could explore other areas of the realm by asking about other [towns] or [housing] destinations");
-            if (markets.Count > 0)
-                text.Append(markets.Count > 1 ? $", depart for the marketplaces at {Links(markets)}" : $", depart for the marketplace at {Links(markets)}");
-            text.Append(", or face the [Epic Dungeon] of our realm.");
-
-            text.Append("\n\nFinally, I can transport you to the center of the great ");
-            text.Append(resolves("Labyrinth") ? "[Labyrinth], or " : string.Empty);
-            text.Append($"open the way to [{TravelCatalogue.MenuWord}] in the realms.");
+            text.Append(Section("Towns and housing", new[] { "towns", "housing" }.Concat(Pick(r => r.Market))));
+            text.Append(Section("Everywhere else", new[] { TravelCatalogue.MenuWord }));
             return text.ToString();
         }
 
@@ -110,31 +80,43 @@ namespace DOL.GS.Scripts
             var text = new StringBuilder();
             foreach (RealmPlaces realm in Shown(porterRealm, coop))
             {
-                var old = realm.BorderKeeps.Where(resolves).ToList();
-                var nf = realm.BorderKeeps.Select(k => $"{k} (New Frontiers)").Where(resolves).ToList();
-                if (old.Count == 0 && nf.Count == 0) continue;
-                if (text.Length > 0) text.Append("\n\n");
-                text.Append(realm.Realm == porterRealm ? "Our border keeps" : $"The border keeps of {GlobalConstants.RealmToName(realm.Realm)}");
-                if (old.Count > 0) text.Append($" guard the Old Frontiers at {Links(old)}");
-                if (nf.Count > 0) text.Append(old.Count > 0 ? $", and the New Frontiers at {Links(nf)}" : $" stand in the New Frontiers at {Links(nf)}");
-                text.Append('.');
+                var keeps = realm.BorderKeeps.Concat(realm.BorderKeeps.Select(k => $"{k} (New Frontiers)")).Where(resolves);
+                text.Append(Section($"{GlobalConstants.RealmToName(realm.Realm)} border keeps", keeps));
             }
-            return text.Length == 0 ? "I cannot reach any border keep right now." : text.ToString();
+            return text.Length == 0 ? "I cannot reach any border keep right now." : text.ToString().TrimStart('\n');
         }
 
-        /// <summary>The opening line of the [Frontier Regions] answer; the New Frontiers list follows it.</summary>
+        /// <summary>The first part of the [Frontier Regions] answer; the New Frontiers list follows it.</summary>
         public static string FrontierRegionsIntro(Func<string, bool> resolves)
         {
-            var text = new StringBuilder("The Old Frontiers lie beyond our [Border Keeps]. ");
-            if (resolves("Darkness Falls"))
-                text.Append("The way down into [Darkness Falls] opens to the realm that holds the most frontier keeps. ");
-            text.Append("In the New Frontiers I can send you to these places:");
-            return text.ToString();
+            var links = new List<string> { BorderKeepsWord };
+            if (resolves("Darkness Falls")) links.Add("Darkness Falls");
+            return Section("Old Frontiers", links).TrimStart('\n');
         }
 
-        private static string TheLinks(List<string> names) => "the " + Links(names);
+        /// <summary>The [Shrouded Isles], [towns] and [housing] lists; null for any other word.</summary>
+        public static string SubMenu(eRealm realm, string word)
+        {
+            string key = word?.Trim().ToLowerInvariant();
+            if (key == "housing")
+                return Section("Housing", new[] { "personal", "guild", "entrance", "hearth" }).TrimStart('\n');
 
-        private static string Capitalise(string text) =>
-            string.IsNullOrEmpty(text) ? text : char.ToUpperInvariant(text[0]) + text[1..];
+            (string[] Isles, string[] Towns) places = realm switch
+            {
+                eRealm.Albion => (new[] { "Gothwaite", "Wearyall Village", "Gwyntell", "Caer Diogel" },
+                    new[] { "Cotswold Village", "Prydwen Keep", "Caer Ulfwych", "Campacorentin Station", "Adribard's Retreat", "Yarley's Farm" }),
+                eRealm.Midgard => (new[] { "Aegirhamn", "Bjarken", "Hagall", "Knarr" },
+                    new[] { "Mularn", "Fort Veldon", "Audliten", "Huginfell", "Fort Atla", "West Skona" }),
+                eRealm.Hibernia => (new[] { "Domnann", "Droighaid", "Aalid Feie", "Necht" },
+                    new[] { "Mag Mell", "Tir na mBeo", "Ardagh", "Howth", "Connla", "Innis Carthaig" }),
+                _ => (null, null),
+            };
+            return key switch
+            {
+                "shrouded isles" when places.Isles != null => Section("Shrouded Isles", places.Isles).TrimStart('\n'),
+                "towns" when places.Towns != null => Section("Towns", places.Towns).TrimStart('\n'),
+                _ => null,
+            };
+        }
     }
 }

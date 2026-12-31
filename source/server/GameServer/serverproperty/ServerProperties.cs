@@ -1064,11 +1064,10 @@ namespace DOL.GS.ServerProperties
 		/// Health Regen Rate
 		/// </summary>
 		/// <summary>
-		/// Power regeneration multiplier. Living Server 1.1.2 (owner 2026-11-03, from a r/daoc report): 1.5 by default. The base
-		/// rate is the pre-1.87 one (patch 1.87 doubled it, about 23 per tick at level 50 instead of 12), so 1.5 is a middle ground.
-		/// Worlds that still had the old untouched default (1) get 1.5 once (LivingServerSettingsUpgrade).
+		/// Power regeneration multiplier. The classic rate, 1, by default (owner 2026-12-30): the pre-1.87 one (patch 1.87 doubled
+		/// it, about 23 per tick at level 50 instead of 12). Worlds on the old untouched 1.5 get 1 once (LivingServerSettingsUpgrade).
 		/// </summary>
-		[ServerProperty("rates", "mana_regen_amount_modifier", "Power regeneration multiplier for real players and gamebots alike. 1 is the classic rate before patch 1.87, which doubled it; 1.5 (the Living Server default) is a middle ground. Set in the launcher's Living Server tab.", 1.5)]
+		[ServerProperty("rates", "mana_regen_amount_modifier", "Power regeneration multiplier for real players and gamebots alike. 1 (the default) is the classic rate before patch 1.87, which doubled it. Set in the launcher's Living Server tab.", 1.0)]
 		public static double MANA_REGEN_AMOUNT_MODIFIER;
 
 		/// <summary>
@@ -1568,7 +1567,7 @@ namespace DOL.GS.ServerProperties
 		/// <summary>
 		/// Pets heal when a target is below what percentage of their health?
 		/// </summary>
-		[ServerProperty("npc", "pet_heal_threshold", "Pets (including charmed NPCs, excluding Bonedancer pets) heal targets whose health falls below this percentage.", 50)]
+		[ServerProperty("npc", "pet_heal_threshold", "Pets (including charmed NPCs, excluding Bonedancer pets) heal targets whose health falls below this percentage.", 75)]
 		public static int PET_HEAL_THRESHOLD;
 
 		/// <summary>
@@ -2523,13 +2522,13 @@ namespace DOL.GS.ServerProperties
 		/// <summary>
 		/// Sets the Cap for Player Turrets
 		/// </summary>
-		[ServerProperty("classes", "turret_player_cap_count", "Sets the cap of turrets for a Player", 12)]
+		[ServerProperty("classes", "turret_player_cap_count", "Permanent turrets an Animist keeps; one more replaces the oldest. 0 = no cap.", 4)]
 		public static int TURRET_PLAYER_CAP_COUNT;
 
 		/// <summary>
 		/// Sets the Area Cap for Turrets
 		/// </summary>
-		[ServerProperty("classes", "turret_area_cap_count", "Sets the cap of the Area for turrets", 10)]
+		[ServerProperty("classes", "turret_area_cap_count", "Sets the cap of the Area for turrets (0 = no cap)", 0)]
 		public static int TURRET_AREA_CAP_COUNT;
 
 		/// <summary>

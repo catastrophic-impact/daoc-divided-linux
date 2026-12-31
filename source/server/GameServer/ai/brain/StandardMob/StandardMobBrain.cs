@@ -1309,7 +1309,7 @@ namespace DOL.AI.Brain
             return true;
         }
 
-        private bool CheckDefensiveSpells(List<Spell> spells)
+        protected bool CheckDefensiveSpells(List<Spell> spells)
         {
             bool blockedBySelfInterrupt = false;
             (Spell spell, GameLiving target) candidate = (null, null);
