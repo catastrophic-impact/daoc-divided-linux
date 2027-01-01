@@ -74,6 +74,7 @@ Find them with `grep -rn "daoc-divided-linux:" source`. Everything else we added
 | `ECSGameEffect.cs`, `CCSpellHandler.cs`, `ImmunityEffectSpellHandler.cs`, `SpellHandler.cs` | gamebots follow player crowd control rules: full immunity timers, no "enraged" mez resist, resists shorten durations, area falloff |
 | `GameBot.cs` (`DealDamage`), `StormSovereignAbilities.cs` | sovereign bots siphon like players; spell and DoT siphon is under `pvp_lifetap_return_cap`, melee is not |
 | `region.cs`, `BotSleepRegionChat.cs`, chat coordinator and `data/chat` | bots answer /region; group questions have their own answers; hunting lines are tagged `grp_hunted` (keyword filter `IsHuntTalk` removed); common tells; lines for the newer classes |
+| `CharmSpellHandler.cs`, `CharmECSEffect.cs`, `CharacterCreateRequestHandler.cs` | pet collection for Minstrel, Sorcerer, Mentalist and Hunter players (`CharmPets`): permanent capture, saved list, Summon Pet, one pet, summon wait; the list is deleted with the character; world data in `fixes-5` and `fixes-6` |
 
 ## The client patch (our own port, not an upstream file)
 

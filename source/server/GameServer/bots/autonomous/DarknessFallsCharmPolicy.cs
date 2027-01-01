@@ -8,7 +8,7 @@ namespace DOL.GS;
 /// The 1.49-era Darkness Falls bestiary distinguishes the familiar's animal and
 /// insect forms, necyomancers, and true demons. Keep this deliberately small:
 /// a generic "Monster" listing is not evidence that a creature is charmable.
-/// These creatures are added to the established player and bot charm pools
+/// These creatures are added to the bot charm pool
 /// regardless of the owner's current location; spell rules stay unchanged.
 /// </summary>
 public static class DarknessFallsCharmPolicy
@@ -61,14 +61,6 @@ public static class DarknessFallsCharmPolicy
                 bodyType = (ushort)mob.BodyType;
                 return bodyType is >= 1 and <= 11;
         }
-    }
-
-    public static bool AllowsPlayerChoice(DbMob mob, Spell spell, eCharacterClass characterClass)
-    {
-        if (!TryGetCharmBodyType(mob, out ushort bodyType) || spell == null)
-            return false;
-
-        return AutonomousPetSupport.IsCharmBodyTypeAllowed(spell, bodyType);
     }
 
     public static bool AllowsBotChoice(DbMob mob, Spell spell, eCharacterClass characterClass, int ownerLevel)

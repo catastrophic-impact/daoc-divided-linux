@@ -941,6 +941,7 @@ namespace DOL.GS.PacketHandler.Client.v168
                 GameServer.Database.AddObject(customParam);
 
             GameServer.Database.AddObject(backupCharacter);
+            DOL.GS.Spells.CharmPets.DeleteAll(character.ObjectId); // daoc-divided-linux
             GameServer.Database.DeleteObject(character);
 
             // Do we really have to do this?

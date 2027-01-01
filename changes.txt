@@ -1,6 +1,11 @@
 CHANGES (short tldr, newest first)
 
 2026-12-31
+- Minstrels, Sorcerers, Mentalists and Hunters collect pets: a charm captures a wild monster for good and saves it to your list (up to 20). The new Summon Pet spell calls a saved pet back, or deletes one. One pet at a time.
+- After losing a pet you wait 30 seconds to summon; 5 minutes if it died, or you released it in a fight or below half health.
+- Capture limits: Minstrel 51 with 50 Instruments, 52 at realm rank 2, up to 61 with RR10 and +11 gear (below 50: Instruments level). Sorcerer and Hunter: the charm rank's limit, never above your level, except Unyeilding Call of Gleipnir (Beastcraft 45), which reaches 52 for a level 50 Hunter. Mentalist: the same as the Minstrel, using Light skill.
+- Minstrels, Sorcerers and Mentalists can also charm creatures with no creature type (such as rocots in Darkness Falls and wraith spiders in the Labyrinth); named and epic ones stay off limits. Minstrel Melodies take any creature type.
+- Hunters have one charm line (Call of Gleipnir) for animals, insects and reptiles; the wolf is unchanged. The random creature menus and the Minstrel Harmony and Mentalist Adversary charms are gone. Bots are unchanged.
 - Group Search results: CONTACT is now MSG (starts a tell), and a new INVITE button invites the selected name. Needs the game files set up again.
 - The Group Search window lists every ungrouped player and bot of your realm within 5 levels, wherever they are. /invite brings a far bot to you.
 - In fights against players or bots, bots sometimes hesitate before a spell or ability: 1 time in 5 (up to 1 s), or 2 in 5 (0.5-1.5 s) while under attack. Heals, cures and Purge included; songs and styles not.

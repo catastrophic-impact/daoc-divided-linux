@@ -36,6 +36,15 @@ namespace DOL.GS.Spells
             get
             {
                 charmTypeToTextMap.TryGetValue((eCharmType) Spell.AmnesiaChance, out string charmableSpecies);
+                if (Caster is GamePlayer collector && CharmPets.IsCollector(collector))
+                {
+                    if (Spell.ID == CharmPets.SummonSpellId)
+                        return "Summon a pet from your list of captured creatures.";
+                    string types = collector.CharacterClass.ID == (int)eCharacterClass.Hunter ? "animal, insect or reptile "
+                        : CharmPets.IsMinstrel(collector) ? string.Empty : charmableSpecies;
+                    string reach = Spell.ID == CharmPets.UnyieldingCallSpellId ? " Reaches level 52 for a level 50 Hunter." : string.Empty;
+                    return $"Capture the target {types}monster as your pet and save it to your pet list.{reach}";
+                }
                 string description = $"Attempt to bring the target {charmableSpecies}monster under the caster's control.";
 
                 if (Spell.Pulse == 0)
@@ -51,6 +60,19 @@ namespace DOL.GS.Spells
         {
             // Only human player rank charms open a menu. Bot handlers never
             // enter this path. Selection resumes the normal cast/pet lifecycle.
+            // daoc-divided-linux: a collector never holds more than one pet, neither captured nor summoned.
+            if (CharmPets.IsCollector(Caster) && Caster.ControlledBrain != null)
+            {
+                MessageToCaster("Release your existing pet first.", eChatType.CT_SpellResisted);
+                return false;
+            }
+            if (Caster is GamePlayer summoner && m_spell.ID == CharmPets.SummonSpellId &&
+                CharmPets.SecondsUntilSummon(summoner) is int wait and > 0)
+            {
+                MessageToCaster($"You can summon a pet again in {wait} seconds.", eChatType.CT_SpellResisted);
+                return false;
+            }
+
             if (Caster is GamePlayer player && PlayerCharmSelectionMenu.Supports(player, m_spell))
             {
                 DOL.Database.DbMob choice = PlayerCharmSelectionMenu.TakeChoice(player, m_spell);
@@ -159,7 +181,8 @@ namespace DOL.GS.Spells
             if (!base.CheckEndCast(charmMob))
                 return false;
 
-            if (Caster is GamePlayer && casterPlayer.ControlledBrain != null && casterPlayer.ControlledBrain != charmMob.Brain)
+            if (Caster is GamePlayer && casterPlayer.ControlledBrain != null &&
+                (CharmPets.IsCollector(casterPlayer) || casterPlayer.ControlledBrain != charmMob.Brain))
             {
                 // Message: You already have a charmed creature, release it first!
                 MessageToCaster(LanguageMgr.GetTranslation(casterPlayer.Client, "CharmSpell.EndCast.Fail.AlreadyOwnCharmed"), eChatType.CT_SpellResisted);
@@ -198,8 +221,9 @@ namespace DOL.GS.Spells
                     return false;
                 }
 
-                // To make a mob uncharmable, give it a BodyType of 0
-                if (charmMob.BodyType is < 1 or > 11)
+                // Untyped creatures (BodyType 0) are uncharmable for Hunters.
+                if (charmMob.BodyType > 11 || charmMob.BodyType == 0 &&
+                    !CharmPets.CharmsUntyped((eCharacterClass)casterPlayer.CharacterClass.ID))
                 {
                     // Message: {0) can't be charmed!
                     MessageToCaster(LanguageMgr.GetTranslation(casterPlayer.Client, "CharmSpell.EndCast.Fail.CantBeCharmed", charmMob.GetName(0, true)), eChatType.CT_SpellResisted);
@@ -207,7 +231,7 @@ namespace DOL.GS.Spells
                 }
 
                 // If the mob has a valid BodyType set and is a GameNPC, prevent charms for the following classess as they could create many opportunities for abuse
-                if (charmMob.BodyType is > 0 and < 12)
+                if (charmMob.BodyType < 12)
                 {
                     var isCharmable = true;
 
@@ -333,56 +357,34 @@ namespace DOL.GS.Spells
                 // 2) Caster's modified spec level * 1.1
                 // The second point is based upon the spell limitation where mob level cannot exceed 110% of the Caster's modified spec level.
                 // For example, with a modified spec of 65, the Caster cannot charm a mob above level 71 AT ALL (no 99% resist, just outright return of 'false').
-                if (casterPlayer.CharacterClass.ID is (int)eCharacterClass.Minstrel or (int)eCharacterClass.Mentalist)
+                // daoc-divided-linux: limits apply to capture; a summoned pet was already captured and keeps its level.
+                if (charmMob != _generatedPlayerCandidate)
                 {
-                    // If the target mob's level surpasses Spell.Value
-                    if (charmMob.Level > Spell.Value)
+                    eCharacterClass casterClass = (eCharacterClass)casterPlayer.CharacterClass.ID;
+                    int cap = casterClass switch
                     {
-                        // Message: {0} is too strong for you to charm!
-                        MessageToCaster(LanguageMgr.GetTranslation(casterPlayer.Client, "CharmSpell.EndCast.Fail.TooStrong", charmMob.GetName(0, true)), eChatType.CT_SpellResisted);
-                        return false;
-                    }
-                    // If the target mob's level surpasses 110% of the Caster's modified skill
-                    if (charmMob != _generatedPlayerCandidate &&
-                        charmMob.Level > casterPlayer.GetModifiedSpecLevel(m_spellLine.Spec) * 1.1)
-                    {
-                        // Message: {0} is too strong for you to charm!
-                        MessageToCaster(LanguageMgr.GetTranslation(casterPlayer.Client, "CharmSpell.EndCast.Fail.TooStrong", charmMob.GetName(0, true)), eChatType.CT_SpellResisted);
-                        return false;
-                    }
-                }
-
-                // Hunter- and Sorcerer-specific limitations
-                // Determine whether mob level is too high based on:
-                // 1) Spell.Value
-                // If this check is passed, then try again with:
-                // 2) Caster's Level
-                // The main limitation on Sorcerer charms is that the mob level cannot exceed the Spell.Value or the Caster's level, unlike Minstrel/Mentalist charms.
-                // For example, with a Caster level of 50, the Caster cannot charm a mob above level 50 AT ALL (no 99% resist, just outright return of 'false').
-                // For Spell.Value, each charm spell has a maximum level value for Sorc's below level 50, which means lower-level charms cannot be used to save on power or charm same-level mobs of different body types. The highest-level spell should always be used.
-                if (casterPlayer.CharacterClass.ID is (int)eCharacterClass.Hunter or (int)eCharacterClass.Sorcerer)
-                {
-                    // Check first if the target mob's level surpasses the Caster's level
-                    // Mob level cannot exceed the Caster's level
-                    if (charmMob != _generatedPlayerCandidate && charmMob.Level > Caster.Level)
+                        eCharacterClass.Minstrel => CharmPets.LevelCap(casterPlayer),
+                        // The Minstrel's rule, from Light skill.
+                        eCharacterClass.Mentalist => CharmPets.LevelCap(casterPlayer.Level, casterPlayer.GetModifiedSpecLevel(m_spellLine.Spec)),
+                        eCharacterClass.Hunter or eCharacterClass.Sorcerer => CharmPets.RankCap(Caster.Level, Spell.ID, (int)Spell.Value),
+                        _ => int.MaxValue
+                    };
+                    if (charmMob.Level > cap)
                     {
                         // Message: {0} is too strong for you to charm!
                         MessageToCaster(LanguageMgr.GetTranslation(casterPlayer.Client, "CharmSpell.EndCast.Fail.TooStrong", charmMob.GetName(0, true)), eChatType.CT_SpellResisted);
                         return false;
                     }
 
-                    // Then check if the target mob's level surpasses Spell.Value
-                    // Mob level cannot exceed the Caster's "sweet spot"
-                    // The sweet spot formula is ((Caster.Level * 0.66) + (ModifiedSpec * 0.33)
-                    if (charmMob.Level > Spell.Value)
+                    if (casterClass == eCharacterClass.Hunter && !CharmPets.HunterCharms(charmMob.BodyType))
                     {
-                        // Message: {0} is too strong for you to charm!
-                        MessageToCaster(LanguageMgr.GetTranslation(casterPlayer.Client, "CharmSpell.EndCast.Fail.TooStrong", charmMob.GetName(0, true)), eChatType.CT_SpellResisted);
+                        // Message: This spell does not charm that type of monster!
+                        MessageToCaster(LanguageMgr.GetTranslation(casterPlayer.Client, "CharmSpell.EndCast.Fail.WrongType"), eChatType.CT_SpellResisted);
                         return false;
                     }
 
-                    // If the mob is in combat, it cannot be charmed
-                    if (charmMob.InCombat)
+                    // If the mob is in combat, Hunters and Sorcerers cannot charm it
+                    if (casterClass is eCharacterClass.Hunter or eCharacterClass.Sorcerer && charmMob.InCombat)
                     {
                         // Message: You can't charm {0} while {1} is in combat!
                         MessageToCaster(
@@ -440,6 +442,12 @@ namespace DOL.GS.Spells
                 return;
             }
 
+            if (CharmPets.IsCollector(Caster) && Caster.ControlledBrain != null && Caster.ControlledBrain.Body != target)
+            {
+                MessageToCaster("Release your existing pet first.", eChatType.CT_SpellResisted);
+                return;
+            }
+
             // Make sure the pet is in the same region and alive.
             if (target.CurrentRegion != Caster.CurrentRegion || !target.IsAlive || target.ObjectState != GameObject.eObjectState.Active)
             {
@@ -455,7 +463,9 @@ namespace DOL.GS.Spells
 
                 if (target == _generatedPlayerCandidate)
                     resistChance = 0;
-                else if (Spell.Pulse != 0) // not permanent
+                // daoc-divided-linux: a Minstrel's or Mentalist's pet is permanent but keeps the song's one-time chance to fail.
+                else if (Spell.Pulse != 0 || (eCharacterClass)playerCaster.CharacterClass.ID is
+                         eCharacterClass.Minstrel or eCharacterClass.Mentalist)
                 {
                     /*
                      * The Minstrel/Mentalist has an almost certain chance to charm/retain control of

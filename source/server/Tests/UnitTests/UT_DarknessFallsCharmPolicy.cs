@@ -72,16 +72,16 @@ public sealed class UT_DarknessFallsCharmPolicy
                 eCharacterClass.Minstrel, 249), Is.True);
             Assert.That(AutonomousPetSupport.IsGeneratedCharmTemplateRegion(
                 eCharacterClass.Hunter, 249), Is.True);
-            Assert.That(DarknessFallsCharmPolicy.AllowsPlayerChoice(rat, Charm(952, 0, 15), eCharacterClass.Sorcerer), Is.True);
-            Assert.That(DarknessFallsCharmPolicy.AllowsPlayerChoice(ant, Charm(952, 0, 15), eCharacterClass.Sorcerer), Is.True,
+            Assert.That(DarknessFallsCharmPolicy.AllowsBotChoice(rat, Charm(952, 0, 15), eCharacterClass.Sorcerer, 50), Is.True);
+            Assert.That(DarknessFallsCharmPolicy.AllowsBotChoice(ant, Charm(952, 0, 15), eCharacterClass.Sorcerer, 50), Is.True,
                 "The installed spell's all-types value remains authoritative.");
-            Assert.That(DarknessFallsCharmPolicy.AllowsPlayerChoice(ant, Charm(952, 4, 15), eCharacterClass.Sorcerer), Is.False);
-            Assert.That(DarknessFallsCharmPolicy.AllowsPlayerChoice(ant, Charm(953, 5, 26), eCharacterClass.Sorcerer), Is.True);
-            Assert.That(DarknessFallsCharmPolicy.AllowsPlayerChoice(quasit, Charm(953, 0, 40), eCharacterClass.Sorcerer), Is.True);
-            Assert.That(DarknessFallsCharmPolicy.AllowsPlayerChoice(quasit, Charm(954, 0, 40), eCharacterClass.Sorcerer), Is.True);
-            Assert.That(DarknessFallsCharmPolicy.AllowsPlayerChoice(quasit, Charm(4215, 7), eCharacterClass.Mentalist), Is.False);
-            Assert.That(DarknessFallsCharmPolicy.AllowsPlayerChoice(quasit, Charm(4216, 0), eCharacterClass.Mentalist), Is.True);
-            Assert.That(DarknessFallsCharmPolicy.AllowsPlayerChoice(quasit, Charm(1156, 6), eCharacterClass.Minstrel), Is.False);
+            Assert.That(DarknessFallsCharmPolicy.AllowsBotChoice(ant, Charm(952, 4, 15), eCharacterClass.Sorcerer, 50), Is.False);
+            Assert.That(DarknessFallsCharmPolicy.AllowsBotChoice(ant, Charm(953, 5, 26), eCharacterClass.Sorcerer, 50), Is.True);
+            Assert.That(DarknessFallsCharmPolicy.AllowsBotChoice(quasit, Charm(953, 0, 40), eCharacterClass.Sorcerer, 50), Is.True);
+            Assert.That(DarknessFallsCharmPolicy.AllowsBotChoice(quasit, Charm(954, 0, 40), eCharacterClass.Sorcerer, 50), Is.True);
+            Assert.That(DarknessFallsCharmPolicy.AllowsBotChoice(quasit, Charm(4215, 7), eCharacterClass.Mentalist, 50), Is.False);
+            Assert.That(DarknessFallsCharmPolicy.AllowsBotChoice(quasit, Charm(4216, 0), eCharacterClass.Mentalist, 50), Is.True);
+            Assert.That(DarknessFallsCharmPolicy.AllowsBotChoice(quasit, Charm(1156, 6), eCharacterClass.Minstrel, 50), Is.False);
         });
     }
 

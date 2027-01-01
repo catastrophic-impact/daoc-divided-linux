@@ -18,7 +18,9 @@ namespace DOL.GS.Spells
         private readonly GamePlayer _owner;
         private readonly Spell _spell;
         private readonly SpellLine _line;
-        private readonly DbMob[] _choices;
+        private DbMob[] _choices;
+        private DbMinstrelPet[] _saved; // daoc-divided-linux: the collector's saved pets, parallel to _choices
+        private bool _deleting;
         private readonly int _level;
         private readonly long _expires;
         private readonly GameObject _previousTarget;
@@ -35,7 +37,7 @@ namespace DOL.GS.Spells
             _level = owner.Level;
             _expires = GameLoop.GameLoopTime + LifetimeMilliseconds;
             _previousTarget = owner.TargetObject;
-            Name = "Charm Creature Menu";
+            Name = "Pet List";
             Realm = owner.Realm;
             Model = 150;
             Size = 1;
@@ -48,27 +50,16 @@ namespace DOL.GS.Spells
             CurrentRegion = owner.CurrentRegion;
         }
 
-        public static bool Supports(GamePlayer owner, Spell spell) => owner?.CharacterClass != null &&
-            spell?.SpellType == eSpellType.Charm &&
-            PlayerGeneratedCharmPolicy.TryGetRank((eCharacterClass)owner.CharacterClass.ID, spell.ID, out _, out _);
+        public static bool Supports(GamePlayer owner, Spell spell) => spell?.SpellType == eSpellType.Charm &&
+            spell.ID == CharmPets.SummonSpellId && CharmPets.IsCollector(owner);
 
         private static bool CanChoose(GamePlayer owner, Spell spell) => Supports(owner, spell) &&
             owner.IsAlive && owner.ObjectState == eObjectState.Active && owner.CurrentRegion != null &&
-            !owner.CurrentRegion.IsCapitalCity && owner.ControlledBrain == null &&
-            PlayerGeneratedCharmPolicy.TargetLevel((eCharacterClass)owner.CharacterClass.ID, spell.ID, owner.Level) > 0;
+            !owner.CurrentRegion.IsCapitalCity && owner.ControlledBrain == null;
 
-        /// <summary>
-        /// Why the charm menu refused. DR-605: one fixed "release your existing pet first" text covered every reason,
-        /// so a Minstrel refused for level alone was told to release a pet they no longer had.
-        /// </summary>
-        public static string RefusalReason(bool hasPet, bool levelTooLow)
-        {
-            if (hasPet)
-                return "Release your existing pet first.";
-            if (levelTooLow)
-                return "You are not yet high enough level to charm a creature with this rank; use an earlier rank.";
-            return "Use this charm while alive, outside a capital city.";
-        }
+        /// <summary>Why the list did not open.</summary>
+        public static string RefusalReason(bool hasPet) =>
+            hasPet ? "Release your existing pet first." : "Use this while alive, outside a capital city.";
 
         public static void Open(GamePlayer owner, Spell spell, SpellLine line)
         {
@@ -76,22 +67,21 @@ namespace DOL.GS.Spells
             owner.TempProperties.RemoveProperty(ChoiceKey);
             if (!CanChoose(owner, spell))
             {
-                Tell(owner, RefusalReason(owner.ControlledBrain != null,
-                    PlayerGeneratedCharmPolicy.TargetLevel((eCharacterClass)owner.CharacterClass.ID, spell.ID, owner.Level) == 0));
+                Tell(owner, RefusalReason(owner.ControlledBrain != null));
                 return;
             }
-            DbMob[] choices = AutonomousPetSupport.GetPlayerCharmChoices(owner, spell)
-                .OrderBy(mob => mob.Name, StringComparer.OrdinalIgnoreCase).ToArray();
-            if (choices.Length == 0)
+            DbMinstrelPet[] saved = CharmPets.List(owner);
+            if (saved.Length == 0)
             {
-                Tell(owner, "No eligible creatures are available for this charm rank at your current level.");
+                Tell(owner, "Your pet list is empty. Charm a monster to add it.");
                 return;
             }
-            var menu = new PlayerCharmSelectionMenu(owner, spell, line, choices);
+            var menu = new PlayerCharmSelectionMenu(owner, spell, line, saved.Select(CharmPets.Template).ToArray())
+                { _saved = saved };
             if (!menu.AddToWorld())
             {
                 menu.Delete();
-                Tell(owner, "The creature menu could not open. Please try again.");
+                Tell(owner, "The pet list could not open. Please try again.");
                 return;
             }
             owner.TempProperties.SetProperty(MenuKey, menu);
@@ -111,29 +101,32 @@ namespace DOL.GS.Spells
         public static string ChoiceLabel(int index, string name) =>
             $"{index + 1}: {name.Replace('[', '(').Replace(']', ')').Replace('\n', ' ').Replace('\r', ' ')}";
 
-        /// <summary>The menu line: name plus how it fights, e.g. "3: drakoran mage (Caster)".</summary>
-        public static string ChoiceLabel(int index, DbMob mob) =>
-            $"{ChoiceLabel(index, mob.Name)} ({CharmCreatureRoles.Label(CharmCreatureRoles.Classify(mob))})";
-
-        public static string BuildPage(DbMob[] choices, int page, int petLevel)
+        /// <summary>The saved pet list: pick one to summon, or switch to deleting entries.</summary>
+        public static string BuildSavedPage(DbMob[] choices, int page, bool deleting)
         {
             int pages = Math.Max(1, (choices.Length + PageSize - 1) / PageSize);
             page = Math.Clamp(page, 0, pages - 1);
-            var text = new StringBuilder($"Choose your level {petLevel} pet. Nothing is summoned until you select it.\nPage {page + 1}/{pages}\n\n");
+            var text = new StringBuilder(deleting
+                ? "Choose a pet to DELETE from your list.\n"
+                : "Choose a pet to summon. It stays in your list.\n");
+            text.Append($"Page {page + 1}/{pages}\n\n");
             for (int i = page * PageSize; i < Math.Min(choices.Length, (page + 1) * PageSize); i++)
-                text.Append('[').Append(ChoiceLabel(i, choices[i])).Append("]\n");
+                text.Append('[').Append(SavedLabel(i, choices[i])).Append("]\n");
             if (page > 0) text.Append("[Previous]  ");
             if (page + 1 < pages) text.Append("[Next]  ");
-            text.Append("[Cancel]\nMenu expires after 10 minutes, or when you leave this location.");
+            text.Append(deleting ? "[Back]  " : "[Delete a pet]  ");
+            text.Append("[Cancel]");
             return text.ToString();
         }
+
+        public static string SavedLabel(int index, DbMob mob) =>
+            $"{ChoiceLabel(index, mob.Name)}, level {mob.Level} ({CharmCreatureRoles.Label(CharmCreatureRoles.Classify(mob))})";
 
         private void ShowPage()
         {
             _owner.TargetObject = this;
             _owner.Out.SendChangeTarget(this);
-            int petLevel = PlayerGeneratedCharmPolicy.TargetLevel((eCharacterClass)_owner.CharacterClass.ID, _spell.ID, _level);
-            _owner.Out.SendMessage(BuildPage(_choices, _page, petLevel), eChatType.CT_Say, eChatLoc.CL_PopupWindow);
+            _owner.Out.SendMessage(BuildSavedPage(_choices, _page, _deleting), eChatType.CT_Say, eChatLoc.CL_PopupWindow);
         }
 
         public override bool WhisperReceive(GameLiving source, string text)
@@ -147,21 +140,38 @@ namespace DOL.GS.Spells
                 ShowPage();
                 return true;
             }
+            if (text == "Delete a pet" || text == "Back")
+            {
+                _deleting = text != "Back";
+                ShowPage();
+                return true;
+            }
             int index = -1;
             for (int i = _page * PageSize; i < Math.Min(_choices.Length, (_page + 1) * PageSize); i++)
-                if (string.Equals(text, ChoiceLabel(i, _choices[i]), StringComparison.OrdinalIgnoreCase)) { index = i; break; }
+                if (string.Equals(text, SavedLabel(i, _choices[i]), StringComparison.OrdinalIgnoreCase)) { index = i; break; }
             if (index < 0) return false;
+            if (_deleting)
+            {
+                CharmPets.Delete(_saved[index]);
+                Tell(_owner, $"{_saved[index].Name} is removed from your pet list.");
+                _saved = _saved.Where((_, i) => i != index).ToArray();
+                _choices = _choices.Where((_, i) => i != index).ToArray();
+                if (_choices.Length == 0) { Close(); return true; }
+                _page = Math.Min(_page, (_choices.Length - 1) / PageSize);
+                ShowPage();
+                return true;
+            }
             // Recheck spell ownership after any training/respec while this menu was open.
             bool learned = _owner.GetAllUsableSkills().Any(entry => entry.Item1 is Spell known && known.ID == _spell.ID) ||
                 _owner.GetAllUsableListSpells().Any(entry => entry.Item2.OfType<Spell>().Any(known => known.ID == _spell.ID));
-            if (!learned) { Close(); Tell(_owner, "This charm is no longer available. Cast your current charm again."); return true; }
+            if (!learned) { Close(); Tell(_owner, "Summon Pet is no longer available."); return true; }
             if (!Close()) return false;
             _owner.TempProperties.SetProperty(ChoiceKey, new Choice(_spell.ID, _level, _owner.CurrentRegionID,
                 GameLoop.GameLoopTime + 30_000, _choices[index]));
             if (!_owner.CastSpell(_spell, _line))
             {
                 _owner.TempProperties.RemoveProperty(ChoiceKey);
-                Tell(_owner, "The charm could not start. Cast the charm again to choose your pet.");
+                Tell(_owner, "The summon could not start. Cast Summon Pet again.");
             }
             return true;
         }

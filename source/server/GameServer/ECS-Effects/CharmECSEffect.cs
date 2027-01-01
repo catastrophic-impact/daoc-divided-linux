@@ -24,6 +24,21 @@ namespace DOL.GS
                 ExpireTick = long.MaxValue;
             }
 
+            // daoc-divided-linux: last guard for a collector's single pet, should two charms land together.
+            bool collector = CharmPets.IsCollector(SpellHandler.Caster);
+            if (collector)
+            {
+                if (SpellHandler.Caster.ControlledBrain != null)
+                {
+                    // An effect cannot end itself while starting.
+                    new ECSGameTimer(charmNpc, _ => { End(); return 0; }, 1);
+                    return;
+                }
+
+                Duration = long.MaxValue;
+                ExpireTick = long.MaxValue;
+            }
+
             CharmSpellHandler charmSpellHandler = SpellHandler as CharmSpellHandler;
             ControlledMobBrain newBrain = new(SpellHandler.Caster);
             charmNpc.AddBrain(newBrain);
@@ -46,6 +61,9 @@ namespace DOL.GS
             RegisterOwner(SpellHandler.Caster, newBrain);
 
             AutonomousPetSupport.CompleteSyntheticCharm(SpellHandler.Caster, charmNpc);
+
+            if (collector && !charmNpc.TempProperties.GetProperty<bool>(AutonomousPetSupport.SyntheticCharmPetProperty))
+                CharmPets.Capture((GamePlayer)SpellHandler.Caster, charmNpc);
 
             // Ordinary charm keeps a GameNPC body rather than creating a
             // GameSummonedPet. Handshake only after ownership is registered.
@@ -83,6 +101,15 @@ namespace DOL.GS
             if (oldBrain != null && IsCurrentBotSyntheticCharmBrain(SpellHandler.Caster.ControlledBrain, oldBrain))
                 SpellHandler.Caster.RemoveControlledBrain(oldBrain);
             bool keepSongAlive = false;
+
+            if (oldBrain != null && CharmPets.IsCollector(SpellHandler.Caster))
+            {
+                GamePlayer owner = (GamePlayer)SpellHandler.Caster;
+                bool changedArea = owner.ObjectState is not GameObject.eObjectState.Active ||
+                                   owner.CurrentRegion != charmNpc.CurrentRegion;
+                CharmPets.StartCooldown(owner, CharmPets.CooldownSeconds(
+                    !charmNpc.IsAlive, changedArea, owner.InCombat || charmNpc.InCombat, charmNpc.HealthPercent));
+            }
 
             if (oldBrain != null)
             {

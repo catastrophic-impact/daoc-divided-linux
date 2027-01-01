@@ -65,6 +65,16 @@
    "Version": "DDL-fixes-4",
    "File": "fixes-4.json",
    "Sha256": "B78319EB933183A2CBAF7ADD280E760F44DC31FAA71A42541258EE03C6974272"
+  },
+  {
+   "Version": "DDL-fixes-5",
+   "File": "fixes-5.json",
+   "Sha256": "8D3C040A357F8D916DDBD8F21E6D37DB6D13882DC00BE96113A62C561753164B"
+  },
+  {
+   "Version": "DDL-fixes-6",
+   "File": "fixes-6.json",
+   "Sha256": "82EB2A232CC24C29C5A30770E5BAADBF0C93F308A06A0B6F187DB67E0C1E22D2"
   }
  ]
 }

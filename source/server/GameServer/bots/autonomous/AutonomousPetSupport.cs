@@ -21,7 +21,6 @@ public static class AutonomousPetSupport
     internal const string BonedancerSpellRefreshProperty = "autonomous.bonedancer.minion.refresh.level";
     private static readonly SpellLine MobSpellLine = SkillBase.GetSpellLine(GlobalSpellsLines.Mob_Spells);
     private static readonly ConcurrentDictionary<(int Level, ushort CharmType, eCharacterClass Class), DbMob[]> CharmTemplates = new();
-    private static readonly ConcurrentDictionary<(int Level, ushort CharmType, eCharacterClass Class), DbMob[]> PlayerCharmTemplates = new();
     private static readonly ConcurrentDictionary<GameLiving, PendingCharm> PendingCharms = new();
     private static readonly ConcurrentDictionary<GameLiving, ActiveSyntheticCharm> ActiveSyntheticCharms = new();
     // Value: the game-loop tick at which the field turret's summon expires.
@@ -228,11 +227,11 @@ public static class AutonomousPetSupport
             !CanCreateSyntheticCharmInRegion(owner.CurrentRegion?.IsCapitalCity == true))
             return false;
 
-        eCharacterClass characterClass = (eCharacterClass)owner.CharacterClass.ID;
-        if (!PlayerGeneratedCharmPolicy.TryGetRank(characterClass, learnedCharm.ID,
-                out int unlockLevel, out int levelBonus) || owner.Level < unlockLevel)
+        // daoc-divided-linux: players only summon saved pets, at the level they were captured.
+        if (learnedCharm.ID != CharmPets.SummonSpellId || !CharmPets.IsCollector(owner))
             return false;
-        GeneratedCharmProfile profile = new(unlockLevel, -levelBonus,
+        eCharacterClass characterClass = (eCharacterClass)owner.CharacterClass.ID;
+        GeneratedCharmProfile profile = new(1, owner.Level - selectedTemplate.Level,
             learnedCharm.ClientEffect, learnedCharm.CastTime, learnedCharm.Name);
 
         permanentCharm = PlayerGeneratedCharmSpells.GetOrAdd(
@@ -242,6 +241,10 @@ public static class AutonomousPetSupport
             permanentCharm = null;
             return false;
         }
+
+        candidate.Name = selectedTemplate.Name;
+        candidate.Model = selectedTemplate.Model;
+        candidate.Size = selectedTemplate.Size;
 
         GameNPC cleanupCandidate = candidate;
         GamePlayer cleanupOwner = owner;
@@ -1362,28 +1365,6 @@ public static class AutonomousPetSupport
             _ => false
         });
 
-    public static DbMob[] GetPlayerCharmChoices(GamePlayer owner, Spell spell)
-    {
-        if (owner == null || spell?.SpellType != eSpellType.Charm)
-            return Array.Empty<DbMob>();
-        eCharacterClass characterClass = (eCharacterClass)owner.CharacterClass.ID;
-        int level = PlayerGeneratedCharmPolicy.TargetLevel(characterClass, spell.ID, owner.Level);
-        if (level == 0) return Array.Empty<DbMob>();
-        return PlayerCharmTemplates.GetOrAdd((level, (ushort)spell.AmnesiaChance, characterClass), key =>
-            PlayerGeneratedCharmPolicy.SelectTemplates(
-                Enumerable.Range(Math.Max(1, key.Level - 2), key.Level + 3 - Math.Max(1, key.Level - 2))
-                    .SelectMany(candidateLevel => DOLDB<DbMob>.SelectObjects(DB.Column("Level").IsEqualTo(candidateLevel)
-                        .And(DB.Column("Realm").IsEqualTo(0))))
-                    .Where(mob => mob != null && mob.ClassType == DbMob.DEFAULT_NPC_CLASSTYPE &&
-                        IsGeneratedCharmTemplateRegion(key.Class, mob.Region) &&
-                        !CharmCreatureRoles.IsImmobile(mob) &&
-                        !string.IsNullOrWhiteSpace(mob.Name) &&
-                        (Properties.SPELL_CHARM_NAMED_CHECK == 0 || char.IsLower(mob.Name[0])) &&
-                        (mob.Region == DarknessFallsCharmPolicy.RegionId
-                            ? DarknessFallsCharmPolicy.AllowsPlayerChoice(mob, spell, key.Class)
-                            : IsCharmBodyTypeAllowed(spell, (ushort)mob.BodyType))), key.Level));
-    }
-
     private static bool TryCreateCharmCandidate(GameLiving owner, Spell spell,
         GeneratedCharmProfile profile, eCharacterClass characterClass, out GameNPC candidate,
         bool placeInFront = false, DbMob selectedTemplate = null)
@@ -1394,7 +1375,9 @@ public static class AutonomousPetSupport
 
         int targetLevel = Math.Max(1, owner.Level - profile.PetLevelOffset);
         ushort charmType = (ushort)spell.AmnesiaChance;
-        DbMob[] templates = CharmTemplates.GetOrAdd((targetLevel, charmType, characterClass), key =>
+        DbMob[] templates = selectedTemplate != null
+            ? [selectedTemplate]
+            : CharmTemplates.GetOrAdd((targetLevel, charmType, characterClass), key =>
             DOLDB<DbMob>.SelectObjects(DB.Column("Level").IsEqualTo(key.Level)
                     .And(DB.Column("Realm").IsEqualTo(0)))
                 .Where(mob => mob != null && mob.ClassType == DbMob.DEFAULT_NPC_CLASSTYPE &&
@@ -1407,12 +1390,6 @@ public static class AutonomousPetSupport
                                   ? DarknessFallsCharmPolicy.AllowsBotChoice(mob, spell, key.Class, owner.Level)
                                   : IsCharmBodyTypeAllowed(spell, (ushort)mob.BodyType)))
                 .ToArray());
-        if (owner is GamePlayer player && placeInFront)
-        {
-            templates = GetPlayerCharmChoices(player, spell);
-            if (selectedTemplate == null || !templates.Contains(selectedTemplate))
-                return false;
-        }
         if (templates.Length == 0)
             return false;
 
