@@ -265,6 +265,9 @@ namespace DOL.GS.Spells
                         isCharmable = false;
                     if (charmMob is GameEpicBoss or GameEpicNPC) // Any epic mobs or bosses
                         isCharmable = false;
+                    // daoc-divided-linux: some artifact bosses have lowercase names, which the named check lets through.
+                    if (charmMob is ArtifactBoss or ArtifactEncounterAnchor)
+                        isCharmable = false;
 
                     // If the mob's ClassType matches any of the above, it cannot be charmed
                     if (isCharmable == false)
