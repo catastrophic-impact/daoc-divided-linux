@@ -3548,12 +3548,25 @@ namespace DOL.GS
 			}
 		}
 
+		/// <summary>daoc-divided-linux: the endurance buff of the Sapphire Simulacrum, Underhill Ally and Spirit Shaman.</summary>
+		public const int PetVigorSpellId = 1799131;
+
+		/// <summary>Its value goes in the Warrior's Battle Vigor steps by pet level, not by the usual pet scaling.</summary>
+		public static int PetVigorValue(int petLevel) => petLevel >= 42 ? 7 : petLevel >= 32 ? 6 : petLevel >= 22 ? 5 : petLevel >= 12 ? 4 : 3;
+
 		public Spell GetScaledSpell(Spell spell)
 		{
 			spell.IsDynamic = true; // We don't know if another NPC will scale it. We have to assume that it will happen.
 
 			if (spell == null || Level < 1)
 				return spell;
+
+			if (spell.ID == PetVigorSpellId)
+			{
+				spell = spell.Copy();
+				spell.Value = PetVigorValue(Level);
+				return spell;
+			}
 
 			double scalingFactor = GetSpellScalingFactor();
 
