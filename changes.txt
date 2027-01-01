@@ -1,6 +1,9 @@
 CHANGES (short tldr, newest first)
 
 2026-12-31
+- The level 5 Summon Bone Guard is removed (same pet as the level 1 Bone Defender).
+- Bonedancers get every subpet by character level, whatever their spec (up to 3 at once).
+- Level 40+ commander follows spec: Darkness the Dread Lich, Suppression the Dread Guardian, Bone Army the new Dread Archer (40) and the Dread Lord (50).
 - Minstrels, Sorcerers, Mentalists and Hunters collect pets: a charm captures a wild monster for good and saves it to your list (up to 20). The new Summon Pet spell calls a saved pet back, or deletes one. One pet at a time.
 - After losing a pet you wait 30 seconds to summon; 5 minutes if it died, or you released it in a fight or below half health.
 - Capture limits: Minstrel 51 with 50 Instruments, 52 at realm rank 2, up to 61 with RR10 and +11 gear (below 50: Instruments level). Sorcerer and Hunter: the charm rank's limit, never above your level, except Unyeilding Call of Gleipnir (Beastcraft 45), which reaches 52 for a level 50 Hunter. Mentalist: the same as the Minstrel, using Light skill.

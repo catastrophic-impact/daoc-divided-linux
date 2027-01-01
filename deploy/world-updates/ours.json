@@ -75,6 +75,16 @@
    "Version": "DDL-fixes-6",
    "File": "fixes-6.json",
    "Sha256": "82EB2A232CC24C29C5A30770E5BAADBF0C93F308A06A0B6F187DB67E0C1E22D2"
+  },
+  {
+   "Version": "DDL-bonedancer-1",
+   "File": "bonedancer-1.json",
+   "Sha256": "8A2BA0C8A33C43D001BFCBE25C34E096AD32A6B707338F64B2B87C4DDEB2948D"
+  },
+  {
+   "Version": "DDL-bonedancer-2",
+   "File": "bonedancer-2.json",
+   "Sha256": "BEACE571EF6BCC09EFD11EC6B0B84232AAC9E2E8B0DB4CB275AD24D8B0220119"
   }
  ]
 }
