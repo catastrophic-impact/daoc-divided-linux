@@ -25,7 +25,6 @@ namespace DOL.GS
 			DreadArcher,
 			DreadGuardian,
 			DreadLich,
-			DreadLord,
 			Unknown
 		}
 
@@ -74,8 +73,7 @@ namespace DOL.GS
 				eCommanderType.DreadCommander or
 				eCommanderType.DreadArcher or
 				eCommanderType.DreadLich or
-				eCommanderType.DreadGuardian or
-				eCommanderType.DreadLord => 3,
+				eCommanderType.DreadGuardian => 3,
 				eCommanderType.Unknown when npcTemplate.TetherRange > 0 => Math.Min(3, npcTemplate.TetherRange),
 				_ => 0,
 			};
@@ -133,11 +131,10 @@ namespace DOL.GS
 				50 => eCommanderType.SkeletalCommander,
 				51 => eCommanderType.BoneCommander,
 				52 => eCommanderType.DreadCommander,
-				// The dread commanders' own Public_DB templates and the Dread Lord's copy (DR-097).
+				// The dread commanders' own Public_DB templates (DR-097).
 				211 => eCommanderType.DreadArcher,
 				212 => eCommanderType.DreadLich,
 				213 => eCommanderType.DreadGuardian,
-				AutonomousPetSupport.DreadLordTemplateId => eCommanderType.DreadLord,
 				_ => ResolveCommanderTypeByName(name),
 			};
 		}
@@ -161,8 +158,6 @@ namespace DOL.GS
 				return eCommanderType.DreadLich;
 			if (normalized == NormalizeCommanderName(LanguageMgr.GetTranslation(LanguageMgr.DefaultLanguage, "GameObjects.CommanderPet.DreadGuardian")) || normalized == "dreadguardian")
 				return eCommanderType.DreadGuardian;
-			if (normalized == NormalizeCommanderName(LanguageMgr.GetTranslation(LanguageMgr.DefaultLanguage, "GameObjects.CommanderPet.DreadLord")) || normalized == "dreadlord")
-				return eCommanderType.DreadLord;
 			return eCommanderType.Unknown;
 		}
 
@@ -716,7 +711,6 @@ namespace DOL.GS
 					return slot == eActiveWeaponSlot.Standard || slot == eActiveWeaponSlot.Distance;
 				case eCommanderType.DreadGuardian:
 				case eCommanderType.DreadLich:
-				case eCommanderType.DreadLord:
 					// These pets can't change weapons at all
 					return false;
 				default:

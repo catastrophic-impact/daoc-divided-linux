@@ -272,14 +272,14 @@ public static class LoreAtmosphere
         Random random = Random.Shared;
         if (here != null && here.FirstEntry.Length > 0 &&
             LoreEntryRules.EntryDue(previous, here.Id, EntryDay(player.ObjectId, here.Id), LoreEntryRules.Day(DateTime.Now)))
-            Local(player, here.FirstEntry[random.Next(here.FirstEntry.Length)], EntryTtlMs, LoreEntryRules.EntryKey(here.Id), perDay: true);
+            Local(player, here.Name, EntryTtlMs, LoreEntryRules.EntryKey(here.Id), perDay: true);
         // Every location's areas in this region, not only this place's: an umbrella's lair areas (hibernia-wilds) inside a
         // dragon's zone, and areas of a location with no regions of its own (shrouded-isles).
         foreach ((LoreBible.Location owner, LoreBible.Area area) in bible.AreasInRegion(region))
         {
             string key = LoreEntryRules.AreaKey(owner.Id, area.Name);
             if (area.Lines.Length > 0 && !state.Session.Contains(key) && LoreEntryRules.InArea(area, region, player.X, player.Y, player.Z))
-                Local(player, area.Lines[random.Next(area.Lines.Length)], AreaTtlMs, key);
+                Local(player, char.ToUpperInvariant(area.Name[0]) + area.Name[1..], AreaTtlMs, key);
         }
         foreach (GameNPC npc in player.GetNPCsInRadius(LairRadius))
         {

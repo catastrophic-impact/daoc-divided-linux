@@ -33,13 +33,6 @@ public sealed class UT_BonedancerCommanderUpgrade
 
     // DR-097 (2026-11-08): the Dread spells now summon their own templates.
     [Test]
-    public void TheDreadLordOutranksTheDreadCommanderOnce()
-    {
-        Assert.That(AutonomousPetSupport.CommanderNeedsUpgrade(eCommanderType.DreadCommander, AutonomousPetSupport.DreadLordTemplateId, 50), Is.True);
-        Assert.That(AutonomousPetSupport.CommanderNeedsUpgrade(eCommanderType.DreadLord, AutonomousPetSupport.DreadLordTemplateId, 50), Is.False);
-    }
-
-    [Test]
     public void TheDreadGuardianAndLichRankWithTheDreadCommander()
     {
         foreach (int template in new[] { 211, 212, 213 })

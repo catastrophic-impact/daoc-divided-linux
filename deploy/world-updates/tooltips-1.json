@@ -1,0 +1,1 @@
+{"NewTables":[],"NewColumns":[],"IgnoreColumns":["LastTimeRowUpdated"],"Tables":[{"Table":"Spell","Columns":["SpellID","TooltipId"],"Key":["SpellID"],"Insert":[],"Update":[{"Old":[1799130,65315],"New":[1799130,31079],"Set":["TooltipId"]},{"Old":[1799131,65316],"New":[1799131,31080],"Set":["TooltipId"]}],"Delete":[]}]}

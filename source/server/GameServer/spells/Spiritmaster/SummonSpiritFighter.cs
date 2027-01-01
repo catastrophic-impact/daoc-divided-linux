@@ -37,6 +37,11 @@ namespace DOL.GS.Spells
 		{
 		}
 
+		// daoc-divided-linux: the Spirit Hunter (template 77913) has its own brain, which calls its wolf.
+		protected override AI.Brain.IControlledBrain GetPetBrain(GameLiving owner) => Spell.LifeDrainReturn == 77913
+			? new AI.Brain.SpiritHunterBrain(owner)
+			: base.GetPetBrain(owner);
+
 		public override bool CheckEndCast(GameLiving selectedTarget)
 		{
 			if(Caster is GamePlayer && ((GamePlayer)Caster).ControlledBrain != null)

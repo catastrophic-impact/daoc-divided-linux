@@ -7,34 +7,47 @@ using DOL.Database;
 namespace DOL.GS.Scripts
 {
     /// <summary>
-    /// The realm porter's menus: short headed lists, one [link] per line, no prose (owner 2026-12-30). While the co-op
-    /// world is on (the porter welcomes visitors) each list holds all three realms' places, own realm first; otherwise
-    /// only the porter's own realm. A place is named only when a teleport row answers it, so no link is dead.
+    /// The realm porter's menu (owner 2027-01-01): a greeting and one flat list of links, no prose, each porter naming
+    /// its own realm's places. A place is named only when it can be reached, so no link is dead.
     /// </summary>
     public static class PorterMenu
     {
         public const string BorderKeepsWord = "Border Keeps";
         public const string FrontierRegionsWord = "Frontier Regions";
 
-        /// <summary>One realm's places, in the order the greeting names them.</summary>
-        public sealed record RealmPlaces(
-            eRealm Realm, string Capital, string Harbour, string Wilds, string Catacombs, string[] BorderKeeps, string Market);
+        /// <summary>One realm's places that the greeting names.</summary>
+        public sealed record RealmPlaces(eRealm Realm, string Capital, string Harbour, string[] BorderKeeps, string Market);
 
         public static readonly RealmPlaces[] Realms =
         {
-            new(eRealm.Albion, "Camelot", "Gothwaite Harbor", "Avalon Marsh", "Inconnu Crypt",
-                new[] { "Castle Sauvage", "Snowdonia Fortress" }, "Caerwent"),
-            new(eRealm.Midgard, "Jordheim", "Aegirhamn", "Gotar", "Kobold Undercity",
-                new[] { "Svasud Faste", "Vindsaul Faste" }, "Erikstaad"),
-            new(eRealm.Hibernia, "Tir na Nog", "Grove of Domnann", "Shannon Estuary", "Shar Labyrinth",
-                new[] { "Druim Ligen", "Druim Cain" }, "Meath"),
+            new(eRealm.Albion, "Camelot", "Gothwaite Harbor", new[] { "Castle Sauvage", "Snowdonia Fortress" }, "Caerwent"),
+            new(eRealm.Midgard, "Jordheim", "Aegirhamn", new[] { "Svasud Faste", "Vindsaul Faste" }, "Erikstaad"),
+            new(eRealm.Hibernia, "Tir na Nog", "Grove of Domnann", new[] { "Druim Ligen", "Druim Cain" }, "Meath"),
         };
 
         public static RealmPlaces For(eRealm realm) => Realms.FirstOrDefault(r => r.Realm == realm);
 
-        /// <summary>The realms a porter of <paramref name="porterRealm"/> lists: its own first, the others in co-op.</summary>
-        public static IEnumerable<RealmPlaces> Shown(eRealm porterRealm, bool coop) =>
-            Realms.Where(r => r.Realm == porterRealm).Concat(coop ? Realms.Where(r => r.Realm != porterRealm) : []);
+        public const string TownsWord = "Towns";
+        public const string IslesWord = "Shrouded Isles";
+        public const string CatacombsWord = "Catacombs";
+        public const string HousingWord = "Housing";
+
+        // Family names that places are sorted into but that have no link of their own.
+        public const string AtlantisWord = "Atlantis";
+        public const string DungeonsWord = "Dungeons";
+        public const string FrontierWord = "Frontier";
+
+        /// <summary>The links that open a second list.</summary>
+        public static readonly string[] Headings =
+        {
+            TownsWord, IslesWord, CatacombsWord, HousingWord,
+            // Dungeons are off the porter (owner 2027-01-01: travel there on foot). To bring them back, uncomment this
+            // line, the one in Greeting() and the refusal in LiveTeleporter.WhisperReceive.
+            // DungeonsWord,
+        };
+
+        public static string HeadingFor(string word) =>
+            Headings.FirstOrDefault(h => h.Equals(word?.Trim(), StringComparison.OrdinalIgnoreCase));
 
         /// <summary>A heading and its links, one per line; empty when there is nothing to list.</summary>
         public static string Section(string heading, IEnumerable<string> names)
@@ -43,42 +56,50 @@ namespace DOL.GS.Scripts
             return list.Count == 0 ? string.Empty : $"\n\n{heading}" + string.Concat(list.Select(n => $"\n[{n}]"));
         }
 
-        /// <summary>
-        /// The greeting. <paramref name="resolves"/> says whether a name sent back to this porter reaches a place.
-        /// </summary>
-        public static string Greeting(eRealm porterRealm, bool coop, Func<string, bool> resolves)
+        public static string Greeting(string playerName, eRealm porterRealm, Func<string, bool> resolves)
         {
-            var shown = Shown(porterRealm, coop).ToList();
-            IEnumerable<string> Pick(Func<RealmPlaces, string> field) =>
-                shown.Select(field).Where(name => name != null && resolves(name));
+            RealmPlaces own = For(porterRealm);
+            string IfReachable(string name) => resolves(name) ? name : null;
+            string[] links =
+            {
+                BorderKeepsWord, "Battlegrounds", FrontierRegionsWord, IfReachable(own.Capital), IfReachable(own.Harbour),
+                IslesWord, IfReachable("Oceanus"), CatacombsWord, TownsWord, HousingWord,
+                "Epic Dungeon", "Darkness Falls", IfReachable("Labyrinth"), IfReachable("Passage of Conflict"),
+                // DungeonsWord,
+            };
+            return $"Greetings {playerName}, where would you like to go?" +
+                   string.Concat(links.Where(n => n != null).Select(n => $"\n[{n}]"));
+        }
 
-            var harbours = Pick(r => r.Harbour).ToList();
-            if (harbours.Count > 0)
-                harbours.Add("Shrouded Isles");
-
-            var challenges = new List<string>();
-            if (resolves("Oceanus")) challenges.Add("Oceanus");
-            challenges.AddRange(Pick(r => r.Catacombs));
-            challenges.Add("Epic Dungeon");
-            if (resolves("Labyrinth")) challenges.Add("Labyrinth");
-
-            var text = new StringBuilder("Where to?");
-            text.Append(Section("Frontier", new[] { BorderKeepsWord, "Battlegrounds", FrontierRegionsWord }));
-            text.Append(Section("Cities", Pick(r => r.Capital)));
-            text.Append(Section("Shrouded Isles", harbours));
-            text.Append(Section("Wilds", Pick(r => r.Wilds)));
-            text.Append(Section("Challenges", challenges));
-            // The housing market towns (owner 2026-11-15); housing is a co-op area, so in co-op every realm's market is offered.
-            text.Append(Section("Towns and housing", new[] { "towns", "housing" }.Concat(Pick(r => r.Market))));
-            text.Append(Section("Everywhere else", new[] { TravelCatalogue.MenuWord }));
-            return text.ToString();
+        /// <summary>
+        /// What one heading lists. <paramref name="places"/> are the porter's own realm's places with the family each
+        /// falls under.
+        /// </summary>
+        public static string Page(eRealm porterRealm, string heading, IEnumerable<(string Heading, string Name)> places)
+        {
+            RealmPlaces own = For(porterRealm);
+            IEnumerable<string> names = places.Where(p => p.Heading == heading).Select(p => p.Name)
+                .OrderBy(n => n, StringComparer.OrdinalIgnoreCase);
+            if (heading == TownsWord)
+            {
+                // These have their own link, or are dungeon doors.
+                var elsewhere = new HashSet<string>(own.BorderKeeps.Append(own.Capital).Append(own.Market)
+                    .Concat(TravelCatalogue.DungeonDoors), StringComparer.OrdinalIgnoreCase);
+                names = names.Where(n => !elsewhere.Contains(n));
+            }
+            else if (heading == IslesWord)
+                names = names.Where(n => n != "Domnann"); // the same place as Grove of Domnann
+            else if (heading == HousingWord)
+                names = new[] { "Personal", "Guild", "Entrance", "Hearth" };
+            var list = names.Distinct(StringComparer.OrdinalIgnoreCase).ToList();
+            return list.Count == 0 ? $"There is nowhere in {heading} I can send you." : Section(heading, list).TrimStart('\n');
         }
 
         /// <summary>The border keeps a porter offers: the Old Frontiers pair, then the New Frontiers pair.</summary>
-        public static string BorderKeeps(eRealm porterRealm, bool coop, Func<string, bool> resolves)
+        public static string BorderKeeps(eRealm porterRealm, Func<string, bool> resolves)
         {
             var text = new StringBuilder();
-            foreach (RealmPlaces realm in Shown(porterRealm, coop))
+            foreach (RealmPlaces realm in Realms.Where(r => r.Realm == porterRealm))
             {
                 var keeps = realm.BorderKeeps.Concat(realm.BorderKeeps.Select(k => $"{k} (New Frontiers)")).Where(resolves);
                 text.Append(Section($"{GlobalConstants.RealmToName(realm.Realm)} border keeps", keeps));
@@ -92,31 +113,6 @@ namespace DOL.GS.Scripts
             var links = new List<string> { BorderKeepsWord };
             if (resolves("Darkness Falls")) links.Add("Darkness Falls");
             return Section("Old Frontiers", links).TrimStart('\n');
-        }
-
-        /// <summary>The [Shrouded Isles], [towns] and [housing] lists; null for any other word.</summary>
-        public static string SubMenu(eRealm realm, string word)
-        {
-            string key = word?.Trim().ToLowerInvariant();
-            if (key == "housing")
-                return Section("Housing", new[] { "personal", "guild", "entrance", "hearth" }).TrimStart('\n');
-
-            (string[] Isles, string[] Towns) places = realm switch
-            {
-                eRealm.Albion => (new[] { "Gothwaite", "Wearyall Village", "Gwyntell", "Caer Diogel" },
-                    new[] { "Cotswold Village", "Prydwen Keep", "Caer Ulfwych", "Campacorentin Station", "Adribard's Retreat", "Yarley's Farm" }),
-                eRealm.Midgard => (new[] { "Aegirhamn", "Bjarken", "Hagall", "Knarr" },
-                    new[] { "Mularn", "Fort Veldon", "Audliten", "Huginfell", "Fort Atla", "West Skona" }),
-                eRealm.Hibernia => (new[] { "Domnann", "Droighaid", "Aalid Feie", "Necht" },
-                    new[] { "Mag Mell", "Tir na mBeo", "Ardagh", "Howth", "Connla", "Innis Carthaig" }),
-                _ => (null, null),
-            };
-            return key switch
-            {
-                "shrouded isles" when places.Isles != null => Section("Shrouded Isles", places.Isles).TrimStart('\n'),
-                "towns" when places.Towns != null => Section("Towns", places.Towns).TrimStart('\n'),
-                _ => null,
-            };
         }
     }
 }

@@ -123,7 +123,7 @@ namespace DOL.GS
 			if (amountToBuy <= 0) return;
 
 			//Calculate the value of items
-			long totalValue = number * template.Price;
+			long totalValue = player.Client.Account.PrivLevel > 1 ? 0 : number * template.Price; // daoc-divided-linux: admins buy free (owner 2027-01-01).
 
 			lock (player.Inventory.Lock)
 			{
@@ -177,7 +177,7 @@ namespace DOL.GS
 			if (amountToBuy <= 0) return;
 
 			//Calculate the value of items
-			long totalValue = number * template.Price;
+			long totalValue = player.Client.Account.PrivLevel > 1 ? 0 : number * template.Price; // daoc-divided-linux: admins buy free (owner 2027-01-01).
 
 			lock (player.Inventory.Lock)
 			{
@@ -242,7 +242,7 @@ namespace DOL.GS
 			if (amountToBuy <= 0) return;
 
 			//Calculate the value of items
-			long totalValue = number * template.Price;
+			long totalValue = player.Client.Account.PrivLevel > 1 ? 0 : number * template.Price; // daoc-divided-linux: admins buy free (owner 2027-01-01).
 
 			lock (player.Inventory.Lock)
 			{
@@ -555,7 +555,7 @@ namespace DOL.GS
 			if (amountToBuy <= 0) return;
 
 			//Calculate the value of items
-			long totalValue = number * template.Price;
+			long totalValue = player.Client.Account.PrivLevel > 1 ? 0 : number * template.Price; // daoc-divided-linux: admins buy free (owner 2027-01-01).
 
 			lock (player.Inventory.Lock)
 			{
@@ -723,7 +723,7 @@ namespace DOL.GS
 			if (amountToBuy <= 0) return;
 
 			//Calculate the value of items
-			long totalValue = number * template.Price;
+			long totalValue = player.Client.Account.PrivLevel > 1 ? 0 : number * template.Price; // daoc-divided-linux: admins buy free (owner 2027-01-01).
 
 			lock (player.Inventory.Lock)
 			{
@@ -753,6 +753,7 @@ namespace DOL.GS
 				{
 					if (item.Id_nb != m_moneyItem.Item.Id_nb)
 						continue;
+					if (totalValue == 0) break; // free: take no currency items
 					int remFromStack = Math.Min(item.Count, (int)(totalValue - removed));
 					player.Inventory.RemoveCountFromStack(item, remFromStack);
 					InventoryLogging.LogInventoryAction(player, this, eInventoryActionType.Merchant, item.Template, remFromStack);

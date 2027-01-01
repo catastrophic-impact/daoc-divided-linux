@@ -3585,6 +3585,8 @@ namespace DOL.GS
 				case eSpellType.DirectDamage:
 				// Known issue 2026-10-07: "no variance" nukes (lammia seductress's Scorcher DD / Ice Blast) skipped scaling.
 				case eSpellType.DirectDamageNoVariance:
+				// daoc-divided-linux: bolts (the Spirit Runemaster pet's Runebolt) hit at full strength at any pet level.
+				case eSpellType.Bolt:
 				case eSpellType.Lifedrain:
 				case eSpellType.DamageSpeedDecrease:
 				case eSpellType.StyleBleeding:

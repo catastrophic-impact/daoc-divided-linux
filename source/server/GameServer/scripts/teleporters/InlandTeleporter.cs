@@ -103,16 +103,14 @@ namespace DOL.GS.Scripts
 
             TurnTo(player, 10000);
             
-            // The border-town porters (Castle Sauvage, Svasud Faste, Druim Ligen) give the same menu as the capital
-            // porters (DR-428), so [Border Keeps] and [Frontier Regions] reach the New Frontiers from here too. The
-            // old words ([Avalon Marsh], [Gotar], [Shannon Estuary]...) still work when whispered.
+            // The border-town porters give the same menu as the capital porters (DR-428).
             if (PorterMenu.For(Realm) == null)
             {
                 SayTo(player, "I have no Realm set, so don't know what locations to offer..");
                 return true;
             }
 
-            SayTo(player, PorterMenu.Greeting(Realm, false, Resolver(player)));
+            SayTo(player, PorterMenu.Greeting(player.Name, Realm, Resolver(player)));
 
             return true;
         }
@@ -140,6 +138,13 @@ namespace DOL.GS.Scripts
             if (GameRelic.IsPlayerCarryingRelic(player))
                 return false;
 
+            // Dungeons are off the porter, by name as well as by list.
+            if (GetType() == typeof(InlandTeleporter) && TravelCatalogue.IsDungeonWord(player.Realm, DestinationRealm, Type, str))
+            {
+                SayTo(player, "You will have to find your own way into that place.");
+                return false;
+            }
+
             return GetTeleportLocation(player, str);
 
         }
@@ -157,20 +162,21 @@ namespace DOL.GS.Scripts
         {
             if (string.Equals(text, PorterMenu.BorderKeepsWord, StringComparison.OrdinalIgnoreCase))
             {
-                SayTo(player, PorterMenu.BorderKeeps(Realm, false, Resolver(player)));
+                SayTo(player, PorterMenu.BorderKeeps(Realm, Resolver(player)));
                 return false;
             }
 
             if (string.Equals(text, PorterMenu.FrontierRegionsWord, StringComparison.OrdinalIgnoreCase))
             {
                 SayTo(player, PorterMenu.FrontierRegionsIntro(Resolver(player)));
-                TravelCatalogue.TryHandle(this, player, "New Frontiers", out _);
+                if (AutonomousNewFrontiersPolicy.Reachable)
+                    TravelCatalogue.TryHandle(this, player, TravelCatalogue.NewFrontiersWord, out _);
                 return false;
             }
 
-            if (PorterMenu.SubMenu(Realm, text) is { } menu)
+            if (PorterMenu.HeadingFor(text) != null)
             {
-                SayTo(player, menu);
+                TravelCatalogue.TryHandle(this, player, text, out _);
                 return false;
             }
 
@@ -330,7 +336,7 @@ namespace DOL.GS.Scripts
                 return false;
             }
 
-            // The travel catalogue (the [anywhere else] menu, the New Frontiers keeps the realm holds), as at the
+            // The travel catalogue (the heading menu, the New Frontiers keeps the realm holds), as at the
             // capital porters. Checked after this porter's own rows so its classic names keep their old meaning.
             if (TravelCatalogue.TryHandle(this, player, text, out DbTeleport travel))
             {

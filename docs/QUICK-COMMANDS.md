@@ -50,13 +50,13 @@ To pull back to camp, stand where you want the party and type `/bots camp`. Draw
 | `/spawn X` | Summon a companion by class name instead of using the menu; useful for macros. Its build (spec) is random. |
 | `/spawn specs` | Open a menu of every class of your realm with its builds, for example Healer (Mending), Healer (Augmentation), Healer (Pacification). Each build is named after the spec line it trains highest. |
 | `/spawn X Y` | Summon class X with spec Y, written in full as `/spawn specs` shows it, for example `/spawn healer augmentation`; useful for macros (`/macro aug /spawn healer augmentation`). |
-| `/raid 40` | Enable a 40-member companion raid. Use **before** `/spawn`. Requires level 50; the total includes you. |
-| `/raid 80` | Enable an 80-member companion raid. Use **before** `/spawn`. Requires level 50; the total includes you. |
+| `/raid 40` | Admin only. Enable a 40-member companion raid. Use **before** `/spawn`. Requires level 50; the total includes you. |
+| `/raid 80` | Admin only. Enable an 80-member companion raid. Use **before** `/spawn`. Requires level 50; the total includes you. |
 | `/aggressive` | Companions automatically engage what you attack, while retaining defensive reactions. |
 | `/defensive` | Companions stay near you and engage nearby threats, letting you pull mobs back to the group; useful for harder content. |
 | `/buffme` | A full set of your realm's buffs for 60 minutes (stats, armor, acuity, haste, regeneration), free. `/buffme group` also buffs your companions and pets. |
-| `/wavestart` | Hold your spot against waves of enemy-realm bots (4, 8, 12... at your level, 25 waves). `/wavestart 10 mid` sets the waves and the realm; `/wavestart status`; `/wavestop` ends it and removes the bots. Needs a place where enemy realms can fight you (frontier, battleground). |
-| `/defstart` | 200 level 50 enemy bots with siege engines attack the nearest keep your realm holds, in waves of 40, for up to 60 minutes. `/defstart hib Caer Benowyc` picks the attacker and the keep; `/defstart status`; `/defstop` calls it off and removes the bots and engines. One at a time. |
+| `/wavestart` | Admin only. Hold your spot against waves of enemy-realm bots (4, 8, 12... at your level, 25 waves). `/wavestart 10 mid` sets the waves and the realm; `/wavestart status`; `/wavestop` ends it and removes the bots. Needs a place where enemy realms can fight you (frontier, battleground). |
+| `/defstart` | Admin only. 200 level 50 enemy bots with siege engines attack the nearest keep your realm holds, in waves of 40, for up to 60 minutes. `/defstart hib Caer Benowyc` picks the attacker and the keep; `/defstart status`; `/defstop` calls it off and removes the bots and engines. One at a time. |
 
 `/spawn 40` and `/spawn 80` are **not** the raid-size commands. Use `/raid` first.
 The aggressive/defensive commands control your companions, not autonomous gamebots.

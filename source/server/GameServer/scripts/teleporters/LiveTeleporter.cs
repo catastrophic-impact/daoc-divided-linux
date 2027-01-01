@@ -104,15 +104,12 @@ namespace DOL.GS.Scripts
 
             TurnTo(player, 10000);
             
-            // Laid out like the co-op server porter the owner showed (2026-11-15): one paragraph of choices, every
-            // link answered by a teleport row. The old per-realm lists' words ([Atlantis], the border keep names...)
-            // still work when whispered.
             if (PorterMenu.For(Realm) == null)
             {
                 SayTo(player, "I have no Realm set, so don't know what locations to offer..");
                 return true;
             }
-            var message = PorterMenu.Greeting(Realm, WelcomesVisitors, Resolver(player));
+            var message = PorterMenu.Greeting(player.Name, Realm, Resolver(player));
 
             SayTo(player, message);
 
@@ -146,6 +143,13 @@ namespace DOL.GS.Scripts
             // only its own realm. Whispering used to skip that check.
             if (player.Realm != Realm && player.Client?.Account?.PrivLevel == 1 && !WelcomesVisitors)
                 return false;
+
+            // Dungeons are off the porter, by name as well as by list. Only the plain realm porter: others keep theirs.
+            if (GetType() == typeof(LiveTeleporter) && TravelCatalogue.IsDungeonWord(player.Realm, DestinationRealm, Type, str))
+            {
+                SayTo(player, "You will have to find your own way into that place.");
+                return false;
+            }
 
             return GetTeleportLocation(player, str);
 
@@ -189,20 +193,21 @@ namespace DOL.GS.Scripts
 
             if (string.Equals(text, PorterMenu.BorderKeepsWord, StringComparison.OrdinalIgnoreCase))
             {
-                SayTo(player, PorterMenu.BorderKeeps(Realm, WelcomesVisitors, Resolver(player)));
+                SayTo(player, PorterMenu.BorderKeeps(Realm, Resolver(player)));
                 return false;
             }
 
             if (string.Equals(text, PorterMenu.FrontierRegionsWord, StringComparison.OrdinalIgnoreCase))
             {
                 SayTo(player, PorterMenu.FrontierRegionsIntro(Resolver(player)));
-                TravelCatalogue.TryHandle(this, player, "New Frontiers", out _);
+                if (AutonomousNewFrontiersPolicy.Reachable)
+                    TravelCatalogue.TryHandle(this, player, TravelCatalogue.NewFrontiersWord, out _);
                 return false;
             }
 
-            if (PorterMenu.SubMenu(Realm, text) is { } menu)
+            if (PorterMenu.HeadingFor(text) != null)
             {
-                SayTo(player, menu);
+                TravelCatalogue.TryHandle(this, player, text, out _);
                 return false;
             }
 

@@ -2,7 +2,7 @@ using DOL.GS.PacketHandler;
 
 namespace DOL.GS.Commands
 {
-    [CmdAttribute("&raid", ePrivLevel.Player, "Open a level-50 companion raid (40 or 80 total)", "/raid 40", "/raid 80")]
+    [CmdAttribute("&raid", ePrivLevel.GM, "Open a level-50 companion raid (40 or 80 total)", "/raid 40", "/raid 80")]
     public sealed class CompanionRaidCommand : AbstractCommandHandler, ICommandHandler
     {
         public void OnCommand(GameClient client, string[] args)

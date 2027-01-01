@@ -90,6 +90,41 @@
    "Version": "DDL-vigor-1",
    "File": "vigor-1.json",
    "Sha256": "2730061523C4714EAE0F5A893CCD4EFE1617657BAC43A9899C6A4D1E4A3514A8"
+  },
+  {
+   "Version": "DDL-pets-5",
+   "File": "pets-5.json",
+   "Sha256": "8AF373152BD86BE162F9C718593C41408900C111F2B26F9B702A93439DFF8AD3"
+  },
+  {
+   "Version": "DDL-pets-6",
+   "File": "pets-6.json",
+   "Sha256": "6C3A2ED71FECDE487114225FE828F4AD774714D1737C155263C7BCF7491960DF"
+  },
+  {
+   "Version": "DDL-bonedancer-3",
+   "File": "bonedancer-3.json",
+   "Sha256": "A94FEE5BBB90A126B8F6E54341497DF808C801FEFCE3EA901E051FE8AE2369A1"
+  },
+  {
+   "Version": "DDL-pets-7",
+   "File": "pets-7.json",
+   "Sha256": "21080C390C1922F7AE06207FC3663D4EAD5A74C2F6B43D557626936C95FD7F73"
+  },
+  {
+   "Version": "DDL-labyrinth-1",
+   "File": "labyrinth-1.json",
+   "Sha256": "E95E7123BCAAF9D06F40D30A0087BB6E77D4E5CB683FA5A32CC1951CD4EAC614"
+  },
+  {
+   "Version": "DDL-tooltips-1",
+   "File": "tooltips-1.json",
+   "Sha256": "6843727D24CF6C91C32B77F470385575FA1EE13233078A6CCED92673B1FBCA85"
+  },
+  {
+   "Version": "DDL-passage-1",
+   "File": "passage-1.json",
+   "Sha256": "5CF085F35A5872135B7E42B501809358A3DCD00DA277367130F06ADAB7BE4C0F"
   }
  ]
 }

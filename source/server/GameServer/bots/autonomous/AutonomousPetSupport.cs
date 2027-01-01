@@ -1920,12 +1920,9 @@ public static class AutonomousPetSupport
             return false;
 
         // The summoned template is LifeDrainReturn (SummonSpellHandler); Value is the level cap, which only matched
-        // template 52 by chance for the level 52 Dread Lord.
+        // template 52 by chance.
         return CommanderNeedsUpgrade(commander.CommanderType, strongest.Spell.LifeDrainReturn, strongest.Spell.Level);
     }
-
-    /// <summary>The NpcTemplate Summon Dread Lord (77280) uses: a copy of the dread commander named "dread lord" (world fix open-issues-1108).</summary>
-    public const int DreadLordTemplateId = 89;
 
     /// <summary>
     /// Night 2026-11-04: seven level 50 Bonedancers stood frozen in Jordheim all night (209 of 759 watchdog rescues). The
@@ -1943,10 +1940,8 @@ public static class AutonomousPetSupport
         50 => 15,
         51 => 30,
         52 => 45,
-        // The dread commanders' own templates (DR-097): guardian, lich and archer rank with the dread commander; the
-        // level 52 Dread Lord outranks it, so a Bonedancer 50 trades its commander up once and then keeps the lord.
+        // The dread commanders' own templates (DR-097): guardian, lich and archer rank with the dread commander.
         211 or 212 or 213 => 45,
-        DreadLordTemplateId => 50,
         _ => spellLevel switch { >= 45 => 45, >= 30 => 30, >= 15 => 15, _ => 1 },
     };
 
@@ -1960,7 +1955,6 @@ public static class AutonomousPetSupport
         CommanderPet.eCommanderType.DreadArcher => 45,
         CommanderPet.eCommanderType.DreadGuardian => 45,
         CommanderPet.eCommanderType.DreadLich => 45,
-        CommanderPet.eCommanderType.DreadLord => 50,
         _ => 0
     };
 

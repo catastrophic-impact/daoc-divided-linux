@@ -4,7 +4,7 @@ using System.Linq;
 namespace DOL.GS.Commands
 {
     /// <summary>DR-609: wave survival at the player's spot (WaveSurvivalEvent).</summary>
-    [CmdAttribute("&wavestart", ePrivLevel.Player, "Hold your spot against waves of enemy-realm bots (4, 8, 12...)",
+    [CmdAttribute("&wavestart", ePrivLevel.GM, "Hold your spot against waves of enemy-realm bots (4, 8, 12...)",
         "/wavestart [waves 1-50] [alb|mid|hib]", "/wavestart status", "/wavestop")]
     public sealed class WaveStartCommandHandler : AbstractCommandHandler, ICommandHandler
     {
@@ -45,7 +45,7 @@ namespace DOL.GS.Commands
         }
     }
 
-    [CmdAttribute("&wavestop", ePrivLevel.Player, "End your wave survival and remove its attackers", "/wavestop")]
+    [CmdAttribute("&wavestop", ePrivLevel.GM, "End your wave survival and remove its attackers", "/wavestop")]
     public sealed class WaveStopCommandHandler : AbstractCommandHandler, ICommandHandler
     {
         public void OnCommand(GameClient client, string[] args)
@@ -57,7 +57,7 @@ namespace DOL.GS.Commands
     }
 
     /// <summary>DR-576: a keep defence against 200 level 50 attackers with siege engines (KeepDefenseEvent).</summary>
-    [CmdAttribute("&defstart", ePrivLevel.Player, "Call 200 level 50 enemy bots with siege engines on a keep your realm holds",
+    [CmdAttribute("&defstart", ePrivLevel.GM, "Call 200 level 50 enemy bots with siege engines on a keep your realm holds",
         "/defstart [alb|mid|hib] [keep name]", "/defstart status", "/defstop")]
     public sealed class DefStartCommandHandler : AbstractCommandHandler, ICommandHandler
     {
@@ -103,7 +103,7 @@ namespace DOL.GS.Commands
         }
     }
 
-    [CmdAttribute("&defstop", ePrivLevel.Player, "Call off the keep attack and remove its attackers and siege engines", "/defstop")]
+    [CmdAttribute("&defstop", ePrivLevel.GM, "Call off the keep attack and remove its attackers and siege engines", "/defstop")]
     public sealed class DefStopCommandHandler : AbstractCommandHandler, ICommandHandler
     {
         public void OnCommand(GameClient client, string[] args)

@@ -71,6 +71,7 @@ On the launcher, click + Lv.1, + Lv.20 or + Lv.50 under a faction
   Example: /spawn healer augmentation. Useful for macros:
   /macro aug /spawn healer augmentation
 
+(Admin only)
 /raid 40
 /raid 80
   Enables a 40- or 80-member companion raid. Use BEFORE /spawn.
