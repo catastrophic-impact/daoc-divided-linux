@@ -1363,10 +1363,21 @@ namespace DOL.GS
 				}
 			}
 
-			static void Save(Func<int> save, ref (int count, long elapsed) result)
+			// daoc-divided-linux: one part failing to save must not skip the parts after it.
+			void Save(Func<int> save, ref (int count, long elapsed) result)
 			{
 				result.elapsed = MonotonicTime.NowMs;
-				result.count = save();
+
+				try
+				{
+					result.count = save();
+				}
+				catch (Exception e)
+				{
+					if (log.IsErrorEnabled)
+						log.Error($"SaveTimerProc: {save.Method.DeclaringType?.Name}.{save.Method.Name} failed", e);
+				}
+
 				result.elapsed = MonotonicTime.NowMs - result.elapsed;
 			}
 		}

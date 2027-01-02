@@ -54,6 +54,19 @@ async def main():
         await pilot.click("#ok"); await pilot.pause(0.6)
         assert stopped == [1], "Quit -> Stop the server too did not stop the server"
         app.save_screenshot(os.path.join(tmp, "shot.svg"))
+    # Back up now and Restore, on a small real world
+    import sqlite3
+    os.mkdir(os.path.join(tmp, "data"))
+    db = sqlite3.connect(os.path.join(tmp, "data", "opendaoc.sqlite3.db")); db.execute("CREATE TABLE t(v)"); db.commit(); db.close()
+    t.pid_alive = lambda: None
+    app = t.DaocAdmin()
+    async with app.run_test(size=(120, 40)) as pilot:
+        await pilot.pause(0.5)
+        await pilot.click("#srv-backup"); await pilot.pause(1.5)
+        await pilot.click("#srv-restore"); await pilot.pause(1.0)
+        await pilot.click("#ok"); await pilot.pause(1.5)
+    names = os.listdir(os.path.join(tmp, "data", "backups"))
+    assert any(n.endswith("-manual.sqlite3.db") for n in names) and any(n.endswith("-beforerestore.sqlite3.db") for n in names), names
     assert "rules.list" in calls and "rvr.status" in calls, calls
     print("OK", sorted(set(calls)))
 asyncio.run(main())

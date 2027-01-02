@@ -48,7 +48,7 @@ namespace DOL.GS
 			if (!player.Champion)
 			{
 				if (player.Level >= GamePlayer.MAX_LEVEL)
-					SayTo(player, "Your deeds have reached my ears. Will you take up the life of the [Champions] of this realm? Your battles against our enemies will then raise you through the champion levels. Should the realm be called to a [raid], say so.");
+					SayTo(player, "Your deeds have reached my ears. Will you take up the life of the [Champions] of this realm? Your battles against our enemies will then raise you through the champion levels." + (player.Client.Account.PrivLevel > 1 ? " Should the realm be called to a [raid], say so." : string.Empty));
 				else
 					SayTo(player, "Serve the realm well. When you have reached your fiftieth season, come before me again.");
 				return true;
@@ -63,7 +63,7 @@ namespace DOL.GS
 			if (cllevel)
 				player.Out.SendMessage("You reached champion level " + player.ChampionLevel + "!", eChatType.CT_System, eChatLoc.CL_PopupWindow);
 
-			string respec = (player.ChampionLevel >= 5 ? " I can also [respecialize] your champion skills if you so desire." : string.Empty) + " Should the realm be called to a [raid], say so.";
+			string respec = (player.ChampionLevel >= 5 ? " I can also [respecialize] your champion skills if you so desire." : string.Empty) + "" + (player.Client.Account.PrivLevel > 1 ? " Should the realm be called to a [raid], say so." : string.Empty);
 			SayTo(player, "Welcome, champion. My Weaponmasters in this hall will arm you." + respec);
 			return true;
 		}
@@ -77,12 +77,14 @@ namespace DOL.GS
 				return false;
 
 			string text = str?.Trim().ToLowerInvariant();
-			if (player.Realm == Realm && text == "raid")
+			// daoc-divided-linux (owner 2027-01-01): calling a raid is for admins, like /raid.
+			bool admin = player.Client.Account.PrivLevel > 1;
+			if (admin && player.Realm == Realm && text == "raid")
 			{
 				SayTo(player, RealmRaidKingCall.Offer(player, Realm, out _));
 				return true;
 			}
-			if (player.Realm == Realm && player.Level >= 50 && RealmRaidKingCall.TryCall(player, Realm, str) is string raidAnswer)
+			if (admin && player.Realm == Realm && player.Level >= 50 && RealmRaidKingCall.TryCall(player, Realm, str) is string raidAnswer)
 			{
 				SayTo(player, raidAnswer);
 				return true;

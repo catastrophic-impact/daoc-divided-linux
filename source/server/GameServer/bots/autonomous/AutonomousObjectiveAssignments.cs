@@ -278,6 +278,23 @@ public static class AutonomousObjectiveAssignments
         }
     }
 
+    /// <summary>daoc-divided-linux: another PvP tour for a bot that is still in an enemy frontier while a player is out there.</summary>
+    public static void StayOnRvr(GameBot bot)
+    {
+        OfflineWorldBotRecord record = bot?.PersistentRecord;
+        if (record == null)
+            return;
+        DateTime now = DateTime.UtcNow;
+        record.ObjectiveKind = eAutonomousObjectiveKind.RvR.ToString();
+        record.ObjectiveAssignmentId = $"stay-{bot.DatabaseID}-{now.Ticks}";
+        record.ObjectiveAssignedUtc = now.ToString("O");
+        record.ObjectiveExpiresUtc = now.Add(RollRvrTenure()).ToString("O");
+        record.ObjectiveRvrEligibleUtc = record.ObjectivePveMode = string.Empty;
+        record.ObjectivePhase = "Staying on in the frontier";
+        bot.MarkAutonomousStateDirty();
+        AutonomousBotStatusPersistence.Queue(bot);
+    }
+
     private static void BeginPveIntermission(GameBot bot)
     {
         OfflineWorldBotRecord record = bot.PersistentRecord;

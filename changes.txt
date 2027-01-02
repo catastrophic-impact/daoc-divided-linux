@@ -1,6 +1,15 @@
 CHANGES (short tldr, newest first)
 
 2027-01-01
+- Back up and restore the world from the admin screen (or daoc-server.sh backup / restore).
+- If one part of a save fails, the rest is still saved.
+- Away bots also hunt in dungeons (including Darkness Falls) and in their own frontier.
+- Only admins can call a raid from the King.
+- Bots finishing a PvP tour in an enemy frontier no longer shuffle around the keep: they stay while you are out there, else go home unseen.
+- Bots that are away now pick goals too, so PvP bots exist without first being seen.
+- While you are in an Old Frontiers zone, three quarters of the level 50 bots go to PvP, come to your frontier and patrol near you; region chat there only comes from bots in the frontier.
+- Level 50 PvP bots also run as duos and trios.
+- Entering a boss lair shows just the boss's name.
 - Passage of Conflict: realm teleporters offer it, with a teleporter at each entrance.
 - /raid, /defstart, /defstop, /wavestart and /wavestop are for admins only.
 - Teleporters: every menu item is capitalised; the duplicate market-town housing link is gone; Keltoi Fogou and Stonehenge Barrows are dungeons, so they are off the porter.

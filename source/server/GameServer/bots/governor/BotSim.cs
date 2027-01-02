@@ -213,6 +213,9 @@ namespace DOL.GS
             return (frontX + Math.Cos(angle) * r, frontY + Math.Sin(angle) * r);
         }
 
+        /// <summary>Starts a sleeping bot over from its saved record.</summary>
+        public static void Forget(long botId) => States.TryRemove(botId, out _);
+
         private static void Tick(object unused)
         {
             try
@@ -237,6 +240,7 @@ namespace DOL.GS
                         NoteCampHeight(campId, live.Z);
                 }
                 var sleeping = BotLod.Sleeping(0);
+                BotSimFrontier.Step(sleeping); // daoc-divided-linux: goals for sleepers, and the frontier draft
                 var keep = new System.Collections.Generic.HashSet<long>();
                 var skirmishers = new System.Collections.Generic.List<(OfflineWorldBotRecord Record, State State, double Seconds)>();
                 foreach (OfflineWorldBotRecord record in sleeping)
@@ -484,6 +488,8 @@ namespace DOL.GS
                             Log.Info($"SIM_ return bot={f.Record.BotId} to {keep.Name}");
                         }
                     }
+                    else if (f.Record.ObjectiveKind == "RvR" && BotSimFrontier.TryPatrolSpot(f.State.Region, f.Record.BotId, Environment.TickCount64, out double px, out double py))
+                        Travel(f.State, f.Record.BotId, px, py, double.NaN, SpeedFor(f.Record) * f.Seconds);
                     else if (f.Record.ObjectiveKind == "RvR" && TryGetFront(f.State.Region, out double fx, out double fy))
                     {
                         (double tx, double ty) = FrontSpot(fx, fy, f.Record.BotId, radius * 0.6);

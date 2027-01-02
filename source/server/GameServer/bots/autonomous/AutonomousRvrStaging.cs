@@ -162,7 +162,7 @@ public static class AutonomousRvrStaging
 
     /// <summary>The smallest warband that can open a keep siege (AutonomousRvrEventLayer).</summary>
     public const int SiegeWarbandSize = 4;
-    /// <summary>Share of level 50 RvR leaders that stay independent roamers.</summary>
+    /// <summary>Share of level 50 RvR leaders that stay independent roamers; as many again run as duos and trios (owner 2027-01-01).</summary>
     public const double LevelFiftySoloRoamerShare = 0.25;
 
     /// <summary>
@@ -176,7 +176,8 @@ public static class AutonomousRvrStaging
         if (leaderLevel < 50 || maximum < SiegeWarbandSize) return RollWarbandSize(maximumSize, roll);
         double bounded = Math.Clamp(roll, 0d, Math.BitDecrement(1d));
         if (bounded < LevelFiftySoloRoamerShare) return 1;
-        double scaled = (bounded - LevelFiftySoloRoamerShare) / (1 - LevelFiftySoloRoamerShare);
+        if (bounded < 2 * LevelFiftySoloRoamerShare) return bounded < 1.5 * LevelFiftySoloRoamerShare ? 2 : 3;
+        double scaled = (bounded - 2 * LevelFiftySoloRoamerShare) / (1 - 2 * LevelFiftySoloRoamerShare);
         return SiegeWarbandSize + (int)(scaled * (maximum - SiegeWarbandSize + 1));
     }
 

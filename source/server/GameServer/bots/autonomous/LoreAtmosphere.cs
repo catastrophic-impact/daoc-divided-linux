@@ -290,7 +290,7 @@ public static class LoreAtmosphere
                 continue;
             string key = LoreEntryRules.LairKey(boss.Id);
             if (!state.Session.Contains(key))
-                Local(player, boss.LairEntry[random.Next(boss.LairEntry.Length)], AreaTtlMs, key);
+                Local(player, boss.Name, AreaTtlMs, key);
         }
     }
 

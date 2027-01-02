@@ -81,6 +81,15 @@ program files are replaced. On the next start the server sees the existing `data
 left alone). `./daoc-server.sh world-update --check` shows what is pending. If you extract into a new folder, copy the old `data/` and
 `config/` across first.
 
+## Backups
+
+- **Back up now**: the button on the admin screen's Server tab, or `./daoc-server.sh backup`. It works while the server runs (changes since
+  the last save, up to 10 minutes, are not in that copy; stop the server first to have everything).
+- **Restore**: stop the server, then **Restore a backup...** on the same tab, or `./daoc-server.sh backups` and `./daoc-server.sh restore NAME`.
+  The world being replaced is backed up first.
+- The server also makes one backup a day in `data/backups/` and keeps the last 7. Backups you make yourself are never deleted automatically.
+- A backup holds the world database. The realm's first-kill records (`data/realm-event-records.sqlite3`) are a separate file and are not rolled back.
+
 ## Layout
 
 ```

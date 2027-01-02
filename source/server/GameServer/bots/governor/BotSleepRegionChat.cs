@@ -65,6 +65,7 @@ namespace DOL.GS
             if (!BotSleepChatProperties.ENABLED || !BotLod.Enabled || player?.CurrentRegion == null)
                 return;
             OfflineWorldBotRecord speaker = BotLod.Sleeping((int)player.Realm)
+                .Where(r => player.CurrentZone?.IsOF != true || BotSimFrontier.InOldFrontier(r.RegionId, r.X, r.Y))
                 .Where(r => r.IsAlive && r.RegionId == player.CurrentRegionID && !(BotSim.TryGetState(r.BotId, out BotSim.State s) && s.Dead))
                 .OrderBy(_ => Random.Shared.Next()).FirstOrDefault();
             if (speaker == null)
@@ -88,14 +89,15 @@ namespace DOL.GS
                 long gap = Math.Max(20, BotSleepChatProperties.INTERVAL_SECONDS) * 1000L;
                 foreach (var group in ClientService.Instance.GetPlayers()
                     .Where(p => p.ObjectState == GameObject.eObjectState.Active && p.Client?.Account?.PrivLevel <= 1)
-                    .GroupBy(p => (Region: p.CurrentRegionID, Realm: (int)p.Realm)))
+                    .GroupBy(p => (Region: p.CurrentRegionID, Realm: (int)p.Realm, Frontier: p.CurrentZone?.IsOF == true)))
                 {
-                    if (Last.TryGetValue(group.Key, out long last) && now - last < gap + Random.Shared.Next(0, (int)(gap / 2)))
+                    if (Last.TryGetValue((group.Key.Region, group.Key.Realm), out long last) && now - last < gap + Random.Shared.Next(0, (int)(gap / 2)))
                         continue;
                     OfflineWorldBotRecord speaker = BotLod.Sleeping(group.Key.Realm)
+                        .Where(r => !group.Key.Frontier || BotSimFrontier.InOldFrontier(r.RegionId, r.X, r.Y)) // daoc-divided-linux: no levelling chat out there
                         .Where(r => r.IsAlive && r.RegionId == group.Key.Region && !(BotSim.TryGetState(r.BotId, out BotSim.State s) && s.Dead))
                         .OrderBy(_ => Random.Shared.Next()).FirstOrDefault();
-                    Last[group.Key] = now;
+                    Last[(group.Key.Region, group.Key.Realm)] = now;
                     if (speaker == null)
                         continue;
                     string text = Line(speaker.ObjectiveKind, speaker.Level, speaker.ClassName, speaker.ZoneName, Random.Shared.NextDouble());

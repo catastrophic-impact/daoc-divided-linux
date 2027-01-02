@@ -121,6 +121,21 @@ public sealed partial class AutonomousWorldBotController
         if (passage == null) return false;
         bool returningToPve = passage.Medallion == "home_necklace" &&
             AutonomousObjectiveAssignments.Parse(bot.PersistentRecord?.ObjectiveKind) != eAutonomousObjectiveKind.RvR;
+        // daoc-divided-linux (owner 2027-01-01): a bot whose tour ended in an enemy frontier shuffled beside the keep on the long walk
+        // home. While a player is out there it stays on PvP; otherwise it goes straight home once no player can see it.
+        if (returningToPve)
+        {
+            if (BotSimFrontier.PlayersOut)
+            {
+                AutonomousObjectiveAssignments.StayOnRvr(bot);
+                return false;
+            }
+            if (!bot.GetPlayersInRadius(WorldMgr.VISIBILITY_DISTANCE).Any())
+            {
+                var home = passage.Location;
+                return bot.MoveTo(passage.Region, (int) home.X, (int) home.Y, (int) home.Z, bot.Heading);
+            }
+        }
         var party=AutonomousFrontierTransport.BoardingParty(bot, passage);
         if(party.Any(GameRelic.IsPlayerCarryingRelic))
         {

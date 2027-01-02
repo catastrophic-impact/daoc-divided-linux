@@ -94,16 +94,21 @@ namespace DOL.UnitTests
             Assert.That(AutonomousWorldBotController.WideTargetSearchPauseFor(level), Is.EqualTo(pause));
 
         [Test]
-        public void LevelFiftyLeadersFormSiegeSizedWarbandsOrRoamAlone()
+        public void LevelFiftyLeadersRoamAloneInSmallGroupsOrInSiegeSizedWarbands()
         {
             Assert.Multiple(() =>
             {
                 for (double roll = 0; roll < 1; roll += 0.01)
                 {
                     int size = AutonomousRvrStaging.RollWarbandSize(8, roll, 50);
-                    Assert.That(size == 1 || size >= AutonomousRvrStaging.SiegeWarbandSize && size <= 8, $"roll {roll}: {size}");
+                    Assert.That(size >= 1 && size <= 8, $"roll {roll}: {size}");
                 }
                 Assert.That(AutonomousRvrStaging.RollWarbandSize(8, 0.1, 50), Is.EqualTo(1), "a quarter stay solo roamers");
+                Assert.That(AutonomousRvrStaging.RollWarbandSize(8, 0.3, 50), Is.EqualTo(2));
+                Assert.That(AutonomousRvrStaging.RollWarbandSize(8, 0.4, 50), Is.EqualTo(3));
+                Assert.That(AutonomousRvrStaging.RollWarbandSize(8, 0.5, 50), Is.EqualTo(AutonomousRvrStaging.SiegeWarbandSize));
+                Assert.That(BotSimFrontier.DraftCount(50, 10), Is.EqualTo(28));
+                Assert.That(BotSimFrontier.DraftCount(50, 45), Is.Zero);
                 Assert.That(AutonomousRvrStaging.RollWarbandSize(8, 0.999, 50), Is.EqualTo(8));
                 Assert.That(AutonomousRvrStaging.RollWarbandSize(8, 0.3, 49), Is.EqualTo(AutonomousRvrStaging.RollWarbandSize(8, 0.3)),
                     "levelling leaders keep the even roll");

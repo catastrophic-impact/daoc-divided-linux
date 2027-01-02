@@ -9,6 +9,9 @@
 #   ./daoc-server.sh start --detach   server in the background, no admin screen (used by the admin screen's Start/Restart)
 #   ./daoc-server.sh stop      stop a running server cleanly (saves first)
 #   ./daoc-server.sh status    is it running?
+#   ./daoc-server.sh backup    copy the world to data/backups/ (works while the server runs)
+#   ./daoc-server.sh backups   list the backups
+#   ./daoc-server.sh restore NAME   put a backup back (stop the server first; the replaced world is backed up)
 #   ./daoc-admin               manage bots, population and accounts (admin screen or commands)
 #
 # Folder layout:
@@ -143,6 +146,11 @@ stop() {
   die "server (pid $pid) did not stop within 120 s"
 }
 
+world_backup() {
+  [[ -x $DAOC_HOME/python/bin/python3 && -f $DAOC_HOME/tools/world_backup.py ]] || die "python/ or tools/world_backup.py is missing"
+  "$DAOC_HOME/python/bin/python3" -I "$DAOC_HOME/tools/world_backup.py" "$DAOC_HOME" "$@"
+}
+
 case "${1:-}" in
   start)  start "${2:-}" ;;
   stop)   stop ;;
@@ -151,5 +159,8 @@ case "${1:-}" in
     [[ -f $DAOC_HOME/data/opendaoc.sqlite3.db ]] || die "no world yet (data/opendaoc.sqlite3.db); it is created on the first start"
     world_update ${2:+"$2"} ;;
   status) if pid=$(running_pid); then echo "running (pid $pid)"; else echo "stopped"; fi ;;
-  *) echo "usage: $0 start [--console|--detach] | stop | status | world-update [--check]"; exit 2 ;;
+  backup) world_backup create ;;
+  backups) world_backup list ;;
+  restore) [[ -n ${2:-} ]] || die "restore which one? see: $0 backups"; world_backup restore "$2" ;;
+  *) echo "usage: $0 start [--console|--detach] | stop | status | backup | backups | restore NAME | world-update [--check]"; exit 2 ;;
 esac

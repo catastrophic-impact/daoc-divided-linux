@@ -29,6 +29,7 @@ SOCKET = os.environ.get("DAOC_ADMIN_SOCKET", str(HOME / "run" / "admin.sock"))
 LOG = Path(os.environ.get("DAOC_SERVER_LOG", HOME / "logs" / "console.out"))
 PIDFILE = HOME / "run" / "server.pid"
 SERVER_SH = HOME / "daoc-server.sh"
+BACKUP_PY = Path(__file__).resolve().parent.parent / "tools" / "world_backup.py"
 EXIT_STOP = 10
 
 
@@ -253,6 +254,10 @@ class DaocAdmin(App):
                     yield Button("Stop", id="srv-stop", variant="error")
                     yield Button("Restart", id="srv-restart", variant="warning")
                 yield Static("Stop and Restart save everything first. Ctrl+Q closes this screen.", classes="hint")
+                with Horizontal(classes="buttons"):
+                    yield Button("Back up now", id="srv-backup", variant="primary")
+                    yield Button("Restore a backup...", id="srv-restore")
+                yield Static("A backup is a full copy of the world: characters, guilds, houses and items. Restoring needs the server stopped.", classes="hint")
             with TabPane("Bots", id="bots"):
                 yield Static("", id="bot-summary")
                 yield DataTable(id="bots-table", cursor_type="row", zebra_stripes=True)
@@ -776,6 +781,41 @@ class DaocAdmin(App):
     async def _srv_restart(self):
         if await self.push_screen_wait(Confirm("Restart server", "Save, stop and start the server again?\nPlayers are disconnected.", "Restart")):
             self.run_worker(self.server_action("restart"))
+
+    async def world_backup(self, *args):
+        """Runs tools/world_backup.py; -> (worked, its output)."""
+        proc = await asyncio.create_subprocess_exec(
+            sys.executable, "-I", str(BACKUP_PY), str(HOME), *args,
+            stdin=asyncio.subprocess.DEVNULL, stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.STDOUT)
+        out, _ = await proc.communicate()
+        return proc.returncode == 0, out.decode(errors="replace").strip()
+
+    @on(Button.Pressed, "#srv-backup")
+    @work
+    async def _srv_backup(self):
+        self.say("Backing up the world...")
+        ok, text = await self.world_backup("create")
+        self.say(text or "backup failed", error=not ok)
+
+    @on(Button.Pressed, "#srv-restore")
+    @work
+    async def _srv_restore(self):
+        if pid_alive():
+            self.say("Stop the server first, then restore.", error=True)
+            return
+        ok, text = await self.world_backup("list")
+        rows = [line.split(None, 4) for line in text.splitlines()] if ok else []
+        choices = [(f"{day} {clock}  {name}", name) for day, clock, _, _, name in rows]
+        if not choices:
+            self.say("There are no backups yet." if ok else text, error=not ok)
+            return
+        values = await self.push_screen_wait(Form("Restore a backup", [("name", "Backup (newest first)", "select", choices[0][1], choices)], ok="Restore",
+            note="The current world is backed up first. Everything done after the chosen backup is undone."))
+        if values is None:
+            return
+        self.say("Restoring...")
+        ok, text = await self.world_backup("restore", values["name"])
+        self.say(text or "restore failed", error=not ok)
 
     @on(Button.Pressed, "#bot-create")
     @work
