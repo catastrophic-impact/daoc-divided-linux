@@ -108,7 +108,8 @@ namespace DOL.GS.Admin
                 population.Online,
                 population.Roster,
                 population.Enabled,
-                population.MaxActiveBots);
+                population.MaxActiveBots,
+                population.Asleep);
         }
 
         private static IEnumerable<GameClient> HumanClients() =>

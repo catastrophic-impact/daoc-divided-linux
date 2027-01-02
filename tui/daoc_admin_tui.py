@@ -434,23 +434,24 @@ class DaocAdmin(App):
             self.query_one("#status-box", Static).update(text + f"\n{exc}")
             self.sub_title = "stopped" if not pid else "not answering"
             return
-        self.sub_title = f"{st['name']} - {st['playersOnline']} players, {st['botsOnline']} bots online"
+        self.sub_title = f"{st['name']} - {st['playersOnline']} players, {st['botsOnline'] + st.get('botsAsleep', 0)} bots online"
         self.query_one("#status-box", Static).update(
             f"[b]Server: running[/b]  (pid {pid or '?'})\n"
             f"{st['name']}  {st['version']}  {st['edition']}\n"
             f"Up {uptime(st['uptimeSeconds'])}\n"
             f"Players online: {st['playersOnline']}\n"
-            f"Bots: {st['botsOnline']} online of {st['botRoster']}   "
+            f"Bots: {st['botsOnline'] + st.get('botsAsleep', 0)} online ({st.get('botsAsleep', 0)} asleep) of {st['botRoster']}   "
             f"Population: {'on' if st['populationEnabled'] else 'off'}, max {st['maxActiveBots'] or 'whole roster'}"
         )
 
     async def load_bots(self):
         bots = await self.link.call("bots.list")
-        online = sum(1 for b in bots if b["online"])
-        self.query_one("#bot-summary", Static).update(f"{len(bots)} bots, {online} online")
+        asleep = sum(1 for b in bots if b.get("asleep"))
+        online = sum(1 for b in bots if b["online"]) + asleep
+        self.query_one("#bot-summary", Static).update(f"{len(bots)} bots, {online} online ({asleep} asleep)")
         self.fill("#bots-table",
                   [(b["name"], b["realm"], b["class"], b["level"], b["zone"], b["activity"], b["goal"],
-                    "deleting" if b["deleting"] else yes(b["online"])) for b in bots],
+                    "deleting" if b["deleting"] else "asleep" if b.get("asleep") else yes(b["online"])) for b in bots],
                   [b["id"] for b in bots])
 
     async def load_bracket(self):
@@ -464,7 +465,7 @@ class DaocAdmin(App):
         p = await self.link.call("population.get")
         self.query_one("#pop-info", Static).update(
             f"Population is [b]{'ON' if p['enabled'] else 'OFF'}[/b]\n"
-            f"Roster {p['roster']}   online {p['online']}   most at once: {p['maxActiveBots'] or 'whole roster'}")
+            f"Roster {p['roster']}   online {p['online'] + p.get('asleep', 0)} ({p.get('asleep', 0)} asleep)   most at once: {p['maxActiveBots'] or 'whole roster'}")
         box = self.query_one("#pop-max", Input)
         if not box.has_focus:
             box.value = str(p["maxActiveBots"])

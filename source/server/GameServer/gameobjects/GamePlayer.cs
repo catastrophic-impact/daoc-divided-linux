@@ -11206,11 +11206,9 @@ namespace DOL.GS
                     return;
                 }
 
-                if (effectListComponent.ContainsEffectForEffectType(eEffect.Pulse))
-                {
-                    Out.SendMessage("You currently have an active, pulsing spell effect and cannot hide!", eChatType.CT_System, eChatLoc.CL_SystemWindow);
-                    return;
-                }
+                // daoc-divided-linux: hiding ends your songs and other pulses instead of being refused (owner 2027-01-01)
+                foreach (ECSPulseEffect pulse in effectListComponent.GetPulseEffects())
+                    pulse.End();
 
                 if (IsOnHorse || IsSummoningMount)
                     IsOnHorse = false;

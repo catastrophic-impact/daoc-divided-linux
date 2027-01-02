@@ -119,7 +119,8 @@ public sealed record ServerStatus(
     int BotsOnline,
     int BotRoster,
     bool PopulationEnabled,
-    int MaxActiveBots);
+    int MaxActiveBots,
+    int BotsAsleep = 0);
 
 public sealed record BotInfo(
     long Id,
@@ -132,7 +133,8 @@ public sealed record BotInfo(
     string Activity,
     string Goal,
     bool Online,
-    bool Deleting);
+    bool Deleting,
+    bool Asleep = false);
 
 public sealed record BotCreateResult(IReadOnlyList<string> Names, bool PopulationEnabled);
 
@@ -141,7 +143,8 @@ public sealed record BotDeleteResult(int Queued);
 /// <summary>One battleground's bracket bots: how many exist (created, some may still be waiting to log in) and how many are online, per realm (Albion, Midgard, Hibernia), and the players inside.</summary>
 public sealed record BracketBgInfo(string Name, int Region, int PlayersInside, IReadOnlyList<int> Roster, IReadOnlyList<int> Online);
 
-public sealed record PopulationInfo(bool Enabled, int MaxActiveBots, int Roster, int Online);
+/// <summary>Online: bots in the world now. Asleep: logged out by level-of-detail (they still count as online, as in /who).</summary>
+public sealed record PopulationInfo(bool Enabled, int MaxActiveBots, int Roster, int Online, int Asleep = 0);
 
 public sealed record AccountInfo(
     string Name,

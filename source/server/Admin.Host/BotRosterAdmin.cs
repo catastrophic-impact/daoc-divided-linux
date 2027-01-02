@@ -32,6 +32,8 @@ namespace DOL.GS.Admin
                 .ToDictionary(group => group.Key, group => group.First());
             eRealm? realm = realmFilter == null ? null : ParseRealm(realmFilter);
 
+            bool sleeping = BotsCanSleep();
+
             var result = new List<BotInfo>();
             foreach (OfflineWorldBotRecord stored in DOLDB<OfflineWorldBotRecord>.SelectAllObjects())
             {
@@ -40,7 +42,9 @@ namespace DOL.GS.Admin
                 OfflineWorldBotRecord record = bot?.PersistentRecord ?? stored;
                 if (realm != null && record.Realm != (int)realm)
                     continue;
-                if (onlineOnly && bot == null)
+                bool retired = stored.IsRetired || record.IsRetired;
+                bool asleep = sleeping && bot == null && !retired;
+                if (onlineOnly && bot == null && !asleep)
                     continue;
 
                 result.Add(new BotInfo(
@@ -54,7 +58,8 @@ namespace DOL.GS.Admin
                     record.Activity ?? string.Empty,
                     record.CurrentGoal ?? string.Empty,
                     bot != null,
-                    stored.IsRetired || record.IsRetired));
+                    retired,
+                    asleep));
             }
             return result.OrderBy(b => b.Realm).ThenBy(b => b.Name, StringComparer.OrdinalIgnoreCase).ToList();
         }
@@ -244,12 +249,19 @@ namespace DOL.GS.Admin
             record.Dirty = true;
         }
 
+        /// <summary>With level-of-detail and the population on, a bot that is not in the world is asleep, not offline.</summary>
+        private static bool BotsCanSleep() =>
+            BotLod.Enabled && bool.TryParse(ReadProperty("population_enabled"), out bool on) && on;
+
         public static PopulationInfo Population()
         {
             int roster = DOLDB<OfflineWorldBotRecord>.SelectObjects(DB.Column("IsRetired").IsEqualTo(false)).Count;
             bool enabled = bool.TryParse(ReadProperty("population_enabled"), out bool on) && on;
             int max = int.TryParse(ReadProperty("max_active_bots"), out int value) ? value : 0;
-            return new PopulationInfo(enabled, max, roster, AutonomousBotRegistry.Count);
+            int asleep = 0;
+            if (BotsCanSleep())
+                asleep = BotLod.Sleeping(0).Count;
+            return new PopulationInfo(enabled, max, roster, AutonomousBotRegistry.Count, asleep);
         }
 
         public static PopulationInfo SetPopulation(bool? enabled, int? maxActiveBots)

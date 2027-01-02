@@ -1069,6 +1069,7 @@ namespace DOL.GS
             BotTesterLog.Died(this, killer);
             SetSeatedForClients(false);
             AutonomousPetSupport.CancelPendingCharm(this);
+            AutonomousPetSupport.ReleaseFieldTurrets(this); // daoc-divided-linux: planted turrets die with their owner, as a player's do
             _deathTick = GameLoop.GameLoopTime;
             _deathRegionId = CurrentRegionID;
             _deathLocation = new Point3D(X, Y, Z);

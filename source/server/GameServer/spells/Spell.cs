@@ -316,6 +316,14 @@ namespace DOL.GS
 		/// </summary>
 		public bool IsBuff => IsHelpful && (Duration > 0 || Concentration > 0);
 
+		// daoc-divided-linux: lasting buffs cast on the move, for players and bots (owner 2027-01-01). Heals (also over time),
+		// summons and speed do not.
+		public bool IsMobileBuff => IsBuff && !IsPulsing && !IsFocus &&
+			(SpellType.ToString().EndsWith("Buff", StringComparison.Ordinal) || SpellType is eSpellType.AblativeArmor or
+				eSpellType.BothAblativeArmor or eSpellType.MagicAblativeArmor or eSpellType.Bladeturn or eSpellType.DamageAdd or
+				eSpellType.DamageShield or eSpellType.DamageReflection or eSpellType.DefensiveProc or eSpellType.OffensiveProc or
+				eSpellType.MeleeDamageTypeAura or eSpellType.WaterBreathing);
+
 		public bool IsDebuff => IsHarmful && (Duration > 0 || Concentration > 0);
 
 		/// <summary>

@@ -11,7 +11,8 @@ import daoc_admin_tui as t
 OPT = lambda k, v: {"key": k, "kind": "number", "value": v, "default": "1", "description": f"about {k}"}
 RESULTS = {
     "server.status": {"name": "Test", "version": "1", "edition": "Classic", "uptimeSeconds": 4000, "playersOnline": 1, "botsOnline": 2, "botRoster": 5, "populationEnabled": True, "maxActiveBots": 0},
-    "bots.list": [{"id": 7, "name": "Botty", "realm": "albion", "class": "Cleric", "race": "Briton", "level": 5, "zone": "Camelot Hills", "activity": "idle", "goal": "solo", "online": True, "deleting": False}],
+    "bots.list": [{"id": 7, "name": "Botty", "realm": "albion", "class": "Cleric", "race": "Briton", "level": 5, "zone": "Camelot Hills", "activity": "idle", "goal": "solo", "online": True, "deleting": False},
+                  {"id": 8, "name": "Sleepy", "realm": "midgard", "class": "Healer", "race": "Norseman", "level": 5, "zone": "Vale of Mularn", "activity": "idle", "goal": "solo", "online": False, "deleting": False, "asleep": True}],
     "population.get": {"enabled": True, "maxActiveBots": 3, "roster": 5, "online": 2},
     "accounts.list": [{"name": "bob", "role": "player", "online": False, "characters": 2, "created": "2026-01-01T00:00:00Z", "lastLogin": "2026-10-01T10:00:00Z"}],
     "options.list": [OPT("siege", "on")], "rules.list": [OPT("xp_rate", "2")],
@@ -35,7 +36,8 @@ async def main():
         await pilot.pause(0.5)
         for tab in ("bots", "population", "bracket", "accounts", "options", "rules", "rvr", "client", "console", "server"):
             app.query_one("#tabs").active = tab; await pilot.pause(0.3)
-        assert app.query_one("#bots-table").row_count == 1
+        assert app.query_one("#bots-table").row_count == 2
+        assert "2 online (1 asleep)" in str(app.query_one("#bot-summary").render())
         assert app.query_one("#rule-table").row_count == 1
         assert app.query_one("#bracket-table").row_count == 1
         assert app.query_one("#bg-table").row_count == 1 and app.query_one("#obj-table").row_count == 1

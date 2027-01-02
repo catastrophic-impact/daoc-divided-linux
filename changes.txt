@@ -1,6 +1,10 @@
 CHANGES (short tldr, newest first)
 
 2027-01-01
+- Buffs can be cast while moving, by players and bots.
+- Stealthing ends your songs and pulsing spells instead of being refused.
+- A bot's planted mushrooms now die with it, as a player's do.
+- The admin screen shows sleeping bots as asleep and counts them as online.
 - Back up and restore the world from the admin screen (or daoc-server.sh backup / restore).
 - If one part of a save fails, the rest is still saved.
 - Away bots also hunt in dungeons (including Darkness Falls) and in their own frontier.

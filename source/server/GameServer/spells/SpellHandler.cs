@@ -334,7 +334,7 @@ namespace DOL.GS.Spells
 			if (Spell.InstrumentRequirement != 0)
 				return;
 
-			if (Spell.MoveCast)
+			if (Spell.MoveCast || Spell.IsMobileBuff)
 				return;
 
 			InterruptCasting(true);
@@ -526,7 +526,7 @@ namespace DOL.GS.Spells
 				// Instrument songs are legal while moving. A bot is an NPC-backed
 				// player actor, so do not apply the generic NPC cast-stop rule to a
 				// song that the player casting path also permits while in motion.
-				if (!Spell.IsInstantCast && Spell.InstrumentRequirement == 0 && !Spell.MoveCast)
+				if (!Spell.IsInstantCast && Spell.InstrumentRequirement == 0 && !Spell.MoveCast && !Spell.IsMobileBuff)
 				{
 					if (npcOwner.IsMoving)
 						npcOwner.StopMoving();
@@ -1109,7 +1109,7 @@ namespace DOL.GS.Spells
 			{
 				// Instrument songs remain legal while moving throughout the cast,
 				// not just at its start. Do not stop a Bard/Minstrel's follow route.
-				if (Spell.CastTime > 0 && Spell.InstrumentRequirement == 0 && !Spell.MoveCast)
+				if (Spell.CastTime > 0 && Spell.InstrumentRequirement == 0 && !Spell.MoveCast && !Spell.IsMobileBuff)
 				{
 					if (npcOwner.IsMoving)
 						npcOwner.StopFollowing();
